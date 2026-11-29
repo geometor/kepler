@@ -1,0 +1,67 @@
+:folio: 0035
+:page: 25
+:signature: D2r
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (p. 25)
+:language: la
+:kind: body
+:status: ok
+
+Scholion autem illud ita sonat: Aio vero praeter dictas quinque figuras non posse aliam constitui figuram solidam, quae planis & aequilateris & aequiangulis contineatur, inter se aequalibus. Non enim ex duobus triangulis, sed neque ex aliis duabus figuris solidus constituetur angulus.
+
+Sed ex tribus triangulis, constat Pyramidis angulus.
+
+Ex quatuor autem, Octaedri.
+
+Ex quinque vero, Icosaedri.
+
+Nam ex triangulis sex & aequilateris, & aequiangulis ad idem punctum coeuntibus, non fiet angulus solidus. Cum enim trianguli aequilateri angulus, recti unius bessem contineat, erunt eiusmodi sex anguli rectis quatuor aequales. Quod fieri non potest. Nam solidus omnis angulus, minoribus quam rectis quatuor angulis continetur, per 21. 11.
+
+Ob easdem sane causas, neque ex pluribus quam planis sex eiusmodi angulus solidus constat.
+
+Sed ex tribus quadratis Cubi angulus continetur.
+
+Ex quatuor nullus potest. Rursus enim recti quatuor erunt.
+
+Ex tribus autem pentagonis aequilateris, & aequiangulis Dodecaedri angulus continetur. Sed ex quatuor nullus potest. Cum enim Pentagoni aequilateri angulus rectus sit, & quinta recti pars, erunt quatuor anguli rectis quatuor maiores. Quod fieri nequit. Nec sane ex aliis polygonis figuris solidus angulus continebitur, quod hinc quoque absurdum sequatur. Quamobrem perspicuum est, praeter dictas quinque figuras aliam figuram solidam non posse constitui, quae sub planis aequilateris & aequiangulis contineatur.
+
+.. list-table:: Tabella Quinque Corporum Regularium
+   :header-rows: 1
+
+   * - Corpus
+     - Planum
+     - Plana
+     - Latera
+     - Anguli
+     - Orbem inscriptum
+   * - Cubus
+     - quadrangulum
+     - 6
+     - 12
+     - 8
+     - mediocrem.
+   * - Octaedron
+     - triangulum
+     - 8
+     - 12
+     - 6
+     - cubo aequalem.
+   * - Dodecaedron
+     - quinquangulum
+     - 12
+     - 30
+     - 20
+     - maximum.
+   * - Icosaedron
+     - triangulum
+     - 20
+     - 30
+     - 12
+     - dodec. aequalem.
+   * - Tetraedron
+     - triangulum
+     - 4
+     - 6
+     - 4
+     - minimum.

@@ -1,0 +1,33 @@
+:folio: 0027
+:page: Tabella II (Ptolemaic Epicycles)
+:signature: —
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Chapter I — Concordance of Copernican Hypotheses (Tabella II (Ptolemaic Epicycles))
+:language: la
+:kind: body
+:status: ok
+
+*TABELLA II. EXHIBENS ORDINEM SPHAERARUM coelestium, & utcunque proportionem orbium & epicyclorum, atque angulos vel arcus prosthaphaereseon eorundem, iuxta medias distantias, secundum Veterum sententiam.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0027.g1.png
+      :alt: Tabella II (Tubingae 1596, post cap. 1, p. 18, fol. 0027): Ordo sphaerarum coelestium et epicycli secundum Veterum sententiam
+      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18, fol. 0027): Tabella II — Ordo sphaerarum coelestium, epicycli & arcus prosthaphaereseon secundum Veterum sententiam.
+
+   .. picture:: 0027.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella II (Tubingae 1596, fol. 0027)
+      :caption: Vectorisatio calibrata (0027.g1.svg): Tabella II — Epicycli Ptolemaici (Saturnus l, Iupiter i, Mars g, Venus, Mercurius) et quinque arcus prosthaphaereseon (12°, 22°, 43°, 84°, 92°).
+
+In centro :g:`TERRA <0027.g1:Terra>` est, sola immobilis.
+
+Intimus circa Terram orbiculus :g:`LUNAE <0027.g1:cLUNA_pt>` Sphaeram repraesentat, cuius motus menstruus est.
+
+Hunc proxime :g:`MERCURII <0027.g1:cMER_ep>` orbis circundat: quem sequitur :g:`VENERIS <0027.g1:cVEN_ep>`, & postea :g:`SOLIS <0027.g1:cSOL_pt>` Sphaera, annua omnes conversione volubiles.
+
+Reliquorum trium superiorum :g:`MARTIS <0027.g1:cMAR_ep>`, :g:`IOVIS <0027.g1:cJUP_ep>` & :g:`SATURNI <0027.g1:cSAT_ep>` orbes, :g:`FIXARUM quoque STELLARUM Sphaeram <0027.g1:cFIXAE>`, arcus, quos circa terram, ceu centrum integros describere, & complere quisque potest, indicant. Martis orbis biennio convertitur. Iovis 12. annos quam proxime, requirit. & Saturni fere 30. annos. Fixae Stellae 49000. annis, iuxta Alphonsinorum placita, periodum restituunt:
+
+Quantas singulorum (praeter ☽) epicycli in concentrico circulo prosthaphaereses, in mediis distantiis faciant, arcus, rectis ex terra ductis, & epicyclos singulos tangentibus intercepti, additis graduum numeris, monstrant.
+
+*Inscriptiones diagrammatis:* FIXARUM STELLARUM SPHAERA. — SATURNUS (:g:`b <0027.g1:b>`, :g:`n <0027.g1:n>`, :g:`l <0027.g1:l>`, :g:`p <0027.g1:p>`, :g:`a <0027.g1:a>`). — IUPITER (:g:`i <0027.g1:i>`). — MARS (:g:`γ <0027.g1:gamma>`, :g:`g <0027.g1:g>`, :g:`δ <0027.g1:delta>`). — MERCURIUS. — VENUS. — SOL. — *Arcus prosthaphaereseon*: :g:`Saturni 12. <0027.g1:arcSAT>`, :g:`Iovis 22. <0027.g1:arcJUP>`, :g:`Mercurii 43. <0027.g1:arcMER>`, :g:`Martis 84. <0027.g1:arcMAR>`, :g:`Veneris 92. <0027.g1:arcVEN>`.

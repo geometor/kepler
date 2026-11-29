@@ -1,0 +1,34 @@
+Folio 0034 (Tabula III, Folding Copperplate) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0033.rst``): Page 24 (Sig. ``D1v``) — carries the centered pointer ``Huc pertinet Tabula Tertia.`` and the opening paragraph of *Annotatio in Caput secundum.* ending ``ex aequalitate distantiae planorum.`` (catchword ``Scho-``).
+- **Current Folio** (``0034.rst``): Unnumbered, unsigned folding copperplate engraving (*Tabula III*, dated ``Ao. M. D. XCVII.`` [1597]) bound between p. 24 and p. 25 in accordance with its engraved binder's instruction ``Ponetur tabula ad pagin: 24.``. Depicts the famous nested polyhedral planetary chalice—six spherical bowls separated by the five regular Platonic solids resting on an architectural pedestal—together with the Latin dedication to Duke Frederick of Württemberg, Christoph Leibfried's four elegiac couplets, and the twelve-item Greek key legend ``α``–``μ``.
+- **Following Folio** (``0035.rst``): Page 25 (Sig. ``D2r``) — resumes the *Annotatio* with ``Scholion autem illud ita sonat:``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None (engraved copperplate; all textual zones—top title/dedication, bottom-left verse epigram, bottom-center printer colophon, bottom-right ``α``–``μ`` key and binder's placement note—are transcribed in full in ``0034.rst``).
+
+Graphics & Calibration
+----------------------
+
+- **Plate Manifest** (``0034.json``): Full-folio copperplate ``0034.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0034.g1.svg`` (``bbox: [0, 0, 4345, 5624]``), embedded via ``.. container:: kepler-plate-pair``.
+- **Engraved Plate Labels**: Greek markers ``α`` through ``μ`` are engraved directly on the spherical bowls and nested polyhedra (``α`` on Saturn's outer bowl, ``β`` on the Cube's upper bar, ``γ`` on Jupiter's bowl, ``δ`` on the Tetrahedron, ``ε`` on Mars's bowl, ``ζ``–``μ`` on the innermost nested Dodecahedron, Earth's *Orbis Magnus*, Icosahedron, Venus, Octahedron, Mercury, and central Sun).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Engraved Title & Dedication Abbreviations Expanded**:
+  - ``ILLVSTRISS°.`` → ``ILLUSTRISSIMO``, ``DÑO, DÑO,`` → ``DOMINO, DOMINO,``, line-broken ``WIR- / TENBERGICO`` → ``WIRTENBERGICO``, ``V`` → ``U`` (``TABVLA`` → ``TABULA``, ``ORBIVM`` → ``ORBIUM``, etc.).
+- **Emended 1597 Engraver's Slips (Verified at Full 4345 × 5624 Resolution)**:
+  - Poem line 2 engraves ``Antea quā`` (or ``qŭa`` with superscript hook/bar, omitting ``e``) before ``nunquam visa figura tibj``; emended to ``quae`` to preserve Latin syntax (nominative singular feminine relative pronoun agreeing with ``figura``) and pentameter scansion.
+  - Legend entry ``ζ.`` engraves a B-like initial ``Bodecaedron`` (calligraphic/engraving slip for ``Dodecaedron``) and single-``l`` ``telurem``; emended to ``Dodecaedron`` and ``tellurem``.
+  - Legend entry ``θ.`` engraves ``Spæram`` (omitted ``h``); emended to ``Sphaeram``.
+- **Calligraphic Script, Abbreviations & Colophon Details**:
+  - Throughout Christoph Leibfried's cursive engraving, German u-hooks (``ŭ``) appear over ``u`` (e.g., ``opŭs``, ``nŭnquam``, ``mŭnere``, ``Cŭbus``) and calligraphic final ``j`` represents ``i`` (``tibj`` → ``tibi``, ``DVCj`` → ``DUCI``, ``Vniuersj`` → ``Universi``).
+  - Expanded ``Namq;`` → ``Namque``, ``usq;`` → ``usque``, ``cū`` → ``cum``, ``Aō`` → ``Ao.``.
+  - Preserved astronomical glyphs ``♄`` (Saturn), ``♃`` (Jupiter), ``♂`` (Mars), ``♀`` (Venus), ``☿`` (Mercury), classical ``Autoris``/``Autor``, attribution ``Christophorus Leibfried. ff.``, binder's instruction ``Ponetur tabula ad pagin: 24.``, and Gruppenbach's 1597 date ``Ao. M. D. XCVII.``.

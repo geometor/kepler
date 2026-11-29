@@ -1,0 +1,28 @@
+Folio 0035 (Page 25, Sig. D2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0033.rst`` / ``0034.rst``): Page 24 (Sig. ``D1v``) opened *Annotatio in Caput secundum* and ended ``ex aequalitate distantiae planorum.`` (catchword ``Scho-``), followed by folding plate Tabula III (``0034.rst``).
+- **Current Folio** (``0035.rst``): Page 25 (running header ``CAPVT II.``, printed signature ``D 2``, catchword ``CAPVT``). Quotes verbatim the Euclidean scholium after *Elements* XIII.18 proving there exist only five regular polyhedra (citing *Elements* XI.21), and closes *Caput II* with the summary comparison table of faces, edges, vertices, and inscribed orbs for the five solids.
+- **Following Folio** (``0036.rst``): Page 26 — opens *Caput III*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Right margin, lines 1–2 (beside ``Scholion autem illud ita sonat...``): Printed asterisk ``*`` over italic ``Supr. ibid.`` (cross-referencing the matching asterisk beside ``Euclid. lib. 13. post prop. 18. scholion.`` on p. 22, fol. ``0031``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Corrections Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 24 prints ``præter dictas quinque figuras aliam figuram solidam non posse constitui`` (prior draft dropped ``figuras`` and transposed ``figuram aliam``); restored exact 1596 wording.
+  - Lines 19–25 run ``Nec sane ex aliis polygonis...`` directly within the same paragraph after ``Quod fieri nequit.``; restored authentic paragraphing.
+  - Table header column 6 prints ``Orbē inscriptū.`` (with macron over ``e`` = accusative ``Orbem inscriptum``, matching the vertical verb ``ha-bet`` and accusative entries ``mediocrem``, ``cubo aequalem``, ``maximum``, ``dodec. aequalem``, ``minimum``); prior draft erroneously omitted the final ``m`` as ``Orbe inscriptum``.
+- **Emended 1596 Printer's Typo**:
+  - Line 16 prints ``eiusmodi angulis solidus constat.`` (dative/ablative plural ``angulis`` instead of nominative singular ``angulus``); emended to ``angulus``.
+- **Table Layout & Expanded Abbreviations (1596 Print)**:
+  - In the printed table at the foot of p. 25, a narrow vertical divider column between ``Corpus`` and ``Planum`` prints ``ha`` / ``bet`` rotated 90° counterclockwise (reading upwards ``habet``, i.e., *Cubus habet Planum quadrangulum...*).
+  - Expanded ``quinq;`` → ``quinque``, ``alijs`` → ``aliis``, ``Ajo`` → ``Aio``, ``Dodecaëdri`` → ``Dodecaedri``, ``Octaedrō`` → ``Octaedron``, ``Dodecae.`` → ``Dodecaedron``, ``Icosaedrō`` → ``Icosaedron``, ``Tetraedr.`` → ``Tetraedron``, ``Angul.`` → ``Anguli``, ``quinquangulū`` → ``quinquangulum``, ``Orbē inscriptū.`` → ``Orbem inscriptum``, ``ęqualem.`` → ``aequalem.``, ``ęqualē.`` → ``aequalem.``.
+  - Line 25 ``æquilateris`` has an ink-filled ``æ`` glyph, fully legible in context.

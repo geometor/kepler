@@ -1,0 +1,34 @@
+Folio 0006 (Page [i], Sig. A1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0005.png``): Blank verso facing the 1596 title page.
+- **Current Folio** (``0006.rst``): Unnumbered Title Page (p. [i], sig. A1r) of the *editio princeps* of *Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum* (Tübingen: Georgius Gruppenbachius, 1596). Bears Kepler's adaptation of Ptolemy's *Anthologia Palatina* IX.577 epigram (*Quotidie morior...*) and announces Michael Mästlin's appended reprint of Georg Joachim Rheticus's *Narratio Prima*.
+- **Following Folio** (``0007.rst``): Unnumbered verso (p. [ii], sig. A1v) bearing Kepler's 10-line Latin hexameter poem *Lector Amice Salve* signed ``I. K.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+- **Historical Manuscript & Library Marks (ETH-Bibliothek Zürich RAR 1367:1)**:
+  - Top center, in early ink hand above ``Prodromus``: ``Præcursor.``; top right (crossed through): ``id est Præcursor``.
+  - Middle right, oval library stamp: ``Eidgen. Sternwarte ZÜRICH``.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Tailpiece**: Small centered three-fleuron printer's ornament directly above ``TVBINGÆ.`` (standard type ornament, not a separate woodcut plate).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography & Line Breaks**: Set in mixed Roman display capitals, italic capitals, and regular/italic body sizes; the 4-line Latin elegiac epigram (*Quotidie morior...*) is set in Roman type and preserved as an RST line block.
+- **Orthographic Regularizations (1596 Print → Normalized Latin)**:
+  - Vocalic/consonantal ``U``/``V`` and ``u``/``v``: ``DISSERTATIONVM`` → ``DISSERTATIONUM``, ``COSMOGRAPHI-CVM`` → ``COSMOGRAPHICUM``, ``ORBIVM`` → ``ORBIUM``, ``DEQVE CAVSIS`` → ``DEQUE CAUSIS``, ``DEMONSTRATVM`` → ``DEMONSTRATUM``, ``QVINQVE`` → ``QUINQUE``, ``VVIRTEMbergico`` → ``WIRTEMbergico``, ``prouincialium`` → ``provincialium``, ``diuina`` → ``divina``, ``Reuolutionum`` → ``Revolutionum``, ``TVBINGÆ.`` → ``TUBINGAE.``.
+  - Long-s ``ſ``, ligatures ``æ``/``œ``, and ``ij``: ``cœlorum`` → ``coelorum``, ``prijs`` → ``priis`` (``pro-prijs`` → ``propriis``), ``aſſiduas`` → ``assiduas``, ``paſcor`` → ``pascor``, ``ambroſiâ`` → ``ambrosia``, ``diſtantijs`` → ``distantiis``, ``Sphærarum`` → ``Sphaerarum``, ``hypotheſibus`` → ``hypothesibus``, ``Reſtauratoris`` → ``Restauratoris``.
+  - Diacritics normalized: ``Quotidiè`` → ``Quotidie``, ``ambroſiâ`` → ``ambrosia``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``motuumq́ue`` → ``motuumque``, ``fateorq́ue`` → ``fateorque``, ``atq́;`` → ``atque``, ``totiusq́;`` → ``totiusque``.
+  - Standard academic honorifics retained: ``M.`` (*Magistro* / *Magistri*), ``D.`` (*Domini*).

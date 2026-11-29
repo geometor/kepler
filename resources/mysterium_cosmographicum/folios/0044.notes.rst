@@ -1,0 +1,23 @@
+Folio 0044 (Page 34, Sig. E2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0043.rst``): Page 33 — ends ``Sic fert anguli rectitudo.`` (catchword ``Cogna-``).
+- **Current Folio** (``0044.rst``): Page 34 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``Iouis``). Develops three degrees of geometric kinship (*cognatio*) among the planetary polyhedra—shared triangular bases (Jupiter, Venus, Mercury), apparent vertex-centered polygons (Mars's pentagon in Venus, Saturn's square in Mercury), and shared intermediaries (the hidden cube in the Dodecahedron)—as well as sociability, solitude, fertility, and astrological gender.
+- **Following Folio** (``0045.rst``): Page 35 — opens ``Iovis primum, dein Saturni...`` and closes *Caput IX* before opening *Caput X*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthography & Expanded Abbreviations (1596 Print)**:
+  - Line 3 prints ``in est`` with a slight word space; normalized to ``inest``.
+  - Preserved 1596 spellings ``delitiarum``, ``Author``, ``foecundi``/``foecunditate``, ``foeminas``/``foemina``, ``plaerorumque`` (printed ``plærorumque``).
+  - Expanded ``Iouijs`` → ``Ioviis``, ``Saturnijs`` → ``Saturniis``, ``Mercurij`` → ``Mercurii``, ``amansq́ue`` → ``amansque``, ``ijsdem`` → ``iisdem``, ``studijs`` → ``studiis``, ``modumq́ue`` → ``modumque``, ``interq́ue`` → ``interque``, ``principijs`` → ``principiis``.
+- **Cross-Folio Continuity**: Opens and closes on complete paragraphs (ending ``in foecunditate mediocris.``, catchword ``Iouis``).

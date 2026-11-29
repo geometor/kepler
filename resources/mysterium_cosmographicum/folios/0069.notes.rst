@@ -1,0 +1,32 @@
+Folio 0069 (Page 57, Sig. H2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0068.rst``): Page 56 — ends mid-word ``in Sphaera armil-`` (catchword ``lari,``).
+- **Current Folio** (``0069.rst``): Page 57 (running header ``CAPVT XVII.   57``, printed signature ``H 2``, catchword ``agi``). Compares the extra clearance in the octahedron's equatorial plane to Mercury's unique Copernican/Ptolemaic libration along diameter ``Y Z`` (varying its orbital radius from ``O Y`` to ``O Z``) and its extraordinarily large eccentricity (ten times Venus's), then introduces a numerical accommodation of Mercury to the octahedron.
+- **Following Folio** (``0070.rst``): Page 58 — continues mid-sentence ``hic`` / ``sic agi posset``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None (right margin carries an inset woodcut diagram).
+
+Graphics & Calibration
+----------------------
+
+- **Unextracted Woodcut Diagram Spotted on Scan**:
+  - **Right margin, middle (beside lines 13–17, ``Dicunt enim illum accedere & recedere à Centro sui orbis O per lineam rectam Y Z...``)**: Woodcut geometric diagram showing horizontal ray ``O—Y—Z`` crossed by two concentric circular arcs centered at ``O`` passing through ``Y`` and ``Z``, with letter ``I`` placed above segment ``Y Z`` (illustrating Mercury's radial libration between smaller circle radius ``O Y`` and larger radius ``O Z``). Not yet extracted into ``0069.json`` / ``0069.g1.{png,svg}``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1596 Catchword & Syntactic Quirks**:
+  - The final line prints ``Porrò, varietas Mercurij ad Octaedron accommodetur, hîc`` (Kepler omits ``ut`` before ``varietas`` — preserved verbatim as printed) with catchword ``agi``, whereas page 58 (``0070.rst``) actually begins ``sic agi posset.`` (classic 1596 compositor catchword slip omitting ``sic``).
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``obseruare`` → ``observare``, ``inuitatus`` → ``invitatus``, ``vbi`` → ``ubi``, ``vt`` → ``ut``, ``euenire`` → ``evenire``, ``reuolutionibus`` → ``revolutionibus``, ``vna`` → ``una``, ``priuilegium`` → ``privilegium``, ``alijs`` → ``aliis``, ``commutauit`` → ``commutavit``, ``priuatam`` → ``privatam``, ``conciliauerim`` → ``conciliaverim``, ``diuinior`` → ``divinior``, ``alij`` → ``alii``, ``voluerint`` → ``voluerint``, ``inuestigatio`` → ``investigatio``, ``Mercurij`` → ``Mercurii``); ligatures ``æ`` → ``ae``; accents stripped (``seriò`` → ``serio``, ``à`` → ``a``, ``longè`` → ``longe``, ``quàm`` → ``quam``, ``temerè`` → ``temere``, ``Porrò`` → ``Porro``, ``hîc`` → ``hic``).
+  - Note: line 10 prints ``accedūt`` → ``accedunt`` (expanded nasal macron).
+- **Cross-Folio Boundaries**:
+  - Opens with ``lari, per medium``, completing ``armil-`` from ``0068.rst`` as ``armillari,``.
+  - Ends mid-sentence ``accommodetur, hic`` (catchword ``agi``), continuing directly into ``sic agi posset.`` on ``0070.rst``.

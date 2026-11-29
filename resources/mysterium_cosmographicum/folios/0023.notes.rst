@@ -1,0 +1,31 @@
+Folio 0023 (Page 16, Sig. C1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0022.rst``): Page 15 — ends cleanly ``in parte circuli sui vicina terrae.`` (catchword ``3. Ita``).
+- **Current Folio** (``0023.rst``): Page 16 (running header ``16   MYSTERII COSMOGRAPHICI``, unsigned verso ``C1v``, catchword ``fieri``). Completes Kepler's four Copernican demonstrations from Tabellae I–II—(3) why the arcs of prosthaphaeresis (``προσθαφαίρεσις``) decrease outward from Mars to Saturn while Mercury's is smaller than Venus's, and (4) why the three superior planets are always at epicycle perigee at opposition and apogee at conjunction—and begins analyzing the eccentricity and apsidal motion of Earth's Great Orb.
+- **Following Folio** (``0024.rst``): Page 17 — completes the sentence ``...quibus demonstret, haec ita`` / ``fieri posse, cum tamen ex motu Telluris unico secutura sint.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Line 17 explicitly prints lowercase ``g`` (``vt ſi Terra, Sol & g ſint in eadem linea``), referring to Mars's Ptolemaic epicycle center ``g`` on Tabella II (``0027.g1``), contrasting with small-cap ``G`` (Mars on Tabella I, ``0026.g1``) in lines 12 and 21–23; restored lowercase ``g`` (prior draft normalized it to uppercase ``G``).
+  - Line 18 explicitly prints the negation ``non poſsit`` (``quare Mars tum non poſsit in alio loco epicycli eſſe, quàm in γ.`` — "why Mars cannot then be in any other place of the epicycle than in γ"); the prior draft accidentally omitted ``non``, reversing the sense. Restored ``non possit`` directly from the 1596 scan.
+  - Lines 19–20 print commas before capitalized clauses (``facilè redditur, Non enim``, ``varietatem cauſatur, Hinc``); preserved as printed.
+  - Removed seven modern editorial parenthetical diagram markers (``(:g:`arcMAR`)``, ``(:g:`arcJUP`)``, ``(:g:`arcSAT`)``, ``(:g:`arcMER`)``, ``(:g:`arcVEN`)``, ``(:g:`cMER_ep`, :g:`cVEN_ep`)``) absent from the 1596 print.
+- **Diagram Letters & Interactive Wiring (``0026.g1`` / ``0027.g1``)**:
+  - Line 13 prints ``ſub angulo T A V.`` (whereas the angle vertex at Mars on Tabella I is ``G``, corresponding to ``< T G V )`` in ``0026.g1.svg``, with Earth ``A`` lying on the enclosed orb ``P N``); preserved Kepler's printed ``T A V`` verbatim and bound ``:g:`T A V <0026.g1:< T G V )>```.
+  - Wired all printed diagram symbols to their exact targets across Tabella I (``0026.g1``: ``G``, ``P N`` → ``cTER``, ``T A V`` → ``< T G V )``, ``L``, ``R L S`` → ``< R L S )``, ``A``, ``B``) and Tabella II (``0027.g1``: ``g``, ``γ`` → ``gamma``, ``δ`` → ``delta``).
+- **1596 Orthography, Greek & Typography**:
+  - Greek ``προσθαφαίρεσις`` (line 3, printed with the Renaissance ``σθ`` ligature) transcribed in standard Unicode ``προσθαφαίρεσις``; Greek ``γ`` (lines 18, 22) and ``δ`` (line 22) verified directly on the scan.
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``paruis`` → ``parvis``, ``Iouiâ`` → ``Iovia``, ``Mercurij`` → ``Mercurii``, ``vt`` → ``ut``, ``verò`` → ``vero``, ``inuicem`` → ``invicem``, ``moueri`` → ``moveri``, ``nouos`` → ``novos``), ligatures ``æ`` → ``ae``, and stripped early-modern diacritics (``Iouiâ``, ``quàm``, ``cùm``, ``Hîc``, ``verò``, ``iniuriâ``, ``facilè``, ``paulò``, ``tardiùs``, ``à``, ``quòd``).
+  - Preserved 1596 ampersands ``&``, Kepler's spelling ``humilimi`` (line 16, single ``l``), and ``quatuor`` (line 6).
+- **Cross-Folio Continuity**: Ends mid-sentence ``quibus demonstret, haec ita`` (catchword ``fieri``); joined cleanly with ``0024.rst`` during automated assembly.

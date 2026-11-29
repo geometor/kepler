@@ -1,0 +1,25 @@
+Folio 0019 (Page 12, Sig. B3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0018.rst``): Page 11 — ends ``nec`` (catchword ``vnquam``).
+- **Current Folio** (``0019.rst``): Page 12 (running header ``MYSTERII COSMOGRAPHICI``, catchword ``monstra-``). Continues Chapter I: argues that heliocentric principles consistently reconcile all appearances, explains why Ptolemaic hypotheses fail to give causes for retrogradations, and invokes Aristotelian genus-versus-species logic (``κατ᾽ αὐτὸ``) to show how Ptolemy derived true appearances of stellar risings from a generic premise shared with Copernicus.
+- **Following Folio** (``0020.rst``): Page 13 (sig. B4r) — opens mid-word ``monstravit, & quod ex eo...``, completing ``de-`` as ``demonstravit``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Greek & Orthography**: Preserved polytonic Greek ``φαινομένοις``, ``φαινόμενα``, and ``κατ᾽ αὐτὸ`` (smooth breathing + grave accent per 1596 print). Regularized ``ſ`` → ``s``, ``v``/``u``, ``æ``/``œ`` → ``ae``/``oe``, and grave accents. Preserved literal ``et explicat.`` (l. 21) where 1596 typeset ``et`` instead of ``&``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``consona de-`` (catchword ``monstra-``), joining ``monstravit,`` on ``0020.rst`` as ``demonstravit``.

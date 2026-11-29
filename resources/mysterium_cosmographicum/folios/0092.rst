@@ -1,0 +1,50 @@
+:folio: 0092
+:page: 80
+:signature: L1v
+:book: Mysterium Cosmographicum
+:section: 22_cap_22
+:title: Cap 22–Cap 23 (p. 80)
+:language: la
+:kind: body
+:status: ok
+
+a motu superiorum : quam denique in Terrae annuo motu causam afferet? Is enim neque apud Ptolemaeum neque apud Copernicum Aequante indiguit. Quare & haec incerta lis sub Astronomo iudice pendeat.
+
+.. unit-break:: cap_23
+
+CAPUT XXIII.
+------------
+
+*De initio & fine Mundi Astronomico & anno Platonico.*
+
+Post epulas, post fastidium ex saturitate, veniamus ad bellaria. Problemata duo pono nobilia. Primum est de principio motus ; alterum de fine. Certe non temere Deus instituit motus, sed ab uno quodam certo principio & illustri stellarum coniunctione, & in initio Zodiaci, quod creator per inclinationem Telluris domicilii nostri effinxit, quia omnia propter hominem. Annus igitur Christi 1595. si referatur in 5572. mundi (qui communiter & a probatissimis 5557. censetur) veniet creatio in illustrem constellationem in principio ♈. Nam anno primo assumpti numeri, die Aprilis 27. Iuliano retro computato, feria prima, qui dies Creationis omnium est, hora undecima meridiei Borussiae, quae est sexta vespertina in India, talis exhibetur coeli facies a prutenico calculo.
+
+.. list-table::
+   :widths: 15 15 15
+
+   * - ☉
+     - 3
+     - ♈
+   * - ☽
+     - 3
+     - ♎
+   * - ♄
+     - 15
+     - ♈
+   * - ♃
+     - 10
+     - ♈
+   * - ♂
+     - 24
+     - ♊
+   * - ♀
+     - 10
+     - ♉
+   * - ☿
+     - 3
+     - ♈
+   * - ☊
+     - 18
+     - ♍
+
+Motus ♂ ♀ & ☊ paulisper morare, aut promove, & venient in loca cognata, & forte ☊ in 0. ♎ ad ☽. Scaliger male Novilunium vult. Nam Luna in potestatem noctis condita, nocte utique prima fulsit. Verisimilius initium calculus multis retro porroque annis non suppeditat. Sed si rationes sequamur, oportet hoc initium, ☉ in ♎ versante, quaerere, nempe hac coeli facie,

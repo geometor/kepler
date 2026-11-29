@@ -1,0 +1,30 @@
+Folio 0064 (Page 52, Sig. G3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0063.rst``): Page 51 — ends mid-sentence ``lineas distantiarum a Sole,`` (catchword ``quàm``).
+- **Current Folio** (``0064.rst``): Page 52 (running header ``52   MYSTERII COSMOGRAPHICI``, unsigned verso ``G3v``, catchword ``Hæ di-``). Notes the shift between heliocentric and Great-Orb distances (largest in Saturn, minimal in Jupiter at Libra), cites Copernicus V.4/16/22 and Rheticus's *Narratio Prima* on the secular variability of Mars's and Venus's eccentricities, and presents the four-column sexagesimal master table of planetary aphelion/perihelion distances (I: from Great Orb; II: from Sun per Copernicus/Mästlin; III: from the five solids excluding the Moon; IV: from the five solids including the Moon).
+- **Following Folio** (``0065.rst``): Page 53 — opens ``Hae distantiae. Iam porro subiungam laterculum arcuum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Correction Against Prior Draft**:
+  - Line 1 clearly prints Saturn's glyph ``♄``: ``Quæ diuersitas in ♄ maxima est: propterea quòd integra Telluris ἐκκεντρότης eius distantiæ accedit.`` — immediately confirmed by the contrasting clause on line 3: ``In Ioue autem parum mutatur, quia is, non vt Saturnus è regione Solis fit altissimus``. Prior draft erroneously substituted Mercury ``☿`` for Saturn ``♄``. Restored to ``♄``.
+- **Table Verification**:
+  - Every single sexagesimal triple (degrees ``o``, first minutes ``/``, second minutes ``//``) across all four columns and seven celestial bodies was audited directly against a 300-DPI crop of page 52; all 84 entries match the 1596 scan (including Saturn Col. III ``Humil. 8 51 8``, verified numerically against ``10;35,56 / (9;59,15 / 8;20,30) = 8;51,08``).
+  - In the final ``☉`` row, the 1596 table merges ``Altiss.`` and ``Humil.`` in Columns II–IV into a single centered ``0 | 0 | 0`` entry per column; expanded to both rows in the RST ``.. list-table::`` for uniform grid structure.
+- **Expanded Abbreviations & Layout**:
+  - Line 11: ``ij`` → ``ii``; line 19: ``accēsito`` → ``accensito``.
+  - The 1596 print sets ``Aliud etiam est`` inline on line 8 without a paragraph indent; a paragraph break is introduced there for clean reading and accurate folio milestone placement during assembly.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``diuersitas`` → ``diversitas``, ``Ioue`` → ``Iove``, ``vt`` → ``ut``, ``vbi`` → ``ubi``, ``vtroque`` → ``utroque``, ``Reuol.`` → ``Revol.``, ``breuissimis`` → ``brevissimis``, ``proueniunt`` → ``proveniunt``); ligatures ``æ`` → ``ae``; accents stripped (``quàm`` → ``quam``, ``à`` → ``a``, ``quòd`` → ``quod``, ``è`` → ``e``, ``ferè`` → ``fere``, ``verò`` → ``vero``, ``copiosiùs`` → ``copiosius``, ``commodiùs`` → ``commodius``, ``modò`` → ``modo``, ``suprà`` → ``supra``, ``infrà`` → ``infra``).
+  - Greek ligature ``τρ`` in ``ἐκκεντρότης`` (line 2) expanded to standard Unicode Greek.
+- **Cross-Folio Continuation**: Opens mid-sentence ``quam a centro terreni orbis`` (from ``0063.rst``) and closes cleanly at the foot of the distance table (catchword ``Hæ di-``).

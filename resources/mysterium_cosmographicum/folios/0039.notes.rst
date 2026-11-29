@@ -1,0 +1,26 @@
+Folio 0039 (Page 29, Sig. D4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0038.rst``): Page 28 — opens *Caput V* and ends mid-word ``sine prisma-`` (catchword ``te re-``).
+- **Current Folio** (``0039.rst``): Page 29 (running header ``CAPVT V.``, unsigned recto, catchword ``CAPVT``). Completes *Caput V* with arguments ``3.`` through ``9.`` for the primacy of the Cube: three orthogonal dimensions, six faces and twelve edges, uniform right angles, Simplicius's citation of Ptolemy's *Monobiblos* on *De caelo* I.1, the Cube as natural measure of volume, right-angle inscription in the circle, and the six spatial directions (``διαστάσεις``) of the human body. The final five lines taper into a decorative inverted-triangle *cul-de-lampe*.
+- **Following Folio** (``0040.rst``): Page 30 — opens *Caput VI*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Correction Against Prior Draft (Verified on 1596 Scan)**:
+  - Lines 2–3 print ``& ali- / cubi,`` = ``& alicubi,`` ("and in some places"). The prior draft corrupted this across the line break into nonsense ``& alii cubi,`` ("and other cubes"); restored ``& alicubi,``.
+- **Paragraph Structure, Greek & Abbreviations (1596 Print)**:
+  - The entire page prints as one continuous block continuing ``0038.rst`` (prior draft split before ``6. Hinc`` and ``Rectus enim``); restored authentic continuous flow.
+  - Verified Greek ``μονοβίβλῳ`` (line 11) and ``διαστάσεις`` (line 27, set with 16th-c. ``στ`` ligature ``ς``).
+  - Preserved 1596 spellings ``quaqua versum`` (two words on scan), ``precio``, ``cubiscis``.
+  - Expanded ``vndiquaq;`` → ``undiquaque``, ``medijs`` → ``mediis``, ``diuidendū`` → ``dividendum``, ``solidorū`` → ``solidorum``, ``atq;`` → ``atque``, ``neq;`` → ``neque``.
+- **Cross-Folio Hyphenation**: Opens with ``te resolvi potest.`` completing ``prisma-`` from ``0038.rst`` as ``prismate`` during automated assembly.

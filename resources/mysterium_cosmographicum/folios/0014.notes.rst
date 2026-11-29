@@ -1,0 +1,28 @@
+Folio 0014 (Page 7, Sig. B1r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0013.rst``): Page 6 — ends mid-word ``variorum co-`` (catchword ``natuum``).
+- **Current Folio** (``0014.rst``): Page 7 (running header ``AD LECTOREM.``, sig. ``B``, catchword ``dran-``). Completes ``conatuum``, recounts Kepler's unsuccessful experiment inserting two invisible planets (between Jupiter & Mars and between Venus & Mercury), refutes Rheticus's numerological appeal to the perfection of the number six, and introduces the trigonometric sine-quadrant diagram (``0014.g1``) inscribing planetary distances along ``A C`` and motive powers along parallel chords ``E``–``K``.
+- **Following Folio** (``0015.rst``): Page 8 (sig. B1v) — opens mid-word ``drans CED.``, completing ``Qua-`` as ``Quadrans``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+
+Graphics & Woodcut Inscription
+------------------------------
+
+- **``0014.g1.png`` / ``0014.g1.svg``**: Extracted and calibrated 5-layer ``.euclid-graphic`` vectorization of the square ``A D B C`` with quadrant arc ``C E F G H I K D`` centered at ``B``.
+- **Planetary & Fixed-Star Symbols on Vertical Radius ``A C`` (top to bottom)**: Sun (``☉`` at ``A``), Mercury (``☿`` → ``K``), Venus (``♀`` → ``I``), Earth (``♁`` → ``H``), Mars (``♂`` → ``G``), Jupiter (``♃`` → ``F``), Saturn (``♄`` → ``E``), and ``Fixae`` at ``C``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**: ``ijsq́ue`` → ``iisque``, ``illũ`` → ``illum``, ``Martij`` → ``Martii``, ``Senarij`` → ``Senarii``, ``ſpatij`` → ``spatii``.
+- **Greek & Planetary Symbols**: Preserved polytonic Greek ``περιοδικὰ`` and planetary glyphs ``♃`` and ``♂`` in line 14.
+- **Emended 1596 Spacing / Typos**: Line 20 sets ``dicitRheticus`` and ``àſanctitateSenarij`` tightly; separated cleanly. Line 35 damaged ink ``pt[u]m`` verified as ``descriptum.``.
+- **Cross-Folio Hyphenation**: Opens mid-word ``natuum`` (joining ``co-`` on ``0013.rst`` as ``conatuum``); ends mid-word ``Qua-`` (catchword ``dran-``), joining ``drans`` on ``0015.rst`` as ``Quadrans``.

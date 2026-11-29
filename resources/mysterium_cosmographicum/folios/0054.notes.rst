@@ -1,0 +1,32 @@
+Folio 0054 (Page 44, Sig. F3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0053.rst``): Page 43 — closes Chapter XII (*De divisione Zodiaci & aspectibus*).
+- **Current Folio** (``0054.rst``): Page 44 (running header ``44   MYSTERII COSMOGRAPHICI``, unsigned verso ``F3v``, catchword ``Hinc``). Opens **Chapter XIII** (*De computandis orbibus qui corporibus inscribuntur, & circumscribuntur*) with ornate woodcut initial ``H`` and establishes the Pythagorean derivation ``HO² = HI² + IO²`` for computing the insphere radius of any regular polyhedron from its circumradius and face circumradius.
+- **Following Folio** (``0055.rst``): Page 45 — opens ``Hinc apparet, ut habeatur I O in omnibus figuris``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Graphics & Calibration
+----------------------
+
+- **``0054.g1``** (left-margin inset diagram beside lines 24–30, bbox ``[352, 1616, 291, 362]``): Woodcut showing base circle ``H G L`` with center ``I``, face circumradius ``H I``, polyhedron/sphere center ``O`` above the base, circumsphere axis ``H O M``, and insphere radius ``I O`` perpendicular to the base.
+  - Paired in ``0054.rst`` via ``.. container:: kepler-plate-pair`` with ``0054.g1.png`` and calibrated ``0054.g1.svg``.
+  - Interactive ``:g:`` references bind to ``0054.g1`` elements (``O``, ``I``, ``/ H I /``, ``/ H O /``, ``/ I O /``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Corrections Against Prior Draft**:
+  - Line 24 prints ``cuius vt & figuræ inscriptæ`` (not ``ut et``); preserved as ``ut &``.
+  - Lines 30–31 print ``potentias H I I O`` and ``relinquit I O potentiam`` (not ``O I``); restored to ``I O``, matching both the 1596 print and ``0054.g1.svg`` ``data-ref="/ I O /"``.
+- **1596 Orthography & Typography**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``CAPVT`` → ``CAPUT``, ``ACTENVS`` → ``Hactenus``, ``siue`` → ``sive``, ``vnum`` → ``unum``, ``vt`` → ``ut``, ``radij`` → ``radii``); ligatures ``æ`` → ``ae``; grave accents stripped (``modò`` → ``modo``, ``Primùm`` → ``Primum``, ``mutuò`` → ``mutuo``).
+  - Greek ligature ``στ`` in ``ἀποστήματα`` (line 3) expanded to standard Unicode ``ἀποστήματα``.
+  - Rising spacing quad leaves an ink vertical smudge between ``inscriptæ`` and ``commune`` on line 24; ignored as non-textual presswork artifact.

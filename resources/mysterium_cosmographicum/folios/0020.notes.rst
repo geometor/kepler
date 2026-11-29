@@ -1,0 +1,28 @@
+Folio 0020 (Page 13, Sig. B4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0019.rst``): Page 12 — ends mid-word ``consona de-`` (catchword ``monstra-``).
+- **Current Folio** (``0020.rst``): Page 13 (running header ``CAPVT I.``, catchword ``Neque``). Completes ``demonstravit``, praises Tycho Brahe for adopting the Sun as center of the five planets, argues for Nature's simplicity and economy in Copernicus's few orbs over Ptolemaic orb multiplication and orb penetration, and asserts that Copernicus's *a posteriori* findings can be demonstrated *a priori* by geometric axioms.
+- **Following Folio** (``0021.rst``): Page 14 (sig. B4v) — opens ``Neque tamen temere, & sine gravissima...``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+- **Historical Reader Mark (ETH-Bibliothek Zürich RAR 1367:1)**: Early brown-ink right-margin annotation beside ``Tycho Brahe`` (underlined in ink): ``op. Tychonis [...]``.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**: ``etiã`` → ``etiam``, ``omniumq́;`` → ``omniumque``.
+- **Emended 1596 Spacing**: Line 10 sets ``repedationeseſt:`` without word space; separated to ``repedationes est:``.
+- **Greek & Orthography**: Preserved polytonic Greek ``φαινομένων`` and ``Τὸ`` (*To Sol in centro immobilis.*); regularized ``ſ`` → ``s``, ``v``/``u``, ``æ`` → ``ae``, ``ij`` → ``ii`` (``Mercurij`` → ``Mercurii``); preserved Renaissance spelling ``ociosum``.
+- **Cross-Folio Boundary**: Opens mid-word ``monstravit,`` completing ``de-`` on ``0019.rst``; ends complete paragraph ``pertraxerit.`` (catchword ``Neque``).

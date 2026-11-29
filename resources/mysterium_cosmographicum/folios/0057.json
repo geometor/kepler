@@ -1,0 +1,21 @@
+{
+  "folio": "0057",
+  "page": "47",
+  "section": "13_cap_13",
+  "title": "Cap 13–Cap 14 (p. 47)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0057.g1.png",
+      "svg_file": "0057.g1.svg",
+      "bbox": [
+        1136,
+        656,
+        315,
+        395
+      ],
+      "caption": "Tetrahedron N-G-O-I-H-M inscribed and circumscribed sphere-ratio diagram (Cap. XIII, p. 47, fol. 0057)."
+    }
+  ]
+}

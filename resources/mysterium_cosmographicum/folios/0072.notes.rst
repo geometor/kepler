@@ -1,0 +1,28 @@
+Folio 0072 (Page 60, Sig. H3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0071.rst``): Page 59 — ends mid-sentence ``& dum me petit, & haec 5`` (catchword ``corpora``).
+- **Current Folio** (``0072.rst``): Page 60 (running header ``60   MYSTERII COSMOGRAPHICI``, unsigned verso ``H3v``, catchword ``orbium``). Notes observational errors of up to ``2°`` in current planetary tables, then introduces Kepler's second defense: the polyhedral gaps depend sensitively on poorly determined planetary eccentricities (shell thicknesses), quoting Copernicus (*De Revolutionibus* III.20) on how even the solar/terrestrial eccentricity is inferred from barely perceptible quantities where a single minute of arc shifts the apogee by 5° or 6°.
+- **Following Folio** (``0073.rst``): Page 61 — continues mid-sentence ``Quanto peius igitur habebunt spissitudines`` / ``orbium & remotiorum a nobis``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 27: ``inquā`` → ``inquam``; ``quāta`` → ``quanta``.
+- **1596 Typography & Greek Verification**:
+  - Line 24 prints ``οὐρανίσκου`` using Renaissance ``ου`` ligatures (``Ȣ``) at both ends; expanded to standard Unicode Greek ``οὐρανίσκου``.
+  - Lines 28–31 print Copernicus's *De Revolutionibus* III.20 quotation in italics (with the introductory ``quòd`` in Roman and the internal ``quòd`` in italics); preserved cleanly in italics.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``obseruationes`` → ``observationes``, ``prouoco`` → ``provoco``, ``obseruatorum`` → ``observatorum``, ``vtri`` → ``utri``, ``conueniant`` → ``conveniant``, ``vt`` → ``ut``, ``quamuis`` → ``quamvis``, ``Reuol.`` → ``Revol.``, ``vno`` → ``uno``, ``diuersitatis`` → ``diversitatis``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``à`` → ``a``, ``porrò`` → ``porro``, ``propiùs`` → ``propius``, ``eò`` → ``eo``, ``præcipuè`` → ``praecipue``, ``rectissimè`` → ``rectissime``, ``quàm`` → ``quam``, ``verò`` → ``vero``, ``suprà`` → ``supra``, ``certissimè`` → ``certissime``, ``quòd`` → ``quod``, ``Quantò`` → ``Quanto``).
+- **Cross-Folio Boundaries**:
+  - Opens mid-sentence ``corpora: in ipsa fundamenta`` (continuing ``& haec 5`` from ``0071.rst``).
+  - Ends mid-sentence ``Quanto peius igitur habebunt spissitudines`` (catchword ``orbium``), merging cleanly into ``orbium & remotiorum a nobis`` on ``0073.rst``.

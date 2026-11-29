@@ -1,0 +1,45 @@
+:folio: 0026
+:page: Tabella I (Copernican Orbs)
+:signature: —
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Chapter I — Concordance of Copernican Hypotheses (Tabella I (Copernican Orbs))
+:language: la
+:kind: body
+:status: ok
+
+*TABELLA I. EXHIBENS ORDINEM SPHAERARUM COELESTIUM MOBILIUM: SIMULQUE veram proportionem magnitudinis earum iuxta medias suas distantias: item Angulos prosthaphaereseon earundem in orbe Magno Telluris, secundum sententiam Copernici.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0026.g1.png
+      :alt: Tabella I (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Ordo sphaerarum coelestium mobilium secundum sententiam Copernici
+      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Tabella I — Ordo sphaerarum coelestium mobilium & anguli prosthaphaereseon secundum Copernicum.
+
+   .. picture:: 0026.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella I (Tubingae 1596, fol. 0026)
+      :caption: Vectorisatio calibrata (0026.g1.svg): Tabella I — Orbes heliocentrici Copernicani (EF, CD, AB, GH, IK, LM) et anguli prosthaphaereseon (TGV, PIN, RLS, XAY, ZAÆ).
+
+In centro, vel prope est :g:`SOL <0026.g1:Sol>` immobilis.
+
+:g:`E F <0026.g1:cMER>` minimus circa Solem circulus est MERCURII, qui restituitur diebus 88. fere.
+
+Hunc sequitur VENERIS :g:`C D <0026.g1:cVEN>`, cuius revolutio circa eundem Solem est dierum 224. cum besse.
+
+Qui hunc sequitur :g:`A B <0026.g1:cTER>`, TELLURIS est, cuius revolutio dierum 365. & quadrantis. Dicitur ORBIS MAGNUS, propter usum multiplicem.
+
+Circa Tellurem est orbiculus velut epicyclus, :g:`SPHAERAE LUNARIS <0026.g1:cLUNA>`, ad :g:`A <0026.g1:A>`, eodem motu per anni spacium cum tellure ad eandem stellam fixam rediens. Sed eius propria revolutio ad Solem habet dies 29. cum dimidio.
+
+Post hunc est Orbis MARTIS :g:`G H <0026.g1:cMAR>`, qui cursum unum sub fixis stellis, sive ad Solem, absolvit diebus 687.
+
+Hunc excipit post magnum intervallum, Sphaera IOVIS :g:`I K <0026.g1:cJUP>`, habens ambitum dierum 4332. cum quinque octavis fere.
+
+:g:`L M <0026.g1:cSAT>` Ultimus & maximus, est SATURNI, eius tempus periodicum dierum 10759. cum quinta.
+
+FIXAE vero STELLAE adhuc tam inaestimabili intervallo altiores sunt, ut ad eam, quae est inter Solem & Terram intercapedo sensibilis non sit. Et eae sunt in extremo, sicut Sol in centro, penitus immobiles.
+
+Angulus :g:`T G V <0026.g1:< T G V )>`, vel Arcus :g:`T V <0026.g1:< T G V )>`, prosthaphaeresis est, sive parallaxis, quam Orbis Magnus Telluris ad Sphaeram Martis habet.
+
+Sic :g:`P I H <0026.g1:< P I N )>` est eiusdem Orbis Magni parallaxis ad Sphaeram Iovis: & :g:`P L H <0026.g1:< R L S )>`, sive :g:`R L S <0026.g1:< R L S )>` vel :g:`R S <0026.g1:< R L S )>` arcus ad sphaeram Saturni.
+
+Ita :g:`X A Y <0026.g1:< X A Y )>`, vel :g:`X Y <0026.g1:< X A Y )>` arcus est parallaxis sphaerae Veneris: ut & :g:`Z A Æ <0026.g1:< Z A Ae )>`, vel :g:`Z Æ <0026.g1:< Z A Ae )>` sphaerae Mercurii parallaxis, ad Orbem Magnum.

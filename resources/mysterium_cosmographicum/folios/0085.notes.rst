@@ -1,0 +1,27 @@
+Folio 0085 (Page 73, Sig. K2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0084.rst``): Page 72 — ends mid-sentence ``Ergo ut 88. ad 156`` (1596 prints ``156.`` with numeral delimiter dot; catchword ``cum``).
+- **Current Folio** (``0085.rst``): Page 73 (running header ``CAPVT XX.``, printed signature ``K 2`` = ``K2r``, catchword ``feriori``). Tabulates the five adjacent planetary radii predicted by Kepler's 1596 trial period–distance rule against Copernicus's values, then introduces a second independent method (*regula falsi* / inverse proportion of motive virtue) worked out for Mars and Earth (yielding ``694 : 1000`` and ``306/1000``).
+- **Following Folio** (``0086.rst``): Page 74 — opens ``feriori 1000, debet provenire``, completing ``ab in-`` as ``ab inferiori`` and closing Caput XX before opening Caput XXI.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Table Verification & 1596 Numerical Typo**:
+  - The 1596 print arranges the five-row comparison inline with curly braces ``{ ... }``; represented as a clean two-column ``.. list-table::``.
+  - **Correction vs. Draft ``cap_20/la.rst``**: The right column heading in the 1596 print strictly reads ``At est in Copernico`` (without ``revera``, which draft ``cap_20/la.rst`` had interpolated from later editions).
+  - **Famous 1596 Transposition Typo (``275`` for ``572``)**: Opposite Jupiter's motive distance ``♃ 574``, the 1596 typesetter printed ``275`` (digit transposition of ``572``, cf. p. 71 ``♃ 572`` and p. 75 ``572``). Preserved verbatim as ``275`` per the edition's diplomatic table convention and annotated via ``[#f_jup_572]_``.
+  - All other table values (``574``, ``274 / 290``, ``694 / 658``, ``762 / 719``, ``563 / 500``) and the inline stacked fraction ``306/1000`` (l. 29, rendered as ``:math:`\frac{306}{1000}```) verified directly from ``0085.png``.
+- **Orthographic & Grammatical Notes**:
+  - ``medij`` → ``medii`` (l. 1), ``latêre`` → ``latere`` (l. 13), ``distantijs`` → ``distantiis`` (l. 15), ``quotâ particulâ`` → ``quota particula`` (ll. 18–19).
+  - Preserved Kepler's Neo-Latin correlative ``quota particula ... totam distantiae Martiae particulam`` (ll. 18–20).
+- **Cross-Folio Hyphenation**: Ends mid-word ``ab in-`` (catchword ``feriori``), joining ``feriori 1000,`` on ``0086.rst`` as ``ab inferiori 1000,``.

@@ -1,0 +1,66 @@
+:folio: 0082
+:page: 70
+:signature: I4v
+:book: Mysterium Cosmographicum
+:section: 20_cap_20
+:title: Chapter XX — Proportion of Motions to Orbs (p. 70)
+:language: la
+:kind: body
+:status: ok
+
+Primum omnes optant ; ut quo longius quilibet orbis abest a medio, tanto tardiori motu incedat. Nihil enim rationi magis est consentaneum, teste :person:`Arist. <aristotle>` lib. 2. de Coelo cap. 10. quam κατὰ λόγον γίγνεσθαι τὰς ἑκάστου κινήσεις τοῖς ἀποστήμασι. Quo loco etsi Philosophus alienam affert ab instituto nostro rationem alteram, scilicet impedimentum ab occursatione pernicissimi primi mobilis : tamen & altera ratione pro me adhuc, & tota sententia contra :person:`Ptolemaeum <ptolemy>`, contraque seipsum militat. Placet illi namque, motus aequalitatem a motoribus in omnes orbes venire : inaequalitatem reditus ab orbibus ipsis causari : ut, Saturni quidem quaelibet particula tam sit velox, quam est infima Lunae sphaera, vi motionis aequalis ; sed illi iam accidat, ut amplius nacta spacium, cum non citatior sit caeteris, tardius redeat. Atque viliori hac aequalitate Philosophus in veterum traditione potiri non potuit : quia necesse erat, ut tribus Planetis inaequalium orbium, Soli, Veneri, Mercurio aequales reditus tribuerent, atque sic semper superiorem in orbe suo citatiorem efficerent inferiori. In :person:`Copernico <copernicus>` prima fronte talis offert sese proportio. Nam sex orbium mobilium semper qui angustior est, citius redit. Mercurii namque cursus trimestris est, Veneris sesquiocto mensium, Terrae annuus, Martis bimus, Iovis duodecim, Saturni triginta annorum. Verum si ad calculos revoces, ita ut quanta est proportio motus Saturni ad ambitum orbis, sive ad distantiam (eadem enim est proportio circulorum, quae semidiametrorum) tantam etiam facias proportionem caeterorum motuum cuiusque ad suum orbem : deprehendes eiusmodi simplicem proportionem non habere locum. Cuius rei cape hanc tabellam indicem.
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - ♄ (Dies scr.)
+     - ♃ (Dies scr.)
+     - ♂ (dies scr.)
+     - Terra (dies scr.)
+     - ♀ (dies scr.)
+     - ☿ (di. sc.)
+   * - ♄
+     - 10759 12
+     -
+     -
+     -
+     -
+     -
+   * - ♃
+     - 6159
+     - 4332 37
+     -
+     -
+     -
+     -
+   * - ♂
+     - 1785
+     - 1282
+     - 686 59
+     -
+     -
+     -
+   * - terra
+     - 1174
+     - 843
+     - 452
+     - 365 15
+     -
+     -
+   * - ♀
+     - 844
+     - 606
+     - 325
+     - 262 30
+     - 224 42
+     -
+   * - ☿
+     - 434
+     - 312
+     - 167
+     - 135
+     - 115
+     - 87 58
+
+Hic capita columellarum continent dies & dierum scrupu-

@@ -1,0 +1,36 @@
+Folio 0057 (Page 47, Sig. G1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0056.rst``): Page 46 — ends mid-word ``in Octaedro ex se-`` (catchword ``cto or-``).
+- **Current Folio** (``0057.rst``): Page 47 (running header ``CAPVT XIII.   47``, printed signature ``G``, catchword ``luna-``). Spans the conclusion of **Chapter XIII** (Candalla's corollaries on the tetrahedron's altitude/insphere ratio ``1 : 3`` and Kepler's summary table of the five Platonic solids for circumradius ``1000``, including the crucial ``707`` equatorial-square note for the octahedron) and the opening of **Chapter XIV** (marked with ``.. unit-break:: cap_14`` and woodcut drop-cap ``I``).
+- **Following Folio** (``0058.rst``): Page 48 — continues mid-sentence ``ab ima coeli`` / ``lunaris superficie ad decimam sphaeram usque``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Graphics & Calibration
+----------------------
+
+- **``0057.g1``** (right-margin inset diagram beside lines 8–15, bbox ``[1136, 656, 315, 395]``): Woodcut of a regular tetrahedron ``N-G-H`` with circumsphere diameter ``N M``, center ``O``, and base center ``I`` illustrating Candalla's Corollaries 1 & 3 to Euclid XIII.13 (``OI = 1/4 NI = 1/3 NO = 1/6 NM``).
+  - Paired in ``0057.rst`` via ``.. container:: kepler-plate-pair`` with ``0057.g1.png`` and calibrated ``0057.g1.svg``.
+  - Note: ``0057.json`` carries an inaccurate legacy caption describing a dodecahedron/icosahedron diagram; the 1596 woodcut and calibrated ``0057.g1.svg`` both correctly depict the tetrahedron ``N-G-O-I-H-M``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - Braced table (lines 17–23): ``taliū`` → ``talium``, ``lōgitudo`` → ``longitudo``, ``circūscripti`` → ``circumscripti``, ``Dodecae.`` → ``Dodecaedro``.
+- **Emended 1596 Orthography**:
+  - Line 4 prints single-``l`` ``facilimè`` → emended to ``facillime``.
+- **Braced Table Representation**:
+  - The 1596 print arranges the polyhedral ratios using nested typographic curly braces across four columns, with an extra braced note ``707. quadrato Octaedri inscripti circuli. Quod nota:`` appended under Octaedro's ``577``. Rendered as a clean RST ``.. list-table::`` preserving every printed integer and fraction verbatim.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``Siue`` → ``Sive``, ``noua`` → ``nova``, ``alij`` → ``alii``, ``tertij`` → ``tertii``, ``IGITVR`` → ``Igitur``, ``Verùm`` → ``Verum``, ``paruum`` → ``parvum``); ligatures ``æ``/``œ`` → ``ae``/``oe``; grave accents stripped (``priùs`` → ``prius``, ``quòd`` → ``quod``, ``porrò`` → ``porro``).
+- **Cross-Folio Boundaries**:
+  - Opens with ``cto orbis inscriptus``, completing ``ex se-`` from ``0056.rst`` as ``secto``.
+  - Ends mid-sentence ``ab ima coeli`` (catchword ``luna-``), merging cleanly into ``lunaris superficie`` on ``0058.rst``.

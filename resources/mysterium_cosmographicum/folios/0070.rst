@@ -1,0 +1,20 @@
+:folio: 0070
+:page: 58
+:signature: H2v
+:book: Mysterium Cosmographicum
+:section: 17_cap_17
+:title: Cap 17–Cap 18 (p. 58)
+:language: la
+:kind: body
+:status: ok
+
+sic agi posset. Sumeretur proportio eccentr. ☿ ad distantiam mediam a ☉ pro certa, ut quia in :person:`Copernico <copernicus>` distantia (sicut vides in tab. V. Cap. XV.) longissima est 488. brevissima 231. media igitur erit 360. & crassities tota 257. Haec iam crassities corrigeretur proportionaliter, ut quia circulus octaedri pro 488. numero :person:`Copernici <copernicus>` largitur non plus 474. ergo crassities erit in hac proportione 250. & media correcta distantia 349. Iam vide, quid orbis in Octaedro admittat, scilicet 387. Differentia igitur inter 387. altissimam orbis, & 349. mediam est 38. & duplum 76. crassities orbis ad modum caeterorum, maior quidem adhuc quam Veneris, sed tamen non ita immanis. Reliqua differentia inter altissimam orbis 387. & altissimam circuli 474. quae est 87. debetur peculiari exorbitationi Mercurii. Hoc ἐπιχείρημα an abiiciendum, an conciliandum cum ὑποθέτῳ forma motuum in ☿, an nova motuum ratio constituenda, considerent Artifices. Nec enim ita bene explorati sunt errores huius sideris, ut eius orbis correctione non egeat.
+
+.. unit-break:: cap_18
+
+CAPUT XVIII.
+============
+
+*De discordia προσθαφαιρέσεων ex corporibus a Copernicanis in genere, & de Astronomiae subtilitate.*
+
+Supra cap. XIIII. & XV. cum alicuius prope falsitatis teneri viderer indicio distantiarum, quas :person:`Copernicus <copernicus>` diversas ab his figuralibus prodidit: provocavi ad προσθαφαιρέσεις ἀπογείους: neque condemnationem deprecatus sum, si meae a Copernicanis aliquantum recederent. Atqui postquam sub finem XV. capitis arcus similes, προσθαφαιρέσεσιν ex elongationibus a Sole, veluti testes coram hoc iudicio stiti: visi sunt illi contra me deponere. Nullus enim Planetarum fuit, qui tributum a :person:`Copernico <copernicus>` arcum retineret. Saturno ademi 41'. Iovi, 6'. Marti apposui 30', Veneri vero immane quantum dempsi 2 gr. 18', & Mercurio 61'. Existimabunt igitur qui exactius omnia examinare volunt, quia non ad unguem consentiat calculus corporum cum placitis :person:`Copernici <copernicus>`, cumque eius numeris, omnem operam a me lusam esse. Quod nisi contra excepero, me-

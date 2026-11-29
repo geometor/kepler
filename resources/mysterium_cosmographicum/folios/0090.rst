@@ -1,0 +1,23 @@
+:folio: 0090
+:page: 78
+:signature: K4v
+:book: Mysterium Cosmographicum
+:section: 22_cap_22
+:title: Chapter XXII — Why Planets Move Uniformly About the Equant (p. 78)
+:language: la
+:kind: body
+:status: ok
+
+liter longe remotius a Sole interdum exporrigitur, quam Stella unquam. Existimavit igitur, eam orbibus relinquendam esse spissitudinem, quae motibus demonstrandis sufficiat. Cui respondi, primum, deserendum esse totum negocium, si duplo crassiores fiant orbes : nam nimium προσθαφαιρέσεσιν ademptum iri : Deinde nihil decedere nobilitati miraculosae huius machinationis, si modo viae ipsae, planetarum descriptae globulis, retineant hanc proportionem ; quibuscunque illi cogitentur orbibus, magnis an parvis. Et addidi, quae cap. XVI. habes, de materia figurarum, quae nulla sit ; atque inde non absurdum esse, corpora cum orbibus eodem loco includere. Imo vero vel sine orbibus hanc viae inaequalitatem defendi posse. In qua sententia video Nobilem & excellentissimum Mathematicum :person:`Tychonem Brahe <brahe>`, Danum, versari. Causam tamen & modum haec nostra disertius indicant. Nempe si eadem sit causa tarditatis & velocitatis in singulorum orbibus, quae supra cap. XX. fuit in universo mundo, hoc modo : Via Planetae eccentrica, tarda superius est, inferius velox. Ad hoc enim demonstrandum assumpta Copernico epicyclia, :person:`Ptolemaeo <ptolemy>` aequantes. Describatur igitur concentricus aequalis viae Planetariae eccentricae ; cuius motus undiquaque aequalis erit, quia aequaliter ab origine motus distat. Ergo in medietate viae eccentricae supra concentricum eminenti tardior erit Planeta, quia longius a Sole recedit, & a virtute debiliori movetur : in reliqua celerior, quia Soli vicinior, & in fortiori virtute. Atque hanc variationem motus non secus per circellum demonstrari, ac si vere in eo circello Planeta moveretur aequali motu, cuilibet facile est colligere. Habes causam tarditatis huius, videamus nunc & mensuram :
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0090.g1.png
+      :alt: Archival 1596 woodcut of Kepler's solar anima motrix and bisected equant diagram A-B-C-D (p. 78)
+      :caption: Editio princeps (Tubingae 1596, p. 78, fol. 0090): Fons motus Sol (A), centrum viae (B), medium (C), aequans (D).
+
+   .. picture:: 0090.g1.svg
+      :alt: Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D
+      :caption: Vectorisatio calibrata (0090.g1.svg): Circulus concentricus NOLM, eccentricus EFGH et aequans IKPQ.
+
+:g:`A <0090.g1:A>` sit fons animae moventis, scilicet Sol. :g:`B <0090.g1:B>` centrum viae :g:`EFGH <0090.g1:cEFGH>`, quam Planeta, sed inaequali passu, incedit, :g:`BD <0090.g1:/ B D />` sit ut :g:`BA <0090.g1:/ A B />`, & CB eius dimidium. Cum igitur :g:`EF <0090.g1:cEFGH>` sit remotior ab :g:`A <0090.g1:A>`, quam :g:`NO <0090.g1:cNOLM>` quantitate :g:`AB <0090.g1:/ A B />` : conveniebat ut Planeta in :g:`EF <0090.g1:cEFGH>` tam tardus esset, ac si duplo longius ab :g:`A <0090.g1:A>` recessisset, quantitate scilicet AD, & super centro :g:`D <0090.g1:D>` curreret. Et econtra, cum :g:`HG <0090.g1:cEFGH>` sit propior ipsi :g:`A <0090.g1:A>` quam :g:`PQ <0090.g1:cNOLM>`, eadem :g:`AB <0090.g1:/ A B />` quantitate, conveniebat, ut Planeta in :g:`GH <0090.g1:cEFGH>` tam velox esset, ac si du-

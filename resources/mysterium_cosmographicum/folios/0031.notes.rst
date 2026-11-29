@@ -1,0 +1,30 @@
+Folio 0031 (Page 22, Sig. C4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0030.rst``): Page 21 — ends with complete paragraph ``...ad propinquas, paucas & mobiles convertamus.`` (catchword ``De-``).
+- **Current Folio** (``0031.rst``): Page 22 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``test:``). Introduces the five Platonic solids (*Corpora Regularia*), cites the scholium after Euclid *Elements* XIII.18 and Propositions XIII.13–17, quotes Plato's maxim ``θεὸν ἀεὶ γεωμετρεῖν``, deduces six planetary orbs enclosing five solids, and states the central italicized *Propositio* confirming Copernicus's six orbs around the immobile Sun.
+- **Following Folio** (``0032.rst``): Page 23 — completes the split word ``po-`` / ``test: quam, quod ea...``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Left margin, line 6 (beside ``Quodque his quinque...``): Printed manicule ``☞`` (cross-referenced by ``☞ fol. praeced.`` at *Annotatio in Caput secundum* on p. 24, fol. ``0033``) and printed asterisk ``*`` (beside line 7 ``18. scholion.``, cross-referenced by ``* Supr. ibid.`` on p. 25, fol. ``0035``).
+- Left margin, line 25 (beside ``Quod si aliqua mundi aetas...``): ``Propositio.`` (printed italic).
+- *Manuscript annotation (non-printed, early reader's hand)*: Top-left margin reads ``+ 5 corp: regulari[a]`` with ink underlining beneath ``Cubus`` and a small mark after ``Pyramis``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Restorations Against Prior Draft (Verified on 1596 Scan)**:
+  - Lines 27–30 (``*Atqui eiusmodi sex orbes habet Copernicus... quae sequuntur.*``) are printed in full italics in 1596 alongside the marginal rubric ``Propositio.``; italics restored.
+  - Removed modern editorial boldface (``**Corpora Regularia**``, ``**sex orbium**``, etc.) and injected ``(:cite:...)`` marker absent from the 1596 print.
+- **Emended 1596 Punctuation & Faint Type**:
+  - Line 33 prints ``deductum est Nam`` without terminal punctuation before capital ``Nam``; supplied period ``deductum est. Nam``.
+  - Line 11 prints ``d stincta`` with lightly inked/unprinted ``i``; transcribed ``distincta``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``eosq́;`` → ``eosque``, ``quinq;`` → ``quinque``, ``principijs`` → ``principiis``.
+  - Verified Greek ``θεὸν ἀεὶ γεωμετρεῖν`` (line 17).
+- **Cross-Folio Hyphenation**: Ends mid-word ``dici aut fingi po-`` (catchword ``test:``); trailing hyphen preserved verbatim so ``folio_assemble.py`` heals ``potest:`` across ``0031.rst`` → ``0032.rst``.

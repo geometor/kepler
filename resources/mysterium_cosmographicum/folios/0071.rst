@@ -1,0 +1,15 @@
+:folio: 0071
+:page: 59
+:signature: H3r
+:book: Mysterium Cosmographicum
+:section: 18_cap_18
+:title: Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 59)
+:language: la
+:kind: body
+:status: ok
+
+apte sententia causam perdidero. Et Physicis quidem sive Cosmographis, qualem hoc libello personam ego sustineo, nullam de hac differentia rationem debeo. Nam etsi illi suorum placitorum argumenta mutuantur ab Astronomis: ea tamen non ita subtiliter, ut Astronomi, ad calculos revocant: nec adeo sunt perspicaces aut morosi, ut hac levicula differentia moveantur. Quare causam meam coram Cosmographis obtinui.
+
+Astronomorum vero vulgus etsi iure metuo: tamen cum iudicio Artifices praeesse par sit, non despero, neque contra illud, victoriam. Ac primum ipsos bene de calculo sperare iubeo. Nam etsi interdum grandiuscula est differentia, meminerint tamen numeros excerptos ex locis totius circuli evidentissimis, atque ex concursu omnium inaequalitatum. Nec enim per totum circulum tanta est discordia locorum ex corporibus, & ex :person:`Copernico <copernicus>` Planetis assignatorum, nec aequalis etiam in omnibus revolutionibus. Atque ego sic existimo, etsi certissimae essent Prutenicae, atque verissime per hanc corporum interpositionem errores isti committerentur: non posse tamen iure abiici tam concinnum ἐπιχείρημα, propterea quod error ille in minimis esset. Atqui non tantum incertum est, utrorum vitio differentia haec existat: sed contra magna suspicio & multa argumenta, calculum ipsum & prutenicas tabulas in culpa versari: adeo ut magna coniectura contra me fuisset, si cum numeris :person:`Copernici <copernicus>` penitus consensissem.
+
+Eorum autem argumentorum hoc primum esto, quod Prutenicus calculus non raro in colligendis Planetarum locis fallitur. Multa quidem restauravit nobis :person:`Copernicus <copernicus>` in collapsa motuum scientia: multoque nostra, quam patrum memoria, purior est Astronomia. Veruntamen si rem ipsam penitus inspiciamus, fateri utique cogemur, nos ab illa beata & optabili perfectione haud multo propius abesse, quam ab hodierna vetus abest Astronomia. Longa via est, & variae ambages ad hanc veritatem. Monstrarunt illam nobis veteres, ingressi sunt maiores nostri, nos illos antevertimus, & gradu propiori consistimus, sed metam nondum attigimus. Non ego haec in Astronomiae contemptum dico: Est aliqua prodire tenus, si non datur ultra: sed ideo, ne quis temere gravius quid in hanc discordiam statuat, & dum me petit, & haec 5

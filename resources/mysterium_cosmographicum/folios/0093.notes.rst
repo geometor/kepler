@@ -1,0 +1,31 @@
+Folio 0093 (Page 81, Sig. L2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0092.rst``): Page 80 — ends ``nempe hac coeli facie,`` (symbolic catchword ``♄ 0 ♈``).
+- **Current Folio** (``0093.rst``): Page 81 (running header ``CAPVT XXIII.``, printed signature ``L 2`` = ``L2r``, catchword ``medi-``). Displays Kepler's idealized autumnal Creation horoscope placing the three superior planets and descending node at ``0° ♈``, the Sun, inferior planets, and ascending node at ``0° ♎``, and the Moon at midheaven ``0° ♑``, then launches his geometric proof against the *Annus Platonicus* from the irrationality of the square diagonal (:math:`\sqrt{2}`) and extreme-and-mean section (:math:`\phi`).
+- **Following Folio** (``0094.rst``): Page 82 — continues mid-sentence ``mediam rationem, quae duo sunt exempla irrationalium``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Astronomical Table Verification (Idealized Autumnal Creation Horoscope)**:
+  - All 9 rows verified directly against ``0093.png``: ``♄ 0 ♈``, ``♃ 0 ♈``, ``♂ 0 ♈``, ``☋ 0 ♈``, ``☽ 0 ♑``, ``☊ 0 ♎``, ``♀ 0 ♎``, ``☿ 0 ♎``, ``☉ 0 ♎`` (the Libra glyph ``♎`` in rows 6–9 is set sideways in the 1596 type, while printed upright in the prose below).
+  - In line 25, the Cancer zodiacal glyph ``♋`` is typeset using the numeral pair ``69`` (``& ☽ in 69.``); transcribed as ``♋``.
+- **Emended 1596 Printer's Typos**:
+  - Line 18 prints ``sortiatut`` (final ``t`` for ``r``); emended to ``sortiatur``.
+  - Line 22 prints ``in maximo limite horeo`` (``h`` for ``b``); emended to ``boreo``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``neq;`` → ``neque`` (l. 14)
+  - ``lunationumq́;`` → ``lunationumque`` (l. 20)
+- **Orthographic Regularizations**:
+  - ``principij`` → ``principii`` (l. 19), ``medij`` → ``medii`` (l. 26), ``radij`` → ``radii`` (l. 32), ``Sicq́ue`` → ``Sicque``, ``nullumq́ue`` → ``nullumque``.
+  - Authentic 1596 spellings preserved: ``Ecclipsi`` (double ``c``, l. 21), ``phyllida`` (lowercase, Virgilian allusion *Ecl.* 3.107, l. 29).
+- **Cross-Folio Continuity**: Ends mid-sentence ``secundum extremum &`` (catchword ``medi-`` points to intact ``mediam`` opening ``0094.rst``, without splitting the word on the page).

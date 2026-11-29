@@ -1,0 +1,31 @@
+Folio 0050 (Page 40, Sig. F1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0049.rst``): Page 39 — introduces the monochord pitched at ``Γ ut`` and closes ``Ego schemate & numeris dicam.`` (catchword ``Vide``).
+- **Current Folio** (``0050.rst``): Page 40 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``rum``). Prints the two musical staff systems displaying the seven consonant intervals above ``Γ ut`` and their rational monochord string-division ratios, pairs the four imperfect consonances into two major/minor couples (yielding five musical consonances corresponding to the five regular solids), and computes the least common multiple ``120`` of ``6, 5, 4, 3, 8, 5, 2`` (and ``12`` for the three perfect consonances).
+- **Following Folio** (``0051.rst``): Page 41 — completes the split word ``reliquo-`` / ``rum duorum corporum provenirent.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Graphics & Calibration
+----------------------
+
+- **Diagram Manifest** (``0050.json``): Composite crop ``0050.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0050.g1.svg`` (``bbox: [224, 280, 1394, 746]``), embedded via ``.. container:: kepler-plate-pair``.
+- **Musical Staff Contents Verified on Scan**:
+  - *Upper Staff* (7 numbered bars ``1``–``7``, bass F-clef with B-flat signature, breve on ``Γ ut`` paired with ascending semibreve): (1) ``Γ–B♭`` (minor third, 6:5), (2) ``Γ–B♮`` (with sharp/natural sign ``※``, major third, 5:4), (3) ``Γ–C`` (perfect fourth, 4:3), (4) ``Γ–D`` (perfect fifth, 3:2), (5) ``Γ–E♭`` (marked ``♭``, minor sixth, 8:5), (6) ``Γ–E♮`` (marked ``※``, major sixth, 5:3), (7) ``Γ–g`` (octave, 2:1).
+  - *Lower Double-Staff* (7 vertical columns showing whole string [bottom], longer part [middle], shorter part [top], with printed integer length ratios right of each bar): (1) ``6, 5, 1``; (2) ``5, 4, 1``; (3) ``4, 3, 1``; (4) ``3, 2, 1``; (5) ``8, 5, 3``; (6) ``5, 3, 2``; (7) ``2, 1. 1``.
+- *Metadata Note*: The captions in ``0050.json`` and ``0052.json`` are accidentally swapped in the manifests (``0050.json`` describes the circular polygon diagrams on p. 42, while ``0052.json`` describes the monochord diagrams here on p. 40). Accurate captions are used in ``0050.rst`` and ``0052.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Fractions & Numbers (Verified on 1596 Scan)**:
+  - Verified all stacked vulgar fractions: ``1/6 & 1/5`` vs. ``5/30 & 6/30`` (difference ``1/30``), ``3/8 & 2/5`` vs. ``15/40 & 16/40`` (difference ``1/40``), and the seven string-division denominators ``6, 5, 4, 3, 8, 5, 2`` yielding ``LCM = 120`` and perfect subset ``LCM = 12``.
+  - Line 25 prints a comma after ``in`` (``in, 6, 5, 4, 3, 8, 5, 2,``); omitted spurious comma in clean text.
+- **Cross-Folio Hyphenation**: Ends mid-word ``a decangulo reliquo-`` (catchword ``rum``); trailing hyphen preserved verbatim so ``folio_assemble.py`` heals ``reliquorum`` across ``0050.rst`` → ``0051.rst``.

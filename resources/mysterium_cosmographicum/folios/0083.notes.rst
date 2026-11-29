@@ -1,0 +1,27 @@
+Folio 0083 (Page 71, Sig. K1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0082.rst``): Page 70 — ends mid-word ``dierum scrupu-`` (catchword ``la qui-``).
+- **Current Folio** (``0083.rst``): Page 71 (running header ``CAPVT XX.``, printed signature ``K`` = ``K1r``, catchword ``& spe-``). Presents the braced synoptic comparison of adjacent period ratios against Copernican distance ratios, and formulates Kepler's landmark physical hypothesis of a single central *anima motrix* residing in the Sun whose motive virtue attenuates with distance.
+- **Following Folio** (``0084.rst``): Page 72 — continues mid-sentence ``& speciei pulchritudine, & virtutis efficacia``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Table Verification (Braced Synoptic Comparison)**:
+  - The 1596 print formats the three-column comparison inline with curly braces ``{ ... }`` spanning the five adjacent planetary pairs (``♄→♃``, ``♃→♂``, ``♂→terrae``, ``terrae→♀``, ``♀→☿``); represented cleanly as a structured ``.. list-table::``. All 15 numerical entries (including ``♃ 572``, ``♂ 290``, ``terrae 658``, ``♀ 719``, ``☿ 500``) verified directly against ``0083.png``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``quinq;`` → ``quinque`` (l. 18)
+  - ``di. sc.`` preserved in table column heading (= *dies, scrupula*).
+- **Orthographic & Glyph Regularizations**:
+  - ``medijs`` → ``mediis``, ``Hìc`` → ``Hic``, ``idq́ue`` → ``idque``.
+  - Planetary glyphs ``♄``, ``♃``, ``♂``, ``♀``, ``☿`` and Greek ``προσθαφαιρέσεσι`` (l. 18, with ``σθ`` and ``σι`` ligatures) verified directly from scan.
+- **Cross-Folio Continuity**: Opens ``la, quibus`` (completing ``scrupu-`` from ``0082.rst`` as ``scrupula``) and ends mid-sentence ``non secus atque Sol ipse`` (catchword ``& spe-``), merging cleanly into ``& speciei pulchritudine`` on ``0084.rst``.

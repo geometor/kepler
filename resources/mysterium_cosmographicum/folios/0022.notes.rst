@@ -1,0 +1,28 @@
+Folio 0022 (Page 15, Sig. C1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0021.rst``): Page 14 — ends mid-word ``in adiunctis paral-`` (catchword ``lelis``).
+- **Current Folio** (``0022.rst``): Page 15 (running header ``CAPVT I.   15``, printed signature ``C`` = ``C1r``, catchword ``3. Ita``). Explains how the Earth's single annual motion eliminates eleven Ptolemaic motions (three eccentrics, three superior epicycles, and five latitude librations) and supplies physical causes for (1) the equal annual periods of the Sun, Venus, and Mercury, and (2) why the five planets undergo retrogradation while the Sun and Moon do not, referencing Tabella I (``0026.g1``) and Tabella II (``0027.g1``).
+- **Following Folio** (``0023.rst``): Page 16 — opens ``3. Ita quaeri potuit (sed nihil respondente Ptolemaeo)``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Correction Against Prior Draft**:
+  - Line 17 explicitly prints ``Reſpondetur enim, quòd non verè reuoluantur ipſi, ſed pro ipſis vnica terra.`` The prior draft omitted the verb ``revolvantur``; restored directly from the 1596 scan.
+  - Line 1 prints a comma after ``poteſt`` before the capitalized sentence ``Rurſum enim`` (``videri poteſt, Rurſum enim``); preserved as printed.
+  - Removed modern editorial parenthetical diagram markers (``(:g:`cSAT_ep`)``, ``(:g:`Terra`)``, ``(:g:`cLUNA`)``) absent from the 1596 text, while binding the authentic printed 1596 diagram letters (``A B``, ``g``, ``i``, ``l``, ``L``, ``P B N``, ``N A P``, ``N``, ``P``, ``B N A``, ``b n a``) explicitly to ``0026.g1`` (Tabella I) and ``0027.g1`` (Tabella II) via interactive ``:g:`` roles.
+- **Expanded Abbreviations & Macrons (1596 Print)**:
+  - Line 8: ``aliquã`` → ``aliquam`` (nasal macron over ``a``).
+- **1596 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``verò`` → ``vero``, ``vt`` → ``ut``, ``ſaluaret`` → ``salvaret``, ``vnico`` → ``unico``, ``quamuis`` → ``quamvis``, ``vndecim`` → ``undecim``, ``Mercurij`` → ``Mercurii``, ``reuolutiones`` → ``revolutiones``, ``reuoluantur`` → ``revolvantur``, ``vnica`` → ``unica``, ``vnde`` → ``unde``, ``Vnde`` → ``Unde``, ``Ioue`` → ``Iove``, ``volui`` → ``volvi``, ``Vt`` → ``Ut``), ligatures ``æ``/``œ`` → ``ae``/``oe``, and stripped early-modern grave accents (``à``, ``verò``, ``è``, ``primò``, ``quòd``, ``verè``, ``merè``, ``imperturbatè``, ``tantùm``, ``planè``).
+  - Preserved 1596 ampersands ``&`` and spaced small-cap diagram letter sequences (``A B``, ``P B N``, ``N A P``, ``B N A``, ``b n a``).
+- **Cross-Folio Hyphenation**: Opens with ``lelis schematibus`` (completing ``paral-`` from ``0021.rst`` as ``parallelis``); ends cleanly on a complete sentence (``vicina terrae.``, catchword ``3. Ita``).

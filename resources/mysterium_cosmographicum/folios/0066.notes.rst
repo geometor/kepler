@@ -1,0 +1,30 @@
+Folio 0066 (Page 54, Sig. G4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0065.rst``): Page 53 — ends mid-word ``ipsum corpus tel-`` (catchword ``luris``).
+- **Current Folio** (``0066.rst``): Page 54 (running header ``54   MYSTERII COSMOGRAPHICI``, unsigned verso ``G4v``, catchword ``poreum``). Weighs whether the lunar sphere belongs to the thickness of Earth's Great Orb, describes the Moon as Earth's terrestrial satellite sharing continents, seas, mountains, and air (citing Mästlin's observations), and concludes with the humanist allegory of Earth as a miniature Sun and man as a little god in the world.
+- **Following Folio** (``0067.rst``): Page 55 — completes mid-word ``cor-`` / ``poreum, certe Sol illa lux inaccessa``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 10: ``suū`` → ``suum``.
+  - Line 16: ``quacunq;`` → ``quacunque``.
+  - Line 22: ``Atq;`` → ``Atque``.
+  - Line 25: ``correspondētia`` → ``correspondentia``.
+  - Line 26: ``cōiecturis`` → ``coniecturis``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vt`` → ``ut``, ``euagationes`` → ``evagationes``, ``vsa`` → ``usa``, ``inueniet`` → ``inveniet``, ``circumueniet`` → ``circumveniet``, ``spacijs`` → ``spaciis``, ``naui`` → ``navi``, ``promoueat`` → ``promoveat``, ``vestiuiſſe`` → ``vestivisse``, ``vniuersi`` → ``universi``, ``vllum`` → ``ullum``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``quò minùs`` → ``quo minus``, ``propriè`` → ``proprie``, ``physicè`` → ``physice``, ``commodissimè`` → ``commodissime``, ``à`` → ``a``, ``verò`` → ``vero``, ``precariò`` → ``precario``, ``potiùs`` → ``potius``, ``certè`` → ``certe``, ``vltimò`` → ``ultimo``, ``denuò`` → ``denuo``).
+  - Greek word ``φιλάνθρωπος`` (line 28) verified directly from the scan.
+- **Cross-Folio Hyphenation**:
+  - Opens with ``luris, quod est``, completing ``tel-`` from ``0065.rst`` as ``telluris``.
+  - Ends mid-word ``si ullum cor-`` (catchword ``poreum``); preserved verbatim to heal cleanly to ``corporeum`` with ``0067.rst``.

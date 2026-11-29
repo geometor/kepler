@@ -1,0 +1,15 @@
+:folio: 0022
+:page: 15
+:signature: C1r
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Chapter I — Concordance of Copernican Hypotheses (p. 15)
+:language: la
+:kind: body
+:status: ok
+
+lelis schematibus videri potest, Rursum enim, quia Terra in conspectu Saturni (quasi quiescentis, quia tardior est) in orbe suo circumit, a Saturno recedens & accedens: existimant incolae, Saturnum in epicyclo suo circumire, accedere, recedere, se vero in centro orbis sui quiescere. Circulum igitur :g:`A B <0026.g1:cTER>` putant esse epicyclos :g:`g <0027.g1:g>`, :g:`i <0027.g1:i>`, :g:`l <0027.g1:l>`. Item propter telluris hunc eundem accessum ad Planetas & recessum in orbe suo, videntur nobis ipsae quinque planetarum latitudines aliquam varietatem accipere; quam librationem ut salvaret :person:`Ptolemaeus <ptolemy>`, necesse ipsi fuit quinque alios motus statuere: qui omnes, posito unico telluris motu cadunt.
+
+Et quamvis hi omnes motus, undecim numero, e mundo exterminati sint, substituto hoc unico terrae motu: nihilominus adhuc aliarum plurimarum rerum causae redduntur, quas :person:`Ptolemaeus <ptolemy>` ex tam multis motibus reddere non potuit.
+
+Nam primo a :person:`Ptolemaeo <ptolemy>` quaeri potuit, qui fiat, quod Eccentrici tres Solis, Veneris & Mercurii habeant aequales revolutiones? Respondetur enim, quod non vere revolvantur ipsi, sed pro ipsis unica terra. 2. Quare quinque Planetae fiunt retrogradi, Luminaria non item? Respondetur primo de Sole, quia is quiescit: unde fit, ut motus terrae, qui semper directus est, ipsi Soli mere & imperturbate inesse videatur, tantum per partem oppositam coeli. De Luna vero, quia motus Terrae annuus, ipsius coelo vere communis est cum terra. Duo autem quae habent eundem motum per omnia, videntur inter se quiescere. Unde motus Terrae in Luna non sentitur, ut in caeteris planetis. De superioribus Saturno, Iove, & Marte respondetur: Quia ipsi sunt tardiores terra: & quia circulus & motus iste Terrae putatur ipsis inesse. Quare sicut illis, qui ex :g:`L <0026.g1:L>` Saturni globo prospicerent, Terra interdum progredi videretur, dum iret per medietatem :g:`P B N <0026.g1:cTER>` supra Solem: interdum regredi, dum iret per :g:`N A P <0026.g1:cTER>`, stare vero in :g:`N <0026.g1:N>` & :g:`P <0026.g1:P>`: sic necesse est, ut nobis ex terra prospicientibus Saturnus volvi videatur in partes oppositas. Ut dum est terra in :g:`B N A <0026.g1:cTER>`, Saturnus videtur in :g:`b n a <0027.g1:cSAT_ep>` alterius tabulae. Inferiores Venus & Mercurius ideo regredi videntur, quia sunt velociores terra; unde perinde ac si terra staret immota, Venus, currens in parte circuli remotiori, contrariam plane describit viam illi, quam conficit in parte circuli sui vicina terrae.

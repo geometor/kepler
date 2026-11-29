@@ -1,0 +1,25 @@
+:folio: 0050
+:page: 40
+:signature: F1v
+:book: Mysterium Cosmographicum
+:section: 12_cap_12
+:title: Chapter XII — Division of the Zodiac & Musical Aspects (p. 40)
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0050.g1.png
+      :alt: Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40, fol. 0050)
+      :caption: Editio princeps (Tubingae 1596, p. 40, fol. 0050): Schemata musica septem consonantiarum supra Γ ut earumque divisionum fidis in numeris.
+
+   .. picture:: 0050.g1.svg
+      :alt: Calibrated vectorization (.euclid-graphic): Monochord harmonic consonances and string-division staves (Cap. XII, p. 40, fol. 0050)
+      :caption: Vectorisatio calibrata (0050.g1.svg): Monochordum harmonicum et consonantiae musicae cum numeris partium.
+
+Vide nunc & ipsas harmonias, & fidium proportiones in numeris: ubi Nota ima significat vocem integrae fidis; suprema, vocem partis brevioris; media, vocem partis longioris; Numerus imus indicat in quot partes fides dividenda sit; reliqui, longitudines partium.
+
+Atque hae solae voces mihi naturales videntur, propterea quod habent indubitatum numerum. Caeterae voces non possunt certa proportione ad iam positas exprimi. Nam vocem F fa ut, aliam ex C sol fa ut, desuper, aliam ex B mi molli inferius elicies, utcunque hae duae perfectae quintae esse videantur. Sed ad rem. Prima & secunda concordia quodammodo sociae sunt; sic etiam quinta & sexta. Cum enim imperfectae omnes sint: binae semper, una dura, altera mollis, conspirant, ut singulis perfectis quodammodo aequiparentur. Nec admodum diversas divisiones habent. Nam :math:`\frac{1}{6}` & :math:`\frac{1}{5}` sese habent ad invicem, ut :math:`\frac{5}{30}` & :math:`\frac{6}{30}`, quae tantum una trigesima differunt. Sic :math:`\frac{3}{8}` & :math:`\frac{2}{5}` se habent ad invicem, ut :math:`\frac{15}{40}` & :math:`\frac{16}{40}`. Differunt igitur tantum una quadragesima particula.
+
+Atque ita proprie loquendo, tantum quinque in Musica habemus concordias, ad numerum quinque corporum. Quod si septem divisionum in 6, 5, 4, 3, 8, 5, 2, communem minimum dividuum quaeras, rursum invenies 120, ut supra, cum de divisione Zodiaci ageremus; perfectarum vero concordiarum minimum dividuum rursum 12: plane quasi perfectae concordiae a quadrato & triangulo Cubi, Tetraedri & Octaedri, imperfectae vero a decangulo reliquo-

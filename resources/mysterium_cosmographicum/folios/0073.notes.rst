@@ -1,0 +1,31 @@
+Folio 0073 (Page 61, Sig. H4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0072.rst``): Page 60 — ends mid-sentence ``Quanto peius igitur habebunt spissitudines`` (catchword ``orbium``).
+- **Current Folio** (``0073.rst``): Page 61 (running header ``CAPVT XVIII.   61``, unsigned fourth recto ``H4r``, catchword ``git,``). Concludes the second argument (showing that setting orb thicknesses to zero or double collapses or explodes the solar system, so the truth lies strictly between zero and double) and introduces the third argument: Reinhold's *Prutenic Tables* merely expanded Copernicus's underlying rough numbers to many fractional places, while Copernicus himself accepted minor numerical discrepancies in Walther and Ptolemy.
+- **Following Folio** (``0074.rst``): Page 62 — completes mid-word ``sic le-`` / ``git, ut iis eo commodioribus utatur``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Correction Against Prior Draft**:
+  - Lines 14–15 print ``Eripe namque omnibus sex orbibus sua πήχη no-`` / ``[t]a, aut dupla singulis atribue`` (the right crossbar of ``t`` is visible touching ``a`` at the tight left gutter edge, and the sense — stripping the orbs of their *known* Copernican thicknesses versus doubling them — is confirmed by ``inter nihil & duplum`` immediately following). Prior draft corrupted ``nota`` to ``nova``. Restored to ``nota``.
+- **Emended 1596 Printer's Typo**:
+  - Line 15 prints single-``t`` ``atribue``; emended to ``attribue``.
+- **Greek Orthography & Tight Gutter**:
+  - Lines 2, 13, and 14 consistently print ``πήχη`` / ``πῆχος`` (Kepler's/Gruppenbach's 1596 spelling for Attic ``πάχη`` / ``πάχος``, "thicknesses" / "thickness"); preserved verbatim as printed.
+  - Tight inner binding clips roughly half of the leftmost glyph on lines 1–32 (e.g., ``[o]rbium``, ``[q]uinque``, ``[n]on pauci``, ``[c]ontrouertitur``, ``[t]a``, ``[o]mnes``); every clipped letter is unambiguous in context and partially visible on the 300-DPI scan.
+- **1596 Normalization**:
+  - Line 32 prints ``VValtero`` (double-``V``) → normalized to ``Waltero``.
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``obnoxij`` → ``obnoxii``, ``inuentam`` → ``inventam``, ``Vt`` → ``Ut``, ``mouit`` → ``movit``, ``vbique`` → ``ubique``, ``controuertitur`` → ``controvertitur``, ``vt`` → ``ut``, ``ijs`` → ``iis``, ``obue-niunt`` → ``obveniunt``, ``diuersas`` → ``diversas``, ``conuenire`` → ``convenire``, ``quamuis`` → ``quamvis``, ``Obseruationes`` → ``Observationes``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``à`` → ``a``, ``Quòd`` → ``Quod``, ``certissimè`` → ``certissime``, ``quò minùs`` → ``quo minus``, ``quòd`` → ``quod``, ``quàm`` → ``quam``, ``diligentissimè`` → ``diligentissime``, ``exactiùs`` → ``exactius``, ``verò`` → ``vero``, ``scrupulosè`` → ``scrupulose``, ``è`` → ``e``).
+- **Cross-Folio Boundaries**:
+  - Opens mid-sentence ``orbium & remotiorum`` (continuing ``spissitudines`` from ``0072.rst``).
+  - Ends mid-word ``& alibi sic le-`` (catchword ``git,``); preserved verbatim to heal cleanly to ``legit,`` across ``0073.rst`` / ``0074.rst``.

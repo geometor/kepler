@@ -1,0 +1,22 @@
+:folio: 0041
+:page: 31
+:signature: E1r
+:book: Mysterium Cosmographicum
+:section: 06_cap_06
+:title: Cap 06–Cap 07 (p. 31)
+:language: la
+:kind: body
+:status: ok
+
+edron, Tetragonoedrum quam Trigonoedrum. 9. Atque id etiam inde colligi potest, quod perfectum ubique primum, post, id, quod deficit, demum, quod excedit. Cum igitur Senarius facierum numerus perfectus sit, sequitur pyramidem, quae deficit, non quidem praecedere debere cubum, at immediate sequi.
+
+Habemus cur inter Iovem & Martem secundo loco sit pyramis. Supra in suspenso fuit, quod corpus tertio loco sit inter Martem & terram. Illud vero hic facile deciditur. Cum enim e primariis residuum sit Dodecaedrum, erit illud ordine tertium, inter Martem & terram: de cuius proprietatibus quid sentiendum sit, collatione cum prioribus facta, facile patebit.
+
+.. unit-break:: cap_07
+
+CAPUT VII.
+----------
+
+*De secundariorum ordine & proprietatibus.*
+
+Secundaria quod attinet, cum Octaedron sit prius Icosaedro, mirum alicui videri possit, cur quod ordine Naturae posterius est, in mundo praecedat? Nam quia Mars Dodecaedron sortitus est cum Tellure, sequitur ex iis quae diximus, inter Tellurem & Venerem interesse Icosaedron. Et prius esse Octaedron Icosaedro multa probant. Primum enim Octaedron natum est (non vere quidem, sed ita quasi natum sit) ex Cubo & pyramide primis in suo ordine: quorum illius numerum laterum, huius basin triangulam mutuatur. Icosaedron vero a pyramide, & Dodecaedro postremis in suo ordine nascitur. Rursum enim ex illa basin, ex hoc numerum laterum mutuatur. 2. Octaedron & Icosaedron si ex angulis aspicias, illud cubi basin quadratam ostentat, hoc Dodecaedri quinquangulam. 3. Octaedrum cubo aequealtum est, ut videbimus, & Icosaedron Dodecaedro. 4. Octaedron cum cubo, Icosaedron cum Dodecaedro permutant numerum basium & angulorum. Nam Cubi bases & Octaedri anguli sunt sex, illius anguli & huius bases octo. Sic Dodecaedri bases & Icosaedri anguli sunt utrinque duodecim: vicissim illius anguli & huius bases sunt viginti. 5. Octaedron Cubi rectum angulum imitatur, Icosaedron Dodecaedri

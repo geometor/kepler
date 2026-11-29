@@ -1,0 +1,28 @@
+Folio 0084 (Page 72, Sig. K1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0083.rst``): Page 71 — ends mid-sentence ``non secus atque Sol ipse`` (catchword ``& spe-``).
+- **Current Folio** (``0084.rst``): Page 72 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``K1v``, catchword ``cum``). Praises the Sun (*Cor mundi, Rex, Imperator stellarum, Deus visibilis*) and derives Kepler's 1596 distance–period rule by analogy with optical attenuation of light along concentric circles: distance acts twice on orbital period (longer path plus weaker solar motive virtue), yielding the trial formula ``(T_min + (T_max − T_min)/2) : T_min`` illustrated on Mercury (88 d) and Venus (224 2/3 d).
+- **Following Folio** (``0085.rst``): Page 73 — continues mid-sentence ``cum tertia, sic semidiameter circuli Mercurialis``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - ``motū`` → ``motum`` (l. 15)
+  - ``diſpēſari`` → ``dispensari`` (l. 15)
+  - ``docēt`` → ``docent`` (l. 16)
+  - ``ſc.`` → ``scilicet`` (l. 30: ``inferioris, ſc. Planetæ``)
+- **Orthographic & Glyph Regularizations**:
+  - ``Mercurij`` → ``Mercurii`` (l. 10), ``Hîc`` → ``Hic`` (l. 2), ``locumq́ue`` → ``locumque``, ``idq́ue`` → ``idque``.
+  - Planetary glyph ``☿`` (l. 31) and Greek ``περιοδικὸν`` (l. 8), ``ἀποστημάτων`` (l. 26, with ``στ`` ligature) verified directly from scan.
+- **Cross-Folio Boundary Note**:
+  - Line 33 of the 1596 print ends ``Ergo vt 88, ad 156.`` (with a standard Renaissance numeral delimiter dot after ``156``, not a sentence-ending full stop; catchword ``cum``). The trailing numeral dot after ``156`` is omitted at the folio boundary so ``folio_assemble.py`` heals the mid-sentence break seamlessly into ``Ergo ut 88. ad 156 cum tertia,`` during de-pagination.

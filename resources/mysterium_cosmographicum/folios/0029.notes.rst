@@ -1,0 +1,27 @@
+Folio 0029 (Page 20, Sig. C3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0028.rst``): Page 19 — ends mid-sentence ``...sibi praescribit,`` (catchword ``nullius``).
+- **Current Folio** (``0029.rst``): Page 20 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``circulo)``). Continues the Trinitarian exemplar argument, explains why God intentionally created *Quantum* with the straight/curved distinction, cites Aristotle on the spherical enclosure of the cosmos and Copernicus's stationary sphere of fixed stars, and observes that the Curved alone determines shape (*figura*) but not number or magnitude.
+- **Following Folio** (``0030.rst``): Page 21 — completes ``(sphaera sphaerae, circulus`` / ``circulo) ex eodem Centro``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Corrections Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 7 prints ``*Quantum*`` in italics; italics restored.
+  - Line 14 prints ``suapte sponte`` (prior draft erroneously simplified to ``sua sponte``); restored ``suapte sponte``.
+  - Line 17 prints ``ad adumbrandam in mundo divinitatem`` (prior draft erroneously had ``ad adumbrandum``); restored feminine gerundive ``adumbrandam`` agreeing with ``divinitatem``.
+- **Punctuation & Abbreviations (1596 Print)**:
+  - Line 10 prints a comma before capital ``Neque`` (``Deum repræsentaret, Neque enim``); normalized to period ``repraesentaret. Neque``.
+  - Expanded ``atq;`` → ``atque`` (lines 6, 18), ``utq́ue`` → ``utque``, ``quantitatesq́ue`` → ``quantitatesque``, ``alioq́ue`` → ``alioque``, ``eiq́ue`` → ``eique``, ``recipitq́ue`` → ``recipitque``.
+  - Line 33 ``vlla`` shows minor ink overstrike/smudge on initial ``v``, fully legible.
+- **Cross-Folio Continuity**: Opens mid-sentence ``nullius rei Idaeam...`` (healed with ``0028.rst``) and ends mid-parenthesis ``(sphaera sphaerae, circulus`` (catchword ``circulo)``; healed with ``0030.rst``).

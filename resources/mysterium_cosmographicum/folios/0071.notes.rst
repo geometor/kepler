@@ -1,0 +1,29 @@
+Folio 0071 (Page 59, Sig. H3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0070.rst``): Page 58 — ends mid-word ``Quod nisi contra excepero, me-`` (catchword ``apte``).
+- **Current Folio** (``0071.rst``): Page 59 (running header ``CAPVT XVIII.   59``, printed signature ``H 3``, catchword ``corpora``). Defends the polyhedral hypothesis before both natural philosophers (cosmographers) and working astronomers, arguing that the Prutenic Tables themselves still fall short of exact celestial observations and quoting Horace (*Epistulae* I.1.32: *Est aliqua prodire tenus, si non datur ultra*).
+- **Following Folio** (``0072.rst``): Page 60 — continues mid-sentence ``& haec 5`` / ``corpora: in ipsa fundamenta Astronomiae insultet``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction Against Prior Draft**:
+  - Final line (line 31) clearly prints ``& dum me petit, & hæc 5.`` (prior draft dropped the numeral ``5``). Restored ``5`` directly from the 1596 scan.
+  - Because the 1596 typographic numeral-framing period in ``5.`` falls directly at the folio boundary before ``corpora:`` on page 60, the non-terminal dot after ``5`` is omitted at the tail of ``0071.rst`` so ``folio_assemble.py`` deterministically heals ``& haec 5 corpora:`` without fracturing the sentence.
+- **Emended 1596 Printer's Typo**:
+  - Line 30 prints ``si mon datur vltrà`` (``m`` for ``n`` in Horace's *Epistulae* I.1.32); emended to ``si non datur ultra``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``siue`` → ``sive``, ``vt`` → ``ut``, ``reuocant`` → ``revocant``, ``leuicula`` → ``levicula``, ``moueantur`` → ``moveantur``, ``euidentissimis`` → ``evidentissimis``, ``reuolutionibus`` → ``revolutionibus``, ``abijci`` → ``abiici``, ``vtrorum`` → ``utrorum``, ``restaurauit`` → ``restauravit``, ``vtique`` → ``utique``, ``anteuertimus`` → ``antevertimus``, ``vltrà`` → ``ultra``, ``grauius`` → ``gravius``); ligatures ``æ`` → ``ae``; accents stripped (``adeò`` → ``adeo``, ``verò`` → ``vero``, ``verissimè`` → ``verissime``, ``quòd`` → ``quod``, ``tantùm`` → ``tantum``, ``contrà`` → ``contra``, ``rarò`` → ``raro``, ``nostrâ`` → ``nostra``, ``quàm`` → ``quam``, ``memoriâ`` → ``memoria``, ``multò`` → ``multo``, ``propiùs`` → ``propius``, ``temerè`` → ``temere``).
+  - Greek word ``ἐπιχείρημα`` (line 15) verified directly from scan.
+- **Cross-Folio Boundaries**:
+  - Opens with ``apte sententia``, completing ``me-`` from ``0070.rst`` as ``meapte``.
+  - Ends mid-sentence ``& haec 5`` (catchword ``corpora``), merging cleanly into ``corpora: in ipsa fundamenta`` on ``0072.rst``.

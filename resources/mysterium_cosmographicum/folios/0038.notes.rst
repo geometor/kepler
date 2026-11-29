@@ -1,0 +1,27 @@
+Folio 0038 (Page 28, Sig. D3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0037.rst``): Page 27 — ends mid-word ``qui duo saltem complecti-`` (catchword ``tur:``).
+- **Current Folio** (``0038.rst``): Page 28 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``te re-``). Spans the close of **Chapter IV** (``cap_04``, completing the numerical symmetry of three outer planets ♄ ♃ ♂ vs. two inner planets + Sun, placing the three primary solids outside Earth's orb and the two secondary solids within) and the opening of **Chapter V** (``cap_05``, marked with ``.. unit-break:: cap_05``, printed ``CAPVT V.`` with ornamental woodcut drop-cap ``V`` in ``VENIAMVS``), beginning the nine geometric reasons why the Cube is the first solid and sits between Saturn and Jupiter.
+- **Following Folio** (``0039.rst``): Page 29 — completes the split word ``prisma-`` / ``te resolvi potest.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Line 7 prints ``imperfectoris;`` (omitted ``i``); emended to ``imperfectioris;`` (parallel to ``perfectioris`` on the same line).
+  - Line 29 prints ``Dedocaedron`` (transposed ``e``/``o``); emended to ``Dodecaedron``.
+  - Line 29 also shows a stray vertical ink bar (rising space) between ``reiectis`` and ``4.``; omitted in clean transcription.
+- **Typography, Symbols & Abbreviations (1596 Print)**:
+  - Verified Greek ``ἀταξία`` (line 6), planetary symbols ``♄ ♃ ♂`` (line 15), and all-caps ``RE`` (line 14).
+  - Preserved 1596 single-paragraph layout for the close of *Caput IV* (prior draft broke before ``Atque sic habemus``), 1596 spellings ``precedentibus``, ``negocio``, ``spacia``, and colon ``intra: si palmam`` (prior draft used semicolon).
+  - Expanded ``Ptolemæj`` → ``Ptolemaei``, ``suaq;`` → ``suaque``, ``primamq́;`` → ``primamque``.
+- **Cross-Folio Hyphenation**: Opens with ``tur: nempe`` (completing ``complecti-`` from ``0037.rst`` as ``complectitur:``) and ends mid-word ``sine prisma-`` (catchword ``te re-``; healed cleanly as ``prismate`` across ``0038.rst`` → ``0039.rst``).

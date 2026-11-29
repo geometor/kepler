@@ -1,0 +1,27 @@
+Folio 0041 (Page 31, Sig. E1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0040.rst``): Page 30 — ends mid-word ``quam Tetra-`` (printed ``Tetraa-``, catchword ``edrom,``).
+- **Current Folio** (``0041.rst``): Page 31 (running header ``CAPVT VI.``, printed signature ``E``, catchword ``obtu-``). Spans the close of **Chapter VI** (``cap_06``, argument ``9.`` from the perfect number 6 of Cube faces, leaving the Dodecahedron third between Mars and Earth) and the opening of **Chapter VII** (``cap_07``, marked with ``.. unit-break:: cap_07``, printed ``CAPVT VII.`` with ornamental woodcut drop-cap ``S`` in ``SECVNDARIA``), detailing the five duality/priority properties proving the Octahedron precedes the Icosahedron in the secondary order.
+- **Following Folio** (``0042.rst``): Page 32 — completes the sentence ``Icosaedron Dodecaedri`` / ``obtusum.`` and finishes *Caput VII* before *Caput VIII*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Corrections Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 9 prints ``Dodecaedrum`` (prior draft erroneously normalized to ``Dodecaedron``); restored ``Dodecaedrum``.
+  - Lines 20, 22, 24 all print the Greek-declension accusative ``basin`` (prior draft altered all three to ``basim``); restored ``basin``.
+- **Emended 1596 Printer's Typos**:
+  - Line 7 prints ``in suspensio`` (spurious ``i`` in the idiom *in suspenso esse*); emended to ``in suspenso``.
+  - Line 17 prints ``Icasaedron`` (``a`` for ``o``); emended to ``Icosaedron``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Atq;`` → ``Atque``, ``primarijs`` → ``primariis``, ``ijs`` → ``iis``, ``angulorū`` → ``angulorum``, ``vtrinq;`` → ``utrinque``.
+- **Cross-Folio Continuity**: Opens with ``edron,`` completing ``Tetra-`` from ``0040.rst`` as ``Tetraedron``, and ends mid-sentence ``Icosaedron Dodecaedri`` (catchword ``obtu-``) continuing seamlessly into ``0042.rst``.

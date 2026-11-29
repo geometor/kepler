@@ -1,0 +1,28 @@
+Folio 0011 (Page 4, Sig. A3v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0010.rst``): Page 3 — ends mid-word ``Non eadem vul-`` (catchword ``go con-``).
+- **Current Folio** (``0011.rst``): Page 4 (running header ``EPISTOLA``, catchword ``quodnam``). Argues that astronomical contemplation is royal dessert for noble minds who have outgrown worldly ambition, cites Ovid (*Fasti* I.297–298, *Felices animas...*), and invokes Emperor Charles V retiring to the cell of San Jerónimo de Yuste (*exigua S. Iusti cellula*) to delight in Juanelo Turriano's planetary clock (*Turrianica*)—or now a *Copernico-Pythagorean Planetary Sphere* (*Copernicopythagoraea Sphaera Planetaria*).
+- **Following Folio** (``0012.rst``): Page 5 (sig. A4r) — continues mid-sentence ``quodnam genuinum tempus sit messem de his studiis colligendi.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Inset Verse Couplet (Ovid, *Fasti* I.297–298)**: Set in contrasting Roman type inside the italic epistle in 1596; transcribed as an italicized RST line block between the introducing clause (``tum dicet``) and its lowercase continuation (``quare contemnere incipiet``).
+- **Expanded Abbreviations (1596 Print)**:
+  - ``neq́;`` → ``neque`` (twice), ``cuiq́;`` → ``cuique`` (twice), ``atq́;`` → ``atque``, ``tandē`` → ``tandem``, ``quicunq́;`` → ``quicunque``, ``quantumcunq́;`` → ``quantumcunque``, ``quærantq́;`` → ``quaerantque``, ``vndiquaq́;`` → ``undiquaque``, ``digitoq́;`` → ``digitoque``.
+  - Standard abbreviation ``S. Iusti`` (*Sancti Iusti*, Monastery of Yuste) retained.
+- **Orthographic Regularizations (1596 Print → Normalized Latin)**:
+  - ``conueniunt`` → ``conveniunt``, ``inuidia`` → ``invidia``, ``ignauia`` → ``ignavia``, ``leuandi`` → ``levandi``, ``prouincias`` → ``provincias``, ``diuitias`` → ``divitias``, ``imperauerit`` → ``imperaverit``, ``vnica`` → ``unica``, ``nouum`` → ``novum``.
+  - ``precÿ`` → ``precii``, ``fastidÿ`` → ``fastidii``, ``delicÿs`` → ``deliciis``, ``imperÿs`` → ``imperiis`` (twice).
+  - ``vllibi`` → ``ullibi``, ligatures ``æ``/``œ`` and long-s ``ſ`` normalized.
+  - Renaissance compound ``Copernicopythagoraea`` preserved verbatim as printed.
+- **Cross-Folio Continuity**: Opens mid-word ``go conveniunt`` (completing ``vul-`` from ``0010.rst`` as ``vulgo``) and closes mid-sentence ``sed ut appareat`` (catchword ``quodnam``), merging with ``quodnam genuinum tempus`` on ``0012.rst``.

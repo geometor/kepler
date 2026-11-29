@@ -1,0 +1,28 @@
+Folio 0040 (Page 30, Sig. D4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0039.rst``): Page 29 — closes *Caput V* (catchword ``CAPVT``).
+- **Current Folio** (``0040.rst``): Page 30 (running header ``MYSTERII COSMOGRAPHICI`` [faint final ``I``], unsigned verso, catchword ``edrom,`` [sic]). Opens *Caput VI* (``CAPVT VI.`` with ornamental woodcut drop-cap ``I`` in ``IAM``) presenting arguments ``1.`` through ``8.`` why the Tetrahedron (Pyramid) follows the Cube and occupies the interval between Jupiter and Mars.
+- **Following Folio** (``0041.rst``): Page 31 — completes the split word ``Tetra-`` / ``edron, Tetragonoedrum...`` and closes *Caput VI* before opening *Caput VII*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos (Lines 28–31)**:
+  - Line 28 prints ``in bassi,`` (doubled ``ss``); emended to ``in basi,``.
+  - Line 29 prints ``ñon`` (stray tilde over initial ``n``) and doubled ampersand ``angulorum && / basium``; emended to ``non`` and ``&``.
+  - Line 30 prints ``sequiturr.`` (doubled ``rr``); emended to ``sequitur.``.
+  - Line 31 prints ``Tetraa-`` (doubled ``aa``), followed by catchword ``edrom,`` (``m`` for ``n``; p. 31 opens cleanly with ``edron,``); emended to ``Tetra-`` preserving the cross-folio hyphen so ``folio_assemble.py`` heals ``Tetraedron``.
+- **Greek & Expanded Abbreviations (1596 Print)**:
+  - Verified Greek ``ὁμόλογα`` (line 3), ``ἑξαέδρῳ`` (line 17), and ``ἑξάεδρον`` (line 31).
+  - Expanded ``Neq;`` → ``Neque``, ``diagonij`` → ``diagonii``, ``rectisq́ue`` → ``rectisque``.
+  - Preserved 1596 lowercase ``6. pyramidis`` and superlative spelling ``facilime``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``quam Tetra-`` (healed cleanly as ``Tetraedron`` across ``0040.rst`` → ``0041.rst``).

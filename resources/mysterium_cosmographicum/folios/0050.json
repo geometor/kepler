@@ -1,0 +1,21 @@
+{
+  "folio": "0050",
+  "page": "40",
+  "section": "12_cap_12",
+  "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 40)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0050.g1.png",
+      "svg_file": "0050.g1.svg",
+      "bbox": [
+        224,
+        280,
+        1394,
+        746
+      ],
+      "caption": "Harmonic monochord string-division musical staves (Cap. XII, p. 40, fol. 0050)."
+    }
+  ]
+}

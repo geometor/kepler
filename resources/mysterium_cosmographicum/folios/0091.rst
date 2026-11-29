@@ -1,0 +1,17 @@
+:folio: 0091
+:page: 79
+:signature: L1r
+:book: Mysterium Cosmographicum
+:section: 22_cap_22
+:title: Chapter XXII — Why Planets Move Uniformly About the Equant (p. 79)
+:language: la
+:kind: body
+:status: ok
+
+plo propius ad :g:`A <0090.g1:A>` accessisset, nimirum itidem quantitate AD. Utrobique ergo tantundem est, ac si super :g:`D <0090.g1:D>` centro incederet. Supra enim Cap: XX. ea motuum ad orbes fuit proportio. Quare cogita, quae ibi loci duae causae per totum circulum concurrerunt, eas hic inversas & permixtas esse. Illic orbis eiusdem integer ambitus maior & remotior periodum auxit, & minor atque propior diminuit : Hic autem circuli :g:`NOPQ <0090.g1:cNOLM>` & :g:`EFGH <0090.g1:cEFGH>` aequales sunt, & huius pars altera remotior, altera propior est centro :g:`A <0090.g1:A>` Soli. Quapropter motrix virtus in :g:`A <0090.g1:A>` agit in :g:`EF <0090.g1:cEFGH>`, & in :g:`GH <0090.g1:cEFGH>`, tanquam planeta illic esset in :g:`IK <0090.g1:cIKPQ>`, hic in :g:`LM <0090.g1:cIKPQ>`. Utriusque autem, tarditatis illius, & velocitatis huius communis mensura invenitur in :g:`D <0090.g1:D>`. Itaque Planeta in :g:`EFGH <0090.g1:cEFGH>` via progrediens, tardus veloxque, nec non mediocris circa R & S fit, perinde tanquam in :g:`IKLM <0090.g1:cIKPQ>`, super :g:`D <0090.g1:D>` centrum aequaliter iret. Iam vide Artifices, qui penitus idem statuerunt. Nempe :person:`Ptolemaeus <ptolemy>` :g:`D <0090.g1:D>` centrum aequantis, & :g:`B <0090.g1:B>` centrum viae planetariae fecit. :person:`Copernicus <copernicus>` vero circa :g:`C <0090.g1:C>` centrum, medium inter :g:`D <0090.g1:D>` & :g:`B <0090.g1:B>`, eccentrum eccentri vel eccentrepicyclum circumducit. Ei ergo fit, ut via planetae sit quam proxime :g:`EFGH <0090.g1:cEFGH>`, sed motus aequalitas, sicut ipsius orbis intermedii inter :g:`EFGH <0090.g1:cEFGH>` & :g:`IKLM <0090.g1:cIKPQ>` circa :g:`C <0090.g1:C>`, ita planetae circa :g:`D <0090.g1:D>`, reguletur.
+
+Causam habes, cur aequantis centrum parte tertia eccentricitatis totius a centro eccentrici distet. Nempe mundus totus anima plenus esto, quae rapiat, quicquid adipiscitur stellarum sive cometarum, idque ea pernicitate, quam requirit loci a Sole distantia & ibi fortitudo virtutis. Deinde esto in quolibet Planeta peculiaris anima, cuius remigio stella ascendat in suo ambitu : Et orbibus remotis eadem sequentur.
+
+Atque haec de Aequante, ubi legerint aliqui, scio gestient. Nam si mirantur Astronomi Ptolemaeum indemonstratam sumpsisse hanc eandem mensuram centri Aequantis : multo magis iam mirabuntur quidam, fuisse causam huius rei, neque tamen de ea Ptolemaeo suboluisse, cum ipsam rem ita, uti habet, sumeret ; & quasi divino nutu caecus ad locum debitum perveniret.
+
+Sed tamen eos admonitos velim, nihil esse ex omni parte beatum. Nam in Venere & Mercurio ista tarditas & velocitas non ad planetae a Sole digressionem, sed ad solum Terrae motum accommodatur. Et si quis huic rei praetexat diversam motus conditionem

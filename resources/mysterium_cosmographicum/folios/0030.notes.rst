@@ -1,0 +1,26 @@
+Folio 0030 (Page 21, Sig. C4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0029.rst``): Page 20 — ends mid-parenthesis ``(sphaera sphaerae, circulus`` (catchword ``circulo)``).
+- **Current Folio** (``0030.rst``): Page 21 (running header ``CAPVT II.``, unsigned recto, catchword ``De-``). Explains why concentric spheres yield no determinate ratio of size or number beyond the Trinity, transitions to rectilinear solids (*Rectas quantitates*) as three-dimensional and finite, sets aside the innumerable fixed stars (citing Psalm 147), and turns to the few nearby moving planets.
+- **Following Folio** (``0031.rst``): Page 22 — opens fresh paragraph ``Denique igitur delectum corporum...``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Corrections Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 14 prints ``quarum tamen situs maximè omnium confusus`` (prior draft dropped the word ``omnium``); restored ``omnium``.
+  - Line 21 prints ``quorum infinities infinita sunt genera`` (prior draft erroneously read ``infinitates``); restored adverb ``infinities``.
+- **Emended 1596 Punctuation**:
+  - Line 33 prints a period after ``propinquas.`` (``ad propinquas. paucas & mobiles``); normalized to comma ``propinquas,``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``optimę`` → ``optimae`` (e-caudata, line 12), ``cōditiones`` → ``conditiones`` (line 25), ``situq́;`` → ``situque`` (line 29), ``ternarij`` → ``ternarii``, ``filij`` → ``filii``, ``eijciamus`` → ``eiiciamus``.
+- **Cross-Folio Continuity**: Opens mid-parenthesis ``circulo) ex eodem Centro...`` (healed cleanly with ``0029.rst``) and ends with a complete paragraph ``mobiles convertamus.`` (catchword ``De-``).

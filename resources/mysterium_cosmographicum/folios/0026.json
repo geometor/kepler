@@ -1,0 +1,21 @@
+{
+  "folio": "0026",
+  "page": "Tabella I (Copernican Orbs)",
+  "section": "01_cap_01",
+  "title": "Chapter I — Concordance of Copernican Hypotheses (Tabella I (Copernican Orbs))",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0026.g1.png",
+      "svg_file": "0026.g1.svg",
+      "bbox": [
+        0,
+        0,
+        3434,
+        4778
+      ],
+      "caption": "Tabella I — Copernican heliocentric orbital proportions and annual parallaxes (after Cap. I, fol. 0026)."
+    }
+  ]
+}

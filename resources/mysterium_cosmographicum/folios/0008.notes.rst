@@ -1,0 +1,34 @@
+Folio 0008 (Page 1, Sig. A2r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0007.rst``): Unnumbered verso poem *Lector Amice Salve* (catchword ``ILLV-``).
+- **Current Folio** (``0008.rst``): Page 1 (unnumbered recto opening the pagination, sig. ``A 2``, catchword ``culo``). Opens the *Epistola Dedicatoria* addressed to Baron Sigismund Friedrich von Herberstein, Captain of the Province of Styria, and the Five Ordinary Deputies (*Quinqueviri Ordinarii*) of the Illustrious Styrian Estates (*Domini N. N.*). Kepler presents the book promised seven months earlier as the true *Book of Nature* celebrated by St. Paul (Romans 1:20).
+- **Following Folio** (``0009.rst``): Page 2 (sig. A2v) — opens mid-word ``culo contemplentur.``, completing ``spe-`` as ``speculo``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+- **Library Stamp**: Top center bears the oval ``Eidgen. Sternwarte [ZÜRICH]`` rubber stamp.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Initial ``Q``**: An ornate foliate arabesque woodcut drop-cap ``Q`` (7 lines tall) opens ``QUOD ANTE SEPTEM MENSES``; not yet extracted into ``0008.json`` / ``0008.g1.png`` (ornamental initial, same block reused on folio ``0025`` for Caput II).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Salutation & Body Type**: The salutation header is set in centered Roman capitals/body type and italic small-caps; the entire *Epistola Dedicatoria* body (pp. 1–5) is set in italic type in the 1596 edition, transcribed here in standard upright body prose so that embedded Roman-type quotations (Scripture and Ovid on pp. 2 and 4) can be distinguished clearly in italics.
+- **Orthographic Regularizations (1596 Print → Normalized Latin)**:
+  - ``ILLVSTRIBVS`` → ``ILLUSTRIBUS``, ``STRENVIS`` → ``STRENUIS``, ``Lancovviz`` → ``Lancowiz`` (early modern double-v ``vv`` for ``w``; Lankowitz in Styria), ``con-silijs`` → ``consiliis``, ``Prouinciæ`` → ``Provinciae``, ``ILLVSTRIVM`` → ``ILLUSTRIUM``, ``ORDINVM QVINQVE-viris Ordinarijs`` → ``ORDINUM QUINQUEviris Ordinariis``, ``seruitia`` → ``servitia``.
+  - ``QVOD`` → ``QUOD``, ``vniuerſo`` → ``universo``, ``ſiue`` → ``sive``, ``nouitatem`` → ``novitatem``, ``vulgatur`` → ``vulgatur``, ``vtilitas`` → ``utilitas``.
+  - Ligatures ``æ``/``œ`` and long-s ``ſ`` normalized; grave accents stripped (``primùm`` → ``primum``, ``à`` → ``a``, ``quòd`` → ``quod``).
+  - Renaissance spellings preserved: ``preciosius``, ``Lubet``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``longeq́;`` → ``longeque``, ``vndiquaq́;`` → ``undiquaque``.
+  - Standard honorific placeholder ``N. N.`` (*Nomina Noscenda* / unnamed deputies) retained verbatim.
+- **Cross-Folio Hyphenation**: Ends mid-word ``vel spe-`` (catchword ``culo``), seamlessly joining ``culo contemplentur.`` on ``0009.rst`` as ``speculo`` during assembly.

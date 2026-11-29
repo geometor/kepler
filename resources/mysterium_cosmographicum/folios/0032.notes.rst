@@ -1,0 +1,28 @@
+Folio 0032 (Page 23, Sig. D1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0031.rst``): Page 22 — ends mid-word ``...dici aut fingi po-`` (catchword ``test:``).
+- **Current Folio** (``0032.rst``): Page 23 (running header ``CAPVT II.``, printed signature ``D``, catchword ``Satur-``). Contrasts Copernicus's *a posteriori* reasoning from phenomena (recalling his remark to Rheticus) with Kepler's *a priori* proof from Creation's archetype, invokes Pythagoras's elemental assignment of the five solids, and begins matching the polyhedra to planetary gaps—starting with the Tetrahedron (Pyramid) between Jupiter and Mars.
+- **Following Folio** (``0033.rst``): Page 24 — continues ``...distantiae Iupiter &`` / ``Saturnus. Huius enim...``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+- *Manuscript annotation (non-printed, early reader's hand)*: Right margin beside lines 6–7 reads ``Ecce Pytha: op?`` (or ``Esse Pytha: op?``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Corrections Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 24 prints ``deq́; quiete Telluris opinio.`` (prior draft erroneously transposed to ``deque Telluris quiete opinio.``); restored 1596 word order ``deque quiete Telluris opinio.``.
+  - Line 34 prints indicative ``maximam faciunt differentiam`` (prior draft erroneously read subjunctive ``faciant``); restored ``faciunt``.
+- **Typography, Greek & Abbreviations (1596 Print)**:
+  - Line 10 prints ``Pythagoram`` in italics (``*Pythagoram*``), linked here via ``:person:`Pythagoram <pythagoras>```.
+  - Verified Greek ``φαινομένοις`` (line 1) and ``κατάχρησις`` (line 31).
+  - Line 27 prints ``Tab: 1.`` with a colon abbreviation; normalized to ``Tab. 1.``.
+  - Expanded ``vtrumq;`` → ``utrumque``, ``deq́;`` → ``deque``.
+- **Cross-Folio Continuity**: Opens with ``test: quam...`` completing ``po-`` from ``0031.rst`` as ``potest:``, and ends mid-sentence ``...distantiae Iupiter &`` (catchword ``Satur-``) continuing seamlessly into ``0033.rst``.

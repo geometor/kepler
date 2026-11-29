@@ -1,0 +1,21 @@
+{
+  "folio": "0054",
+  "page": "44",
+  "section": "13_cap_13",
+  "title": "Chapter XIII — Computing the Planetary Orbs from the Solids (p. 44)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0054.g1.png",
+      "svg_file": "0054.g1.svg",
+      "bbox": [
+        352,
+        1616,
+        291,
+        362
+      ],
+      "caption": "Regular polyhedron circumsphere/insphere trigonometric derivation diagram (Cap. XIII, p. 44, fol. 0054)."
+    }
+  ]
+}

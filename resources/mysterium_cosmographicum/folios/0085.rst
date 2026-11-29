@@ -1,0 +1,31 @@
+:folio: 0085
+:page: 73
+:signature: K2r
+:book: Mysterium Cosmographicum
+:section: 20_cap_20
+:title: Chapter XX — Proportion of Motions to Orbs (p. 73)
+:language: la
+:kind: body
+:status: ok
+
+cum tertia, sic semidiameter circuli Mercurialis medii ad mediam Veneris. Hoc modo si in singulis opereris, atque provenientes binas distantias per numeros sinuum explices, sic ut semper superioris semidiameter sit sinus totus :
+
+.. list-table::
+   :header-rows: 1
+
+   * - proveniet semidiameter orbis
+     - At est in Copernico
+   * - ♃ 574
+     - 275 [#f_jup_572]_
+   * - ♂ 274
+     - 290
+   * - terrae 694
+     - 658
+   * - ♀ 762
+     - 719
+   * - ☿ 563
+     - 500
+
+Propius, ut vides, ad veritatem accessimus. Etsi vero dubito, an demonstrativa methodo, quod theorema instituerat, praxis ista divisae differentiae assecuta fuerit per omnia : tamen non omnino nihil in hisce numeris latere, credere me iubet alia numerandi methodus, qua ad eosdem numeros revolvar. Quia enim probabile est, fortitudinem motus cum distantiis esse in proportione : erit & hoc probabile, quod quilibet Planeta, quantum superat superiorem fortitudine motus, tantum superetur in distantia. Esto igitur, exempli gratia, Martis & distantia & virtus unitas. Igitur quota particula virtutis Martiae Tellus Marte fortior est : totam distantiae Martiae particulam amittet. Hoc facile fit per regulam falsi : pono namque radium Telluris ad Martium esse ut 694. ad 1000, Ergo, inquio, si amplitudo circuli per 1000. notata perambulatur a vi motrice Martia 687. diebus : perambulabitur eadem vi Martia, circulus minor, per 694. notatus, diebus 477. Iam quia certum est terrae circuitum esse non 477, sed 365 dierum : pergo per regulam inversam sic : dies 477 consumerentur a simplici vi Martia ; quantum de vi Martia consumit circuitum, 365 cum quadrante dierum per eundem ambitum, quem Mars conficeret 477. diebus? Nam dubium non est, quin fortior virtus requiratur quam est Martia. Provenit igitur supra integram vim Martiam adhuc :math:`\frac{306}{1000}` pars eiusdem virtutis. Et tantum Tellus Marte fortior est : debet igitur & tanto propior esse Soli ; nempe si Mars per 1000. a Sole recessit (distantia enim superioris semper est integrum quid) Tellus per 306. earum partium propior erit : & subtracto superiori 306. ab in-
+
+.. [#f_jup_572] *Erratum 1596 (p. 73)*: Editio princeps per metathesin typographicam ``275`` imprimit pro ``572`` (cf. tabulas pp. 71 et 75).

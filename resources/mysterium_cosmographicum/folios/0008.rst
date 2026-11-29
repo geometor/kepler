@@ -1,0 +1,13 @@
+:folio: 0008
+:page: 1
+:signature: A2r
+:book: Mysterium Cosmographicum
+:section: 00_dedicatoria
+:title: Epistola Dedicatoria — To Baron von Herberstein & Styrian Estates (p. 1)
+:language: la
+:kind: frontmatter
+:status: ok
+
+ILLUSTRIBUS GENEROSIS, NOBILISSIMIS ET STRENUIS, DOMINO SIGISMUNDO Friderico, Libero Baroni ab Herberstein, Neuperg, Guettenhaag, Domino in Lancowiz, Camerario & Dapifero Carinthiae haereditario, Caesareae Maiestati & serenissimo Archiduci Austriae, Ferdinando a consiliis: Capitaneo Provinciae Styriae: ET, DOMINIS N. N. ILLUSTRIUM STYRIAE ORDINUM QUINQUEviris Ordinariis, Viris amplissimis, Dominis meis clementibus & beneficis, salutem & mea servitia.
+
+QUOD ANTE SEPTEM MENSES promisi, opus doctorum testimonio pulchrum, & iucundum, longeque praeferendum annuis prognosticis: tandem aliquando Coronae vestrae sisto, Amplissimi Viri; Opus, inquam, exigua mole, labore modico, materia undiquaque mirabili. Nam sive quis antiquitatem spectet; tentata fuit ante bis mille annos a Pythagora; sive novitatem, primum nunc a me inter homines vulgatur. Placet moles? Nihil est hoc universo mundo maius neque amplius. Desideratur dignitas? Nihil preciosius, nihil pulchrius hoc lucidissimo Dei templo. Lubet secreti quid cognoscere? Nihil est aut fuit in rerum natura occultius; Solum hac in re non omnibus satisfacit, quod utilitas eius incogitantibus obscura est. Atqui hic est ille liber Naturae, tantopere sacris celebratus sermonibus; quem Paulus gentibus proponit, in quo Deum, ceu Solem in aqua vel spe-

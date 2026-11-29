@@ -1,0 +1,32 @@
+Folio 0082 (Page 70, Sig. I4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0081.rst``): Page 69 — opens Caput XX and closes cleanly ``tuus iam honos agitur.`` (catchword ``Primùm``).
+- **Current Folio** (``0082.rst``): Page 70 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``I4v``, catchword ``la qui-``). Cites Aristotle (*De Caelo* II.10) against Ptolemy's equal 1-year periods for Sun, Venus, and Mercury, shows Copernican periods increase strictly with radius, and presents the ruled staircase table proving that orbital periods grow faster than simple linear proportion to orbital circumference.
+- **Following Folio** (``0083.rst``): Page 71 — opens ``la, quibus superinscripti Planetae``, completing ``scrupu-`` as ``scrupula``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Corrections vs. Draft ``cap_20/la.rst``**:
+  - Line 3 of the 1596 print reads ``teste Arist. lib. 2. de Cœlo cap. 10. quàm κατὰ λόγον...`` (comparative ``quam`` paired with ``magis``); the draft ``cap_20/la.rst`` erroneously read ``quum``.
+  - Last line prints ``colummellarum`` (double ``m``, double ``l``), an obvious printer's slip for ``columellarum`` (confirmed by Kepler's own ``columellæ`` four lines later on p. 71, fol. ``0083``); emended to ``columellarum`` (draft ``cap_20/la.rst`` had erroneously substituted ``columnellarum``).
+- **Table Verification (Ruled Staircase Table)**:
+  - The 1596 print arranges the six planetary columns in a descending diagonal staircase with each planet's true sidereal period (in days and sixtieths, ``Dies scr.`` / ``dies scr.`` / ``di. sc.``) at the head of its column and the linearly scaled periods beneath. Every single numeric cell (21 values from ``10759 12`` down to ``87 58``) was verified directly against ``0082.png`` and matches accurately.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``namq;`` → ``namque`` (l. 7)
+  - ``semidiametrorū`` → ``semidiametrorum`` (l. 21)
+  - ``cuiusq;`` → ``cuiusque`` (l. 22)
+  - ``Arist.`` preserved as printed inside ``:person:`Arist. <aristotle>``` (l. 3).
+- **Orthographic & Glyph Regularizations**:
+  - ``Mercurij`` → ``Mercurii`` (l. 17), ``spacium`` preserved (l. 11), ``totâ sententiâ`` → ``tota sententia``, ``Hîc`` → ``Hic``.
+  - Greek quotation from Aristotle *De Caelo* II.10 verified directly from scan: ``κατὰ λόγον γίγνεσθαι τὰς ἑκάστου κινήσεις τοῖς ἀποστήμασι`` (with ``ου`` and ``στ`` ligatures).
+- **Cross-Folio Hyphenation**: Ends mid-word ``dierum scrupu-`` (catchword ``la qui-``), joining ``la, quibus`` on ``0083.rst`` as ``scrupula, quibus``.

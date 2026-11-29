@@ -1,0 +1,26 @@
+Folio 0010 (Page 3, Sig. A3r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0009.rst``): Page 2 — ends mid-word ``Quae igi-`` (catchword ``tur``).
+- **Current Folio** (``0010.rst``): Page 3 (running header ``DEDICATORIA.``, sig. ``A 3``, catchword ``go con-``). Defends the intrinsic joy of astronomical inquiry—likening the inquiring human mind to a songbird made to sing (*cantillet avicula*) and treating natural knowledge as spiritual nourishment (*cognitionis isthoc pabulo*)—and compares this rare cosmological feast to pheasant preferred over common goose by the palate of Apicius (*Apitii palatus*).
+- **Following Folio** (``0011.rst``): Page 4 (sig. A3v) — opens mid-word ``go conveniunt & principibus:``, completing ``vul-`` as ``vulgo``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Atq́;`` → ``Atque``, ``corpusq́;`` → ``corpusque``, ``potuq́;`` → ``potuque``, ``mortuoq́;`` → ``mortuoque``, ``tamq́;`` → ``tamque``, ``cœlorū`` → ``coelorum``, ``Neq́;`` → ``Neque`` (twice).
+- **Orthographic Regularizations (1596 Print → Normalized Latin)**:
+  - ``inuidere`` → ``invidere``, ``beauerit`` → ``beaverit``, ``auicula`` → ``avicula``, ``diuersum`` → ``diversum``, ``viuo`` → ``vivo``, ``prouidentiâ`` → ``providentia``, ``vti`` → ``uti``, ``vulgī`` → ``vulgi``, ``vllius`` → ``ullius``.
+  - ``ijs`` → ``iis``, ``Apitÿ`` → ``Apitii`` (Kepler's spelling of Marcus Gavius Apicius preserved).
+  - Ligatures ``æ``/``œ``, long-s ``ſ``, and Latin diacritics (``Imò``, ``quàm``, ``modò``, ``tantò``, ``quò``) normalized.
+  - Renaissance spellings preserved: ``caetera``, ``isthoc``.
+- **Cross-Folio Hyphenation**: Opens with ``tur inhumanitas,`` (completing ``igi-`` from ``0009.rst`` as ``igitur``) and ends mid-word ``Non eadem vul-`` (catchword ``go con-``, slightly rubbed at lower right), joining ``go conveniunt`` on ``0011.rst`` as ``vulgo``.

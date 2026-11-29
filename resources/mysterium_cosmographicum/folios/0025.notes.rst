@@ -1,0 +1,33 @@
+Folio 0025 (Page 18, Sig. C2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0024.rst``): Page 17 — ends mid-sentence ``undecimo Mundi orbe iam conficto, praestare`` (catchword ``conati``).
+- **Current Folio** (``0025.rst``): Page 18 (running header ``18   MYSTERII COSMOGRAPHICI``, unsigned verso ``C2v``, catchword ``Corpus``). Concludes **Chapter I** (``cap_01``, completing Earth's third motion in the colure of the equinoxes and presenting the fourth, 24-hour diurnal rotation that eliminates the starless tenth sphere ``ἄναστρος``, closing with the centered cross-reference ``Huc pertinet Tabella Prima & Secunda.``) and opens **Chapter II** (``cap_02``, marked with ``.. unit-break:: cap_02``, printed ``CAPVT II.`` with italic rubric ``*Primaria demonstrationis delineatio.*`` and ornate woodcut drop-cap ``Q`` in ``QVIBVS``), introducing Kepler's *a priori* geometric demonstration of the Copernican universe.
+- **Following Folios**: Bound immediately after p. 18 in the ETH-Bibliothek copy are the two tipped-in fold-out plates **Tabella I** (``0026.rst``, Copernican orbs) and **Tabella II** (``0027.rst``, Ptolemaic epicycles), assigned to ``cap_01`` by ``assemble.py``. Continuous *Caput II* prose resumes on **Page 19** (``0028.rst``, Sig. ``C3r``), opening ``Corpus erat id, quod initio Deus creavit:`` (matching the catchword ``Corpus`` on p. 18).
+
+Printed Marginalia (1596)
+-------------------------
+
+- None. (A faint early-modern reader's manuscript ink annotation ``4s motus`` appears in the left margin beside paragraph 2, ``Quartus denique motus...``, continuing the marginal numbering ``1s``–``3s`` on pp. 14 and 17; not part of the 1596 print.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Correction Against Prior Draft**:
+  - Line 13 explicitly prints ``imperturbatis magno miraculo motibus ſecundis`` (not ``imperturbis`` as in the prior draft); restored ``imperturbatis`` directly from the 1596 scan.
+- **Chapter Break & Heading**:
+  - Inserts ``.. unit-break:: cap_02`` between ``Huc pertinet Tabella Prima & Secunda.`` and ``CAPUT II.`` so automated assembly cleanly closes ``cap_01`` (before appending ``0026`` and ``0027``) and starts ``cap_02`` with the italic rubric ``*Primaria demonstrationis delineatio.*`` (leading ``CAPUT II.`` heading stripped automatically on assembly).
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 4: ``illiq́;`` → ``illique``.
+  - Line 22: ``credituq́ue`` → ``credituque``.
+  - Line 26: ``eamq́ue`` → ``eamque``.
+  - Line 31: ``atq;`` → ``atque``.
+- **1596 Orthography, Greek & Typography**:
+  - Greek ``ἄναστρος`` (line 15, printed with the Renaissance ``στ`` ligature) transcribed in standard Unicode ``ἄναστρος``.
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``ſaluat`` → ``salvat``, ``octauæ`` → ``octavae``, ``vltima`` → ``ultima``, ``vt`` → ``ut``, ``nouorum`` → ``novorum``, ``vno`` → ``uno``, ``vtrum`` → ``utrum``, ``vnam`` → ``unam``, ``verò`` → ``vero``, ``inuicem`` → ``invicem``, ``CAPVT`` → ``CAPUT``, ``QVIBVS`` → ``Quibus``, ``nouo`` → ``novo``, ``ouo`` → ``ovo``, ``breuitate`` → ``brevitate``), ligatures ``æ``/``œ``/``AE`` → ``ae``/``oe``/``Ae`` (note line 2 prints unligated ``AEquinoctiorum`` vs. ligated ``Æquinoctiorum`` in line 1), and stripped early-modern grave accents (``quòd``, ``faciliùs``, ``verò``, ``extrà``, ``modò``, ``à``).
+  - Preserved 1596 ampersands ``&`` and small-cap diagram label ``A`` (lines 19, 23, wired to ``0026.g1:A``).
+  - Line 28 ends with a heavily inked period after ``Secunda.`` (visually resembling a small colon); normalized to period ``Secunda.``.
+- **Cross-Folio Continuity**: Opens with ``conati sunt.`` (continuing ``praestare`` from ``0024.rst``); closes *Caput II*'s opening sentence ``...qua brevitate fieri poterit repetam.`` (catchword ``Corpus``, continuing seamlessly into ``0028.rst``).

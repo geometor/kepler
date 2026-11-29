@@ -1,0 +1,28 @@
+Folio 0047 (Page 37, Sig. E4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0046.rst``): Page 36 — opens *Caput XI* and ends mid-word ``vel imaginatione con-`` (catchword ``stantes``).
+- **Current Folio** (``0047.rst``): Page 37 (running header ``CAPVT II.`` [sic: erroneous numeral for ``CAPVT XI.``], unsigned recto, catchword ``appa-``). Completes the methodological defense of mathematical causes, defines the nested coaxial alignment of all five regular solids along an eleven-point polar axis through the Sun (explicitly referring to Tabula III of *Caput II*), and derives the equatorial plane of the Zodiac from the mid-square of the Octahedron.
+- **Following Folio** (``0048.rst``): Page 38 — continues ``quae prospicienti ex centro`` / ``apparent, versantur in eodem...``, presents the four zodiac-belt diagrams, and opens *Caput XII*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1596 Running-Header Typo**:
+  - Top running header misprints ``CAPVT II.`` instead of ``CAPVT XI.``.
+- **Emended 1596 Printer's Typos**:
+  - Line 17 prints ``Dedocaedron`` (transposed ``e``/``o``, same typo as p. 28); emended to ``Dodecaedron``.
+  - Line 18 prints ``seeundariorum`` (``e`` for ``c``); emended to ``secundariorum``.
+  - Line 20 prints ``basium dodecaedron`` (nominative/accusative instead of genitive); emended to ``basium dodecaedri``.
+- **Greek & Expanded Abbreviations (1596 Print)**:
+  - Verified Greek ``παράλληλον`` (line 17).
+  - Expanded ``nihilq́ue`` → ``nihilque``, ``Aduersarij`` → ``Adversarii``, ``illaq́ue`` → ``illaque``, ``vtriq;`` → ``utrique``, ``interstitijs`` → ``interstitiis``.
+- **Cross-Folio Continuity**: Opens with ``stantes respiciat.`` (completing ``con-`` from ``0046.rst`` as ``constantes``) and ends mid-clause ``quae prospicienti ex centro`` (catchword ``appa-``; joined seamlessly with ``0048.rst`` during assembly).

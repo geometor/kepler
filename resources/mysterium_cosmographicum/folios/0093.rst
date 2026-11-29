@@ -1,0 +1,44 @@
+:folio: 0093
+:page: 81
+:signature: L2r
+:book: Mysterium Cosmographicum
+:section: 23_cap_23
+:title: Chapter XXIII — Beginning & End of the World and Platonic Year (p. 81)
+:language: la
+:kind: body
+:status: ok
+
+.. list-table::
+   :widths: 15 15 15
+
+   * - ♄
+     - 0
+     - ♈
+   * - ♃
+     - 0
+     - ♈
+   * - ♂
+     - 0
+     - ♈
+   * - ☋
+     - 0
+     - ♈
+   * - ☽
+     - 0
+     - ♑
+   * - ☊
+     - 0
+     - ♎
+   * - ♀
+     - 0
+     - ♎
+   * - ☿
+     - 0
+     - ♎
+   * - ☉
+     - 0
+     - ♎
+
+Vult hoc veterum authoritas, Mundum in Autumno creatum, & ratio ipsa ex Copernico, ut Tellus sub eodem initio stet, quo reliqui. Apparebunt igitur superiores in ♈, inferiores & ☉ in ♎, Luna cum circa terram sit neque in ♈, neque in ♎ competit, ne turbet numerum ternarium superiorum & inferiorum. Et sole occidente (sic enim conditus mundus est) nocti nullibi rectius dominatur, quam ex medio coeli, quod est 0. ♑. Sicque poterit in epicycli summa abside consistere. Et quia orbis eius adventitius est, sortiatur & ipsa adventitium & peculiarem situm principii. Lunationes etiam eius nobilitas & fama inter homines, lunationumque potissima quadrans. Caput autem in libram, et caudam in Arietem refero, ut sit in rationali situ cum Luna, absque Ecclipsi tamen : & ut Luna sit in maximo limite boreo. Erit igitur terra oculari etiam positu media inter stellas, sicut orbis eius inter orbes medium locum certo Dei consilio obtinuit, quia omnia propter hominem. Quod si Solem etiam hic in ♈ loces : erit ♄ in ♎, & ☽ in ♋. & reliqua similiter. Sumendi autem motus medii, nam hos in principio cursus, veros esse convenit, nempe ab absidibus. Haec palma in medio posita, quam aut similem si quis aut ex calculo aut ex restauratione Astronomiae adeptus fuerit, is phyllida solus habebit. Haec de initio.
+
+Finem motui nullum cum ratione statui, nullumque fore Platonicum annum ex postulato uno probabo. Detur namque eccentricitatem esse cum orbe in proportione rationali : erunt igitur orbium radii invicem irrationales, quia habent se, ut inscripti & circumscripti corporibus, qui irrationales sunt, quia sequuntur ex ratione subtensae in quadrato, & sectionis secundum extremum &

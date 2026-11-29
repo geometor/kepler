@@ -1,0 +1,26 @@
+:folio: 0089
+:page: 77
+:signature: K4r
+:book: Mysterium Cosmographicum
+:section: 21_cap_21
+:title: Cap 21–Cap 22 (p. 77)
+:language: la
+:kind: body
+:status: ok
+
+Aequalitas haec est, quod in remotis a terra ad medias distantias proxime acceditur : in vicinis Marte & Venere, motoria distantia utrinque vicinior est terrae, quam Copernicana media.
+
+Vides etiam nusquam, nec excludi loco suo corpus, neque ordinem turbari, sed ad minimum, hiatum tantum inter medias distantias patere, qui corpus recipiat. Ut si quis maxime motorias hasce pro optime demonstratis acceptare velit (quo de dubitatur tamen) is modum fortassis interpositionis corporum tollat, interpositionem ipsam non tollat. Fere enim indicant motoriae, quasi duo exteriora similia similiter inter medias intersint, duo interiora similia inter mediam & extremam, nempe dodecaedron ab ima Martis ad mediam Terrae, Icosaedron a media Terrae ad summam Veneris. Tetraedron vero etiam suis fruatur privilegiis, atque inter utramque extremam intersit. Verum haec omnia suo loco censeantur, nempe ex incertis extructa numeris motoriarum, nec in alium finem, quam ut extimulentur alii ad conciliationem : ad quam viam praeivi.
+
+.. unit-break:: cap_22
+
+CAPUT XXII.
+-----------
+
+*Planeta cur super aequantis centro aequaliter moveatur.*
+
+Didicisti modo, Lector, etiam imperfecta cognoscere, quo minus metuo, te ultimam hanc & frigidam catastrophen explosurum. Ultimo autem referre volui, cum quia ultimo loco habeo : tum quia cum motibus cohaeret, nec expediri sine XX. capite potest, quamvis ad XIIII. proprie pertineat, uti ibi monitus es.
+
+Cum hanc figuralem coelorum proportionem :person:`Maestlini <maestlin>` censurae subiecissem [#f_tab4_cap14]_ : is me de superiorum epicycliis monuit, quos :person:`Copernicus <copernicus>` loco aequantium introduxit, quique duplo maiorem efficiant orbi spissitudinem, quam Planetae ascensus descensusque requirit. Et in inferioribus quidem alii motus sunt, quibus Planeta ad omnem illius epicycli altitudinem evehitur, ad omnem eius humilitatem descendit, unde in illis pro eccentrepicyclo eccentrus eccentri a Copernico assumptus est : in Mercurio vero peculiaris quaedam diameter, per quam accedit & recedit a Sole. Simi-
+
+.. [#f_tab4_cap14] *Marginalis (1596, p. 77)*: Vide Tabulam. IIII. cap. XIIII.

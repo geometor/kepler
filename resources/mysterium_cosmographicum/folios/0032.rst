@@ -1,0 +1,15 @@
+:folio: 0032
+:page: 23
+:signature: D1r
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (p. 23)
+:language: la
+:kind: body
+:status: ok
+
+test: quam, quod ea, quae :person:`Copernicus <copernicus>` ex φαινομένοις, ex effectibus, ex posterioribus, quasi caecus baculo gressum firmans (ut ipse :person:`Rhetico <rheticus>` dicere solitus est) felici magis quam confidenti coniectura constituit, atque ita sese habere credidit, ea inquam omnia rationibus a priori, a causis, a Creationis idaea deductis rectissime constituta esse deprehendantur.
+
+Nam si quis philosophicas istas rationes, sine rationibus, & solo risu excipere atque eludere voluerit: propterea quod novus homo sub finem seculorum, tacentibus illis Philosophiae luminibus antiquis, philosophica ista proferam: illi ego ducem, autorem & praemonstratorem ex antiquissimo seculo proferam :person:`Pythagoram <pythagoras>`: cuius multa in scholis mentio, quod cum praestantiam videret quinque Corporum, simili plane ratione ante bis mille annos, qua nunc ego, Creatoris cura non indignum censuerit ad illa respicere: atque rebus mathematicis physice, & ex sua qualibet proprietate accidentaria censitis, res non mathematicas accommodaverit. Terram enim Cubo aequiparavit, quia stabilis uterque, quod tamen de cubo non proprie dicitur. Coelo Icosaedrum dedit, quia utrumque volubile: Igni Pyramida, quia haec volantis igniculi forma: reliqua duo corpora inter aerem & aquam distribuit, propter similem utrinque cum vicinis cognationem. Sed enim :person:`Copernicus <copernicus>` illi viro defuit, qui prius, quid esset in mundo, diceret: absque eo non fuisset, dubium non est, quin quare esset, invenisset, atque haec coelorum proportio tam nota nunc esset, quam ipsa quinque corpora; tam item recepta, quam hoc temporum decursu invaluit illa de Solis motu, deque quiete Telluris opinio.
+
+Verum age vel tandem experiamur, utrum inter orbes :person:`Copernici <copernicus>` sint istae corporum proportiones. Ac initio rem crassiuscule censeamus. Maxima distantiarum differentia in Copernico est inter Iovem & Martem: Ut vides in explicatione hypothesium Tab. 1. & infra cap. 14. & 15. Martis enim distantia a Sole non aequat tertiam partem Ioviae. Quaeratur igitur corpus, quod maximam facit differentiam inter orbem circumscriptum & inscriptum (concedatur nobis haec κατάχρησις cavum pro solido censendi) quod est Tetraedrum sive Pyramis. Est igitur inter Iovem & Martem Pyramis. Post hos maximam faciunt differentiam distantiae Iupiter &

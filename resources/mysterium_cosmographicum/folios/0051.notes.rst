@@ -1,0 +1,35 @@
+Folio 0051 (Page 41, Sig. F2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0050.rst``): Page 40 — ends mid-word ``a decangulo reliquo-`` (catchword ``rum``).
+- **Current Folio** (``0051.rst``): Page 41 (running header ``CAPVT XII.``, printed signature ``F 2``, catchword ``donec``). Pairs the three perfect consonances with Cube, Tetrahedron, and Octahedron and the two imperfect pairs with Dodecahedron and Icosahedron, famously naming the **Two Treasures of Geometry** (*duos Geometriae thesauros*: the Pythagorean theorem, Euclid I.47, and extreme-and-mean-ratio / golden section, Euclid II.11 & VI.30), then bends the monochord string into a circle to map the fifth (``1/3`` string) to the inscribed equilateral triangle (Tetrahedron) and debate assigning the fourth and octave to Cube and Octahedron.
+- **Following Folio** (``0052.rst``): Page 42 — completes the sentence ``...ducas tamdiu,`` / ``donec in primum punctum redeas, fiet quadrangulum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Unextracted Diagram (1596 Scan)
+-------------------------------
+
+One inline woodcut on ``0051.png`` is not yet extracted into ``0051.json`` / ``0051.g1.{png,svg}``:
+
+- **Circle with Inscribed Equilateral Triangle** (right inset beside lines 29–31, ``Remanent igitur Cubo & / Octaedro octaua & quarta dictae, tertia & septima in or- / dine.``): Illustrates bending the monochord string into a circle divided at ``1/3`` (the perfect fifth), forming an equilateral triangle whose apex faces the opposite side just as a tetrahedron's vertex faces its opposite triangular base.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Correction Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 23 prints ``quia in ea minor portio est 1/3 pars integræ`` (prior draft erroneously read genitive ``partis integrae``); restored nominative ``pars integrae``.
+  - Removed modern editorial boldface (``**Geometriae thesauros**`` etc.) and injected ``(:just:`I.47`)`` / ``(:term:`sectio divina`)`` commentary tags absent from the 1596 Latin print.
+- **Emended 1596 Printer's Typo**:
+  - Line 3 prints ``acommodare`` (omitted second ``c``); emended to ``accommodare``.
+- **Typography & Expanded Abbreviations (1596 Print)**:
+  - Lines 24–25 wrap ``ag- / emus`` tightly beside the stacked fraction ``1/3`` (with ``ag`` slightly elevated above ``f`` of ``si`` on line 25).
+  - Line 31 prints ``dine .Sed`` with space before period; normalized to ``dine. Sed``.
+  - Expanded ``concordijs`` → ``concordiis``.
+- **Cross-Folio Continuity**: Opens with ``rum duorum corporum`` (completing ``reliquo-`` from ``0050.rst`` as ``reliquorum``) and ends mid-sentence ``usque aliam ducas tamdiu,`` (catchword ``donec``; joined seamlessly with ``0052.rst`` during assembly).

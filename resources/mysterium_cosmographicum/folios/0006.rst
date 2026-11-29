@@ -1,0 +1,33 @@
+:folio: 0006
+:page: [i]
+:signature: A1r
+:book: Mysterium Cosmographicum
+:section: 00_title
+:title: Title Page — Prodromus Dissertationum Cosmographicarum (Tübingen, 1596)
+:language: la
+:kind: frontmatter
+:status: ok
+
+Prodromus
+=========
+
+*DISSERTATIONUM COSMOGRAPHICARUM, CONTINENS MYSTERIUM COSMOGRAPHICUM,*
+
+DE ADMIRABILI PROPORTIONE ORBIUM COELESTIUM, DEQUE CAUSIS coelorum numeri, magnitudinis, motuumque periodicorum genuinis & propriis,
+
+*DEMONSTRATUM, PER QUINQUE* regularia corpora Geometrica,
+
+A
+
+*M. IOANNE KEPLERO, WIRTEMbergico, Illustrium Styriae provincialium Mathematico.*
+
+| Quotidie morior, fateorque: sed inter Olympi
+|    Dum tenet assiduas me mea cura vias:
+| Non pedibus terram contingo: sed ante Tonantem
+|    Nectare, divina pascor & ambrosia.
+
+*Addita est erudita NARRATIO M. GEORGII IOACHIMI RHETICI, de Libris Revolutionum, atque admirandis de numero, ordine, & distantiis Sphaerarum Mundi hypothesibus, excellentissimi Mathematici, totiusque Astronomiae Restauratoris D. NICOLAI COPERNICI.*
+
+| TUBINGAE.
+| Excudebat Georgius Gruppenbachius,
+| ANNO M. D. XCVI.

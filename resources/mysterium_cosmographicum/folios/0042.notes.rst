@@ -1,0 +1,23 @@
+Folio 0042 (Page 32, Sig. E1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0041.rst``): Page 31 — ends mid-sentence ``Icosaedron Dodecaedri`` (catchword ``obtu-``).
+- **Current Folio** (``0042.rst``): Page 32 (running header ``MYSTERII COSMOGRAPHCI`` [sic], unsigned verso, catchword ``CAPVT``). Spans the close of **Chapter VII** (``cap_07``) and the entire text of **Chapter VIII** (``cap_08``, marked with ``.. unit-break:: cap_08``, printed ``CAPVT VIII.`` with ornamental woodcut drop-cap ``Q`` in ``QVOD``), giving six architectural and symmetry reasons why the two polyhedral orders face outward with their heads (Cube toward the fixed stars, Octahedron toward the Sun) and meet heel-to-heel at Earth's orb via the many-faced Dodecahedron and Icosahedron. The closing six lines taper into a decorative *cul-de-lampe*.
+- **Following Folio** (``0043.rst``): Page 33 — opens *Caput IX*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1596 Running-Header Typo**:
+  - Top running header prints ``MYSTERII COSMOGRAPHCI`` (omitting the ``I`` before ``CI`` in ``COSMOGRAPHICI``).
+- **Expanded Abbreviations (1596 Print)**:
+  - ``mūdi`` → ``mundi``, ``Atq;`` → ``Atque``, ``vtrinq;`` → ``utrinque``, ``deniq;`` → ``denique``, ``vtrumq;`` → ``utrumque``.
+- **Cross-Folio Continuity**: Opens with ``obtusum.`` completing ``0041.rst`` and closes *Caput VIII* completely on ``discederent.`` (catchword ``CAPVT``).

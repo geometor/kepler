@@ -1,0 +1,25 @@
+Folio 0045 (Page 35, Sig. E3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0044.rst``): Page 34 — ends ``in foecunditate mediocris.`` (catchword ``Iouis``).
+- **Current Folio** (``0045.rst``): Page 35 (running header ``CAPVT IX.``, printed signature ``E 3``, catchword ``Tres``). Spans the close of **Chapter IX** (``cap_09``, face-count stability vs. volatility, Virgilian allusion *Varium & mutabile semper foemina*, the Octahedron's smooth rolling axis, and Mars vs. Venus edge/face economy) and the opening of **Chapter X** (``cap_10``, marked with ``.. unit-break:: cap_10``, printed ``CAPVT X.`` with ornamental woodcut drop-cap ``I`` in ``INFINITVM``), deriving the sexagesimal astronomical numbers ``6``, ``12``, and ``60`` from the combinatorial counts of the five regular solids (beginning with ``Unus`` and ``Duo``).
+- **Following Folio** (``0046.rst``): Page 36 — continues the numerical catalog from ``Tres`` through ``Sexaginta`` and opens *Caput XI*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Correction Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 19 prints ``sacrosq́; eorum nu- / meros, 6. 12. 60.`` (prior draft dropped the word ``eorum``); restored ``sacrosque eorum numeros, 6. 12. 60.``.
+- **Orthography & Expanded Abbreviations (1596 Print)**:
+  - Line 1 prints single-``l`` ``tranquilitas``; normalized to ``tranquillitas``.
+  - Preserved 1596 abbreviation ``sc.`` (``scilicet``), ``quomodocunque``, and ``foemina``.
+  - Expanded ``Mercurij`` → ``Mercurii``, ``sacrosq́;`` → ``sacrosque``, ``sexagenarij`` → ``sexagenarii``.
+- **Cross-Folio Continuity**: Ends on a complete paragraph ``Duae eiusmodi similitudines.`` (catchword ``Tres``).

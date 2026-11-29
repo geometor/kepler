@@ -1,0 +1,34 @@
+Folio 0013 (Page 6, Sig. A4v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0012.rst``): Page 5 — closes the *Epistola Dedicatoria* (*Idibus Maii*, 1596; no catchword).
+- **Current Folio** (``0013.rst``): Page 6 (centered page numeral ``6.``, heading ``PRÆFATIO AD LECTOREM.``, catchword ``natuum``). Opens the *Praefatio ad Lectorem*: states the core thesis of the five regular solids, recounts Kepler's student years at Tübingen six years earlier under Michael Mästlin, his disputation on the Earth's first motion, his move to Graz succeeding Georg Stadius (*p. m.*), his devotion to the inquiry in 1595 (*Anno, &c. 95*), his Trinitarian analogy of the stationary cosmos (Sun, fixed stars, intermediate space), and his initial unsuccessful numerical trials.
+- **Following Folio** (``0014.rst``): Page 7 (sig. B1r) — opens mid-word ``natuum commemoratio``, completing ``co-`` as ``conatuum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+- **Historical Reader Mark (ETH-Bibliothek Zürich RAR 1367:1)**: Early ink/pencil underlining beneath the Virgilian quotation (*Aeneid* IV.175) ``Mobilitate viget, viresq́; acquirit eundo``.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Initial ``P``**: Ornate foliate arabesque woodcut drop-cap ``P`` (6 lines tall) opens ``PROPOSITVM EST MIHI``; not yet extracted into ``0013.json`` / ``0013.g1.png``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Lines 34 and 38 both print ``Copornico`` (``o`` for ``e``: ``in Copornico dissideret`` and ``à Copornico proditæ sunt``); both emended to ``Copernico``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``vfq́;`` → ``usque``, ``Iamq́;`` → ``Iamque``, ``accuratā disputationē`` → ``accuratam disputationem``, ``Atq́;`` → ``Atque``, ``viresq́;`` → ``viresque``, ``quantumq́;`` → ``quantumque``, ``nihilq́;`` → ``nihilque``, ``quodq́;`` → ``quodque``.
+  - Standard scholarly abbreviations preserved: ``M.`` (*Magistro*), ``p. m.`` (*piae memoriae*, referring to Georg Stadius), ``&c. 95`` (1595), ``S. Spiritu`` (*Sancto Spiritu*).
+- **Greek & Orthography**:
+  - Polytonic Greek ``παρέργως`` (*as a side-pursuit*) preserved verbatim.
+  - ``V``/``U``, ``u``/``v``, ``æ``/``œ``, ``ij`` → ``ii`` (``studijs`` → ``studiis``, ``intermedij`` → ``intermedii``), long-s ``ſ`` → ``s``, and Latin grave accents normalized.
+  - Renaissance spellings preserved: ``Graetium`` (Graz), ``ocium``, ``Terrae volutione``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``variorum co-`` (catchword ``natuum``), seamlessly joining ``natuum commemoratio`` on ``0014.rst`` as ``conatuum``.

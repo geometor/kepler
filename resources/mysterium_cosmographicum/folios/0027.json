@@ -1,0 +1,21 @@
+{
+  "folio": "0027",
+  "page": "Tabella II (Ptolemaic Epicycles)",
+  "section": "01_cap_01",
+  "title": "Chapter I — Concordance of Copernican Hypotheses (Tabella II (Ptolemaic Epicycles))",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0027.g1.png",
+      "svg_file": "0027.g1.svg",
+      "bbox": [
+        0,
+        0,
+        3248,
+        5001
+      ],
+      "caption": "Tabella II — Ptolemaic epicycles and arcs of prosthaphaeresis (after Cap. I, fol. 0027)."
+    }
+  ]
+}

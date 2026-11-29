@@ -1,0 +1,27 @@
+Folio 0065 (Page 53, Sig. G4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0064.rst``): Page 52 — ends at the foot of the four-column distance table (catchword ``Hæ di-``).
+- **Current Folio** (``0065.rst``): Page 53 (running header ``CAPVT XV.   53``, unsigned fourth recto ``G4r``, catchword ``luris``). Concludes **Chapter XV** with the comparative table of maximum elongations (Venus, Mercury) and apogee prosthaphaereses (Saturn, Jupiter, Mars) across three models (polyhedra excluding Moon, heliocentric Copernicus, and polyhedra including Moon) with signed differences; then opens **Chapter XVI** (*De Luna peculiare monitum, & de materia corporum & orbium*, marked with ``.. unit-break:: cap_16`` and woodcut drop-cap ``N``).
+- **Following Folio** (``0066.rst``): Page 54 — completes mid-word ``tel-`` / ``luris, quod est Orbis Lunae centrum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1596 Print Typo in Arc Table Preserved Diplomatically**:
+  - In the ``♂`` (Mars) row, Differentia II prints ``+ 0. 20`` between ``Ex Copernico 37 22`` and ``Ex corporibus adiuncta Luna 37 52``. Arithmetically ``37° 52' - 37° 22' = + 0° 30'``, and Kepler himself states ``Marti apposui 30'`` on page 58 (``0070.rst``). The 1596 reading ``+ 0 20`` is preserved diplomatically in the table and flagged here as a 1596 typesetter's error for ``+ 0 30``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 21: ``scrupulū`` → ``scrupulum``.
+- **1596 Orthography Preserved**:
+  - Lines 31 and 33 vary between ``hemisphærium`` and ``hæmisphærio`` within the same sentence; preserved diplomatically as ``hemisphaerium`` and ``haemisphaerio``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``ijs`` → ``iis``, ``Mercurij`` → ``Mercurii``, ``Iouis`` → ``Iovis``, ``proueniunt`` → ``proveniunt``, ``vtrinque`` → ``utrinque``, ``vtut`` → ``utut``, ``mouet`` → ``movet``, ``vt`` → ``ut``, ``veriùs`` → ``verius``, ``conuenire`` → ``convenire``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``porrò`` → ``porro``, ``verò`` → ``vero``, ``à`` → ``a``, ``exclusâ Lunâ`` → ``exclusa Luna``, ``adiunctâ`` → ``adiuncta``, ``sincerè`` → ``sincere``, ``eiectâ`` → ``eiecta``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``ipsum corpus tel-`` (catchword ``luris``); preserved verbatim so automated assembly heals ``tel-`` + ``luris`` → ``telluris`` across ``0065.rst`` / ``0066.rst``.

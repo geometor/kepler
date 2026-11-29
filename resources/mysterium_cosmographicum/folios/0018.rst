@@ -1,0 +1,22 @@
+:folio: 0018
+:page: 11
+:signature: B3r
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Caput I — Defense of Copernican Hypotheses (p. 11)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT I.
+========
+
+*QUIBUS rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici.*
+
+ETSI pium est, statim ab initio huius de Natura disputationis videre, an nihil Sacris Literis contrarium dicatur: intempestivum tamen existimo, eam controversiam hic movere, prius atque solliciter. Illud in genere promitto, nihil me dicturum, quod in Sacras Literas iniurium sit, & si cuius :person:`Copernicus <copernicus>` mecum convincatur, pro nullo habiturum. Atque ea mens mihi semper fuit, inde a quo Copernici Revolutionum libros cognoscere coepi.
+
+Cum igitur hac in parte nulla religione impedirer, quo minus Copernicum, si consentanea diceret, audirem: primam fidem mihi fecit illa pulcherrima omnium, quae in coelo apparent, cum placitis Copernici consensio: ut qui non solum motus praeteritos ex ultima antiquitate repetitos demonstraret, sed etiam futuros antea, non quidem certissime, sed tamen longe certius, quam :person:`Ptolemaeus <ptolemy>`, Alphonsus, & caeteri, diceret. Illud autem longe maius, quod quae ex aliis mirari discimus, eorum solus Copernicus pulcherrime rationem reddit, causamque admirationis, quae est ignoratio causarum, tollit. Nunquam id facilius docuero Lectorem, quam si ad Narrationem :person:`Rhetici <rheticus>` legendam illi author & persuasor existam. Nam ipsos Copernici libros Revolutionum legere non omnibus vacat.
+
+Atque hoc loco nunquam assentiri potui illis, qui freti exemplo accidentariae demonstrationis, quae ex falsis praemissis necessitate Syllogistica verum aliquid infert. Qui, inquam, hoc exemplo freti contendebant, fieri posse, ut falsae sint, quae Copernico placent hypotheses, & tamen ex illis vera φαινόμενα tanquam ex genuinis principiis sequantur.
+
+Exemplum enim non quadrat. Nam ista sequela ex falsis praemissis fortuita est, & quae falsi natura est, primum atque alii rei cognatae accommodatur, seipsam prodit: nisi sponte concedas argumentatori illi, ut infinitas alias falsas propositiones assumat, nec

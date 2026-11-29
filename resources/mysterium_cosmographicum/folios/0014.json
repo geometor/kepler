@@ -1,0 +1,21 @@
+{
+  "folio": "0014",
+  "page": "7",
+  "section": "00_praefatio",
+  "title": "Praefatio ad Lectorem — Hypothetical Planets & Sine Quadrant (p. 7)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0014.g1.png",
+      "svg_file": "0014.g1.svg",
+      "bbox": [
+        656,
+        1096,
+        998,
+        934
+      ],
+      "caption": "Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+Folio 0074 (Page 62, Sig. H4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0073.rst``): Page 61 — ends mid-word ``& alibi sic le-`` (catchword ``git,``).
+- **Current Folio** (``0074.rst``): Page 62 (running header ``62   MYSTERII COSMOGRAPHICI``, unsigned verso ``H4v``, catchword ``dam-``). Defends Copernicus's pragmatic tolerance of small observational imperfections (citing Mästlin's documentation and noting that otherwise neither Ptolemy's *Almagest*, Copernicus's *De Revolutionibus*, nor Reinhold's *Prutenic Tables* would ever have been published), then introduces the fourth excuse from Mästlin's Tabella V: Copernicus never anticipated a heliocentric dissection (*analysis*) of planetary aphelia, comparing it to demanding exact pupil proportions in a miniature portrait.
+- **Following Folio** (``0075.rst``): Page 63 — completes mid-word ``quo-`` / ``dammodo repraesentaret``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Line 10 prints ``incurrerere`` (syllable dittography); emended to ``incurrere``.
+  - Line 22 prints ``enccentrici-tates`` (intrusive ``n``); emended to ``eccentricitates``.
+- **Greek Verification**:
+  - Line 16: ``σφάλματα``; line 19: ``μεγάλην σύνταξιν`` and ``τῶν ἀνελιττουσῶν`` (expanding 1596 ``ου`` ligature ``Ȣ``); line 26: ``ἀφηλίων``; line 27: ``ἀναλύσει``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vt`` → ``ut``, ``ijs`` → ``iis``, ``vtatur`` → ``utatur``, ``vnde`` → ``unde``, ``nouæ`` → ``novae``, ``breuitatis`` → ``brevitatis``, ``ignaui`` → ``ignavi``, ``abijcere`` → ``abiicere``, ``obseruandi`` → ``observandi``, ``vbique`` → ``ubique``, ``alijs`` → ``aliis``, ``inuentorum`` → ``inventorum``, ``diuina`` → ``divina``, ``putauit`` → ``putavit``, ``viuum`` → ``vivum``, ``parua`` → ``parva``, ``euidentiora`` → ``evidentiora``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``eò`` → ``eo``, ``ampliùs`` → ``amplius``, ``à`` → ``a``, ``tantùm`` → ``tantum``, ``consultò`` → ``consulto``, ``quòd`` → ``quod``, ``quodammodò`` → ``quodammodo``, ``quàm`` → ``quam``, ``modò`` → ``modo``, ``propè`` → ``prope``).
+- **Cross-Folio Hyphenation**:
+  - Opens with ``git, ut iis``, completing ``sic le-`` from ``0073.rst`` as ``legit,``.
+  - Ends mid-word ``quae sunt evidentiora, quo-`` (catchword ``dam-``); preserved verbatim to heal cleanly to ``quodammodo`` with ``0075.rst``.

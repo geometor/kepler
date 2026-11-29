@@ -84,3 +84,65 @@ def test_strena_compiled_tracks_have_zero_split_words_and_pure_historical_plates
     sec3_en = (strena_dir / "sec_03" / "index.rst").read_text(encoding="utf-8")
     for token in (":g:`A <0031.g1:A>`", ":g:`B <0031.g1:B>`", ":g:`E <0032.g1:E>`"):
         assert token in sec3_en
+
+
+def test_mysterium_structure_audit_and_dry_run_assembly() -> None:
+    report = assemble_edition("mysterium_cosmographicum", repo_root=PROJECT_ROOT, write=False)
+    audit = report["audit"]
+
+    assert audit["has_structure_map"] is True
+    assert audit["total_scans"] == 194
+    assert audit["content_folios"] == 90
+    assert audit["non_content_folios"] == 104
+    assert audit["unmapped_scans"] == []
+    assert audit["missing_scans"] == []
+    assert audit["missing_rst"] == []
+    assert audit["missing_notes"] == []
+    assert audit["total_graphics"] == 14
+    assert audit["missing_crops"] == []
+    assert audit["missing_svgs"] == []
+    assert audit["ok"] is True
+
+    unit_ids = [u["unit_id"] for u in report["units"]]
+    assert unit_ids == [
+        "mysterium_cosmographicum/dedicatoria",
+        "mysterium_cosmographicum/praefatio",
+        *(f"mysterium_cosmographicum/cap_{i:02d}" for i in range(1, 24)),
+    ]
+
+
+def test_mysterium_compiled_tracks_purity_and_key_recoveries() -> None:
+    mc_dir = PROJECT_ROOT / "docsrc" / "mysterium_cosmographicum"
+    split_word_re = re.compile(r"[A-Za-z]-\s*\n+\s*\.\.\s+folio::")
+
+    units = ("dedicatoria", "praefatio", *(f"cap_{i:02d}" for i in range(1, 24)))
+    for unit in units:
+        for fname in ("index.rst", "la.rst"):
+            txt = (mc_dir / unit / fname).read_text(encoding="utf-8")
+            assert not split_word_re.search(txt), f"Split word across folio break in {unit}/{fname}"
+            assert "/_static/figures/fig0" not in txt, (
+                f"Modern explanatory diagram should live in summary.rst, not {unit}/{fname}"
+            )
+
+        notes_txt = (mc_dir / unit / "notes.rst").read_text(encoding="utf-8")
+        assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
+        assert "Primary-Source Folio Traceability" in notes_txt
+
+    # Key 1596 scan recoveries verified in compiled Latin tracks
+    cap1_la = (mc_dir / "cap_01" / "la.rst").read_text(encoding="utf-8")
+    assert "demonstravit, & quod ex eo" in cap1_la
+    assert "adiunctis parallelis schematibus" in cap1_la
+
+    cap5_la = (mc_dir / "cap_05" / "la.rst").read_text(encoding="utf-8")
+    assert "& alicubi" in cap5_la
+
+    cap12_la = (mc_dir / "cap_12" / "la.rst").read_text(encoding="utf-8")
+    assert "Quater tria decies faciunt summam centum & viginti." in cap12_la
+
+    cap15_la = (mc_dir / "cap_15" / "la.rst").read_text(encoding="utf-8")
+    assert "23345" in cap15_la and "H B T" in cap15_la and "4 39 ♑" in cap15_la
+
+    # Verify split-folio graphic routing on 0068 (0068.g1 routes to cap_17, not cap_16)
+    assert not (mc_dir / "cap_16" / "0068.g1.png").exists()
+    assert (mc_dir / "cap_17" / "0068.g1.png").is_file()
+    assert (mc_dir / "cap_17" / "0068.g1.svg").is_file()

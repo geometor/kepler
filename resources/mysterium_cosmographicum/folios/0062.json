@@ -1,0 +1,21 @@
+{
+  "folio": "0062",
+  "page": "Tabella V (ad p. 51)",
+  "section": "15_cap_15",
+  "title": "Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (Tabella V (ad p. 51))",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0062.g1.png",
+      "svg_file": "0062.g1.svg",
+      "bbox": [
+        0,
+        0,
+        4050,
+        4581
+      ],
+      "caption": "Tabella V — Eccentric planetary centers for Ptolemy (AD 140) and Copernicus (AD 1525) (Cap. XV, fol. 0062)."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+:folio: 0074
+:page: 62
+:signature: H4v
+:book: Mysterium Cosmographicum
+:section: 18_cap_18
+:title: Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 62)
+:language: la
+:kind: body
+:status: ok
+
+git, ut iis eo commodioribus utatur ad extruendum calculum, unde in tempore horas, in arcubus quadrantes graduum & amplius interdum negligere vel mutare nulla illi religio. Alicubi, ut in mutata eccentricitate Martis & Veneris, sinus etiam discrepantes a veritate acceptat, tantum ideo, quia parumper ad eos, quos optat, digitum intendunt. Multa quae ex ipsius confessione emendanda fuissent, integra & sincera ex :person:`Ptolemaeo <ptolemy>` depromit, mutatis caeteris similibus: atque iis postea fundamenta novae Astronomiae extruit. Quorum omnium mihi plurima documenta dedit :person:`Maestlinus <maestlin>`; quae brevitatis causa mitto ascribere. Atque adeo in reprehensionem incurrere iure videretur: nisi consulto fecisset, eo quod praestaret, imperfectam quodammodo habere Astronomiam, quam penitus nullam. Nam eiusmodi quidem difficultates occurrent, dum sidera current: quas superare, & non impeditum ad constitutionem scientiae cum minimo damno aspirare, ut ausus est :person:`Copernicus <copernicus>`, id viri fortis est; ignavi subterfugere, timidi desperare, & omnem hanc curam abiicere. Quemadmodum & ipse :person:`Copernicus <copernicus>` haec modo recensita σφάλματα de se neque dissimulat, neque cum pudore fatetur. Exemplo :person:`Ptolemaei <ptolemy>` & veterum se munit, difficultate observandi excusat, atque ubique aliis exemplo praeit, in praeclarorum inventorum confirmatione minutulos hosce defectus contemnendi: quod nisi factum antea fuisset: nunquam :person:`Ptolemaeus <ptolemy>` illam μεγάλην σύνταξιν, :person:`Copernicus <copernicus>` τῶν ἀνελιττουσῶν libros, :person:`Rheinholdus <reinhold>` Prutenicas nobis edidisset.
+
+Neque nullam excusationem mihi quarto loco suppeditat illa :person:`Maestlini <maestlin>` tabula in cap. XV. inserta. :person:`Copernico <copernicus>`, cum eccentricitates Planetarum a :person:`Ptolemaeo <ptolemy>` mutuaretur, nihil minus, quam de hac divina coelorum proportione suboluit: ut non iniuria vehementer quis miretur, ipsum tam prope ad eam accessisse: neque fore putavit, ut necessitas aliquando cogeret inquirere distantias a Sole, & ἀφηλίων loca. Quid mirum igitur, si in hac ad vivum resectione, & ἀναλύσει mundi multa deprehendantur rudia, cum artifex ad minima non respexerit? Quasi in parva pictura, quae vix integram faciem ad sensum exprimit, si quis oculi aut pupillae veram proportionem quaerat, eum falli necesse est. Neglexit enim hanc pictor ob exilitatem, contentus si, quae sunt evidentiora, quo-

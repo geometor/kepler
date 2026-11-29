@@ -1,0 +1,93 @@
+:folio: 0088
+:page: 76
+:signature: K3v
+:book: Mysterium Cosmographicum
+:section: 21_cap_21
+:title: Chapter XXI — What to Conclude from the Residual Discrepancy (p. 76)
+:language: la
+:kind: body
+:status: ok
+
+Cum igitur in defectu hoc sit quaedam aequalitas, & vero nihil ordinatum fortuito accidat : ideo cogitandum numeros hosce ad veritatem quidem alludere : nondum tamen eam penitus assecutos. Nempe in ipso theoremate adhuc limari quid potest : aut theorema quidem recte habet, sed eius sensum neutra operatio assecuta est. Quod quamvis initio statim suspicari potui, nolui tamen, Lectorem hac occasione, & veluti stimulo plura tentandi, carere. Quid si namque aliquando diem illum videamus, quo ambo haec inventa conciliata erunt? Quid si hinc ratio eccentricitatum elici possit? Nam quo pertinacius retineam etiam hoc de motibus theorema, illud inter caetera in causa est, quod unius motoriae distantiae ad alteram proportio, nunquam a toto orbe Copernicano aberrat, sed semper ad aliquid digitum intendit, quod pertinet ad orbium spissitudinem. Estque in hoc, quod mirari possis aliqua etiam aequalitas. Quam ut videas, explico tibi ordinem distantiarum motoriarum in partibus, quarum media Telluris remotio est 1000, & appono distantias Copernicanas :
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - Copernici
+     - Motoriae
+     -
+   * - Summa ♄
+     - 9987
+     -
+     -
+   * - Media ♄
+     - 9164
+     - 9163
+     -
+   * - Ima ♄
+     - 8341
+     -
+     - ut 1000 ad 577, sic 9163 ad 5290 ; proximus 5261
+   * - Summa ♃
+     - 5492
+     -
+     -
+   * - Media ♃
+     - 5246
+     - 5261
+     -
+   * - Ima ♃
+     - 5000 a
+     -
+     - ut 1000 ad 333, sic a 5000 ad 1666 ; proximus 1648 b
+   * - Summa ♂
+     - 1648 b
+     -
+     -
+   * - Media ♂
+     - 1520
+     - 1440
+     -
+   * - Ima ♂
+     - 1393 c
+     -
+     - ut 1000 ad 795, sic c 1393 ad 1107 ; proximus 1102 d
+   * - Sum. terrae (simplicis / cum ☽)
+     - 1042 / 1102 d
+     -
+     -
+   * - Med. terrae (simplicis / cum ☽)
+     - 1000 / 1000
+     - 1000
+     -
+   * - Ima terrae (simplicis / cum ☽)
+     - 858 e [#f_terrae_958]_ / 898
+     -
+     - ut 1000 ad 795, sic e 958 ad 762 ; proximus 762 f
+   * - Summa ♀
+     - 741 h
+     -
+     -
+   * - Media ♀
+     - 719
+     - 762 f
+     -
+   * - Ima ♀
+     - 696
+     -
+     - ut 1000 ad 577, sic 741 ad 429 g ; proximus 741 h
+   * - Summa ☿
+     - 489
+     -
+     -
+   * - Media ☿
+     - 360
+     - 429 g
+     -
+   * - Ima ☿
+     - 231
+     -
+     -
+
+.. [#f_terrae_958] *Erratum 1596 (p. 76)*: In columna sinistra editio princeps ``858 e`` imprimit pro ``958 e`` (1000 − 42 = 958), ut statim confirmat proportio a dextris posita ``sic e 958 ad 762``.

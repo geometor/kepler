@@ -1,0 +1,32 @@
+Folio 0052 (Page 42, Sig. F2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0051.rst``): Page 41 — ends mid-sentence ``usque aliam ducas tamdiu,`` (catchword ``donec``).
+- **Current Folio** (``0052.rst``): Page 42 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``ris mu-``). Completes the polygon/star-polygon classification of the circularized monochord divisions (illustrated by six marginal circles), matches the three perfect consonances to opposition (``☍``), trine (``△``), and quartile (``□``) and the minor third to sextile (``⚹``), explains why 30° and 150° are non-aspects, and introduces Kepler's three new minor aspects at ``72°`` (quintile), ``144°`` (biquintile), and ``135°`` (sesquiquadrate) for empirical meteorological testing.
+- **Following Folio** (``0053.rst``): Page 43 — completes the split word ``ae-`` / ``ris mutationes constantissima ratificent experientia.`` and concludes *Caput XII*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Left margin, vertical stack of six circular woodcut diagrams (extracted as ``0052.g1.png``), with printed reference marks ``†`` beside the fifth circle (pentagram ``{5/2}``) and ``*`` beside the sixth circle (octagram ``{8/3}``), matching the inline ``†`` and ``*`` in lines 8–9.
+
+Graphics & Calibration
+----------------------
+
+- **Diagram Manifest** (``0052.json``): Left-margin composite crop ``0052.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0052.g1.svg`` (``bbox: [80, 176, 297, 1175]``), embedded via ``.. container:: kepler-plate-pair``.
+- **Six Inscribed Circle Figures (Top to Bottom)**: (1) Square (``1/4``), (2) Vertical diameter (``1/2``), (3) Regular pentagon (``1/5``), (4) Regular hexagon (``1/6``), (5) Five-pointed star polygon / pentagram (``2/5``, marked ``†``), (6) Eight-pointed star polygon / octagram (``3/8``, marked ``*``).
+- *Metadata Note*: The pre-existing caption in ``0052.json`` was swapped with ``0050.json`` (labeling p. 42 as the monochord staff); accurate captions are supplied in ``0052.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typo**:
+  - Last line (line 32) prints ``in his tribus rcdijs vis insit`` (``c`` for ``a`` in ``radijs``); emended to ``radiis``.
+- **Symbols & Expanded Abbreviations (1596 Print)**:
+  - Verified astrological aspect glyphs ``☍``, ``△``, ``□`` (line 20) and six-pointed sextile ``⚹`` (line 21), plus diagram cross-references ``†`` (line 8) and ``*`` (line 9, escaped ``\*`` in RST).
+  - Preserved 1596 abbreviation ``sc.`` (``scilicet``) and spelling ``inscriptilis``.
+  - Expanded ``alijs`` → ``aliis``, ``iudicijs`` → ``iudiciis``, ``rcdijs`` → ``radiis``.
+- **Cross-Folio Hyphenation**: Opens with ``donec in primum punctum`` (continuing ``0051.rst``) and ends mid-word ``cum caeteros aspectus ae-`` (catchword ``ris mu-``; trailing hyphen preserved verbatim so ``folio_assemble.py`` heals ``aeris`` across ``0052.rst`` → ``0053.rst``).

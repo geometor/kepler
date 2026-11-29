@@ -1,0 +1,49 @@
+:folio: 0087
+:page: 75
+:signature: K3r
+:book: Mysterium Cosmographicum
+:section: 21_cap_21
+:title: Chapter XXI — What to Conclude from the Residual Discrepancy (p. 75)
+:language: la
+:kind: body
+:status: ok
+
+gnum errorem libenter dissimulat : parvum illic errorem longe facilius tolerabit. Diversitas enim illa penes corpora, calculum Astronomicum nihil admodum turbat : ista vero penes motus paulo quid maius infert. Atque hoc primum est ; plaga nempe reposita.
+
+Deinde cum corpora dissentiant a motibus, ut vere mihi obiicitur ; fateri utique cogor, alterutros in errore versari. Veruntamen errorem ita demonstrari posse existimo, ut neutrum inventum (neque de motuum neque de orbium proportione) penitus relinquere necesse sit. Utrum autem inventorum in culpa sit, ex superioribus facile est coniicere. Primum distantiae motoriae longius a Copernicanis recedunt, quam figurales. Deinde, si motorias cum Copernicanis conferas, singulas cum singulis, defectusque ascribas : videbis aliquam defectuum cum ipsis numeris, atque adeo cum corporibus cognationem, praeterquam in Mercurio. Ecce :
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - Coper.
+     - Motoriae
+     - Diffrae
+     -
+   * - ♄ ♃
+     - 572
+     - 574
+     - + 2
+     - Cubus.
+   * - ♃ ♂
+     - 290
+     - 274
+     - − 16
+     - Tetraedron.
+   * - ♂ Terrae
+     - 658
+     - 694
+     - + 26
+     - Dodecaedron.
+   * - Terrae ♀
+     - 719
+     - 762
+     - + 43
+     - Icosaedron.
+   * - ♀ ☿
+     - 500 (vel 559)
+     - 563
+     - + 63 (+ 4)
+     - Octaedron.
+
+Plus scilicet in quatuor, minus in quinto. Nam ex quatuor, bina semper corpora sunt similia, quintum solitarium est. Deinde Mercurium, ut est varius, in ordinem redige, & cogita, debere aliquid altius media orbis spissitudine pro media distantia censeri, tantum nempe, quantus est orbis Octaedri, (quod supra audivisti media spissitudine amplius esse) & obtinebit pro media distantia 559, non 500. Erit igitur hic ordo eius numerorum ♀ ☿ 559 | 563 | + 4. Ecce in ♄ ♃, & ♀ ☿ differentias minores sc. 2. 4. in ♂ terra, terra ♀ maiores, sc. 26. 43. sicut interiecta corpora illic Cubus & Octaedron, hic Dodecaedron & Icosaedron sunt similia. Et animadverte, quod illic, ubi magna differentia est inscriptorum & circumscriptorum, parva est differentia distantiarum : vicissim ubi propemodum aequales ascripti, magno intervallo dissident distantiae motoriae a Copernicanis.

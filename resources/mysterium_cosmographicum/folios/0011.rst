@@ -1,0 +1,20 @@
+:folio: 0011
+:page: 4
+:signature: A3v
+:book: Mysterium Cosmographicum
+:section: 00_dedicatoria
+:title: Epistola Dedicatoria — Mathematics & Education of Youth (p. 4)
+:language: la
+:kind: frontmatter
+:status: ok
+
+go conveniunt & principibus: neque haec coelestia promiscue omnium, sed generosi saltem animi pabulum sunt: non meo voto, vel opera, non sua natura, non Dei invidia: sed plurimorum hominum vel stupiditate vel ignavia. Solent principes aliqua magni precii inter secundas habere mensas, quibus utantur non nisi saturi, levandi fastidii causa. Sic haec & huiusmodi studia generosissimo & sapientissimo cuique tum demum sapient, ubi e casa per pagos, oppida, provincias, regna ad orbis imperium ascenderit, omnia prope perspexerit; neque, ut sunt humana, quicquam ullibî reperierit beatum, diuturnum, & tale, quo finiri & saturari queat eius appetitus. Tunc enim incipiet meliora quaerere, tum a terra huc in coelum ascendet, tum animum fessum curis inanibus ad hanc quietem transferet, tum dicet
+
+| *Felices animas, quibus haec cognoscere primum*
+| *Inque domos superas scandere cura fuit,*
+
+quare contemnere incipiet, quae olim praestantissima censuit, sola haec Dei opera magnifaciet, atque meram & sinceram tandem voluptatem ex his contemplationibus capiet. Contemnant igitur haec & huiusmodi meletemata, quicunque, quantumcunque volent, quaerantque sibi undiquaque commoda, divitias, thesauros: Astronomis isthaec gloria sufficiat, quod Philosophis sua scribunt, non rabulis; Regibus non pastoribus. Praedico intrepide, futuros tamen aliquos, qui suae sibi senectutis hinc comparent solatium; tales nempe, qui quoad Magistratus gesserunt, ita se gesserunt, ut liberi morsibus conscientiae, habiles esse possint fruendis hisce deliciis.
+
+Existet iterum Carolus aliquis, qui, cum Europa, quoad imperaverit; non caperetur; fessus imperiis, exigua S. Iusti cellula capiatur: cuique inter tot spectacula, titulos, triumphos, tot divitias, urbes, regna; unica Turrianica, vel iam Copernicopythagoraea Sphaera Planetaria tantopere placeat, ut orbem terrarum, cum ea commutet, digitoque circulos, quam populos imperiis regere malit.
+
+Non haec eo dico, viri Amplissimi, ut novum paradoxon, senes discipulos, in scenam, seu in scholas producam: sed ut appareat

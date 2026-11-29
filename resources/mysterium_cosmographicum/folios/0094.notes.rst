@@ -1,0 +1,33 @@
+Folio 0094 (Page 82, Sig. L2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0093.rst``): Page 81 — ends mid-sentence ``sectionis secundum extremum &`` (catchword ``medi-``).
+- **Current Folio** (``0094.rst``): Page 82 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``L2v``, catchword ``Quas``). Concludes Kepler's irrationality refutation of the *Annus Platonicus* with quotations from Copernicus and Pliny, exhorts the reader to ascend from astronomical contemplation to praise of the Creator, and opens Kepler's Latin hexameter paraphrase of **Psalm 8** (*Iova Sator Mundi...*, lines 1–14).
+- **Following Folio** (``0095.rst``): Page 83 — continues the Psalm 8 hymn (lines 15–32) and concludes the treatise with ``FINIS.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Line 11 prints ``finem omnium horam ne obliuiscare`` (``horam`` for ``horum``); emended to ``horum``.
+- **Typographic Fidelity vs. Draft ``cap_23/la.rst``**:
+  - Both Copernicus's exclamation (*Tanta nimirum divina haec est Opt. Max. fabrica*, ll. 7–8) and the entire devotional exhortation paragraph (*Tu nunc, amice Lector... Hymnum accine.*, ll. 11–17), as well as the entire Psalm 8 hymn, are set in *italics* in the 1596 print; draft ``cap_23/la.rst`` had dropped the italics on Copernicus's quote, the exhortation, and the hymn. Italic emphasis is restored throughout.
+  - Line 1 of the hymn opens with a large roman initial ``I`` followed by italic capitals ``OVA`` (``Iova``).
+- **Expanded Abbreviations (1596 Print)**:
+  - ``totaqʒ`` → ``totaque`` (l. 14)
+  - ``cultumqʒ`` → ``cultumque`` (l. 15)
+  - ``nostrûmqʒ`` → ``nostrumque`` (hymn l. 1)
+  - ``Contemptorqʒ`` → ``Contemptorque`` (hymn l. 8)
+  - ``Lucisqʒ, animæqʒ`` → ``Lucisque, animaeque`` (hymn l. 13)
+- **Orthographic Notes**:
+  - ``radijs`` → ``radiis`` (l. 2), ``profundißimum`` → ``profundissimum``, ``perfectißimi`` → ``perfectissimi``, ``hîc`` → ``hic``.
+  - Authentic 1596 readings preserved in the hymn: ``dedita`` (hymn l. 3), ``spacioso`` (hymn l. 9), ``siderios`` (hymn l. 12).
+- **Cross-Folio Continuity**: Opens ``mediam rationem,`` (joining ``extremum &`` on ``0093.rst``) and ends on verse line 14 (``Qua lege aeterni cursus moderetur habenas,``, catchword ``Quas``), continuing in the verse block on ``0095.rst``.

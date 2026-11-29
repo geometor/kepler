@@ -1,0 +1,38 @@
+:folio: 0048
+:page: 38
+:signature: E4v
+:book: Mysterium Cosmographicum
+:section: 11_cap_11
+:title: Cap 11–Cap 12 (p. 38)
+:language: la
+:kind: body
+:status: ok
+
+apparent, versantur in eodem quadrati octaedrici continuato plano. Idque praecipue in multifaciis ut cognatis apparet. Nam caeterorum latera dicta non simul congrue poni possunt. Dodecaedron igitur per medium, decem lateribus, talem describit viam, transeunte quadrato Octaedri, in planum extenso:
+
+Icosaedron vero manifestam Zonam hoc pacto, transeunte rursum Octaedri quadrato in rectum extenso:
+
+Quod si haec duo cognata corpora ita applicentur per circumferentiam (nam anguli duo unius, & centra planorum duorum alterius adhuc, ut supra, tanquam poli cohaerere intelliguntur) ut apparentia bina quinquangula Icosaedri, & bina vera Dodecaedri, angulis congruant, progignetur circularis sectio, quae in planum extensa, cum Octaedri quadrato, sic habet.
+
+Sin angulus unius medio lateri alterius in supradictis quinquangulis applicetur, talis erit sectio.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0048.g1.png
+      :alt: Archival 1596 woodcuts of the four unrolled equatorial zodiac belts of the Dodecahedron, Icosahedron, and Octahedron equator (p. 38, fol. 0048)
+      :caption: Editio princeps (Tubingae 1596, p. 38, fol. 0048): Quatuor zonae aequatoriales Dodecaedri, Icosaedri et quadrati Octaedrici in planum extensae.
+
+   .. picture:: 0048.g1.svg
+      :alt: Calibrated vectorization (.euclid-graphic): Four unrolled equatorial zodiac belts (Cap. XI, p. 38, fol. 0048)
+      :caption: Vectorisatio calibrata (0048.g1.svg): Quatuor zonae aequatoriales Dodecaedri, Icosaedri et Octaedri.
+
+Quid restat igitur, quin dicamus Planetas illam viam tot manifestis punctis notatam a Creatore iussos ire, praecipue cum inter supra assumpta colligataque centra & angulos, tanquam polos media sit.
+
+.. unit-break:: cap_12
+
+CAPUT XII.
+----------
+
+*Divisio Zodiaci, & aspectus.*
+
+Multi divisionem Zodiaci in duodecim praecisa signa pro figmento humano habuere, tali nempe, cui nihil rei naturalis subsit. Neque enim haec μόρια viribus aut affectionibus differre naturalibus arbitrantur: sed as-

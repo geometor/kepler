@@ -1,0 +1,19 @@
+:folio: 0053
+:page: 43
+:signature: F3r
+:book: Mysterium Cosmographicum
+:section: 12_cap_12
+:title: Chapter XII — Division of the Zodiac & Musical Aspects (p. 43)
+:language: la
+:kind: body
+:status: ok
+
+ris mutationes constantissima ratificent experientia. Causae quidem quas probabiliter quis reddat, quod :math:`\frac{3}{8}`, :math:`\frac{1}{5}`, :math:`\frac{2}{5}` in fide sonent, in Zodiaco non operentur, hae esse possint.
+
+1\. oppositus solus, duo quadrata, trinus cum sextili, absolvunt singuli semicirculum: at tres hi radii nullum habent socium ad hoc munus, quem Musica non penitus repudiet.
+
+2\. Reliqui radii rationem habent facilem ex diametro, latus quinquanguli, & subtendens duo latera quinquanguli, tria octanguli, sunt in gradu remotiore & irrationales.
+
+3\. Causa, quia trinus cum sextili, quadratum cum quadrato efficiunt rectum angulum, Radii reliqui nullo pacto cum ulla recepta linea. 4. Imperfecta B mollis est quodammodo perfecta, quia utitur eadem divisione cum perfectis, & est dimidia quinta. Unde non mirum, solam ex imperfectis respondere aspectui alicui, sc. sextili, qui itidem est dimidius trinus. Caeterae enim nec aptae sunt in duodenarium, nec perfecti alicuius pars sunt.
+
+5\. Denique sex trigoni anguli, quatuor quadrati, tres sexanguli, & duobus semicirculis comprehensa duo spacia implent omnem in planitie locum. At tres anguli in quinquangulo minores sunt quatuor rectis, quatuor sunt maiores. Unde & illud patet, quare nec octangularis, nec duodecangularis radius, nec ullus reliquorum operetur. Atque hic fere separo causas aspectuum a causis concordiarum. Certe enim quae ex angulis fit, genuina radiis est ratiocinatio; cum propter angulum in puncto superficiei terrenae factum, in quo miscentur, existat operatio, non vero propter figuram in Zodiaco circulo descriptam, quae imaginatione potius quam rei veritate constat. Divisio vero fidis nec in circulo fit, nec angulis utitur, sed in plano per rectam lineam perficitur. Possunt tamen nihilominus & concordantiae & aspectus habere commune quid, quod eadem utrinque causatur, ut supra dictum. Id vero aliorum industriae relinquo scrutandum. :person:`Ptolemaei <ptolemy>` Musica, quae Regiomontanus cum expositione Porphyrii, editurus erat, sed nondum excusa Cardanus asserit, in hac materia procul dubio versantur. Vide etiam quid ex :person:`Euclidis <euclid>` Musicis huc referri possit.

@@ -1,0 +1,24 @@
+Folio 0037 (Page 27, Sig. D3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0036.rst``): Page 26 — ends mid-word ``perfecto numero tria sunt: se-`` (catchword ``cundaria``).
+- **Current Folio** (``0037.rst``): Page 27 (running header ``CAPVT III.``, printed signature ``D 3``, catchword ``tur:``). Spans the close of **Chapter III** (``cap_03``, concluding that Earth rightfully divides the primary and secondary orders of solids) and the opening of **Chapter IV** (``cap_04``, marked with ``.. unit-break:: cap_04``, printed ``CAPVT IIII.`` with ornamental woodcut drop-cap ``P`` in ``PATERE``), giving an allegorical theological reason why three planets lie outside Earth and two (plus the immobile Sun) lie inside.
+- **Following Folio** (``0038.rst``): Page 28 — completes the split word ``complecti-`` / ``tur: nempe ut mobilia duo...``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Chapter Break & Heading**: Inserts ``.. unit-break:: cap_04`` between the end of *Caput III* and ``CAPUT IIII.`` (retaining the 1596 additive Roman numeral ``IIII``; stripped automatically as a leading heading during unit assembly).
+- **Paragraph Structure**: The opening of *Caput IV* runs as a single continuous paragraph on p. 27 (prior draft inserted a paragraph break before ``Ut hoc Deus obtineret``); restored authentic single-paragraph layout.
+- **Greek & Expanded Abbreviations (1596 Print)**:
+  - Verified Greek ``φιλανθρωπίας, & ἀνθρωποπαθείας`` (line 26).
+  - Expanded ``quodq́ue`` → ``quodque``, ``locumq́;`` → ``locumque``, ``Allegorijs`` → ``Allegoriis``, ``Idq́ue`` → ``Idque``.
+- **Cross-Folio Hyphenation**: Opens with ``cundaria imperfecto duo`` (completing ``se-`` from ``0036.rst`` as ``secundaria``) and ends mid-word ``qui duo saltem complecti-`` (catchword ``tur:``; healed cleanly as ``complectitur:`` across ``0037.rst`` → ``0038.rst``).

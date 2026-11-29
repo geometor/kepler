@@ -1,0 +1,1088 @@
+{
+  "edition": "mysterium_cosmographicum",
+  "title": "Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (1596)",
+  "author": "Johannes Kepler",
+  "year": 1596,
+  "imprint": "Tubingae, Excudebat Georgius Gruppenbachius, Anno M. D. XCVI",
+  "witness_copy": "ETH-Bibliothek Zürich, Shelf Mark RAR 1367: 1 (e-rara.ch persistent link http://dx.doi.org/10.3931/e-rara-445)",
+  "source_pdf": "resources/pdfs/mysterium_1596.pdf",
+  "language": "la",
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "e-rara.ch ETH-Bibliothek Zürich RAR 1367:1 digitization title sheet"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "note": "Outer marbled binding front cover (RAR 1367)"
+    },
+    "0003": {
+      "kind": "archive_boilerplate",
+      "note": "Front pastedown/endpaper with shelfmark Rar 1367: Cat. 1-2"
+    },
+    "0004": {
+      "kind": "archive_boilerplate",
+      "note": "Front flyleaf with Eidgen. Sternwarte Zürich / Polytechnikum ownership stamps"
+    },
+    "0005": {
+      "kind": "blank",
+      "note": "Blank verso facing 1596 title page"
+    },
+    "0006": {
+      "kind": "frontmatter",
+      "page": "[i]",
+      "signature": "A1r",
+      "section": "00_title",
+      "unit": "mysterium_cosmographicum/title-la",
+      "title": "Title Page — Prodromus Dissertationum Cosmographicarum (Tübingen, 1596)"
+    },
+    "0007": {
+      "kind": "frontmatter",
+      "page": "[ii]",
+      "signature": "A1v",
+      "section": "00_title",
+      "unit": "mysterium_cosmographicum/title-la",
+      "title": "Verso Poem — Lector Amice Salve (I. K.)"
+    },
+    "0008": {
+      "kind": "frontmatter",
+      "page": "1",
+      "signature": "A2r",
+      "section": "00_dedicatoria",
+      "unit": "mysterium_cosmographicum/dedicatoria",
+      "title": "Epistola Dedicatoria — To Baron von Herberstein & Styrian Estates (p. 1)"
+    },
+    "0009": {
+      "kind": "frontmatter",
+      "page": "2",
+      "signature": "A2v",
+      "section": "00_dedicatoria",
+      "unit": "mysterium_cosmographicum/dedicatoria",
+      "title": "Epistola Dedicatoria — Creation & Astronomy as Divine Praise (p. 2)"
+    },
+    "0010": {
+      "kind": "frontmatter",
+      "page": "3",
+      "signature": "A3r",
+      "section": "00_dedicatoria",
+      "unit": "mysterium_cosmographicum/dedicatoria",
+      "title": "Epistola Dedicatoria — Nobility & Usefulness of Astronomy (p. 3)"
+    },
+    "0011": {
+      "kind": "frontmatter",
+      "page": "4",
+      "signature": "A3v",
+      "section": "00_dedicatoria",
+      "unit": "mysterium_cosmographicum/dedicatoria",
+      "title": "Epistola Dedicatoria — Mathematics & Education of Youth (p. 4)"
+    },
+    "0012": {
+      "kind": "frontmatter",
+      "page": "5",
+      "signature": "A4r",
+      "section": "00_dedicatoria",
+      "unit": "mysterium_cosmographicum/dedicatoria",
+      "title": "Epistola Dedicatoria — Closing & Signature (Ides of May 1596, p. 5)"
+    },
+    "0013": {
+      "kind": "body",
+      "page": "6",
+      "signature": "A4v",
+      "section": "00_praefatio",
+      "unit": "mysterium_cosmographicum/praefatio",
+      "title": "Praefatio ad Lectorem — Tübingen, Mästlin & Trinity Analogy (p. 6)"
+    },
+    "0014": {
+      "kind": "body",
+      "page": "7",
+      "signature": "B1r",
+      "section": "00_praefatio",
+      "unit": "mysterium_cosmographicum/praefatio",
+      "title": "Praefatio ad Lectorem — Hypothetical Planets & Sine Quadrant (p. 7)"
+    },
+    "0015": {
+      "kind": "body",
+      "page": "8",
+      "signature": "B1v",
+      "section": "00_praefatio",
+      "unit": "mysterium_cosmographicum/praefatio",
+      "title": "Praefatio ad Lectorem — July 9/19, 1595 Graz Lecture & Euclid XIII.18 (p. 8)"
+    },
+    "0016": {
+      "kind": "body",
+      "page": "9",
+      "signature": "B2r",
+      "section": "00_praefatio",
+      "unit": "mysterium_cosmographicum/praefatio",
+      "title": "Praefatio ad Lectorem — Great Conjunctions Rosette Diagram (p. 9)"
+    },
+    "0017": {
+      "kind": "body",
+      "page": "10",
+      "signature": "B2v",
+      "section": "00_praefatio",
+      "unit": "mysterium_cosmographicum/praefatio",
+      "title": "Praefatio ad Lectorem — Five-Solid Order & Closing Vow (p. 10)"
+    },
+    "0018": {
+      "kind": "body",
+      "page": "11",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 11)"
+    },
+    "0019": {
+      "kind": "body",
+      "page": "12",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 12)"
+    },
+    "0020": {
+      "kind": "body",
+      "page": "13",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 13)"
+    },
+    "0021": {
+      "kind": "body",
+      "page": "14",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 14)"
+    },
+    "0022": {
+      "kind": "body",
+      "page": "15",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 15)"
+    },
+    "0023": {
+      "kind": "body",
+      "page": "16",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 16)"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "17",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (p. 17)"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "18",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Cap 01–Cap 02 (p. 18)",
+      "secondary_unit": "mysterium_cosmographicum/cap_02"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "Tabella I (Copernican Orbs)",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (Tabella I (Copernican Orbs))"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "Tabella II (Ptolemaic Epicycles)",
+      "section": "01_cap_01",
+      "unit": "mysterium_cosmographicum/cap_01",
+      "title": "Chapter I — Concordance of Copernican Hypotheses (Tabella II (Ptolemaic Epicycles))"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "19",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 19)"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "20",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 20)"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "21",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 21)"
+    },
+    "0031": {
+      "kind": "body",
+      "page": "22",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 22)"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "23",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 23)"
+    },
+    "0033": {
+      "kind": "body",
+      "page": "24",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 24)"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "Tabula III",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (Tabula III)"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "25",
+      "section": "02_cap_02",
+      "unit": "mysterium_cosmographicum/cap_02",
+      "title": "Chapter II — Sketch of the Principal Demonstration (p. 25)"
+    },
+    "0036": {
+      "kind": "body",
+      "page": "26",
+      "section": "03_cap_03",
+      "unit": "mysterium_cosmographicum/cap_03",
+      "title": "Chapter III — Two Orders of the Five Regular Solids (p. 26)"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "27",
+      "section": "03_cap_03",
+      "unit": "mysterium_cosmographicum/cap_03",
+      "title": "Cap 03–Cap 04 (p. 27)",
+      "secondary_unit": "mysterium_cosmographicum/cap_04"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "28",
+      "section": "04_cap_04",
+      "unit": "mysterium_cosmographicum/cap_04",
+      "title": "Cap 04–Cap 05 (p. 28)",
+      "secondary_unit": "mysterium_cosmographicum/cap_05"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "29",
+      "section": "05_cap_05",
+      "unit": "mysterium_cosmographicum/cap_05",
+      "title": "Chapter V — Cube Between Saturn and Jupiter (p. 29)"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "30",
+      "section": "06_cap_06",
+      "unit": "mysterium_cosmographicum/cap_06",
+      "title": "Chapter VI — Tetrahedron Between Jupiter and Mars (p. 30)"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "31",
+      "section": "06_cap_06",
+      "unit": "mysterium_cosmographicum/cap_06",
+      "title": "Cap 06–Cap 07 (p. 31)",
+      "secondary_unit": "mysterium_cosmographicum/cap_07"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "32",
+      "section": "07_cap_07",
+      "unit": "mysterium_cosmographicum/cap_07",
+      "title": "Cap 07–Cap 08 (p. 32)",
+      "secondary_unit": "mysterium_cosmographicum/cap_08"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "33",
+      "section": "09_cap_09",
+      "unit": "mysterium_cosmographicum/cap_09",
+      "title": "Chapter IX — Distribution of Solids Among the Planets (p. 33)"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "34",
+      "section": "09_cap_09",
+      "unit": "mysterium_cosmographicum/cap_09",
+      "title": "Chapter IX — Distribution of Solids Among the Planets (p. 34)"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "35",
+      "section": "09_cap_09",
+      "unit": "mysterium_cosmographicum/cap_09",
+      "title": "Cap 09–Cap 10 (p. 35)",
+      "secondary_unit": "mysterium_cosmographicum/cap_10"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "36",
+      "section": "10_cap_10",
+      "unit": "mysterium_cosmographicum/cap_10",
+      "title": "Cap 10–Cap 11 (p. 36)",
+      "secondary_unit": "mysterium_cosmographicum/cap_11"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "37",
+      "section": "11_cap_11",
+      "unit": "mysterium_cosmographicum/cap_11",
+      "title": "Chapter XI — Position of the Solids & Origin of the Zodiac (p. 37)"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "38",
+      "section": "11_cap_11",
+      "unit": "mysterium_cosmographicum/cap_11",
+      "title": "Cap 11–Cap 12 (p. 38)",
+      "secondary_unit": "mysterium_cosmographicum/cap_12"
+    },
+    "0049": {
+      "kind": "body",
+      "page": "39",
+      "section": "12_cap_12",
+      "unit": "mysterium_cosmographicum/cap_12",
+      "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 39)"
+    },
+    "0050": {
+      "kind": "body",
+      "page": "40",
+      "section": "12_cap_12",
+      "unit": "mysterium_cosmographicum/cap_12",
+      "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 40)"
+    },
+    "0051": {
+      "kind": "body",
+      "page": "41",
+      "section": "12_cap_12",
+      "unit": "mysterium_cosmographicum/cap_12",
+      "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 41)"
+    },
+    "0052": {
+      "kind": "body",
+      "page": "42",
+      "section": "12_cap_12",
+      "unit": "mysterium_cosmographicum/cap_12",
+      "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 42)"
+    },
+    "0053": {
+      "kind": "body",
+      "page": "43",
+      "section": "12_cap_12",
+      "unit": "mysterium_cosmographicum/cap_12",
+      "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 43)"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "44",
+      "section": "13_cap_13",
+      "unit": "mysterium_cosmographicum/cap_13",
+      "title": "Chapter XIII — Computing the Planetary Orbs from the Solids (p. 44)"
+    },
+    "0055": {
+      "kind": "body",
+      "page": "45",
+      "section": "13_cap_13",
+      "unit": "mysterium_cosmographicum/cap_13",
+      "title": "Chapter XIII — Computing the Planetary Orbs from the Solids (p. 45)"
+    },
+    "0056": {
+      "kind": "body",
+      "page": "46",
+      "section": "13_cap_13",
+      "unit": "mysterium_cosmographicum/cap_13",
+      "title": "Chapter XIII — Computing the Planetary Orbs from the Solids (p. 46)"
+    },
+    "0057": {
+      "kind": "body",
+      "page": "47",
+      "section": "13_cap_13",
+      "unit": "mysterium_cosmographicum/cap_13",
+      "title": "Cap 13–Cap 14 (p. 47)",
+      "secondary_unit": "mysterium_cosmographicum/cap_14"
+    },
+    "0058": {
+      "kind": "body",
+      "page": "48",
+      "section": "14_cap_14",
+      "unit": "mysterium_cosmographicum/cap_14",
+      "title": "Chapter XIV — Principal Aim & Astronomical Proof (Tabella IIII) (p. 48)"
+    },
+    "0059": {
+      "kind": "body",
+      "page": "Tabella IIII (ad p. 49)",
+      "section": "14_cap_14",
+      "unit": "mysterium_cosmographicum/cap_14",
+      "title": "Chapter XIV — Principal Aim & Astronomical Proof (Tabella IIII) (Tabella IIII (ad p. 49))"
+    },
+    "0060": {
+      "kind": "body",
+      "page": "49",
+      "section": "14_cap_14",
+      "unit": "mysterium_cosmographicum/cap_14",
+      "title": "Chapter XIV — Principal Aim & Astronomical Proof (Tabella IIII) (p. 49)"
+    },
+    "0061": {
+      "kind": "body",
+      "page": "50",
+      "section": "14_cap_14",
+      "unit": "mysterium_cosmographicum/cap_14",
+      "title": "Cap 14–Cap 15 (p. 50)",
+      "secondary_unit": "mysterium_cosmographicum/cap_15"
+    },
+    "0062": {
+      "kind": "body",
+      "page": "Tabella V (ad p. 51)",
+      "section": "15_cap_15",
+      "unit": "mysterium_cosmographicum/cap_15",
+      "title": "Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (Tabella V (ad p. 51))"
+    },
+    "0063": {
+      "kind": "body",
+      "page": "51",
+      "section": "15_cap_15",
+      "unit": "mysterium_cosmographicum/cap_15",
+      "title": "Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (p. 51)"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "52",
+      "section": "15_cap_15",
+      "unit": "mysterium_cosmographicum/cap_15",
+      "title": "Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (p. 52)"
+    },
+    "0065": {
+      "kind": "body",
+      "page": "53",
+      "section": "15_cap_15",
+      "unit": "mysterium_cosmographicum/cap_15",
+      "title": "Cap 15–Cap 16 (p. 53)",
+      "secondary_unit": "mysterium_cosmographicum/cap_16"
+    },
+    "0066": {
+      "kind": "body",
+      "page": "54",
+      "section": "16_cap_16",
+      "unit": "mysterium_cosmographicum/cap_16",
+      "title": "Chapter XVI — Special Notice on the Moon & Matter of the Solids (p. 54)"
+    },
+    "0067": {
+      "kind": "body",
+      "page": "55",
+      "section": "16_cap_16",
+      "unit": "mysterium_cosmographicum/cap_16",
+      "title": "Chapter XVI — Special Notice on the Moon & Matter of the Solids (p. 55)"
+    },
+    "0068": {
+      "kind": "body",
+      "page": "56",
+      "section": "16_cap_16",
+      "unit": "mysterium_cosmographicum/cap_16",
+      "title": "Cap 16–Cap 17 (p. 56)",
+      "secondary_unit": "mysterium_cosmographicum/cap_17"
+    },
+    "0069": {
+      "kind": "body",
+      "page": "57",
+      "section": "17_cap_17",
+      "unit": "mysterium_cosmographicum/cap_17",
+      "title": "Chapter XVII — Further Notice on Mercury (p. 57)"
+    },
+    "0070": {
+      "kind": "body",
+      "page": "58",
+      "section": "17_cap_17",
+      "unit": "mysterium_cosmographicum/cap_17",
+      "title": "Cap 17–Cap 18 (p. 58)",
+      "secondary_unit": "mysterium_cosmographicum/cap_18"
+    },
+    "0071": {
+      "kind": "body",
+      "page": "59",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 59)"
+    },
+    "0072": {
+      "kind": "body",
+      "page": "60",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 60)"
+    },
+    "0073": {
+      "kind": "body",
+      "page": "61",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 61)"
+    },
+    "0074": {
+      "kind": "body",
+      "page": "62",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 62)"
+    },
+    "0075": {
+      "kind": "body",
+      "page": "63",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 63)"
+    },
+    "0076": {
+      "kind": "body",
+      "page": "64",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 64)"
+    },
+    "0077": {
+      "kind": "body",
+      "page": "65",
+      "section": "18_cap_18",
+      "unit": "mysterium_cosmographicum/cap_18",
+      "title": "Cap 18–Cap 19 (p. 65)",
+      "secondary_unit": "mysterium_cosmographicum/cap_19"
+    },
+    "0078": {
+      "kind": "body",
+      "page": "66",
+      "section": "19_cap_19",
+      "unit": "mysterium_cosmographicum/cap_19",
+      "title": "Chapter XIX — Residual Discrepancy of Individual Planets (p. 66)"
+    },
+    "0079": {
+      "kind": "body",
+      "page": "67",
+      "section": "19_cap_19",
+      "unit": "mysterium_cosmographicum/cap_19",
+      "title": "Chapter XIX — Residual Discrepancy of Individual Planets (p. 67)"
+    },
+    "0080": {
+      "kind": "body",
+      "page": "68",
+      "section": "19_cap_19",
+      "unit": "mysterium_cosmographicum/cap_19",
+      "title": "Chapter XIX — Residual Discrepancy of Individual Planets (p. 68)"
+    },
+    "0081": {
+      "kind": "body",
+      "page": "69",
+      "section": "19_cap_19",
+      "unit": "mysterium_cosmographicum/cap_19",
+      "title": "Cap 19–Cap 20 (p. 69)",
+      "secondary_unit": "mysterium_cosmographicum/cap_20"
+    },
+    "0082": {
+      "kind": "body",
+      "page": "70",
+      "section": "20_cap_20",
+      "unit": "mysterium_cosmographicum/cap_20",
+      "title": "Chapter XX — Proportion of Motions to Orbs (p. 70)"
+    },
+    "0083": {
+      "kind": "body",
+      "page": "71",
+      "section": "20_cap_20",
+      "unit": "mysterium_cosmographicum/cap_20",
+      "title": "Chapter XX — Proportion of Motions to Orbs (p. 71)"
+    },
+    "0084": {
+      "kind": "body",
+      "page": "72",
+      "section": "20_cap_20",
+      "unit": "mysterium_cosmographicum/cap_20",
+      "title": "Chapter XX — Proportion of Motions to Orbs (p. 72)"
+    },
+    "0085": {
+      "kind": "body",
+      "page": "73",
+      "section": "20_cap_20",
+      "unit": "mysterium_cosmographicum/cap_20",
+      "title": "Chapter XX — Proportion of Motions to Orbs (p. 73)"
+    },
+    "0086": {
+      "kind": "body",
+      "page": "74",
+      "section": "20_cap_20",
+      "unit": "mysterium_cosmographicum/cap_20",
+      "title": "Cap 20–Cap 21 (p. 74)",
+      "secondary_unit": "mysterium_cosmographicum/cap_21"
+    },
+    "0087": {
+      "kind": "body",
+      "page": "75",
+      "section": "21_cap_21",
+      "unit": "mysterium_cosmographicum/cap_21",
+      "title": "Chapter XXI — What to Conclude from the Residual Discrepancy (p. 75)"
+    },
+    "0088": {
+      "kind": "body",
+      "page": "76",
+      "section": "21_cap_21",
+      "unit": "mysterium_cosmographicum/cap_21",
+      "title": "Chapter XXI — What to Conclude from the Residual Discrepancy (p. 76)"
+    },
+    "0089": {
+      "kind": "body",
+      "page": "77",
+      "section": "21_cap_21",
+      "unit": "mysterium_cosmographicum/cap_21",
+      "title": "Cap 21–Cap 22 (p. 77)",
+      "secondary_unit": "mysterium_cosmographicum/cap_22"
+    },
+    "0090": {
+      "kind": "body",
+      "page": "78",
+      "section": "22_cap_22",
+      "unit": "mysterium_cosmographicum/cap_22",
+      "title": "Chapter XXII — Why Planets Move Uniformly About the Equant (p. 78)"
+    },
+    "0091": {
+      "kind": "body",
+      "page": "79",
+      "section": "22_cap_22",
+      "unit": "mysterium_cosmographicum/cap_22",
+      "title": "Chapter XXII — Why Planets Move Uniformly About the Equant (p. 79)"
+    },
+    "0092": {
+      "kind": "body",
+      "page": "80",
+      "section": "22_cap_22",
+      "unit": "mysterium_cosmographicum/cap_22",
+      "title": "Cap 22–Cap 23 (p. 80)",
+      "secondary_unit": "mysterium_cosmographicum/cap_23"
+    },
+    "0093": {
+      "kind": "body",
+      "page": "81",
+      "section": "23_cap_23",
+      "unit": "mysterium_cosmographicum/cap_23",
+      "title": "Chapter XXIII — Beginning & End of the World and Platonic Year (p. 81)"
+    },
+    "0094": {
+      "kind": "body",
+      "page": "82",
+      "section": "23_cap_23",
+      "unit": "mysterium_cosmographicum/cap_23",
+      "title": "Chapter XXIII — Beginning & End of the World and Platonic Year (p. 82)"
+    },
+    "0095": {
+      "kind": "body",
+      "page": "83",
+      "section": "23_cap_23",
+      "unit": "mysterium_cosmographicum/cap_23",
+      "title": "Chapter XXIII — Beginning & End of the World and Platonic Year (p. 83)"
+    },
+    "0096": {
+      "kind": "blank",
+      "note": "Blank verso following Mysterium Cosmographicum p. 83 (FINIS)"
+    },
+    "0097": {
+      "kind": "bound_with",
+      "note": "Bound-with title page: De Libris Revolutionum... Narratio Prima per M. Georgium Ioachimum Rheticum (1596)"
+    },
+    "0098": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0099": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0100": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0101": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0102": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0103": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0104": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0105": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0106": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0107": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0108": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0109": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0110": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0111": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0112": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0113": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0114": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0115": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0116": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0117": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0118": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0119": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0120": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0121": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0122": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0123": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0124": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0125": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0126": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0127": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0128": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0129": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0130": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0131": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0132": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0133": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0134": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0135": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0136": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0137": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0138": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0139": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0140": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0141": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0142": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0143": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0144": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0145": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0146": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0147": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0148": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0149": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0150": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0151": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0152": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0153": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0154": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0155": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0156": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0157": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0158": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0159": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0160": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0161": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0162": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0163": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0164": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0165": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0166": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0167": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0168": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0169": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0170": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0171": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0172": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0173": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0174": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0175": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0176": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0177": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0178": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0179": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0180": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0181": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0182": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0183": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0184": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0185": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0186": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0187": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0188": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0189": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0190": {
+      "kind": "bound_with",
+      "note": "Bound-with: Georg Joachim Rheticus, Narratio Prima (1596) & Michael Mästlin, Appendix de Dimensionibus Orbium"
+    },
+    "0191": {
+      "kind": "archive_boilerplate",
+      "note": "Rear flyleaves and marbled back cover (ETH RAR 1367)"
+    },
+    "0192": {
+      "kind": "archive_boilerplate",
+      "note": "Rear flyleaves and marbled back cover (ETH RAR 1367)"
+    },
+    "0193": {
+      "kind": "archive_boilerplate",
+      "note": "Rear flyleaves and marbled back cover (ETH RAR 1367)"
+    },
+    "0194": {
+      "kind": "archive_boilerplate",
+      "note": "Rear flyleaves and marbled back cover (ETH RAR 1367)"
+    }
+  }
+}

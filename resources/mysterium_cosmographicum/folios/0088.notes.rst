@@ -1,0 +1,29 @@
+Folio 0088 (Page 76, Sig. K3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0087.rst``): Page 75 — ends cleanly ``distantiae motoriae a Copernicanis.`` (catchword ``Cum``).
+- **Current Folio** (``0088.rst``): Page 76 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``K3v``, catchword ``Æqua-``). Argues that the systematic pattern of residuals hints that the motive-distance law is close to truth and may even illuminate eccentricities, then displays a complete comparative scale table of Copernican aphelion/mean/perihelion bounds (*Summa*, *Media*, *Ima*, scaled to Earth's mean distance ``1000``) alongside the motive distances and the five polyhedral inscribed-to-circumscribed ratios (``577``, ``333``, ``795``, ``795``, ``577``).
+- **Following Folio** (``0089.rst``): Page 77 — opens ``Aequalitas haec est,`` and closes Caput XXI before opening Caput XXII.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Table Verification, Emended Typo & Diplomatic Numerical Erratum**:
+  - Every single number and cross-reference letter (``a`` through ``h``) across all 18 rows and 5 right-hand polyhedral proportions was verified directly against ``0088.png``.
+  - **Emended 1596 Printer's Typo**: In the Earth rows, the left sub-column wraps ``sim-`` / ``plcis.`` (dropped ``i``); emended to ``simplicis``.
+  - **Preserved 1596 Numerical Erratum (``858 e`` for ``958 e``)**: For ``Ima terrae simplicis``, the left column prints ``858 e``, while the proportional computation immediately to its right prints ``sic e 958 ad 762`` (since ``1000 − 42 = 958``, symmetric with ``Sum. terrae 1042``). Preserved verbatim as ``858 e`` per the edition's diplomatic convention and annotated via ``[#f_terrae_958]_``.
+  - Note the final proportion on the right reads ``ut 1000 ad 577 / sic 741 ad 429 g / proximus 741 h``, cross-referencing ``Summa ♀ 741 h`` and ``Media ☿ 429 g`` exactly as printed.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``tamē`` → ``tamen`` (l. 6)
+  - ``Eſtq́;`` → ``Estque`` (l. 13)
+  - ``Quā`` → ``Quam`` (l. 13)
+  - ``Sum.`` and ``Med.`` preserved in the Earth table rows as printed.
+- **Cross-Folio Continuity**: Ends cleanly at the bottom of the comparative table (``Ima ☿ 231``, catchword ``Æqua-`` pointing to ``Aequalitas`` opening ``0089.rst``).

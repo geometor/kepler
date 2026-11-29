@@ -1,0 +1,32 @@
+Folio 0056 (Page 46, Sig. F4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0055.rst``): Page 45 — ends mid-sentence ``latus G H potest triplum`` (catchword ``quæsiti``).
+- **Current Folio** (``0056.rst``): Page 46 (running header ``46   MYSTERII COSMOGRAPHICI``, unsigned verso ``F4v``, catchword ``cto or-``). Completes the face-circumradius relations for square and pentagonal faces, then establishes dual-pair computational shortcuts: dodecahedron/icosahedron and cube/octahedron share identical insphere/circumsphere ratios, and slicing a tetrahedron at its edge midpoints yields four smaller tetrahedra plus an inscribed octahedron sharing the same insphere.
+- **Following Folio** (``0057.rst``): Page 47 — completes ``ex se-`` / ``cto orbis inscriptus``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None (left margin carries two woodcut geometric diagrams).
+
+Graphics & Calibration
+----------------------
+
+- **Two Unextracted Woodcut Diagrams Spotted on Scan**:
+  1. **Left margin, top (beside lines 1–3)**: Square inscribed in a circle with center ``I``, base edge vertices ``G``, ``H``, and radius ``I H``. Not yet extracted into ``0056.json`` / ``0056.g1.{png,svg}``.
+  2. **Left margin, upper-middle (beside lines 4–7)**: Regular pentagon inscribed in a circle with center ``I``, edge vertices ``G``, ``H``, vertex ``K`` with chord/diagonal ``K H``, and radius ``I H`` (illustrating Campanus XIV.4). Not yet extracted into ``0056.json`` / ``0056.g2.{png,svg}``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 26: ``cētra`` → ``centra``.
+- **1596 Authorial/Typesetting Quirks Preserved Diplomatically**:
+  - Line 20 prints ``idem radius circumscriptorum siue H M`` (in the ``0054.g1`` diagram, ``H M`` is the full diameter/axis while ``H O`` is the circumradius) and line 21 prints ``& I O H semper rectus`` (the right angle in ``0054.g1`` is at ``I``, i.e. ``H I O``). Both readings are preserved verbatim as printed in 1596.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``radij`` → ``radii``, ``potentijs`` → ``potentiis``, ``siue`` → ``sive``, ``vt`` → ``ut``, ``vtêris`` → ``uteris``, ``vtriusque`` → ``utriusque``, ``conuersam`` → ``conversam``, ``vnum`` → ``unum``); ligatures ``æ`` → ``ae``; accents stripped (``suprà`` → ``supra``, ``Commodiùs`` → ``Commodius``, ``faciliùs`` → ``facilius``, ``hîc`` → ``hic``, ``operosè`` → ``operose``, ``Tertiò`` → ``Tertio``, ``Quantò`` → ``Quanto``, ``tantò`` → ``tanto``, ``longè`` → ``longe``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``in Octaedro ex se-`` (catchword ``cto or-``); heals deterministically to ``secto`` across the boundary with ``0057.rst``.

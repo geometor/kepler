@@ -1,0 +1,29 @@
+Folio 0061 (Page 50, Sig. G2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0060.rst``): Page 49 — ends mid-sentence ``sed quod in`` (catchword ``tanta``).
+- **Current Folio** (``0061.rst``): Page 50 (running header ``50   MYSTERII COSMOGRAPHICI``, unsigned verso ``G2v``, catchword ``Initium``). Concludes **Chapter XIV** (arguing that the near-agreement and identical ordering of polyhedral ratios and Copernican intervals cannot be accidental) and opens **Chapter XV** (*Correctio distantiarum & diversitas prosthaphaereseon*, marked with ``.. unit-break:: cap_15`` and woodcut drop-cap ``N``), announcing Kepler's reconstruction of planetary distances and parallaxes (*prosthaphaereses*) from the five solids.
+- **Following Folios**: Tipped-in fold-out plate **Tabella V** (``0062.rst``) is bound between pages 50 and 51 in the ETH-Bibliothek Zürich copy; Chapter XV prose continues on page 51 (``0063.rst``) with ``Initium erit a maxima terrae distantia sursum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction Against Prior Draft**:
+  - Line 12 clearly prints ``quem suprà rationibus optimis, corporibus ascripsi, vide Cap. 3.`` (prior draft suffered an eye-skip corruption from ``intervallorum`` and printed ``in intervallis optimis``). Restored to ``rationibus optimis``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 29: ``mūdi`` → ``mundi``.
+  - Line 30: ``animaduertendū`` → ``animadvertendum``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``diuersitatem`` → ``diversitatem``, ``Vnde`` → ``Unde``, ``animaduersum`` → ``animadversum``, ``interuallis`` → ``intervallis``, ``vllam`` → ``ullam``, ``leuiculam`` → ``leviculam``, ``reijciendi`` → ``reiiciendi``, ``vtrum`` → ``utrum``, ``obseruationibus`` → ``observationibus``, ``Vt`` → ``Ut``, ``nouum`` → ``novum``, ``inuestigata`` → ``investigata``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``quàm`` → ``quam``, ``facilè`` → ``facile``, ``Certè`` → ``Certe``, ``cùm`` → ``cum``, ``maximè`` → ``maxime``, ``suprà`` → ``supra``, ``à`` → ``a``, ``verò`` → ``vero``, ``hîc`` → ``hic``, ``probè`` → ``probe``, ``parùm`` → ``parum``, ``modò`` → ``modo``, ``priùs`` → ``prius``).
+  - Greek ligature ``τρ`` in ``ἐκκεντρότητος`` (line 27) and ``ἐκκεντρότητι`` (line 30) expanded to standard Unicode Greek.
+- **Cross-Folio Boundaries**:
+  - Opens mid-sentence ``tanta distantia nemo miretur`` (continuing ``sed quod in`` from ``0060.rst``).
+  - Ends on a full sentence ``animadvertendum erit proportionaliter.`` (catchword ``Initium``).

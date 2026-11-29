@@ -1,0 +1,28 @@
+:folio: 0094
+:page: 82
+:signature: L2v
+:book: Mysterium Cosmographicum
+:section: 23_cap_23
+:title: Chapter XXIII — Beginning & End of the World and Platonic Year (p. 82)
+:language: la
+:kind: body
+:status: ok
+
+mediam rationem, quae duo sunt exempla irrationalium in Geometria. Iam autem motus cum radiis in proportione sunt ; Ergo motus inter se irrationales, & sic nunquam ad idem redibunt initium, etsi durarent infinitis seculis : quia nunquam, ne in infinita quidem sectione temporis, occurreret communis mensura, qua saepius repetita, motuum omnium unus terminus, & meta anni Platonici constituatur. Et iam vel tandem cum divino Copernico libet exclamare : *Tanta nimirum divina haec est Opt. Max. fabrica* : & cum Plinio : *Sacer est (mundus) immensus, totus in toto, imo vero ipse totum, finitus & infinito similis.*
+
+*Tu nunc, amice Lector, finem omnium horum ne obliviscare, qui est, Cognitio, admiratio & veneratio Sapientissimi Opificis. Nihil enim est ab oculis ad mentem, a visu ad contemplationem, a cursu aspectabili ad profundissimum Creatoris consilium processisse : si hic quiescere velis ; & non uno impetu, totaque animi devotione sursum in Creatoris notitiam, amorem cultumque efferare. Quare casta mente, & grato animo mecum perfectissimi operis Architecto sequentem Hymnum accine.*
+
+| *Iova Sator Mundi, nostrumque aeterna potestas,*
+| *Quanta tua est omnem terrarum fama per orbem?*
+| *Gloria quanta tua est? Coeli quae dedita supra*
+| *Moenia, concussis volat admirabilis alis.*
+| *Agnoscit puer & spreto satur ubere, balbis*
+| *Te dictante struit valida argumenta labellis :*
+| *Argumenta, quibus tumidus confunditur hostis*
+| *Contemptorque tui, & contemptor iuris & aequi :*
+| *Ast ego, quo credam spacioso Numen in orbe :*
+| *Suspiciam attonitus vasti molimina coeli,*
+| *Magni opus Artificis, validae miracula dextrae ;*
+| *Quinque uti siderios normis distinxeris orbes,*
+| *Quos intra medius Lucisque, animaeque Minister*
+| *Qua lege aeterni cursus moderetur habenas,*

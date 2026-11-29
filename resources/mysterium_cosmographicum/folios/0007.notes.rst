@@ -1,0 +1,25 @@
+Folio 0007 (Page [ii], Sig. A1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0006.rst``): Unnumbered Title Page (p. [i], sig. A1r).
+- **Current Folio** (``0007.rst``): Unnumbered verso of the title page (p. [ii], sig. A1v; catchword ``ILLV-``). Prints Kepler's 10-line Latin dactylic hexameter programmatic poem *Lector Amice Salve*, signed ``I. K.`` (*Ioannes Keplerus*), celebrating Pythagoras reborn after two thousand years as Copernicus and urging the reader not to prefer acorns (*glandibus*) to newly discovered grain (*fruges*).
+- **Following Folio** (``0008.rst``): Page 1 (sig. A2r) — opens the *Epistola Dedicatoria* with ``ILLUSTRIBUS`` (matching catchword ``ILLV-``).
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Verse Layout**: Set in 10 upright Roman lines with a 3-line display initial ``Q`` (plain Roman display capital, not a woodcut block), rendered as an RST line block to preserve exact hexameter lineation.
+- **Orthographic Regularizations (1596 Print → Normalized Latin)**:
+  - ``QVID`` → ``QUID``, ``Vnde`` → ``Unde``, ``Interualla`` → ``Intervalla``, ``inuentas`` → ``inventas``.
+  - ``quæ`` → ``quae``, ``tantæ`` → ``tantae``, ``quælibet`` → ``quaelibet``.
+  - Long-s ``ſ`` → ``s``: ``cauſa`` → ``causa``, ``ſex`` → ``sex``, ``interſtinguantur`` → ``interstinguantur``, ``poſſe renaſci`` → ``posse renasci``, ``ſpeculator`` → ``speculator``, ``poſtponere`` → ``postponere``.
+  - Diacritics: ``ratioq́ue`` → ``ratioque``, ``Hîc`` → ``Hic``.
+- **Catchword**: ``ILLV-`` at lower right links across the opening to ``ILLUSTRIBUS`` on folio ``0008`` (p. 1).

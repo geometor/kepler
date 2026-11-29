@@ -1,0 +1,31 @@
+Folio 0086 (Page 74, Sig. K2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0085.rst``): Page 73 — ends mid-word ``subtracto superiori 306. ab in-`` (catchword ``feriori``).
+- **Current Folio** (``0086.rst``): Page 74 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``K2v``, catchword ``gnum``). Concludes **Caput XX** (remarking that both trial rules coincide identically, though Kepler had not yet proved algebraically why) and opens **Caput XXI** (*Quid ex defectu colligendum.*) answering an imagined critic who pits the motive-distance table against the polyhedral hypothesis, separated by ``.. unit-break:: cap_21``.
+- **Following Folio** (``0087.rst``): Page 75 — opens ``gnum errorem libenter dissimulat :``, completing ``ma-`` as ``magnum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Ornament**:
+  - ``CAPVT XXI.`` begins near the top third of the page with a decorative woodcut drop-cap initial ``S`` (``S`` + ``IC`` → ``Sic``).
+  - ``.. unit-break:: cap_21`` splits the folio cleanly between ``cap_20`` and ``cap_21`` during automated assembly.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``ipſorū`` → ``ipsorum`` (ll. 22–23)
+  - ``iudiciū`` → ``iudicium`` (l. 23)
+  - ``atq;`` → ``atque`` (l. 27)
+- **Orthographic & Glyph Regularizations**:
+  - ``conijcere`` → ``coniicere``, ``obijcis`` → ``obiicis``, ``cœlorum`` → ``coelorum`` (draft ``cap_21/la.rst`` had ``caelorum``), ``hîc`` → ``hic``, ``CAPVT`` → ``CAPUT``.
+  - Greek terms verified directly from scan: ``ἀποστήμασι`` (with ``στ`` ligature), ``χειρούργημα`` (with ``ου`` ligature).
+- **Cross-Folio Hyphenation (Correction vs. Draft ``cap_21/la.rst``)**:
+  - Opens ``feriori 1000,`` (completing ``ab in-`` from ``0085.rst`` as ``ab inferiori``).
+  - Line 35 of ``0086.png`` ends mid-word ``concinnitatem inuenti ma-`` (catchword ``gnum``); draft ``cap_21/la.rst`` had shifted the entire word ``magnum`` onto folio ``0087``. Preserving ``ma-`` on ``0086.rst`` and ``gnum`` on ``0087.rst`` reflects the 1596 scan faithfully and heals deterministically into ``magnum``.

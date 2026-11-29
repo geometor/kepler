@@ -1,0 +1,21 @@
+{
+  "folio": "0016",
+  "page": "9",
+  "section": "00_praefatio",
+  "title": "Praefatio ad Lectorem — Great Conjunctions Rosette Diagram (p. 9)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0016.g1.png",
+      "svg_file": "0016.g1.svg",
+      "bbox": [
+        232,
+        328,
+        1500,
+        1500
+      ],
+      "caption": "Schema magnarum Coniunctionum Saturni & Iovis — 40-triangle Great Conjunctions rosette (p. 9, fol. 0016)."
+    }
+  ]
+}

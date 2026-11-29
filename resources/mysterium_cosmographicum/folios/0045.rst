@@ -1,0 +1,28 @@
+:folio: 0045
+:page: 35
+:signature: E3r
+:book: Mysterium Cosmographicum
+:section: 09_cap_09
+:title: Cap 09–Cap 10 (p. 35)
+:language: la
+:kind: body
+:status: ok
+
+Iovis primum, dein Saturni, & demum Mercurii tranquillitas & constantia morum est a paucitate planorum: Veneris & Martis turbulentia & levitas a multitudine. Varium & mutabile semper foemina. Et figura Veneris omnium maxime varia & volubilis. Atque hi gradus sunt.
+
+Unde medius Mercurius, media fides Mercurii versatile & celer ingenium refert Octaedri mobilitas. Nam si super duos angulos volvas, quatuor continua latera per medium figurae directum iter transeunt. Caeteras figuras, quomodocunque volvas, videbis per medium transversa & impedita incedere latera.
+
+Mars multis lateribus pauciora plana efficit, Venus totidem lateribus plura plana: Martis etiam multi conatus irriti sunt: Venus conatibus illi par, prosperiore tamen utitur fortuna. Nec id mirum esse debet. Facilius enim choreae instituuntur quam bella, & par erat, citius ad finem pervenire amores, quam iras: quia hae perimunt homines, illi gignunt. Eodem pacto Mercurius Saturno felicior est.
+
+.. unit-break:: cap_10
+
+CAPUT X.
+--------
+
+*De origine numerorum nobilium.*
+
+Infinitum est singula persequi: neque sine fructu de his Astrologus amplius cogitet. Videamus modo Astronomorum Arithmeticam, sacrosque eorum numeros, 6. 12. 60. Igitur excepto quadrante & sextante, sc. 15. 10. omnes sexagenarii partes multiplices reperiuntur in his quinque corporibus. Vicissim exceptis angulis planis Octaedri & cubi, quorum uterque habet 24: Caetera omnia, quae numerantur, sunt pars multiplex sexagenarii: ut existimem vix ulli numero posse ne a :person:`Pythagora <pythagoras>` quidem ullam rem naturalem assignari, quae illi magis sit propria, quam hic numerus est dictis quinque corporibus.
+
+Unus est Cubus, Una pyramis, Unum Dodecaedron, Unum Icosaedron, Unum Octaedron, Unum solitarium sine simili.
+
+Duo corpora secundaria; Duo ordines corporum; Bina semper sibi similia; Duae eiusmodi similitudines.

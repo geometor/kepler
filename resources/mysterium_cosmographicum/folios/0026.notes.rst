@@ -1,0 +1,38 @@
+Folio 0026 (Tabella I — Post cap. 1, Pag. 18, Fold-Out Plate) — Transcription & Diplomatic Notes
+================================================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0025.rst``): Page 18 — closes *Caput I* (``Huc pertinet Tabella Prima & Secunda.``) and opens *Caput II*.
+- **Current Folio** (``0026.rst``): Unnumbered tipped-in fold-out woodcut plate (**Tabella I**, bound after p. 18 in the ETH-Bibliothek Zürich copy, binder's placement instruction ``Post cap. 1. / Pag. 18.``). Assigned to ``cap_01`` directly by ``assemble.py``. Displays to scale the six concentric Copernican planetary orbs around the immobile Sun—Mercury (``EF``), Venus (``CD``), Earth's *Orbis Magnus* (``AB``, with lunar epicycle at ``A``), Mars (``GH``), Jupiter (``IK``), and Saturn (``LM``)—together with the five annual parallax / prosthaphaeresis angles (``TGV``, ``PIN``, ``RLS``, ``XAY``, ``ZAÆ``) and a two-column printed Latin legend giving sidereal periods and angle definitions.
+- **Following Folio** (``0027.rst``): Unnumbered tipped-in fold-out plate (**Tabella II**, *Post Cap. 1. pag. 18.*), presenting the parallel Ptolemaic geocentric epicycle diagram.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Top-left binder's placement instruction: ``Poſt cap. 1. / Pag. 18.``
+
+Graphics & Calibration
+----------------------
+
+- **``0026.g1``** (full fold-out plate, bbox ``[0, 0, 3434, 4778]``): Large Copernican heliocentric scale diagram carrying planetary glyphs (``♄``, ``♃``, ``♂``, ``♀``, ``☿``, and radiant solar disk) and geometric labels ``L, M, I, K, G, H, A, B, C, D, E, F, P, N, R, S, T, V, X, Y, Æ, Z``.
+  - Paired in ``0026.rst`` via ``.. container:: kepler-plate-pair`` with ``0026.g1.png`` and calibrated ``0026.g1.svg``.
+  - Interactive ``:g:`` links in the transcribed legend bind directly to ``0026.g1`` circles, points, and angle wedges.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos in the Plate Legend**:
+  - Left column, para. 4 (Earth): prints ``cuius reſolutio dierum 365.`` (foul-case ``ſ`` for ``u``); emended to ``revolutio``.
+  - Left column, para. 5 (Moon): prints ``cum tellre`` (omitted ``u``), ``habet ties 29. cun dimidio.`` (``t`` for ``d`` in ``dies`` and ``n`` for ``m`` in ``cum``); emended to ``cum tellure``, ``habet dies 29. cum dimidio.``.
+  - Left column, para. 6 (Mars): prints ``qui urſum vnum`` (missing initial ``c`` before ``ursum``); emended to ``qui cursum unum``.
+- **Preserved 1596 Diagram-Letter Slip & Geometric Symbol**:
+  - Right column, para. 11 prints ``Sic P I H eſt ... & P L H, ſiue R L S`` (compositor misread manuscript ``N`` as ``H``; on the woodcut itself the right-hand tangency point on Earth's orb ``AB`` is unmistakably ``N``, making the angles ``P I N`` and ``P L N``). Preserved the printed letters ``P I H`` and ``P L H`` verbatim while wiring them to ``0026.g1:< P I N )`` and ``0026.g1:< R L S )``.
+  - Right column, para. 12 uses the single glyph ``Æ`` as the geometric point label following ``Z`` (``Z A Æ``, ``Z Æ``); preserved ``Æ`` rather than expanding to ``AE`` so it remains distinct from separate diagram vertices ``A`` (Earth) and ``E`` (Mercury), wired to ``0026.g1:< Z A Ae )``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Right column, para. 7 (Jupiter): ``cum quinq; octauis ferè.`` → ``cum quinque octavis fere.``.
+- **1596 Orthography & Typography**:
+  - Title breaks ``V E-`` (italic capitals, line 2) / ``ram`` (roman lowercase, line 3); joined cleanly as ``veram``.
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``SPHÆRARVM`` → ``SPHAERARUM``, ``MOBILIVM`` → ``MOBILIUM``, ``SIMVLQVE`` → ``SIMULQUE``, ``MERCVRII`` → ``MERCURII``, ``reuolutio`` → ``revolutio``, ``TELLVRIS`` → ``TELLURIS``, ``MAGNVS`` → ``MAGNUS``, ``vſum`` → ``usum``, ``LVNARIS`` → ``LUNARIS``, ``vnum`` → ``unum``, ``ſiue`` → ``sive``, ``abſoluit`` → ``absolvit``, ``interuallum`` → ``intervallum``, ``IOVIS`` → ``IOVIS``, ``octauis`` → ``octavis``, ``Vltimus`` → ``Ultimus``, ``SATVRNI`` → ``SATURNI``, ``verò`` → ``vero``, ``vt`` → ``ut``, ``Iouis`` → ``Iovis``, ``Mercurij`` → ``Mercurii``), ligatures ``æ`` → ``ae`` in Latin prose words, and stripped early-modern grave accents (``ferè``, ``verò``, ``penitùs``).
+  - Preserved 1596 ampersands ``&``, Kepler's spelling ``spacium`` (left column, para. 5), and small-cap/all-cap planet names in the legend.

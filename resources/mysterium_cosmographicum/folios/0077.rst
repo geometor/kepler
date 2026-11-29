@@ -1,0 +1,22 @@
+:folio: 0077
+:page: 65
+:signature: I2r
+:book: Mysterium Cosmographicum
+:section: 18_cap_18
+:title: Cap 18–Cap 19 (p. 65)
+:language: la
+:kind: body
+:status: ok
+
+*quorum veritatem profiteri posset, quam in ambiguorum dubia subtilitate ostentare ingenii acrimoniam. Haud quidem longius certe, vel etiam propius omnino abfuturas suas indicationes sextante, aut quadrante partis unius a vero ; cuius defectus, tantum abesse ut se poeniteat, ut magnopere laetetur, huc usque longo tempore, ingenti labore, maxima contentione, studio & industria singulari, procedere potuisse. Mercurium quidem, quasi secundum proverbium Graecorum, relinquebat in medio communem ; quod de illo neque suo studio observatum esse diceret, neque ab aliis se accepisse, quo magnopere adiuvari, aut quod omnino probare posset. Me quidem multa monens, subiiciens, praecipiens, inprimis hortabatur, ut stellarum inerrantium observationi operam darem, illarum potissimum, quae in signifero apparent, quod cum his errantium congressus notari possent, &c.*
+
+Hactenus ex epistola Rhetici ea, quae ad rem fuere. Quid tu iam, amice Lector, de Copernico sentis? Si de hoc negocio fuisset monitus, atque deprehendisset, quam prope absit ab eo cum suis rationibus, quid putas non tentaturus fuisset, quem laborem non sumpsisset, ut corpora cum suis orbibus conciliaret? Atque hoc si daretur, qui consensus, quae perfectio non speranda esset? Qua in re quid alii, quid ipse :person:`Maestlinus <maestlin>` aliquando, favente Deo, praestiturus sit, tempus docebit. Interea nolim, quis temere contra me pronunciet ; & aequo animo hanc litis dilationem ferat.
+
+.. unit-break:: cap_19
+
+CAPUT XIX.
+----------
+
+*De singulorum in specie Planetarum residua discordia.*
+
+Haec igitur in genere fuere, quae causam meam relevare possunt. Nunc in specie videamus, ecquid excusari amplius possit. Initium a Saturno sumamus. Atque eius quidem ἀποστήματι magna facta est accessio : sed quae tamen differentiam prosthaphaereseos causata est non maiorem 41. scrupulis. Nam sicut ingens eius distantia facilimam errori causam praebet in observatione : sic error in distantia quamvis luculentus exiguam & opinione minorem efficit in προσθαφαιρέσει diversitatem. Et tamen neque huius sideris motus certissime dimensos esse Astronomos, vel sola praeterita hyeme cerne-

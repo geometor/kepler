@@ -1,0 +1,13 @@
+:folio: 0058
+:page: 48
+:signature: G1v
+:book: Mysterium Cosmographicum
+:section: 14_cap_14
+:title: Chapter XIV — Principal Aim & Astronomical Proof (Tabella IIII) (p. 48)
+:language: la
+:kind: body
+:status: ok
+
+lunaris superficie ad decimam sphaeram usque nihil esse coelestibus orbibus vacuum: sed tangi semper orbem ab orbe, imamque superioris superficiem cum summa inferioris penitus uniri. Sic enim quaerenti, quis exempli causa coeli Martii locus sit Physicus, respondent: interiorem Iovis superficiem. Et apud :person:`Ptolemaeum <ptolemy>`, atque usitatam Astronomiae descriptionem obtinere fortasse possunt hanc causam: propterea quod orbium proportiones investigandi nulla illic occasio, nullum adminiculum. Quemadmodum enim iis, qui de novis Indiis scripserunt, nemo facile contradicit, qui illa loca non ipse lustravit: sic physicorum ratiunculas de contactu orbium Astronomus reiicere non potest, quem observationum experientia & hypothesium conditio in coelum ipsum, interque orbes non evexit.
+
+Iam vero ex :person:`Copernici <copernicus>` hypothesibus, & ex illo terrae motu sequitur, nullam esse orbium vicinorum differentiam, quae non multis partibus orbis utriusque eccentricitatem superet. Atque huius rei cape exemplum ex Telluris & Veneris orbibus, iis nempe, qui minimum ab invicem absunt. Qualium Telluris a centro mundi distantia mediocris est 60., talium Veneris ab eodem distantia mediocris est :math:`43\frac{1}{6}`. Differentia :math:`16\frac{5}{6}` scrupula. Iam Tellus in perigaeo appropinquat Veneri scrupulis :math:`2\frac{1}{2}`. Venus illi obviam procedit in Apogaeo scrupulis itidem :math:`2\frac{1}{2}`, summa, 5. scrupulorum. Ergo duodecim residuis scrupulis haec duo corpora distant etiam cum proxime ab invicem absunt. Quod si suis hoc intermedium spacium compleri asserat deferentibus nodos, & circulis latitudinum, is cogitet: posse ea officia etiam a longe tenuioribus orbibus, quam qui tantum hiatum impleant, administrari: neque naturam immani mole tantorum orbium onerandam. Quamvis hercle :person:`Copernici <copernicus>` hypotheses omnes ita comparatae, ita aptae sunt, ita invicem inserviunt, ut haud facile ullo orbe, qui ultra planetae viam evagatur, ad motus reddendos indigere videamur. Sed esto, ut in propinquis spacia his impleantur orbibus: quaeso illud quale sit videamus. Cum a perigaea Iovis distantia ad Martis Apogaeam, duplo longius numeretur spacium, quam ab ipso Marte ad centrum Mundi (Iovis enim distantia tripla est ad Martiam) ergone ad pusilli Planetae vix

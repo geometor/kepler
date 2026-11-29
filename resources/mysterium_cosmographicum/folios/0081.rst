@@ -1,0 +1,20 @@
+:folio: 0081
+:page: 69
+:signature: I4r
+:book: Mysterium Cosmographicum
+:section: 19_cap_19
+:title: Cap 19–Cap 20 (p. 69)
+:language: la
+:kind: body
+:status: ok
+
+*meros hosce computare non volui, propterea quod ii longe alii fierent, propter eccentricitatem orbis magni diminutam ; & quod apud Copernicum nullis recentioribus observationibus investigati & comprobati sunt. Optarem autem (quemadmodum me coram dixisse meminisse potes) Copernicum dimensionum harum fundamenta non antiquas, sed novas observationes assumpsisse. Grande enim & immane postulatum illud est (lib. 5. cap. 30. fol. 169. b. lin. 7. a fine) cum, concedendum, inquit, putamus, commensurationes circulorum mansisse a Ptolemaeo etiam nunc. Nam ipsa terrena Eccentricitas diminuta alios numeros postulat. Nec enim verum est, quod Rheticus in narratione dicit, quod in Mercurio nulla quoque, sicut in Iove, sentiatur eccentricitatis mutatio : nam non similiter solis Apogaei latus suo Apogeo claudit. Huc accedit, quod Ptolemaicae observationes satis crassae & partiles sunt, quas omnino praecisioribus corrigere oportebat. Sed de his iam frustra conqueri licet. In tuo autem proposito, si numeri hi utcunque tibi respondeant, te putes officio tuo egregie functum, tibique, quemadmodum Copernicus apud Rheticum in epistola, vehementer gratuleris, certissima spe fretus, propediem fore, ut occasione horum, quae a te ingeniosissime sunt inventa, caetera quoque, quae iam adhuc dubia sunt, & Astronomorum coetum non parum torquent, planissima sint futura.*
+
+.. unit-break:: cap_20
+
+CAPUT XX.
+---------
+
+*Quae sit proportio motuum ad orbes.*
+
+Atque hactenus quidem expeditum est argumentum illud, quo ego plurimum roboris afferri puto novatis hypothesibus : demonstratumque, quod proportione quinque regularium corporum utantur ἀποστήματα orbium in hypothesibus Copernici. Videamus modo, utrum altero etiam argumento ex motibus deducto possint & novae hypotheses, & hae ipsae orbium dimensiones Copernicanae confirmari, atque in proportione motuum ad ἀποστήματα certior ratio ex Copernico, quam ex usitatis hypothesibus, haberi. Qua in re dum amplitudines orbium proximas Copernicanis ex motuum περιοδικοῖς temporibus bene cognitis extruo, fave facilis Uranie, pulcherimo conatui ; tuus iam honos agitur.

@@ -1,0 +1,29 @@
+Folio 0075 (Page 63, Sig. I1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0074.rst``): Page 62 — ends mid-word ``quae sunt evidentiora, quo-`` (catchword ``dam-``).
+- **Current Folio** (``0075.rst``): Page 63 (running header ``CAPVT XVIII.``, printed signature ``I`` = ``I1r``, catchword ``ferebat``). Continues Kepler's fourth excuse from Mästlin's table (Cap. XV): solar eccentricities reconstructed from Ptolemaic vs. contemporary observations fail to coincide, and Saturn's Copernican eccentricity will drift over millennia as Saturn's and Earth's apsides separate; Mästlin counsels Kepler against overly subtle dissection (*non movendum esse malum bene conditum*).
+- **Following Folio** (``0076.rst``): Page 64 — opens ``ferebat mihi exemplum Rhetici``, completing ``Pro-`` as ``Proferebat``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - ``tamē`` → ``tamen`` (l. 3)
+  - ``neq;`` → ``neque`` (l. 26: ``neq; Rheinholdus``)
+  - ``ſuſtentandā`` → ``sustentandam`` (l. 35)
+  - ``rupturā`` → ``rupturam`` (l. 36)
+- **Orthographic & Glyph Regularizations**:
+  - Long-s ``ſ`` → ``s``, ``u``/``v`` normalized (``vlterioris`` → ``ulterioris``, ``vtrisque`` → ``utrisque``, ``vnum`` → ``unum``, ``vſque`` → ``usque``, ``vſurpare`` → ``usurpare``, ``leuaminibus`` → ``levaminibus``), ``æ``/``œ`` → ``ae``/``oe``, ``conſilij`` → ``consilii``, ``conijciatur`` → ``coniiciatur``.
+  - Neo-Latin diacritics removed (``abſolutè`` → ``absolute``, ``à`` → ``a``, ``facilè`` → ``facile``, ``propè`` → ``prope``, ``quàm`` → ``quam``, ``imò`` → ``imo``, ``potiùs`` → ``potius``).
+  - Ampersand ``&`` and solar glyph ``☉`` (l. 21: ``& à ☉ & à Terra``) preserved directly from the 1596 print.
+  - Greek terms verified directly from scan: ``ἀνάλυσιν``, ``ἀφήλιοι``, ``ἀφηλίων``, ``ἀφήλια``, ``ἀπόγεια``, ``ἐκκεντροτήτων`` (printed with ``τρ`` ligature).
+- **Cross-Folio Hyphenation**: Opens ``dammodo repraesentaret.`` (completing ``quo-`` from ``0074.rst`` as ``quodammodo``) and ends ``Pro-`` (catchword ``ferebat``, joining ``ferebat`` on ``0076.rst`` as ``Proferebat``).

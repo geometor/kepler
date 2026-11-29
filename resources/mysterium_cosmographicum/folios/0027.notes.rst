@@ -1,0 +1,38 @@
+Folio 0027 (Tabella II — Post Cap. 1, pag. 18, Fold-Out Plate) — Transcription & Diplomatic Notes
+=================================================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0026.rst``): Unnumbered tipped-in fold-out plate (**Tabella I**, Copernican heliocentric orbs and parallax angles).
+- **Current Folio** (``0027.rst``): Unnumbered tipped-in fold-out woodcut plate (**Tabella II**, bound after Tabella I between pp. 18 and 19 in the ETH-Bibliothek Zürich copy, binder's placement instruction ``Post Cap. 1. / pag. 18.``). Assigned to ``cap_01`` directly by ``assemble.py``. Displays the Ptolemaic geocentric ordering from the central immobile Earth through the Moon, Mercury, Venus, Sun, Mars (``g``, ``γ``, ``δ``), Jupiter (``i``), Saturn (``l``, ``b``, ``n``, ``p``, ``a``), and the sphere of fixed stars, together with tangent rays measuring the five maximum prosthaphaeresis arcs (``Saturni 12.``, ``Iovis 22.``, ``Mercurii 43.``, ``Martis 84.``, ``Veneris 92.``) and the right-hand printed Latin legend.
+- **Following Folio** (``0028.rst``): Page 19 (Sig. ``C3r``) — resumes *Caput II* prose from p. 18 (``0025.rst``), opening ``Corpus erat id, quod initio Deus creavit:``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Lower-right binder's placement instruction beneath the legend: ``Poſt Cap. 1. / pag. 18.``
+
+Graphics & Calibration
+----------------------
+
+- **``0027.g1``** (full fold-out plate, bbox ``[0, 0, 3248, 5001]``): Tall geocentric Ptolemaic plate displaying deferent arcs, concentric epicycles, tangent cones from Earth, planetary glyphs (``♄``, ``♃``, ``♂``, ``♀``, ``☿``, ``☉``), and five nested prosthaphaeresis arcs labeled with split left/right planet names (``Vene- / ris 92.``, ``Mar- / tis 84.``, ``Mercu- / rij 43.``, ``Io- / uis 22.``, and centered ``Saturni 12.`` above ``Arcus prosthaphaereseon``).
+  - Paired in ``0027.rst`` via ``.. container:: kepler-plate-pair`` with ``0027.g1.png`` and calibrated ``0027.g1.svg``.
+  - Interactive ``:g:`` references bind directly to ``0027.g1`` epicycles, points, and prosthaphaeresis arcs.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos in the Plate Legend**:
+  - Para. 3, line 5: prints ``annua omnes conuerſine volubiles.`` (omitted ``o``); emended to ``conversione``.
+  - Para. 5, line 1: prints ``Quantas ſigulorum`` (omitted ``n`` / nasal macron); emended to ``singulorum``.
+  - Para. 5, line 8: prints ``numeris, moſtrant.`` (omitted ``n`` / nasal macron); emended to ``monstrant.``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Title, line 4: ``vtcunq;`` → ``utcunque``.
+  - Para. 4, line 4: ``quoq;`` → ``quoque``.
+  - Para. 4, line 7: ``quisq;`` → ``quisque``.
+- **1596 Orthography & Typography**:
+  - Title breaks ``COE-`` (italic capitals, line 3) / ``leſtium`` (roman lowercase, line 4) in an inverted-triangle cul-de-lampe layout; joined cleanly as ``coelestium``.
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``SPHÆRARVM`` → ``SPHAERARUM``, ``LVNAE`` → ``LUNAE``, ``MERCVRII`` → ``MERCURII``, ``conuerſine`` → ``conversione``, ``SATVRNI`` → ``SATURNI``, ``FIXARVM`` → ``FIXARUM``, ``STELLARVM`` → ``STELLARUM``, ``conuertitur`` → ``convertitur``, ``Iouis`` → ``Iovis``, ``medijs diſtantijs`` → ``mediis distantiis``, ``Io-uis`` → ``Iovis``, ``Mercu-rij`` → ``Mercurii``), ligatures ``æ`` → ``ae``, and stripped early-modern grave accents (``proximè``, ``quàm``, ``ferè``).
+  - Preserved 1596 ampersands ``&``, lunar crescent glyph ``☽`` in ``(praeter ☽)`` (para. 5, line 2), Kepler's spelling ``circundat`` (para. 3, line 2), colon after ``restituunt:`` (para. 4, line 14), and Greek ``γ`` / ``δ`` on Mars's epicycle.
+  - Note: on the diagram itself, the inner four arc labels split across the tangent rays (``Vene-`` / ``ris 92.``, ``Mar-`` / ``tis 84.``, ``Mercu-`` / ``rij 43.``, ``Io-`` / ``uis 22.``) flanking central ``Saturni 12.``; recorded reassembled in the ``Inscriptiones diagrammatis`` summary line.

@@ -1,0 +1,39 @@
+:folio: 0083
+:page: 71
+:signature: K1r
+:book: Mysterium Cosmographicum
+:section: 20_cap_20
+:title: Chapter XX — Proportion of Motions to Orbs (p. 71)
+:language: la
+:kind: body
+:status: ok
+
+la, quibus superinscripti Planetae sub orbe Stellato suas periodos complent : sequentes numeri indicant ; quantum dierum quam proxime debeatur inferiori Planetae, eadem proportione ad orbem, qua utitur ille, qui est in capite columellae. Vides igitur, veram periodum semper minorem esse, quam est illa, quae illi attribuitur ad similitudinem superioris.
+
+Interim tamen motuum binorum ad invicem, non quidem eadem, similis tamen semper est proportio, quae inter distantias.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Nam si pro diebus (di. sc.)
+     - accipiatur sinus totus 1000. Erit in ea quantitate motus periodicus
+     - At si superioris media distantia sit 1000. est inferioris in Copernico
+   * - 10759 12 ♄
+     - ♃ 403
+     - ♃ 572
+   * - 4332 37 ♃
+     - ♂ 159
+     - ♂ 290
+   * - 686 59 ♂
+     - terrae 532
+     - terrae 658
+   * - 365 15 terrae
+     - ♀ 615
+     - ♀ 719
+   * - 224 42 ♀
+     - ☿ 392
+     - ☿ 500
+
+Hic vide mihi in motibus mediis, sat certo cognitis, idque longe prius atque de certa distantiarum ratione Copernicus cogitaret, vide, inquam, eandem diversitatem, quae inter ipsas est distantias, ex προσθαφαιρέσεσι per Copernicum, & ex quinque corporibus per me extructas : utrinque secus ♂ minima, inde secus ☿, ♃, Terram, & maxima secus ♀ : utrinque secus ♃ & ☿ aequalis pene ; item & secus terram, & ♀. Igitur vel iam statim satis explorata est Copernico de mundo veteri victoria.
+
+Quod si tamen praecisius etiam ad veritatem accedere, & proportionum aequalitatem ullam sperare velimus : duorum alterum statuendum est : aut Motrices animas, quo sunt a Sole remotiores, hoc esse imbecilliores : aut, unam esse motricem animam in orbium omnium centro, scilicet in Sole : quae, ut quodlibet corpus est vicinius, ita vehementius incitet : in remotioribus propter elongationem & attenuationem virtutis quodammodo languescat. Sicut igitur fons Lucis in Sole est, & principium circuli in loco Solis, scilicet in centro : ita nunc vita, motus & anima mundi in eundem Solem recidit : ut ita fixarum sit quies, Planetarum actus secundi motuum ; Solis actus ipse primus : qui incomparabiliter nobilior est actibus secundis in rebus omnibus : non secus atque Sol ipse

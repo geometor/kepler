@@ -1,0 +1,27 @@
+Folio 0009 (Page 2, Sig. A2v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0008.rst``): Page 1 — ends mid-word ``vel spe-`` (catchword ``culo``).
+- **Current Folio** (``0009.rst``): Page 2 (running header ``EPISTOLA``, catchword ``tur``). Kepler cites King David's cosmic Psalms (19:1, 8:3, 147:4–5, 148:3–4) to show how astronomy gives voice to the heavens' praise of God, invokes the cosmic blueprint as a proof of Creation against eternity-of-the-world philosophers (comparing God to a human Architect), and defends liberal intellectual pleasure alongside painting and music.
+- **Following Folio** (``0010.rst``): Page 3 (sig. A3r) — opens mid-word ``tur inhumanitas,``, completing ``igi-`` as ``igitur``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Line 8 prints ``opera digitorum tuoum`` (omitted ``r``); emended to ``tuorum`` (Psalm 8:4).
+  - Line 13 prints ``Laudate cum Sol & Luna`` (``c`` for ``e``); emended to ``eum`` (Psalm 148:3, *Laudate eum sol et luna*).
+- **Typographic Contrast for Biblical Quotations**: Because the 1596 *Epistola Dedicatoria* is set in italic, the Psalm excerpts (*Coeli enarrant...*, *Laudate coeli Dominum...*) are set in contrasting Roman type in the original; in our upright transcription they are rendered in italics to preserve the visual distinction.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``ipsumq́;`` → ``ipsumque``, ``clarioremq́;`` → ``clarioremque``, ``singulaq́;`` → ``singulaque``, ``vtrorumq́;`` → ``utrorumque``.
+  - ``&c.`` retained verbatim as printed.
+- **Orthographic Regularizations**: ``Dauides`` → ``Davides``, ``deuotiori`` → ``devotiori``, ``diuinarum`` → ``divinarum``, ``vti`` → ``uti``, ``obsonÿ`` → ``obsonii``, ``æstimare`` → ``aestimare``, ``cœli`` → ``coeli``, ``negârunt`` → ``negarunt``, long-s ``ſ`` → ``s``; Renaissance spelling ``laeticia`` preserved.
+- **Cross-Folio Hyphenation**: Opens with ``culo contemplentur.`` (completing ``spe-`` from ``0008.rst`` as ``speculo``) and ends mid-word ``Quae igi-`` (catchword ``tur``), joining ``tur inhumanitas,`` on ``0010.rst`` as ``igitur``.

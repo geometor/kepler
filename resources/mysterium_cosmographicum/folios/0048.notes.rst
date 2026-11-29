@@ -1,0 +1,36 @@
+Folio 0048 (Page 38, Sig. E4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0047.rst``): Page 37 — ends mid-clause ``quae prospicienti ex centro`` (catchword ``appa-``).
+- **Current Folio** (``0048.rst``): Page 38 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``sumpta``). Spans the close of **Chapter XI** (``cap_11``, presenting the four unrolled equatorial zodiac-belt woodcuts combining the Dodecahedron's 10-edge zigzag, the Icosahedron's 10-triangle equatorial band, and the Octahedron's central square equator) and the opening of **Chapter XII** (``cap_12``, marked with ``.. unit-break:: cap_12``, printed ``CAPVT XII.`` with italic rubric ``*Divisio Zodiaci, & aspectus.*`` and ornamental woodcut drop-cap ``M`` in ``MVLTI``).
+- **Following Folio** (``0049.rst``): Page 39 — completes the split word ``as-`` / ``sumpta propter numeri ad rationes aptitudinem.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Graphics & Calibration
+----------------------
+
+- **Diagram Manifest** (``0048.json``): Composite crop ``0048.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0048.g1.svg`` (``bbox: [352, 456, 1233, 1010]``), embedded via ``.. container:: kepler-plate-pair``.
+- **Diagram Contents (Four Horizontal Belts)**:
+  1. Dodecahedron equatorial 10-edge zigzag bisected by the Octahedron's unrolled equatorial line.
+  2. Icosahedron equatorial 10-triangle zone bisected by the Octahedron's unrolled equatorial line.
+  3. Combined Dodecahedron + Icosahedron equatorial belt with vertices aligned (*angulis congruant*).
+  4. Combined Dodecahedron + Icosahedron equatorial belt with vertices staggered against edge midpoints (*angulus unius medio lateri alterius applicetur*).
+- *Metadata Note*: The pre-existing caption in ``0048.json`` refers loosely to a "Cube and octahedron polar-axis orientation diagram"; the actual 1596 woodcut shows the four unrolled Dodecahedron/Icosahedron/Octahedron equatorial zodiac strips described above.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Restorations Against Prior Draft (Verified on 1596 Scan)**:
+  - Restored the italicized chapter rubric ``*Divisio Zodiaci, & aspectus.*`` beneath ``CAPVT XII.``, which was completely omitted in the prior ``cap_12/la.rst`` draft.
+  - Removed obsolete ``:g:`` inline anchor references (``dod_belt``, ``ico_belt``, ``oct_equator``) that targeted a retired modern SVG rather than ``0048.g1.svg``.
+- **Greek & Expanded Abbreviations (1596 Print)**:
+  - Verified Greek ``μόρια`` (line 30).
+  - Expanded ``Idq́ue`` → ``Idque``, ``multifacijs`` → ``multifaciis``, ``transeūte`` → ``transeunte``, ``rursū`` → ``rursum``, ``extēsa`` → ``extensa``, ``colligataq́;`` → ``colligataque``.
+- **Cross-Folio Hyphenation**: Opens with ``apparent, versantur...`` (continuing ``0047.rst``) and ends mid-word ``sed as-`` (catchword ``sumpta``; trailing hyphen preserved verbatim so ``folio_assemble.py`` heals ``assumpta`` across ``0048.rst`` → ``0049.rst``).

@@ -1,0 +1,21 @@
+{
+  "folio": "0052",
+  "page": "42",
+  "section": "12_cap_12",
+  "title": "Chapter XII — Division of the Zodiac & Musical Aspects (p. 42)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0052.g1.png",
+      "svg_file": "0052.g1.svg",
+      "bbox": [
+        80,
+        176,
+        297,
+        1175
+      ],
+      "caption": "Six circle-inscribed regular and star polygons illustrating planetary aspects (Cap. XII, p. 42, fol. 0052)."
+    }
+  ]
+}

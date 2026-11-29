@@ -1,0 +1,17 @@
+:folio: 0012
+:page: 5
+:signature: A4r
+:book: Mysterium Cosmographicum
+:section: 00_dedicatoria
+:title: Epistola Dedicatoria — Closing & Signature (Ides of May 1596, p. 5)
+:language: la
+:kind: frontmatter
+:status: ok
+
+quodnam genuinum tempus sit messem de his studiis colligendi. Cur enim de semente facienda aliter ego sentiam, atque viri prudentissimi de vestra Corona: qui haec studia inter praecipua censuerunt, quae iuvenibus Nobilitatis animis in vestra schola proponerentur. Sic enim existimant, neque aptius esse genus hominum ad colenda Mathemata, Nobilitate: ut quibus artes aliae ad victum comparandum non ita necessariae: nec aptiora Nobilitati studia, Mathematicis: propterea, quod occulta & mirifica quadam facultate polleant prae caeteris, feroces animos ad humanitatem, adque sobrium rerum terrenarum contemptum instituendi. Qui fructus etsi difficultate & insolentia materiei iuvenibus obscuratur: senibus tamen, uti modo dictum, suo tempore sese patefacit.
+
+Atque haec ego hactenus, cum de praesentibus pagellis, tum de omni Astronomia, ad vos Astronomiae & Literaturae totius amatores, Viri amplissimi: ut eius vos admoneam, quod pridem tenetis: neque nullo usui fore hoc, quod humilis offero & dedico, opusculum, vobis, qui vere generosi, vere nobiles estis: & si quam laudem meretur inventio, illam magna ex parte ad vos pertinere; qui vestra liberalitate, vestroque stipendio mihi occasiones & ocium haec ita commentandi fecistis: Accipite igitur, Viri Amplissimi, hoc grati animi symbolum, meque humilem clientem in vestram gratiam suscipite; & denique assuescite inter Atlantes, Perseas, Oriones, Caesares Alphonsos, Rhodolphos, caeterosque Astronomiae promotores accenseri. Valete. Idibus Maii: qui dies ante annum initium fuit huius laboris.
+
+| *Amp. V.*
+| *Humilis in Schola vestra Graetiana, Mathematicus*
+| *M. Iohannes Keplerus Wirtemberg.*

@@ -1,0 +1,13 @@
+:folio: 0066
+:page: 54
+:signature: G4v
+:book: Mysterium Cosmographicum
+:section: 16_cap_16
+:title: Chapter XVI — Special Notice on the Moon & Matter of the Solids (p. 54)
+:language: la
+:kind: body
+:status: ok
+
+luris, quod est Orbis Lunae centrum vel ascenderit, vel descenderit per orbis sui spissitudinem. Nec hercle scio, quorsum magis inclinent Cosmographicae vel etiam Metaphysicae rationes. Concinnum quidem negocium esse videtur: ut non sit in coelo orbis aliquis, qui talem gerat nodum, velut annulus gemmam, cuius eminentia obsit, quo minus absolutissima constet orbi rotunditas. At vicissim in censenda figura orbis quid attinet Lunae rationem habere, cum illa non proprie ad orbem terrae veluti caeterorum Planetarum evagationes in altum, in profundum (quae physice commodissime per epicyclia demonstrantur) velut, inquam, haec epicyclia ad suum quodque orbem pertineat? Tellus enim est cui orbis ille tertius a Sole debetur, ipsa eius remigio inter caeteros Planetas Solem circumit, ipsa per se, perque sua epicyclia nullo ad hoc Lunae usa ministerio suas perficit varietates, ut docent :person:`Copernici <copernicus>` placita: Luna vero hanc circa tellurem exiguam domunculam quasi precario aut conductam obtinet, Luna sequitur vel trahitur potius, quocunque Tellus quacunque varietate graditur. Finge Tellurem quiescentem, nunquam Luna viam circa Solem inveniet, nedum circumveniet. Discursitat enim hinc inde angustis inclusa spaciis circa terram lucis humorumque Telluri ministra, veluti Atriensis aliquis circa herum, aut veluti qui in navi obambulant, neque tamen sese fatigando proficiunt in itinere, nisi magna vis aquarum incertos quorsum eant, & vel quietos promoveat. Atque ut spacium Luna ex orbe terreno, motumque sortita est, sic & multas conditiones globi terreni adeptam, puta, continentes, maria, montes, aerem, vel his aliqua quocunque modo correspondentia, multis coniecturis :person:`Maestlinus <maestlin>` probat, nec nullas ego habeo; ut vel ob hoc solum verisimilior sit :person:`Copernicus <copernicus>`, qui eandem loci motusque communionem duobus hisce corporibus largitur. Ac certe φιλάνθρωπος Creator ultimo vestivisse videtur Tellurem hoc orbe Lunari: quia similem ei situm attribuere voluit, situi Solis: ut si & ipsa orbis alicuius centrum esset (ut Sol est centrum omnium) instar Solis cuiusdam haberi posset, ob quod ipsa totius universi commune centrum communiter quasi habita fuit.
+
+Est omnino, ut denuo ludam Allegoria, homo quidam quasi Deus in mundo, & eius domicilium Tellus; sicut Dei, si ullum cor-

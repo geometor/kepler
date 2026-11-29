@@ -1,0 +1,60 @@
+:folio: 0065
+:page: 53
+:signature: G4r
+:book: Mysterium Cosmographicum
+:section: 15_cap_15
+:title: Cap 15–Cap 16 (p. 53)
+:language: la
+:kind: body
+:status: ok
+
+Hae distantiae. Iam porro subiungam laterculum arcuum, qui sinubus debentur iis, quos efficiunt Veneris quidem & Mercurii altissimi abscessus, si media terrae distantia sit sinus totus: Telluris vero media distantia, si superiorum abscessus longissimi sint sinus totus: quorum arcuum illi quidem elongationibus maximis Veneris & Mercurii a Sole, hi vero prosthaphaeresibus ἀπογείοις Saturni Iovis & Martis proximi erunt. In primo ordine sunt arcus, qui proveniunt ex corporibus exclusa Luna, in secundo arcus, qui proveniunt ex distantiis a Sole Copernicanis, in tertio denique, arcus qui ex corporibus, adiuncta Telluri Luna sequuntur; Et interponentur utrinque differentiae.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planeta
+     - Ex corporibus exclusa Luna (o /)
+     - Differentia I (o /)
+     - Ex Copernico (o /)
+     - Differentia II (o /)
+     - Ex corporibus adiuncta Luna (o /)
+   * - ♄
+     - 5 25
+     - - 0 20
+     - 5 45
+     - - 0 41
+     - 5 4
+   * - ♃
+     - 10 17
+     - - 0 12
+     - 10 29
+     - - 0 6
+     - 10 23
+   * - ♂
+     - 40 9
+     - + 2 47
+     - 37 22
+     - + 0 20
+     - 37 52
+   * - ♀
+     - 49 36
+     - + 1 45
+     - 47 51
+     - - 2 18
+     - 45 33
+   * - ☿
+     - 30 23
+     - + 1 4
+     - 29 19
+     - - 1 1
+     - 28 18
+
+.. unit-break:: cap_16
+
+CAPUT XVI.
+==========
+
+*De Luna peculiare monitum, & de materia corporum & orbium.*
+
+Non ergo exiguum scrupulum Lunae Orbis, utut exiguus sit, movet. Quare porro de Luna tempus est, ut aliquid dicam. Et incipio quidem sine ambage, tibi Lector, sincere meam mentem exponere; secuturum nempe me in hac causa, quocunque propinquitas numerorum praeit. Ut si interpositio Lunae numeros & arcus :person:`Copernici <copernicus>` verius reddit: dicam accensendum illud systema crassitiei orbis magni. Sin autem eiecta Luna melius nobis cum :person:`Copernico <copernicus>` convenire potest: etiam ego dicam, orbem magnum non tam crassum esse circumcirca, ut coelum Lunare tegat: sed eminere interdum sursum, interdum deorsum, integrum Lunae hemisphaerium supra vel infra margines orbis magni, interdum & plerunque quidem minus haemisphaerio extare; omnino prout ipsum corpus tel-

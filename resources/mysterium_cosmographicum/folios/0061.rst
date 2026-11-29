@@ -1,0 +1,24 @@
+:folio: 0061
+:page: 50
+:signature: G2v
+:book: Mysterium Cosmographicum
+:section: 14_cap_14
+:title: Cap 14–Cap 15 (p. 50)
+:language: la
+:kind: body
+:status: ok
+
+tanta distantia nemo miretur. Et in Marte quidem atque Venere, vicinis orbi Telluris, vides quantam efficiat diversitatem orbiculus Lunae accensitus crassitiei orbis terreni: qui tamen orbiculus vix ``3'`` scrupula aequat, qualium orbis terrae habet 60.
+
+Unde colligere potes, quam facile animadversum fuisset, quantaque numerorum extitisset inaequalitas: si haec contra coeli naturam tentarentur, hoc est, si Deus ipse in Creatione non ad has proportiones respexisset. Certe enim fortuitum hoc esse non potest, ut tam propinquae sint intervallis hisce proportiones corporum: cum propter alia, tum maxime, quia idem ordo est intervallorum, quem supra rationibus optimis, corporibus ascripsi, vide Cap. 3. Nam etsi 635. a 577. discrepat nulli tamen propinquior est, atque huic ipsi.
+
+.. unit-break:: cap_15
+
+CAPUT XV.
+=========
+
+*Correctio distantiarum & diversitas prosthaphaereseon.*
+
+Ne vero tibi, Lector amice, occasionem ullam praebeam totum hoc negocium propter leviculam discordiam reiiciendi, monendus hic es, quod te probe meminisse velim; :person:`Copernici <copernicus>` intentum non in Cosmographia versari, sed in Astronomia: hoc est, utrum nonnihil in veram orbium proportionem peccet, parum ipsi curae est: modo numeros ex observationibus eos constituat, qui sint ad demonstrandos motus, Planetarumque loca computanda, quantum fieri potuit, maxime apti. At si quis aptiores dare conetur, & hos :person:`Copernici <copernicus>` numeros ita corrigat, ut nihil interea aut parum in prosthaphaeresi turbet: id illi per :person:`Copernicum <copernicus>` facile licebit.
+
+Ut igitur summam denique huic negocio manum imponam, atque ut appareat, quid quantumque penes singulos Planetas in parallaxibus orbis terreni mutetur: novum struam mundum: & cum prius investigata fuerit ab artificibus cuiuslibet ἐκκεντρότητος ad orbis semidiametrum proportio: ideo si quid in longissima vel proxima orbis a centro mundi distantia mutabitur per interpositionem corporum; id in ἐκκεντρότητι animadvertendum erit proportionaliter.

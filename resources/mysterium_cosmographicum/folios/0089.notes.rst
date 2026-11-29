@@ -1,0 +1,26 @@
+Folio 0089 (Page 77, Sig. K4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0088.rst``): Page 76 — closes with the comparative Copernican/motive distance table (catchword ``Æqua-``).
+- **Current Folio** (``0089.rst``): Page 77 (running header ``CAPVT XXI.``, unsigned fourth leaf ``K4r``, catchword ``liter``). Concludes **Caput XXI** (summarizing the symmetry of the motive-distance table and inviting future astronomers to reconcile polyhedra with motions) and opens **Caput XXII** (*Planeta cur super aequantis centro aequaliter moveatur.*), recounting Mästlin's objection concerning the doubled orb thickness required by Copernican epicycli / Ptolemaic equants, separated by ``.. unit-break:: cap_22``.
+- **Following Folio** (``0090.rst``): Page 78 — opens ``liter longe remotius a Sole``, completing ``Simi-`` as ``Similiter``, and presents the bisected-equant diagram ``0090.g1``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Right margin, beside ll. 22–24 (anchored at ``subiecissem`` via ``[#f_tab4_cap14]_``): ``Vide Tabulam. IIII. cap. XIIII.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Ornament**:
+  - ``CAPVT XXII.`` begins mid-page with a decorative floral woodcut drop-cap initial ``D`` (``D`` + ``IDICISTI`` → ``Didicisti``).
+  - ``.. unit-break:: cap_22`` splits the folio cleanly between ``cap_21`` and ``cap_22`` during automated assembly; ``[#f_tab4_cap14]_`` belongs to the second segment (``cap_22``).
+- **Correction vs. Draft ``cap_22/la.rst``**:
+  - The right marginal note on ``0089.png`` explicitly prints ``Vide Tabulam. IIII. cap. XIIII.``; draft ``cap_22/la.rst`` had miscopied it as ``Tabellam`` and inserted it inline inside the main Latin sentence. Restored verbatim as ``Tabulam.`` in footnote ``[#f_tab4_cap14]_``.
+- **Orthographic Regularizations**:
+  - ``patêre`` → ``patere`` (l. 6), ``priuilegijs`` → ``privilegiis`` (l. 12), ``alij`` → ``alii`` (ll. 15, 25), ``epicyclijs`` → ``epicycliis`` (l. 22), ``CAPVT`` → ``CAPUT``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``a Sole. Simi-`` (catchword ``liter``), joining ``liter longe remotius`` on ``0090.rst`` as ``Similiter longe remotius``.

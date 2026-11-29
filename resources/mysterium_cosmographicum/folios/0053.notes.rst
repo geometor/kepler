@@ -1,0 +1,29 @@
+Folio 0053 (Page 43, Sig. F3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0052.rst``): Page 42 — ends mid-word ``cum caeteros aspectus ae-`` (catchword ``ris mu-``).
+- **Current Folio** (``0053.rst``): Page 43 (running header ``CAPVT XII.``, printed signature ``F 3``, catchword ``CAPVT``). Gives five geometric reasons why ``3/8``, ``1/5``, and ``2/5`` sound consonant on the string yet did not enter classical zodiacal aspects (semicircle completion, commensurability with the diameter, right-angle pairing, divisibility of 12, and plane-tiling around a point), distinguishes planar angle-formation at Earth's surface from linear string division, and closes *Caput XII* by pointing readers to Ptolemy's *Harmonics* (with Porphyry's commentary, cited via Regiomontanus and Cardano) and Euclid's *Sectio Canonis* (*Musicis*). The final four lines taper into a decorative *cul-de-lampe*.
+- **Following Folio** (``0054.rst``): Page 44 — opens *Caput XIII*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Restorations Against Prior Draft (Verified on 1596 Scan)**:
+  - Lines 21–22 print ``cum propter angulū in puncto superficiei terrenæ fa- / ctum, in quo miscentur, existat operatio,``. The prior ``cap_12/la.rst`` draft completely omitted the three-word clause ``in quo miscentur,`` ("in which they mingle"); restored verbatim.
+  - Line 22 prints ablative ``in Zodiaco circulo`` (prior draft altered to genitive ``in Zodiaci circulo``); restored ``in Zodiaco circulo``.
+  - Line 28 prints ``procul dubio`` as two words (prior draft joined as ``proculdubio``); restored ``procul dubio``.
+- **Paragraphing, Fractions & Expanded Abbreviations (1596 Print)**:
+  - Preserved 1596 paragraph layout where item ``4. Imperfecta B mollis...`` runs directly after item ``3.`` within the same paragraph, and lowercase ``1. oppositus``.
+  - Verified stacked fractions ``3/8``, ``1/5``, ``2/5`` (line 2, printed without commas between them; separated cleanly with commas in RST).
+  - Line 13 prints ``trinus .Caeterae`` with space before period; normalized to ``trinus. Caeterae``.
+  - Expanded ``operētur`` → ``operentur``, ``radij`` → ``radii`` (lines 5, 7, 10), ``angulū`` → ``angulum``, ``vtrinq;`` → ``utrinque``, ``Porphyrij`` → ``Porphyrii``.
+  - Preserved abbreviation ``sc.`` (``scilicet``) and spelling ``spacia``.
+- **Cross-Folio Hyphenation**: Opens with ``ris mutationes`` completing ``ae-`` from ``0052.rst`` as ``aeris``, and closes *Caput XII* on ``huc referri possit.`` (catchword ``CAPVT``).

@@ -1,0 +1,32 @@
+Folio 0059 (Tabella IIII ad p. 49, Fold-Out Plate) — Transcription & Diplomatic Notes
+=====================================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0058.rst``): Page 48 — ends mid-sentence ``ergone ad pusilli Planetae vix``.
+- **Current Folio** (``0059.rst``): Unnumbered tipped-in fold-out plate (**Tabella IIII**, bound between pages 48 and 49 in the ETH-Bibliothek Zürich copy, binder's direction ``Ad cap. 14. / Pag. 49.``). Displays to true Copernican scale the concentric shell thicknesses of all six planets (``A``–``F``) around the solar center ``G``, Saturn's eccentrepicycle and Ptolemaic equant (``H, I, K, L, M, O, P, Q``), and the vast intervening polyhedral gaps (``R`` Cube, ``S`` Tetrahedron, ``T`` Dodecahedron, ``V`` Icosahedron, ``X`` Octahedron, and ``Z`` between Saturn and the fixed stars).
+- **Following Folio** (``0060.rst``): Page 49 — resumes prose from page 48 (``ad sensum variandas motiunculas``) and introduces the plate (``Hac tabula ob oculos propono tibi orbium & interstitiorum magnitudines``).
+
+Printed Marginalia (1596)
+-------------------------
+
+- Top-left binder's placement instruction: ``Ad cap. 14. / Pag. 49.``
+
+Graphics & Calibration
+----------------------
+
+- **``0059.g1``** (full fold-out plate, bbox ``[0, 0, 3506, 4809]``): Large scale diagram surrounded by the twelve zodiac signs (counterclockwise from Gemini ``♊`` at top through Cancer ``♋``, Leo ``♌``, Virgo ``♍``, Libra ``♎``, Scorpio ``♏``, Sagittarius ``♐``, Capricorn ``♑``, Aquarius ``♒``, Pisces ``♓``, Aries ``♈``, Taurus ``♉``) and keyed ``A``–``Z``.
+  - Paired in ``0059.rst`` via ``.. container:: kepler-plate-pair`` with ``0059.g1.png`` and calibrated ``0059.g1.svg``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Correction Against Prior Draft**:
+  - Left legend column, line 13 prints ``Linea curua per Q, atq; per perigæum epicycli in O...`` using a swash italic capital ``Q`` (confirmed directly on the diagram itself at the ~8 o'clock position along Saturn's eccentric path, just above ``M`` on the dotted equant curve). The prior draft misread this swash ``Q`` as Saturn's glyph ``♄`` and rendered uppercase ``O`` as lowercase ``o``. Both ``Q`` and ``O`` are restored from the 1596 scan.
+- **Expanded Abbreviations (1596 Print)**:
+  - Left column, item ``F``: ``motuū`` → ``motuum``.
+  - Left column, line 13 & right column, line 5: ``atq;`` → ``atque``; right column, line 13: ``duoq́;`` → ``duoque``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``AMPLITVDINEM`` → ``AMPLITUDINEM``, ``ORBIVM`` → ``ORBIUM``, ``siue`` → ``sive``, ``Venerij`` → ``Venerii``, ``Mercurij`` → ``Mercurii``, ``curua`` → ``curva``, ``vltra`` → ``ultra``, ``Ioue`` → ``Iove``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``tantùm`` → ``tantum``, ``à`` → ``a``, ``verò`` → ``vero``, ``potiùs`` → ``potius``, ``quàm`` → ``quam``, ``hîc`` → ``hic``).
+  - Note: on the outer right rim of the diagram near Aries/Pisces, letter ``Z`` is engraved sideways (resembling ``N``); the legend confirms ``Z est spacium inter Saturnum & fixas, infinito simile.``

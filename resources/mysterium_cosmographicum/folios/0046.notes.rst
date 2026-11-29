@@ -1,0 +1,24 @@
+Folio 0046 (Page 36, Sig. E3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0045.rst``): Page 35 — opens *Caput X* with ``Unus`` and ``Duo`` (catchword ``Tres``).
+- **Current Folio** (``0046.rst``): Page 36 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``stantes``). Spans the close of **Chapter X** (``cap_10``, enumerating all polyhedral divisors of 60 from ``Tres`` through ``Sexaginta`` plus total sums: 18 base angles, 50 faces, 50 vertices, 90 edges, 180 plane angles) and the opening of **Chapter XI** (``cap_11``, marked with ``.. unit-break:: cap_11``, printed ``CAPVT XI.`` with ornamental woodcut drop-cap ``I`` in ``INFESTOS``), defending mathematical explanations against natural philosophers (*physicos*).
+- **Following Folio** (``0047.rst``): Page 37 — completes the split word ``con-`` / ``stantes respiciat.``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typo & Punctuation**:
+  - Line 2 prints ``quia ba- / ses trilatera.`` (missing final ``e``); emended to feminine plural ``trilaterae`` agreeing with ``bases``.
+  - Line 11 prints a comma at the end of the standalone paragraph ``Ecce hic numerus in omnibus quinque est,``; normalized to period ``est.``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Prætereáque`` → ``Praetereaque``, ``sectionū`` → ``sectionum``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``vel imaginatione con-`` (catchword ``stantes``); trailing hyphen preserved verbatim so ``folio_assemble.py`` heals ``constantes`` across ``0046.rst`` → ``0047.rst``.

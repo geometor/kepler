@@ -1,0 +1,20 @@
+:folio: 0038
+:page: 28
+:signature: D3v
+:book: Mysterium Cosmographicum
+:section: 04_cap_04
+:title: Cap 04–Cap 05 (p. 28)
+:language: la
+:kind: body
+:status: ok
+
+tur: nempe ut mobilia duo cum immobili Sole eundem efficerent numerum ternarium, qui est in exclusis ab orbe terrae. Sic igitur, Luna praesertim terram ambeunte, domicilium nostrum optimus Creator in medio septem Planetarum collocavit. Nam si trium reliquorum ordo ad Solem accessisset: fuissent igitur intra terram cum Sole quatuor Stellae, duae vero tantum extra. Quae numeri ἀταξία cum ratione careat, omissa est a Creatore. Cum item continere sit perfectioris, ut actio, contineri ut passio imperfectioris; primaria vero perfectiora sint caeteris; convenit, ut trium ordo contineret terram, reliqua continerentur intra orbis terreni ambitum. Atque sic habemus obiter causam, cur extra terram tres moveantur Planetae, intra duo: quae si minus Lectori probatur, cogitet, honorarium hoc esse, non praecipuum. Nam etsi nesciremus causam ob quam supra terram (vel Solem :person:`Ptolemaei <ptolemy>`) tres irent Stellae: tamen sequentia starent cum precedentibus: quia nobis de RE constat. Nec quisquam unquam dubitavit, quin ♄ ♃ ♂ superiores sint. Tantum illud teneamus: cum tres in :person:`Copernico <copernicus>` Planetae sint supra terram: oportere nos ordinem trium primariorum corporum Cubum, Pyramida, Dodecaedron extra orbem telluris collocare, Octaedrum vero & Icosaedron intra: si palmam in hoc negocio velimus obtinere.
+
+.. unit-break:: cap_05
+
+CAPUT V.
+--------
+
+*Quod cubus primum corporum, & inter altissimos planetas.*
+
+Veniamus modo ad primaria tria, suaque singulis spacia tribuamus. Et Cubus quidem ad fixas appropinquare debuit, primamque proportionem, quae inter Saturnum & Iovem est, constituere: quia dignissima mundi pars extra terram sunt fixae: ut circuli (post centrum) circumferentia: Cubus vero primum corpus in suo ordine. 1. Solus enim a sua basi generatur, cum reliqua quatuor non generentur faciebus suis, sed aut secta sint e Cubo, ut Pyramis, reiectis 4. pyramidibus rectangulis: aut aucta, ut Dodecaedron, appositis sex pentaedris. 2. Solus in homogeneos cubos sine prisma-

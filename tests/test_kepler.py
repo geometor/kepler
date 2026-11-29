@@ -195,6 +195,7 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
     docsrc_dir = PROJECT_ROOT / "docsrc"
     books = {
         docsrc_dir / "mysterium_cosmographicum": (
+            "dedicatoria",
             "praefatio",
             *(f"cap_{i:02d}" for i in range(1, 24)),
         ),

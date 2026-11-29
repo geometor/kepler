@@ -1,0 +1,42 @@
+:folio: 0046
+:page: 36
+:signature: E3v
+:book: Mysterium Cosmographicum
+:section: 10_cap_10
+:title: Cap 10–Cap 11 (p. 36)
+:language: la
+:kind: body
+:status: ok
+
+Tres anguli basium pyramide, Icosaedro, Octaedro, quia bases trilaterae. Tria primaria corpora. Tres angulorum differentiae.
+
+Quatuor anguli & latera basis in Cubo. Quatuor solidi pyramidis anguli. Quatuor eiusdem bases.
+
+Quinque corpora. Quinque anguli & latera in basi dodecaedrica.
+
+Sex anguli Octaedri. Sex latera pyramidis. Sex bases cubi. Pulcher numerus.
+
+Octo bases octaedri. Octo anguli cubi.
+
+Duodecim bases dodecaedri. Duodecim latera Octaedri. Item & cubi. Duodecim anguli Icosaedri. Duodecim plani anguli pyramidis.
+
+Ecce hic numerus in omnibus quinque est.
+
+Viginti bases Icosaedri. Viginti anguli dodecaedri.
+
+Viginti quatuor anguli, plani Octaedri & cubi. Hic alienus est numerus, sed nec praecipuae rei, nec ita alienus: est enim bis 12. ter 8. quater 6. qui omnes sunt in 60.
+
+Triginta latera Icosaedri & Dodecaedri.
+
+Sexaginta plani anguli dodecaedri & Icosaedri.
+
+Praetereaque nihil numeratur, nisi summas omnium laterum & angulorum inire velimus, quod alienius est. Tum provenient anguli denominantium basium 18. Facies 50, Anguli totidem, latera 90. Anguli plani 180. Numeri cognati omnes.
+
+.. unit-break:: cap_11
+
+CAPUT XI.
+---------
+
+*De situ corporum, & origine Zodiaci.*
+
+Infestos in his capitibus habebo physicos, propterea, quod naturales planetarum proprietates ex rebus immaterialibus & figuris mathematicis deduxi, porro vero etiam ex nuda imaginatione sectionum quarundam origines circulorum investigare audeam. His paucis responsum volo: quod Creator Deus, cum mens sit, & quae vult faciat, non prohibeatur: quo minus in aptandis viribus & designandis circulis ad res vel sine materia vel imaginatione con-

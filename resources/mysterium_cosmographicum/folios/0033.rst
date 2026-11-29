@@ -1,0 +1,21 @@
+:folio: 0033
+:page: 24
+:signature: D1v
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (p. 24)
+:language: la
+:kind: body
+:status: ok
+
+Saturnus. Huius enim ille paulo plus dimidium aequat. Similis apparet in cubi intimo & extimo orbe differentia. Cubum igitur Saturnus ambit, cubus Iovem.
+
+Aequalis fere proportio est inter Venerem & Mercurium, nec absimilis inter orbes Octaedri. Venus igitur hoc corpus ambit, Mercurius induit.
+
+Reliquae duae proportiones inter Venerem & Terram, inter hanc & Martem minimae sunt, & fere aequales, nempe interior exterioris dodrans aut bes. In Icosaedro & Dodecaedro sunt etiam aequales distantiae binorum orbium: Et proportione utuntur minima inter reliqua regularia corpora. Quare verisimile est, Martem ambire terram mediante alterutro horum corporum: Terram autem a Venere summotam, mediante reliquo. Quare si quis ex me quaerat, cur sint tantum sex orbes mobiles, respondebo, quia non oporteat plures quinque proportiones esse, totidem nempe, quot regularia sunt in mathesi corpora. Sex autem termini consummant hunc proportionum numerum.
+
+Huc pertinet Tabula Tertia.
+
+*Annotatio in Caput secundum.*
+
+*Quodque his quinque*) Corporum nobilitas est ex simplicitate, & ex aequalitate distantiae planorum a centro figurae. Sicut enim norma & regula creaturarum Deus est: sic Sphaera corporum. Atqui ea habet dictas proprietates. 1. Est simplicissima, quia uno clauditur termino, seipsa scil. 2. Omnia eius puncta aequalissime a centro distant. Ex corporibus igitur proxime accedunt regularia ad Sphaerae perfectionem. Eorum definitio haec est, ut habeant 1. omnia latera, 2. plana, & 3. angulos, singula aequales & specie & magnitudine, quod est simplicitatis: quam positam definitionem sequitur illud ultro, quod 4. omnium planorum centra aequaliter a medio distent, 5. quod inscripta globo omnibus angulis tangant superficiem, 6. quod in ea haereant, 7. quod inscriptum globum omnibus planorum centris tangant, 8. quod proinde inscriptus globus haereat immotus, 9. & quod idem centrum habeat cum figura. Quibus rebus efficitur altera similitudo cum Sphaera, quae est ex aequalitate distantiae planorum.

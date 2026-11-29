@@ -1,0 +1,35 @@
+Folio 0095 (Page 83, Sig. L3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0094.rst``): Page 82 — opens Kepler's Psalm 8 hexameter hymn (lines 1–14, catchword ``Quas``).
+- **Current Folio** (``0095.rst``): Page 83 (running header ``CAPVT XXIII.``, unsigned final recto ``L3r``, no catchword). Concludes Kepler's Psalm 8 paraphrase (lines 15–32, celebrating humanity's rational dominion over the heavens and Earth) and closes the 1596 *editio princeps* of *Mysterium Cosmographicum* with spaced italic capitals ``F I N I S.``.
+- **Following Folio** (``0096``): Blank verso ``L3v`` separating *Mysterium Cosmographicum* from the bound-with 1596 Tübingen reprint of Georg Joachim Rheticus's *Narratio Prima* and Michael Mästlin's *Appendix de Dimensionibus Orbium* (``0097``–``0194``).
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Stanza 2, line 1 (page l. 3) prints ``Maxima Mundi Opifex`` (feminine ending ``-a`` agreeing neither with masculine ``Opifex`` nor vocative syntax); emended to ``Maxime``.
+  - Stanza 2, line 6 (page l. 8) prints ``diademite`` (corrupt vowel ``i`` for ``a`` in the ablative of *diadema, -atis*); emended to ``diademate``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``tamqʒ`` → ``tamque`` (l. 4)
+  - ``Magnificumqʒ`` → ``Magnificumque`` (l. 8)
+  - ``Constituisqʒ`` → ``Constituisque`` (l. 9)
+  - ``atqʒ`` → ``atque`` (l. 12)
+  - ``Quæqʒ`` → ``Quaeque`` (l. 13)
+  - ``Quodqʒ`` → ``Quodque`` (l. 14)
+  - ``Quiqʒ`` → ``Quique`` (l. 15)
+  - ``dextraqʒ`` → ``dextraque`` (l. 16)
+  - ``nostrumqʒ`` → ``nostrumque`` (l. 17)
+- **Orthographic & Typographic Fidelity**:
+  - ``Subijcis`` → ``Subiicis`` (l. 11), ``quàm`` → ``quam`` (l. 2).
+  - Closing refrain preserves lowercase ``sator`` and absence of comma after ``potestas`` directly from ``0095.png`` (ll. 17–18), followed by ``FINIS.`` (printed spaced ``F I N I S.``).
+  - Signature ``L3r`` is unsigned on this closing leaf of gathering ``L`` (inferred from ``L`` on p. 79 = ``L1r`` and ``L 2`` on p. 81 = ``L2r``).

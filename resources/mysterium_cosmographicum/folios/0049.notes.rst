@@ -1,0 +1,33 @@
+Folio 0049 (Page 39, Sig. F1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0048.rst``): Page 38 — opens *Caput XII* and ends mid-word ``sed as-`` (catchword ``sumpta``).
+- **Current Folio** (``0049.rst``): Page 39 (running header ``CAPVT XII.``, printed signature ``F``, catchword ``Vide``). Derives the 120-fold and 360-fold division of the Zodiac (and the 12 zodiacal signs) by inscribing the equatorial cross-sections of the five regular solids (square, triangle, decagon, yielding 4 × 3 × 10 = 120 and LCM(3, 4) = 12) from a common point on the circle, then introduces the monochord string pitched at ``Γ ut`` to bridge polyhedral divisions and musical consonances.
+- **Following Folio** (``0050.rst``): Page 40 — opens with the two musical notation tables illustrating the seven rational string divisions and consonances above ``Γ ut``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Unextracted Diagrams (1596 Scan)
+--------------------------------
+
+Two inline woodcuts on ``0049.png`` are not yet extracted into ``0049.json`` / ``0049.g<k>.{png,svg}``:
+
+1. **Zodiac-Section Polygon Circle** (right inset beside lines 12–19, ``circumferentia distinguunt... ex eodem puncto``): A circle with an inscribed equilateral triangle, inscribed square, and inscribed regular decagon sharing a common vertex at the top, demonstrating the 120-fold (and 12-fold) arc subdivision.
+2. **Monochord Base Pitch Staff (``Γ ut``)** (bottom-right inset beside lines 28–30, ``Esto proposita fides aliqua... rationaliter diui-``): A five-line musical staff with bass F-clef, B-flat signature, and a breve on the bottom line denoting ``Γ ut`` (low G).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Omission Restored Against Prior Draft (Verified on 1596 Scan)**:
+  - Lines 10–11 print the complete sentence ``Quater tria decies faciunt summam centum & viginti.`` immediately following ``Reliquorum duorum decangula.``. The prior ``cap_12/la.rst`` draft dropped this entire sentence; restored verbatim.
+- **Orthography, Symbols & Expanded Abbreviations (1596 Print)**:
+  - Preserved Greek capital Gamma ``Γ`` (lines 28–30, Guido's *gamma ut*) and 1596 spelling ``precio`` (line 26).
+  - Line 20 prints ``cir culi`` with an accidental internal space; normalized to ``circuli``.
+  - Expanded ``reijciatur`` → ``reiiciatur``, ``ijsdem`` → ``iisdem``, ``principijs`` → ``principiis``, ``quinq;`` → ``quinque``, ``eiusq́;`` → ``eiusque``.
+- **Cross-Folio Continuity**: Opens with ``sumpta propter`` (completing ``as-`` from ``0048.rst`` as ``assumpta``) and ends cleanly on a full stop ``schemate & numeris dicam.`` (catchword ``Vide``).

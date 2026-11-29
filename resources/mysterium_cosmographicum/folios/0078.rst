@@ -1,0 +1,17 @@
+:folio: 0078
+:page: 66
+:signature: I2v
+:book: Mysterium Cosmographicum
+:section: 19_cap_19
+:title: Chapter XIX — Residual Discrepancy of Individual Planets (p. 66)
+:language: la
+:kind: body
+:status: ok
+
+re erat. Nam die 2, 12 Novemb. anno 1594. Saturnus visus est exacte inter cervicem & cor Leonis, ubi esse debebat secundum calculum die 21. 31. Octobris praeterita. Differentia long. 37. scr. plus minus. Quod si hanc quantitatem non excedat eius a Copernico discordia προσθαφαιρέσεως, correcta modo distantia : existiment Astronomi sibi abunde satisfactum.
+
+In Iove nihil iure desiderari potest. Nam exiguam habet differentiam, atque minorem sextante gradus.
+
+Quod autem etiam in Marte semissis gradus abundat, nihil mirum, nec me movet : movet id potius, maiorem non esse diversitatem. Testatur enim in praefatione Ephemeridis ad annum 1577. :person:`Maestlinus <maestlin>` : sideris huius errores a calculo intra duorum graduum angustias cogi non posse.
+
+Iam ad inferiores ♀ & ☿ quod attinet, etsi prae superioribus nonnihil commoditatis habere videntur : propterea quod ex elongatione maxima facilius est, quam ex ἀκρονυχίᾳ observatione, ipsorum orbes dimetiri, ipsa tamen observandi via mihi suspecta est. Quamvis rectius Astronomis hoc aestimandum relinquo : nempe utrum non in his planetis vaporum densitate & physica parallaxi, quam nec Sol nec Luna effugit, interdum fallantur. Certe Maestlinus in Disputatione de Eclipsibus, thesi 58. de Venere affirmat, quod non raro visa fuerit eius a Sole prope horizontem distantia notabiliter minor vera. Quanto magis id de Mercurio dici poterit, qui fere semper sub solis radiis est ; & quamvis interdum emergat : nunquam tamen, nisi prope horizontem per interiectam exhalationum copiam nostro se visui praesentat. Et quamvis Veneri opitulentur fixae, simul & prope apparentes : Mercurius tamen frequentius in culpa manet, qui ipse raro cernitur, & rarius fixae prope ipsum. Cumque haec hodie accidant : credibile est & veteribus quantiscunque Artificibus accidere potuisse. Nam quod Lectorem de eo non monent, id ipsum suspicionem de horum Planetarum dimensionibus vitiosis auget. Hoc enim indicio est ; nec animadversum ipsis nec correctum esse, si quid ex eo vitii extitit. Quare in lectione veterum imprimis spectandum esse puto, utrum singularum observationum, quae allegantur, instrumenta & modi huic errori obnoxii esse potuerint.

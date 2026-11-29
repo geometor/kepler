@@ -1,0 +1,17 @@
+:folio: 0044
+:page: 34
+:signature: E2v
+:book: Mysterium Cosmographicum
+:section: 09_cap_09
+:title: Chapter IX — Distribution of Solids Among the Planets (p. 34)
+:language: la
+:kind: body
+:status: ok
+
+Cognatio evidentissima est in basibus, qua cum Iupiter, Venus, Mercurius (planetam dico pro corpore) eadem utantur, causam habemus eorum amicitiae, ut supra. Nam stabilitas inest triangulo primum.
+
+Alter gradus est, planum apparens cum angulo ceu umbilico. Ne miremur igitur amplius ecquid delitiarum penes durum & igneum Martem lateat, cuius causa delicatula Venus mariti frustrata thalamum cum Marte conspiraverit. Nam Martis quinquangulum est in Venere. Sic Saturni quadrangulum in Mercurio conciliat eosdem utrique mores. Tertius gradus est, cum idem eiusdem in duobus est vel apparet: Et tum illis in causis communis amici convenit. Igitur in rebus Ioviis convenit Veneri cum Mercurio, quia communi Iovis utuntur basi. In Saturniis consentit Mercurius cum Marte parumper, quia in illo Saturni quadratum, in hoc tectus cubus est. Apparet etiam hinc cur Veneri cum Saturno nulla cognatio, & quae potissima, & cur Mercurii versatile ingenium omnibus quatuor sese applicet, minimum tamen Marti.
+
+Etiam Saturnus solitarius est, amansque solitudinis, plane, ut eius anguli rectitudo non potest ferre ullam inaequalitatem vel minimam, cuius gratia multiplex fiat. Contra Iupiter e genere infinitorum acutorum unum angulum nactus popularis ideo factus est, moderate tamen & temperanter. Author enim est amicitiarum honestiorum. Ita Mars & Venus populares & ipsi sunt, sed nimium. Nam obtusus & prodigus ipsorum angulus intemperantiam notat. Mercurius de natura Saturni & Iovis est ratione anguli. Et amant literati quidem solitudinem, sed inhumani tamen non sunt. Amant eos, qui iisdem studiis oblectantur: modumque statuunt in conversationibus, plus quam Iupiter, cuius omnis actio est in coetibus hominum, interque purpuratos.
+
+Iupiter & Venus foecundi sunt. Sane quia Iupiter facit ad plaerorumque compositionem, Venus autem Iovis quasi soboles est, cum una Venus viginti Ioves breviusculos in se contineat. Iupiter autem in mares aequior, Venus in foeminas: unde ille mas dicitur, haec foemina. Pyramis enim efficax est, Icosaedron effectum, & soboles. Ex his iisdem principiis aliquanto explicatior causa redditur, quare Mercurius promiscui sexus sit, & quare in foecunditate mediocris.

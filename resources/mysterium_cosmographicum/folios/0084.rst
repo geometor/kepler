@@ -1,0 +1,15 @@
+:folio: 0084
+:page: 72
+:signature: K1v
+:book: Mysterium Cosmographicum
+:section: 20_cap_20
+:title: Chapter XX — Proportion of Motions to Orbs (p. 72)
+:language: la
+:kind: body
+:status: ok
+
+& speciei pulchritudine, & virtutis efficacia, & lucis splendore caeteris omnibus longe praestat. Hic iam longe rectius in Solem competunt illa nobilia epitheta, Cor mundi, Rex, Imperator stellarum, Deus visibilis, & reliqua. Sed huius materiae nobilitas longe aliud tempus locumque requirit, & iam antea sat clare apparet ex Narratione :person:`Rhetici <rheticus>`.
+
+Iam autem de modo constituendae huius quaesitae proportionis nobis cogitandum est. Supra visum est, si sola orbis amplitudo faceret ad augendum tempus περιοδικὸν : quod motuum & distantiarum mediarum eadem differentia futura fuisset. Quae nempe proportio 88. dierum periodicorum Mercurii, ad 225. dies Veneris : eadem foret semidiametri orbis Mercurialis ad Veneriam. Iam vero commiscet se huic motuum proportioni debilitas motricis animae in remotiori. Dispiciendum igitur, cum hac debilitate ut comparatum sit. Ponamus igitur, id quod valde verisimile est, eadem ratione motum a Sole dispensari, qua lucem. Lucis autem ex centro prorogatae debilitatio qua proportione fiat, docent Optici. Nam quantum lucis est in parvo circulo, tantundem etiam lucis sive radiorum solarium est in magno. Hinc cum sit in parvo stipatior, in magno tenuior, mensura huius attenuationis ex ipsa circulorum proportione petenda erit, idque tam in luce, quam in motrice virtute. Quare quanto amplior Venus Mercurio, tanto istius, quam illius motus fortior, sive citatior, sive pernicior, sive vigentior, seu quocunque verbo rem exprimere placet. At quanto orbis orbe amplior, tanto plus temporis etiam requirit ad ambitum, etsi utrinque sit aequalis vis motus. Ergo hinc sequitur, unam elongationem Planetae a Sole maiorem bis facere ad augendam periodum : & contra, incrementum periodi duplum esse ad ἀποστημάτων differentiam.
+
+Dimidium igitur incrementi additum periodo minori, exhibere debet proportionem veram distantiarum : sic ut aggregatum sit, ut distantia superioris, &, simplex minor periodus repraesentet inferioris, scilicet Planetae sui distantiam in eadem quantitate. Exemplum. ☿ motus periodicus est 88. fere dierum, Veneris 224. cum besse ferme, differentia 136. & bes, dimidium 68. & pars tertia. Hoc iunctum cum 88. efficit 156. & trientem. Ergo ut 88. ad 156

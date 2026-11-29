@@ -1,0 +1,25 @@
+:folio: 0007
+:page: [ii]
+:signature: A1v
+:book: Mysterium Cosmographicum
+:section: 00_title
+:title: Verso Poem — Lector Amice Salve (I. K.)
+:language: la
+:kind: frontmatter
+:status: ok
+
+LECTOR AMICE SALVE.
+===================
+
+| QUID mundus, quae causa Deo, ratioque creandi,
+| Unde Deo numeri, quae tantae regula moli,
+| Quid faciat sex circuitus, quo quaelibet orbe
+| Intervalla cadant, cur tanto Iupiter & Mars,
+| Orbibus haud primis, interstinguantur hiatu:
+| Hic te Pythagoras docet omnia quinque figuris.
+| Scilicet exemplo docuit, nos posse renasci,
+| Bis mille erratis, dum fit Copernicus annis,
+| Hoc, melior Mundi speculator, nominis. At tu
+| Glandibus inventas noli postponere fruges.
+
+*I. K.*

@@ -1,0 +1,24 @@
+:folio: 0025
+:page: 18
+:signature: C2v
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Cap 01–Cap 02 (p. 18)
+:language: la
+:kind: body
+:status: ok
+
+conati sunt. Altera libratio, quae fit in coluro Aequinoctiorum, salvat inaequalem praecessionem Aequinoctiorum, & eliminat octavae fixarum Sphaerae, quae ultima est apud :person:`Copernicum <copernicus>`, motum trepidationis, illique quietem suam restituit. Atque ne non & hic motus aliquid in caeteris motibus foeneretur: tollit irregularitatem motus, quem omnium septem Planetarum, ut & Apogaeorum motus habere debuissent (non sine ministerio aliquot novorum circulorum) quia compertum est omnes motus aequaliter per fixas incedere.
+
+Quartus denique motus est ipsius globi terreni & circumfusi aeris proprius, cuius periodus est 24 horarum in eandem mundi plagam cum caeteris, nempe ab occasu in ortum: propter quem totus mundus reliquus ab ortu in occasum, imperturbatis magno miraculo motibus secundis ferri putatur. Cadit igitur illa incredibiliter alta & pernix decima Sphaera ἄναστρος, cuius & totius mundi tanta esset in :person:`Ptolemaeo <ptolemy>` pernicitas, ut uno nictu oculi aliquot millia milliarium transirent. Ac quaeso te, ad tabellam respicias, & cogites, quod tellus haec nostra, de cuius motu disputatur, exigui circelli lunaris ad :g:`A <0026.g1:A>`, septuagesimam vix demum partem diametri aequet: Ab hoc circello dein ad Saturni amplitudinem, & ab hac ad fixarum inaestimabilem altitudinem oculos intende, & denique conclude, utrum factu credituque facilius, punctulum illud intra :g:`A <0026.g1:A>` circellum, & sic tellurem in unam plagam rotari, an vero totum mundum decem distinctis motibus (quia decem ab invicem soluti orbes) infanda rapiditate ire in plagam alteram, nec quoquam, nisi ad illud punctulum, telluris imagunculam, eamque solam immobilem, respicere, quia extra nihil est.
+
+Huc pertinet Tabella Prima & Secunda.
+
+.. unit-break:: cap_02
+
+CAPUT II.
+---------
+
+*Primaria demonstrationis delineatio.*
+
+Quibus ita praemissis, ut ad propositum veniam; atque modo recensitas :person:`Copernici <copernicus>` hypotheses de mundo novo, novo argumento probem: rem a primo, quod aiunt, ovo, qua brevitate fieri poterit repetam.

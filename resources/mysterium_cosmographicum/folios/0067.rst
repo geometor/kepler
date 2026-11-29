@@ -1,0 +1,13 @@
+:folio: 0067
+:page: 55
+:signature: H1r
+:book: Mysterium Cosmographicum
+:section: 16_cap_16
+:title: Chapter XVI — Special Notice on the Moon & Matter of the Solids (p. 55)
+:language: la
+:kind: body
+:status: ok
+
+poreum, certe Sol illa lux inaccessa. Ut igitur homo Deo, sic Tellus Soli respondere debuit. Argumento est huius rei eadem fere proportio globi Telluris ad orbem Lunae, quae globi Solaris ad mediam Mercurii digressionem a Sole.
+
+Neque vero metuendum est, ne lunares orbes a vicinis corporum proportionibus compressi elidantur, si non sint in orbe ipso absconditi atque inclusi. Nam absurdum & monstrosum est, corpora haec materia quadam vestita, quae alieno corpori transitum non praebeant, in coelum collocare. Certe multi non verentur dubitare, an omnino sint in coelo eiusmodi Adamantini orbes; an divina quadam virtute, moderante cursus intellectu proportionum Geometricarum, stellae per campos & auram aetheream liberae istis orbium compedibus transportentur. Nullum equidem pondus dubios & titubantes motori gressus efficiet, quo aliquando a circulo suo exorbitet. Nullum enim punctum, nullum centrum grave est. Centrum vero omnia eiusdem cum corpore naturae sequuntur. Nec pondus ex eo acquirit centrum, quod caetera ad se allicit, aut ab illis appetitur: non magis atque Magnes, dum actu ferrum trahit, ingravescit. Vel haec tellus, quam omnino cum :person:`Copernico <copernicus>` vehi statuimus, quibus vectibus, quibus catenis, quo Adamante coelesti in orbem suum inserta est? Eo nempe quem omnes circumcirca in superficie Telluris homines haurimus (fermentatum & commixtum vaporibus) aerem: quem manu, quem corpore penetramus, neque tamen discludimus, aut semovemus, cum sit influxuum coelestium in media corpora vehiculum. Hoc enim coelum est, in quo vivimus, movemur & sumus nos & omnia mundana corpora. Quamvis quid opus tot verbis? Nam etsi orbiculus Lunae supra Telluris orbem emineat: quid est de Dodecaedro vel Icosaedro, quod illum transitu prohibeat? Vidisti supra cap. XI. quo loco Zodiaci planum haec duo corpora secat, nullum angulum, nullum faciei centrum occurrere, sed existere ex sectione decangulum utrinque, cuius quae ex centro ad latus perpendicularis cadit, longe maior est in Dodecaedro, radio inscripti, longe brevior in Icosaedro radio circumscripti: & adeo longa quidem, ut non coelulum illud Lunae tantum, sed longe maius aliquid supra orbem extans, per mediam illam viam interque illa decangula transire posset.

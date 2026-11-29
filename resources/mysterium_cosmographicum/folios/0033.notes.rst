@@ -1,0 +1,27 @@
+Folio 0033 (Page 24, Sig. D1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0032.rst``): Page 23 — ends mid-sentence ``...distantiae Iupiter &`` (catchword ``Satur-``).
+- **Current Folio** (``0033.rst``): Page 24 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``Scho-`` [bottom slightly cropped]). Completes the preliminary placement of the Cube (Saturn–Jupiter), Octahedron (Venus–Mercury), and Icosahedron/Dodecahedron (Mars–Earth–Venus), inserts the centered pointer ``Huc pertinet Tabula Tertia.``, and opens ``*Annotatio in Caput secundum.*`` detailing the nine defining and derived properties of regular polyhedra.
+- **Following Folio** (``0034.rst``): Foldout copperplate *Tabula III* bound between p. 24 (``0033``) and p. 25 (``0035``), where ``Scholion autem illud ita sonat:`` answers catchword ``Scho-``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Left margin beside ``*Quodque his quinque*)``: Printed manicule ``☞`` with italic ``fol. praeced.`` (pointing back to the matching manicule on p. 22, fol. ``0031``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Substantive Correction Against Prior Draft (Verified on 1596 Scan)**:
+  - Line 26 prints ``5. quòd inscripta globo omnibus angulis tangāt superficiem`` (prior draft erroneously had accusative ``globum``); restored dative ``globo``.
+  - Note also that ``*Annotatio in Caput secundum.*`` and its first paragraph sit physically on p. 24 (``0033``) below ``Huc pertinet Tabula Tertia.``, whereas Tabula III (``0034``) is bound after p. 24 (matching its engraved instruction ``Ponetur tabula ad pagin: 24.``).
+- **Emended 1596 Printer's Typos**:
+  - Line 14 prints ``proportionm numeruum.`` (omitted ``u`` in ``proportionum`` and doubled ``uu`` in ``numerum``); emended to ``proportionum numerum.``.
+- **Typography & Abbreviations (1596 Print)**:
+  - Preserved italic lemma ``*Quodque his quinque*)`` and abbreviation ``scil.`` (``scilicet``).
+  - Expanded ``cōsum-mant`` → ``consummant``, ``definitionē`` → ``definitionem``, ``tangāt`` → ``tangant``, ``cū`` → ``cum``.
+- **Cross-Folio Continuity**: Opens with ``Saturnus.`` completing ``0032.rst`` and closes cleanly on a full stop ``distantiae planorum.`` before Tabula III (``0034.rst``) and p. 25 (``0035.rst``).

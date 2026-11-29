@@ -1,0 +1,15 @@
+:folio: 0079
+:page: 67
+:signature: I3r
+:book: Mysterium Cosmographicum
+:section: 19_cap_19
+:title: Chapter XIX — Residual Discrepancy of Individual Planets (p. 67)
+:language: la
+:kind: body
+:status: ok
+
+Deinde non iniuria metuo, ut multa adhuc in ratione hypothesium his duobus Planetis relicta incerta sint. :person:`Copernicus <copernicus>` (ut colligitur ex modo posita :person:`Rhetici <rheticus>`, & infra ex Maestlini epistola) plus :person:`Ptolemaei <ptolemy>` placita, quam observationum necessitatem secutus est in emendandis inferiorum theoriis. Qua in re quo minus reprehendi posset, Rheticus in sua narratione effecit : ubi monet, religiosissime veterum vestigiis inhaerendum, nec facile quid mutandum, donec observationum extrema necessitas urgeat. Quod igitur adeo exquisitae observationes haberi non possent, ea fortasse satis magna causa fuit Artifici prudentissimo, praeter accommodationem ad sua placita nihil ulterius in Planetas hosce tentandi.
+
+Quod igitur in Venere magnam vides arcuum diversitatem eius rei culpam inter caetera, quae in genere praemisi (quae te probe meminisse velim) etiam in haec modo allegata offendicula confer ; & magnitudinem discordiae aequanimitate tua, si bene singula perpendisti, facile superabis. Qua in re magno tibi solatio erit : quod numerus Copernicanus medius est inter arcus ex interposita, & ex omissa Luna prodeuntes. Nam si orbem magnum systemate Lunae farcias : Icosaedron Venerem longius a terra dimovet, atque Copernicus prodidit : sin exempta Luna tenuiorem efficias orbem magnum : figura Venerem nimium prope admittit, maioremque, quam est in Copernico, esse patitur. Quare aliquid minus Luna rem iuvare poterit, si tenendus Copernicus est.
+
+De Mercurio vero tantum iam dictum est, dicique amplius potest : ut existimem te, Lector aeque, si aliquid amplius etiam deesset, concocturum, atque excusaturum. Neque mihi digna videtur eius motus diversitas, de qua magnam litem moveam. Quamvis melius se gerit, quam Venus : facit enim unius tantum gradus differentiam, quod mirum est : adeo nunquam non fallaci est ingenio. Certe unus hic est, qui Astrologorum famam maxime prostituit, & meteororum rationem omnem turbat. Et in ventis quidem praedicendis (quos certissime concitat, quotiescunque locis est idoneis) saepe adeo constanti numero dierum aberrat : ut parum absit, quin tum eius in Ephemeride vitiose proditum circulum corrigere possim : Itaque si quem Astronomum cernerem nimium solicite

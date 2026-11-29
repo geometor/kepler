@@ -1,0 +1,36 @@
+Folio 0062 (Tabella V ad p. 51, Fold-Out Plate) — Transcription & Diplomatic Notes
+==================================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0061.rst``): Page 50 — ends ``animadvertendum erit proportionaliter.`` (catchword ``Initium``).
+- **Current Folio** (``0062.rst``): Unnumbered tipped-in fold-out plate (**Tabella V**, constructed by Michael Mästlin for Kepler and bound between pages 50 and 51 in the ETH-Bibliothek Zürich copy, binder's direction ``Ad cap. 15. / Pag. 51.``). Contrasts the positions of the eccentric planetary centers relative to the true Sun (``A``) versus the center of Earth's Great Orb (``B``) at the epochs of Ptolemy (AD 140, left diagram) and Copernicus (AD 1525, right diagram), accompanied by Mästlin's full A–G numerical key and twin Ptolemaic/Copernican apogee (``ἀπόγειον``) and aphelion (``ἀφήλιον``) tables.
+- **Following Folio** (``0063.rst``): Page 51 — resumes Chapter XV prose (``Initium erit a maxima terrae distantia sursum``) and introduces Mästlin's computation of this plate.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Top-right binder's placement instruction: ``Ad cap. 15. / Pag. 51.``
+
+Graphics & Calibration
+----------------------
+
+- **``0062.g1``** (full fold-out plate, bbox ``[0, 0, 4050, 4581]``): Twin side-by-side geometric constructions (*Ad tempora Ptolemaei, circa Annum Christi 140.* and *Ad tempora Copernici, circa Annum Christi 1525.*) plotting the small eccentricity circles of Earth (``B``), Venus (``C``), Mercury (``D``), Mars (``E``), Jupiter (``F``), and Saturn (``G``) around the Sun (``A``), with apsidal, equinoctial (``H B T`` / ``I A S``), and solstitial (``N B β`` / ``M A γ``) reference lines.
+  - Paired in ``0062.rst`` via ``.. container:: kepler-plate-pair`` with ``0062.g1.png`` and calibrated ``0062.g1.svg``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Three Major Scan Corrections Against Prior Draft**:
+  1. **Mercury's minimum distance from the Sun (legend ``D``)**: The 1596 print clearly reads ``& minima 23345 1/2.`` (mathematically exact from Copernican mean radius ``35730 - 10270 - 2114 1/2 = 23345 1/2``). Prior draft erroneously read ``23245 1/2``. Restored to ``23345 1/2``.
+  2. **Earth's equinoctial line (right legend)**: Both the legend (``Recta H B T est linea æquinoctialis respectu Terræ``) and the diagram margins (``T`` at left, ``H`` at right, parallel to solar equinoctial ``S–A–I``) clearly print ``H B T``. Prior draft misread ``T`` as ``I`` (``H B I``). Restored to ``H B T``.
+  3. **Venus's aphelion in Ptolemy's epoch (bottom-right table, row ``♀ A C δ``)**: The 1596 print clearly displays Capricorn ``♑`` (``4 39 ♑``, identical to the Capricorn glyph in ``Terra A B α 6 40 ♑`` two rows below), matching Kepler's text on page 51 (``0063.rst``: *aphelium in ♑ & ♒*). Prior draft misread ``♑`` as Leo ``♌``. Restored to ``4 39 ♑``.
+  4. **Earth's aphelion line (bottom-right table, last row)**: Prints Greek ``A B α`` (matching ``β, γ, δ`` on the plate), not Latin ``A B a``.
+- **1596 Print Anomalies Preserved Diplomatically**:
+  - **Legend ``A B``**: Prints ``32195.`` for the Copernican minimum eccentricity of Earth's Great Orb (intended value is ``3219 1/2`` or ``3219.5`` out of ``100000``, omitting the fractional separator). Preserved verbatim as ``32195.``.
+  - **Legend ``C``**: Prints ``A C est circulus paruus eccentricitatis ♀`` (printer's slip for ``C est circulus parvus``, since ``A C`` is immediately defined as the solar eccentricity ``1262``). Preserved verbatim.
+  - **Table ``☉ / Terra``**: Under ``ἀπόγειον Copernici``, the Cancer glyph in ``6 40 ♋`` is typeset using rotated/upright digits ``69``; rendered as standard ``♋``. Under ``ἀφήλιον tempore Ptolemaei``, ``Terra A B α`` literally prints ``6 8 ♐`` (Sagittarius — a 1596 typesetter's error for Capricorn ``♑``, directly opposite Sun's apogee ``6 8 ♋``); preserved diplomatically as printed ``6 8 ♐``.
+- **Expanded Abbreviations & 1596 Normalization**:
+  - Legend ``D``: ``eiusq́;`` → ``eiusque``; abbreviations ``semid.`` and ``eccentr.`` in ``F`` and ``G`` preserved diplomatically.
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``POSITVS`` → ``POSITUS``, ``paruus`` → ``parvus``, ``siue`` → ``sive``, ``Mercurij`` → ``Mercurii``, ``Vnde`` → ``Unde``, ``inuenitur`` → ``invenitur``, ``Iouis`` → ``Iovis``); ligatures ``æ`` → ``ae``; accents stripped (``à`` → ``a``, ``propè`` → ``prope``, ``hîc`` → ``hic``, ``ferè`` → ``fere``, ``suprà`` → ``supra``).

@@ -1,0 +1,24 @@
+:folio: 0086
+:page: 74
+:signature: K2v
+:book: Mysterium Cosmographicum
+:section: 20_cap_20
+:title: Cap 20–Cap 21 (p. 74)
+:language: la
+:kind: body
+:status: ok
+
+feriori 1000, debet provenire numerus initio positus, videlicet 694, si vera fuit illa positio ; sin falsa foret, ergo operareris secundum praecepta regulae, & eliceres veram positionem.
+
+Vides hoc altero theoremate provenire non alios, quam superiores numeros : unde certum est ambo theoremata forma quidem differre, sed revera coincidere, & niti eodem fundamento, quod tamen quo pacto fiat, investigare hactenus nunquam potui.
+
+.. unit-break:: cap_21
+
+CAPUT XXI.
+----------
+
+*Quid ex defectu colligendum.*
+
+Sic igitur hoc alterum argumentum habet : quo probatum est :person:`Aristotelis <aristotle>` authoritate, potiores esse novas hypotheses, propterea quod per eas motus duplici nomine, & virtutis intentione, & celeritate reditus fiant proportionales ἀποστήμασι Copernicanis, quod in veterum de mundo traditione fieri nullo pacto potuit. Atque haec quidem huius de motu tractatus intentio sola debebat esse. Verum non difficile mihi est coniicere ; extituros, qui optaverint, ut hanc ultimam opusculi partem omisissem. Etenim (dicent) si veram per corpora proportionem coelorum constituisses : utique motus illam confirmarent. Veritas enim a seipsa non dissidet. Atqui vides ipse, :person:`Keplere <kepler>`, quantum inter se dissideant motus & corpora, hoc est distantiae utrinque extructae. Quare nudum hosti latus obiicis, imo teipsum feris, nec opus alieno iugulere gladio.
+
+His igitur ut respondeam, primum inverto rationem, & ipsorum, imo omnium appello iudicium & conscientiam ; utrum argumentum putent verisimilius esse, num alterum de corporibus, an hoc de motu. Neque mihi probabile est, quenquam aliter dicturum, quam hanc motuum ad orbes accommodationem admodum concinnam esse, atque admirabile Dei opificis χειρούργημα. Proinde si alterutri argumento fides habenda sit, huic prae corporibus, astipulaturos, tanquam rei magis evidenti : quamvis numeri adhuc aliquantum a Copernicanis discrepent. Quod si obtinui Lectoris confessione, utar pro confirmatione corporum, & excusatione discordiae illius, ut quae multis partibus minor est, quam haec in motu dissonantia. Nam si Lector hic propter concinnitatem inventi ma-

@@ -1,0 +1,31 @@
+Folio 0076 (Page 64, Sig. I1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0075.rst``): Page 63 — ends mid-word ``vitae periculum. Pro-`` (catchword ``ferebat``).
+- **Current Folio** (``0076.rst``): Page 64 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``I1v``, catchword ``quo-``). Introduces Georg Joachim Rheticus's preface to his 1551 *Ephemeris* and quotes Copernicus's famous remark that bringing astronomical accuracy within 10 arcminutes (a sextant of a degree) would delight him as much as Pythagoras discovering his theorem, together with his three reasons for observational limits.
+- **Following Folio** (``0077.rst``): Page 65 — continues mid-sentence in italics ``*quorum veritatem profiteri posset,*`` and concludes Caput XVIII before opening Caput XIX.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Line 29 prints ``constiuis-`` / ``set`` (dropped ``t``); emended to ``constituisset``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``plerasqʒ`` → ``plerasque`` (l. 28)
+  - ``admodū`` → ``admodum`` (l. 31)
+  - ``inerrātium`` → ``inerrantium`` (l. 33)
+  - ``cō-stitui`` → ``constitui`` (l. 36–37)
+- **Orthographic & Typographic Regularizations**:
+  - In the 1596 print, Rheticus's italicized quotation runs inline immediately after ``inter caetera.`` (l. 6), with Kepler's editorial gloss ``(Copernicus)`` set in roman type inside the italic quotation; presented as its own italicized paragraph while preserving roman ``(Copernicus)``.
+  - ``Purbachÿ`` → ``Purbachii``, ``minutÿs`` → ``minutiis``, ``AEsopicis`` → ``Aesopicis``, ``alÿs`` → ``aliis``, ``sibijpsi`` → ``sibiipsi``, ``ÿs`` → ``iis``, ``potißimùm`` → ``potissimum``, ``detraxissetúe`` → ``detraxissetve``.
+  - Authentic 1596 spellings preserved: ``Ecclipsium`` (double ``c``), ``synceras``, ``authores``.
+  - Greek ``τῶν φαινομένων`` verified directly from scan (l. 13).
+- **Cross-Folio Continuity**: Opens ``ferebat`` (completing ``Pro-`` from ``0075.rst`` as ``Proferebat``). Ends mid-sentence ``*... acquiescere,*`` (catchword ``quo-`` points to ``quorum`` opening ``0077.rst``, without splitting the word across pages).

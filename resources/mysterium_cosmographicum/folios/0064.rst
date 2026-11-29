@@ -1,0 +1,107 @@
+:folio: 0064
+:page: 52
+:signature: G3v
+:book: Mysterium Cosmographicum
+:section: 15_cap_15
+:title: Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (p. 52)
+:language: la
+:kind: body
+:status: ok
+
+quam a centro terreni orbis. Quae diversitas in ♄ maxima est: propterea quod integra Telluris ἐκκεντρότης eius distantiae accedit. In Iove autem parum mutatur, quia is, non ut Saturnus e regione Solis fit altissimus, sed in ♎, ubi fere aequaliter abest ab utroque centro Solis & Orbis magni. Atque inde etiam ad oculum patet demonstratio eius, quod :person:`Copernicus <copernicus>` lib. 5. Revol. cap. 4. 16. & 22. sub finem, de mutabili Eccentricitate Martis & Veneris ad mutationem terrenae, brevissimis verbis innuit: :person:`Rheticus <rheticus>` vero in sua Narratione copiosius persequitur.
+
+Aliud etiam est, cuius nos isthaec tabula admonet, quod quia commodius alio loco dici potest, nunc differam. Nunc ad rem. Pandam autem quadruplicem ordinem numerorum. In primo erunt Planetarum abscessus a centro magni Orbis: sicut ii abscessus & numeri ex :person:`Copernico <copernicus>` & prutenicis simpliciter & sine mutatione eliciuntur. In Secundo erunt abscessus orbium a Centro Solis, qui proveniunt ex :person:`Copernico <copernicus>` post illam resolutionem numerorum, de qua modo vidisti tabulam. In tertio & quarto venient rursum abscessus planetarum a ☉, prout illi per interpositionem corporum mutati sunt. Et tertius quidem ordo erit ex structura mundi ea, quae pro fundamento habebit orbis terreni crassitiem simplicem, non accensito systemate Lunari. Quartus denique prodet crassitiem orbis terreni tantam, quae supra & infra semidiametrum orbis Lunaris contegere possit.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planeta
+     - Terminus
+     - I (o / //)
+     - II (o / //)
+     - III (o / //)
+     - IV (o / //)
+   * - ♄
+     - Altiss.
+     - 9 42 0
+     - 9 59 15
+     - 10 35 56
+     - 11 18 16
+   * - ♄
+     - Humil.
+     - 8 39 0
+     - 8 20 30
+     - 8 51 8
+     - 9 26 26
+   * - ♃
+     - Altiss.
+     - 5 27 29
+     - 5 29 33
+     - 5 6 39
+     - 5 27 2
+   * - ♃
+     - Humil.
+     - 4 58 49
+     - 4 59 58
+     - 4 39 8
+     - 4 57 38
+   * - ♂
+     - Altiss.
+     - 1 39 56
+     - 1 39 52
+     - 1 33 2
+     - 1 39 13
+   * - ♂
+     - Humil.
+     - 1 22 26
+     - 1 23 35
+     - 1 18 39
+     - 1 23 52
+   * - terra
+     - Altiss.
+     - 1 0 0
+     - 1 2 30
+     - 1 2 30
+     - 1 6 6
+   * - terra
+     - Humil.
+     - 1 0 0
+     - 0 57 30
+     - 0 57 30
+     - 0 53 54
+   * - ♀
+     - Altiss.
+     - 0 45 40
+     - 0 44 29
+     - 0 45 41
+     - 0 42 50
+   * - ♀
+     - Humil.
+     - 0 40 40
+     - 0 41 47
+     - 0 42 55
+     - 0 40 14
+   * - ☿
+     - Altiss.
+     - 0 29 24
+     - 0 29 19
+     - 0 30 21
+     - 0 28 27
+   * - ☿
+     - Humil.
+     - 0 18 2
+     - 0 14 0
+     - 0 14 0
+     - 0 13 7
+   * - ☉
+     - Altiss.
+     - 0 2 30
+     - 0 0 0
+     - 0 0 0
+     - 0 0 0
+   * - ☉
+     - Humil.
+     - 0 1 56
+     - 0 0 0
+     - 0 0 0
+     - 0 0 0

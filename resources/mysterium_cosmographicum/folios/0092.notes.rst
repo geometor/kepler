@@ -1,0 +1,30 @@
+Folio 0092 (Page 80, Sig. L1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0091.rst``): Page 79 — ends mid-sentence ``diversam motus conditionem`` (catchword ``à motu``).
+- **Current Folio** (``0092.rst``): Page 80 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``L1v``, symbolic catchword ``♄ 0 ♈``). Closes **Caput XXII** (noting that Earth's annual orb lacked an equant in both Ptolemy and Copernicus) and opens **Caput XXIII** (*De initio & fine Mundi Astronomico & anno Platonico.*), computing via the *Prutenic Tables* a Creation horoscope for Sunday, April 27, *Annus Mundi* 1 (3977 BC, 11 a.m. Prussia / 6 p.m. India) and refuting Scaliger's New Moon creation hypothesis, separated by ``.. unit-break:: cap_23``.
+- **Following Folio** (``0093.rst``): Page 81 — opens immediately with the idealized autumnal Creation horoscope table (``♄ 0 ♈`` through ``☉ 0 ♎``).
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Ornament**:
+  - ``CAPVT XXIII.`` begins near the top quarter of the page with a decorative woodcut drop-cap initial ``P`` (``P`` + ``OST`` → ``Post``).
+  - ``.. unit-break:: cap_23`` splits the folio cleanly between ``cap_22`` and ``cap_23`` during automated assembly.
+- **Astronomical Table Verification (Creation Horoscope, April 27, A.M. 1)**:
+  - All 8 planetary/nodal longitudes verified directly against ``0092.png``: ``☉ 3 ♈``, ``☽ 3 ♎``, ``♄ 15 ♈``, ``♃ 10 ♈``, ``♂ 24 ♊``, ``♀ 10 ♉``, ``☿ 3 ♈``, ``☊ 18 ♍`` (Aries printed with a V-shaped glyph ``♈`` throughout).
+  - Note the distinctive symbolic catchword at bottom right: ``♄ 0 ♈``, anticipating the first row of the table opening ``0093.png``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``cōdita`` → ``condita`` (l. 26)
+  - ``vtiq;`` → ``utique`` (l. 26)
+- **Orthographic Regularizations**:
+  - ``domicilij`` → ``domicilii``, ``Borußiæ`` → ``Borussiae``, ``porróque`` → ``porroque``, ``feriâ primâ, ... horâ``, ``CAPVT`` → ``CAPUT``.
+- **Cross-Folio Continuity**: Opens ``a motu superiorum :`` (completing ``conditionem`` from ``0091.rst``) and ends ``nempe hac coeli facie,`` directly introducing the table at the top of ``0093.rst``.

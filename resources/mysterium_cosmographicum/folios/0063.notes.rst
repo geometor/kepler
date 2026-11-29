@@ -1,0 +1,30 @@
+Folio 0063 (Page 51, Sig. G3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folios**: Prose resumes from page 50 (``0061.rst``, ending ``animadvertendum erit proportionaliter.``, catchword ``Initium``); fold-out plate **Tabella V** (``0062.rst``) is bound immediately before page 51.
+- **Current Folio** (``0063.rst``): Page 51 (running header ``CAPVT XV.   51``, printed signature ``G 3``, catchword ``quàm``). Explains why Copernicus's distances from the center of Earth's Great Orb must be recomputed relative to the true center of the Sun, credits Michael Mästlin for carrying out the Prutenic recomputation and constructing Tabella V, and highlights the >120° divergence between Venus's apogee (``♉``/``♊``) and aphelion (``♑``/``♒``).
+- **Following Folio** (``0064.rst``): Page 52 — continues mid-sentence ``a Sole,`` / ``quam a centro terreni orbis``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Right margin beside lines 24–26 (``...Tabulam mihi confecit...``): ``Huc pertinet Tabula QVINTA:``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Three Major Scan Corrections Against Prior Draft**:
+  1. **Restored omitted verb (lines 18–19)**: 1596 clearly prints ``atque ita totus mundus arctiùs consideret, fierétque longè angustior``; prior draft dropped ``fieretque`` and read ``longeque angustior``. Restored to ``fieretque longe angustior``.
+  2. **Venus's aphelion signs (lines 31–32)**: 1596 clearly prints ``Nam eius Apogæum est in ♉ & ♊, ἀφήλιον in ♑ & ♒.`` (Capricorn & Aquarius, fully consistent with Tabella V's ``4 39 ♑`` and ``19 48 ♒``). Prior draft misread the zodiac glyphs as ``♒ & ♓``. Restored to ``♑ & ♒``.
+  3. **Eliminated catchword duplication (line 32)**: Page 51 ends with ``distantiarum à Sole,`` (with ``quàm`` printed strictly as the catchword on the signature line); prior draft duplicated ``quam`` at both the end of p. 51 and the start of p. 52.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 20: ``Atq;`` → ``Atque``; lines 24, 28: ``atq;`` → ``atque``.
+  - Line 25: ``alijs`` → ``aliis``.
+  - Line 27: ``tibiq́;`` → ``tibique``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vniuersi`` → ``universi``, ``vt`` → ``ut``, ``iuuet`` → ``iuvet``, ``computauit`` → ``computavit``, ``Vniuersitatis`` → ``Universitatis``, ``interuallo`` → ``intervallo``, ``quouis`` → ``quovis``, ``obseruationes`` → ``observationes``, ``iuuandi`` → ``iuvandi``, ``nouo`` → ``novo``, ``subleuauit`` → ``sublevavit``, ``diuersæ`` → ``diversae``, ``diuersa`` → ``diversa``, ``diuersitatem`` → ``diversitatem``); ligatures ``æ`` → ``ae``; accents stripped (``à`` → ``a``, ``quòd`` → ``quod``, ``arctiùs`` → ``arctius``, ``longè`` → ``longe``, ``quàm`` → ``quam``, ``modò`` → ``modo``, ``tantùm`` → ``tantum``, ``Quàm`` → ``Quam``).
+  - Greek ligature ``τρ`` in ``ἐκκεντρότης`` (line 12) expanded to standard Unicode Greek.
+- **Cross-Folio Continuation**: Ends mid-sentence ``lineas distantiarum a Sole,`` (catchword ``quàm``), merging cleanly into ``quam a centro terreni orbis`` at the top of ``0064.rst``.

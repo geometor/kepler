@@ -1,0 +1,26 @@
+Folio 0012 (Page 5, Sig. A4r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0011.rst``): Page 4 — ends mid-sentence ``sed ut appareat`` (catchword ``quodnam``).
+- **Current Folio** (``0012.rst``): Page 5 (running header ``DEDICATORIA.``, no catchword). Concludes the *Epistola Dedicatoria*: praises the Styrian Estates for teaching mathematics to young noblemen at the Graz *Stiftsschule*, credits their patronage and stipend for making this discovery possible, ranks them among Atlas, Perseus, Orion, Caesars, Alfonsos, and Rudolfs, and dates the dedication ``Idibus Maii`` (May 15, 1596 — "which day a year ago was the beginning of this labor").
+- **Following Folio** (``0013.rst``): Page 6 (sig. A4v) — opens *Praefatio ad Lectorem*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - ``adq́;`` → ``adque``, ``neq́;`` → ``neque``, ``vestroq́;`` → ``vestroque``, ``meq́;`` → ``meque``, ``deniq́;`` → ``denique``, ``cæterosq́;`` → ``caeterosque``.
+  - Standard epistolary valediction abbreviations retained: ``Amp. V.`` (*Amplitudinum Vestrarum*), ``M.`` (*Magister*), ``Wirtemberg.`` (*Wirtembergensis*).
+- **Orthographic Regularizations (1596 Print → Normalized Latin)**:
+  - ``studijs`` → ``studiis``, ``iuuenibus`` → ``iuvenibus`` (twice), ``vti`` → ``uti``, ``vsui`` → ``usui``, ``verè`` → ``vere`` (twice), ``inuentio`` → ``inventio``, ``Maÿ`` → ``Maii``, ``VVirtemberg.`` → ``Wirtemberg.``.
+  - Ligatures ``æ``/``œ``, long-s ``ſ``, and Latin grave accents normalized; Renaissance spellings ``ocium``, ``caeteris``, ``caeterosque``, ``Perseas`` (Greek acc. pl. of *Perseus*), ``Rhodolphos``, ``Iohannes`` preserved.
+  - Line 24 prints ``Cæsares`` at line-end before ``Alphonsos,`` without a comma; retained verbatim.
+- **Cross-Folio Continuity**: Opens mid-sentence ``quodnam genuinum tempus`` completing ``sed ut appareat`` from ``0011.rst``. Closes cleanly with the three-line valediction and signature block (no catchword).

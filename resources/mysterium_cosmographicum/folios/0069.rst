@@ -1,0 +1,17 @@
+:folio: 0069
+:page: 57
+:signature: H2r
+:book: Mysterium Cosmographicum
+:section: 17_cap_17
+:title: Chapter XVII — Further Notice on Mercury (p. 57)
+:language: la
+:kind: body
+:status: ok
+
+lari, per medium Octaedri transire potest. :g:`Q <0068.g1:Q>` enim & :g:`S <0068.g1:S>` sunt media puncta duorum laterum, proinde & proxima orbi.
+
+Quomodo si animatus quidam planeta per medium Octaedrum currere iuberetur, & angulos duos pro polis, amplitudinem inscripti pro curriculo observare: non hercle mirum, si invitatus illa amplitudine, ubi nullae illi metae obstarent per totum ambitum, exorbitaret aliquando, ut Phaethon ille, tantisper, dum repelleretur ab occurrenti latere. Quod per iocum dixi, id serio aiunt Artifices evenire Mercurio. Cum enim caeteri omnes in singulis revolutionibus describant eiusdem amplitudinis circulos (quantum enim ab una parte discedunt, tantum ex altera viae parte accedunt ad Solem) solus Mercurius ab Artificibus obtinuit, ut aliquando maiorem, aliquando minorem circulum describere diceretur: idque privilegium merum haberet. Dicunt enim illum accedere & recedere a Centro sui orbis ``O`` per lineam rectam ``Y Z`` ubi semidiameter ``O Y`` longe minorem Circulum describit, quam ``O Z``. Nam caeteras inaequalitates omnes cum aliis aequaliter sortitus est, nullamque cum hac exorbitatione commutavit. Et cum caeterorum eccentrotetes omnes, si non proportionaliter, sic tamen decrescant; ut minoris semper minor sit eccentricitas: solus Mercurius immanem habet, nempe decuplum Veneris, cum ipsi ut inferiori minus etiam deberetur. Quare etsi illam inaequalitatem privatam nondum cum hac circuli ab orbe differentia conciliaverim, nec ea fortasse conciliari possit, ut prodita est ab Artificibus, ad amussim: Nihilominus ego non dubito, quin creator ad figurae huius praescriptum in motibus Mercurio tribuendis respexerit. Quo divinior magis magisque mihi & Astronomia & :person:`Copernici <copernicus>` placita, & haec ipsa 5. corpora videntur.
+
+Quaerant alii, qui voluerint, caeterarum etiam eccentricitatum causas ex suis quasque corporibus. Cum enim neque hae exorbitationes a Deo temere & sine causa tantae singulis Planetis indultae sint: non desperanda est neque harum causarum investigatio.
+
+Porro, varietas Mercurii ad Octaedron accommodetur, hic

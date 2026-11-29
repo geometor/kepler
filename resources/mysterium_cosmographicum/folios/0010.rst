@@ -1,0 +1,13 @@
+:folio: 0010
+:page: 3
+:signature: A3r
+:book: Mysterium Cosmographicum
+:section: 00_dedicatoria
+:title: Epistola Dedicatoria — Nobility & Usefulness of Astronomy (p. 3)
+:language: la
+:kind: frontmatter
+:status: ok
+
+tur inhumanitas, quae stultitia, menti suum invidere honestum gaudium, oculis & auribus non invidere? Rerum naturae repugnat; qui cum his pugnat recreationibus. Nam qui nihil in naturam introduxit, Creator optimus, cui non cum ad necessitatem, tum ad pulchritudinem & voluptatem abunde prospexerit: is mentem hominis, totius naturae dominam, suam ipsius imaginem, solam nulla voluptate beaverit? Imo uti non quaerimus, qua spe commodi cantillet avicula, cum sciamus inesse voluptatem in cantu, propterea, quia ad cantum istum facta est: ita nec hoc quaerendum, cur mens humana tantum sumat laboris in perquirendis hisce coelorum arcanis. Est enim ideo mens adiuncta sensibus ab Opifice nostro; non tantum ut seipsum homo sustentaret, quod longe solertius possunt vel brutae mentis ministerio multa animantium genera: sed etiam, ut ab iis, quae, quod sint, oculis cernimus, ad causas quare sint & fiant, contenderemus: quamvis nihil aliud utilitatis inde caperemus. Atque adeo ut animalia caetera, corpusque humanum cibo potuque sustentantur: sic animus ipse hominis, diversum quiddam ab homine, vegetatur, augetur, & adolescit quodammodo, cognitionis isthoc pabulo: mortuoque, quam vivo similior est, si harum rerum desiderio nullo tangitur. Quare uti Naturae providentia pabulum animantibus nunquam deficit: ita non immerito dicere possumus, propterea tantam in rebus inesse varietatem, tamque reconditos in coelorum fabrica thesauros; ut nunquam deesset humanae menti recens pabulum, ne fastidiret obsoletum, neu quiesceret, sed haberet in hoc mundo perpetuam exercendi sui officinam.
+
+Neque vero harum epularum, quas ex ditissimo Conditoris penu in hoc libello, velut in mensa depromo, propterea minor est nobilitas: quod a maxima vulgi parte vel non gustabuntur, vel respuentur. Anserem laudant plures, quam phasianum, quia ille communis est, iste rarior. Neque tamen ullius Apitii palatus hunc illi postponet. Sic huius materiae dignitas tanto maior erit; quo pauciores laudatores, intelligentes modo sint, reperiet. Non eadem vul-

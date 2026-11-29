@@ -1,0 +1,23 @@
+Folio 0036 (Page 26, Sig. D2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0035.rst``): Page 25 — closes *Caput II* with the table of the five regular solids (catchword ``CAPVT``).
+- **Current Folio** (``0036.rst``): Page 26 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso, catchword ``cundaria``). Opens *Caput III* (``CAPVT III.`` with ornamental woodcut drop-cap ``P`` in ``PORRO``) arguing that the specific ordering of the five solids is mathematically necessary, dividing them into three primary solids (Cube, Tetrahedron, Dodecahedron) and two secondary solids (Octahedron, Icosahedron) via seven geometric criteria.
+- **Following Folio** (``0037.rst``): Page 27 — completes the split word ``se-`` / ``cundaria imperfecto duo...`` and finishes *Caput III* before opening *Caput IV*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Paragraph Structure**: The 1596 print sets the entire text of p. 26 as a single continuous paragraph with inline numbered criteria ``1.`` through ``7.`` (prior draft artificially inserted line breaks before ``Qui ordo`` and ``4. Primaria``); restored authentic single-paragraph layout.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Tetraedrū`` → ``Tetraedrum``, ``Quodq́;`` → ``Quodque``, ``quinq;`` → ``quinque``, ``plæraq;`` → ``pleraque``, ``primarijs`` → ``primariis``.
+  - Normalized ``CAPVT III.`` → ``CAPUT III.`` (automatically stripped as a leading heading when compiled into ``cap_03/la.rst``), ``PORRO`` (woodcut initial ``P`` + caps ``ORRO``) → ``Porro``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``perfecto numero tria sunt: se-`` (catchword ``cundaria``); trailing hyphen preserved verbatim so ``folio_assemble.py`` heals ``secundaria`` across ``0036.rst`` → ``0037.rst``.

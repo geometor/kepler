@@ -1,0 +1,17 @@
+:folio: 0031
+:page: 22
+:signature: C4v
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (p. 22)
+:language: la
+:kind: body
+:status: ok
+
+Denique igitur delectum corporum si habuerimus, atque omnem mixtorum turbam eiecerimus, retineamus vero sola illa, quorum omnia plana & aequilatera, & aequiangula fuerint: restabunt nobis haec quinque Corpora Regularia, quibus Graeci haec ascripsere nomina, Cubus seu Hexaedrum, Pyramis seu Tetraedrum, Dodecaedrum, Icosaedrum, Octaedrum. Quodque his quinque plura esse non possint, vide :person:`Euclid. <euclid>` lib. 13. post prop. 18. scholion.
+
+Quare sicut horum definitus & exiguus admodum est numerus, caeterorum aut innumerabiles, aut infinitae species: ita decuit in mundo duo esse stellarum genera, evidenti discrimine ab se invicem distincta (cuiusmodi motus & quies est) quorum unum genus infinito simile, ut fixae, alterum angustum ut Planetae. Non est huius loci disputare de causis, cur hae moveantur, illa non. Sed posito, quod Planetae motu indiguerint, sequitur, ut hunc obtinerent, rotundos orbes accipere debuisse.
+
+Habemus orbem propter motum, & corpora propter numerum & magnitudines: quid restat amplius, quin dicamus cum :person:`Platone <plato>`, θεὸν ἀεὶ γεωμετρεῖν, atque in hac mobilium fabrica corpora orbibus, & orbes corporibus inscripsisse tantisper, dum nullum amplius corpus restaret, quod non intra & extra mobilibus orbibus vestitum esset. Nam ex 13. 14. 15. 16. 17. libri 13. :person:`Euclidis <euclid>` videre est: quam haec corpora natura sua sint apta ad hanc inscriptionem & circumscriptionem. Quare si quinque corpora mediantibus & claudentibus orbibus, inserantur sibi mutuo: habebimus numerum sex orbium.
+
+Quod si aliqua mundi aetas hoc pacto de mundi dispositione disputavit, ut sex orbes poneret mobiles circa Solem immobilem: illa utique veram Astronomiam tradidit. *Atqui eiusmodi sex orbes habet Copernicus, eosque binos in eiusmodi ad invicem, proportione: ut haec quinque corpora omnia aptissime interlocari possint: quae summa erit eorum quae sequuntur.* Quare tantisper audiendus est, dum quis aut aptiores ad haec Philosophemata protulerit hypotheses: aut docuerit, fortuito in numeros atque in mentem hominis irrepere posse, quod optima ratione ex ipsis naturae principiis deductum est. Nam quid admirabilius, quid ad persuadendum accommodatius dici aut fingi po-

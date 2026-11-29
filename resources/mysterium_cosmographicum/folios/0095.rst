@@ -1,0 +1,32 @@
+:folio: 0095
+:page: 83
+:signature: L3r
+:book: Mysterium Cosmographicum
+:section: 23_cap_23
+:title: Chapter XXIII — Beginning & End of the World and Platonic Year (p. 83)
+:language: la
+:kind: body
+:status: ok
+
+| *Quas capiat variata vices, quos Luna labores,*
+| *Sparseris immenso quam plurima Sidera campo.*
+
+| *Maxime Mundi Opifex, qua te ratione coegit*
+| *Parvus, inops, humilis, tamque exiguae Incola glebae*
+| *Adamides rerum curas agitare suarum?*
+| *Respicis immeritum, vehis in sublime, Deorum*
+| *Tantum non genus est, tantos largiris honores,*
+| *Magnificumque caput cingis diademate, Regem*
+| *Constituisque, super manuum monumenta tuarum.*
+| *Quod supra caput est, magnos cum motibus orbes,*
+| *Subiicis ingenio : quicquid Tellure creatur,*
+| *Natum operis pecus, atque aris fumantibus aptum,*
+| *Quaeque habitant silvas reliquarum saecla ferarum,*
+| *Quodque genus, volucres, levibus ferit aera pennis,*
+| *Quique maris tractus tranant & flumina, pisces,*
+| *Omne iubes premere imperio, dextraque potenti.*
+
+| *Iova sator Mundi, nostrumque aeterna potestas*
+| *Quanta tua est omnem terrarum fama per orbem?*
+
+FINIS.

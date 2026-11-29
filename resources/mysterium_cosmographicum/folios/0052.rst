@@ -1,0 +1,25 @@
+:folio: 0052
+:page: 42
+:signature: F2v
+:book: Mysterium Cosmographicum
+:section: 12_cap_12
+:title: Chapter XII — Division of the Zodiac & Musical Aspects (p. 42)
+:language: la
+:kind: body
+:status: ok
+
+donec in primum punctum redeas, fiet quadrangulum, quale planum etiam Cubus obtinet. Contra Octaedro debebitur octava, quae est dimidiae fidis. Nam in circulo ductus ad dimidiam, & ad idem punctum facit nil nisi lineam. Sic Dodecaedro debebitur prior imperfecta duplex. Nam ductus per quintas & per sextas circuli faciunt quinquangulum & sexangulum. Restabit igitur Icosaedro posterior imperfecta duplex, quia ductus per duas quintas repetiti usque in idem punctum faciunt tantum lineas, †. Sic & ductus per tres octavas, \*. An malumus Octaedro quartam dare, quia is duodecies quartam circuli subtendit, id quod nullum latus cubi facit? Sic relinquetur Cubo octava harmonia perfectissima, ut ipse perfectissimum corpus est. Forsan & illud convenientius est, relinquere Icosaedro priorem imperfectam propter sexangulum, quod basi triangulae cognatum magis est, quam quinquangulae: Dodecaedro vero dare divisionem octonariam propter numerum cubicum 8, quia cubus dodecaedro inscriptilis. Haec sane in medio sita sint: donec causas quis reperierit.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0052.g1.png
+      :alt: Archival 1596 left-margin woodcuts of six circle-inscribed polygons and star polygons (square, diameter, pentagon, hexagon, pentagram †, and octagram *) (p. 42, fol. 0052)
+      :caption: Editio princeps (Tubingae 1596, p. 42, fol. 0052): Sex divisiones circuli marginales (quadrangulum, diameter, quinquangulum, sexangulum, stella quinquangularis †, stella octangularis \*).
+
+   .. picture:: 0052.g1.svg
+      :alt: Calibrated vectorization (.euclid-graphic): Six circle-inscribed polygons and star polygons (Cap. XII, p. 42, fol. 0052)
+      :caption: Vectorisatio calibrata (0052.g1.svg): Quadrangulum, diameter, pentagonum, hexagonum, pentagramma (†) et octagramma (\*).
+
+Veniamus modo ad aspectus. Et quandoquidem modo ex fide circulum fecimus: facile est videre, quomodo tres perfectae harmoniae pulcherrime cum tribus perfectis aspectibus comparari possint sc. cum ☍, △, □. Imperfecta vero prior B mollis ad unguem similis est sextili, cuius haec nota, ⚹, quemque debilissimum esse ferunt.
+
+Habemus causam (qualem quidem :person:`Ptolemaeus <ptolemy>` non dedit) cur planetae distantes uno aut quinque signis non censeantur in aspectu. Nam ut vidimus, nullam talem in vocibus agnoscit Natura concordiam. Cum enim in caeteris eadem sit ratio influentiae & harmoniarum: credibile est & hic esse. Causa utrinque procul dubio eadem est, & ex quinque corporibus: quam aliis quaerendam relinquo. Cum igitur omnes quatuor harmoniae consonent suis aspectibus, & vero adhuc tres restent in Musica harmoniae: suspicatus aliquando sum, non negligendum esse in iudiciis nativitatum, si Planetae 72. aut 144. aut 135. gradibus distent, praesertim cum videam, unam ex imperfectis habere suum aspectum. Quamvis cuilibet oculato Meteororum speculatori facile patebit, utrum aliqua in his tribus radiis vis insit, cum caeteros aspectus ae-

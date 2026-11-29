@@ -1,0 +1,28 @@
+Folio 0079 (Page 67, Sig. I3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0078.rst``): Page 66 — ends cleanly ``errori obnoxii esse potuerint.`` (catchword ``Deinde``).
+- **Current Folio** (``0079.rst``): Page 67 (running header misprinted ``CAPVT XVIII.`` [sic: ``CAPVT XIX.``], printed signature ``I 3`` = ``I3r``, catchword ``riman-``). Notes Copernicus's conservative adherence to Ptolemaic hypotheses for the inferior planets, observes that Copernicus's Venus distance sits squarely between Kepler's icosahedral values with and without the lunar orb, and comments humorously on Mercury's notoriously deceptive ephemeris and meteorological wind predictions.
+- **Following Folio** (``0080.rst``): Page 68 — continues mid-sentence ``rimandis planetae huius erroribus incumbere``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1596 Running-Header Error**:
+  - Top running header prints ``CAPVT XVIII.`` on page 67, although the body text belongs to **Caput XIX** (which began on p. 65, fol. ``0077``). Corrected back to ``CAPVT XIX.`` on p. 69 (fol. ``0081``).
+- **Expanded Abbreviations (1596 Print)**:
+  - ``maioremq́;`` → ``maioremque`` (l. 23)
+  - ``diciq́;`` → ``dicique`` (l. 26)
+- **Orthographic Regularizations**:
+  - ``theorijs`` → ``theoriis``, ``vestigijs`` → ``vestigiis``, ``iniuriâ`` → ``iniuria``, ``infrà`` → ``infra``, ``exemptâ Lunâ`` → ``exempta Luna``.
+  - Authentic 1596 spelling preserved: ``solicite`` (single ``l``, l. 36).
+- **Correction vs. Draft ``cap_19/la.rst`` (Catchword vs. Split Word)**:
+  - The draft ``cap_19/la.rst`` broke ``riman-`` / ``dis`` across folios ``0079``–``0080`` by mistakenly absorbing the catchword ``riman-`` into the final body line. Direct scan verification confirms line 36 ends ``nimiùm solicitè`` and ``0080.png`` opens with the intact word ``rimandis``; ``0079.rst`` therefore ends ``nimium solicite``, joining smoothly with a space into ``rimandis`` on ``0080.rst``.

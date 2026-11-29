@@ -1,0 +1,15 @@
+:folio: 0009
+:page: 2
+:signature: A2v
+:book: Mysterium Cosmographicum
+:section: 00_dedicatoria
+:title: Epistola Dedicatoria — Creation & Astronomy as Divine Praise (p. 2)
+:language: la
+:kind: frontmatter
+:status: ok
+
+culo contemplentur. Nam cur Christiani minus hac contemplatione nos oblectaremus; quorum proprium est, Deum vero cultu celebrare, venerari, admirari? id quod tanto devotiori animo fit, quanto rectius, quae & quanta condiderit noster Deus, intelligimus. Sane quam plurimos hymnos in Conditorem, verum Deum cecinit verus Dei cultor Davides; quibus argumenta ex admiratione coelorum deducit. *Coeli enarrant,* inquit, *gloriam DEI. Videbo coelos tuos, opera digitorum tuorum, Lunam & stellas, quae tu fundasti: Magnus Dominus noster, & magna virtus eius; qui numerat multitudinem stellarum, & omnibus nomina vocat.* Alicubi plenus spiritu, plenus sacra laeticia exclamat, ipsumque mundum acclamat, *Laudate coeli Dominum, Laudate eum Sol & Luna, &c.* Quae vox coelo? quae stellis? qua Deum laudent instar hominis? Nisi quod, dum argumenta suppeditant hominibus laudandi Dei, Deum ipsae laudare dicuntur. Quam vocem, coelis & Naturae rerum dum aperimus his pagellis, clarioremque efficimus: nemo nos vanitatis, aut inutiliter sumpti laboris arguat.
+
+Taceo, quod haec materia, Creationis, quam negarunt Philosophi, magnum argumentum est: dum cernimus, uti Deus instar alicuius ex nostratibus Architectis, ordine & norma ad mundi molitionem accesserit, singulaque sit ita dimensus; quasi non ars naturam imitaretur, sed Deus ipse ad hominis futuri morem aedificandi, respexisset.
+
+Quanquam quid necesse est, divinarum rerum usus instar obsonii nummo aestimare? Nam quid quaeso prodest ventri famelico cognitio rerum naturalium, quid tota reliqua Astronomia? Neque tamen audiunt cordati homines illam barbariem, quae deserenda propterea ista studia clamitat. Pictores ferimus, qui oculos, Symphoniacos, qui aures oblectant: quamvis nullum rebus nostris emolumentum afferant. Et non tantum humana, sed etiam honesta censetur voluptas, quae ex utrorumque operibus capitur. Quae igi-

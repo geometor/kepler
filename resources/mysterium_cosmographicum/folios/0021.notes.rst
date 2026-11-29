@@ -1,0 +1,33 @@
+Folio 0021 (Page 14, Sig. B4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0020.rst``): Page 13 — closes Kepler's second cause for embracing Copernicus (catchword ``Neque``).
+- **Current Folio** (``0021.rst``): Page 14 (running header ``14   MYSTERII COSMOGRAPHICI``, unsigned verso ``B4v``, catchword ``lelis``). Presents Kepler's third cause for adopting Copernican astronomy—his teacher Michael Mästlin's observation of the Great Comet of 1577 moving in the Copernican orb of Venus—and opens the concise *Explicatio hypothesium Copernici* detailing the first of the Earth's four motions (the annual revolution around the Sun eliminating three eccentrics and three superior epicycles).
+- **Following Folio** (``0022.rst``): Page 15 — completes the split word ``paral-`` / ``lelis schematibus videri potest``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None. (A faint early-modern reader's manuscript ink annotation ``1. Telluris motus`` appears in the left margin beside paragraph 4, ``Primus est ipsius Sphaerae...``; not part of the 1596 print.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Corrections Against Prior Draft**:
+  - Line 3 prints ``Nam is, etſi primus mihi dux & præmonſtrator fuit`` (nominative ``primus``, not adverbial ``primo`` as in the prior draft); restored to ``primus``.
+  - Removed six modern editorial parenthetical diagram markers (``(:g:`cTER`)``, ``(:g:`cVEN`)``, ``(:g:`cMER`)``, ``(:g:`cSAT`)``, ``(:g:`cJUP`)``, ``(:g:`cMAR`)``) that do not appear in the 1596 text.
+  - Preserved 1596 ampersands ``&`` throughout while keeping line 19's spelled-out ``et`` (``et quæ ei adſcripta ſunt``).
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 14: ``vtrisq́;`` → ``utrisque``.
+  - Line 16: ``duasq́;`` → ``duasque``.
+  - Line 27: ``motusq́ue`` → ``motusque``.
+  - Line 28: ``ſcil.`` → ``scilicet``.
+- **1596 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``grauiſsima`` → ``gravissima``, ``moueri`` → ``moveri``, ``abſoluere`` → ``absolvere``, ``Vt`` → ``Ut``, ``breuem`` → ``brevem``, ``diuerſo`` → ``diverso``, ``reuera`` → ``revera``, ``vſitatis`` → ``usitatis``, ``Mercurij`` → ``Mercurii``, ``circumuehitur`` → ``circumvehitur``, ``circumuehi`` → ``circumvehi``, ``vno`` → ``uno``, ``Iouis`` → ``Iovis``), ligatures ``æ``/``œ`` → ``ae``/``oe``, and stripped early-modern grave accents (``temerè``, ``cùm``, ``præcipuè``, ``conſtantiſsimè``, ``à``, ``Quòd``, ``quàm``, ``facilè``, ``econtrà``, ``veriſsimè``, ``Initiò``).
+  - Preserved Kepler's 1596 spelling ``authoritate`` (line 2), ``coeperit`` (1596 ``cœperit``, line 13, for classical *ceperit*), ``quatuor`` (lines 20–21), and ``ascriberent`` (line 32).
+  - Line 6 prints a stray dot immediately following the colon in ``ſentiendi:. dum``; normalized to ``sentiendi: dum``.
+  - Paragraph 2 (lines 14–16, ``*Ut autem ... facientes.*``) is set in italics in the 1596 print.
+- **Cross-Folio Hyphenation**: Ends mid-word ``in adiunctis paral-`` (catchword ``lelis``); healed seamlessly as ``parallelis`` across ``0021.rst`` → ``0022.rst`` during automated assembly.

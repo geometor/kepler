@@ -1,0 +1,13 @@
+:folio: 0063
+:page: 51
+:signature: G3r
+:book: Mysterium Cosmographicum
+:section: 15_cap_15
+:title: Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (p. 51)
+:language: la
+:kind: body
+:status: ok
+
+Initium erit a maxima terrae distantia sursum, minima deorsum, centrum versum.
+
+Ante omnia autem retexendi numeri :person:`Copernici <copernicus>`, atque peculiariter accommodandi sunt ad praesens institutum. Nam etsi ille sine dubio centrum totius universi in corpore solari constituit: tamen ut calculum iuvet compendio, & ne nimium a :person:`Ptolemaeo <ptolemy>` recedendo, diligentem eius lectorem turbet: distantias omnium Planetarum maximas atque minimas, ut & loca earum in Zodiaco (quae Apogaeorum & Perigaeorum nomen retinuerunt) computavit non a centro Solis, sed a centro orbis Magni, quasi illud esset Universitatis centrum: cum tamen illud a Sole tanto semper intervallo distet, quanta est quovis tempore Telluris (vel Solis) maxima ἐκκεντρότης. Quos numeros si retinerem in praesenti negocio; illud incommodum sequeretur, quod aut error committeretur in inscriptione, dum terrae orbis pro corpore censeretur, qui superficies saltem esset: ut videre est in praeced. Tabella IIII. aut orbi terreno nullam, ut caeteris relinquerem crassitiem. Essent igitur dodecaedricorum planorum centra & Icosaedrici anguli in eadem superficie sphaerica: atque ita totus mundus arctius consideret, fieretque longe angustior, quam experientia motuum & observationes patiuntur. Atque hunc scrupulum cum ego :person:`Michaeli Maestlino <maestlin>`, praeceptori meo Clarissimo aperirem, exploraturus, an probare vellet modo positum hoc Theorema: is insperato mei iuvandi studio hunc laborem in se suscepit, & non tantum ex Prutenicis Tabulis ipsas Planetarum distantias de novo computavit, sed etiam praesentem Tabulam mihi confecit; atque sic me tum aliis non paucis occupationibus detentum magno & difficili atque molesto labore sublevavit. Quam tabulam ipso permittente Authore tecum, Lector, communico: tibique sic eam commendo, ut quae non tantum in praesenti negocio tibi profutura, sed etiam intricatissimum nodum ad oculum solutura, atque adeo te in ipsa Prutenicarum atque :person:`Copernici <copernicus>` adyta, quasi manu, ductura sit. Etenim ex ea iucundum est discere, quomodo Auges Planetarum diversae, in diversa Zodiaci loca cadant: quod in Venere plus integri trientis diversitatem, parit. Nam eius Apogaeum est in ♉ & ♊, ἀφήλιον in ♑ & ♒. Videre etiam est, longe alias esse lineas distantiarum a Sole,

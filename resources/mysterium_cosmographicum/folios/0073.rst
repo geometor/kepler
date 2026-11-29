@@ -1,0 +1,17 @@
+:folio: 0073
+:page: 61
+:signature: H4r
+:book: Mysterium Cosmographicum
+:section: 18_cap_18
+:title: Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 61)
+:language: la
+:kind: body
+:status: ok
+
+orbium & remotiorum a nobis, & qui pluribus motuum varietatibus sunt obnoxii. Quod si aut orbium illa πήχη certissime explorata, aut causae saltem probabiles patefactae fuerint, cur tanta singulis attributa sint a Conditore: tum ego spondeo me producturum ex his corporibus arcus per omnia motibus consonos. Sic enim existimo, quicquid post hanc proportionem coelorum inventam adhuc impediat, quo minus ad exactam motuum cognitionem veniatur; id omne in eccentricitatum vitia conferendum: quibus sublatis, magno adiumento Artificibus futura puto solida haec quinque, ad correctionem motuum, quam passim meditantur non pauci.
+
+Ut hoc illis spondeam de eccentricitatibus, movit me & hoc, quod ubique de minori particula, quam est πῆχος orbis integrum controvertitur. Eripe namque omnibus sex orbibus sua πήχη nota, aut dupla singulis attribue: videbis mundum & προσθαφαιρέσεις omnes in immensum illic considere & augeri, hic distrahi & deminui. Ut ita veritas inter nihil & duplum consistat, neque metuendum sit, ne nimiam habeat Artifex licentiam eccentricitates mutandi: si quis illas his figuris aptare conetur. Atque sic haec altera ratio est, quae me de discordia inter meos & :person:`Copernici <copernicus>` numeros excusare potest.
+
+Tertiam mihi praebent ipsi numeri Prutenicarum etiamnum crassi, nec ita expressi, ut non possit aliquando bona cum venia vel semisse gradus ab iis discedi. :person:`Rheinholdus <reinhold>` quidem in Prutenicis omnia diligentissime disposuit. Sed nolim aliquis hac specie scrupulositatis inescatus, crassiusculos numeros in Astronomia fastidiat: rem exactius censeat. Illa summi viri minuta & scrupulosa cura aut est propter certitudinem calculi, aut non necessaria in partibus numerorum, ipsos vero totos numeros, quos tam scrupulose diluxit, e :person:`Copernico <copernicus>` excerpsit, sicuti illos reperit.
+
+Ac ipse quidem :person:`Copernicus <copernicus>` quam humanus sit in recipiendis qualibuscunque numeris qui quadamtenus ex voto obveniunt, & ad institutum faciunt: id experietur diligens :person:`Copernici <copernicus>` lector. Numeros qui per diversas operationes vi demonstrationis penitus convenire debebant, non repudiat, quamvis discrepent aliquot scrupulis. Observationes in :person:`Waltero <walther>`, in :person:`Ptolemaeo <ptolemy>` & alibi sic le-

@@ -1,0 +1,42 @@
+Folio 0090 (Page 78, Sig. K4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0089.rst``): Page 77 — ends mid-word ``recedit a Sole. Simi-`` (catchword ``liter``).
+- **Current Folio** (``0090.rst``): Page 78 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``K4v``, catchword ``plo``). Answers Mästlin's objection on orb thickness, cites Tycho Brahe's rejection of solid orbs, explains variable eccentric speed via the solar *anima motrix* of Cap. XX, and introduces the bisected-equant geometric diagram ``0090.g1`` with collinear centers ``A`` (Sun), ``B`` (eccentric center), ``C`` (midpoint of ``BD``), and ``D`` (equant center).
+- **Following Folio** (``0091.rst``): Page 79 — opens ``plo propius ad A accessisset,``, completing ``du-`` as ``duplo``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Graphics & Calibration
+----------------------
+
+- **Graphic ``0090.g1`` (Solar *Anima Motrix* & Bisected Equant Diagram)**:
+  - Cropped directly from the bottom-left 1596 woodcut at ``bbox: [352, 1536, 476, 583]`` (``0090.g1.png``, manifest in ``0090.json``), paired with interactive ``.euclid-graphic`` vectorization ``0090.g1.svg`` via ``.. container:: kepler-plate-pair``.
+  - **1596 Woodcut vs. Text Lettering Swap**: On the 1596 woodcut ``0090.g1.png``, the three congruent circles intersecting at ``S`` (left) and ``R`` (right) carry upper-arc labels ``IK`` (outermost), ``EF`` (middle), ``NO`` (innermost) and lower-arc labels ``ML`` (innermost), ``HG`` (middle), ``QP`` (outermost). In Kepler's accompanying prose (p. 78 ``quàm PQ``, p. 79 ``circuli NOPQ & EFGH`` and ``in IKLM``), Kepler associates ``PQ`` with the concentric circle ``NO`` and ``LM`` with the equant circle ``IK``—indicating that the 1596 block-cutter swapped the lower-arc pairs ``L, M`` and ``P, Q`` relative to Kepler's manuscript. Interactive ``:g:`` references bind Kepler's printed letters (``EFGH``, ``NO``, ``PQ``, ``BD``, ``BA``, ``AB``, ``A``, ``B``, ``D``) cleanly to the corresponding ``data-ref`` targets in ``0090.g1.svg``.
+  - **SVG Calibration Audit Note**: The existing ``0090.g1.svg`` uses three unequal radii (``r = 102, 132, 150``) rather than three congruent vertically shifted circles intersecting at ``R`` and ``S``, and omits the side labels ``R`` and ``S`` explicitly cited on p. 79 (``circa R & S``); flagged for future Ink-to-Vector recalibration.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Punctuation**:
+  - Line 31 prints ``super centro D curreret`` without a period immediately before capital ``Et econtra`` (l. 32); period supplied (``curreret. Et econtra``).
+- **Correction vs. Draft ``cap_22/la.rst``**:
+  - Line 26 of ``0090.png`` explicitly prints ``B D sit vt B A, & C B eius dimidium.`` (using ``BA``, not ``AB``, and ``&`` before ``CB``); restored verbatim while wiring ``:g:`BA <0090.g1:/ A B />```.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``ſingulorū`` → ``singulorum`` (l. 13)
+  - ``mūdo`` → ``mundo`` (l. 14)
+  - ``eccētricæ`` → ``eccentricae`` (l. 17)
+  - ``cōcentricum`` → ``concentricum`` (l. 19)
+  - ``Atq; hāc`` → ``Atque hanc`` (l. 21)
+  - ``ſc.`` → ``scilicet`` (ll. 24, 31)
+  - ``cū`` → ``cum`` (l. 32)
+- **Orthographic & Glyph Regularizations**:
+  - Authentic 1596 spelling preserved: ``negocium`` (l. 4).
+  - Greek ``προσθαφαιρέσεσιν`` verified directly from scan (l. 5).
+- **Cross-Folio Hyphenation**: Opens ``liter longe remotius`` (completing ``Simi-`` from ``0089.rst`` as ``Similiter``) and ends ``ac si du-`` (catchword ``plo``, joining ``plo propius`` on ``0091.rst`` as ``duplo propius``).

@@ -1,0 +1,31 @@
+Folio 0087 (Page 75, Sig. K3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0086.rst``): Page 74 — ends mid-word ``concinnitatem inventi ma-`` (catchword ``gnum``).
+- **Current Folio** (``0087.rst``): Page 75 (running header ``CAPVT XXI.``, printed signature ``K 3`` = ``K3r``, catchword ``Cum``). Tabulates the signed residuals between Copernican ratios and Kepler's 1596 motive-distance ratios alongside the five Platonic solids, showing a systematic symmetry between dual-solid pairs (Cube/Octahedron small residuals ``+2``, ``+4``; Dodecahedron/Icosahedron large positive residuals ``+26`` [arithmetically ``+36``], ``+43``; self-dual Tetrahedron lone negative residual ``−16``).
+- **Following Folio** (``0088.rst``): Page 76 — opens a fresh paragraph ``Cum igitur in defectu hoc sit quaedam aequalitas``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Table Verification & Kepler's Authentic Arithmetic Slip (``+ 26`` for ``+ 36``)**:
+  - The 1596 print uses planetary glyphs ``♄ ♃``, ``♃ ♂``, ``♂ Terræ``, ``Terræ ♀``, ``♀ ☿`` in the leftmost column (draft ``cap_21/la.rst`` had expanded them to full Latin planet names); glyphs are restored directly from ``0087.png``.
+  - For ``♂ Terræ`` (``658`` vs. ``694``), the 1596 edition explicitly prints ``+ 26`` in the table AND repeats ``sc. 26. 43.`` in the prose eight lines below (l. 26), proving this was Kepler's own subtraction slip (``694 − 658 = +36``) rather than a compositor error. Preserved verbatim in both table and prose per the edition's diplomatic convention.
+  - Under ``♀ ☿``, ``vel 559`` and ``+ 4`` are printed on a compact sub-line directly beneath ``500`` and ``+ 63``; presented cleanly inline in the row.
+  - Column header ``Diff̄ræ`` (abbreviated *Differentiae*) transcribed ``Diffrae``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Atq;`` → ``Atque`` (l. 4)
+  - ``primū`` → ``primum`` (l. 4)
+  - ``defectusq́;`` → ``defectusque`` (l. 12)
+  - ``sc.`` (= *scilicet*) preserved verbatim twice in l. 25–26 (``sc. 2. 4.``, ``sc. 26. 43.``).
+- **Orthographic Regularizations**:
+  - ``obijcitur`` → ``obiicitur``, ``conijcere`` → ``coniicere``, ``hîc`` → ``hic``.
+- **Cross-Folio Continuity**: Opens ``gnum errorem`` (completing ``ma-`` from ``0086.rst`` as ``magnum``) and ends cleanly on a complete paragraph (``Copernicanis.``, catchword ``Cum``).

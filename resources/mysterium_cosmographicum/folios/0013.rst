@@ -1,0 +1,18 @@
+:folio: 0013
+:page: 6
+:signature: A4v
+:book: Mysterium Cosmographicum
+:section: 00_praefatio
+:title: Praefatio ad Lectorem — Tübingen, Mästlin & Trinity Analogy (p. 6)
+:language: la
+:kind: body
+:status: ok
+
+PRAEFATIO AD LECTOREM.
+======================
+
+PROPOSITUM EST MIHI, Lector, hoc libello demonstrare, quod Creator Optimus maximus, in creatione Mundi huius mobilis, & dispositione Coelorum, ad illa quinque regularia corpora, inde a :person:`Pythagora <pythagoras>` & :person:`Platone <plato>`, ad nos usque, celebratissima respexerit, atque ad illorum naturam coelorum numerum, proportiones, & motuum rationem accommodaverit. Sed antequam te ad rem ipsam venire patiar: cum de occasione huius libelli, tum de ratione mei instituti, aliqua tecum agam: quae & ad tuum intellectum, & ad meam famam pertinere arbitratus fuero.
+
+Quo tempore Tubingae, ab hinc sexennio clarissimo viro M. :person:`Michaeli Maestlino <maestlin>` operam dabam: motus multiplici incommoditate usitatae de mundo opinionis, adeo delectatus sum :person:`Copernico <copernicus>`, cuius ille in praelectionibus suis plurimam mentionem faciebat: ut non tantum crebro eius placita in physicis disputationibus candidatorum defenderem: sed etiam accuratam disputationem de motu primo, quod Terrae volutione accidat, conscriberem. Iamque in eo eram, ut eidem etiam Telluri motum Solarem, ut Copernicus Mathematicis, sic ego Physicis, seu mavis, Metaphysicis rationibus ascriberem. Atque in hunc usum partim ex ore Maestlini, partim meo marte, quas Copernicus in Mathesi prae :person:`Ptolemaeo <ptolemy>` habet commoditates, paulatim collegi: quo labore me facile liberare potuisset :person:`Ioachimus Rheticus <rheticus>`, qui singula breviter, & perspicue prima sua Narratione persecutus est. Interea dum illud saxum volvo, sed παρέργως, secus Theologiam: commode accidit, ut Graetium venirem, atque ibi Georgio Stadio. p. m. succederem: ubi officii ratio me arctius his studiis obstrinxit. Ibi in explicatione principiorum Astronomiae magno mihi usui fuerunt omnia illa, quae antea vel a Maestlino audiveram, vel ipse affectaveram. Atque ut in Virgilio, fama Mobilitate viget, viresque acquirit eundo: sic mihi harum rerum diligens cogitatio, cogitationis ulterioris causa fuit. Donec tandem Anno, &c. 95, cum ocium a lectionibus cuperem bene, & ex officii ratione transigere: toto animi impetu in hanc materiam incubui.
+
+Et tria potissimum erant, quorum ego causas, cur ita, non aliter essent, pertinaciter quaerebam, Numerus, Quantitas, & Motus Orbium. Ut hoc auderem effecit illa pulchra quiescentium harmonia, Solis, fixarum & intermedii, cum Deo Patre, & Filio & S. Spiritu: quam similitudinem ego in Cosmographia persequar amplius. Cum igitur ita haberent quiescentia, non dubitabam de mobilibus, quin se praebitura sint. Initio rem numeris aggressus sum: & consideravi, utrum unus orbis alius duplum, triplum, quadruplum, aut quid tandem haberet: quantumque quilibet a quolibet in Copernico dissideret. Plurimum temporis isto labore, quasi lusu, perdidi; cum nulla, neque ipsarum proportionum, neque incrementorum appareret aequalitas: nihilque utilitatis inde percepi, quam quod distantias ipsas, ut a Copernico proditae sunt, altissime memoriae insculpsi: quodque haec variorum co-

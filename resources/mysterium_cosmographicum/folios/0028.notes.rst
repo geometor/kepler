@@ -1,0 +1,27 @@
+Folio 0028 (Page 19, Sig. C3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0025.rst``): Page 18 — opens *Caput II* and closes its introductory sentence ``...qua brevitate fieri poterit repetam.`` (followed by foldout plates Tabella I ``0026`` and Tabella II ``0027`` bound between pp. 18 and 19 in the ETH-Bibliothek copy).
+- **Current Folio** (``0028.rst``): Page 19 (running header ``CAPVT II.``, printed signature ``C 3``, catchword ``nullius``). Opens the metaphysical argument of *Caput II*: why God first created body (*corpus*) and quantity (*quantitas*), Nicholas of Cusa's distinction of curved (*Curvum*) and straight (*Rectum*), the Trinitarian analogy of the spherical surface (Father = center, Son = surface, Spirit = equality of relation σχέσεως), and Cicero's translation of Plato's *Timaeus*.
+- **Following Folio** (``0029.rst``): Page 20 — continues the sentence ``...sibi praescribit,`` / ``nullius rei Idaeam pro constituendo mundo suscipere potuerit``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typos**:
+  - Line 3 prints ``quantitaem`` (omitted ``t``); emended to ``quantitatem``.
+  - Line 29 prints ``vunquam`` (doubled initial ``vu-`` inside italicized Cicero quotation); emended to ``unquam``.
+- **Orthography, Typography & Abbreviations (1596 Print)**:
+  - Normalized long ``ſ`` → ``s``, ``æ`` → ``ae``, ``œ`` → ``oe``, ``u``/``v`` and ``i``/``j`` (``alij`` → ``alii``, ``Filij`` → ``Filii``), and stripped early-modern grave/circumflex diacritics (``initiò``, ``quòd``, ``longè``, ``quâ``, ``hîc``, ``à``).
+  - Preserved 1596 ampersands ``&``, italicized Cicero quotation (``*Fas enim...*`` and ``*quicquam nisi...*``), Greek ``σχέσεως`` (line 18), and Kepler's spelling ``trinuni`` (line 16) and ``Idaeam``/``Idaea`` (lines 32–33).
+  - Removed modern editorial boldface (``**curvi ad Rectum**`` etc.) and injected ``(:cite:...)`` marker that were absent from the 1596 print.
+  - Expanded ``Definitionisq́ue`` → ``Definitionisque``, ``aliíque`` → ``aliique``, ``Curuiq́ue`` → ``Curvique``, ``Cumq́ue`` → ``Cumque``, ``curuiq́ue`` → ``curvique``.
+- **Cross-Folio Continuity**: Ends mid-sentence ``...sibi praescribit,`` (catchword ``nullius``); healed seamlessly with ``0029.rst`` during automated assembly.

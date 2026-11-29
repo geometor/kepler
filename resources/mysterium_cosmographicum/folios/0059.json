@@ -1,0 +1,21 @@
+{
+  "folio": "0059",
+  "page": "Tabella IIII (ad p. 49)",
+  "section": "14_cap_14",
+  "title": "Chapter XIV — Principal Aim & Astronomical Proof (Tabella IIII) (Tabella IIII (ad p. 49))",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0059.g1.png",
+      "svg_file": "0059.g1.svg",
+      "bbox": [
+        0,
+        0,
+        3506,
+        4809
+      ],
+      "caption": "Tabella IIII — True widths of the six Copernican planetary shells and intervening polyhedral gaps (Cap. XIV, fol. 0059)."
+    }
+  ]
+}

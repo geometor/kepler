@@ -1,0 +1,26 @@
+Folio 0060 (Page 49, Sig. G2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folios**: Prose continues directly from page 48 (``0058.rst``, ending ``ergone ad pusilli Planetae vix``); fold-out plate **Tabella IIII** (``0059.rst``) is tipped in immediately before page 49.
+- **Current Folio** (``0060.rst``): Page 49 (running header ``CAPVT XIIII.   49``, printed signature ``G 2``, catchword ``tanta``). Presents the centerpiece numerical comparison of the *Mysterium Cosmographicum*: juxtaposing the five Platonic-solid insphere/circumsphere ratios (``577, 333, 795, 795, 577 vel 707``) against the Copernican planetary shell gaps from *De Revolutionibus* Book V (``635, 333, 757, 794, 723``), plus the lunar-orb-adjusted Earth/Venus/Mars bounds (``847`` and ``801``).
+- **Following Folio** (``0061.rst``): Page 50 — continues mid-sentence ``sed quod in`` / ``tanta distantia nemo miretur``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Right margin beside lines 5–7 (``...propin-quorum...``): ``Huc pertinet Tabu-la QVINTA:`` *(1596 printer's error for* ``Tabula QVARTA`` — *the marginal cue for Tabella V on page 51 was mistakenly set here as well).*
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction Against Prior Draft**:
+  - Line 19 clearly prints accusative ``imam superioris orbis superficiem`` (governing infinitive ``aequari``); prior draft corrupted this to dative/genitive ``superficiei``. Restored to ``superficiem``.
+- **Braced Table Representation**:
+  - The 1596 quarto sets the five-planet comparison with nested typographic curly braces and planetary glyphs ``♄, ♃, ♂, terra, ♀``; rendered as a clean RST ``.. list-table::`` preserving every printed number, glyph, and *De Revolutionibus* chapter citation.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vsitata`` → ``usitata``, ``interualla`` → ``intervalla``, ``vtique`` → ``utique``, ``vti`` → ``uti``, ``vtrum`` → ``utrum``, ``vix`` → ``vix``, ``Iouis`` → ``Iovis``, ``Mercurij`` → ``Mercurii``, ``crassitiej`` → ``crassitiei``, ``inuicem`` → ``invicem``, ``diuersos`` → ``diversos``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``Quàm`` → ``Quam``, ``aurâ`` → ``aura``, ``à`` → ``a``, ``initiò`` → ``initio``, ``quòd`` → ``quod``, ``modò`` → ``modo``, ``infrà`` → ``infra``, ``suprà`` → ``supra``, ``verò`` → ``vero``, ``immodicè`` → ``immodice``).
+  - Line 12 prints ``Max,`` → standardized to ``Max.,``.
+- **Cross-Folio Continuation**: Opens mid-sentence ``ad sensum variandas motiunculas`` (from ``0058.rst``) and ends mid-sentence ``sed quod in`` (catchword ``tanta``), merging cleanly into ``0061.rst``.

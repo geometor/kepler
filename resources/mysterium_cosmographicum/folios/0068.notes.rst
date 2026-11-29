@@ -1,0 +1,36 @@
+Folio 0068 (Page 56, Sig. H1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0067.rst``): Page 55 — ends ``transire posset.`` (catchword ``Sed``).
+- **Current Folio** (``0068.rst``): Page 56 (running header ``56   MYSTERII COSMOGRAPHICI``, unsigned verso ``H1v``, catchword ``lari,``). Concludes **Chapter XVI** and opens **Chapter XVII** (*Aliud de Mercurio monitum*, marked with ``.. unit-break:: cap_17`` and woodcut drop-cap ``I``), explaining why Mercury is inscribed in the equatorial square of the octahedron (``707``) rather than its insphere (``577``) via the geometric excess ``PQ = OQ - OP``.
+- **Following Folio** (``0069.rst``): Page 57 — completes mid-word ``armil-`` / ``lari, per medium Octaedri transire potest``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Graphics & Calibration
+----------------------
+
+- **``0068.g1``** (left-margin inset diagram beside lines 19–27, bbox ``[360, 1416, 457, 461]``): Woodcut showing the equatorial cross-section of the octahedron as square ``X S H Q`` with inscribed circle centered at ``O`` touching face centers ``R, I, T, V``, insphere radius ``O I = O P``, square semi-diagonal ``O Q``, and radial excess ``P Q``.
+  - Paired in ``0068.rst`` via ``.. container:: kepler-plate-pair`` with ``0068.g1.png`` and calibrated ``0068.g1.svg``.
+  - Note: ``0068.json`` carries an inaccurate legacy caption describing a "Mercury eccentric and aphelion/perihelion geometry diagram"; the actual 1596 woodcut and calibrated ``0068.g1.svg`` depict the octahedron equatorial square ``X S H Q`` and inscribed circle. Also note ``0068.g1`` sits in the ``cap_17`` segment after ``.. unit-break:: cap_17``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1596 Printer's Typo**:
+  - Line 30 prints ``Horizontis alicuis`` (omitted ``u``); emended to ``alicuius``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 11: ``Primū`` → ``Primum``.
+  - Line 14: ``habēt`` → ``habent``.
+  - Line 20: ``totidē`` → ``totidem``.
+- **Scan Fidelity Against Prior Draft**:
+  - Line 21 prints ``R I T V sunt eorum planorum centra, determinantia amplitudinem orbis inscripti, de quo hîc vides Circulum maximum.`` without the modern parenthetical ``(:g:`( O P )`)`` inserted in the prior draft; restored to the authentic 1596 text.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``quamuis`` → ``quamvis``, ``ILLVD`` → ``Illud``, ``vltra`` → ``ultra``, ``vsurpaui`` → ``usurpavi``, ``Mercurij`` → ``Mercurii``, ``inuicem`` → ``invicem``, ``vsu`` → ``usu``, ``vt`` → ``ut``, ``transuersa`` → ``transversa``, ``volui`` → ``volvi``); ligatures ``æ`` → ``ae``; accents stripped (``nihilò`` → ``nihilo``, ``quàm`` → ``quam``, ``proximè`` → ``proxime``, ``suprà`` → ``supra``, ``à`` → ``a``, ``minimè`` → ``minime``, ``hîc`` → ``hic``, ``nempè`` → ``nempe``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``in Sphaera armil-`` (catchword ``lari,``); preserved verbatim to heal cleanly to ``armillari,`` across ``0068.rst`` / ``0069.rst``.

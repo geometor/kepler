@@ -1,0 +1,31 @@
+Folio 0070 (Page 58, Sig. H2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0069.rst``): Page 57 — ends mid-sentence ``accommodetur, hic`` (catchword ``agi``).
+- **Current Folio** (``0070.rst``): Page 58 (running header ``58   MYSTERII COSMOGRAPHICI``, unsigned verso ``H2v``, catchword ``apte``). Concludes **Chapter XVII** by partitioning Mercury's scaled thickness (``250``) between a standard planetary shell (``76``, upper bound ``387`` from the octahedron insphere) and its special radial libration (``87``, up to the equatorial-square circle ``474``); then opens **Chapter XVIII** (*De discordia προσθαφαιρέσεων ex corporibus a Copernicanis in genere, & de Astronomiae subtilitate*, marked with ``.. unit-break:: cap_18`` and woodcut drop-cap ``S``), listing the arc discrepancies for all five planets (Saturn ``41'``, Jupiter ``6'``, Mars ``30'``, Venus ``2° 18'``, Mercury ``61'``).
+- **Following Folio** (``0071.rst``): Page 59 — completes mid-word ``me-`` / ``apte sententia causam perdidero``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1596 Minute-Mark Placement & Mars Confirmation**:
+  - Lines 27–28 print Renaissance inter-digit/leading minute primes: ``4'1.``, ``'6.``, ``3'0``, ``2 gr. 1'8``, ``6'1.``; normalized to standard ``41'``, ``6'``, ``30'``, ``2 gr. 18'``, ``61'``. Notably, Kepler's ``Marti apposui 30'`` confirms that ``+ 0. 20`` in the Chapter XV table on page 53 (``0065.rst``) is a 1596 printer's typo for ``+ 0 30``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 11: ``tamē`` → ``tamen``.
+  - Line 12: ``altissimā`` → ``altissimam``.
+  - Line 21: ``neq;`` → ``neque``.
+  - Line 1: ``eccentr.``, line 3: ``tab.``, line 28: ``gr.`` preserved diplomatically.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vt`` → ``ut``, ``breuissima`` → ``brevissima``, ``Mercurij`` → ``Mercurii``, ``abijciendum`` → ``abiiciendum``, ``noua`` → ``nova``, ``SVPRA`` → ``Supra``, ``diuersas`` → ``diversas``, ``prouocaui`` → ``provocavi``, ``Ioui`` → ``Iovi``, ``vnguem`` → ``unguem``); ligatures ``æ`` → ``ae``; accents stripped (``à`` → ``a``, ``quàm`` → ``quam``, ``propè`` → ``prope``, ``verò`` → ``vero``, ``exactiùs`` → ``exactius``, ``Quòd`` → ``Quod``, ``contrà`` → ``contra``).
+  - Greek words verified from scan: ``ἐπιχείρημα`` (line 13), ``ὑποθέτῳ`` (line 14), ``προσθαφαιρέσεων`` (subtitle), ``προσθαφαιρέσεις ἀπογείους`` (line 21, expanding 1596 ``ου`` ligature), ``προσθαφαιρέσεσιν`` (line 24).
+- **Cross-Folio Boundaries**:
+  - Opens with ``sic agi posset.`` (continuing ``accommodetur, hic`` from ``0069.rst``; note ``0069``'s catchword mistakenly omitted ``sic``).
+  - Ends mid-word ``Quod nisi contra excepero, me-`` (catchword ``apte``); preserved verbatim to heal cleanly to ``meapte`` across ``0070.rst`` / ``0071.rst``.

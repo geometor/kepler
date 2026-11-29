@@ -1,0 +1,15 @@
+:folio: 0028
+:page: 19
+:signature: C3r
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (p. 19)
+:language: la
+:kind: body
+:status: ok
+
+Corpus erat id, quod initio Deus creavit: cuius definitionem si habeamus, existimo mediocriter clarum fore, cur initio corpus non aliam rem Deus creaverit. Dico quantitatem Deo fuisse propositam: ad quam obtinendam omnibus opus fuit, quae ad corporis essentiam pertinent: ut ita quantitas corporis, quatenus corpus, quaedam forma, Definitionisque origo sit. Quantitatem autem Deus ideo ante omnia existere voluit; ut esset curvi ad Rectum comparatio. Hac enim una re divinus mihi :person:`Cusanus <cusanus>`, aliique videntur: quod Recti, Curvique ad invicem habitudinem tanti fecerunt, & Curvum Deo, Rectum creaturis ausi sint comparare: ut haud multo utiliorem operam praestiterint, qui Creatorem creaturis, Deum homini, iudicia divina humanis: quam qui curvum recto, circulum quadrato aequiparare conati sunt.
+
+Cumque vel in hoc solo satis constitisset penes Deum quantitatum aptitudo, & curvi nobilitas: accessit tamen & alterum longe maius: Dei trinuni imago in Sphaerica superficie, Patris scilicet in centro, Filii in superficie, Spiritus in aequalitate σχέσεως inter punctum & ambitum. Nam quae :person:`Cusanus <cusanus>` circulo, alii forte globo tribuerent: ea ego Soli Sphaericae superficiei arrogo. Nec persuaderi possum, Curvorum quicquam nobilius esse, aut perfectius ipsa Sphaerica superficie. Globus enim plus est Sphaerica superficie, & mixtus rectitudini, qua sola impletur intus. Circulus vero nisi in plano recto existat, hoc est, nisi Sphaerica superficies, aut globus plano recto secetur: circulus nullus erit. Unde videre est, multas illic a Cubo in globum, hic a quadrato in circulum secundario defluere proprietates, propter diametri rectitudinem.
+
+Sed cur denique Curvi & Recti discrimina, curvique nobilitas Deo fuerunt proposita in exornando mundo? Cur enim? nisi quia a Conditore perfectissimo necesse omnino fuit, ut pulcherrimum opus constitueretur. *Fas enim nec est nec unquam fuit* (ut loquitur ex Timaeo :person:`Platonis <plato>` Cicero in libro de universitate) *quicquam nisi pulcherrimum facere eum, qui esset optimus.* Cum igitur Idaeam mundi Conditor animo praeconceperit (loquimur humano more, ut homines intelligamus) Atque Idaea sit rei prioris, sit vero, ut modo dictum est, rei optimae, ut forma futuri operis & ipsa fiat optima: Patet quod his legibus quas Deus ipse sua bonitate sibi praescribit,

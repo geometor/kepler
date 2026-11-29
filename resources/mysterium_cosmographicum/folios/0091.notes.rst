@@ -1,0 +1,26 @@
+Folio 0091 (Page 79, Sig. L1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0090.rst``): Page 78 — presents the bisected-equant diagram ``0090.g1`` and ends mid-word ``ac si du-`` (catchword ``plo``).
+- **Current Folio** (``0091.rst``): Page 79 (running header ``CAPVT XXII.``, printed signature ``L`` = ``L1r``, catchword ``à motu``). Completes Kepler's physical derivation of Ptolemy's bisected equant (``D``) and Copernicus's intermediate center (``C``) from the solar *anima motrix*, marvels that Ptolemy hit upon the true equant measure "as though blind by a divine nod," and candidly raises the remaining difficulty for Venus, Mercury, and the Earth.
+- **Following Folio** (``0092.rst``): Page 80 — continues mid-sentence ``a motu superiorum :`` and closes Caput XXII before opening Caput XXIII.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Interactive ``:g:`` Wiring to ``0090.g1.svg``**:
+  - All geometric letters printed in small caps on ``0091.png`` (``A``, ``B``, ``C``, ``D``, ``EFGH``, ``EF``, ``GH``, ``NOPQ``, ``IK``, ``LM``, ``IKLM``) are preserved verbatim as Kepler wrote them while binding via ``:g:`` to the corresponding ``data-ref`` entities on ``0090.g1.svg`` (noting the lower-arc ``LM``/``PQ`` woodcut-vs-text swap documented in ``0090.notes.rst``). Side intersection labels ``R`` and ``S`` (ll. 11–12) remain plain uppercase since they are not yet encoded in ``0090.g1.svg``.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Vtriusq;`` → ``Utriusque`` (l. 9)
+  - ``Cap:`` (colon abbreviation in 1596 print, l. 3) preserved as printed.
+- **Orthographic Regularizations**:
+  - ``hîc`` → ``hic`` (ll. 5, 6, 9), ``intermedij`` → ``intermedii`` (l. 18), ``animâ`` → ``anima`` (l. 21), ``idq́ue`` → ``idque`` (l. 23), ``veloxq́ue`` → ``veloxque`` (l. 11).
+- **Cross-Folio Continuity**: Opens ``plo propius`` (completing ``du-`` from ``0090.rst`` as ``duplo``) and ends mid-sentence ``diversam motus conditionem`` (catchword ``à motu``), joining seamlessly into ``a motu superiorum :`` on ``0092.rst``.

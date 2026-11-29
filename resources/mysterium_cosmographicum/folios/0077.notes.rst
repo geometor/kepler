@@ -1,0 +1,29 @@
+Folio 0077 (Page 65, Sig. I2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0076.rst``): Page 64 — ends mid-sentence inside Rheticus's letter ``*Se quidem malle in iis acquiescere,*`` (catchword ``quo-``).
+- **Current Folio** (``0077.rst``): Page 65 (running header ``CAPVT XVIII.``, printed signature ``I 2`` = ``I2r``, catchword ``re erat.``). Spans the close of **Caput XVIII** (end of Rheticus's 1551 letter and Kepler's appeal to Mästlin and the reader for suspension of judgment) and the opening of **Caput XIX** (Saturn's residual 41' discrepancy), separated by ``.. unit-break:: cap_19``.
+- **Following Folio** (``0078.rst``): Page 66 — opens ``re erat. Nam die 2, 12 Novemb. anno 1594.``, completing ``cerne-`` as ``cernere``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Ornament**:
+  - ``CAPVT XIX.`` begins mid-page with a decorative floral woodcut drop-cap initial ``H`` (``H`` + ``ÆC`` → ``Haec``).
+  - ``.. unit-break:: cap_19`` splits the folio cleanly between ``cap_18`` and ``cap_19`` during automated assembly.
+- **Expanded Abbreviations (1596 Print)**:
+  - ``Atq;`` → ``Atque`` (l. 24)
+  - ``&c.`` preserved directly as printed at the end of Rheticus's letter (l. 13; draft ``cap_18/la.rst`` had modernized to ``etc.``).
+- **Orthographic & Typographic Regularizations**:
+  - ``ingenij`` → ``ingenii``, ``alijs`` → ``aliis``, ``subijciens`` → ``subiiciens``, ``potißimum`` → ``potissimum``, ``fuêre`` → ``fuere``, ``alij`` → ``alii``, ``CAPVT`` → ``CAPUT``.
+  - Authentic 1596 spellings preserved: ``negocio``, ``inprimis``, ``facilimam`` (single ``l``), ``hyeme``.
+  - Greek terms verified directly from scan: ``ἀποστήματι`` (with ``στ`` ligature), ``προσθαφαιρέσει`` (wrapped ``προσ-θαφαιρέσει`` across lines 29–30).
+- **Cross-Folio Hyphenation**: Ends mid-word ``hyeme cerne-`` (catchword ``re erat.``), joining ``re erat.`` on ``0078.rst`` as ``cernere erat.``.

@@ -126,6 +126,214 @@ EDITIONS: dict[str, EditionSpec] = {
             ),
         ),
     ),
+    "mysterium_cosmographicum": EditionSpec(
+        edition_slug="mysterium_cosmographicum",
+        docsrc_subdir="mysterium_cosmographicum",
+        title_folio_id="0006",
+        units=(
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/dedicatoria",
+                rel_docsrc="mysterium_cosmographicum/dedicatoria",
+                heading="Epistola Dedicatoria — Ad Illustres Styriae Ordines (1596)",
+                canonical_id="Dedicatoria",
+                order=0,
+                anchor="mc-dedicatoria-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/praefatio",
+                rel_docsrc="mysterium_cosmographicum/praefatio",
+                heading="Praefatio ad Lectorem (De Inventione Graecensi, 19 Julii 1595)",
+                canonical_id="Praefatio",
+                order=1,
+                anchor="mc-praefatio-la",
+                extra_anchors=("unit-1-mysterium-cosmographicum-la",),
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_01",
+                rel_docsrc="mysterium_cosmographicum/cap_01",
+                heading="Caput I — Quibus Rationibus Copernici Hypotheses Fiant Consentaneae",
+                canonical_id="Cap. I",
+                order=2,
+                anchor="mc-cap_01-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_02",
+                rel_docsrc="mysterium_cosmographicum/cap_02",
+                heading="Caput II — Primaria Demonstrationis Delineatio",
+                canonical_id="Cap. II",
+                order=3,
+                anchor="mc-cap_02-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_03",
+                rel_docsrc="mysterium_cosmographicum/cap_03",
+                heading="Caput III — Quod Haec Quinque Corpora in Duos Ordines Distinguantur",
+                canonical_id="Cap. III",
+                order=4,
+                anchor="mc-cap_03-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_04",
+                rel_docsrc="mysterium_cosmographicum/cap_04",
+                heading="Caput IV — Quare Tria Corpora Terram Ambiant, Duo Reliqua Induant",
+                canonical_id="Cap. IV",
+                order=5,
+                anchor="mc-cap_04-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_05",
+                rel_docsrc="mysterium_cosmographicum/cap_05",
+                heading="Caput V — Quòd Cubus Primum Corporum, et Inter Altissimos Planetas",
+                canonical_id="Cap. V",
+                order=6,
+                anchor="mc-cap_05-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_06",
+                rel_docsrc="mysterium_cosmographicum/cap_06",
+                heading="Caput VI — Quòd Inter Iovem et Martem Pyramis",
+                canonical_id="Cap. VI",
+                order=7,
+                anchor="mc-cap_06-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_07",
+                rel_docsrc="mysterium_cosmographicum/cap_07",
+                heading="Caput VII — De Secundariorum Ordine et Proprietatibus",
+                canonical_id="Cap. VII",
+                order=8,
+                anchor="mc-cap_07-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_08",
+                rel_docsrc="mysterium_cosmographicum/cap_08",
+                heading="Caput VIII — Quòd Octaedron Sit Intra Venerem et Mercurium",
+                canonical_id="Cap. VIII",
+                order=9,
+                anchor="mc-cap_08-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_09",
+                rel_docsrc="mysterium_cosmographicum/cap_09",
+                heading="Caput IX — Distributa Corpora Inter Planetas et Proprietates Aptatae",
+                canonical_id="Cap. IX",
+                order=10,
+                anchor="mc-cap_09-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_10",
+                rel_docsrc="mysterium_cosmographicum/cap_10",
+                heading="Caput X — De Origine Numerorum Nobilium",
+                canonical_id="Cap. X",
+                order=11,
+                anchor="mc-cap_10-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_11",
+                rel_docsrc="mysterium_cosmographicum/cap_11",
+                heading="Caput XI — De Situ Corporum et Origine Zodiaci",
+                canonical_id="Cap. XI",
+                order=12,
+                anchor="mc-cap_11-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_12",
+                rel_docsrc="mysterium_cosmographicum/cap_12",
+                heading="Caput XII: Divisio Zodiaci, et Aspectus",
+                canonical_id="Cap. XII",
+                order=13,
+                anchor="mc-cap_12-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_13",
+                rel_docsrc="mysterium_cosmographicum/cap_13",
+                heading="Caput XIII: De computandis orbibus qui corporibus inscribuntur, et circumscribuntur",
+                canonical_id="Cap. XIII",
+                order=14,
+                anchor="mc-cap_13-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_14",
+                rel_docsrc="mysterium_cosmographicum/cap_14",
+                heading="Caput XIV: Primarius scopus libelli, et quod haec quinque corpora sint inter orbes, Astronomica probatio",
+                canonical_id="Cap. XIV",
+                order=15,
+                anchor="mc-cap_14-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_15",
+                rel_docsrc="mysterium_cosmographicum/cap_15",
+                heading="Caput XV: Correctio distantiarum, et diversitas prosthaphaereseon",
+                canonical_id="Cap. XV",
+                order=16,
+                anchor="mc-cap_15-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_16",
+                rel_docsrc="mysterium_cosmographicum/cap_16",
+                heading="Caput XVI — De Luna Peculiare Monitum, et De Materia Corporum",
+                canonical_id="Cap. XVI",
+                order=17,
+                anchor="mc-cap_16-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_17",
+                rel_docsrc="mysterium_cosmographicum/cap_17",
+                heading="Caput XVII — Aliud De Mercurio Monitum",
+                canonical_id="Cap. XVII",
+                order=18,
+                anchor="mc-cap_17-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_18",
+                rel_docsrc="mysterium_cosmographicum/cap_18",
+                heading="Caput XVIII — De Discordia Prosthaphaereseon et Astronomiae Subtilitate",
+                canonical_id="Cap. XVIII",
+                order=19,
+                anchor="mc-cap_18-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_19",
+                rel_docsrc="mysterium_cosmographicum/cap_19",
+                heading="Caput XIX — De Singulorum in Specie Planetarum Residua Discordia",
+                canonical_id="Cap. XIX",
+                order=20,
+                anchor="mc-cap_19-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_20",
+                rel_docsrc="mysterium_cosmographicum/cap_20",
+                heading="Caput XX — Quae Sit Proportio Motuum ad Orbes",
+                canonical_id="Cap. XX",
+                order=21,
+                anchor="mc-cap_20-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_21",
+                rel_docsrc="mysterium_cosmographicum/cap_21",
+                heading="Caput XXI — Quid ex Defectu Colligendum",
+                canonical_id="Cap. XXI",
+                order=22,
+                anchor="mc-cap_21-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_22",
+                rel_docsrc="mysterium_cosmographicum/cap_22",
+                heading="Caput XXII — Planeta Cur Super Aequantis Centro Aequaliter Moveatur",
+                canonical_id="Cap. XXII",
+                order=23,
+                anchor="mc-cap_22-la",
+            ),
+            UnitSpec(
+                unit_id="mysterium_cosmographicum/cap_23",
+                rel_docsrc="mysterium_cosmographicum/cap_23",
+                heading="Caput XXIII — De Initio et Fine Mundi Astronomico et Anno Platonico",
+                canonical_id="Cap. XXIII",
+                order=24,
+                anchor="mc-cap_23-la",
+            ),
+        ),
+    ),
 }
 
 
@@ -140,7 +348,7 @@ def _clone_record_with_blocks(
     unit: str,
     body_blocks: list[str],
     footnote_blocks: list[str],
-    include_graphics: bool,
+    graphics: list[dict[str, Any]],
 ) -> FolioRecord:
     return FolioRecord(
         folio_id=rec.folio_id,
@@ -160,7 +368,7 @@ def _clone_record_with_blocks(
         frontmatter=dict(rec.frontmatter),
         body_blocks=body_blocks,
         footnote_blocks=footnote_blocks,
-        graphics=list(rec.graphics) if include_graphics else [],
+        graphics=list(graphics),
     )
 
 
@@ -187,6 +395,21 @@ def _split_folio_on_unit_breaks(
     if len(segments) == 1:
         return [(current_unit, rec)]
 
+    # Assign each graphic to the segment whose body blocks reference its filename
+    # (falling back to the first non-empty segment if unreferenced in split text).
+    seg_graphics: list[list[dict[str, Any]]] = [[] for _ in segments]
+    first_non_empty = next((i for i, (_, b) in enumerate(segments) if b), 0)
+    for gfx in rec.graphics:
+        fname = str(getattr(gfx, "file", ""))
+        svg_name = str(getattr(gfx, "svg_file", ""))
+        matched_idx = None
+        for idx, (_, blocks) in enumerate(segments):
+            joined = "\n".join(blocks)
+            if (fname and fname in joined) or (svg_name and svg_name in joined):
+                matched_idx = idx
+                break
+        seg_graphics[matched_idx if matched_idx is not None else first_non_empty].append(gfx)
+
     out: list[tuple[str, FolioRecord]] = []
     for idx, (unit_key, blocks) in enumerate(segments):
         if not blocks and idx == 0:
@@ -200,7 +423,7 @@ def _split_folio_on_unit_breaks(
                     unit=unit_key,
                     body_blocks=blocks,
                     footnote_blocks=rec.footnote_blocks if is_last else [],
-                    include_graphics=(idx == 0),
+                    graphics=seg_graphics[idx],
                 ),
             )
         )

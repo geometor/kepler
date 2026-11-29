@@ -1,0 +1,15 @@
+:folio: 0075
+:page: 63
+:signature: I1r
+:book: Mysterium Cosmographicum
+:section: 18_cap_18
+:title: Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 63)
+:language: la
+:kind: body
+:status: ok
+
+dammodo repraesentaret. Sic ad hanc ἀνάλυσιν quamvis optima ratione accesserim, cogente me vi demonstrationis, & conditione rei propositae : nolim tamen, ut quis sibi persuadeat, absolute certissimos numeros se inde retulisse. Fieri namque potest, ut haec ipsa resectio erroris ulterioris causa fuerit. Ecce non levia indicia. Causam, cur mutentur eccentricitates Martis & Veneris, Copernicus in mutationem terrenae confert. Non igitur mutatur vera eorum a Sole eccentricitas ; Demonstrationem ad oculum habes in tabula. Quod si ita est, oportebat eccentricitates a terra, quae Ptolemaei seculo, & quae nostro fuerunt, eodem deducere, atque ex utrisque eandem a Sole eccentricitatem concludere. Atqui calculum consule, videbis hoc non, ut par erat, fieri. Discrepantes enim invicem provenient etiam ἀφήλιοι eccentricitates. Idem de locis ἀφηλίων dictum esto, quia haec mutuo connexa sunt : Atque hoc unum est.
+
+Deinde facile colligitur ex aspectu tabulae, cum inaequaliter procedant, & ἀφήλια & ἀπόγεια, magnam inde successu seculorum extituram ἐκκεντροτήτων diversitatem. Hodie Saturni & Telluris absides prope coniunctae sunt, quare integra Telluris eccentricitate minor est Saturni a centro orbis terrestris, quam a Sole, distantia. Ubi quadrante distiterint, aequalis erit utraque & a ☉ & a Terra, crescet nempe Copernico sua eccentricitas Saturnia usque dum opponentur invicem Saturni & Telluris absides. Quem ad eventum etsi mundus non durabit : tamen si perfecta esset Astronomia, tales debebat hypotheses usurpare, quae quasi aeterno mundo sufficerent. Atqui nihil horum monet neque Copernicus, neque Rheinholdus. Non igitur perfectissimi sunt eorum numeri, neque integras planetarum sphaeras nobis explicant, quibus illos seros motus accidere posse intelligamus.
+
+Haec & huiusmodi similia cum me nonnihil conturbarent, atque ego haererem inops consilii, quasi qui disiectas automatis rotulas in ordinem redigere nescit : :person:`Maestlinus <maestlin>` me consolatus, imo dehortatus est ab his subtilitatibus : Non posse nos, aiebat, omnes naturae thesauros exhaurire : non movendum esse malum bene conditum : & tolerandam potius, atque sustentandam levaminibus quibusdam hanc veluti rupturam humani corporis : quam ut tam exquisita anatome coniiciatur aeger in praesentissimum vitae periculum. Pro-

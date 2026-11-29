@@ -1,0 +1,30 @@
+Folio 0058 (Page 48, Sig. G1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0057.rst``): Page 47 — ends mid-sentence ``Nam censent Physici ab ima coeli`` (catchword ``luna-``).
+- **Current Folio** (``0058.rst``): Page 48 (running header ``48   MYSTERII COSMOGRAPHICI``, unsigned verso ``G1v``, catchword ``ad sen-``). Contrasts the Aristotelian/Ptolemaic assumption of contiguous planetary orbs with Copernican astronomy, demonstrating from Earth–Venus distances (``60`` vs. ``43 1/6`` scrupula, leaving ``12`` scrupula clear even at closest approach) and the vast Mars–Jupiter gap that enormous empty intervals separate the planetary shells.
+- **Following Folios**: Bound fold-out plate **Tabella IIII** (``0059.rst``) is tipped in between pages 48 and 49 in the ETH-Bibliothek Zürich witness copy; prose text resumes on page 49 (``0060.rst``) with ``ad sensum variandas motiunculas``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Left margin beside lines 15–18 (``Qualium Telluris...``): ``Copern. lib. 5. cap. 21. 22. Et infra in Tabula.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction Against Prior Draft**:
+  - Lines 4–5 clearly print plural ``respon-dent:`` (governed by ``Physici`` from the preceding sentence, with ``Physicus`` modifying ``locus``); prior draft misread this as singular ``respondet:``. Restored to ``respondent:``.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 6: ``vsitatā`` → ``usitatam``.
+  - Line 10: ``obseruationū`` → ``observationum``.
+- **Paragraph & Punctuation Decisions**:
+  - The 1596 quarto sets page 48 as a single unbroken prose block; a paragraph break is introduced before ``Iam vero`` (line 11) to mark the Copernican transition cleanly and keep folio milestone placement clear during assembly.
+  - Periods/commas omitted in 1596 immediately adjacent to stacked fractions (``43 1/6 Differentia``, ``2 1/2 Venus``, ``2 1/2 summa``) are supplied for grammatical clarity.
+  - Line 18 prints ``reijcere`` → normalized to ``reiicere``; line 20 prints ``Quòd si suis`` (Kepler's original wording, possibly for *quis* — preserved diplomatically as ``suis``).
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vsque`` → ``usque``, ``vniri`` → ``uniri``, ``Martij`` → ``Martii``, ``Iouis`` → ``Iovis``, ``inuestigandi`` → ``investigandi``, ``ijs`` → ``iis``, ``nouis Indijs`` → ``novis Indiis``, ``vtriusque`` → ``utriusque``, ``inuicem`` → ``invicem``, ``obuiam`` → ``obviam``, ``vllo`` → ``ullo``, ``euagatur`` → ``evagatur``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``quòd`` → ``quod``, ``facilè`` → ``facile``, ``verò`` → ``vero``, ``à`` → ``a``, ``proximè`` → ``proxime``, ``longè`` → ``longe``, ``quàm`` → ``quam``).
+- **Cross-Folio Continuation**: Ends mid-sentence ``ergone ad pusilli Planetae vix`` (catchword ``ad sen-``), resuming on page 49 (``0060.rst``).

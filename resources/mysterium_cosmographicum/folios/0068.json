@@ -1,0 +1,21 @@
+{
+  "folio": "0068",
+  "page": "56",
+  "section": "16_cap_16",
+  "title": "Cap 16–Cap 17 (p. 56)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0068.g1.png",
+      "svg_file": "0068.g1.svg",
+      "bbox": [
+        360,
+        1416,
+        457,
+        461
+      ],
+      "caption": "Octahedron equatorial square XSHQ illustrating Mercury's spherical containment (Cap. XVII, p. 56, fol. 0068)."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+:folio: 0036
+:page: 26
+:signature: D2v
+:book: Mysterium Cosmographicum
+:section: 03_cap_03
+:title: Chapter III — Two Orders of the Five Regular Solids (p. 26)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT III.
+----------
+
+*Quod haec quinque corpora in duos ordines distinguantur; & quod terra recte locata sit.*
+
+Porro autem fortuitum hoc videri posset, atque a nulla fluens causa, quod sex orbes :person:`Copernici <copernicus>` recipiant intra suas unius ab alio distantias haec quinque corpora: nisi is ipse ordo esset inter illa, quo ordine ego singula interlocavi. Nam si Saturnus Iovi tam propinquus esset quam est Venus Telluri, vicissim si hae duae ab invicem tanto intervallo distinguerentur in Copernico, quanto distinguuntur Iupiter & Mars: alio ordine utendum fuisset in inferendis corporibus. Foret enim inter duos primos orbes primo loco Dodecaedron vel Icosaedron, quarto vero loco Tetraedrum. Qui ordo cum non possit admitti rationibus Mathematicis, facile foret futilitatem concepti Theorematis patefacere. Nunc autem videamus nos, ecquibus rationibus probetur, debuisse hoc ipso ordine disponi corpora inter orbes. Initio distinguuntur haec corpora in tria primaria, Cubum, Tetraedrum, Dodecaedrum, & duo secundaria, Octaedrum & Icosaedrum. Quodque verissimum hoc sit discrimen, nota utriusque generis proprietates. 1. Primaria plano inter se differunt: secundaria utuntur eodem triangulari. 2. primariorum quodlibet proprium habet planum: cubus quadratum, Pyramis triangulum, Dodecaedrum quinquangulum: secundaria planum triangulum a Pyramide mutuantur. 3. primaria omnia simplici utuntur angulo, nempe tribus planis comprehenso: secundaria quatuor aut quinque planis in unum solidum adsciscunt. 4. Primaria nemini suam debent originem & proprietates: secundaria pleraque ex primariis, facta commutatione, adepta sunt, & quasi genita ex illis. 5. primaria non moveri concinne possunt, nisi acta diametro per centra unius aut oppositorum planorum: secundaria vero acta per oppositos angulos diametro. 6. primariorum est proprium stare: secundariorum pendere. Sive enim haec in basin provolvas, sive illa in angulum erigas: visus utrinque deformitatem aspectus refugiet. 7. Adde denique quod primaria perfecto numero tria sunt: se-

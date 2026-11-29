@@ -1,0 +1,29 @@
+Folio 0017 (Page 10, Sig. B2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0016.rst``): Page 9 — closes mid-word ``in ordine cor-`` (catchword ``porum``).
+- **Current Folio** (``0017.rst``): Page 10 (running header ``PRAEFATIO AD LECTOREM.``, catchword ``CAPVT``). Completes ``corporum``, records Kepler's verbatim Graz formulation of the five-solid nesting sequence (*Terra est Circulus mensor omnium...*), recounts his vow to God to publish once Mästlin approved his calculations, quotes Archytas via Cicero (*De Amicitia* 23.88), and concludes the *Praefatio* with ``Vale.`` in inverted-pyramid typographic tailpiece.
+- **Following Folio** (``0018.rst``): Page 11 (sig. B3r) — opens ``CAPUT I.`` (*Quibus rationibus Copernici hypotheses fiant consentaneae*).
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+
+Graphics & Ornaments
+--------------------
+
+- None (decorative inverted-pyramid closing lines ending in ``possis. Vale.``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**: ``noctesq́;`` → ``noctesque``, ``totumq́;`` → ``totumque``, ``atq;`` → ``atque``, ``Naturamq́;`` → ``Naturamque``. Preserved standard epigraphic abbreviation ``Deo Opt. Max.`` (*Deo Optimo Maximo*).
+- **Orthography & Typography**:
+  - Preserved italic emphasis on Kepler's Graz discovery formula (*Terra est Circulus... Mercurius.*) and Cicero's Archytas quotation (*Si coelum ipsum ascendissem... haberem.*).
+  - Regularized ``ſ`` → ``s``, ``v``/``u``, ``æ``/``œ`` → ``ae``/``oe``, ``ij`` → ``ii`` (``principijs`` → ``principiis``, ``alij`` → ``alii``).
+  - Preserved Renaissance spelling ``negocium`` and ``Mæstlino``.
+- **Cross-Folio Boundary**: Opens mid-word ``porum,`` completing ``cor-`` on ``0016.rst`` as ``corporum``.

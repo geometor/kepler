@@ -1,0 +1,19 @@
+:folio: 0056
+:page: 46
+:signature: F4v
+:book: Mysterium Cosmographicum
+:section: 13_cap_13
+:title: Chapter XIII — Computing the Planetary Orbs from the Solids (p. 46)
+:language: la
+:kind: body
+:status: ok
+
+quaesiti radii ``H I``, per 12. saepe allegati: In quadrato latus ``G H`` potest duplum quaesiti radii: in quinquangulo denique ``G H`` lateris & ``K H`` subtendentis (datarum linearum) iunctae potentiae possunt quintuplum radii ``H I`` quaesiti, per 4. decimi quarti secundum Campanum. Habemus radios circulorum in basibus in eadem proportione, qua latera.
+
+Subtractis igitur potentiis radiorum de potentia sinus totius, qui est quantitas semidiametri sive radii in circumscripto: restabunt, ut supra probatum est, potentiae radiorum, quos quaerimus, inscriptorum scilicet orbium. Commodius tamen & facilius uteris ut dixi sinubus.
+
+Sed hic neque alia quaedam praetereunda compendia, ne nimium operose laboremus. Primum orbes inscripti Dodecaedro & Icosaedro sunt eiusdem amplitudinis, si figurae eidem orbi inscribantur. Habent enim bases utriusque figurae eundem radium per 2. decimi quarti. Idem iudicium esto de cubo & octaedro. Nam axis potest triplum cubici lateris, & hoc duplum radii in basi, ergo axis potest sextuplum radii in basi: in octaedro vicissim, axis potest duplum lateris, & hoc triplum radii in basi. Potest ergo etiam hic axis sextuplum radii. Cum ergo sit ex hypothesi idem radius circumscriptorum sive ``H M`` (in primo huius capitis schemate) sitque idem etiam radius basium ``H I``, & ``I O H`` semper rectus: Ergo etiam radius inscriptorum, tertium nempe latus ``O I``, idem erit per 26. primi conversam. Quare habitis cubi & Icosaedri inscriptis, de Octaedro & Dodecaedro nihil opus inquirere.
+
+Deinde in cubo cum ipsum latus sit altitudo figurae: dimidium latus dimidia erit altitudo, nempe linea connectens centra figurae & basis. Nil igitur opus inquisitione radii in basi.
+
+Tertio Octaedri & pyramidis aequalium laterum est eadem altitudo. Quanto maius igitur latus pyramidis, tanto altior etiam ipsa figura. Item Octaedron & pyramis duplo maiorum laterum habent eundem orbem inscriptum. Nam pyramis si secetur mediis lateribus, concidit in quatuor pyramidas & Octaedron unum, duplo minorum laterum. Cumque pyramis habeat quatuor facies; nulli earum resecta pyramis minor adimit centrum, utpote quod sectione longe inferius est: manet igitur in Octaedro ex se-

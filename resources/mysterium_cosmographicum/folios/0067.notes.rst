@@ -1,0 +1,29 @@
+Folio 0067 (Page 55, Sig. H1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0066.rst``): Page 54 — ends mid-word ``si ullum cor-`` (catchword ``poreum``).
+- **Current Folio** (``0067.rst``): Page 55 (running header ``CAPVT. XVI.   55``, printed signature ``H``, catchword ``Sed``). Rejects solid crystalline ("adamantine") spheres, argues that the five Platonic solids are pure geometric ratios rather than impenetrable material shells, cites the magnetic analogy and Acts 17:28 (*in quo vivimus, movemur & sumus*), and recalls from Chapter XI that the ecliptic plane cuts the dodecahedron and icosahedron in wide decagonal sections leaving ample clearance for the Moon.
+- **Following Folio** (``0068.rst``): Page 56 — opens ``Sed haec omnia quamvis suo loco relinquantur``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+- **Manuscript Reader's Annotation (ETH-Bibliothek Zürich RAR 1367:1)**: Early modern reader underlined ``multi non verentur`` and ``Adamantini`` on lines 9–10 (*Certe multi non verentur dubitare, an omnino sint in coelo eiusmodi Adamantini orbes*) and wrote in brown ink in the right margin: ``Verū`` (with a flourish/mark).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 2: ``Argumēto`` → ``Argumento``.
+  - Line 8: ``præbeāt`` → ``praebeant``.
+  - Line 27: ``planū`` → ``planum``.
+  - Line 33: ``mediā`` → ``mediam``; ``interq́;`` → ``interque``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``Vt`` → ``Ut``, ``Mercurij`` → ``Mercurii``, ``diuina`` → ``divina``, ``graue`` → ``grave``, ``ingrauescit`` → ``ingravescit``, ``semouemus`` → ``semovemus``, ``viuimus, mouemur`` → ``vivimus, movemur``, ``Quamuis`` → ``Quamvis``, ``vtrinque`` → ``utrinque``, ``breuior`` → ``brevior``); ligatures ``æ``/``œ`` → ``ae``/``oe``; accents stripped (``certè`` → ``certe``, ``ferè`` → ``fere``, ``à`` → ``a``, ``verò`` → ``vero``, ``quòd`` → ``quod``, ``longè`` → ``longe``, ``tantùm`` → ``tantum``).
+- **Cross-Folio Boundaries**:
+  - Opens with ``poreum, certe Sol``, completing ``cor-`` from ``0066.rst`` as ``corporeum``.
+  - Ends cleanly on a full sentence ``transire posset.`` (catchword ``Sed``).

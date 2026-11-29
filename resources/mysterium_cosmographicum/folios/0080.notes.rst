@@ -1,0 +1,33 @@
+Folio 0080 (Page 68, Sig. I3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0079.rst``): Page 67 — ends mid-sentence ``nimium solicite`` (catchword ``riman-``).
+- **Current Folio** (``0080.rst``): Page 68 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``I3v``, catchword ``meros``). Urges astronomers to perfect Earth–Moon and eclipse theories before fretting over Mercury, then introduces and quotes Michael Mästlin's letter on the notorious textual and computational anomalies of Mercury's apogee in Ptolemy, Copernicus (*De revolutionibus* V.26, 29, 30), and Reinhold's *Prutenic Tables*.
+- **Following Folio** (``0081.rst``): Page 69 — opens ``*meros hosce computare non volui,*``, completing ``nu-*`` as ``numeros`` and closing Caput XIX before opening Caput XX.
+
+Printed Marginalia (1596)
+-------------------------
+
+- Left margin, beside ll. 30–34 (anchored at ``numeri illi mei`` via ``[#f_tabv_merc]_``): ``Hi numeri sunt in Tabula V. quæ est Cap. XV. ad ☿.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Recovered Omission vs. Draft ``cap_19/la.rst``**:
+  - Line 23 of the 1596 scan explicitly prints ``intra 400. annos intermedios sub sphæra fixarum stellarum``; the word ``intermedios`` had been dropped in the draft ``cap_19/la.rst`` and is restored here.
+- **Emended 1596 Printer's Typos**:
+  - Line 10 prints ``ut proire capite`` (transposed letters); emended to ``ut priore capite``.
+  - Line 19 prints a stray semicolon in ``in primis Antonini ; annis``; removed for clean reading (``in primis Antonini annis``).
+- **Expanded Abbreviations (1596 Print)**:
+  - ``inq;`` → ``inque`` (l. 5)
+  - ``idq́;`` → ``idque`` (l. 11)
+  - ``Ideoqʒ`` → ``Ideoque`` (l. 29)
+  - Standard astronomical abbreviations preserved: ``gr.``, ``scr.``, ``sc.``, ``vid:`` (= *videlicet*, l. 27).
+- **Orthographic & Glyph Regularizations**:
+  - ``VV altero`` → ``Waltero`` (double-``V`` italic capital for ``W``, l. 17), ``iÿsdem`` → ``iisdem`` (l. 25), ``Ecclipsibus`` preserved with double ``c`` (l. 5), ``Neribergico`` preserved (l. 17).
+  - Astronomical glyphs verified directly from scan: ``☿`` (ll. 17, 22, margin), ``♎`` (ll. 20, 29, 30), ``♈`` (printed as V-shaped Aries glyph on ll. 21, 27).
+  - Greek ``ἐναργέστατον`` (l. 3, with ``στ`` ligature) verified directly from scan.
+- **Cross-Folio Hyphenation**: Italicized Mästlin letter paragraph ends ``aetatem nu-*`` (catchword ``meros``), healing deterministically with ``*meros hosce`` on ``0081.rst`` into ``aetatem numeros hosce``.

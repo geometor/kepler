@@ -19,16 +19,47 @@ Mysterium Cosmographicum
 
 .. container:: title-page
 
-   | **Ioannes Keplerus**
-   | *Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum* (1596 / 1621)
+   .. folio:: mysterium_cosmographicum:0006
+      :page: Title Page (Sig. A1r)
+
+   | **PRODROMUS DISSERTATIONUM COSMOGRAPHICARUM,**
+   | *continens MYSTERIUM COSMOGRAPHICUM,*
+   | DE ADMIRABILI PROPORTIONE ORBIUM COELESTIUM, DEQUE CAUSIS coelorum numeri, magnitudinis, motuumque periodicorum genuinis & propriis,
+   | *DEMONSTRATUM, PER QUINQUE* regularia corpora Geometrica,
+   | A *M. IOANNE KEPLERO, WIRTEMbergico, Illustrium Styriae provincialium Mathematico.*
    |
-   | **Editio Princeps:** Tubingae (1596); **Editio Altera:** Francofurti (1621); Frisch, *Opera Omnia* I (1858)
+   | *Quotidie morior, fateorque: sed inter Olympi*
+   | *Dum tenet assiduas me mea cura vias:*
+   | *Non pedibus terram contingo: sed ante Tonantem*
+   | *Nectare, divina pascor & ambrosia.*
+   |
+   | *TUBINGAE. Excudebat Georgius Gruppenbachius, ANNO M. D. XCVI.*
+
+.. folio:: mysterium_cosmographicum:0007
+   :page: Verso Poem (Sig. A1v)
+
+.. container:: dedication-verse
+
+   **LECTOR AMICE SALVE.**
+
+   | QUID mundus, quae causa Deo, ratioque creandi,
+   | Unde Deo numeri, quae tantae regula moli,
+   | Quid faciat sex circuitus, quo quaelibet orbe
+   | Intervalla cadant, cur tanto Iupiter & Mars,
+   | Orbibus haud primis, interstinguantur hiatu:
+   | Hic te Pythagoras docet omnia quinque figuris.
+   | Scilicet exemplo docuit, nos posse renasci,
+   | Bis mille erratis, dum fit Copernicus annis,
+   | Hoc, melior Mundi speculator, nominis. At tu
+   | Glandibus inventas noli postponere fruges.
+   | — *I. K.*
 
 ----
 
 Conspectus Totius Operis
 ------------------------
 
+* Epistola Dedicatoria — Ad Illustres Styriae Ordines (1596): :doc:`Latin <dedicatoria/la>` · :doc:`English <dedicatoria/index>` · :doc:`Summary <dedicatoria/summary>` · :doc:`Notes <dedicatoria/notes>`
 * Praefatio ad Lectorem: :doc:`Latin <praefatio/la>` · :doc:`English <praefatio/index>` · :doc:`Summary <praefatio/summary>` · :doc:`Notes <praefatio/notes>`
 * Caput I — Quibus Rationibus Copernici Hypotheses Fiant Consentaneae: :doc:`Latin <cap_01/la>` · :doc:`English <cap_01/index>` · :doc:`Summary <cap_01/summary>` · :doc:`Notes <cap_01/notes>`
 * Caput II — Adumbratio Praecipuae Demonstrationis: :doc:`Latin <cap_02/la>` · :doc:`English <cap_02/index>` · :doc:`Summary <cap_02/summary>` · :doc:`Notes <cap_02/notes>`

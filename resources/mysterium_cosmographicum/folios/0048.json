@@ -1,0 +1,21 @@
+{
+  "folio": "0048",
+  "page": "38",
+  "section": "11_cap_11",
+  "title": "Cap 11–Cap 12 (p. 38)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0048.g1.png",
+      "svg_file": "0048.g1.svg",
+      "bbox": [
+        352,
+        456,
+        1233,
+        1010
+      ],
+      "caption": "Four unrolled zodiacal equatorial belts of the dodecahedron, icosahedron, and octahedron (Cap. XII, p. 38, fol. 0048)."
+    }
+  ]
+}

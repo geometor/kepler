@@ -1,0 +1,35 @@
+Folio 0055 (Page 45, Sig. F4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0054.rst``): Page 44 — ends ``relinquit I O potentiam quaesitam, per 47. primi.`` (catchword ``Hinc``).
+- **Current Folio** (``0055.rst``): Page 45 (running header ``CAPVT XIII.   45``, unsigned fourth recto ``F4r``, catchword ``quæsiti``). Derives the edge lengths of all five regular solids in terms of the circumradius ``1000`` via Euclid's *Elements* Book XIII (invoking the two "treasures of geometry": Pythagoras's theorem ``I.47`` and the extreme-and-mean-ratio section ``VI.30``), then begins computing face circumradii from edge lengths.
+- **Following Folio** (``0056.rst``): Page 46 — continues mid-sentence ``quaesiti radii H I, per 12. saepe allegati``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None (right margin carries two woodcut geometric diagrams).
+
+Graphics & Calibration
+----------------------
+
+- **Two Unextracted Woodcut Diagrams Spotted on Scan**:
+  1. **Right margin, middle (beside lines 16–22)**: Regular pentagon inscribed in circle ``A B`` with center ``C``, vertices ``A``, ``B``, ``E``, ``F``, and golden-section point ``D`` on radius ``A C`` (illustrating Euclid XIII.10 and XIII.16 for the icosahedron edge ``E F``). Not yet extracted into ``0055.json`` / ``0055.g1.{png,svg}``.
+  2. **Right margin, bottom (beside lines 30–32)**: Equilateral triangle inscribed in a circle with center ``I`` and vertices ``H``, ``G`` (illustrating triangular base edge ``G H`` and base circumradius ``H I``). Not yet extracted into ``0055.json`` / ``0055.g2.{png,svg}``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Corrections Against Prior Draft**:
+  - Line 16 prints ``primùm quæritur`` (prior draft inverted word order to ``quaeritur primum``); restored to ``primum quaeritur``.
+  - Line 22 (``Iunctæ igitur potentiæ``) continues flush left in the same paragraph once the text clears the inset pentagon woodcut; joined into the second paragraph as printed.
+- **Emended 1596 Orthography & Typos**:
+  - Line 8 prints lowercase ``pythagoræ`` → capitalized ``Pythagorae``.
+  - Line 29 prints single-``l`` ``facilimè`` → emended to ``facillime``.
+- **1596 Normalization**:
+  - Long ``ſ`` → ``s``; ``u/v`` and ``i/j`` normalized (``vt`` → ``ut``, ``vsui`` → ``usui``, ``radij`` → ``radii``, ``potentijs`` → ``potentiis``, ``tertij`` → ``tertii``, ``inueniendo`` → ``inveniendo``, ``inuestigemus`` → ``investigemus``); ligatures ``æ`` → ``ae``; grave/circumflex accents stripped (``priùs`` → ``prius``, ``primùm`` → ``primum``, ``hîc`` → ``hic``, ``artificiosiùs`` → ``artificiosius``, ``Cùm`` → ``Cum``).
+  - Colon abbreviations ``corollar:`` (lines 15, 18) retained diplomatically.
+- **Cross-Folio Continuation**: Ends mid-sentence ``latus G H potest triplum`` (catchword ``quæsiti``); heals cleanly with ``quaesiti radii H I`` at the head of ``0056.rst``.

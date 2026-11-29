@@ -1,0 +1,29 @@
+Folio 0016 (Page 9, Sig. B2r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0015.rst``): Page 8 — closes mid-sentence ``Quo`` (catchword ``demon-``), introducing Euclid's scholion to *Elements* XIII.18.
+- **Current Folio** (``0016.rst``): Page 9 (running header ``AD LECTOREM.``, sig. ``B 2``, catchword ``porum``). Dominated by the large circular Great Conjunctions rosette woodcut (*Schema magnarum Coniunctionum Saturni & Iovis*) spanning forty sequential chords labeled ``1`` through ``40`` around the twelve zodiacal signs, followed by four prose lines beneath the diagram noting how Kepler immediately intuited the exact ordering of the five Platonic solids.
+- **Following Folio** (``0017.rst``): Page 10 (sig. B2v) — opens mid-word ``porum, ut nihil in illis postea...``, completing ``cor-`` as ``corporum``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None printed.
+
+Graphics & Woodcut Inscription
+------------------------------
+
+- **``0016.g1.png`` / ``0016.g1.svg``**: Extracted and calibrated 5-layer ``.euclid-graphic`` vectorization of the 40-chord Saturn–Jupiter Great Conjunctions rosette.
+- **Center Inscription (transcribed verbatim from scan)**: *Schema magnarum Coniunctionum Saturni & Iovis, earumque saltus per octena signa, atque transitus per omnes quatuor Zodiaci triplicitates.*
+- **Zodiac Ring & Numbered Nodes**: Outer ring displays all 12 zodiacal glyphs counter-clockwise from Aries (``♈`` at ~2:30 o'clock); inner diamond cells number the 40 successive conjunctions ``1`` through ``40`` advancing by ~8 signs (+243°) each step, enveloping the circular caustic (:g:`cCAUSTIC`) of half radius.
+- **Track Purity**: Retired legacy modern schematic ``/_static/figures/fig01_graz_triangle_conjunction.svg`` from the primary Latin/English tracks; moved to ``praefatio/summary.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**: ``atq;`` → ``atque`` (in woodcut title).
+- **Orthography**: ``ſ`` → ``s``, ``v`` → ``u`` (``vt`` → ``ut``, ``vſum`` → ``usum``), ``ij`` → ``ii`` (``diſtantijs`` → ``distantiis``), ``æ`` → ``ae``, grave accents removed.
+- **Cross-Folio Hyphenation**: Ends mid-word ``in ordine cor-`` (catchword ``porum``), joining ``porum,`` on ``0017.rst`` as ``corporum``.

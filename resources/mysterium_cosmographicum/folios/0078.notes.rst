@@ -1,0 +1,27 @@
+Folio 0078 (Page 66, Sig. I2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0077.rst``): Page 65 — ends mid-word ``praeterita hyeme cerne-`` (catchword ``re erat.``).
+- **Current Folio** (``0078.rst``): Page 66 (running header ``MYSTERII COSMOGRAPHICI``, unsigned verso ``I2v``, catchword ``Deinde``). Reviews residual discrepancies for Saturn (citing the 2/12 Nov. 1594 observation showing a 37' error against tables), Jupiter (< 10'), Mars (citing Mästlin's 1577 *Ephemeris* preface on 2° Mars errors), and the atmospheric refraction / "physical parallax" hazards affecting low-horizon observations of Venus and Mercury (citing Mästlin's *Disputatio de Eclipsibus*, thesis 58).
+- **Following Folio** (``0079.rst``): Page 67 — opens a fresh paragraph ``Deinde non iniuria metuo``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**:
+  - ``vtrū`` → ``utrum`` (l. 36)
+  - Standard astronomical abbreviations preserved as printed: ``Novemb.``, ``long.``, ``scr.`` (ll. 1, 3–4).
+- **Orthographic & Glyph Regularizations**:
+  - ``radĳs`` → ``radiis``, ``vitij`` → ``vitii``, ``obnoxij`` → ``obnoxii``; Neo-Latin circumflexes/graves removed (``correctâ modò distantiâ`` → ``correcta modo distantia``, ``verâ`` → ``vera``).
+  - Double-calendar Julian/Gregorian dates verified from scan: ``die 2, 12 Novemb.`` (l. 1) and ``die 21. 31. Octobris`` (l. 3, period after ``21`` in 1596 print; draft ``cap_19/la.rst`` had comma ``21, 31.``).
+  - Planetary glyphs ``♀ & ☿`` (l. 14) and Greek ``προσθαφαιρέσεως`` (l. 5), ``ἀκρονυχίᾳ`` (l. 17, with iota subscript) verified directly from scan.
+  - Note spelling ``Eclipsibus`` (single ``c`` here on l. 22, contrasting with ``Ecclipsium`` on p. 64 and ``Ecclipsibus`` on p. 68).
+- **Cross-Folio Continuity**: Opens ``re erat.`` (completing ``cerne-`` from ``0077.rst`` as ``cernere erat.``) and ends cleanly on a complete paragraph (``potuerint.``, catchword ``Deinde``).

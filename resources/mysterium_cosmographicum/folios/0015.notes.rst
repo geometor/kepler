@@ -1,0 +1,26 @@
+Folio 0015 (Page 8, Sig. B1v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0014.rst``): Page 7 — ends mid-word ``Qua-`` (catchword ``dran-``).
+- **Current Folio** (``0015.rst``): Page 8 (running header ``PRAEFATIO``, catchword ``demon-``). Completes ``Quadrans CED.``, explains why the sine-quadrant model failed after exhaustive trigonometric computation, narrates the July 9/19, 1595 Graz classroom revelation while drawing Saturn–Jupiter great-conjunction triangles (referring to the facing diagram on p. 9), rejects infinite plane polygons, and announces the decisive dimensional leap to the five Euclidean regular solids (*Elements* XIII.18 scholion).
+- **Following Folio** (``0016.rst``): Page 9 (sig. B2r) — opens ``demonstratur impossibile esse...`` beneath the Great Conjunctions rosette woodcut.
+
+Printed Marginalia (1596)
+-------------------------
+
+- **Left margin (ll. 21–22, slightly cropped at outer edge)**: ``[H]aec vides sequenti [sc]hemate.`` (referring the reader to the facing Great Conjunctions rosette on p. 9, ``0016.png``).
+
+Graphics & Ornaments
+--------------------
+
+- None on p. 8 (references the facing woodcut ``0016.g1`` on p. 9).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1596 Print)**: ``idq́:`` → ``idque``, ``Cumq́;`` → ``Cumque``.
+- **Orthography**: Regularized ``ſ`` → ``s``, ``v``/``u``, ``æ``/``œ`` → ``ae``/``oe``, ``ij`` → ``ii`` (``radij`` → ``radii``), grave accents removed. Preserved Renaissance ``cæteris``/``caeteris``, ``octena``, ``Iouem`` → ``Iovem``, ``lib 13.``.
+- **Cross-Folio Boundary**: Opens mid-word ``drans`` (completing ``Qua-`` on ``0014.rst`` as ``Quadrans``); ends on intact word ``Quo`` (catchword ``demon-``), continuing seamlessly into ``demonstratur`` on ``0016.rst``.

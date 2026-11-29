@@ -1,0 +1,19 @@
+:folio: 0029
+:page: 20
+:signature: C3v
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (p. 20)
+:language: la
+:kind: body
+:status: ok
+
+nullius rei Idaeam pro constituendo mundo suscipere potuerit, quam suae ipsius essentiae: quae bifariam, quam praestans atque divina sit, considerari potest, primo in se, quatenus est una in essentia, trina in personis, deinde collatione facta cum creaturis.
+
+Hanc imaginem, hanc Idaeam mundo imprimere voluit, ut is fieret optimus atque pulcherrimus, utque is eam suscipere posset, *Quantum* condidit, quantitatesque Sapientissimus conditor excogitavit, quarum omnis, ut ita dicam, essentia in haec duo discrimina caderet, Rectum & Curvum, ex quibus Curvum nobis duobus illis modo dictis modis Deum repraesentaret. Neque enim existimandum est, temere extitisse tam apta praefigurando Deo discrimina, ut Deus non de his ipsis cogitaverit, sed quantum corpus propter alias causas, alioque consilio condiderit: atque postea Recti & Curvi comparatio, & haec cum Deo similitudo, suapte sponte, quasi fortuito extiterit.
+
+Quin potius verisimile est, initio omnium certo consilio Curvum & Rectum a Deo electa, ad adumbrandam in mundo divinitatem Conditoris: atque ut haec existerent, quantitates fuisse, atque ut quantitas haberetur, conditum esse primo omnium Corpus.
+
+Videamus modo, ecquomodo Creator optimus has quantitates in mundi fabrica adhibuerit: & quid verisimile sit nostris ratiocinationibus a Conditore factum esse: ut illud postea, cum in Antiquis, tum in novis hypothesibus quaeramus, eique palmam tribuamus, penes quem illud reperietur.
+
+Mundum igitur totum figura claudi sphaerica, abunde satis disputavit :person:`Aristoteles <aristotle>`, ductis inter caetera ex nobilitate sphaericae superficiei argumentis: quibus etiamnum ultima :person:`Copernici <copernicus>` fixarum sphaera quamvis motu carens, eandem figuram tuetur, recipitque Solem tanquam centrum in intimum sinum. Orbes vero caeteros rotundos esse circularis stellarum motus arguit. Curvum igitur ad mundi ornatum adhibitum esse, ulteriore probatione non eget. Cum autem tria quantitatum genera videamus in mundo, figuram, numerum & amplitudinem corporum: Curvum quidem adhuc in sola figura reperimus. Neque enim amplitudinis ulla ratio ex eo est, quod inscriptum simili (sphaera sphaerae, circulus

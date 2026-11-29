@@ -1,0 +1,25 @@
+:folio: 0014
+:page: 7
+:signature: B1r
+:book: Mysterium Cosmographicum
+:section: 00_praefatio
+:title: Praefatio ad Lectorem — Hypothetical Planets & Sine Quadrant (p. 7)
+:language: la
+:kind: body
+:status: ok
+
+natuum commemoratio tuum assensum, lector, quasi marinis fluctibus, anxie hinc inde iactare potest, quibus fatigatus, denique tanto libentius ad causas hoc libello expositas, tanquam ad tutum portum te recipias. Consolabantur me tamen subinde, & in spem meliorem erigebant, cum aliae rationes, quae infra sequentur, tum quod semper motus distantiam pone sequi videbatur, atque ubi magnus hiatus erat inter orbes, erat & inter motus. Quod si (cogitabam) Deus motus ad distantiarum praescriptum aptavit orbibus: utique & ipsas distantias ad alicuius rei praescriptum accommodavit.
+
+Cum igitur hac non succederet, alia via, mirum quam audaci, tentavi aditum. Inter Iovem & Martem interposui novum Planetam, itemque alium inter Venerem & Mercurium, quos duos forte ob exilitatem non videamus, iisque sua tempora περιοδικὰ ascripsi. Sic enim existimabam me aliquam aequalitatem proportionum effecturum, quae proportiones inter binos versus Solem ordine minuerentur, ut propior est Terra Veneri in quantitate orbis terrestris, quam Mars Terrae, in quantitate orbis Martii. Verum hoc pacto neque unius planetae interpositio sufficiebat ingenti hiatui ♃ & ♂. Manebat enim maior Iovis ad illum novum proportio, quam est Saturni ad Iovem: Et hoc pacto quamvis obtinerem qualemcunque proportionem, nullus tamen cum ratione finis, nullus certus numerus mobilium futurus erat, neque versus fixas, usque dum illae ipsae occurrerent: neque versus Solem unquam, quia divisio spatii post Mercurium residui per hanc proportionem in infinitum procederet. Neque enim ab ullius numeri nobilitate coniectari poteram, cur pro infinitis tam pauca mobilia extitissent: Neque verisimilia dicit :person:`Rheticus <rheticus>` in sua Narratione, cum a sanctitate Senarii argumentatur ad numerum Sex Coelorum mobilium. Nam qui de ipsius mundi conditu disputat, non debet rationes ab iis numeris ducere, qui ex rebus mundo posterioribus dignitatem aliquam adepti sunt.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0014.g1.png
+      :alt: Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+      :caption: Editio princeps (Tubingae 1596, p. 7, fol. 0014): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+
+   .. picture:: 0014.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+      :caption: Vectorisatio calibrata (0014.g1.svg): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+
+Rursum alio modo exploravi, utrum non in eodem quadrante distantia cuiuslibet Planetae sit residuum ex sinu, & motus eius sit residuum ex eius complementi sinu. Fingatur Quadratum A B, a Semidiametro totius Universi A C descriptum. Ex angulo igitur B Soli sive Centro Mundi A opposito, scribatur cum radio B C Qua-

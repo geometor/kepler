@@ -1,0 +1,50 @@
+:folio: 0034
+:page: Tabula III
+:signature: Tab. III
+:book: Mysterium Cosmographicum
+:section: 02_cap_02
+:title: Chapter II — Sketch of the Principal Demonstration (Tabula III)
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0034.g1.png
+      :alt: Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Folding copperplate of the five nested Platonic solids between the six planetary orbs
+      :caption: Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Orbium planetarum dimensiones, et distantias per quinque regularia corpora geometrica exhibens.
+
+   .. picture:: 0034.g1.svg
+      :alt: Calibrated vectorization (.euclid-graphic): Tabula III (Tubingae 1597, fol. 0034)
+      :caption: Vectorisatio calibrata (0034.g1.svg): Tabula III — Ordo quinque corporum regularium inter sex orbes coelestes.
+
+| **TABULA III. ORBIUM PLANETARUM DIMENSIONES, ET DISTANTIAS PER QUINQUE**
+| **REGULARIA CORPORA GEOMETRICA EXHIBENS.**
+| **ILLUSTRISSIMO PRINCIPI, AC DOMINO, DOMINO, FRIDERICO, DUCI WIRTENBERGICO,**
+| **ET TECCIO, COMITI MONTIS BELGARUM, ETC. CONSECRATA.**
+
+| *KEPLERI miraris opus, SPECTATOR, olympi*
+| *Antea quae nunquam visa figura tibi*
+| *Namque Planetarum distantia quanta sit inter*
+| *Orbes, Euclidis corpora quinque docent.*
+| *Quam bene conveniat quod dogma COPERNICUS olim*
+| *Tradidit, Autoris nunc tibi monstrat opus.*
+| *Scilicet exhibuit tanto se munere gratum*
+| *Autor TECCIACO, non sine laude DUCI.*
+| — *Christophorus Leibfried. ff.*
+
+| α. Sphaera ♄.
+| β. Cubus Primum corpus regulare Geometricum distantiam ab orbe ♄ usque ad ♃ exhibens
+| γ. Sphaera ♃.
+| δ. Tetraedron sive pyramis, 2. exterius Sphaeram ♃ attingens, interius ♂ maximam inter Planetas distantiam causans
+| ε. Sphaera ♂.
+| ζ. Dodecaedron, 3. corpus a sphaera ♂ usque ad Magnum orbem tellurem cum Luna ferentem repraesentans distantiam
+| η. Orbis Magnus
+| θ. Icosaedron ab orbe Magno ad Sphaeram ♀ veram distantiam indicans
+| ι. Sphaera ♀.
+| κ. Octaedron a sphaera ♀ ad ☿ orbem exhibens distantiam
+| λ. Sphaera ☿.
+| μ. Sol. Medium sive Centrum Universi immobile.
+
+| *Ponetur tabula ad pagin: 24.*
+| *Excudebat Tubingae Georgius Gruppenbachius Ao. M. D. XCVII.*

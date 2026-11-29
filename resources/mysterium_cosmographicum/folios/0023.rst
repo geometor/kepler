@@ -1,0 +1,15 @@
+:folio: 0023
+:page: 16
+:signature: C1v
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Chapter I — Concordance of Copernican Hypotheses (p. 16)
+:language: la
+:kind: body
+:status: ok
+
+3\. Ita quaeri potuit (sed nihil respondente :person:`Ptolemaeo <ptolemy>`) quare in magnis orbibus sint tam exigui epicycli, & quare in parvis orbibus tam immanes: hoc est, quare προσθαφαίρεσις Martis sit maior Iovia, & huius maior quam Saturni? Et cur non Mercurius etiam maiorem, quam Venus, habeat, cum sit inferior Venere; siquidem quatuor reliquorum semper inferior maiorem habet? Hic facilis est responsio. Mercurii enim & Veneris veros orbes, veteres epicyclos esse putarunt. Mercurii autem, ut velocissimi, minimus etiam orbis est. Superiorum vero ut cuique Telluris orbis propior est, sic maiorem ad eum proportionem habet, & maior apparet. Mars igitur proximus habet maximam aequationem, Saturnus altissimus minimam. Nam si oculus in :g:`G <0026.g1:G>` constitueretur, ei orbis :g:`P N <0026.g1:cTER>` videretur sub angulo :g:`T A V <0026.g1:< T G V )>`. At si in :g:`L <0026.g1:L>` esset, idem orbis videretur sub angulo :g:`R L S <0026.g1:< R L S )>`.
+
+4\. Pariter non iniuria mirati sunt veteres, cur tres superiores semper in oppositione cum Sole sint humilimi in suo epicyclo, in coniunctione altissimi: ut si Terra, Sol & :g:`g <0027.g1:g>` sint in eadem linea, quare Mars tum non possit in alio loco epicycli esse, quam in :g:`γ <0027.g1:gamma>`. In :person:`Copernico <copernicus>` causa facile redditur, Non enim Mars in epicyclo, sed terra in orbe suo hanc varietatem causatur, Hinc si terra ex :g:`A <0026.g1:A>` in :g:`B <0026.g1:B>` discesserit, Sol erit inter :g:`G <0026.g1:G>` Martem & :g:`B <0026.g1:B>` Terram. Et tum Mars videbitur in Epicyclo ex :g:`δ <0027.g1:delta>` in :g:`γ <0027.g1:gamma>` ascendisse. At Terra in :g:`A <0026.g1:A>` existente, quod est punctum ipsi :g:`G <0026.g1:G>` proximum: :g:`G <0026.g1:G>` Mars & Sol videbuntur ex :g:`A <0026.g1:A>` invicem oppositi. Atque haec sunt, quae ex tabula ad oculum demonstrari possunt.
+
+Iam deinceps consideremus etiam eccentricitatem huius orbis. :person:`Copernicus <copernicus>` facit Apogaeum Solis (vel Terrae) ut & caeterorum moveri, non per deferentes, sed per epicyclium paulo tardius orbe suo ad initium rediens. Hic motus Apogaei etiam aliquid infert in motibus caeterorum Planetarum. Nam :person:`Ptolemaeus <ptolemy>` caeterorum eccentricitates computat a centro terrae: quod si centrum Eccentrici Telluris & Apogaeum per consequentiam signorum discesserint in aliam partem Zodiaci, relictis post se aliorum Apogaeis tardioribus; accidet aliqua mutatio eccentricitatum in planetis caeteris. Hoc valde rursum mirabitur :person:`Ptolemaei <ptolemy>` Astronomia, atque ad confingendos novos orbes confugiet: quibus demonstret, haec ita

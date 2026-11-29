@@ -1,0 +1,18 @@
+:folio: 0043
+:page: 33
+:signature: E2r
+:book: Mysterium Cosmographicum
+:section: 09_cap_09
+:title: Chapter IX — Distribution of Solids Among the Planets (p. 33)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT IX.
+---------
+
+*Distributa corpora inter Planetas, proprietates aptatae, demonstrata ex corporibus cognatio planetarum mutua.*
+
+Non possum praeterire, quin hic aliqua ex ea Physices parte, quae est de Planetarum qualitatibus delibem: ut appareat, etiam vires ipsorum naturales hunc ordinem servare, eamque ad invicem proportionem retinere. Nam si eos planetas, qui terram ambeunt, illis etiam corporibus, quae sibi inscripta continent accenseas, inclusis autem planetis a Telluris orbe illa corpora tribuas, quibus uterque circumscribitur, quod optima ratione fieri posse existimo: Saturnus habebit Cubum, Iupiter Pyramida, Mars Dodecaedron, Venerem Icosaedron, Mercurium Octaedron. Terra vero cum nihil sit nisi limes, neutro accensetur. Solem etiam & Lunam Astrologi maximo intervallo a caeteris quinque distinguunt, ut ita non opus sit illorum hic meminisse, & numerus corporum pulchre cum 5. Planetis conveniat.
+
+Iupiter igitur in medio maleficarum beneficus ipse multos in admirationem rapuit, & :person:`Ptolemaeum <ptolemy>` etiam ad causarum investigationem extimulavit. Nos simile quid videmus in pyramide, quae inter duo corpora partim cognata partim abhorrentia invicem adeo ab utroque discrepat, ut fere de loco periclitetur in ratiociniis superioribus. Trium superiorum quilibet cum reliquis hostilia exercet odia. Tribus etiam eorum corporibus nihil penitus convenit eorum, quae apparent. Mars tamen cum Saturno in sola malitia conspirat. Huic ego comparo inconstantiam angulorum, quae illorum propria, & communis est utrique. Igitur bonitatis argumentum erit contrarium, scilicet stabilitas angulorum in solis lateribus. Argumentum cur Iupiter, Venus & Mercurius benefici sint. Cubus, Saturni corpus, metitur omnia reliqua sua rectitudine, Et planeta ipse mensores efficit, estque quoad ingenium rigidus, recti custos, ne latum unguem cedens, inexorabilis, inflexibilis. Sic fert anguli rectitudo.

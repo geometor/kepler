@@ -1,0 +1,20 @@
+:folio: 0037
+:page: 27
+:signature: D3r
+:book: Mysterium Cosmographicum
+:section: 03_cap_03
+:title: Cap 03–Cap 04 (p. 27)
+:language: la
+:kind: body
+:status: ok
+
+cundaria imperfecto duo: quodque illa omnes anguli species habent, Cubus rectum, Pyramis acutum, Dodecaedrum obtusum: haec vero ambo in obtusi solius genere versantur. Et Octaedri quidem angulus per omnes tres species vagatur, in iunctura laterum obtusus: inter coeuntia duo latera ex opposito, rectus: ipse vero solidus, acutus. Cum igitur manifestum esset discrimen inter corpora, convenientius fieri nihil potuit, quam ut Tellus nostra, totius mundi summa & compendium, atque adeo dignissima stellarum mobilium, orbe suo inter dictos ordines distingueret, locumque eum sortiretur, quem ipsi superius attribuimus.
+
+.. unit-break:: cap_04
+
+CAPUT IIII.
+-----------
+
+*Quare tria corpora terram ambiant, duo reliqua induant?*
+
+Patere nunc, Lector aequanime, ut ludam aliquantisper in re seria, & nonnihil Allegoriis indulgeam. Etenim existimo ex amore Dei in hominem causas rerum in mundo plurimas deduci posse. Certe equidem nemo negabit, in domicilio mundi exornando Deum ad incolam futurum identidem respexisse. Finis enim & mundi & omnis Creationis Homo est. Terram igitur, quae genuinam Creatoris imaginem datura & alitura esset, existimo dignam a Deo censitam, quae circumiret inter medios planetas sic, ut totidem illa haberet intra orbis sui complexum, quot extra habitura esset. Ut hoc Deus obtineret, Solem reliquis quinque Stellis accensuit, quamvis ille toto genere discreparet. Idque eo magis consonum videtur, quod cum supra Sol Dei patris imago fuerit, credibile est, hac associatione cum reliquis Stellis argumenta venturo colono praebere debuisse φιλανθρωπίας, & ἀνθρωποπαθείας, quam Deus usurpaturus erat erga homines, ad domesticam familiaritatem usque sese demittens. Nam in Veteri Testamento, frequenter in numerum hominum venit, & Abrahami amicus audire voluit: sicuti Solem videmus in numerum mobilium venire. Cum autem Sol a terra ambiretur: positis, quae dicta sunt, necessario ille ordo corporum intra terram includendus fuit, qui duo saltem complecti-

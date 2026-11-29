@@ -1,0 +1,17 @@
+:folio: 0080
+:page: 68
+:signature: I3v
+:book: Mysterium Cosmographicum
+:section: 19_cap_19
+:title: Chapter XIX — Residual Discrepancy of Individual Planets (p. 68)
+:language: la
+:kind: body
+:status: ok
+
+rimandis planetae huius erroribus incumbere, illum ego monerem, ut tempus illud rectius collocaret, & Tellurem, atque hanc ambientem Lunam, ἐναργέστατον sidus, quarum illam pedibus, hanc oculis proxime attingimus, haec, inquam, sidera potius speculetur, quaeque in eorum motibus inque Ecclipsibus adhuc peccamus, limet : tum demum operam ad Mercurium transferat. Interea si venia digni sunt errores circa Telluris & Lunae motus, multo magis id merebuntur errores in Mercurio, qui & remotior a nobis est, & fere semper sub Sole latet.
+
+Atque hic rursum ut priore capite, coronidis loco epistolae partem ascribam, quam Maestlinus ad me misit : idque duabus de causis, prima, quia de re necessaria te monet ; altera, quia caput hoc passim confirmat. Sic ille.
+
+*Tam mirabilis est Mercurius, ut parum abfuerit, quin etiam me fefellisset. Nec mirum, quia etiam Copernico & Rheinholdo admodum molestum fuisse, animadverto. Copernicus hoc de seipso fatetur, Multis (inquit lib. 5. cap. 30.) ambagibus & laboribus nos torsit hoc sidus, ut eius motus scrutaremur. Unde praeterquam quod nullas suas proprias recitat observationes in ☿ habitas, sed a Bernhardo Waltero Neribergico mutuatur : etiam in apogaei ipsius loco statuendo, sibi non constat. Nam quem (cap. 26.) in primis Antonini annis, circa Annum Christi 140. iuxta Ptolemaei observationes, invenit in 10. gr. ♎, & sub stellato orbe in 183. gr. 20. scr. a prima stella ♈ : eundem 183. gr. 20. scr. (cap. 29.) reponit ad 21. annum Ptolemaei Philadelphi, perinde ac si hoc ☿ apogaeum intra 400. annos intermedios sub sphaera fixarum stellarum immotum quievisset ; cum tamen (cap. 30. in fine) 63. annis per unum gradum motum fuisse ipsi videatur ; addit autem : si modo aequalis fuerit. Rheinholdum in iisdem difficultatibus haesisse, calculus Prutenicarum tabularum prodit, quo arguitur, Rheinholdum locum apogaei huius ad tempus illud Philadelphi assumpsisse eundem quidem cum Copernico, vid: 183. gr. 20. scr. a prima stella ♈ ; At ad Ptolemaei tempus illud in locum longe alienum a manifestis Ptolemaei observationibus & Copernici resumptionibus, cadit. Ibi enim locus eius computatur non 183. 20. nec 10. gr. ♎, sed 188. gr. 50. sc. sub orbe stellato, & 15. gr. 30. scr. ♎, Ideoque numeri illi mei* [#f_tabv_merc]_ *ad Ptolemaei quidem seculum accommodati sunt, non autem, ut caeteri per omnia calculo Tabularum Prutenicarum, sed Ptolemaei observationibus conveniunt, eas enim Copernicus quoque & retinuit, & sequutus est, atque eosdem inde numeros produxit, Ad nostram autem, sive Copernici aetatem nu-*
+
+.. [#f_tabv_merc] *Marginalis (1596, p. 68)*: Hi numeri sunt in Tabula V. quae est Cap. XV. ad ☿.

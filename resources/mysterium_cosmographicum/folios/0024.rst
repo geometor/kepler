@@ -1,0 +1,19 @@
+:folio: 0024
+:page: 17
+:signature: C2r
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Chapter I — Concordance of Copernican Hypotheses (p. 17)
+:language: la
+:kind: body
+:status: ok
+
+fieri posse, cum tamen ex motu Telluris unico secutura sint. Atque hoc quidem multa post secula vix demum fiet, sed tertio mutatio eccentricitatis terrenae, qua centrum eccentrici ad Solem accedit, & ab eo recedit, inde a :person:`Ptolemaeo <ptolemy>` ad nos usque magnum quid in Marte & Venere intulit: quorum eccentricitates cum mutatae videantur, quid :person:`Ptolemaeum <ptolemy>` dicturum putas? Nunquid rursum novos circulos in caeterorum infinitam turbam ascisceret, si viveret? quibus omnibus in :person:`Copernico <copernicus>` opus minime est. Haec tot & tanta :person:`Copernicus <copernicus>` per unius Circuli :g:`A B <0026.g1:cTER>` positionem & motum praestitit: unde merito, quamvis exiguus esset, MAGNO cognomen dedit. Hic primus motus coelo Lunae cum Tellure communis fuit.
+
+Iam porro videamus, quid reliqui motus telluris efficiant; qui accidunt intra illum Lunae orbiculum ad :g:`A <0026.g1:A>`.
+
+Secundus igitur motus non integri orbis, sed orbiculi coelestis, terrae globum proxime ceu nucleum includentis, tendit in oppositum ab ortu in occasum, perinde ut epicyclia superiorum, quibus eorum eccentricitas salvatur a :person:`Copernico <copernicus>`. Huius annua constitutione fit, ut aequinoctialis semper in eandem mundi partem declinet. Poli enim Aequinoctialis sive corporis ab huius polis per 23. gradus cum dimidio, distant. Qui motus cum pauxillo velocior sit motu annuo orbis magni, facit sectiones circulorum, sive aequinoctiorum loca paulatim in praecedentia moveri. Quare per hunc exiguum globulum cadit illa monstrosa, ingens, ἄναστρος nova Sphaera Alphonsinorum, ut cuius officium in illum orbiculum antea necessarium translatum est. Cadit etiam motus deferentium Apogaeum Veneris, ut quod non aliter movetur, nisi si fixae moveri statuantur.
+
+Tertius motus est Polorum globi terreni, constans duabus librationibus, quarum una est altera duplo celerior, & ad rectos angulos. Is administratur per quatuor circulos, sic ut bini circuli singulas librationes faciant, & librationes ipsae permixtae corollae intortae speciem praebeant, in hunc modum:
+
+Una libratio in Coluro solstitiorum fit, & salvat variationem declinationis Zodiaci, sero post :person:`Ptolemaeum <ptolemy>` tempora animadversa: tale quid & :person:`Ptolemaeo <ptolemy>` opus fuisset confingere, & nonnulli moderni, undecimo Mundi orbe iam conficto, praestare

@@ -1,0 +1,94 @@
+:folio: 0062
+:page: Tabella V (ad p. 51)
+:signature: —
+:book: Mysterium Cosmographicum
+:section: 15_cap_15
+:title: Chapter XV — Correction of Distances & Prosthaphaereses (Tabella V) (Tabella V (ad p. 51))
+:language: la
+:kind: body
+:status: ok
+
+*TABELLA V. OSTENDENS POSITUS CENTRORUM ECCENTRICARUM SPHAERARUM MUNDI, secundum sententiam Copernici, & numeros Tabularum Prutenicarum.*
+
+*Ad tempora Ptolemaei, circa Annum Christi 140.* · *Ad tempora Copernici, circa Annum Christi 1525.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0062.g1.png
+      :alt: Tabella V (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Positus centrorum eccentricarum sphaerarum mundi
+      :caption: Editio princeps (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Tabella V — Positus centrorum eccentricarum sphaerarum mundi ad tempora Ptolemaei (140) et Copernici (1525).
+
+   .. picture:: 0062.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella V centrorum eccentricorum
+      :caption: Vectorisatio calibrata (0062.g1.svg): Tabella V — Centrum Solis A et centra planetarum B–G cum lineis apsidum (AD 140 et AD 1525).
+
+Ad ``A`` Sol, centrum Mundi est.
+
+Circellus parvus ad ``B``, est circulus eccentricitatis Orbis Magni Telluris. In huius fastigio seu loco remotiore a Sole, eccentrici orbis magni centrum consistebat tempore :person:`Ptolemaei <ptolemy>`, sed tempore :person:`Copernici <copernicus>` in loco propiore. Hoc est, eccentricitas Orbis Magni erat illic prope maxima, hic fere minima. Horum illud priore, sive sinistro, hoc posteriore, sive dextro schemate videre licet.
+
+``A B`` priore schemate est 4170. qualium semidiameter orbis magni est 100000. Hinc maxima Terrae a Sole remotio est 104170. & minima 95830. Sed in altero schemate illa eccentricitas prope minima, est 32195.
+
+``A C`` est circulus parvus eccentricitatis ♀. Huius semidiameter (qualium orbis magni semidiameter est 100000) est 1040. & ``B C`` (dextra figura) eccentricitas centri parvi circuli a centro orbis Magni ``B``, est 3120. Sed ``A C``, eiusdem eccentricitas a Sole ``A``, est 1262. Hinc maxima Veneris a ☉ distantia 74232. & minima 69628.
+
+``D`` centrum est circelli eccentricitatis ☿. Huius semidiameter est earundem, quae supra, partium :math:`2114\frac{1}{2}`, eiusque eccentricitas a centro orbis magni ``D B`` :math:`7345\frac{1}{2}`, sed ``D A``, eccentricitas eius a Sole 10270. Unde maxima Mercurii distantia a ☉ invenitur :math:`48114\frac{1}{2}`, & minima :math:`23345\frac{1}{2}`.
+
+``E`` centrum est parvi circuli eccentricitatis ♂. Huius semidiameter est :math:`7602\frac{1}{2}`. & ``B E`` eccentricitas ab orbis magni centro :math:`22807\frac{1}{2}`. Sed ``A E`` eccentricitas a Sole 20342. Unde distantia ♂ a ☉ maxima 164780. minima 139300.
+
+``F`` centrum est parvi circuli eccentricitatis ♃. Huius semid. est 12000. & ``B F`` eccentr. a ``B`` 36000. Sed ``A F`` a ☉ 36656. Iovis maxima distantia a ☉ 549256. minima 499944.
+
+``G`` centrum est parvi circuli eccentricitatis ♄. Huius semid. est 26075. ``B G`` est 78225. & ``A G`` eccentricitas a ☉ 82290. Saturni maxima remotio a Sole est 998740. & minima 834160.
+
+Recta ``H B T`` est linea aequinoctialis respectu Terrae. Sed ``I A S``, respectu Solis. Sic recta ``N B β`` est linea solstitialis respectu Terrae, & ``M A γ`` respectu Solis.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planeta
+     - ἀπόγειον (linea)
+     - tempore Ptolemaei
+     - Copernici
+     - ἀφήλιον (linea)
+     - tempore Ptolemaei
+     - Copernici
+   * - ♄
+     - ``B G Y``
+     - 23 ♏
+     - 27 42 ♐
+     - ``A G Z``
+     - 23 40 ♏
+     - 28 3 ♐
+   * - ♃
+     - ``B F Q``
+     - 11 ♍
+     - 6 21 ♎
+     - ``A F R``
+     - 17 31 ♍
+     - 11 30 ♎
+   * - ♂
+     - ``B E O``
+     - 25 30 ♋
+     - 27 ♌
+     - ``A E P``
+     - 4 27 ♌
+     - 4 21 ♍
+   * - ♀
+     - ``B C K``
+     - 25 ♉
+     - 15 44 ♊
+     - ``A C δ``
+     - 4 39 ♑
+     - 19 48 ♒
+   * - ☿
+     - ``B D V``
+     - 10 ♎
+     - 28 30 ♏
+     - ``A D X``
+     - 29 42 ♎
+     - 13 40 ♐
+   * - ☉ / Terra
+     - ``B A L``
+     - 6 8 ♋
+     - 6 40 ♋
+     - ``A B α``
+     - 6 8 ♐
+     - 6 40 ♑

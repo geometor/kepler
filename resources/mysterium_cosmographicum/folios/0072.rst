@@ -1,0 +1,13 @@
+:folio: 0072
+:page: 60
+:signature: H3v
+:book: Mysterium Cosmographicum
+:section: 18_cap_18
+:title: Chapter XVIII — Discrepancy of Prosthaphaereses & Subtlety of Astronomy (p. 60)
+:language: la
+:kind: body
+:status: ok
+
+corpora: in ipsa fundamenta Astronomiae insultet. Ad omnium Artificum observationes provoco: ex quibus videre est, quanta saepe sit inter verum locum, & inter eum, quem calculus indicat, differentia, quae interdum in quibusdam ad 2. integrorum graduum longitudinem excrescit. Quod cum ita sit, expedit mihi nonnihil a :person:`Copernici <copernicus>` numeris discedere: & iam porro diligentium observatorum iudicio relinquitur, utri arcus cum coelo propius conveniant, mei, an Copernicani.
+
+Alterum argumentum, quo differentiae huius culpam in ipsas prutenicas transfero, praebent mihi suspectae Planetarum eccentricitates: quod eo tendit, ut quamvis nec mei arcus omnino perfecti & certi sint (sicuti fateri cogor) tamen vitium ex contagione eccentricitatum contraxerint. Si corpora super mediae planetarum distantiae superficies sphaericas struerentur, ut eadem superficies circumscripti corporis centra, & inscripti angulos tangeret: tum nihil mihi rei esset cum orbium crassitie, quam requirunt viae Planetarum eccentricae. Cum autem illud fieri non potuerit; & nondum similiter causa eccentricitatum, ut & differentiarum, explorata sit: oportuit me orbium spissitudines a :person:`Copernico <copernicus>`, tanquam certas mutuari: quas tamen non certissimas esse in confesso est. Quamvis enim omnis coelestium motuum historia lubrico est aditu, per diuturnas, & difficiles observationes: praecipue tamen hoc in constituendis eccentricitatibus & locis Apogaeorum apparet, Solaris (vel terrestris) eccentricitas omnium rectissime habere debebat, Nam & vicinissima stellarum est Tellus nobis incolis, & paucioribus quam caeterae motibus vehitur. In mundo vero per interiecta corpora struendo, supra cap. XV. vidimus, quantum afferat momentum ad omnes sphaeras artandas aut laxandas solius οὐρανίσκου lunaris appositio vel exemptio, qui valde exigua portiuncula terrestris orbis crassitiem excedit. Hic igitur orbis, quem certissime dimensum habere oportebat, & posse verisimile erat; hic, inquam, vide, in quanta versetur difficultate apud :person:`Copernicum <copernicus>` qui ipse lib. 3. Revol. cap. 20. queritur, quod *per minima quaedam & vix apprehensibilia magna ratiocinari cogamur, quod interdum sub uno diversitatis scrupulo 5. vel 6. gradus praetereant, & modicus error in immensum sese propaget.* Quanto peius igitur habebunt spissitudines

@@ -1,0 +1,21 @@
+{
+  "folio": "0090",
+  "page": "78",
+  "section": "22_cap_22",
+  "title": "Chapter XXII — Why Planets Move Uniformly About the Equant (p. 78)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0090.g1.png",
+      "svg_file": "0090.g1.svg",
+      "bbox": [
+        352,
+        1536,
+        476,
+        583
+      ],
+      "caption": "Equant circle and solar motive-force lever-arm diagram (Cap. XXII, p. 78, fol. 0090)."
+    }
+  ]
+}

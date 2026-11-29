@@ -1,0 +1,32 @@
+:folio: 0054
+:page: 44
+:signature: F3v
+:book: Mysterium Cosmographicum
+:section: 13_cap_13
+:title: Chapter XIII — Computing the Planetary Orbs from the Solids (p. 44)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT XIII.
+===========
+
+*De computandis orbibus qui corporibus inscribuntur, & circumscribuntur.*
+
+Hactenus nihil dictum, nisi consentanea quaedam signa, & εἰκότα suscepti Theorematis. Transeamus modo ad ἀποστήματα orbium Astronomiae & demonstrationes Geometricas: quae nisi consentiant, procul dubio omnem praecedentem operam luserimus. Primum omnium videamus, in quanta proportione sint orbes singulis his quinque corporibus regularibus inscripti ad circumscriptos.
+
+Et radii quidem sive semidiametri circumscriptorum aequant semidiagonios corporum. Nam nisi omnes Anguli figurae tetigerint eandem superficiem, corpus regulare non erit. Bini autem Anguli oppositi mutuo, & centrum figurae semper sunt in eadem linea sive axi orbis. Excipitur unum Tetraedron, quod habet singulos angulos singulis facierum centris oppositos.
+
+Iam recta connectens centra figurae & basis est radius sive semidiameter inscripti per ultimam lib. 15. Campani in :person:`Euclidem <euclid>`. Orbis enim inscriptus tangere debet omnia centra figurae; & figurae inscriptae cum circumscriptis omnes possident idem centrum.
+
+Quod cum ita sit, facile est videre, potentiam radii, quo circulus basi circumscribitur, auferendam de potentia radii orbis circumscripti, ut residua sit potentia quaesitae lineae seu radii orbis inscripti. In adiuncto schemate ``H O M`` est axis circumscripti orbis, cuius ut & figurae inscriptae commune centrum in :g:`O <0054.g1:O>`, ``H G L`` planum unum figurae, quod hic sit basis, :g:`I <0054.g1:I>` centrum basis, :g:`/ H I / <0054.g1:/ H I />` radius circumscripti basi. Et recta ex centro orbis :g:`O <0054.g1:O>` in :g:`I <0054.g1:I>` centrum minoris circuli demissa perpendicularis erit circulo & lineae :g:`/ H I / <0054.g1:/ H I />`. In triangulo igitur ``H I O`` angulus ad :g:`I <0054.g1:I>` rectus. Ergo :g:`/ H O / <0054.g1:/ H O />` potentia aequat potentias :g:`/ H I / <0054.g1:/ H I />` :g:`/ I O / <0054.g1:/ I O />`. Et potentia :g:`/ H I / <0054.g1:/ H I />` ablata ex :g:`/ H O / <0054.g1:/ H O />` potentia, relinquit :g:`/ I O / <0054.g1:/ I O />` potentiam quaesitam, per 47. primi.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0054.g1.png
+      :alt: Schema trianguli rectanguli HIO cum basi HGL (Tubingae 1596, p. 44, fol. 0054)
+      :caption: Editio princeps (Tubingae 1596, p. 44, fol. 0054): Triangulum rectangulum HIO radii inscripti.
+
+   .. picture:: 0054.g1.svg
+      :alt: Schema vectoriale trianguli rectanguli HIO et basis HGL
+      :caption: Vectorisatio calibrata (0054.g1.svg): Axis circumscripti HOM, radius circumscriptus HO, radius basis HI, et radius inscriptus IO.

@@ -1,0 +1,13 @@
+:folio: 0047
+:page: 37
+:signature: E4r
+:book: Mysterium Cosmographicum
+:section: 11_cap_11
+:title: Chapter XI — Position of the Solids & Origin of the Zodiac (p. 37)
+:language: la
+:kind: body
+:status: ok
+
+stantes respiciat. Et cum nihil velit ille, nisi summa cum ratione, nihilque praeter eius voluntatem extiterit: dicant igitur Adversarii, quaenam aliae rationes Deo fuerint aptandarum virium, etc. cum praeter quantitates nihil esset? Quod si, dum nihil inveniunt, ad imperscrutabiles Conditricis Sapientiae vires confugiant: habeant sibi sane hanc inquirendi temperantiam, illaque cum pietatis opinione fruantur: nos vero patiantur causas ex quantitatibus verisimiles reddere: dummodo nihil indignum tanto dicamus Opifice. Nulla igitur vinctus religione, pergo ad investigationem Zodiaci.
+
+Ac initio existimo verisimiliorem corporum situm excogitari non posse, quam cum Cubus maxima figurarum inseratur orbi quomodocunque, nam in circulo nullum est initium. Oportet autem principia sine ratione constituere, ne infinitus fiat regressus; & ut aliquando transitum habeamus ab infinita potentia ad finitum actum. Iam igitur una facierum censeatur pro basi. Pyramis igitur inserenda cubo mediante orbe Iovio, debet basin basi cubi παράλληλον tenere: & Dodecaedron pyramidis basi. Aliter ferunt secundariorum proprietates, ut vidimus. Erigendum igitur Icosaedron intra Dodecaedron, ita ut diagonius illius fiat utrique oppositarum basium dodecaedri perpendicularis in centris. Eodem pacto suspendendum erit Octaedron minima figurarum, intra Icosaedron, ita ut acta recta veniat, 1. per centrum basis in cubo, 2. per centrum basis tetraedricae, 3. per centrum quinque anguli Dodecaedrici, 4. per angulum Icosaedri, 5. per angulum octaedri, 6. per centrum mundi, & corpus solare, & porro similibus interstitiis per oppositos, 7. Octaedri, 8. Icosaedri angulos, 9. Dodecaedrici plani centrum, 10. Tetraedri angulum, 11. cubici plani centrum. Maioris lucis causa relego te ad tabellam capitis secundi ubi omnia corpora ad hunc modum expressa sunt. Quibus ita constitutis, non tantum apparens in Octaedro quadratum, aequaliter a dictis duobus angulis remotum, si producatur circumcirca; omnes figuras, atque adeo totum mundum in bina dividet aequalia: sed etiam omnium laterum, quae quis inter dictos angulos & centra, media censere potest, eorum inquam omnium si regulariter ponantur, sectiones mutuae, quae prospicienti ex centro

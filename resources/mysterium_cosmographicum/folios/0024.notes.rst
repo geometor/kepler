@@ -1,0 +1,35 @@
+Folio 0024 (Page 17, Sig. C2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0023.rst``): Page 16 — ends mid-sentence ``quibus demonstret, haec ita`` (catchword ``fieri``).
+- **Current Folio** (``0024.rst``): Page 17 (running header ``CAPVT I.   17``, printed signature ``C 2`` = ``C2r``, catchword ``conati``). Completes the first (annual) motion of the Earth—noting how its shifting eccentricity accounts for secular changes in Mars and Venus and why Copernicus named it the *Orbis Magnus*—then explains the Earth's second motion (annual axial parallelism and precession, eliminating the Alphonsine starless ninth sphere ``ἄναστρος``) and introduces the third motion (the dual perpendicular figure-eight libration, *corolla intorta*, of the terrestrial poles).
+- **Following Folio** (``0025.rst``): Page 18 — completes the sentence ``...undecimo Mundi orbe iam conficto, praestare`` / ``conati sunt.``, presents the Earth's fourth (diurnal) motion closing *Caput I*, and opens *Caput II*.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None. (Two faint early-modern reader's manuscript ink annotations appear in the right margin: ``2s Telluris motus`` beside paragraph 3 and ``3s motus`` directly above the woodcut beside paragraph 4; not part of the 1596 print.)
+
+Graphics & Unextracted Woodcut Inset
+------------------------------------
+
+- **Right-Margin Woodcut Inset (Unextracted, beside lines 29–36)**: The 1596 print indents the last eight lines on the right to accommodate a printed woodcut figure showing the twisted figure-eight (*corolla intorta* / hippopede) libration curve crossed by a horizontal axis, illustrating ``corollae intortae speciem praebeant, in hunc modum:``. No ``0024.json`` / ``0024.g1.png`` / ``0024.g1.svg`` graphic record currently exists in ``resources/mysterium_cosmographicum/folios/``; flagged for graphic extraction and SVG calibration in a follow-up pass.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Correction Against Prior Draft**:
+  - Line 19 explicitly prints ``Poli enim Æquinoctialis ſiue corporis ab huius polis per``; the prior draft omitted ``sive``. Restored ``sive`` directly from the 1596 scan.
+- **Emended 1596 Printer's Typo & Preserved Syntax**:
+  - Line 20 prints ``23. gradu cum dimidio, diſtant.`` (omitted final ``s`` in accusative plural ``gradus`` after ``per``); emended to ``23. gradus``.
+  - Line 34 prints ``ſerò poſt Ptolemæum tempora animaduerſa`` (blended syntax for *post Ptolemaei tempora* / *post Ptolemaeum*); preserved ``post Ptolemaeum tempora`` faithfully as printed in 1596.
+- **Expanded Abbreviations (1596 Print)**:
+  - Line 29: ``quar̄`` (``quar`` with superscript abbreviation stroke) → ``quarum``.
+- **1596 Orthography, Greek & Typography**:
+  - Greek ``ἄναστρος`` (line 23, printed with the Renaissance ``στ`` ligature) transcribed in standard Unicode ``ἄναστρος``.
+  - Normalized long ``ſ`` → ``s``, ``u/v`` and ``i/j`` (``vnico`` → ``unico``, ``vſque`` → ``usque``, ``nouos`` → ``novos``, ``viueret`` → ``viveret``, ``vnius`` → ``unius``, ``vnde`` → ``unde``, ``quamuis`` → ``quamvis``, ``vt`` → ``ut``, ``ſaluatur`` → ``salvatur``, ``ſiue`` → ``sive``, ``moueri`` → ``moveri``, ``noua`` → ``nova``, ``mouetur`` → ``movetur``, ``vna`` → ``una``, ``Vna`` → ``Una``, ``ſaluat`` → ``salvat``, ``animaduerſa`` → ``animadversa``, ``vndecimo`` → ``undecimo``), ligatures ``æ``/``œ`` → ``ae``/``oe``, and stripped early-modern diacritics (``cùm``, ``tertiò``, ``à``, ``minimè``, ``meritò``, ``porrò``, ``proximè``, ``alterâ``, ``ſerò``).
+  - Preserved 1596 ampersands ``&``, spaced small-caps ``A B`` (wired to ``0026.g1:cTER``) and ``A`` (wired to ``0026.g1:A``), and uppercase ``MAGNO`` (line 10).
+- **Cross-Folio Continuity**: Ends mid-sentence ``undecimo Mundi orbe iam conficto, praestare`` (catchword ``conati``); joined cleanly with ``0025.rst`` during automated assembly.

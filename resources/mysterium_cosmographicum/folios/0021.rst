@@ -1,0 +1,17 @@
+:folio: 0021
+:page: 14
+:signature: B4v
+:book: Mysterium Cosmographicum
+:section: 01_cap_01
+:title: Chapter I — Concordance of Copernican Hypotheses (p. 14)
+:language: la
+:kind: body
+:status: ok
+
+Neque tamen temere, & sine gravissima praeceptoris mei :person:`Maestlini <maestlin>` clarissimi Mathematici authoritate, hanc sectam amplexus sum. Nam is, etsi primus mihi dux & praemonstrator fuit, cum ad alia, tum praecipue ad haec philosophemata, atque ideo iure primo loco recensere debuisset: tamen alia quadam peculiari ratione tertiam mihi causam praebuit ita sentiendi: dum Cometam anni 77 deprehendit, constantissime ad motum Veneris a :person:`Copernico <copernicus>` proditum moveri, & capta ex altitudine superlunari coniectura, in ipso orbe Venerio Copernicano curriculum suum absolvere. Quod si quis secum perpendat, quam facile falsum a seipso dissentiat, & econtra, quam constanter verum vero consonet: non iniuria maximum argumentum dispositionis orbium Copernicanae vel ex hoc solo coeperit.
+
+*Ut autem ea omnia, quae de hypothesibus utrisque dixi, verissime ita se habere deprehendas: accipe hanc brevem explicationem hypothesium Copernici, duasque tabulas ad hoc facientes.*
+
+Pro cognoscendo ordine Sphaerarum Mundi secundum :person:`Copernici <copernicus>` sententiam, intuere Tabulam primam in fine huius capitis, et quae ei adscripta sunt. Terrae pro diverso respectu tribuuntur a :person:`Copernico <copernicus>` motus quatuor (:person:`Copernicus <copernicus>` brevitati intentus tres dicit, qui revera quatuor sunt) qui omnes reliquorum Planetarum motibus aliquam apparentem varietatem conciliant.
+
+Primus est ipsius Sphaerae seu Orbis, qui tellurem ceu stellam circa Solem annuatim circumagit. Atque is orbis, cum sit eccentricus, eccentricitate insuper mutabili, tripliciter nobis considerandus est. Initio remota eccentricitate; Orbis igitur hic, motusque Terrae has commoditates praestat: quod non indigemus tribus eccentricis in usitatis hypothesibus, scilicet Solis, Veneris & Mercurii. Nam pro eo, quod terra circa hos tres planetas circumvehitur, Terricolae existimant tres illos circa se immobiles circumvehi. Sic ex uno motu tres faciunt. Quod si plures essent stellae intra orbem terrae, pluribus etiam hunc motum ascriberent. Cadunt etiam hoc orbe posito tres magni epicycli, Saturni, Iovis, & Martis, cum eorum motibus. Id quomodo accidat, in adiunctis paral-

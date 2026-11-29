@@ -1,0 +1,32 @@
+Folio 0081 (Page 69, Sig. I4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0080.rst``): Page 68 — ends mid-word inside Mästlin's italicized letter ``Copernici aetatem nu-*`` (catchword ``meros``).
+- **Current Folio** (``0081.rst``): Page 69 (running header ``CAPVT XIX.``, unsigned fourth leaf ``I4r``, catchword ``Primùm``). Concludes Mästlin's letter on Mercury and **Caput XIX**, then opens **Caput XX** (*Quae sit proportio motuum ad orbes.*) with Kepler's invocation to Urania, separated by ``.. unit-break:: cap_20``.
+- **Following Folio** (``0082.rst``): Page 70 — opens a fresh paragraph ``Primum omnes optant ;``.
+
+Printed Marginalia (1596)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Ornament**:
+  - ``CAPVT XX.`` begins below mid-page with a decorative woodcut drop-cap initial ``A`` (``A`` + ``TQVE`` → ``Atque``).
+  - ``.. unit-break:: cap_20`` splits the folio cleanly between ``cap_19`` and ``cap_20`` during automated assembly.
+- **Correction vs. Draft ``cap_20/la.rst``**:
+  - The 1596 chapter argument clearly prints ``Quæ sit proportio motuum ad orbes.`` (with ``æ`` ligature → ``Quae``); the draft ``cap_20/la.rst`` had dropped the ``e`` (``Qua``).
+  - Regularized ``u``/``v`` consistently (``novatis``, ``novae``, ``fave``; draft ``cap_20/la.rst`` had left ``nouatis``, ``nouae``, ``faue``).
+- **Expanded Abbreviations (1596 Print)**:
+  - ``tibiqʒ`` → ``tibique`` (l. 16)
+  - ``orbiū`` → ``orbium`` (l. 32)
+- **Orthographic Regularizations**:
+  - ``ÿ`` → ``ii``, ``alÿ`` → ``alii`` (l. 1), ``ingeniosißimè`` → ``ingeniosissime``, ``planißima`` → ``planissima``, ``CAPVT`` → ``CAPUT``.
+  - Authentic 1596 spellings preserved: ``Apogaei ... Apogeo`` (l. 12), ``pulcherimo`` (single ``r``, l. 33).
+  - Greek terms verified directly from scan: ``ἀποστήματα`` (twice, with ``στ`` ligature), ``περιοδικοῖς``.
+- **Cross-Folio Continuity**: Opens italicized paragraph ``*meros hosce`` (completing ``nu-*`` from ``0080.rst`` as ``numeros``) and closes cleanly on a complete paragraph (``agitur.``, catchword ``Primùm``).

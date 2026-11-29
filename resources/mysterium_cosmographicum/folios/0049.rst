@@ -1,0 +1,17 @@
+:folio: 0049
+:page: 39
+:signature: F1r
+:book: Mysterium Cosmographicum
+:section: 12_cap_12
+:title: Chapter XII — Division of the Zodiac & Musical Aspects (p. 39)
+:language: la
+:kind: body
+:status: ok
+
+sumpta propter numeri ad rationes aptitudinem. Quibus etsi non omnino repugno, tamen ne quid temere reiiciatur, ex iisdem principiis divisionis huius causam proponam, ad quam Creatorem proprietates (si quas illae distinctas habent) accommodasse vero non erit absimile.
+
+Numerorum subiectum quodnam sit, supra vidimus. Et certe praeter quantum, aut quanto simile, potentia qualicunque praeditum, nihil est in toto universo numerabile, praeter Deum, qui ipsissima veneranda Trinitas est. Iam igitur corpora omnia dissecuimus per Zodiacum. Videamus, ecquid sectione hac Zodiacus ipse adeptus vel passus sit. Sectorum igitur dicto modo, Cubi facies ex sectione resultans erit quadrata, ut & Octaedri, Pyramidis triangula, Reliquorum duorum decangula. Quater tria decies faciunt summam centum & viginti. Igitur inscripta circulo, quadratum, triangulum, decangulum, ad idem punctum, arcus varios in circumferentia distinguunt, quos omnes metitur portio non maior centesima vicesima totius circuli. Naturalis igitur divisio Zodiaci in 120. ex regulari situ corporum inter orbes. Cuius triplum cum sit 360. videmus hanc divisionem non omnino nulla ratione niti. Iam si quadratum & triangulum rursum ex eodem puncto separatim describamus, portio circuli minima erit pars duodecima ambitus, nempe Signum. Ut mirum sit, & motum Solis & Lunae menstruum, & coniunctiones magnas Superiorum tam apte quadrare ad portiones, quae ab eorundem corporibus per triangulum & quadratum distinguuntur.
+
+Atque adeo quam haec duodenaria divisio penes naturam in precio sit, exemplo cape extraneo: ut quamvis causa non omnino cognita sit, tamen occasio pateat, subinde praeclarius de his quinque figuris sentiendi.
+
+Esto proposita fides aliqua, eiusque sonus Γ ut. Igitur quot occurrunt voces a Γ usque ad octavam consonantes cum Γ, toties, nec saepius, potes fidem rationaliter dividere, sic ut divisae fidis partes & inter se & cum integra consonent. Porro quotnam illiusmodi voces occurrant aures indicant, Ego schemate & numeris dicam.

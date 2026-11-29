@@ -1,0 +1,21 @@
+:folio: 0016
+:page: 9
+:signature: B2r
+:book: Mysterium Cosmographicum
+:section: 00_praefatio
+:title: Praefatio ad Lectorem — Great Conjunctions Rosette Diagram (p. 9)
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0016.g1.png
+      :alt: Schema magnarum Coniunctionum Saturni & Iovis (Tubingae 1596, p. 9, fol. 0016)
+      :caption: Editio princeps (Tubingae 1596, p. 9, fol. 0016): *Schema magnarum Coniunctionum Saturni & Iovis, earumque saltus per octena signa, atque transitus per omnes quatuor Zodiaci triplicitates.*
+
+   .. picture:: 0016.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Schema magnarum Coniunctionum Saturni & Iovis (p. 9, fol. 0016)
+      :caption: Vectorisatio calibrata (0016.g1.svg): Quadraginta chordae coniunctionum magnarum et circulus interior enveloppatus (:g:`cCAUSTIC`).
+
+demonstratur impossibile esse, ut plura sint aut excogitentur regularia corpora quam quinque. Res admiratione digna, cum nondum constaret mihi de singulorum corporum praerogativis in ordine, usum me minime arguta coniectura ex notis Planetarum distantiis deducta, adeo feliciter scopum tetigisse in ordine cor-
