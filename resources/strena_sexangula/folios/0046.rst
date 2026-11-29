@@ -1,0 +1,15 @@
+:folio: 0046
+:page: 24
+:signature: C4v
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Appeal to Chemists & Nihil Sequitur (p. 24)
+:language: la
+:kind: body
+:status: ok
+
+cosaedri pars anterior inter fossilia. Itaque verisimile est hanc facultatem formatricem pro diverso humore, diversam fieri. In vitriolo crebra est figura cubica Rhombica. In Nitro sua est figura. Dicant igitur Chymici, an in Nive sit aliquid salis, & quod nam salis genus, & quam illud alias induat figuram. Ego namque, pulsatis Chymiae foribus, cum videam, quantum restet dicendum, ut causa rei habeatur: malo abs te, Vir solertissime, quid sentias, audire, quam disserendo amplius fatigari.
+
+Nihil sequitur
+
+FINIS.

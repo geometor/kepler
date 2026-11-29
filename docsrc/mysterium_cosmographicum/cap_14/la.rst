@@ -47,21 +47,6 @@ ad sensum variandas motiunculas, in longum, in latum, totum hoc spacium duplo cr
       :alt: Ordo Sex Orbium Coelestium et Quinque Corporum Regularium
       :caption: Schema vectoriale: Ordo concentricus sex orbium et quinque corporum regularium.
 
-.. raw:: html
-
-   <div class="kepler-cad-studio" data-scene="tabula_iii_cad">
-     <iframe class="kepler-cad-iframe" src="../../_static/tabula-iii-3d.html?embed=1" title="Exemplar 3D CAD — Tabula III (Fol. 0034)" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Tabula III · Exemplar 3D CAD</strong></span>
-       <span>
-         <a href="../../_static/tabula-iii-3d.html" target="_blank" rel="noopener">Plena Fenestra ↗</a> ·
-         <a href="../../_static/models/tabula_iii.igz" download>.IGZ</a> ·
-         <a href="../../_static/models/tabula_iii.glb" download>.GLB</a> ·
-         <a href="../../_static/models/tabula_iii.obj" download>.OBJ</a>
-       </span>
-     </div>
-   </div>
-
 *TABELLA IIII. Ostendens veram amplitudinem orbium coelestium, et interstitiorum, secundum numeros & sententiam Copernici.*
 
 Extremus circulus Zodiacum refert in Orbe stellato, descriptus ex centro Mundi vel Orbis magni, vel etiam ex globo Terreno, quia totus Orbis Magnus ad eum insensibilis est.

@@ -1,0 +1,22 @@
+:folio: 0023
+:page: [1]
+:signature: A1r
+:book: Strena seu de Nive Sexangula
+:section: 00_title
+:title: Title Page (Frankfurt, 1611)
+:language: la
+:kind: frontmatter
+:status: ok
+
+IOANNIS KEPLERI S. C. MAIEST. MATHEMATICI STRENA
+================================================
+
+*Seu De Nive Sexangula.*
+
+.. picture:: 0023.g1.png
+   :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula
+   :caption: Printer's device of Godefrid Tampach (Frankfurt am Main, 1611, fol. 0023).
+
+| Cum Privilegio S. Caes. Maiest. ad annos XV.
+| *FRANCOFURTI AD MOENUM, apud Godefridum Tampach.*
+| Anno M. DC. XI.

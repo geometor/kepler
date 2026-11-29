@@ -38,18 +38,6 @@ Let there be proposed some string, and its sound *Gamma ut*. Then as many notes 
       :alt: Calibrated interactive vectorization: Archival 1596 musical monochord and zodiacal aspect diagram (p. 40)
       :caption: Calibrated vectorization (0050.g1.svg): Archival scan (Tübingen 1596, p. 40, fol. 0050): Musical consonances and string-division ratios.
 
-.. raw:: html
-
-   <div class="kepler-cad-studio" data-scene="harmonices_monochord_studio">
-     <iframe class="kepler-audio-iframe" src="../../_static/harmonices-mundi-studio.html?embed=1&amp;tab=monochord" title="Interactive Monochord &amp; Constructible Polygon Plucker (1596 / 1619)" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Interactive Monochord &amp; Polygon Plucker (Folios 0050 &amp; 0297)</strong> · Pluck constructible (<em>Scibilia</em>) vs. non-constructible (7, 9) harmonic string divisions</span>
-       <span>
-         <a href="../../_static/harmonices-mundi-studio.html?tab=monochord" target="_blank" rel="noopener">Full-Screen Music Studio ↗</a>
-       </span>
-     </div>
-   </div>
-
 See now both the harmonies themselves and the proportions of the strings in numbers: where the lowest note signifies the pitch of the whole string; the highest, the pitch of the shorter part; the middle, the pitch of the longer part; the lowest number indicates into how many parts the string is to be divided; and the remaining numbers give the lengths of the parts.
 
 And these alone appear to me to be natural tones, for the reason that they possess an indisputable number. The remaining tones cannot be expressed by a fixed proportion to those already laid down. For you will draw forth one *F fa ut* downward from *C sol fa ut*, and another upward from *B mi* flat, however much these two may seem to be perfect fifths. But to the matter in hand. The first and second concords are in a way companions; so too the fifth and sixth. For since all of these are imperfect, two of them—one major (*dura*), the other minor (*mollis*)—always conspire together, so that they are in a certain manner equated to single perfect concords. Nor do they have widely differing divisions. For :math:`\frac{1}{6}` and :math:`\frac{1}{5}` stand to each other as :math:`\frac{5}{30}` and :math:`\frac{6}{30}`, which differ by only one thirtieth. Likewise :math:`\frac{3}{8}` and :math:`\frac{2}{5}` stand to each other as :math:`\frac{15}{40}` and :math:`\frac{16}{40}`. They differ, therefore, by only one fortieth particle.

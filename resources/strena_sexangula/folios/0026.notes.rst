@@ -1,0 +1,20 @@
+Folio 0026 (Page 4, Sig. A2v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0025.rst``): Page 3 — ends mid-sentence ``...nec ab Archimede`` (catchword ``pro-``).
+- **Current Folio** (``0026.rst``): Page 4 (running header ``DE NIVE``, catchword ``Talia``).
+- **Following Folio** (``0027.rst``): Page 5 — begins a new paragraph ``Talia dum meditans anxie...``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Transcription Correction Restored from Visual Audit**: Line 21–22 prints ``rerum singularium & rara- / rum`` (``rararum``, feminine genitive plural agreeing with ``rerum``), correcting a prior OCR/draft transcription error ``rarum``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``Deniq́;`` → ``Denique``
+  - ``D. Iessenius`` (*Doctor Iessenius*, Jan Jesenský) and ``num. 7.`` (*numero 7*) retained as standard scholarly forms.
+- **Orthographic Regularizations**: ``ijs`` → ``iis`` (twice), ``vt`` → ``ut``, ``vnguem`` → ``unguem``, ``vnam`` → ``unam``, ``Ies-senius`` → ``Iessenius``, long-s ``ſ`` → ``s``, ``æ`` → ``ae``, grave accents removed (`porrò`, `sanè`, `quàm`, `verò`).
+- **Internal Line-Break Hyphenations Joined**: ``deteruntur`` (clean), ``strigmen-tis``, ``Py-ramidas``, ``tan-tum``, ``sa-crosancti``, ``su-per``, ``speculatio-nem``, ``rara-rum``, ``ani-mal``, ``sub-cutaneum``, ``animal-culum``, ``Ies-senius``.
+- **Show-Through**: Faint ink bleed-through of shelfmark ``C.y.c.7`` from recto p. 3 is visible in the top-left margin above ``DE NIVE``; text body is completely crisp.

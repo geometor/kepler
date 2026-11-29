@@ -1,0 +1,25 @@
+Folio 0023 (Page [1], Sig. A1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0022.png``): Blank flyleaf facing the 1611 title page.
+- **Current Folio** (``0023.rst``): Unnumbered Title Page (p. [1], sig. A1r), *Editio princeps* (Frankfurt am Main: Godefrid Tampach, 1611).
+- **Following Folio** (``0024.png``): Blank verso of title page (p. [2], sig. A1v); body text opens on folio ``0025`` (p. 3, sig. A2r).
+
+Diplomatic & Orthographic Decisions
+-----------------------------------
+
+- **Title Typography**: Set in Roman capitals (`IOANNIS KE- / PLERI S. C. MAIEST. / MATHEMATICI / STRENA`), italic display (`Seu / De Niue Sexangula.`), centered oval woodcut printer's device, privilege line, italic imprint (`FRANCOFVRTI AD MOENVM, / apud Godefridum Tampach.`), horizontal rule, and date (`Anno M. DC. XI.`).
+- **Orthographic Regularization**:
+  - `Niue` → `Nive`, `Priuilegio` → `Privilegio`, `FRANCOFVRTI` → `FRANCOFURTI`, `MOENVM` → `MOENUM` (Early Modern consonantal `u`/`v` and vocalic `V`/`U` normalized).
+  - `Cæſ.` → `Caes.`, `Maieſt.` → `Maiest.` (long-s `ſ` and `æ` ligature normalized).
+  - `xv.` → `XV.` (Roman numeral capitalized for clarity).
+- **Expanded Abbreviations (Preserved in Standard Academic Form)**: `S. C. MAIEST.` (*Sacrae Caesareae Maiestatis*), `S. Caes. Maiest.` (*Sacrae Caesareae Maiestatis*).
+
+Graphics & Witness Provenance
+-----------------------------
+
+- **Graphic ``0023.g1.png``**: Tampach's woodcut printer's device (`bbox: [552, 1028, 686, 760]`), extracted cleanly as an archival bitmap (ornamental device; no geometric SVG vectorization required).
+- **Witness Copy**: University of Toronto Thomas Fisher Rare Book Library, Stillman Drake Collection (`RB 124,712`, bookplate on folio ``0002``), formerly Edinburgh University Library (`C.y.c.7`).

@@ -1,0 +1,20 @@
+{
+  "folio": "0025",
+  "page": "3",
+  "section": "01_sec_01",
+  "title": "Dedication to Wacker von Wackenfels (p. 3)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "ornament",
+      "file": "0025.g1.png",
+      "bbox": [
+        126,
+        198,
+        1228,
+        266
+      ],
+      "caption": "Ornamental woodcut headpiece opening the 1611 dedication to Johann Matth\u00e4us Wackher von Wackenfels (p. 3, fol. 0025)."
+    }
+  ]
+}

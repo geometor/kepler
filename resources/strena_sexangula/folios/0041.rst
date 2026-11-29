@@ -1,0 +1,21 @@
+:folio: 0041
+:page: 19
+:signature: C2r
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Universal Earth Soul & Euripides Gloss (p. 19)
+:language: la
+:kind: body
+:status: ok
+
+sese comparare, pedemque referre: & diutius haerere in sparsis istis & ordinatim veluti per Aciem distributis ramis, quam in tota reliqua materia; atque sic curae habere, ut (quod de Olympiade referunt historiae) non inhoneste nec inverecunde cadat. [#f_polyxena]_
+
+Alius aliquis obiiciat, plantis singulis singulas esse facultates animales, cum seorsim etiam subsistant corporum plantarum singula: proptereaque nil esse mirum, singulis etiam singulas aptari figuras. In nivis vero qualibet stellula peculiarem fingere animam, per esse ridiculum: quare ne quidem figuras nivis eodem modo ex Animae opere, ut in plantis deducendas.
+
+Respondeo, rem utrinque similiorem esse, quam, qui haec obiicit, credere possit. Demus, plantis singulis singulas esse facultates: at eae omnes soboles sunt unius & eiusdem facultatis universalis, quae in terra inest: quaeque se habet ad plantas, ut facultas aquae ad pisces, facultas humani corporis ad pediculos, canini ad pulices, ovilli ad aliud genus pediculorum. Non enim omnes plantae ex semine, pleraeque ἐξ αὐτομάτου primum ortae, etsi sese porro seminent. Facultas enim terrae, quae seipsa una est & eadem, dividit sese in corpora & cum corporibus, inque ea inolescit & pro cuiusque materiae conditione interna externisve aliud atque aliud architectatur. Ita in vapore quoque, quem totum tota possederat Anima, nihil mirum si frigore divisionem totius continui moliente, ob contractionem partium, circa partes ipsa, ut circa singula tota formando occupetur.
+
+O vere mortuam vitam sine philosophia. Hanc enim in Nive formatricem facultatem si scivisset illa Aesopicae fabellae adultera, persuadere marito potuisset, se ex nive concepisse, spurioque suo non tam facile fuisset orbata, calliditate mariti.
+
+Dixi de authore figurae: restat ut inquiramus de figura ipsa, sive illa existat ex decussatione trium diametrorum, quod hactenus est inter supposita: sive inde ab origine sit sexangula, de quo postea. Nunc pergendum in tramite coepto. Causa igitur cur haec facultas Octaedri dispositionem angulorum potius imitetur, haec esse possit. Primum universum genus animorum Geometricis & regularibus sive Cosmopoeticis figuris cognatum est: quod multis documentis pro-
+
+.. [#f_polyxena] *Marginalis Kepleri (1611, p. 19)*: De Polyxena cum ad sepulcrum Achillis immolaretur hic apud Euripidem versus est: πολλὴν πρόνοιαν εἶχεν εὐσχήμως πεσεῖν. Eundem accommodat Plinius iunior in epistolis virgini cuidam Vestali quam Domitianus vivam defodit.

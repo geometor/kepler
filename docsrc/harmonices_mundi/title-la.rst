@@ -8,7 +8,6 @@
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
-:tracks: English: index | Latin: title-la
 
 .. _harmonices-mundi-title-la:
 
@@ -61,7 +60,6 @@ Liber IV: De Configurationibus Coelestibus
 Liber V: De Harmonia Motuum Coelestium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* Epistola ad Mästlinum (1597): :doc:`Latin <liber_v/epistola_1597/la>` · :doc:`English <liber_v/epistola_1597/index>`
 * Caput III, Propositio VIII: :doc:`Latin <liber_v/cap_03_prop_08/la>` · :doc:`English <liber_v/cap_03_prop_08/index>`
 * Capitula IV–IX: :doc:`Cap. IV <liber_v/cap_04/la>` · :doc:`Cap. V <liber_v/cap_05/la>` · :doc:`Cap. VI <liber_v/cap_06/la>` · :doc:`Cap. VII <liber_v/cap_07/la>` · :doc:`Cap. VIII <liber_v/cap_08/la>` · :doc:`Cap. IX <liber_v/cap_09/la>`
 

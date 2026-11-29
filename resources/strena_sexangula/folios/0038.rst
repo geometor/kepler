@@ -1,0 +1,23 @@
+:folio: 0038
+:page: 16
+:signature: B4v
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Direct vs. Oblique Packing & Internal Heat (p. 16)
+:language: la
+:kind: body
+:status: ok
+
+Si materialiter fieri aliter non posset iam peractum esset negocium. At possunt materialiter duobus aliis modis disponi, ut supra dictum. Ac praeterea possunt omnes tres ordines ordinati confundi, ut fiat dispositio varia.
+
+An hanc adsciscemus dispositionis huius causam, quod in hac sola dispositio est sibi ipsi undique similis, & puncta contactuum distribuuntur aequaliter, in caeteris nequaquam. Etsienim ut supra dictum, globi singuli a duodenis aliis tanguntur, at spacia inter globos alternis triangula & quadrangula sunt: hic omnia undique quadrangula. Illic diametri quidam duo oppositorum contactuum sese secant orthogonaliter, reliqua quatuor non item: hic omnes tres diametri sese secant aequaliter & orthogonaliter. Illic connexis extremis diametrorum fit cuboctoedron, hic Octaedron intra sphaerulam quamlibet.
+
+Praestantia quidem hinc patet dispositionis directae prae obliqua: at causa nondum comparet, quae sphaeras hac potius quam illa ratione disponat. Num facit hoc frigus? At quomodo?
+
+Nam si quid agit condensat aut penetrat materiam qua hiat illa, aut qua debiliter resistit. Et ut largus sim, directam quidem in profundum dispositionem causari possit descensu rectilineo, versus terram: at in transversum unde haec directio?
+
+Restat igitur, ut calor internus vaporis hanc guttarum dispositionem cubicam efficiat: si modo est cubica ipsorum dispositio, hoc est, si Nihil nostrum est Aliquid.
+
+Huc autem devoluta re, iam perinde est, sive calor quamlibet guttam seipso in formam Octaedri disponat: sive totam materiam in seriem stellarum ordinatam dispescat, atque ita singularum sphaerarum internam dispositionem per externam universarum seriem adiuvat. Neutrobique casu ordo existere potest tam constanter, ubi confusio, ut hic quidem, in proclivi est.
+
+Sed & argumenta sunt, ut potius credamus singulas guttas, sine ope externi contactus seipsis disponi. Etenim, si figura singularum oriretur ab ordine & contactu mutuo plurium, necesse foret, omnes in vicem aequales esse stellulas. Iam vero magnum inter eas cernitur discrimen magnitudinis. Ipsa quin etiam multarum ordinatio, multum habet insolentiae.

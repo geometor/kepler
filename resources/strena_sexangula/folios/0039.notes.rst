@@ -1,0 +1,28 @@
+Folio 0039 (Page 17, Sig. C1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0038.rst``): Page 16 — concludes internal formative heat must act (catchword ``Nihil``).
+- **Current Folio** (``0039.rst``): Page 17 (running header ``SEXANGVLA.``, signature ``C``, catchword ``quasi``). Refutes accidental collision of needles (noting outward-swept barbs like fir-branch needles) and analyzes the six anatomical directions in animals as functional adaptations rather than archetypes.
+- **Following Folio** (``0040.rst``): Page 18 — continues sentence ``qua fit animal`` / ``quasi geminum``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin, top: ``Memineris, prædictum, de nihilo esse, opinionem de trina decussatione trium diametrorum.``
+- Right margin, middle: ``Occasio sex plagarum in animalibus.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Corrected Previous Draft Errors (Confirmed Against 1611 Scan)**:
+  - Line 6 prints ``à centro seu stellæ, seu decussationis geminæ`` (genitive ``stellae``, corrected from ungrammatical ``stella`` in prior draft).
+  - Line 11 prints ``meæ is opinioni`` (dative ``meae``, corrected from ``mea`` in prior draft).
+  - Lines 17 and 23 print ``terræ superficies`` and ``super terræ superficiem`` (genitive ``terrae``, corrected from ``terra`` in prior draft).
+- **Expanded Abbreviations (1611 Print)**:
+  - ``itaq́;`` → ``itaque``, ``interq́;`` → ``interque``, ``indeq́;`` → ``indeque``, ``vtq́;`` → ``utque``, ``deniq́;`` → ``denique``, ``neq́;`` → ``neque``
+  - ``cōtinuè`` → ``continue``, ``plurimā`` → ``plurimam``, ``cōtinua`` → ``continua``
+  - ``medÿs`` → ``mediis``
+- **Cross-Folio Sentence Continuation**: Ends mid-sentence ``qua fit animal`` (catchword ``quasi``); joined seamlessly across the folio boundary into ``0040.rst`` during automated assembly.

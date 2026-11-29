@@ -1,0 +1,20 @@
+{
+  "folio": "0023",
+  "page": "[1] (Title)",
+  "section": "00_title",
+  "title": "Title Page \u2014 Strena seu de Nive Sexangula (1611)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "ornament",
+      "file": "0023.g1.png",
+      "bbox": [
+        552,
+        1028,
+        686,
+        760
+      ],
+      "caption": "Godefrid Tampach woodcut printer device (Frankfurt am Main, 1611 title page, fol. 0023)."
+    }
+  ]
+}

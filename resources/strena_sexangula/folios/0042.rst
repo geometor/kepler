@@ -1,0 +1,19 @@
+:folio: 0042
+:page: 20
+:signature: C2v
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Cube, Octahedron & Natural Diamonds (p. 20)
+:language: la
+:kind: body
+:status: ok
+
+bari potest. Cum enim Animi sint quaedam exemplaria Dei Creatoris, certe in Dei Creatoris mente consistit Deo coaeterna figurarum harum veritas. Amplius cum certissimum sit, ipsos etiam animos penitissima sui essentia recipere quantitates, sine materia Physica, an cum ea, non disputo: consentaneum est, figuratas potius recipere quantitates, quam rudes: si figuratas, quare figuras regulares, solidas, quia animi sunt non superficierum sed corporum solidorum.
+
+Est autem inter regulares solidas prima, Cubus, primogenita, parens caeterarum. Eius vero foemina quasi quaedam est Octaedron, habens tot angulos, quot cubus plana, eorumque centra, quibus singulis singuli respondent ex Octaedro Anguli.
+
+Portiuncula itaque materiae vapidae deserenda, si figuram debet recipere, quod iam fecimus consentaneum, primum cubum arripiet, eiusque socium Octaedron. Quorsum supra etiam materialis alludebat necessitas, globorum aequalium in unum acervum confusorum. Confundebantur enim & adumbrabantur in punctis contactuum rudimenta cubi Octaedrique. At cur Octaedri figuram potius quam Cubi? An quia Cubus est figura dilatationis, Octaedron collectionis? Iam vero & materia & vis calorifica colliguntur impetita hostiliter a frigore. Unde vero certum sit, illam esse dilatationis figuram, hanc collectionis? Nempe quia octo anguli, quibus illa foris diditur, iidem in hac intus centrum circumsistunt eodem numero. Etenim si cubo adimas angulos suos octonos resectos lateribus aequalibus, introrsumque componas plane constitues Octaedron. Et Cubus in plures, scilicet in octo angulos diffunditur, Octaedron in pauciores, puta sex.
+
+Aiunt gemmarii, Naturalia in Adamantibus inveniri Octaedra, perfectissimae & limatissimae formae. Id si est, multum nos confirmat. Nam facultas animalis, quae in terra indidit Adamanti formam Octaedri, ex penitissimo sinu suae Naturae depromptam, eadem cum vapore progressa de terra, figuram eandem indidit & Nivi ex vapore illo consistenti.
+
+Quanquam, quod decussationem trium diametrorum attinet, in ea non magis inest Octaedri quam cubi forma. Illic anguli,

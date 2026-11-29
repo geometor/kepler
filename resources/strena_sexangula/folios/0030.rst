@@ -1,0 +1,17 @@
+:folio: 0030
+:page: 8
+:signature: A4v
+:book: Strena seu de Nive Sexangula
+:section: 02_sec_02
+:title: Section II — Pomegranate Seeds, Peas & Pellet Compression (p. 8)
+:language: la
+:kind: body
+:status: ok
+
+Porro si quis grandius aliquod malum Granatum aperiat, videbit acinos plerosque in eandem figuram expressos, nisi quantum impedit series radicum, per quas alimentum illis suum suppeditatur.
+
+Quaeritur iam in his duobus exemplis, quis sit author figurae Rhombicae in alveolo apum inque granis mali punici. Materia in causa non est. Nuspiam enim inveniunt Apes huiusmodi foliola rhombica, in praeparato, quae colligant apes atque coaptent, ad effigiendas suas domunculas. Neque verisimile est, in solis malis Punicis sponte excrescere acinos in angulos, cum in omnibus aliis fructibus rotundi evadant, qua non impediuntur, humore suggesto lentos cortices explente & referciente, ut turgescant, &, qua datur, protuberent.
+
+Est igitur in acino quidem punici mali figurae causa in anima plantae, quae pomi procurat incrementum. Sed non est haec adaequata figurae causa, neque enim hoc praestat fructui ex formali proprietate, sed adiuvatur necessitate materiali. Nam cum acini inter initia dum parvi sunt, rotundi sint, quandiu spacium ipsis intra corticem sufficit, tandem indurescente cortice, crescentibus vero continue acinis, fit eorum constipatio & compressio, ut & pisorum intra suos oblongos calyces. Sed pisa non habent quorsum cedant: oblongis enim siliquis ex ordine sunt inserta: comprimuntur igitur a duobus tantum lateribus. Acini vero rotundi in Malis Punicis liberius spacium a principio nacti, facile sese singuli intra ternos ordine adverso protuberantes insinuant, rotunditate sua adiuti, humoremque inde unde urgentur, declinantes in spacia vacua. Quod si quis aliquam vim globulorum rotundorum, interque sese aequalium ex materia molli constantium, concludat in rotundo vase illudque circulis aereis incipiat coarctare undique a plagis omnibus: Globuli plurimi exprimentur in schema Rhombicum: praesertim si prius illos globulos succussione vasis diligenti, locum angustiorem libero rotatu capere permiseris. Nam directa globulorum dispositione, quae turbari non possit, pressione facta cubos etiam efficies.
+
+In universum enim duobus modis inter se ordinantur globuli aequales in vase aliquo collecti, pro duobus modis ordinationis eorum in aliqua planitie.

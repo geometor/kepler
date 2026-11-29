@@ -1,0 +1,26 @@
+Folio 0033 (Page 11, Sig. B2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0032.rst``): Page 10 — ends mid-sentence ``...non quem Apis ipsa`` (catchword ``con-``).
+- **Current Folio** (``0033.rst``): Page 11 (running header ``SEXANGVLA.``, sig. ``B 2``, catchword ``Con-``). Closes **Section III** (``sec_03``).
+- **Following Folio** (``0034.rst``): Page 12 — opens **Section IV** (``sec_04``) with ``Contra si quaeratur...``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin, upper: ``Sexanguli figura capax.``
+- Right margin, middle: ``Finis proprius figurę Rhombicæ in apiariis alueolis.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1611 Print Reading Preserved**: Line 13 prints ``cur non qualibet sibi rotundum fingit nidum`` (``qualibet``, slightly irregular gender/form for ``quaelibet`` as printed in 1611 — noted here; standard Neo-Latin sense "each bee").
+- **Expanded Abbreviations (1611 Print)**:
+  - ``Atq́;`` → ``Atque``, ``materiæq́;`` → ``materiaeque``, ``Potestq́;`` → ``Potestque``, ``quæq́;`` → ``quaeque``, ``ideoq́;`` → ``ideoque``, ``Itaq́;`` → ``Itaque`` (twice), ``neq́;`` → ``neque``
+  - ``q̄`` (barred-q, line 20: ``addere, q̄ minuitur ipsis labor``) → ``quod``
+  - Nasal bars: ``destinationē``, ``triāgulum``, ``quadrāgulum``, ``sexāgulum``, ``sexāgulū``, ``considerationē``, ``quāuis``, ``angulorū``, ``quā``, ``lōgè``, ``fundū``, ``planū``, ``abhorrētem``, ``cōmunem``, ``materialē``, ``necessitatē``, ``respiciētes``, ``existimē``, ``philosophandū``, ``satagēdum``, ``contēplatione``, ``inceptādum``, ``intelligendū``, ``Rhōbicum``
+  - ``succedentib.`` → ``succedentibus``
+- **Classical Literary Allusion**: Line 26 quotes Virgil, *Georgics* IV.153 (*consortia tecta / Urbis habent*).

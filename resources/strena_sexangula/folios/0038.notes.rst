@@ -1,0 +1,22 @@
+Folio 0038 (Page 16, Sig. B4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0037.rst``): Page 15 — introduces the 3×3 cubic vapor lattice (catchword ``Si``).
+- **Current Folio** (``0038.rst``): Page 16 (running header ``DE NIVE``, catchword ``Nihil``). Compares cubic packing (6 contacts, octahedral contact-skeleton) against close packing (12 contacts, cuboctahedral contact-skeleton, ``cuboctoedron``), concluding that material necessity cannot choose cubic order and internal formative heat must be invoked.
+- **Following Folio** (``0039.rst``): Page 17 — opens ``Nihil itaque profecimus``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Printer's Typo**:
+  - Line 17 prints ``descensu rectilinco`` (``c`` for ``e``); emended to ``rectilineo``.
+- **Corrected Previous Draft Error**:
+  - Line 16 prints ``directā`` (accusative feminine singular ``directam`` agreeing with ``dispositionem``); restored from erroneous ``directa`` in prior draft.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``nō`` → ``non``, ``directā`` → ``directam``
+  - ``vndiq́;`` → ``undique``, ``atq́;`` → ``atque``, ``Neutrobiq́;`` → ``Neutrobique``
+  - ``alÿs`` → ``aliis``
+- **1611 Orthography Preserved**: ``negocium``, ``Etsienim``, ``spacia``, ``cuboctoedron``.

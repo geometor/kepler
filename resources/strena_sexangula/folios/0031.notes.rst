@@ -1,0 +1,27 @@
+Folio 0031 (Page 9, Sig. B1r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0030.rst``): Page 8 — closes Section II (catchword ``Nam``).
+- **Current Folio** (``0031.rst``): Page 9 (running header ``SEXANGVLA.``, sig. ``B``, catchword ``qua-``). Contains the planar sphere-packing woodcut (``A`` & ``B``) and Kepler's statement of the **Kepler Conjecture** (*Coaptatio fiet arctissima: ut nullo praeterea ordine plures globuli in idem vas compingi queant.*).
+- **Following Folio** (``0032.rst``): Page 10 — continues mid-sentence (`...posteriori modo in` / `quadrilateris.`).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Graphic ``0031.g1`` (Planar Packing Orders A & B)**:
+  - Cropped directly from the 1611 Frankfurt woodcut at ``bbox: [108, 738, 496, 424]`` (``0031.g1.png``).
+  - Vectorized in ``0031.g1.svg`` matching Kepler's actual vertical 1611 layout: a boxed frame showing the 4×3 square array labeled ``A`` directly above the 4×3 rhomboidal close-packed array labeled ``B``.
+  - Inline references ``:g:`A <0031.g1:A>``` and ``:g:`B <0031.g1:B>``` bind strictly to Kepler's printed small-cap diagram letters ``A`` and ``B``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``ordinesq́;`` → ``ordinesque``
+  - ``eritq́;`` → ``eritque``
+  - ``fientq́;`` → ``fientque``
+  - ``cōpressione`` → ``compressione``
+  - ``quadrāgulorum`` → ``quadrangulorum``
+  - ``duarumq́;`` → ``duarumque``
+  - ``idē`` → ``idem``
+- **Orthographic Regularizations**: ``ij`` → ``ii``, ``alijs`` → ``aliis``, ``vniuerſum`` → ``universum``, ``vt`` → ``ut``, ``à`` → ``a``, long-s ``ſ`` → ``s``.
+- **Cross-Folio Continuity**: Ends mid-sentence (`posteriori modo in`); catchword ``qua-`` links to ``quadrilateris.`` opening folio ``0032`` (p. 10).

@@ -1,0 +1,21 @@
+:folio: 0028
+:page: 6
+:signature: A3v
+:book: Strena seu de Nive Sexangula
+:section: 01_sec_01
+:title: Sections I–II — Matter vs. Agent & Bee Honeycombs (p. 6)
+:language: la
+:kind: body
+:status: ok
+
+inter nos convenit, causam non in materia quaerendam, sed in agente. Materia enim nivis est vapor, is dum oritur e terra, calore quodam suo subvectus, non alius quam continuus & quasi fluidus est: non igitur distinctus in singulares huiusmodi stellulas.
+
+Quaeras, unde hoc sciam? Cum si talis etiam sit vapor, id oculis cerni non possit, quia vapor pellucidus? Respondeo: Vapor existit ex resolutione humoris subterranei, quod arguitur ex eius levitate & ascensu. In resolutione vero figurae non habent locum. Id enim habet figuram ex se, quod seipso terminatur, cum termini figuram constituant: vapor, resolutione facta, ex generibus humidorum est, & fluit, hoc est, seipso non terminatur, nullam igitur figuram retinet, donec condensetur in nivem vel guttam.
+
+Cum igitur constaret, causam inditae figurae sexangulae esse penes agentem, dubitatum porro fuit, quodnam id esset agens, & quomodo ageret, num ut forma insita, an ut efficiens extrinsecum: num ex necessitate materiae efficeret figuram sexangulam, an ex sua natura, puta cui congenitus sit vel archetypus pulchritudinis quae est in sexangulo, vel finis notitia, ad quem ista forma conducat?
+
+Ut pateat harum quaestionum discrimen, utamur exemplis nobilibus: sed geometrice descriptis. Nam ad quaestionem nostram plurimum faciet excursus iste.
+
+.. unit-break:: sec_02
+
+Si ex Geometris quaeras, quo ordine structi sint Apum alveoli, respondebunt, ordine sexangulo. Simplex est responsio ex intuitu simplici foraminum seu portarum, laterumque, quibus efformantur alveoli. Circumstant enim alveos singulos, sex alii, singulis lateribus de intermedio singuli communicantes. At ubi fundos alveorum fueris contemplatus, singulos trinis planis in obtusum descendere videbis angulum. Fundum hunc, (carinam potius nuncupes) cum senis alveoli lateribus copulant sex alii anguli, tres altiores trilateri, planeque similes imo carinae angulo, tres humiliores quadrilateri interiecti. Praeterea considerandum est geminum esse Alveolorum ordinem, portis aversis in contraria, posticis inter se contiguis & stipatis, angulis carinarum singularum ordinis unius, inter angulos tres trium carinarum ordinis alterius insertis, ea arte, ut alveus quilibet non tantum sex lateribus communicet cum senis al-

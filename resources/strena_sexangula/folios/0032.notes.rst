@@ -1,0 +1,34 @@
+Folio 0032 (Page 10, Sig. B1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0031.rst``): Page 9 — ends mid-sentence ``...posteriori modo in`` (catchword ``qua-``).
+- **Current Folio** (``0032.rst``): Page 10 (running header ``DE NIVE``, catchword ``con-``). Contains the vertical 5-tier cannonball pyramid woodcut ``A`` (1) through ``E`` (15).
+- **Following Folio** (``0033.rst``): Page 11 — continues mid-sentence (`...non quem Apis ipsa` / `consectetur discursu suo...`).
+
+Printed Marginalia (1611)
+-------------------------
+
+- Left margin, middle: ``Causa figuræ in acinis mali Punici.``
+- Left margin, lower-middle: ``Vnde domunculis cochlearū sua figura?`` *(expanded ``cochlearum``)*
+- Left margin, bottom: ``Causę figurę in alueolis apiariis.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Graphic ``0032.g1`` (Five-Tier Triangular Pyramid A–E)**:
+  - Cropped directly from the 1611 woodcut at ``bbox: [306, 266, 456, 842]`` (``0032.g1.png``).
+  - Vectorized in ``0032.g1.svg`` faithfully matching Kepler's vertical column layout of tiers ``A`` (1), ``B`` (3), ``C`` (6), ``D`` (10), and ``E`` (15) with printed capital labels on the right.
+  - Inline references ``:g:`A <0032.g1:A>``` through ``:g:`E <0032.g1:E>``` bind strictly to Kepler's printed diagram letters.
+- **Emended 1611 Printer's Typos**:
+  - Line 2 prints ``alia demū D`` (``demum``, "at length", a misprint for the distributive numeral ``denum``, "of ten", parallel to ``senum`` and ``quindenum``); emended to ``denum``.
+  - Line 14 prints ``in eadem plano`` (feminine ``eadem`` disagreeing with neuter ``plano``); emended to ``eodem``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``senū`` → ``senum``, ``demū`` → ``denum`` (emended)
+  - ``incremēti`` → ``incrementi``, ``Rhōbici`` → ``Rhombici``
+  - ``.n.`` → ``enim`` (``Non .n. conglobantur``)
+  - ``cōglobatione`` → ``conglobatione``, ``cōtortis`` → ``contortis``, ``domūculæ`` → ``domunculae``
+  - ``totamq́;`` → ``totamque``, ``nō`` → ``non``
+- **Cross-Folio Continuity**: Ends mid-sentence (`non quem Apis ipsa`); catchword ``con-`` anticipates ``consectetur`` opening folio ``0033`` (p. 11).

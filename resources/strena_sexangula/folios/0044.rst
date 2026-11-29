@@ -1,0 +1,19 @@
+:folio: 0044
+:page: 22
+:signature: C3v
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Five Causes of Planar Hexagonal Form (p. 22)
+:language: la
+:kind: body
+:status: ok
+
+plana incidant, non ut supra sum opinatus, decussata trinis diametris.
+
+Etsi igitur Formatrix anima hic quoque locum suum tuetur, manetque in causa: de electione tamen figurae quaestio est redintegranda. Primum cur plana? An quia non recte supra ademi planas formatricibus corporum. Nam in omnibus floribus inest quinquangulum planum: non dodecaedrum solidum. Tunc causa planae figurae vere haec esset: quod frigus calidum vaporem in aliqua planitie tangit nec ita totum vaporem aequaliter circumstat cum stellulae gignuntur, ut cum grumi cadunt.
+
+Cur autem sexangula? An quia ex regularibus haec prima est vere plana, & quae in nullum corpus secum colligatur? Nam Trigonus Tetragonus pentagonus corpora efficiunt. An quia sexangulum sternit planitiem, excluso vacuo? At idem facit triangulum quadrangulum? An quia proxima haec circulo ex iis quae planitiem sternunt, excluso vacuo. An hoc discriminis inter facultatem sterilia figurantem, & alteram illam, quae foecunda figurat, ut illa triangula vel sexangula faciat, haec quinquangula? An denique, ipsa huius formatricis Natura in intimo sinu suae essentiae particeps est sexanguli?
+
+Ex quinque adductis causis prima, secunda, & tertia hoc sibi usurpant, facultatem formatricem, e re nata consilium capere, & pro opportunitate campi aciem instruere: ut quia pugna calidi vaporis & frigidi aeris in planitie existit, non per corpulentiam, ipsa quoque figuram eligat quae planitierum est potius, quam corporum. Itaque & materialis necessitatis rationem haberet in secunda & tertia. Nam prima causa sola sexanguli proprietate freta est, respiciens decentem congruentiam huius figurae ad hanc pugnam. In plano pugna, necessario igitur figura plana, at non necessario figura talis, quae ad nullum corpus secum ipsa coeat, sed ideo solum talis quia ut corporibus physicis figurae respondent, quae solidum ambeunt, sic planiciebus figurae quae solidum non ambeunt: hic decentia formalis spectatur, non necessitas materialis.
+
+At in secunda & tertia hoc dicendum esset, necessitate etiam materiali eligi a formatrice sexangulum, ne quid scilicet relinquatur va-

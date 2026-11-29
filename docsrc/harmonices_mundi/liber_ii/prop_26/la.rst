@@ -36,7 +36,3 @@ Perfectissimae dicuntur congruentiae, illa solida, haec semisolida, quia ipsis c
    .. picture:: 0081.g2.svg
       :alt: Vectorisatio calibrata (.euclid-graphic): Tabulae Ss et Tt: Duo Corpora Regularia Stellata (Lincii 1619, Lib. II, fol. 0081)
       :caption: Vectorisatio calibrata (0081.g2.svg): Editio princeps (Lincii 1619, Lib. II, fol. 0081): Dodecaedron Stellatum Minus (Ss) et Maius (Tt).
-
-.. raw:: html
-
-   <div class="kepler-3d-mount" data-scene="harmonices_stellated" data-height="480"></div>

@@ -1,0 +1,30 @@
+Folio 0029 (Page 7, Sig. A4r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0028.rst``): Page 6 — ends mid-word ``cum senis al-`` (catchword ``ueis``).
+- **Current Folio** (``0029.rst``): Page 7 (running header ``SEXANGVLA.``, catchword ``Porrò``).
+- **Following Folio** (``0030.rst``): Page 8 — opens a new paragraph ``Porro si quis grandius aliquod malum Granatum...``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin alongside ``Quibus ego Rhombis admonitus...``: ``Corpora regularia Rhombica.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Spelling**: Line 8 prints ``Icohaedro`` (consonant assimilation ``s`` → ``h``); standardized to ``Icosaedro`` for consistency with Kepler's spelling elsewhere in the treatise (cf. ``Icosaedron`` on p. 12 and ``Icosaedri`` on p. 23–24).
+- **Preserved 1611 Authorial Wording**: Line 26 retains Kepler's ``attrinsecus`` (*externally / on the outside*) and ``cepi`` (Early Modern spelling for ``coepi``).
+- **Expanded Abbreviations (1611 Print)**:
+  - ``quinq́;`` → ``quinque``
+  - ``inueniq́;`` → ``invenique``
+  - ``punctū`` → ``punctum``
+  - ``itaq́;`` → ``itaque`` (three times)
+  - ``quomodocunq́;`` → ``quomodocunque``
+  - ``quā`` → ``quam``
+  - ``cōclusæ`` → ``conclusae``
+- **Orthographic Regularizations**: ``alijs`` → ``aliis``, ``tertij`` → ``tertii``, ``octodesim`` (slightly soft ``c`` in ``octodecim``, line 21) confirmed ``octodecim``, long-s ``ſ`` → ``s``, grave accents removed (`à`, `proximè`).
+- **Note on ``octodecim`` & Archimedes's 14 Solids**: Kepler cites *Archimedeis quatuordecim* (14 rather than 13, counting the pseudo-rhombicuboctahedron or mirror/prism variants as known in 1611 prior to his definitive 13-solid enumeration in *Harmonices Mundi* Book II, 1619).

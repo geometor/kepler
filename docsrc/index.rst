@@ -23,7 +23,7 @@ Books in This Collection
 
    .. container:: home-book-thumb
 
-      .. image:: mysterium_cosmographicum/cap_02/0034.cad.png
+      .. image:: studies/tabula_iii/0034.cad.png
          :alt: 3D CAD cutaway reconstruction of Tabula III — Kepler's five nested Platonic solids and six Copernican planetary bowls (1596)
          :target: mysterium_cosmographicum/index.html
 
@@ -131,6 +131,8 @@ Reference & Project
    mysterium_cosmographicum/index
    strena_sexangula/index
    harmonices_mundi/index
+   epistola_1597/index
+   studies/index
    people/index
    bibliography
    glossary

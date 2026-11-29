@@ -1,0 +1,30 @@
+Folio 0030 (Page 8, Sig. A4v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0029.rst``): Page 7 — ends complete paragraph ``...attrinsecus dissimilia.`` (catchword ``Porrò``).
+- **Current Folio** (``0030.rst``): Page 8 (running header ``DE NIVE``, catchword ``Nam``). Closes **Section II** (``sec_02``).
+- **Following Folio** (``0031.rst``): Page 9 — opens **Section III** (``sec_03``) with ``Nam si errantes in eodem plano horizontali...``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Left margin, top (alongside ``Porro si quis grandius...``): ``Quæ sit figura grano mali Punici.``
+- Left margin, middle (alongside ``...fit eorum constipatio...``): ``Pisani quā figurā exprimantur.`` *(note 1611 printer's ``Pisani`` for ``Pisa`` = peas, expanded ``quam figuram``)*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1611 Print)**:
+  - ``plerosq́;`` → ``plerosque``
+  - ``inq́;`` → ``inque``
+  - ``atq́;`` → ``atque``
+  - ``neq́;`` → ``neque``
+  - ``pisorū`` → ``pisorum``
+  - ``humoremq́;`` → ``humoremque``
+  - ``interq́;`` → ``interque``
+  - ``illudq́;`` → ``illudque``
+- **Orthographic Regularizations**: ``alijs`` → ``aliis``, ``vniuerſum`` → ``universum``, ``à`` → ``a``, ``verò`` → ``vero``, ``Porrò`` → ``Porro``, long-s ``ſ`` → ``s``. Note Kepler's consistent Renaissance spelling ``spacium`` / ``spacia`` preserved.
+- **Typographic Inspection**: Line 18 ``Sed pisa`` has a lightly inked final ``a``; confirmed ``pisa`` matching neuter plural ``inserta``.

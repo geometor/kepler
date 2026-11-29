@@ -1,0 +1,17 @@
+:folio: 0034
+:page: 12
+:signature: B2v
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Pentamerous Blossoms & Fibonacci Series (p. 12)
+:language: la
+:kind: body
+:status: ok
+
+Contra si quaeratur, cur omnes adeo arbores & frutices, (aut certe pleraeque) florem explicent forma quinquangulari, numero scilicet foliorum quinario, quem florem in pomis & pyris sequitur fructus dispositio, in eodem vel cognato numero, quinario vel denario: quini intus loculi continendis seminibus, dena filamenta: quod & obtinet in cucumeribus & id genus aliis: hic inquam locum habet speculatio pulchritudinis aut proprietatis figurae, quae animam harum plantarum characterisavit. Et detegam obiter cogitationes meas super hac re.
+
+Duo sunt corpora regularia, dodecaedron & Icosaedron, quorum illud quinquangulis figuratur expresse, hoc triangulis quidem, sed in quinquanguli formam coaptatis. Utriusque horum corporum, ipsiusque adeo Quinquanguli structura perfici non potest sine proportione illa, quam hodierni Geometrae Divinam appellant. Est autem sic comparata, ut duo minores proportionis continuae termini iuncti constituant tertium; semperque additi duo proximi, constituant immediate sequentem, eadem semper durante proportione, in infinitum usque. In numeris exemplum perfectum dare est impossibile. Quo longius tamen progredimur ab unitate, hoc fit exemplum perfectius. Sint minimi 1. & 1. quos imaginaberis inaequales. Adde, fient 2. cui adde maiorem 1. fient 3. cui adde 2. fient 5. cui adde 3. fient 8. cui adde 5. fient 13. cui adde 8. fient 21. Semper enim ut 5. ad 8., sic 8. ad 13. fere, & ut 8. ad 13. sic 13. ad 21. fere.
+
+Ad huius proportionis seipsam propagantis similitudinem, puto effictam esse facultatem seminariam: itaque in flore praefertur seminariae facultatis γνήσιον vexillum Quinquangulum. Mitto caetera quae ad huius rei confirmationem iucundissima contemplatione possent adduci. Sed proprius illis debetur locus. Nunc haec exempli tantum causa praemisimus, ut in rimanda figura Nivis sexangula simus instructiores exercitatioresque.
+
+Cum enim proposuissemus inquirere originem figurae huius in nive inter causas extrinsecas & intrinsecas: inter externas primum se offerebat frigus. Condensatio sane est a frigore: per condensationem vero vapor coit in figuram stellae: videbatur igitur frigus illi figuram praestare stellae. Tunc itum est ad considerationem aliam, an frigus sit Na-

@@ -1,0 +1,19 @@
+:folio: 0045
+:page: 23
+:signature: C4r
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Lilies, Fossils & Dresden Silver Ore (p. 23)
+:language: la
+:kind: body
+:status: ok
+
+cuum, & ut commodius fieri possit collectio vaporis in nivis consistentiam.
+
+In circulo enim commodissime fieret, at quia circelli vacua spacia relinquunt, ideo circuli similior eligitur figura. Verum huic causae iam supra fuit opposita inaequalitas stellularum, quarum aliquae minutissimae sunt, radiis etiam exilissimis & simplicibus, sine villis. Quod est argumento, non magnam aliquam vaporis planiciem simul coire in nivem sed seorsim planiticulas, minimas, alias post alias, easque inaequales. Non habet ergo locum consideratio exclusionis vacui, quae regnat tantum in divisione integrae superficiei in sexangula aequalia. Ita fiet ut secunda & tertia causa e numero deleantur, nisi quatenus ad primam redigi possunt, ut formatrix facultas sexangulum eligat, nulla materiae spaciorumque necessitate coacta, sed solum decentia hac invitata, quod alias sexangulum struat planiciem excluso vacuo, sitque (ex iis figuris, quae idem possunt) circuli simillima.
+
+Quarta quidem causa sic nuda consistere nequit. Nam alba lilia trinis senisque effigiantur foliis, & sterilia non sunt: eodem modo multi Calyces florum fere sylvestrium. Nisi forte hoc discriminis sit, quod fructus sub flore quinquangulo enascitur carnosus ut in pomis pyrisque, aut pulpaceus, ut in rosa, cucumeribus seminibus intra carnem vel pulpam abditis. At sub flore sexangulo nil enascitur, nisi semen in sicco loculo, estque velut in flore fructus. Aut est hoc forte discriminis, quod nullus flos sexangulus in arboribus & fruticibus, sed in herbis & fere bulbaceis. Vel consideret alius ipsos succos an aliquod in iis discrimen secundum figuras florum.
+
+Res mihi nondum comperta est, itaque sufficiat leviter admonuisse alios de hac quarta causa.
+
+Pro quinta causa faciunt opera huius formatricis facultatis alia, ut Crystalli, omnes sexangulae, cum Adamantes Octaedrici sint rarissimi. Sed Formatrix telluris facultas non unam amplectitur figuram, gnara totius Geometriae, & in ea exercita. Vidi enim Dresdae in aede Regia cui stabulo nomen, exornatum Abacum aere argentoso, ex quo quasi efflorescebat dodecaedron avellanae parvae magnitudine, dimidia parte extans. Extat & in descriptione thermarum Bollensium I-

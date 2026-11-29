@@ -1,0 +1,21 @@
+:folio: 0033
+:page: 11
+:signature: B2r
+:book: Strena seu de Nive Sexangula
+:section: 03_sec_03
+:title: Section III — Final Causes of Honeycomb Economy (p. 11)
+:language: la
+:kind: body
+:status: ok
+
+consectetur discursu suo, sed quem Deus ipse, Apiculae creator propositum habuit, cum illi has architecturae suae leges praescripsisset.
+
+Atque hic iam demum rursum ingreditur finis destinationem, consideratio corporum materiaeque. Tria enim de hoc fine dici possunt. Primum vulgare est apud Physicos, qui ad solam quidem sexangularem structuram respiciunt, ut illa cum hiatibus extrinsecus sese repraesentat. Cum enim locum planum impleant excluso vacuo, tantum hae figurae, triangulum, quadrangulum, sexangulum: ex iis sexangulum capacissima est figura. Capacitatem autem sibi parant apes ad mella condenda.
+
+Potestque ampliari haec ratio etiam ad solidi considerationem, in hunc modum; quod cum solidum spacium non dividatur sine hiatu, nisi in cubos & Rhombica: Rhombica sunt cubis capaciora. Sed non sufficit haec ratio: nam si capacitatem quaerunt, cur non qualibet sibi rotundum fingit nidum, quid opus est minutias loci consectari, quasi nullum in toto alveari restet spacium? Probabilior esset haec altera causa, quamvis nec illa sufficiens, ob rationes dictas, quod mollia Apicularum corpuscula commodius locantur in nido figurae plurium & obtusorum angulorum, quaeque cognatior est sphaericae, quam in cubo, qui paucos & longe procurrentes habet angulos, fundum planum, a corpore tereti abhorrentem.
+
+Igitur tertiam causam necesse est addere, quod minuitur ipsis labor, si semper duae communem struant parietem, & quod in rectitudine coassationum maior firmitudo, ad cratem integram sustinendam, quam si singulae domunculae teretes ideoque compressu faciles fuissent: Denique figurae rotundae hiant cum maxime coniunctae sunt: Itaque frigus se per hiatus insinuaret. Quibus omnibus providetur, quod consortia tecta Urbis habent, ut Virgilius canit.
+
+Has igitur rationes materialem necessitatem respicientes ita puto sufficere, ut hoc loco non existimem philosophandum de perfectione & pulchritudine vel nobilitate figurae Rhombicae: neque satagendum, ut essentia animulae quae est in Ape, ex contemplatione figurae, quam fabricatur, eliciatur: quale quid nobis fuisset inceptandum, si usus figurae nullus apparuisset.
+
+Idem de malo Punico intelligendum. Apparet necessitas materialis, quae acinos perducit ad Rhombicum, succedentibus incrementis. Itaque vanum est de essentia Animae in hac arbore cogitare, quae Rhombicum potissimum efficiat.

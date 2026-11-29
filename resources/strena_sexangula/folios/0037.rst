@@ -1,0 +1,29 @@
+:folio: 0037
+:page: 15
+:signature: B4r
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Octahedral Skeleton & 3×3 Vapor Lattice (p. 15)
+:language: la
+:kind: body
+:status: ok
+
+Et si quaeras a Geometris, qua nam in figura tres Diametri sese orthogonaliter seu in forma crucis duplicis, in eodem centro secent: is respondebit, in octaedro, connexis angulis oppositis. Octaedron enim habet sex angulos. Quare igitur fit, ut nix inter cadendum, priusquam complanetur, tribus villosis diametris, se invicem orthogonaliter secantibus innitetur ipsum τὸ σκελετὸν Octaedri? Ut si radiorum extrema vicina rectis duodenis connectas, integrum octaedri corpus repraesentassis?
+
+Quae causa igitur, quod in hos tres villosos radios potius fit condensatio quam in globum integrum?
+
+Possum quidem dicere modum unum quo ista fiant materiali necessitate: sed is assumit aliquid, quod rursum plus habet admirationis, quam hoc ipsum quod iam erat demonstrandum. Dicam tamen, si forte ex comparatione multorum falsorum eliciatur veritas. Esto ut vapor, quando primum frigus irruens sentiscit, coaguletur in sphaerulas certae quantitatis. Hoc est consentaneum. Nam ut in aqua, Gutta minimum naturale est de fluido; propterea, quod aqua suo pondere non diffluit amplius, quando est infra guttae quantitatem: sic etiam facile concedi potest, inesse in vaporis materia tenacitatem aliquam, qua possit resistere frigori, in certa aliqua quantitate, puta guttae vapidae.
+
+Secundo esto ut hae sphaerae vapidae se invicem contingant in certa dispositione: puta quadrangulari in plano, cubica in solido, qua de supra: Sic enim tangetur Sphaerula quaelibet ab aliis sex, quarum Solae quatuor hic in plano depingi possunt quinta & sexta intelligenda est superponi & supponi. His ita positis & assumptis, frigore vero per spacia irruente: sphaerulae a contactu uno ad oppositum erunt munitae contra frigus: itaque versus centra quidem sphaerularum fiet condensatio, sic tamen, ut etiam versus diametros contactuum, quibus scilicet locis tutae sunt a frigore.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0037.g1.png
+      :alt: Archival 1611 woodcut of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters (p. 15)
+      :caption: Editio princeps (Francofurti 1611, p. 15, fol. 0037): Ordo cubicus sphaerularum vaporis cum diametris orthogonalibus.
+
+   .. picture:: 0037.g1.svg
+      :alt: Calibrated vectorization of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters
+      :caption: Vectorisatio calibrata (0037.g1.svg): Coaptatio cubica sex contactuum cum tribus diametris orthogonalibus.
+
+Verum non immerito, ut praedixi, quaerat aliquis, qua vi sic disponantur sphaerulae in directum?

@@ -1,0 +1,30 @@
+Folio 0040 (Page 18, Sig. C1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0039.rst``): Page 17 — ends mid-sentence ``qua fit animal`` (catchword ``quasi``).
+- **Current Folio** (``0040.rst``): Page 18 (running header ``DE NIVE``, catchword ``sese``). Introduces the *facultas formatrix* in the body of the Earth (*Tellus*) carried by vapor, and answers the first objection (why Nature forms ordered beauty in transient snow without a lasting end: *"non tantum agere propter finem sed etiam propter ornatum"*).
+- **Following Folio** (``0041.rst``): Page 19 — continues sentence ``suo quodam ordine & fugae`` / ``sese comparare``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Left margin, upper: ``Principia ad eruēdas causas figuræ niuis nō de Nihilo.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Printer's Typos**:
+  - Line 20 prints ``In Niuis vera formatione`` (``vera`` for adversative ``vero``); emended to ``vero``.
+  - Line 22 prints ``certa & durabilis formæ`` (missing ``e`` of ``æ`` ligature on ``certa``); emended to ``certae`` agreeing with ``durabilis formae``.
+- **Corrected Previous Draft Errors (Confirmed Against 1611 Scan)**:
+  - Line 3 prints ``aliquam figuræ pulchritudinem`` (feminine ``aliquam``, corrected from erroneous ``aliquem``).
+  - Lines 23–24 print ``sed ēt`` (macron over ``et`` = standard Renaissance Latin abbreviation for ``etiam``), restored as ``sed etiam`` in both places (prior draft misread as ``sed et``).
+  - Line 28 prints ``& fugæ`` (dative singular ``fugae`` governed by ``sese comparare`` on p. 19: *prepare itself for flight*), corrected from ``fuga``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``aliā`` → ``aliam``, ``quā`` → ``quam``, ``facultatū`` → ``facultatum``, ``Naturā`` → ``Naturam``, ``figurā`` → ``figuram``, ``quodā`` → ``quodam``, ``formatricē`` → ``formatricem``, ``tantū`` → ``tantum``, ``ornatū`` → ``ornatum``, ``solū`` → ``solum``, ``ēt`` → ``etiam``
+  - ``numerorumq́;`` → ``numerorumque``, ``hucusq́;`` → ``hucusque``, ``eodemq́;`` → ``eodemque``
+  - ``varÿs`` → ``variis``, ``alÿ`` → ``alii``, ``obÿcere`` → ``obiicere``
+- **Cross-Folio Sentence Continuation**: Ends mid-sentence ``suo quodam ordine & fugae`` (catchword ``sese``); merged seamlessly into ``0041.rst`` during automated assembly.

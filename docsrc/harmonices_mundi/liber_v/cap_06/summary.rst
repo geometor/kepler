@@ -19,4 +19,4 @@ In Chapter VI, Kepler assigns each individual planet its own continuous melody (
 * **Venus** (:math:`94'50'' : 97'37''` per day :math:`\approx 24 : 25`) — **Chromatic Diesis** (practically unison; Modes III–IV by its place :math:`e` in the common system);
 * **Mercury** (:math:`164'0'' : 384'0''` per day :math:`= 5 : 12`) — **Octave plus Minor Third** (14-note sweeping span; all modes), accompanied on the engraved score by the **Moon** (*"Hic locum habet etiam ☽"*).
 
-Paired with the live 5-limit Just-Intonation Web Audio synthesizer (``harmonices-mundi-studio.html``), microtonal MIDI export, and cathedral-organ Motet MP3, and verified in ``analyze_planetary_harmonies`` and ``geometor.kepler.music``.
+Paired with the live 5-limit Just-Intonation Web Audio synthesizer, microtonal MIDI export, and cathedral-organ Motet MP3 in :ref:`Celestial Music Studio <harmonices-audio-studio>`, and verified symbolically in ``analyze_planetary_harmonies`` and ``geometor.kepler.music``.

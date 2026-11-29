@@ -1,0 +1,29 @@
+Folio 0035 (Page 13, Sig. B3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0034.rst``): Page 12 — ends mid-word ``an frigus sit Na-`` (catchword ``tura``).
+- **Current Folio** (``0035.rst``): Page 13 (running header ``SEXANGVLA.``, signature ``B 3``, catchword ``Cum``). Examines whether cold is a privation or positive nature, rejects planar sheet fragmentation, and contrasts snowflakes with feathered hoarfrost in leaky heated rooms (*hypocausta*).
+- **Following Folio** (``0036.rst``): Page 14 — opens ``Cum itaque causa externa, frigus, haec efficere nequeat``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin, middle: ``Quæ causa figaræ [sic: figuræ] in pruinosis cōsistenti[i]s circa fenestras.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Printer's Typos**:
+  - Line 11 prints ``illos angustias`` (masculine/feminine mismatch); emended to ``illas angustias``.
+  - Line 14 prints ``Cimbi`` (capital ``C`` for ``l``); emended to ``limbi`` (confirmed by ``Ad eos limbos`` immediately following on line 15).
+  - Line 15 prints ``frigidissemi``; emended to ``frigidissimi``.
+  - Line 21 prints ``contigentibus`` (omitted ``n``); emended to ``contingentibus``.
+  - Line 6 prints ``terminorum Vt`` without period before capital ``Ut``; period supplied for readability.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``Medicorū`` → ``Medicorum``, ``.n.`` → ``enim``, ``ess.`` → ``esse``, ``mēs`` → ``mens``, ``sexāguli`` → ``sexanguli``
+  - ``neq́;`` → ``neque``, ``quorumcunq́;`` → ``quorumcunque``, ``vtiq́;`` → ``utique``, ``pellitq́;`` → ``pellitque``, ``succeditq́;`` → ``succeditque``
+  - ``radÿs`` → ``radiis``, ``senarÿ`` → ``senarii``, ``circumradÿ`` → ``circumradii``
+- **Cross-Folio Hyphenation**: Opens with ``tura quaedam``, seamlessly completing ``Na-`` from ``0034.rst`` as ``Natura`` during automated assembly.

@@ -1,0 +1,29 @@
+Folio 0041 (Page 19, Sig. C2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0040.rst``): Page 18 — ends mid-sentence ``suo quodam ordine & fugae`` (catchword ``sese``).
+- **Current Folio** (``0041.rst``): Page 19 (running header ``SEXANGVLA.``, signature ``C 2``, catchword ``bari``). Completes the military-retreat metaphor (adding Kepler's substantive marginal gloss quoting Euripides' *Hecuba* 569 on Polyxena and Pliny the Younger *Epist.* IV.11.9), answers the second objection via the universal Earth soul, jokes about the *Snow-Child* fable (*Modus Liebinc*), and turns to the Platonic kinship of souls with cosmopoetic figures.
+- **Following Folio** (``0042.rst``): Page 20 — continues mid-word ``pro-`` / ``bari potest.``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin, upper (substantive scholarly gloss preserved as ``[#f_polyxena]_``): ``De Polyxena cum ad sepulcrū Achillis immolaretur hic apud Euripidem versus est πολλῶ προνοί-αν εἴσχεν εὐ-σχημῶς πεσ-εῖν. Eundem accommodat Plinius iun. in epistolis virgini cuidam Vestali quā Domitianus viuam defodit.``
+- Right margin, bottom: ``Animus imago creatoris.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Printer's Typos & Greek Standardizations**:
+  - Line 11 prints ``at ea omnes soboles`` (missing ``e`` of ``æ``); emended to ``at eae omnes``.
+  - Line 24 prints ``Caula igitur`` (``l`` substituted for long ``ſ``); emended to ``Causa igitur``.
+  - Line 27 prints ``Cosmopæticis``; standardized to ``Cosmopoeticis`` (Greek κοσμοποιητικός).
+  - Body line 15 prints Greek ``ἐξ αυτομάτȣ`` (with Byzantine ligature ``ȣ`` for ``ου`` and omitted smooth breathing on ``αυτομάτου``); standardized to ``ἐξ αὐτομάτου``.
+  - Marginal Euripides quotation (*Hecuba* 569) prints ``πολλῶ προνοί-αν εἴσχεν εὐ-σχημῶς πεσ-εῖν``; standardized in ``[#f_polyxena]_`` to the received Greek text ``πολλὴν πρόνοιαν εἶχεν εὐσχήμως πεσεῖν`` (*"she took great care to fall gracefully"*).
+- **Expanded Abbreviations (1611 Print)**:
+  - ``pedemq́;`` → ``pedemque``, ``atq́;`` → ``atque``, ``proptereàq́;`` → ``proptereaque``, ``vtrinq́;`` → ``utrinque``, ``quæq́;`` → ``quaeque``, ``pleraq́;`` → ``pleraeque``, ``inq́;`` → ``inque``, ``cuiusq́;`` → ``cuiusque``, ``quoq́;`` → ``quoque``, ``spurioq́;`` → ``spurioque``
+  - ``Primū`` → ``Primum``, ``cognatū`` → ``cognatum``, ``documētis`` → ``documentis``, ``sepulcrū`` → ``sepulcrum``, ``quā`` → ``quam``, ``iun.`` → ``iunior``
+- **Cross-Folio Hyphenation**: Ends mid-word ``documentis pro-`` (catchword ``bari``); healed cleanly to ``probari`` during automated assembly.

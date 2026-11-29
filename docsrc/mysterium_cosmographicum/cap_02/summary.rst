@@ -21,3 +21,5 @@ By :person:`Euclid's <euclid>` *Elements* XIII.18 scholium, solid-angle closure 
 * One regular pentagon vertex (:math:`324^\circ`): **Dodecahedron** (Mars–Earth or Earth–Venus).
 
 Because five regular polyhedral intervals require six bounding spherical orbs, Kepler accounts *a priori* for the six Copernican planetary spheres and illustrates their nesting in **Tabula III**.
+
+* **Interactive 3D Reconstruction**: Inspect the nested Platonic polyhedra and planetary shells in :ref:`Tabula III — Interactive 3D CAD Studio <mysterium-3d-studio>`.

@@ -1,0 +1,21 @@
+{
+  "folio": "0032",
+  "page": "10",
+  "section": "03_sec_03",
+  "title": "Triangular Close-Packed Pyramid Tiers A\u2013E (p. 10)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0032.g1.png",
+      "svg_file": "0032.g1.svg",
+      "bbox": [
+        306,
+        266,
+        456,
+        842
+      ],
+      "caption": "Five-tier triangular cannonball pyramid woodcut: A (1), B (3), C (6), D (10), E (15) (p. 10, fol. 0032)."
+    }
+  ]
+}

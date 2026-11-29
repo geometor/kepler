@@ -1,0 +1,21 @@
+:folio: 0025
+:page: 3
+:signature: A2r
+:book: Strena seu de Nive Sexangula
+:section: 01_sec_01
+:title: Section I — Dedication to Wacker von Wackenfels (p. 3)
+:language: la
+:kind: body
+:status: ok
+
+.. picture:: 0025.g1.png
+   :alt: Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)
+   :caption: Woodcut headpiece opening the 1611 dedication (Frankfurt, 1611, p. 3, fol. 0025).
+
+Ad Illustrem S. C. Maiest. Consiliarium Imperialem Aulicum, D. :person:`Ioannem Matthaeum Wackherium <wackher>` a Wackhenfels, Equitem Auratum, &c. Literatorum & Philosophorum Maecenatem Dominum meum beneficum.
+
+Cum non sim nescius, quam Tu ames *Nihil*, non quidem ob precii vilitatem, sed propter lascivi Passeris lusum argutissimum simul & venustissimum: facile mihi est coniicere, tanto tibi gratius & acceptius fore munus, quanto id Nihilo vicinius.
+
+Quicquid id est quod aliqua Nihili cogitatione tibi allubescat; id & rarum & parvum & vilissimum, & minime durabile, hoc est, pene nihil esse oportet. Qualia cum in rerum natura multa sint, est tamen inter ea delectus. Cogitabis fortasse de uno ex Atomis Epicuri: verum id Nihil est. Nihil vero a me habes antea. Eamus itaque per Elementa, hoc est per ea, quae sunt in unaquaque re minima.
+
+Primum de Terra, hoc est de :person:`Archimedis <archimedes>` mei thesauris ne somnies, qui Terram in arenas resolvit, qui pulvisculorum dena millia possidet in uno grano papaveri. Unum enim si subtraxero Numerorum illi, Myriadumque rationes plane confudero. Adde quod huiusmodi corpusculorum figura nec oculis videtur, nec ab Archimede

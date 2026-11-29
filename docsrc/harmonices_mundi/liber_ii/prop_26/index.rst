@@ -34,7 +34,3 @@ They are called *most perfect* congruences—the former solid, the latter semiso
    .. picture:: 0081.g2.svg
       :alt: Calibrated interactive vectorization: Archival 1619 copperplate Plates Ss and Tt showing the Small and Great Stellated Dodecahedra
       :caption: Calibrated vectorization (0081.g2.svg): Archival scan (Linz 1619, Lib. II, fol. 0081): Kepler's Small (Ss) and Great (Tt) Stellated Dodecahedra.
-
-.. raw:: html
-
-   <div class="kepler-3d-mount" data-scene="harmonices_stellated" data-height="480"></div>

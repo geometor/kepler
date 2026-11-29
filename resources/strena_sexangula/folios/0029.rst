@@ -1,0 +1,15 @@
+:folio: 0029
+:page: 7
+:signature: A4r
+:book: Strena seu de Nive Sexangula
+:section: 02_sec_02
+:title: Section II — Rhombic Dodecahedron & Triacontahedron (p. 7)
+:language: la
+:kind: body
+:status: ok
+
+veis in eodem ordine circumstantibus, sed etiam trinis in fundo planis cum tribus aliis alveis ex ordine averso. Ita fit ut apes singulae novem habeant vicinas, a qualibet uno communi pariete distinctae. Plana carinarum trina, omnia inter se similia sunt, eius figurae, quam Geometrae Rhombum appellant. Quibus ego Rhombis admonitus, cepi in Geometria inquirere, num quod Corpus simile regularibus quinque & Archimedeis quatuordecim, ex rhombis meris constitui possit: invenique duo, quorum alterum cognatum sit Cubo & Octaedro, reliquum dodecaedro & Icosaedro; (nam cubus ipse tertii vicem sustinet, cognatus duobus tetraedris invicem coaptatis) primum duodecim rhombis clauditur, alterum triginta. Sed primo haec est communis proprietas cum cubo, quod ut anguli octo cuborum octonorum circa idem punctum coaptati locum omnem explent, nullo relicto vacuo, sic Rhombici primi, obtusi seu trilateri anguli quaterni idem praestent, & quadrilateri anguli seni similiter. Itaque strui potest locus solidus ex meris hisce rhombis, sic ut semper quatuor trilateri ut & sex quadrilateri anguli ad unum & unum punctum concurrant. Et ut summa quaedam fiat: quando locus solidus per cubos aequales ordine recto impletur: tunc unum cubum contingunt alii 32. angulis singulis, & praeterea sex quaternis, itaque contingentium sunt octo & triginta. At quando impletur locus solidus per rhombica aequalia: tunc unum rhombicum contingunt alia 6. angulis singulis quadrilateris, & praeterea duodecim, angulis quaternis, itaque contingentium quomodocunque sunt octodecim.
+
+Haec igitur illa figura geometrica est, regularis quam proxime, impletrix loci solidi, ut sexangulum quadrangulum triangulum consummatores loci plani: haec inquam est, quam Apes effingunt in suis alvearibus. Nisi hoc tantum dempto, quod alveoli carent tectis carinae similibus.
+
+Si enim etiam haec adderent, & quaelibet apis intra alias duodecim seu octodecim abderetur; non pateret ipsi exitus, conclusae circumcirca. Itaque cum tectis non indiguerint, nihil obstitit quo minus latera sena pro modulo corpusculi sui producerent ultra modulum Rhomborum in carinis, efficerentque ea illorum attrinsecus dissimilia.

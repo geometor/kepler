@@ -8,7 +8,6 @@
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
-:tracks: English: index | Latin: title-la
 
 .. _mysterium-cosmographicum-title-la:
 

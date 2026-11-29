@@ -1,0 +1,23 @@
+Folio 0046 (Page 24, Sig. C4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0045.rst``): Page 23 — ends mid-word ``thermarum Bollensium I-`` (catchword ``cosaedri``).
+- **Current Folio** (``0046.rst``): Page 24 (running header ``DE NIVE``, final printed page of the 1611 Frankfurt editio princeps). Concludes the treatise by invoking mineral crystal habits (rhombic vitriol, niter), knocking at the doors of chemistry (*"pulsatis Chymiae foribus"*), and deferring to Wacker von Wackenfels with the inverted-pyramid colophon ``Nihil sequitur`` / ``FINIS.``.
+- **Following Folios** (``0047.png``–``0064.png``): Blank back flyleaves and dark-cloth back cover (classified ``blank`` / ``archive_boilerplate`` in ``structure_map.json``).
+
+Printed Marginalia (1611)
+-------------------------
+
+- Left margin, top: ``Considerāda Metallariis & Alchimistis.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Paragraph Fidelity to 1611 Print**:
+  - Line 1 runs ``cosaedri pars anterior inter fossilia. Itaque verisimile est...`` continuously within the same paragraph (no paragraph break after ``fossilia.`` in the 1611 print; corrected from an artificial break in prior draft).
+- **Typography & Closing Layout**:
+  - Lines 7–10 taper into an inverted typographical pyramid in the 1611 print, concluding with ``Nihil sequitur`` (pun on both the missing catchword *"nothing follows"* and the *Strena*'s theme of *Nihil*) and spaced Roman capitals ``FINIS.``.
+- **Cross-Folio Hyphenation**: Opens with ``cosaedri``, seamlessly completing ``I-`` from ``0045.rst`` as ``Icosaedri`` during automated assembly.

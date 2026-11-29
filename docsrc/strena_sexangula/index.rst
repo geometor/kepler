@@ -9,7 +9,7 @@
 :book_subtitle: Strena seu de Nive Sexangula (1611) — Johannes Kepler
 :author: Johannes Kepler
 :year: 1611
-:tracks: English: index | Latin: title-la
+:folio: strena_sexangula:0023
 :excerpt: Kepler's New Year's gift on the six-cornered snowflake, founding mathematical crystallography, discovering the space-filling rhombic dodecahedron, asserting the sphere close-packing conjecture, and tracing Fibonacci growth in flowers.
 
 .. _strena-sexangula-index:
@@ -30,17 +30,14 @@ The Six-Cornered Snowflake
    | The Foundations of Mathematical Crystallography, Close-Packed Sphere Lattices, the Rhombic Dodecahedron, and Golden Botanical Phyllotaxis
    |
    | **Primary Latin Witness:** *Editio princeps* (Frankfurt am Main: Tampach, 1611, 24 pp.); Christian Frisch, *Opera Omnia* VII (1868), pp. 715–730.
-   | **GEOMETOR Edition:** English Translation, Executive Summaries, Commentary & Exact Symbolic Verifications.
+   | **GEOMETOR Edition:** English Translation, Vetted 1611 Latin Witness, Summaries & Auditable Folio Provenance.
+
+.. picture:: 0023.g1.png
+   :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula
+   :caption: Archival 1611 woodcut printer's device of Godefrid Tampach (Frankfurt am Main, fol. 0023).
 
 Table of Contents
 -----------------
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :caption: Title Pages
-
-   title-la

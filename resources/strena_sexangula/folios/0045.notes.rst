@@ -1,0 +1,31 @@
+Folio 0045 (Page 23, Sig. C4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0044.rst``): Page 22 — ends mid-word ``relinquatur va-`` (catchword ``cuum, &``).
+- **Current Folio** (``0045.rst``): Page 23 (running header ``SEXANGVLA.``, catchword ``cosaedri``). Evaluates causes 2–5: rejects void-exclusion due to unequal star sizes, challenges botanists on trimerous/hexamerous lilies vs. pentamerous fleshy fruits, and cites hexagonal quartz crystals, natural dodecahedral silver ore seen in the Royal Stable (*Stallhof*) at Dresden, and a fossil icosahedron at Bad Boll.
+- **Following Folio** (``0046.rst``): Page 24 — continues mid-word ``I-`` / ``cosaedri pars anterior inter fossilia.``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin, middle: ``Qui flores senarium numerum habeant & ternarium?``
+- Right margin, lower-middle: ``Considerāda Botanicis``
+- Right margin, bottom: ``Figuræ fossilium Crystalli sexangulæ``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Corrected Previous Draft Errors (Confirmed Against 1611 Scan)**:
+  - Line 4 prints ``supra fuit`` (slightly tight kerning, corrected from fused ``suprafuit``).
+  - Line 10 prints ``Ita fiet`` (corrected from erroneous ``Itaque fiet`` in prior draft).
+  - Line 13 prints ``circuli similima`` (single ``l``); standardized to ``simillima``.
+  - Line 8 prints ``inaequales Non habet`` without period before capital ``Non``; period supplied.
+  - Line 18 prints ``abditis At sub`` without period before capital ``At``; period supplied.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``consistētiam`` → ``consistentiam``, ``nō`` → ``non``, ``niuē`` → ``nivem``, ``deleātur`` → ``deleantur``, ``Considerāda`` → ``Consideranda``
+  - ``easq́;`` → ``easque``, ``spaciorumq́;`` → ``spaciorumque``, ``sitq́;`` → ``sitque``, ``senisq́;`` → ``senisque``, ``estq́;`` → ``estque``
+  - ``ÿs`` → ``iis``
+- **Cross-Folio Hyphenation**: Opens with ``cuum, &`` (healing ``va-`` from ``0044.rst`` to ``vacuum``); ends mid-word ``Bollensium I-`` (catchword ``cosaedri``), healed cleanly to ``Icosaedri`` during automated assembly.

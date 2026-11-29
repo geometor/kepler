@@ -38,19 +38,6 @@ media omnia (infinita in potentia) permeantes actu: id quod aliter a me non potu
 
 Venus fere manet in unisono non aequans tensionis amplitudine vel minimum ex concinnis intervallis.
 
-.. raw:: html
-
-   <div class="kepler-cad-studio" data-scene="harmonices_audio_studio">
-     <iframe class="kepler-audio-iframe" src="../../../_static/harmonices-mundi-studio.html?embed=1&amp;tab=melodies" title="Harmonices Mundi (1619) — Cantus Planetarum" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Harmonia Coelestis (Lincii 1619, fol. 0299)</strong> · Organum harmonicum rationum iustarum</span>
-       <span>
-         <a href="../../../_static/harmonices-mundi-studio.html" target="_blank" rel="noopener">Aperire Studio ↗</a> ·
-         <a href="../../../_static/audio/kepler_harmonices_1619.mid" download>.MIDI</a>
-       </span>
-     </div>
-   </div>
-
 Atqui signatura duarum in communi Systemate Clavium, & formatio sceleti Octavae, per comprehensionem certi intervalli concinni, est rudimentum quoddam distinctionis Tonorum seu Modorum: sunt ergo Modi Musici inter Planetas dispertiti. Scio equidem, ad formationem & definitionem distinctorum Modorum requiri plura, quae cantus humani, quippe intervallati, sunt propria: itaque voce quodammodo sum usus.
 
 Liberum autem erit Harmonistae, sententiam depromere suam: quem quisque planeta Modum exprimat propius, extremis hic ipsi assignatis. Ego Saturno darem ex usitatis Septimum vel Octavum, quia si radicalem ejus clavem ponas *G*, perihelius motus ascendit ad *h*: Jovi Primum vel Secundum; quia aphelio ejus motu ad *G* accommodato, perihelius ad *b* pervenit; Marti Quintum vel Sextum; non eo tantum, quia fere Diapente assequitur, quod intervallum commune est omnibus modis:

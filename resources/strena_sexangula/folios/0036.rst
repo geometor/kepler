@@ -1,0 +1,21 @@
+:folio: 0036
+:page: 14
+:signature: B3v
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Hypothesis of Three Crossed Diameters (p. 14)
+:language: la
+:kind: body
+:status: ok
+
+Cum itaque causa externa, frigus, haec efficere nequeat: internam aliquam esse necesse est, vaporisque vel comitem vel alio quocumque modo propriam?
+
+At haec perpendentem subiit admiratio, cur radii non potius in omnem ambitum sphaericum disponantur? Cur si internus calor est huius rei author, in plana tantummodo superficie operatur: qui undiquaque aequaliter se habet, non vero in sola plana superficie vaporis inest?
+
+Dum in his luctor meditationibus, dum ratio postulat radios in omnem ambitum distributos, incidit quod alias saepe cum admiratione spectavi, stellulas huiusmodi non primo statim casus momento sterni super planitiem, sed particulis nonnullis sublimes teneri, denique temporis mora subsidere in planiciem. Ex illa ratiocinatione veluti patre, & ex hac experientia veluti matre, nata est mihi opinio ista: stellulas istas inter cadendum trinis constare villosis diametris, decussatim ad unum punctum coaptatis, sex extremitatibus in orbem aequaliter distributis, ita ut tribus tantum villosis radiis incidant, reliquis trinis, (qui sunt incidentium oppositi in iisdem rectis diametris,) in sublimi stent, donec flexis iis, quibus stellula sustinebatur, reliqui hactenus sublimes, in eandem planiciem cum prioribus, intermediis locis defluant.
+
+Huius opinionis vim prosequar per totum, postea demum an vera sit examinabo: ne fortassis importuna vanitatis detectio me prohibeat, quod institui, verba de re Nihili facere.
+
+Hoc igitur in causa positum esto, quacunque causa sit horum sex radiorum, eam undique aequaliter fusam esse in omnes plagas: ut si frigus est causa senum radiorum, frigus igitur singulas vaporis portiunculas circumstare aequaliter, aut aequalibus certe intervallis undique: Sin calor internus, & hunc in omnes sphaerae plagas ex uno, & eodem centro operari.
+
+At sic nondum discussa sed translata est quaestio. Nam nondum patet, quare non quinque vel septem, sed omnino sex villosi radii coaptentur ex eodem centro?

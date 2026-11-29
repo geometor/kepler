@@ -1,0 +1,23 @@
+Folio 0036 (Page 14, Sig. B3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0035.rst``): Page 13 — rejects external cold alone (catchword ``Cum``).
+- **Current Folio** (``0036.rst``): Page 14 (running header ``DE NIVE``, catchword ``Et``). Introduces Kepler's playful interim hypothesis ("opinio Nihili") that falling snow stars are 3D structures of three orthogonal feathered diameters resting on three points before collapsing flat.
+- **Following Folio** (``0037.rst``): Page 15 — identifies the three orthogonal diameters as the octahedral skeleton (``τὸ σκελετὸν Octaedri``).
+
+Printed Marginalia (1611)
+-------------------------
+
+- Left margin, upper-middle: ``Nihili opinio.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations & Orthography (1611 Print)**:
+  - ``deniq́;`` → ``denique``
+  - ``incidētiū`` → ``incidentium``
+  - ``radÿ`` / ``radÿs`` → ``radii`` / ``radiis``, ``subÿt`` → ``subiit``, ``ÿsdem`` → ``iisdem``, ``ÿs`` → ``iis``, ``intermedÿs`` → ``intermediis``
+  - Preserved 1611 spelling alternation ``planitiem`` (line 11) / ``planiciem`` (lines 12, 20) faithfully.

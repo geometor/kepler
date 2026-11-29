@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 842" width="456" height="842" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0032.g1" data-folio="0032" data-graphic="g1" role="img" aria-label="Strena (1611, p. 10) — Triangular Close-Packed Pyramid Tiers A through E">
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <rect x="16" y="14" width="424" height="812" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.2" opacity="0.45"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
+    <!-- Tier A (1 sphere) -->
+    <circle class="geom-circle" cx="214.00" cy="94.00" r="22.00" fill="none" stroke-width="2.0" data-ref="A"/>
+    <!-- Tier B (3 spheres) -->
+    <circle class="geom-circle" cx="212.00" cy="180.00" r="21.00" fill="none" stroke-width="2.0" data-ref="B"/>
+    <circle class="geom-circle" cx="191.00" cy="216.37" r="21.00" fill="none" stroke-width="2.0" data-ref="B"/>
+    <circle class="geom-circle" cx="233.00" cy="216.37" r="21.00" fill="none" stroke-width="2.0" data-ref="B"/>
+    <!-- Tier C (6 spheres) -->
+    <circle class="geom-circle" cx="214.00" cy="292.00" r="20.50" fill="none" stroke-width="2.0" data-ref="C"/>
+    <circle class="geom-circle" cx="193.50" cy="327.51" r="20.50" fill="none" stroke-width="2.0" data-ref="C"/>
+    <circle class="geom-circle" cx="234.50" cy="327.51" r="20.50" fill="none" stroke-width="2.0" data-ref="C"/>
+    <circle class="geom-circle" cx="173.00" cy="363.01" r="20.50" fill="none" stroke-width="2.0" data-ref="C"/>
+    <circle class="geom-circle" cx="214.00" cy="363.01" r="20.50" fill="none" stroke-width="2.0" data-ref="C"/>
+    <circle class="geom-circle" cx="255.00" cy="363.01" r="20.50" fill="none" stroke-width="2.0" data-ref="C"/>
+    <!-- Tier D (10 spheres) -->
+    <circle class="geom-circle" cx="212.00" cy="436.00" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="191.50" cy="471.51" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="232.50" cy="471.51" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="171.00" cy="507.01" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="212.00" cy="507.01" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="253.00" cy="507.01" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="150.50" cy="542.52" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="191.50" cy="542.52" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="232.50" cy="542.52" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <circle class="geom-circle" cx="273.50" cy="542.52" r="20.50" fill="none" stroke-width="2.0" data-ref="D"/>
+    <!-- Tier E (15 spheres) -->
+    <circle class="geom-circle" cx="216.00" cy="616.00" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="196.50" cy="649.77" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="235.50" cy="649.77" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="177.00" cy="683.55" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="216.00" cy="683.55" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="255.00" cy="683.55" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="157.50" cy="717.32" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="196.50" cy="717.32" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="235.50" cy="717.32" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="274.50" cy="717.32" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="138.00" cy="751.10" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="177.00" cy="751.10" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="216.00" cy="751.10" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="255.00" cy="751.10" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+    <circle class="geom-circle" cx="294.00" cy="751.10" r="19.50" fill="none" stroke-width="2.0" data-ref="E"/>
+  </g>
+  <g data-layer="points" id="points">
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="292.00" y="96.00" text-anchor="middle" dominant-baseline="central" style="font-size: 46px; font-family: Georgia, serif;" data-ref="A">A</text>
+    <text class="geom-label" x="304.00" y="200.00" text-anchor="middle" dominant-baseline="central" style="font-size: 46px; font-family: Georgia, serif;" data-ref="B">B</text>
+    <text class="geom-label" x="312.00" y="352.00" text-anchor="middle" dominant-baseline="central" style="font-size: 46px; font-family: Georgia, serif;" data-ref="C">C</text>
+    <text class="geom-label" x="332.00" y="528.00" text-anchor="middle" dominant-baseline="central" style="font-size: 46px; font-family: Georgia, serif;" data-ref="D">D</text>
+    <text class="geom-label" x="342.00" y="724.00" text-anchor="middle" dominant-baseline="central" style="font-size: 46px; font-family: Georgia, serif;" data-ref="E">E</text>
+  </g>
+</svg>

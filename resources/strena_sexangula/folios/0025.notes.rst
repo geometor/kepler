@@ -1,0 +1,24 @@
+Folio 0025 (Page 3, Sig. A2r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0024.png``): Blank verso of title page (p. [2], sig. A1v).
+- **Current Folio** (``0025.rst``): Page 3 (sig. ``A 2``, catchword ``pro-``), opening of the treatise and dedication to Johann Matthäus Wackher von Wackenfels.
+- **Following Folio** (``0026.rst``): Page 4 — continues mid-sentence (`...nec ab Archimede` / `proditur.`).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Occluded Print Resolved by Context (Library Stamp)**: A circular ink stamp (`UNIVERSITY LIBRARY EDINBURGH CANCELLED`) and surrounding oval Latin shelf stamp partially obscure two words in lines 5–6 of the heading: ``Equ[item] Auratum`` and ``Phil[oso]phorum``. Both readings are certain from standard Neo-Latin titulature and confirmed by Frisch *Opera Omnia* VII, p. 715.
+- **Manuscript Shelfmark**: Early hand at top margin writes ``C.y.c.7`` above the page number ``3``.
+- **Ornamental Initial & Headpiece**: Decorative woodcut headpiece (`0025.g1.png`, `bbox: [126, 198, 1228, 266]`) and floral woodcut drop-cap ``C`` opening ``CVM non sim nescius``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``paruū`` → ``parvum`` (nasal bar over ``u``)
+  - ``vnaquaq́;`` → ``unaquaque`` (enclitic ``-que`` abbreviation ``q́;``)
+  - ``Myriadumq́;`` → ``Myriadumque``
+  - ``S. C. Maiest.`` (*Sacrae Caesareae Maiestatis*), ``D.`` (*Dominum*), ``&c.`` (*et cetera*) retained as standard Neo-Latin honorific abbreviations.
+- **Orthographic Regularizations**:
+  - ``Mecœnatem`` → ``Maecenatem`` (1611 print uses ``e`` + ``œ``), ``MATTHÆVM`` → ``Matthaeum``, ``precij`` → ``precii``, ``vnus``/``vno`` → ``uno``, long-s ``ſ`` → ``s``, grave accents (`quantò`, `minimè`, `penè`, `verùm`, `verò`, `à`, `anteà`, `planè`) removed in normalized Latin text.
+- **Cross-Folio Continuity**: Ends mid-sentence (`nec ab Archimede`); catchword ``pro-`` anticipates ``proditur.`` opening folio ``0026`` (p. 4).

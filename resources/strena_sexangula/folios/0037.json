@@ -1,0 +1,21 @@
+{
+  "folio": "0037",
+  "page": "15",
+  "section": "04_sec_04",
+  "title": "3x3 Cubic Vapor-Sphere Contact Lattice (p. 15)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0037.g1.png",
+      "svg_file": "0037.g1.svg",
+      "bbox": [
+        122,
+        1530,
+        178,
+        206
+      ],
+      "caption": "3\u00d73 cubic vapor-sphere lattice with orthogonal cross-diameters (p. 15, fol. 0037)."
+    }
+  ]
+}

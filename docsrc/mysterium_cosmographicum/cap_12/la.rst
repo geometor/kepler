@@ -40,18 +40,6 @@ Esto proposita fides aliqua, eiusque sonus Γ ut. Igitur quot occurrunt voces a 
       :alt: Vectorisatio calibrata (.euclid-graphic): Monochordum harmonicum et aspectus planetarum (Tubingae 1596, p. 40)
       :caption: Vectorisatio calibrata (0050.g1.svg): Editio princeps (Tubingae 1596, p. 40, fol. 0050): Monochordum et consonantiae musicae.
 
-.. raw:: html
-
-   <div class="kepler-cad-studio" data-scene="harmonices_monochord_studio">
-     <iframe class="kepler-audio-iframe" src="../../_static/harmonices-mundi-studio.html?embed=1&amp;tab=monochord" title="Monochordum Harmonicum et Polygona Scibilia (1596 / 1619)" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Monochordum Harmonicum (fol. 0050 &amp; 0297)</strong> · Chordae divisiones per figuras scibiles et inscibiles</span>
-       <span>
-         <a href="../../_static/harmonices-mundi-studio.html?tab=monochord" target="_blank" rel="noopener">Aperire Studio ↗</a>
-       </span>
-     </div>
-   </div>
-
 Vide nunc et ipsas harmonias, et fidium proportiones in numeris: ubi Nota ima significat vocem integrae fidis; suprema, vocem partis brevioris; media, vocem partis longioris; Numerus imus indicat in quot partes fides dividenda sit; reliqui, longitudines partium.
 
 Atque hae solae voces mihi naturales videntur, propterea quod habent indubitatum numerum. Caeterae voces non possunt certa proportione ad iam positas exprimi. Nam vocem F fa ut, aliam ex C sol fa ut, desuper, aliam ex B mi molli inferius elicies, utcunque hae duae perfectae quintae esse videantur. Sed ad rem. Prima et secunda concordia quodammodo sociae sunt; sic etiam quinta et sexta. Cum enim imperfectae omnes sint: binae semper, una dura, altera mollis, conspirant, ut singulis perfectis quodammodo aequiparentur. Nec admodum diversas divisiones habent. Nam :math:`\frac{1}{6}` et :math:`\frac{1}{5}` sese habent ad invicem, ut :math:`\frac{5}{30}` et :math:`\frac{6}{30}`, quae tantum una trigesima differunt. Sic :math:`\frac{3}{8}` et :math:`\frac{2}{5}` se habent ad invicem, ut :math:`\frac{15}{40}` et :math:`\frac{16}{40}`. Differunt igitur tantum una quadragesima particula.

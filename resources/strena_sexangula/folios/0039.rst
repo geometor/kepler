@@ -1,0 +1,15 @@
+:folio: 0039
+:page: 17
+:signature: C1r
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Formative Center & Six Animal Directions (p. 17)
+:language: la
+:kind: body
+:status: ok
+
+Nihil itaque profecimus, nisi pateat modus, quo calor internus guttam vapidam in tribus diametris, forma octaedrica vel certe sexangula firmet, ut ad eas fiat materiae per condensationem collectio.
+
+Possit aliquis existimare, volitare villosa ista ramenta solitaria, interque cadendum decussatim concurrere fortuito. Verum id falsum est. Non enim perpetuo trina, non in punctis mediis, non ad unum punctum concurrerent. Adde quod villi omnes a centro seu stellae, seu decussationis geminae aversi extrorsum porriguntur pene ut foliola in ramis abiegnis: quod argumento est, in centro nidulari vim formatricem, indeque in omnes plagas aequaliter sese didere.
+
+Sed fortassis haec causa est trium diametrorum, quod totidem sunt diametri plagarum in animalibus? Habent enim superas, inferas, anteriores, posteriores, dexteras, sinistras partes? Si quis hoc dixerit, meae is opinioni appropinquabit, sed praeter opinionem in paradoxa pertrahetur concessione sua. Primum enim consideret, quae natura sit huius caloris, quae similitudinem animalis architectetur in stellula nivis. Deinde videat, cui bono? Quid enim animali commune cum Nive? Nix ad vitam, qua caret, plagis istis opus non habet. Tertio perpendat, ipsas animalis partes, non tam ad figuras geometricas, cubumque, primam solidarum figurarum, velut ad Archetypum suum accommodatas: quam necessitate quadam ad finem obtinendum directas. Prima enim superi & inferi distinctio est a loco, quae est terrae superficies: pedes igitur deorsum vergunt ut contra pondus corporis nitantur, Caput sursum est ut nervos imbre opportuno continue humectet, utque oculi & aures a planitie remotissimi plurimam eius circumferentiam in conspectu habeant, obstaculis remotis, denique ut cibus pondere, potus humore suo praecipitatus in suum locum descendat, neque continua ut in plantis uno loco fixis attractione opus haberet. Altera anticae & posticae distinctio tributa est animantibus ad motus exercendos, qui in recta linea super terrae superficiem tendit a loco ad locum. Itaque duae hae diametri necessario orthogonaliter se mutuo secant, signantque superficiem. At cum animalia non possint esse superficies, sed necessario corpora accipiant: tertiam diametrum dextri & sinistri ex ratione corpulentiae necesse fuit accedere, qua fit animal

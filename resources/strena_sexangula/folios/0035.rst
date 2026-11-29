@@ -1,0 +1,17 @@
+:folio: 0035
+:page: 13
+:signature: B3r
+:book: Strena seu de Nive Sexangula
+:section: 04_sec_04
+:title: Section IV — Cold as Privation & Window Hoarfrost (p. 13)
+:language: la
+:kind: body
+:status: ok
+
+tura quaedam ut Medicorum Calor? Videbatur enim esse mera privatio, cui neque mens, sexanguli fabricatrix, nec omnino operatio ulla propria.
+
+Sed ne misceamus quaestiones, maneat frigori condensatio: potuit condensatio fieri, ut videtur, in formam globosam rectius. Imo si consideretur frigus late fusum, & vapor illi superficietenus occurrens, magis est consentaneum, ut condensatio fiat in formam omnino planam, superficiei similem & eam quorumcunque terminorum. Ut si tota vaporis extima superficies ex frigore densitatem, ex densitate pondus, ex pondere casum, ex casu comminutionem in frustula seu bracteas nancisceretur: utique non omnes bracteae, quin imo paucissimae, ac nescio an ullae evadent sexangulae, praesertim radiis adeo concinne striatis.
+
+Admonebant istae striae rei illius quae contingit in Hypocaustis vapidis, brumali rigore pertusas fenestras obsidente. Luctantur circa illas angustias frigidus aer & vapor. Quoties enim sese mutuo contingunt, calor superiora petit, frigus inferiora. Est enim in calido dilatatio materiae, in frigido densitas & pondus, pellitque calida sursum. Vapore igitur confertim exire nitente, fit fuga vacui, ut & frigidus aer confertim irrumpat, unde limbi patentis fenestrae vel rimulae frigidissimi efficiuntur. Ad eos limbos quicquid appellit vaporis, continuo gelatur succeditque in illam materiam frigus aeque magnum, ut quicquid porro vaporis ad hanc appellit pruinam, & ipsum geletur, appositione continua, intercedente tamen seseque introrsum insinuante rectis lineis aere frigido: qua alternatione ingressus, & egressus, illae pruinosae vaporis consistentiae, strias sortiuntur & acutos radios.
+
+Nihil ad hoc instar de figuratione nivulae nostrae dici potest: Nam quinam hic ingressus, qui exitus, quae angustiae, quae lucta in patentissimis aeris campis? Concessero inter cadendum ex alto per vapidum aerem fieri aliquam ad villos appositionem a contingentibus vaporibus. At quare sex locis, quodnam senarii principium? quis capitellum antequam caderet in sex effigiavit cornua frigida? Quae causa statuens in illa superficie iam iam condensanda sex puncta, ad quae seni circumradii connectantur?

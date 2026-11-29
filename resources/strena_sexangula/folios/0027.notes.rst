@@ -1,0 +1,26 @@
+Folio 0027 (Page 5, Sig. A3r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0026.rst``): Page 4 — ends complete paragraph ``...D. Iessenius anatomicus.`` (catchword ``Talia``).
+- **Current Folio** (``0027.rst``): Page 5 (running header ``SEXANGVLA.``, sig. ``A 3``, catchword ``inter``).
+- **Following Folio** (``0028.rst``): Page 6 — continues mid-sentence (`...cum quodam nuper, primum` / `inter nos convenit...`).
+
+Printed Marginalia (1611)
+-------------------------
+
+- Right margin alongside ``Sed ad rem veniamus...``: ``Stellulæ niuales.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Printer's Typo**: Line 7–8 prints ``figuratam ta- / mem`` (``tamem`` with final ``m`` instead of ``n``); emended to ``tamen``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``inscitiæq́;`` → ``inscitiaeque``
+  - ``ibiq́;`` → ``ibique``
+  - ``cōfusa`` → ``confusa`` (nasal bar over ``o``)
+  - ``varioq́;`` → ``varioque``
+- **Orthographic Regularizations**: ``VVackherio`` (double-V printed for ``W``) → ``Wackherio``, ``ingenij`` → ``ingenii``, ``radijs`` → ``radiis``, ``cælo`` → ``caelo``, ``etſi`` (line 14 ``etſi ſapis`` = ``et si sapis``), ``Imò`` → ``Imo``, ``æquè`` → ``aeque``, long-s ``ſ`` → ``s``.
+- **Cross-Folio Continuity**: Ends mid-sentence (``primum``); catchword ``inter`` links directly into folio ``0028`` (p. 6).

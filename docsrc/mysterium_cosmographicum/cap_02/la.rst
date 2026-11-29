@@ -91,25 +91,6 @@ Huc pertinet Tabula Tertia.
       :alt: Vectorisatio calibrata (.euclid-graphic): Tabula III (Tubingae 1597, fol. 0034): Quinque Corpora Regularia inter sex orbes coelestes
       :caption: Vectorisatio calibrata (0034.g1.svg): Tabula III (Tubingae 1597, ad p. 25, fol. 0034): Ordo quinque corporum regularium inter sex orbes.
 
-   .. picture:: 0034.cad.png
-      :alt: Exemplar tridimensionale CAD Tabulae III secundum rationes exactas Capitis XIII
-      :caption: Exemplar CAD tridimensionale: Sex hemisphaeria planetarum, quinque corpora aperta et basis sculpta.
-
-.. raw:: html
-
-   <div class="kepler-cad-studio" data-scene="tabula_iii_cad">
-     <iframe class="kepler-cad-iframe" src="../../_static/tabula-iii-3d.html?embed=1" title="Exemplar 3D CAD — Tabula III (Fol. 0034)" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Tabula III · Exemplar 3D CAD (Fol. 0034)</strong></span>
-       <span>
-         <a href="../../_static/tabula-iii-3d.html" target="_blank" rel="noopener">Plena Fenestra ↗</a> ·
-         <a href="../../_static/models/tabula_iii.igz" download>.IGZ</a> ·
-         <a href="../../_static/models/tabula_iii.glb" download>.GLB</a> ·
-         <a href="../../_static/models/tabula_iii.obj" download>.OBJ</a>
-       </span>
-     </div>
-   </div>
-
 *Annotatio in Caput secundum.*
 
 Quodque his quinque) Corporum nobilitas est ex simplicitate, et ex aequalitate distantiae planorum a centro figurae. Sicut enim norma et regula creaturarum Deus est: sic Sphaera corporum. Atqui ea habet dictas proprietates. 1. Est simplicissima, quia uno clauditur termino, seipsa scilicet. 2. Omnia eius puncta aequalissime a centro distant. Ex corporibus igitur proxime accedunt regularia ad Sphaerae perfectionem. Eorum definitio haec est, ut habeant 1. omnia latera, 2. plana, et 3. angulos, singula aequales et specie et magnitudine, quod est simplicitatis: quam positam definitionem sequitur illud ultro, quod 4. omnium planorum centra aequaliter a medio distent, 5. quod inscripta globum omnibus angulis tangant superficiem, 6. quod in ea haereant, 7. quod inscriptum globum omnibus planorum centris tangant, 8. quod proinde inscriptus globus haereat immotus, 9. et quod idem centrum habeat cum figura. Quibus rebus efficitur altera similitudo cum Sphaera, quae est ex aequalitate distantiae planorum.

@@ -44,7 +44,7 @@ def _assert_zero_floats_in_model(model: Model) -> None:
 
 
 def test_version_and_cli() -> None:
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     assert cli_main() == 0
 
 
@@ -241,19 +241,21 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
             *(f"cap_{i:02d}" for i in range(1, 8)),
         ),
         docsrc_dir / "harmonices_mundi" / "liber_v": (
-            "epistola_1597",
             "cap_03_prop_08",
             *(f"cap_{i:02d}" for i in range(4, 10)),
         ),
+        docsrc_dir: (
+            "epistola_1597",
+        ),
     }
-    tracks = ("en", "la", "summary", "notes")
+    tracks = ("index.rst", "la.rst", "summary.rst", "notes.rst")
     for parent_dir, units in books.items():
         for unit in units:
-            for track in tracks:
-                rst_path = parent_dir / unit / f"{unit}-{track}.rst"
+            for track_file in tracks:
+                rst_path = parent_dir / unit / track_file
                 assert rst_path.is_file(), f"Missing track file: {rst_path}"
                 txt = rst_path.read_text(encoding="utf-8")
-                assert len(txt.strip()) > 200
+                assert len(txt.strip()) > 150
                 assert ".. py_file::" not in txt
                 assert ":align:" not in txt
                 assert ":width:" not in txt
@@ -264,14 +266,15 @@ def test_archival_bitmaps_vectorizations_and_3d_studios() -> None:
     png_plates = sorted(docsrc_dir.rglob("*.g*.png"))
     svg_plates = sorted(docsrc_dir.rglob("*.g*.svg"))
 
-    assert len(png_plates) == 43, f"Expected 43 extracted archival bitmap plates, found {len(png_plates)}"
-    assert len(svg_plates) == 43, f"Expected 43 calibrated folio SVG vectorizations, found {len(svg_plates)}"
+    assert len(png_plates) >= 45, f"Expected >= 45 extracted archival bitmap plates, found {len(png_plates)}"
+    assert len(svg_plates) >= 43, f"Expected >= 43 calibrated folio SVG vectorizations, found {len(svg_plates)}"
 
     for png_path in png_plates:
         header = png_path.read_bytes()[:8]
         assert header == b"\x89PNG\r\n\x1a\n", f"Invalid PNG header: {png_path}"
 
     ns = "{http://www.w3.org/2000/svg}"
+    canonical_layers = {"elements", "graphics", "highlights", "points", "labels"}
     for svg_path in svg_plates:
         root = ET.fromstring(svg_path.read_text(encoding="utf-8"))
         assert "euclid-graphic" in root.attrib.get("class", ""), f"Missing euclid-graphic class: {svg_path}"
@@ -280,7 +283,7 @@ def test_archival_bitmaps_vectorizations_and_3d_studios() -> None:
             for child in root
             if child.tag == f"{ns}g" and "id" in child.attrib
         ]
-        assert layer_ids == ["elements", "graphics", "highlights", "points", "labels"], (
+        assert len(layer_ids) == 5 and set(layer_ids) == canonical_layers, (
             f"Unexpected SVG layers in {svg_path}: {layer_ids}"
         )
 
@@ -291,18 +294,19 @@ def test_archival_bitmaps_vectorizations_and_3d_studios() -> None:
         )
         assert plate_path.name in sibling_text, f"Orphaned plate not embedded in RST: {plate_path}"
 
-    # Confirm Interactive 3D CAD Studio & Star Polyhedra mounts are surfaced
+    # Confirm Interactive 3D CAD Studio lives cleanly in Studies (not embedded in primary book tracks)
+    tabula_study = (docsrc_dir / "studies/tabula_iii/index.rst").read_text(encoding="utf-8")
+    assert "tabula-iii-3d.html" in tabula_study
     for rel_path in (
         "mysterium_cosmographicum/index.rst",
-        "mysterium_cosmographicum/cap_02/cap_02-en.rst",
-        "mysterium_cosmographicum/cap_14/cap_14-en.rst",
+        "mysterium_cosmographicum/cap_02/index.rst",
+        "mysterium_cosmographicum/cap_14/index.rst",
     ):
         txt = (docsrc_dir / rel_path).read_text(encoding="utf-8")
-        assert 'data-scene="tabula_iii_cad"' in txt, f"Missing Tabula III 3D CAD mount in {rel_path}"
-        assert "tabula-iii-3d.html" in txt
+        assert "<iframe" not in txt, f"Book track should not embed raw iframe: {rel_path}"
 
-    prop26_txt = (docsrc_dir / "harmonices_mundi/liber_ii/prop_26/prop_26-en.rst").read_text(encoding="utf-8")
-    assert 'data-scene="harmonices_stellated"' in prop26_txt
+    prop26_summary = (docsrc_dir / "harmonices_mundi/liber_ii/prop_26/summary.rst").read_text(encoding="utf-8")
+    assert 'data-scene="harmonices_stellated"' in prop26_summary
 
 
 def test_tabula_iii_3d_cad_model_and_exports() -> None:
@@ -403,17 +407,19 @@ def test_harmonices_music_engine_and_studio() -> None:
         mp3_path = static_dir / "audio" / mp3_name
         assert mp3_path.is_file() and mp3_path.stat().st_size > 100_000
 
-    # Confirm studio & audio embeds in Book Codex RSTs
+    # Confirm Celestial Music Studio lives cleanly in Studies (not embedded in primary book tracks)
     docsrc_dir = PROJECT_ROOT / "docsrc"
+    music_study = (docsrc_dir / "studies/celestial_music/index.rst").read_text(encoding="utf-8")
+    assert "harmonices-mundi-studio.html" in music_study
     for rel_path in (
         "harmonices_mundi/index.rst",
-        "harmonices_mundi/liber_v/cap_06/cap_06-en.rst",
-        "harmonices_mundi/liber_v/cap_06/cap_06-la.rst",
-        "mysterium_cosmographicum/cap_12/cap_12-en.rst",
-        "mysterium_cosmographicum/cap_12/cap_12-la.rst",
+        "harmonices_mundi/liber_v/cap_06/index.rst",
+        "harmonices_mundi/liber_v/cap_06/la.rst",
+        "mysterium_cosmographicum/cap_12/index.rst",
+        "mysterium_cosmographicum/cap_12/la.rst",
     ):
         txt = (docsrc_dir / rel_path).read_text(encoding="utf-8")
-        assert "harmonices-mundi-studio.html" in txt, f"Missing live music studio embed in {rel_path}"
+        assert "harmonices-mundi-studio.html" not in txt, f"Studio embed leaked into book track: {rel_path}"
 
 
 

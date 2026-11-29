@@ -1,0 +1,21 @@
+{
+  "folio": "0031",
+  "page": "9",
+  "section": "03_sec_03",
+  "title": "Planar Sphere-Packing Orders A & B (p. 9)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0031.g1.png",
+      "svg_file": "0031.g1.svg",
+      "bbox": [
+        108,
+        738,
+        496,
+        424
+      ],
+      "caption": "Planar sphere-packing woodcut: Square order (A) above Triangular close-packed order (B) (p. 9, fol. 0031)."
+    }
+  ]
+}

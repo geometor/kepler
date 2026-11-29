@@ -1,0 +1,26 @@
+Folio 0037 (Page 15, Sig. B4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0036.rst``): Page 14 — poses the question of six feathered radii (catchword ``Et``).
+- **Current Folio** (``0037.rst``): Page 15 (running header ``SEXANGVLA.``, catchword ``Si``). Connects three orthogonal diameters to the octahedral skeleton (``τὸ σκελετὸν Octaedri``) and tests a material-necessity model of cubic vapor-sphere packing illustrated by woodcut ``0037.g1``.
+- **Following Folio** (``0038.rst``): Page 16 — opens ``Si materialiter fieri aliter non posset``.
+
+Graphics & Calibration
+----------------------
+
+- **``0037.g1``** (``0037.g1.png`` / ``0037.g1.svg``, ``bbox [122, 1530, 178, 206]``): Inline 3×3 square-packed grid of vapor spheres with orthogonal horizontal and vertical contact diameters drawn across each circle. Vectorized as a 5-layer calibrated ``.euclid-graphic`` SVG preserving the exact 1611 aspect ratio (``178×206``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1611 Greek Typesetting Error**:
+  - Line 6 prints ``τὸ σκελελὸν`` (typesetter substituted ``λ`` for ``τ``); emended to classical Greek ``τὸ σκελετὸν`` (*skeleton / framework*).
+- **Word Spacing**:
+  - Line 4 prints ``sexangulos`` closed; separated as ``sex angulos`` (*six angles/vertices*) for grammatical clarity alongside ``Octaedron enim habet``.
+- **Expanded Abbreviations (1611 Print)**:
+  - ``minimū`` → ``minimum``, ``intelligēda`` → ``intelligenda``, ``irruēte`` → ``irruente``
+  - ``alÿs`` → ``aliis``
+- **1611 Orthography Preserved**: ``spacia`` (line 25), ``Solae`` (capitalized after ``quarum``).

@@ -1,0 +1,34 @@
+Folio 0028 (Page 6, Sig. A3v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0027.rst``): Page 5 — ends mid-sentence ``...primum`` (catchword ``inter``).
+- **Current Folio** (``0028.rst``): Page 6 (running header ``DE NIVE``, catchword ``ueis``). Spans the close of **Section I** (``sec_01``) and the opening of **Section II** (``sec_02``, marked with ``.. unit-break:: sec_02`` at ``Si ex Geometris quaeras...``).
+- **Following Folio** (``0029.rst``): Page 7 — continues mid-word ``al-`` / ``veis in eodem ordine...``.
+
+Printed Marginalia (1611)
+-------------------------
+
+- Left margin alongside ``Si ex Geometris quaeras...``: ``Apum Alueoli.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1611 Print)**:
+  - ``nō`` → ``non``
+  - ``extrinsecū`` → ``extrinsecum``
+  - ``respōsio`` → ``responsio``
+  - ``foraminū`` → ``foraminum``
+  - ``laterumq́;`` → ``laterumque``
+  - ``quib.`` → ``quibus``
+  - ``efformātur`` → ``efformantur``
+  - ``.n.`` → ``enim`` (line 23: ``Circumstant .n. alueos singulos`` — classical Renaissance Latin abbreviation for *enim*)
+  - ``laterib.`` → ``lateribus`` (twice)
+  - ``cōmunicantes`` → ``communicantes``
+  - ``Fundū`` → ``Fundum``, ``carinā`` → ``carinam``, ``nūcupes`` → ``nuncupes``
+  - ``planeq́;`` → ``planeque``
+  - ``cōsiderandū`` → ``considerandum``, ``geminū`` → ``geminum``, ``cōtraria`` → ``contraria``
+- **Lightly Inked Glyphs Verified**: Line 2 ``e terra`` and ``quodam`` have faint middle impressions on the scan, fully legible in context.
+- **Cross-Folio Hyphenation**: Ends mid-word ``cum senis al-`` (catchword ``ueis``); healed cleanly to ``alveis`` across the page boundary during de-pagination into ``sec_02/la.rst``.
