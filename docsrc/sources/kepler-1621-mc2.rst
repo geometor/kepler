@@ -1,4 +1,4 @@
-:type: reference
+:type: source_record
 :author: Johannes Kepler
 :year: 1621
 :publisher: Erasmus Kempfer / Godefridus Tampachius
