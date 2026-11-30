@@ -14,7 +14,7 @@ Bibliography
 
 Browse the classical, medieval, Renaissance, and contemporary mathematical and astronomical authorities referenced inside **Johannes Kepler's** original treatises. Each record provides standardized citations (*Chicago · MLA · APA · BibTeX*) and automated section backlinks into the English text.
 
-*For archival witnesses and Christian Frisch's critical editions used to transcribe these texts, see :doc:`Sources <../sources/index>`. For post-1630 mathematical developments (Gauss, Poinsot, Wantzel, Coxeter, Penrose, Hales), see :doc:`Concordance <../concordance>`.*
+*For archival witnesses and Christian Frisch's critical editions used to transcribe these texts, see :doc:`Sources <../sources/index>`. For post-1630 mathematical developments (Gauss, Poinsot, Wantzel, Coxeter, Penrose, Hales), see :doc:`Concordance <../concordance/index>`.*
 
 .. reference-directory::
    :sort: year

@@ -62,35 +62,10 @@ Bidirectional concordance mapping propositions and constructions in :person:`Joh
      - ``ptolemy`` *Harmonics*; ``wildberger`` rational laws
      - ``harmonices_geometry.verify_kepler_third_law``
 
-Subsequent Mathematical Lineage (Post-1630)
--------------------------------------------
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
 
-Works written after Kepler's death (1630) that extend, prove, or formalize propositions first stated in his treatises—kept here in the Concordance rather than in Kepler's own :doc:`Bibliography <bibliography/index>`:
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—each record provides standardized citations (*Chicago · MLA · APA · BibTeX*) and automated section backlinks into the English text.
 
-.. _cite-gauss-1801:
-
-* **Gauss (1801)** — Carl Friedrich Gauss, *Disquisitiones Arithmeticae*, Leipzig: Gerhard Fleischer, 1801, Sectio VII, §§335–366. *(Cyclotomic theory characterizing compass-and-straightedge constructible regular polygons, completing Kepler's Harmonices Mundi Book I.)*
-
-.. _cite-poinsot-1810:
-
-* **Poinsot (1810)** — Louis Poinsot, *Mémoire sur les polygones et les polyèdres*, Journal de l'École Polytechnique 10 (1810), pp. 16–48. *(Rediscovers Kepler's two stellated dodecahedra and adds their two duals to form the four Kepler–Poinsot regular star polyhedra.)*
-
-.. _cite-wantzel-1837:
-
-* **Wantzel (1837)** — Pierre Laurent Wantzel, *Recherches sur les moyens de reconnaître si un Problème de Géométrie peut se résoudre avec la règle et le compas*, Journal de Mathématiques Pures et Appliquées 2 (1837), pp. 366–372. *(Proves the impossibility of constructing the regular 7-gon and 9-gon, confirming Kepler's Harmonices Mundi Book I.)*
-
-.. _cite-thompson-1942:
-
-* **Thompson (1942)** — D'Arcy Wentworth Thompson, *On Growth and Form* (2nd ed.), Cambridge University Press, 1942. *(Extends Kepler's Strena on snowflakes, honeycombs, and phyllotaxis into biological morphogenesis; see sister archive ``geometor/thompson``.)*
-
-.. _cite-coxeter-1973:
-
-* **Coxeter (1973)** — H. S. M. Coxeter, *Regular Polytopes* (3rd ed.), New York: Dover Publications, 1973. *(Definitive modern classification of Platonic, Archimedean, and Kepler–Poinsot solids.)*
-
-.. _cite-penrose-1974:
-
-* **Penrose (1974)** — Roger Penrose, *The Role of Aesthetics in Pure and Applied Mathematical Research*, Bulletin of the Institute of Mathematics and its Applications 10 (1974), pp. 266–271. *(Aperiodic five-fold tilings descending from Kepler's Harmonices Mundi Book II pentagonal plane congruences.)*
-
-.. _cite-hales-2005:
-
-* **Hales (2005)** — Thomas C. Hales, *A Proof of the Kepler Conjecture*, Annals of Mathematics 162(3) (2005), pp. 1065–1185 (Flyspeck formal verification, 2014/2017). *(Formal resolution of Kepler's 1611 sphere-packing conjecture from Strena seu de Nive Sexangula.)*
+.. reference-directory::
+   :sort: year

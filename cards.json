@@ -304,7 +304,7 @@
       "description": "Renaissance treatise on the golden ratio and the five Platonic solids illustrated by Leonardo da Vinci’s sixty solidus and vacuus polyhedra.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/de_divina_proportione/compendio/cap_55/0049.g1.svg",
+      "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
       "image_alt": "On the Divine Proportion",
       "facets": {
         "author": "Fra Luca Pacioli",
@@ -460,26 +460,207 @@
         "cite-rheticus-1540"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/coxeter-1973": {
+      "id": "concordance/coxeter-1973",
+      "docname": "concordance/coxeter-1973",
+      "type": "reference",
+      "title": "Coxeter 1973",
+      "url": "https://geometor.github.io/kepler/concordance/coxeter-1973.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Coxeter (1973) — H. S. M. Coxeter, Regular Polytopes (3rd ed.), New York: Dover Publications, 1973. (Definitive modern classification of Platonic, Archimedean, and Kepler–Poinsot solids.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Coxeter 1973",
+      "facets": {
+        "year": "1973",
+        "year_sort": 1973,
+        "year_display": "1973",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "coxeter_1973"
+      },
+      "labels": [
+        "cite-coxeter-1973"
+      ]
+    },
+    "concordance/gauss-1801": {
+      "id": "concordance/gauss-1801",
+      "docname": "concordance/gauss-1801",
+      "type": "reference",
+      "title": "Gauss 1801",
+      "url": "https://geometor.github.io/kepler/concordance/gauss-1801.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Gauss (1801) — Carl Friedrich Gauss, Disquisitiones Arithmeticae, Leipzig: Gerhard Fleischer, 1801, Sectio VII, §§335–366. (Cyclotomic theory characterizing compass-and-straightedge constructible regular…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Gauss 1801",
+      "facets": {
+        "year": "1801",
+        "year_sort": 1801,
+        "year_display": "1801",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "gauss_1801"
+      },
+      "labels": [
+        "cite-gauss-1801"
+      ]
+    },
+    "concordance/hales-2005": {
+      "id": "concordance/hales-2005",
+      "docname": "concordance/hales-2005",
+      "type": "reference",
+      "title": "Hales 2005",
+      "url": "https://geometor.github.io/kepler/concordance/hales-2005.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Hales (2005) — Thomas C. Hales, A Proof of the Kepler Conjecture, Annals of Mathematics 162(3) (2005), pp. 1065–1185 (Flyspeck formal verification, 2014/2017). (Formal resolution of Kepler’s 1611…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Hales 2005",
+      "facets": {
+        "year": "1065",
+        "year_sort": 1065,
+        "year_display": "1065",
+        "edition_year": "2017",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hales_2005"
+      },
+      "labels": [
+        "cite-hales-2005"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Cross-Corpus Geometric Concordance",
-      "url": "https://geometor.github.io/kepler/concordance.html",
+      "url": "https://geometor.github.io/kepler/concordance/",
       "kicker": "GEOMETOR • kepler",
       "description": "Bidirectional concordance mapping propositions and constructions in Johannes Kepler’s Mysterium Cosmographicum (1596/1621), Strena seu de Nive Sexangula (1611), and Harmonices Mundi (1619) to sister repositories across the GEOMETOR canon…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
       "image_alt": "Cross-Corpus Geometric Concordance",
       "labels": [
-        "kepler-concordance",
-        "cite-gauss-1801",
-        "cite-poinsot-1810",
-        "cite-wantzel-1837",
-        "cite-thompson-1942",
-        "cite-coxeter-1973",
-        "cite-penrose-1974",
-        "cite-hales-2005"
+        "kepler-concordance"
+      ]
+    },
+    "concordance/penrose-1974": {
+      "id": "concordance/penrose-1974",
+      "docname": "concordance/penrose-1974",
+      "type": "reference",
+      "title": "Penrose 1974",
+      "url": "https://geometor.github.io/kepler/concordance/penrose-1974.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Penrose (1974) — Roger Penrose, The Role of Aesthetics in Pure and Applied Mathematical Research, Bulletin of the Institute of Mathematics and its Applications 10 (1974), pp. 266–271. (Aperiodic five-fold…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Penrose 1974",
+      "facets": {
+        "year": "1974",
+        "year_sort": 1974,
+        "year_display": "1974",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "penrose_1974"
+      },
+      "labels": [
+        "cite-penrose-1974"
+      ]
+    },
+    "concordance/poinsot-1810": {
+      "id": "concordance/poinsot-1810",
+      "docname": "concordance/poinsot-1810",
+      "type": "reference",
+      "title": "Poinsot 1810",
+      "url": "https://geometor.github.io/kepler/concordance/poinsot-1810.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Poinsot (1810) — Louis Poinsot, Mémoire sur les polygones et les polyèdres, Journal de l’École Polytechnique 10 (1810), pp. 16–48. (Rediscovers Kepler’s two stellated dodecahedra and adds their two duals to…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Poinsot 1810",
+      "facets": {
+        "year": "1810",
+        "year_sort": 1810,
+        "year_display": "1810",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "poinsot_1810"
+      },
+      "labels": [
+        "cite-poinsot-1810"
+      ]
+    },
+    "concordance/thompson-1942": {
+      "id": "concordance/thompson-1942",
+      "docname": "concordance/thompson-1942",
+      "type": "reference",
+      "title": "Thompson 1942",
+      "url": "https://geometor.github.io/kepler/concordance/thompson-1942.html",
+      "subtitle": "Sir D’Arcy Wentworth Thompson (Cambridge, 1917)",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Thompson (1942) — D’Arcy Wentworth Thompson, On Growth and Form (2nd ed.), Cambridge University Press, 1942. (Extends Kepler’s Strena on snowflakes, honeycombs, and phyllotaxis into biological morphogenesis…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_nautilus_chambered_spiral.svg",
+      "image_alt": "On Growth and Form",
+      "facets": {
+        "author": "Sir D’Arcy Wentworth Thompson",
+        "year": "1942",
+        "year_sort": 1942,
+        "year_display": "1942",
+        "site_url": "https://geometor.github.io/thompson/growth_and_form/",
+        "github_url": "https://github.com/geometor/thompson",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "thompson_1942"
+      },
+      "labels": [
+        "cite-thompson-1942"
+      ]
+    },
+    "concordance/wantzel-1837": {
+      "id": "concordance/wantzel-1837",
+      "docname": "concordance/wantzel-1837",
+      "type": "reference",
+      "title": "Wantzel 1837",
+      "url": "https://geometor.github.io/kepler/concordance/wantzel-1837.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Wantzel (1837) — Pierre Laurent Wantzel, Recherches sur les moyens de reconnaître si un Problème de Géométrie peut se résoudre avec la règle et le compas, Journal de Mathématiques Pures et Appliquées 2 (1837)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Wantzel 1837",
+      "facets": {
+        "year": "1837",
+        "year_sort": 1837,
+        "year_display": "1837",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wantzel_1837"
+      },
+      "labels": [
+        "cite-wantzel-1837"
       ]
     },
     "demos/index": {
@@ -13533,6 +13714,9 @@
           "Latin"
         ]
       },
+      "bib": {
+        "citation_key": "kepler_1596_mysterium"
+      },
       "labels": [
         "cite-kepler-1596-mc",
         "source-kepler-1596-mysterium"
@@ -13559,6 +13743,9 @@
         "languages": [
           "Latin"
         ]
+      },
+      "bib": {
+        "citation_key": "kepler_1611_strena"
       },
       "labels": [
         "cite-kepler-1611-strena",
@@ -13587,6 +13774,9 @@
           "Latin",
           "Greek"
         ]
+      },
+      "bib": {
+        "citation_key": "kepler_1619_harmonices"
       },
       "labels": [
         "cite-kepler-1619-hm",
@@ -14151,14 +14341,14 @@
     "cite-pappus-synagoge-v": "bibliography/pappus-synagoge-v",
     "cite-proclus-in-euclidem": "bibliography/proclus-in-euclidem",
     "cite-rheticus-1540": "bibliography/rheticus-1540",
-    "kepler-concordance": "concordance",
-    "cite-gauss-1801": "concordance",
-    "cite-poinsot-1810": "concordance",
-    "cite-wantzel-1837": "concordance",
-    "cite-thompson-1942": "concordance",
-    "cite-coxeter-1973": "concordance",
-    "cite-penrose-1974": "concordance",
-    "cite-hales-2005": "concordance",
+    "cite-coxeter-1973": "concordance/coxeter-1973",
+    "cite-gauss-1801": "concordance/gauss-1801",
+    "cite-hales-2005": "concordance/hales-2005",
+    "kepler-concordance": "concordance/index",
+    "cite-penrose-1974": "concordance/penrose-1974",
+    "cite-poinsot-1810": "concordance/poinsot-1810",
+    "cite-thompson-1942": "concordance/thompson-1942",
+    "cite-wantzel-1837": "concordance/wantzel-1837",
     "unit-5-harmonices-liber-v-en": "epistola_1597/index",
     "hm-epistola_1597-en": "epistola_1597/index",
     "hm-epistola_1597": "epistola_1597/index",
