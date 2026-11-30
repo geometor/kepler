@@ -2,15 +2,13 @@
 :canonical_id: I.Def. XXVI
 :order: 27
 :folio: harmonices_mundi:0033
+:folios: harmonices_mundi:0033, harmonices_mundi:0034
 
 .. _hm-liber-i-def_26-en:
 .. _hm-liber-i-def_26:
 
 Definition XXVI: Extreme and Mean Ratio (The Divine Proportion)
 ===============================================================
-
-.. folio:: harmonices_mundi:0033
-   :page: p. 15
 
 These things could also have sufficed for us in establishing the degrees of Demonstrations by which the sides of the figures necessary to us for Harmonics are distinguished, were it not that to certain of the lines already reviewed there accrue still other properties—nay, were not the properties reviewed thus far forestalled by other, nobler ones, by which the degrees of scientific Demonstrations are crowned.
 
@@ -19,9 +17,6 @@ We have come to composition and subtraction, where we took the lines to be compo
 For just as in the fourth degree (Definition XV) two straight lines by their joint operation formed a plane from which, when reduced to a square, was born the line called *Mese*, so now two straight lines, the Whole and one part, form the other part itself by subtracting, or two parts form the whole by adding. There the forming lines were commensurable with one another in power only; here, commensuration being set aside, there succeeds identity of proportion between whole and parts. There similarity of proportion held between the lesser and the line to be made, and between the line to be made and the greater; here too there is similarity of proportion between the two lines to be made, and between one of them and the proposed whole in subtraction, while in composition between one of the lines to be made and the proposed line, and between the proposed line and the other line to be made. There, therefore, two lines being given, a Rectangle was given equal to the square of the line to be made, and thus the plane preceded the line; here, on the contrary, once the two lines to be made are formed, there follows at last equality between the Rectangle of the extremes and the square of the Mean, by Euclid VI.17 and II.11.
 
 There the forming lines had squares commensurable with the square of the proposed Straight line; here Euclid teaches (Book VI, Prop. 30) both to take a square commensurable with the square of the proposed line—namely five-fourths of it—and from the side of this square to take away half of the proposed line, so that there may remain the part to be set off in the proposed line; and when that part was taken away from the proposed line, the other required part was left (or when added to the whole, a third required line also arose). On so many counts these parts appear worthy to be reckoned to the fourth degree.
-
-.. folio:: harmonices_mundi:0034
-   :page: p. 16
 
 Yet in this point a line—whatever line that proportion shall have possessed—is rendered nobler than the *Mese* itself: because the *Mese* depends upon the proposed Expressible line by a longer chain composed of four links, whereas the parts of this line rest upon their own proportion, which they hold immediately to the proposed Expressible line itself. And hence it comes about that of *Mesae* there can be many, all standing at the same degree of distance from the Expressible, whereas the greater part of the Expressible line in this proportion is one alone, and indeed for every line after the Expressible, one singular part. On which account its demonstration is in a certain way equated to the first degree.
 

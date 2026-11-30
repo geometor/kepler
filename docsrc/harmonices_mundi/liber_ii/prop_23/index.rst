@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XXIII
 :order: 12
 :folio: harmonices_mundi:0073
+:folios: harmonices_mundi:0073
 
 .. _hm-liber-ii-prop_23-en:
 .. _hm-liber-ii-prop_23:
 
 Proposition XXIII: Two Angles of an Odd-Sided Figure with One of Another
 ========================================================================
-
-.. folio:: harmonices_mundi:0073
-   :page: p. 57
 
 **Proposition XXIII.**
 

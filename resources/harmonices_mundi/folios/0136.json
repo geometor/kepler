@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "score",
       "file": "0136.g1.png",
-      "svg_file": "0136.g1.svg",
+      "svg_file": "",
       "bbox": [
         320,
         256,
         1498,
         983
       ],
-      "caption": "Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720)."
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

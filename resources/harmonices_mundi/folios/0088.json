@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "engraving",
       "file": "0088.g1.png",
-      "svg_file": "0088.g1.svg",
+      "svg_file": "",
       "bbox": [
         320,
         848,
         749,
         1300
       ],
-      "caption": "Archival scan (Linz 1619, Lib. II, p. 64, fol. 0088): Truncated Archimedean solids Nos. 1–7."
+      "caption": "Archival scan (Linz 1619, Lib. II, p. 64, fol. 0088): Truncated Archimedean solids Nos. 1–7.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

@@ -14,7 +14,9 @@
         776,
         1512
       ],
-      "caption": "Archival scan (Linz 1619, Lib. IV, p. 135, fol. 0225): Figura I (Diameter / Opposition 180°) & Figura II (Square 90° reciprocally inscribed)."
+      "caption": "Archival scan (Linz 1619, Lib. IV, p. 135, fol. 0225): Figura I (Diameter / Opposition 180°) & Figura II (Square 90° reciprocally inscribed).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

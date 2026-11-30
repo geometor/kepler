@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XVIII
 :order: 6
 :folio: harmonices_mundi:0069
+:folios: harmonices_mundi:0069
 
 .. _hm-liber-ii-prop_18-en:
 .. _hm-liber-ii-prop_18:
 
 Proposition XVIII: Only Three Plane Figures Fill a Plane by One Species
 =======================================================================
-
-.. folio:: harmonices_mundi:0069
-   :page: p. 51
 
 **Proposition XVIII.**
 

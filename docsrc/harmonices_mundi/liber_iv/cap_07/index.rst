@@ -2,15 +2,13 @@
 :canonical_id: IV.Cap. VII
 :order: 8
 :folio: harmonices_mundi:0247
+:folios: harmonices_mundi:0247, harmonices_mundi:0248, harmonices_mundi:0249, harmonices_mundi:0250, harmonices_mundi:0251, harmonices_mundi:0252, harmonices_mundi:0253, harmonices_mundi:0254, harmonices_mundi:0255, harmonices_mundi:0256, harmonices_mundi:0257, harmonices_mundi:0258, harmonices_mundi:0259, harmonices_mundi:0260, harmonices_mundi:0261, harmonices_mundi:0262, harmonices_mundi:0263, harmonices_mundi:0264, harmonices_mundi:0265, harmonices_mundi:0266
 
 .. _hm-liber-iv-cap_07-en:
 .. _hm-liber-iv-cap_07:
 
 Chapter VII: Epilogue on Sublunary Nature and Earth's Meteoric Soul
 ===================================================================
-
-.. folio:: harmonices_mundi:0247
-   :page: p. 157
 
 **CHAPTER VII.**
 
@@ -33,9 +31,6 @@ set over the motions of the stars, generation of the elements, preservation of l
 They made this distinct from Mind: both because Mind is simple, whereas that Soul is manifold in its faculties; and because the Ideas of all sensible things are in Mind primarily through itself, pure and identical, whereas in Soul they are secondarily, on account of Mind, and received from it, inclining more toward matter:
 whence, employing a distinction of names, they called the Intellectual or Mental ones PARADIGMS, and the Animative ones IMAGES of those Paradigms. The sum comes to this, that any Christian may most easily understand God the creator for the Platonic Mind, and the Nature of things for the Soul.
 
-.. folio:: harmonices_mundi:0248
-   :page: p. 158
-
 By what winds of contemplation especially they were driven to arrive at these dogmas, I leave to others to examine: I shall speak of myself. And first indeed, concerning the Soul of the whole universe, though I do not oppose it, I shall nevertheless say nothing in this Book IV:
 for it seems (if there is any such) to reside in the center of the World, which for me is the Sun, and thence to be propagated into its whole amplitude *[In the margin: See the Epilogue of Book V.]* by the commerce of rays of light, which are in place of Spirits in an animal body.
 
@@ -50,12 +45,7 @@ when the Sun lacks chisels, gouges, axes, and all bodily instruments. How much m
 and indeed a *joyful* one, that is, one perceiving what is done to her with pleasure, and aiding her husband with a fitting motion: all which are signs of LIFE, and presuppose a Soul in the passive body. *[In the margin: The primacy of the influx of heaven lies with the sublunary Soul.]*
 For it would not be easy for the Sun, destitute of fit soldiers, to invade this citadel of earth's bowels, unless some soul concurred, sitting within, conspiring with the enemy, and opening the gates to him. You see most of those who grant even the least to Astrology suffering from neglect of this consideration, as from a lethargy:
 to such a degree that when I arose, demonstrating the manner in which weather changes follow from an Aspect, a celebrated man stood forth who, to refute me, contended with great asseveration *[In the margin: Matter of rains from the Earth.]* that the matter of rains (which above at fol. 134 we laughed at even in the crowd)
-was celestial: nor yet, even so, did he teach how it comes about that, since the rays of the planets always meet on Earth, rains fall then rather if the rays of two
-
-.. folio:: harmonices_mundi:0249
-   :page: p. 159
-
-Planets make an angle of 60 degrees than if 59 or 61.
+was celestial: nor yet, even so, did he teach how it comes about that, since the rays of the planets always meet on Earth, rains fall then rather if the rays of two Planets make an angle of 60 degrees than if 59 or 61.
 
 But I, before all else, resolved that the fourteen books of Giovanni Pico della Mirandola, Count, against Astrology must be read by me, and the reasons which he opposed to each chapter examined: whereby it came about that I was not only confirmed in condemning very many superstitions,
 but also in certain matters a new light dawned upon me; while, weighing the force of his objections with strained mind, I looked more deeply into the thing itself. In fine, that book, by refuting some things, made me give credit to those things from which earlier the astrologers, by defending them, had drawn away my credit.
@@ -69,12 +59,7 @@ For most of the objections which Pico della Mirandola brought against aspects, I
 whereas they jar if they are in septuple or sesquisexta. Since therefore the thing that distinguishes the triple from the septuple must be Rational, namely the Soul set over hearing, so too in the business of Radiations there must be a Rational creature that discerns between subtenses of 60 degrees and those of 59 or 61;
 whether it uses discourse for this, like a man understanding Geometry, or has it from a concreated instinct alone, like the forms of plants, which guard and always construct the certain number of petals entrusted to them from the origin of things. Here there is no force of mixture,
 as if weighed out to medical measures, nor any of bodily instruments; nor do sounds delight or rays animate because they are so tempered together—as when cold is mixed with hot until a quality results answering to a body about to wash—for in such mixtures the best temperature is wont to be single,
-and all the rest approach it according to more and less. But among configurations
-
-.. folio:: harmonices_mundi:0250
-   :page: p. 160
-
-and among the intervals of sounds, there are several boundary marks, and in these marks alone lies the ratio of Consonances on the one side, and of Aspects on the other;
+and all the rest approach it according to more and less. But among configurations and among the intervals of sounds, there are several boundary marks, and in these marks alone lies the ratio of Consonances on the one side, and of Aspects on the other;
 *[In the margin: They are not natural.]* if you depart even a little from those marks, the ratio immediately perishes utterly. For as soon as the Sun, for example, has passed the quartile of Saturn, all stimulation of Nature cools down, and ceases for thirty whole days (as regards the rays of Saturn and the Sun)
 until the Sun comes to the Trine of Saturn; then again tempests are stirred up on a single day, and cease again once it is passed. Not such are the alterations of bodies, which occupy the whole time from beginning to end, never intermitting, but growing with the increase of the cause and with time,
 and subsiding again when it is diminished. In one word, as a line stands to a Number, so commonly known bodily commotions stand to these goads of configurations. *[In the margin: But Animative.]* If anyone weighs these things diligently, he will be able with no difficulty to conclude with himself
@@ -90,12 +75,7 @@ and even his own very senses, when he daily sees, as rains impend, mountain peak
 Here that very thing greatly confirmed me which could have deterred someone else; namely, *[In the margin: fol. 155. Aspects often ineffectual.]* that the commotions of Tempests do not always answer to Aspects by the rule; but the earth now and then seems sluggish and stubborn: at another time (namely after heavy and lasting configurations) exasperated,
 it indulges in evaporations even without a continuation of aspects. For Earth is not such an animal as a Dog, prompt at every nod, but such as an Ox or Elephant, slow to anger, and so much the more violent when inflamed.
 
-When this analogy succeeded, it made me pursue it further
-
-.. folio:: harmonices_mundi:0251
-   :page: p. 161
-
-comparing also the bodies of Living things with the body of the Earth: I saw that nearly all things which, coming from an animal's body, testify that a soul is in it, come also from the Earth's body. *[In the margin: Works of the Earthly Soul.]* For as a body brings forth hairs on the skin's surface,
+When this analogy succeeded, it made me pursue it further comparing also the bodies of Living things with the body of the Earth: I saw that nearly all things which, coming from an animal's body, testify that a soul is in it, come also from the Earth's body. *[In the margin: Works of the Earthly Soul.]* For as a body brings forth hairs on the skin's surface,
 so the earth brings forth plants and trees, and among them lice are born there, here caterpillars, cicadas, and various insects and sea monsters; and as the body produces tears, mucus, and earwax, and sometimes gum from pustules on the face, so the Earth produces amber and bitumen; and as the bladder pours out urine,
 so the mountains pour out rivers; and as the body produces excrement of a sulfurous odor, and blasts of wind which can even be set aflame, so the Earth produces Sulfur, subterranean fires, thunders, lightnings; and as in the veins of a living thing blood is generated, and with it sweat cast out of the body,
 so in the veins of the earth are generated Metals and minerals, and rain-bearing vapor.
@@ -112,9 +92,6 @@ Now to assign a Soul to the Earth with all the greater confidence,
 I was moved also by other things which, repeated throughout my other books, I gathered into a bundle in the *Epitome of Copernican Astronomy*, fol. 125: chiefly this, that there is a formative faculty in the bowels of the Earth, which, after the manner of a pregnant woman,
 expresses in fissile stones human things happening outside, as if it saw them—*[In the margin: Imagination of the Earth's Soul.]* such as Soldiers, Monks, Pontiffs, Kings, and whatever is in men's mouths, new and unwonted garments. This indeed more rarely; that perpetually, *[In the margin: Geometry in gems.]*
 that in gems and fossils it expresses the five regular Geometric bodies: for the work testifies of the workman. To these let him who follows Copernicus add *[In the margin: Motion of its own body.]* the daily, perpetual, and most equable revolution of the Earth's globe: which he will most rightly reckon among the offices of this Soul.
-
-.. folio:: harmonices_mundi:0252
-   :page: p. 162
 
 *[In the margin: In the Earth a sense of Touch.]* What of this too, that a certain sense either of touch or of hearing seems to be in the globe of the Earth, by this proof, which is confirmed by the constant tradition of very many provinces:
 if someone, having climbed to the summits of the highest mountains, casts a pebble into the deepest chasms which they have, whence a sound is wont to be aroused, or into a mountain lake (which doubtless also lack a bottom), tempests are straightway stirred up.
@@ -136,9 +113,6 @@ Doubtless the Earth itself, master of this reciprocation—even though it partak
 
 Although perhaps we should more rightly prove some respiration necessary to the Earth from the presence of the Soul, than the Soul from respiration.
 
-.. folio:: harmonices_mundi:0253
-   :page: p. 163
-
 For now, taking it as an established thing that there is a soul in the Earth, let us come to the contemplation of its essence: *[In the margin: The Soul of the Earth is as a flame.]* indeed it is not only some light, such as is that of fires and glowworms, depending on itself and not on illumination from the sun—
 by this proof, that it perceives in some way the luminous rays of the planets—but plainly it seems to be a certain flame (to be nourished, namely, by respiration or drinking in), *[In the margin: Whence subterranean heat.]* by the proof of perpetual and sensible subterranean heat; of which sort none endures in act in bare matter without a soul,
 nor is it even in potency in things going forth from the substance of Animals and plants, unless engendered by a Soul and Forms, which are something fiery. See my *Optics*, fol. 25, 26, 27.
@@ -153,12 +127,7 @@ Although for the principle of its individuation there is required not only the b
 
 Insofar therefore as this Soul bears the idea of the Zodiac Circle, or rather of its center, it also perceives which planet at any time is under which degree of the Zodiac, and measures the angles of the radiations meeting on Earth; and insofar as from the irradiation of the Divine essence
 *[In the margin: fol. 139. fol. 134. 135. 142. The Soul of the Earth knows Aspects by the property of its essence.]* it has received the Geometric ratios of the circle and (by comparison of the circle with certain of its parts) the Archetypal Harmonies—not indeed purely geometric, but overlaid,
-as it were with a kind of sugar of luminous radiations, nay deeply imbued with them—it also judges the measures of angles now recognized, some as Congruous or Harmonic, others as incongruous; *[In the margin: fol. 120. 124. fol. 143.]* finally, insofar as the same soul embraces the ideas of its works (for each
-
-.. folio:: harmonices_mundi:0254
-   :page: p. 164
-
-of which it is as it were a certain operative circle), *[In the margin: Fol. 141. 143.]* it is also always borne into those its works; yet more remarkably then, if these three circles concur and conspire into one, that is, *[In the margin: Perpetual offices of the Soul of the Earth.]* if the soul,
+as it were with a kind of sugar of luminous radiations, nay deeply imbued with them—it also judges the measures of angles now recognized, some as Congruous or Harmonic, others as incongruous; *[In the margin: fol. 120. 124. fol. 143.]* finally, insofar as the same soul embraces the ideas of its works (for each of which it is as it were a certain operative circle), *[In the margin: Fol. 141. 143.]* it is also always borne into those its works; yet more remarkably then, if these three circles concur and conspire into one, that is, *[In the margin: Perpetual offices of the Soul of the Earth.]* if the soul,
 admonished of itself by Aspects, presses on with its work with some excess. For it never ceases from concocting, nor is this concoction ever without smoke and vapor: indeed out of smoke minerals are made *[In the margin: Fol. 130. 131. 132.]* (just as Arsenic hardens out of the fumes of metallic furnaces);
 while out of warm vapor, cooled within the stony crusts of the Earth and condensed into drops, rivers distill to their sources; and out of the same breathing outward above the surface of the Earth, the breathable air, which had fallen down by night gathering into dews, is daily renewed.
 But this work of the Soul of the Earth, though it is perpetual, yet had need of certain excesses in evaporating—not continuous throughout any whole season, but brought back to certain days—*[In the margin: Why excesses by Aspects.]* so that from the abundance of vapors sent out,
@@ -174,12 +143,7 @@ so that thus those continuous increases of rivers are not from snows alone, but 
 that there is a concurrence of celestial causes, of which one is natural, the heat of the Sun, and another rational, the Aspect; and there is also a concurrence of sublunary causes, so that not only does one Zone have more moisture than another, but also in the same climate one region more than another, from its own causes.
 Meanwhile even in the Torrid Zone it can rain more at the time of Aspects than on days free from aspects.
 
-Now this characterization of the earthly Soul which I mentioned in the second place, made by the sensible Zodiac and indeed by the whole sphere of the fixed stars,
-
-.. folio:: harmonices_mundi:0255
-   :page: p. 165
-
-is also confirmed by this: that by the great agreement of all times it is established that if anything new appears in the sky—whether according to the ordinary course of heaven, *[In the margin: Whence Comets and Eclipses have their effects.]* such as rarer conjunctions of several stars, or more notable Eclipses of the Luminaries,
+Now this characterization of the earthly Soul which I mentioned in the second place, made by the sensible Zodiac and indeed by the whole sphere of the fixed stars, is also confirmed by this: that by the great agreement of all times it is established that if anything new appears in the sky—whether according to the ordinary course of heaven, *[In the margin: Whence Comets and Eclipses have their effects.]* such as rarer conjunctions of several stars, or more notable Eclipses of the Luminaries,
 or outside common nature, such as Comets or new fixed stars—at the same time sublunary Nature also is disturbed by unwonted affections; such as a huge and continuous force of rains beyond the measure of aspects, or the opposite drought and parchedness, and earthquakes accompanying them;
 and finally unwonted damps of the air, bringing pestilent catarrhs and other epidemic plagues especially to those places whence they breathe out with greater force, or whither more frequent winds carry them.
 
@@ -194,12 +158,7 @@ Although man's memory is nobler in this, that I am reminded of a remembered thin
 
 Now one difficulty, touched upon above as well, yet lightly, must be resolved, concerning the manner and means of reception. For as to our receiving as men the species of sensible things inward into the Soul, the thing seems ready and plain: for the apertures of the pupils lie open, through which they enter;
 there is the eye, the former of the species; there is the crystalline humor, the temperer of the radiant Pencil *[In the margin: How the soul of the Earth perceives an aspect.]*; there is the Retiform tunic of the optic nerve, the receiver of the picture of external things. Nothing of the kind appears in the body of the earth,
-no eye here by which the Soul of the earth may see the radiations of the Planets and their angles: how then shall it feel light without vision, how
-
-.. folio:: harmonices_mundi:0256
-   :page: p. 166
-
-shall it perceive or receive angles without an instrument?
+no eye here by which the Soul of the earth may see the radiations of the Planets and their angles: how then shall it feel light without vision, how shall it perceive or receive angles without an instrument?
 There is some difficulty, I confess: yet if you look into the matter more deeply, *[In the margin: The true manner of seeing.]* it is common both here and there. Go to my *Optical Part of Astronomy*, page 169; you will see the old complaint, even concerning human sight.
 For although the more diligent Opticians and Anatomical Physicians confess that in that place the manner of seeing was at length most solidly demonstrated by me after so many fruitless attempts of others (although Fr. Aquilonius, whose *[In the margin: Fr. Aquilonius.]* great work on Optics came out four years ago,
 did not see my book, and therefore in the ancient error concerning the manner of vision built in vain a new—and certainly very fair—balcony): nevertheless that manner of seeing does not extend itself beyond the retiform tunic, as far as the humors of the eye are transparent:
@@ -217,12 +176,7 @@ Now since the whole surface of half the terrestrial globe, and indeed all points
 and conversely, although the Soul goes forth to all points of the surface of its body in infinite lines (after the manner of the rays of the Sun, because it too is a certain light, and the commonly celebrated spirits seem to be nothing else than these rectilinear rays and these species of the soul),
 yet there is one single line out of all which tends from the center to that point of the surface which is struck by that single ray of the Planet tending toward the seat of the Soul. Let us suppose therefore that the perception of the rays of one planet consists in this,
 when the onset of the one and the meeting of the other coincide into one geometric straight line: by a most similar example of vision, which is perfect and accurate in the one and only perpendicular, the middle ray of the whole eye.
-Let us also suppose this, which in the *Dioptrics*, Prop. XLV, I inculcated as a singular secret of all sensations: That no sensation is made of a thing
-
-.. folio:: harmonices_mundi:0257
-   :page: p. 167
-
-of the outward thing, except insofar as the sensory organ is affected by that thing. For the Soul, through those outgoings of its own species, has faithful knowledge of all the members of its body, and of those things which arise anew in each of them at any time.
+Let us also suppose this, which in the *Dioptrics*, Prop. XLV, I inculcated as a singular secret of all sensations: That no sensation is made of a thing of the outward thing, except insofar as the sensory organ is affected by that thing. For the Soul, through those outgoings of its own species, has faithful knowledge of all the members of its body, and of those things which arise anew in each of them at any time.
 
 *[In the margin: What sensation is, and how it occurs.]* These things being posited, it follows that if such an impression is made by a Planet upon some point of air as does not tend toward the seat of the soul, but passes beside it, to the side, the soul indeed receives the species of that point
 so affected, through the return of its own species, yet disregards it as a thing of nothing; whereas if such an impression be made upon some point of the air's surface as tends toward the seat of the Soul, this point so affected is also announced to the Soul, and this sensation, as pertaining to the Soul,
@@ -243,12 +197,7 @@ yet most things in these are clearer, and by so much more manifold as these are 
 
 *[In the margin: On Mind, fol. 140, 143, 139, 120, 121, 135, 124, 115, 117.]* Concerning the chief faculty of the soul, which is called Mind,
 beyond those things which I brought forward above in Chapter I from Proclus, the business of Radiations admonishes nothing further that I should say. It is a point, as Mind; it is a circle, as Reasoning; it is an image of the divine countenance; it is Harmony, as to one energy;
-in it are mathematical Ideas and species, through the circle; it gives
-
-.. folio:: harmonices_mundi:0258
-   :page: p. 168
-
-to these, and it gives also to Harmonies, their intellectual Being. All these things let the reader seek from what goes before: here there is no need of more.
+in it are mathematical Ideas and species, through the circle; it gives to these, and it gives also to Harmonies, their intellectual Being. All these things let the reader seek from what goes before: here there is no need of more.
 *[In the margin: Mathematical Genera are otherwise in the mind.]* This one thing I warn concerning Proclus's argumentation: that it does not seem to rest on good examples, when he insists that lines, surfaces, and points must be posited in the soul
 because in sensible things there are no pure and separated surfaces, lines, or points. Yet neither in the Soul is there a pure line subsisting by itself; rather it inheres in a mental surface, of which it is the extremity, no less than in sensible bodily quantities a mere surface inheres in the extremity of a body,
 a mere line in the extremity of a surface, and a mere point at the end of a line: for the BEING of imperfect quantities is TO INHERE IN PERFECT ONES.
@@ -268,12 +217,7 @@ and especially when gathered into one assembly; so that both individuals are inc
 *[In the margin: How warlike tumults come from heaven.]* Thus in warfare you may commonly see battles, fights, invasions, assaults, stormings, tumults, and Panic terrors arise around the times of the Aspects of Mars and Mercury, Jupiter and Mars, the Sun and Mars, Saturn and Mars, etc.:
 *[In the margin: How pestilences work.]* In Epidemic diseases, more people take to their beds, are more grievously tormented, or even die at the time of strong Aspects, Nature namely failing in the struggle with the disease—to which struggle (though not to death) it is incited by the Aspect.
 All these things the heaven itself does not bring about without a medium; rather the vital faculty of the Soul, associating its own works with the celestial Harmonies, holds the primacy in this so-called influx of heaven.
-Clearly this word *Influx* has bewitched certain philosophers, so that
-
-.. folio:: harmonices_mundi:0259
-   :page: p. 169
-
-they would rather rave with the foolish crowd than be wise with me. How feeble indeed is their chain: that the Stars act upon the air, the air upon the temperament of the body, and this again upon the Soul.
+Clearly this word *Influx* has bewitched certain philosophers, so that they would rather rave with the foolish crowd than be wise with me. How feeble indeed is their chain: that the Stars act upon the air, the air upon the temperament of the body, and this again upon the Soul.
 Granted this holds in certain things, yet what has this to do with an Aspect, an entity of reason? How shall the element of air grasp this; how the body?—except each by its own soul, which first perceives the aspect by itself in the manner I have stated.
 
 *[In the margin: The vital faculty is a flame.]* That this vital faculty is a certain flame kindled in the heart (and therefore dies when its fuel is consumed, while Mind endures forever), I proved in the *Optical Part of Astronomy*, fol. 26, by a lucid comparison of the heart and its reciprocal motions,
@@ -291,12 +235,7 @@ when through birth it is inflamed within in the lamp of the heart, so that hence
 or have been born or chosen as governors of commonwealths, or finally have applied themselves to studies. In which way of life if I seem to anyone able to serve as an example, I did not begrudge him the knowledge of my nativity in the book *On the New Star*, fol. 43,
 which it will also be fitting to unfold on this occasion. I care not for the charge of boasting—let them bring the charge, if they wish, who condemn this whole kind of writing as folly, whether in speech or in rule of life:
 unlettered men, half-learned peddlers of titles and trappings for bewildering the populace, and even, as Pico calls them, plebeian Theologians: among true lovers of wisdom of whatever rank, I easily wash away this charge by the usefulness to my reader, since I have neither anyone's nativity nor internal disposition of mind so surely explored.
-Jupiter therefore, very near the nonagesimal, had passed four degrees
-
-.. folio:: harmonices_mundi:0260
-   :page: p. 170
-
-beyond the trine of Saturn; the Sun and Venus, conjoined, were separating from the latter and applying to the former, in both cases by Sextiles,
+Jupiter therefore, very near the nonagesimal, had passed four degrees beyond the trine of Saturn; the Sun and Venus, conjoined, were separating from the latter and applying to the former, in both cases by Sextiles,
 and were separating also from the quartile of Mars, to which Mercury was most closely applying; the Moon was going toward the trine of the same, very near the eye of Taurus, even in latitude; while 25° of Gemini was rising, and 22° of Aquarius was culminating.
 A change of the weather betrayed the triple partile configuration of that day—the Sextile of Saturn and the Sun, the Sextile of Jupiter and Venus, and the Quartile of Mercury and Mars—for after a frost of several days, on that very day a mild warmth arose, melted the ice, and brought rains.
 
@@ -316,12 +255,7 @@ and that the gibbous Moon in the bright constellation of the Bull's forehead fil
 *[In the margin (\*): Here is a handout for some of our Satirists. For, as appears, poverty presses hard upon them, who have already several times within the course of twelve years chewed over one jest of mine like this from the book On the New Star.]*
 But if I now speak of the outcome of my studies, what, pray, do I find further in heaven that even lightly alludes to it? Learned men confess that no contemptible parts of Philosophy have by me been either brought out anew, or emended, or plainly perfected;
 yet my stars here were not Mercury eastern in the angle of the seventh house, in quartile to Mars, but Copernicus, but Tycho Brahe, without whose books of Observations all the things which have now been set by me in the clearest light would lie buried in darkness; not Saturn in the house of Mercury,
-but the August Emperors, Rudolf and Matthias, my Lords; not Capricorn the lodging of Planets and house of Saturn, but Upper Austria, the Emperor's house, and
-
-.. folio:: harmonices_mundi:0261
-   :page: p. 171
-
-the ready liberality of its Nobles toward me when I sought it, of an uncommon example.
+but the August Emperors, Rudolf and Matthias, my Lords; not Capricorn the lodging of Planets and house of Saturn, but Upper Austria, the Emperor's house, and the ready liberality of its Nobles toward me when I sought it, of an uncommon example.
 This is that Angle—not the western angle of the Chart, but of the Earth—into which, by leave of the Emperor my Lord, I withdrew from an over-restless court, and in which through these years, now inclining toward the setting of life, I labor to bring forth these Harmonics and what other things I have in hand.
 *[In the margin: No individual events from the stars.]* In vain will the Astrologer seek from my Nativity Chart the causes of the proportions between the celestial orbs discovered by me in the year 1596; of the Manner of seeing in the year 1604; in this year 1618, of the causes on account of which
 such an Eccentricity fell to each Planet, neither less nor greater; and in the intervening years, of the celestial physics demonstrated, and of the manners by which the planets are moved and of their true motions; and finally of the metaphysical foundations of celestial efficacy upon these lower things:
@@ -341,9 +275,6 @@ For human affairs are so arranged that there is always a great abundance of dull
 In order, therefore, that someone may enjoy prosperous fortune—I mean that which comes from assemblies of men—though he utterly needs both right judgment in moral matters and toil and industry in his own affairs kept apart from the crowd, yet there must be some fatness mixed into his mind,
 his manners must be popular, and his mode of acting such as pleases the dull populace: minds too subtle and restless, unless they withdraw into some retreat of studies (by this very thing despised and held in contempt), are wont to create misfortunes for themselves.
 
-.. folio:: harmonices_mundi:0262
-   :page: p. 172
-
 Therefore, if someone has sufficient conjectures from the Genethliacal figure of heaven concerning the qualities of the Mind, he will also make a not inept conjecture concerning the fortune of the Man in general—but a conjecture alone, and nothing besides: clearly he too can be deceived,
 on account of the intervention of many causes, both supernatural and natural.
 
@@ -361,12 +292,7 @@ which two foundations of fortune have been explained thus far—for instance, th
 that one man is cut off by flames and perishes, another is crushed by the collapse of a house or a mountain; and on the contrary, that one enters upon an unhoped-for inheritance, another finds treasure by chance:
 if, I say, the nativity chart contains signs of these events, which beyond controversy pertain to the offices of the guardian Angel, it must follow that hindrances to this guardianship also proceed from the natal star, and contrary advancements;
 whether this contains an impious opinion in itself, *[In the margin: Whether plainly fortuitous evils depend on the stars?]* let Theologians see, especially those who write nativities and prognostics in great number. I have an experience—of what sort I should call it, I know not—of two men
-who, though they were born under most violent constellations, and followed manners not unlike, so much so that to one of them it was a sport
-
-.. folio:: harmonices_mundi:0263
-   :page: p. 173
-
-to fling himself by a leap over precipices and in mid-flight to catch hold of a rope,
+who, though they were born under most violent constellations, and followed manners not unlike, so much so that to one of them it was a sport to fling himself by a leap over precipices and in mid-flight to catch hold of a rope,
 which if he had missed, it would already have been all over with his life: yet they seemed not to have brought destruction upon themselves by their own rashness, for one of them was struck by lightning, and the other by a leaden bullet from a hunter
 when, lying in wait for game, he had erred in sight and hearing. Nor do I see how heaven can do those things upon a man apart from genii, because whatever else it can do, it is found to be able to do all through a man's Mind or body
 (in which there is no force toward those things). *[In the margin: Sins are often the causes of fortuitous events.]* This has happened to me not once alone, that after I had long and deeply tormented myself with pity for certain persons perishing by chance, who seemed to me most innocent,
@@ -384,12 +310,7 @@ Such presages and warnings also preceded that recent collapse of a mountain amon
 Let this third foundation of a man's fortune be at least conjectural, for I affirm nothing. We must now return to the consideration of the Essence of the Vital faculty of the Soul.
 *[In the margin: What is the beginning of a man's life in the womb, and of what sort?]* For it may be asked, if the character of heaven flows in only at the point of Nativity, whether then the fetus conceives the vital faculty of the soul only at birth,
 and whether I should call it soulless before birth? By all means it actually conceives its own vital energetic faculty only when it is separated from its mother;
-beforehand it was illumined by the rays of the mother's little vital flame through the umbilical vein and artery, which
-
-.. folio:: harmonices_mundi:0264
-   :page: p. 174
-
-artery is inserted into the heart of the fetus by a separate passage from those two,
+beforehand it was illumined by the rays of the mother's little vital flame through the umbilical vein and artery, which artery is inserted into the heart of the fetus by a separate passage from those two,
 by which afterward, nourishing its own flame of life within, it draws blood on this side and air from the lungs on that. Since this separate passage of the heart collapses on the first day of life and wholly vanishes,
 as Georg Horst, Physician to the Landgrave of Hesse and most skilled in all nature, showed me at Prague in a newborn little pig: *[In the margin: In what way does the fetus live before birth?]* hence therefore I draw my arguments that the heart of the fetus, while it is in the womb,
 lacks that motion of systole and diastole no less than respiration, and therefore the flame of its own life has not yet been kindled in it. And to press a most faithful analogy more firmly: as the smoke of a wooden roof scorched by a fire stands to the flame that suddenly seizes it,
@@ -409,12 +330,7 @@ into the chief places of the charts that are constituted after whole days have e
 so that by how much longer the Year is than the Day, by so much later the Effect follows its Significator in direction than the Significator in direction follows the birth? So that thus this celestial impression not only endures at rest, but even in enduring propagates itself by a motion of extension
 into longer times of life. Doubtless this faculty is not only a circle, but an ideal circular motion, and that twofold; it is finally, through motion, also an ideal Time. See above, fol. 117, the words of Proclus.
 An Example of this thing we can seek again from Memory, which is a slightly higher faculty. For upon a tablet things are painted only with the circumstance of place; in memory, however, deeds are preserved even with the character of time; finally, in this business of Directions,
-the character of situations and motions
-
-.. folio:: harmonices_mundi:0265
-   :page: p. 175
-
-run through in time is multiplied into operations, observing the sensible mundane proportion of the diurnal revolution to the annual translation under the Zodiac; so that the operations now stand apart in time from their stimuli.
+the character of situations and motions run through in time is multiplied into operations, observing the sensible mundane proportion of the diurnal revolution to the annual translation under the Zodiac; so that the operations now stand apart in time from their stimuli.
 You might say that along with the Native's very body, the time of the Genethliacal character of motions also grows.
 
 *[In the margin: Whether the length of life or the year of death can be predicted from the stars.]* Whatever therefore Astrologers presume to predict from a chart concerning the Length of Life,
@@ -434,9 +350,6 @@ to Man the surface of the Earth hides half of heaven, and distinguishes the sign
 that even at the beginning of a disease (which is as it were a new life—namely, a new energy of the vital faculty, or an extraordinary action of it, natural yet beyond the nature of its wonted constitution, striving to drive out a noxious humor from the body)
 the place which the moon held flows into the Soul, and conceives a force as of some true Moon immovable in this its degree: and if the true Moon in heaven arrives at its quartile and opposite places, the Nature of the man is spurred on to wrestle with the disease:
 Upon this rests the doctrine of Crises, of which I treated accurately enough in *Tertius Interveniens*, No. 70 and following.
-
-.. folio:: harmonices_mundi:0266
-   :page: p. 176
 
 Let enough have been said for the present concerning the lower faculty of the human Soul also, and concerning this whole matter.
 

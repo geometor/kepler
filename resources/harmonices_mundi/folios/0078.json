@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "engraving",
       "file": "0078.g1.png",
-      "svg_file": "0078.g1.svg",
+      "svg_file": "",
       "bbox": [
         0,
         0,
         835,
         1600
       ],
-      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0078): Plates Y, Z, and Aa pentagonal-decagonal congruence."
+      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0078): Plates Y, Z, and Aa pentagonal-decagonal congruence.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

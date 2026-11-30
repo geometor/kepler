@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XLII
 :order: 43
 :folio: harmonices_mundi:0047
+:folios: harmonices_mundi:0047, harmonices_mundi:0048
 
 .. _hm-liber-i-prop_42-en:
 .. _hm-liber-i-prop_42:
 
 Proposition XLII: The Regular Pentagon and Star Pentagram
 =========================================================
-
-.. folio:: harmonices_mundi:0047
-   :page: p. 29
 
 **The sides of a Pentagon and of the Pentagonal Star—that is, the chord subtending two fifth parts of the Circle—possess a Geometric construction from their angles, and are knowable: singly in the eighth degree, and jointly in both the sixth and the fourth degree of knowledge.**
 
@@ -21,9 +19,6 @@ Inscription in a circle is exceedingly easy through the side of the Decagon. For
 Now Euclid demonstrates (Book XIII, Prop. 10) that :math:`FH`, the side of the Pentagon, is potent in the sides :math:`FA` of the Hexagon and :math:`FG` of the Decagon—that is, the semidiameter :math:`AG` and the greater part :math:`AO` of it cut proportionally—together. This demonstration in Euclid is difficult to grasp; I shall therefore attempt an easier one here.
 
 From the endpoints :math:`B, D` of the Pentagonal side, let straight lines :math:`BG` and :math:`DI` be drawn through the center :math:`A`; and as :math:`DB` subtends two tenths, so let the next line :math:`DL` subtend three and :math:`DK` four, cutting :math:`BG` at the points :math:`S, R`. Therefore the angle :math:`\angle LDI`—that is, :math:`\angle SDA`—has two fifths of one Right angle, because :math:`LI` is one fifth part of the circle, just as :math:`FH` is, and angles standing on equal arcs at the circumference are equal, by Euclid III.21 or III.27. Yet :math:`\angle DAB`—that is, :math:`\angle DAS`—is four fifths of one right angle, because :math:`DB` is a fifth part of the circle measuring four right angles around :math:`A`. Joined together, therefore, :math:`\angle SAD` and :math:`\angle ADS` are six fifths of one right angle. Yet all three angles are ten fifths. Therefore the remaining angle :math:`\angle DSA` is also four fifths. Thus :math:`\angle DSA` is equal to :math:`\angle DAS`, and therefore the side :math:`DS` is equal to the side :math:`DA`, the semidiameter. Hence by the foregoing, the greater part of the semidiameter :math:`DA` cut proportionally equals :math:`SA`; therefore :math:`SA` is equal to the side of the Decagon, by what has been said. And :math:`DA` is the semidiameter, namely the side of the Hexagon. I say that the side :math:`DB` of the Pentagon is potent in both :math:`SA` and :math:`AD` [#f_prop42_m3]_.
-
-.. folio:: harmonices_mundi:0048
-   :page: p. 30
 
 For having joined :math:`K` with :math:`S` and with :math:`A`, because :math:`DA, AK` are equal and :math:`DS, SK` are equal to them, the parts :math:`SR, RA` will also be equal, and :math:`\angle DRB` is right. Therefore :math:`DB` is potent in :math:`DR, RB`. Now :math:`DR` is less in power than :math:`DA` by the quantity of the square of :math:`RA`; and :math:`BR` is less in power than :math:`BA` by the quantity of both twice the rectangle under :math:`BR, RA` and the square of :math:`RA` joined together. Therefore the squares of :math:`DR, RB` joined together are less than the squares of :math:`DA, AB` joined together by twice the rectangle under :math:`RA, AB`—that is, by the rectangle under :math:`SA, AB` once. Yet the two rectangles under :math:`SA, AB` and under :math:`SB, BA` make up the whole square of :math:`BA`. Subtracting therefore the rectangle under :math:`SA, AB`, there remain the square of :math:`DA` and the rectangle under :math:`SB, BA`, which joined together equal the square of :math:`DB`. Now since the semidiameter :math:`BA` is cut proportionally at :math:`S` with greater part :math:`AS`, the rectangle under :math:`SB, BA` is therefore equal to the square of :math:`SA`. Therefore the side of the Pentagon is potent in the two squares of :math:`DA` and :math:`AS`—namely of the sides of the Hexagon and of the Decagon.
 

@@ -3,14 +3,12 @@
 :canonical_id: II.Cons. XXIX
 :order: 18
 :folio: harmonices_mundi:0089
+:folios: harmonices_mundi:0089, harmonices_mundi:0090
 
 .. _hm-liber-ii-consectarium_29-la:
 
 Consectarium XXIX — Duodecim Figurae Congruae & Sex Gradus Congruentiae
 =======================================================================
-
-.. folio:: harmonices_mundi:0089
-   :page: p. 65
 
 .. rst-class:: latin-source
 
@@ -42,9 +40,6 @@ Gradus congruentiae distincti sunt. In primo sunt Trigonus & Tetragonus, *quia c
 *Quintus gradus habet Dodecagonum cum stella sua; quia in solido quidem minime; at in plano multifariam congruunt cum aliis; in solido igitur sola magnitudine impediuntur. Causa planitiei praeferenda est haec secta gradui quarto.*
 
 *Ultimus gradus est Icosigoni, quia is non nisi in plano, nec nisi cum aliis, & cum illis ipsis quoque imperfecte congruit.*
-
-.. folio:: harmonices_mundi:0090
-   :page: p. 66
 
 *Quod si solam consideremus Planitiem, Ordo figurarum erit iste: 1. Hexagonus. 2. Tetragonus. 3. Trigonus. 4. Dodecagonus. 5. Stella ejus. 6. Octogonus. 7. Stella ejus. 8. Pentagonus. 9. Stella ejus. 10. Decagonus. 11. Stella ejus. 12. Icosigonus.*
 

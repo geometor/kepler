@@ -8,6 +8,8 @@
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
+:folio: mysterium_cosmographicum:0006
+:folios: mysterium_cosmographicum:0006, mysterium_cosmographicum:0007
 
 .. _mysterium-cosmographicum-title-la:
 
@@ -18,9 +20,6 @@ Mysterium Cosmographicum
 .. rubric:: *Ioannes Keplerus* — Tubingae, MDIIIC / Francofurti, MDCXXI
 
 .. container:: title-page
-
-   .. folio:: mysterium_cosmographicum:0006
-      :page: Title Page (Sig. A1r)
 
    | **PRODROMUS DISSERTATIONUM COSMOGRAPHICARUM,**
    | *continens MYSTERIUM COSMOGRAPHICUM,*
@@ -34,9 +33,6 @@ Mysterium Cosmographicum
    | *Nectare, divina pascor & ambrosia.*
    |
    | *TUBINGAE. Excudebat Georgius Gruppenbachius, ANNO M. D. XCVI.*
-
-.. folio:: mysterium_cosmographicum:0007
-   :page: Verso Poem (Sig. A1v)
 
 .. container:: dedication-verse
 

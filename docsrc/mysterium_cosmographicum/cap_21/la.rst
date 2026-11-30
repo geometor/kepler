@@ -3,14 +3,12 @@
 :canonical_id: Cap. XXI
 :order: 22
 :folio: mysterium_cosmographicum:0086
+:folios: mysterium_cosmographicum:0086, mysterium_cosmographicum:0087, mysterium_cosmographicum:0088, mysterium_cosmographicum:0089
 
 .. _mc-cap_21-la:
 
 Caput XXI — Quid ex Defectu Colligendum
 =======================================
-
-.. folio:: mysterium_cosmographicum:0086
-   :page: p. 74
 
 .. rst-class:: latin-source
 
@@ -19,9 +17,6 @@ Caput XXI — Quid ex Defectu Colligendum
 Sic igitur hoc alterum argumentum habet : quo probatum est :person:`Aristotelis <aristotle>` authoritate, potiores esse novas hypotheses, propterea quod per eas motus duplici nomine, & virtutis intentione, & celeritate reditus fiant proportionales ἀποστήμασι Copernicanis, quod in veterum de mundo traditione fieri nullo pacto potuit. Atque haec quidem huius de motu tractatus intentio sola debebat esse. Verum non difficile mihi est coniicere ; extituros, qui optaverint, ut hanc ultimam opusculi partem omisissem. Etenim (dicent) si veram per corpora proportionem coelorum constituisses : utique motus illam confirmarent. Veritas enim a seipsa non dissidet. Atqui vides ipse, :person:`Keplere <kepler>`, quantum inter se dissideant motus & corpora, hoc est distantiae utrinque extructae. Quare nudum hosti latus obiicis, imo teipsum feris, nec opus alieno iugulere gladio.
 
 His igitur ut respondeam, primum inverto rationem, & ipsorum, imo omnium appello iudicium & conscientiam ; utrum argumentum putent verisimilius esse, num alterum de corporibus, an hoc de motu. Neque mihi probabile est, quenquam aliter dicturum, quam hanc motuum ad orbes accommodationem admodum concinnam esse, atque admirabile Dei opificis χειρούργημα. Proinde si alterutri argumento fides habenda sit, huic prae corporibus, astipulaturos, tanquam rei magis evidenti : quamvis numeri adhuc aliquantum a Copernicanis discrepent. Quod si obtinui Lectoris confessione, utar pro confirmatione corporum, & excusatione discordiae illius, ut quae multis partibus minor est, quam haec in motu dissonantia. Nam si Lector hic propter concinnitatem inventi magnum errorem libenter dissimulat : parvum illic errorem longe facilius tolerabit. Diversitas enim illa penes corpora, calculum Astronomicum nihil admodum turbat : ista vero penes motus paulo quid maius infert. Atque hoc primum est ; plaga nempe reposita.
-
-.. folio:: mysterium_cosmographicum:0087
-   :page: p. 75
 
 Deinde cum corpora dissentiant a motibus, ut vere mihi obiicitur ; fateri utique cogor, alterutros in errore versari. Veruntamen errorem ita demonstrari posse existimo, ut neutrum inventum (neque de motuum neque de orbium proportione) penitus relinquere necesse sit. Utrum autem inventorum in culpa sit, ex superioribus facile est coniicere. Primum distantiae motoriae longius a Copernicanis recedunt, quam figurales. Deinde, si motorias cum Copernicanis conferas, singulas cum singulis, defectusque ascribas : videbis aliquam defectuum cum ipsis numeris, atque adeo cum corporibus cognationem, praeterquam in Mercurio. Ecce :
 
@@ -60,9 +55,6 @@ Deinde cum corpora dissentiant a motibus, ut vere mihi obiicitur ; fateri utique
      - Octaedron.
 
 Plus scilicet in quatuor, minus in quinto. Nam ex quatuor, bina semper corpora sunt similia, quintum solitarium est. Deinde Mercurium, ut est varius, in ordinem redige, & cogita, debere aliquid altius media orbis spissitudine pro media distantia censeri, tantum nempe, quantus est orbis Octaedri, (quod supra audivisti media spissitudine amplius esse) & obtinebit pro media distantia 559, non 500. Erit igitur hic ordo eius numerorum ♀ ☿ 559 | 563 | + 4. Ecce in ♄ ♃, & ♀ ☿ differentias minores sc. 2. 4. in ♂ terra, terra ♀ maiores, sc. 26. 43. sicut interiecta corpora illic Cubus & Octaedron, hic Dodecaedron & Icosaedron sunt similia. Et animadverte, quod illic, ubi magna differentia est inscriptorum & circumscriptorum, parva est differentia distantiarum : vicissim ubi propemodum aequales ascripti, magno intervallo dissident distantiae motoriae a Copernicanis.
-
-.. folio:: mysterium_cosmographicum:0088
-   :page: p. 76
 
 Cum igitur in defectu hoc sit quaedam aequalitas, & vero nihil ordinatum fortuito accidat : ideo cogitandum numeros hosce ad veritatem quidem alludere : nondum tamen eam penitus assecutos. Nempe in ipso theoremate adhuc limari quid potest : aut theorema quidem recte habet, sed eius sensum neutra operatio assecuta est. Quod quamvis initio statim suspicari potui, nolui tamen, Lectorem hac occasione, & veluti stimulo plura tentandi, carere. Quid si namque aliquando diem illum videamus, quo ambo haec inventa conciliata erunt? Quid si hinc ratio eccentricitatum elici possit? Nam quo pertinacius retineam etiam hoc de motibus theorema, illud inter caetera in causa est, quod unius motoriae distantiae ad alteram proportio, nunquam a toto orbe Copernicano aberrat, sed semper ad aliquid digitum intendit, quod pertinet ad orbium spissitudinem. Estque in hoc, quod mirari possis aliqua etiam aequalitas. Quam ut videas, explico tibi ordinem distantiarum motoriarum in partibus, quarum media Telluris remotio est 1000, & appono distantias Copernicanas :
 
@@ -145,9 +137,6 @@ Cum igitur in defectu hoc sit quaedam aequalitas, & vero nihil ordinatum fortuit
      - 231
      -
      -
-
-.. folio:: mysterium_cosmographicum:0089
-   :page: p. 77
 
 Aequalitas haec est, quod in remotis a terra ad medias distantias proxime acceditur : in vicinis Marte & Venere, motoria distantia utrinque vicinior est terrae, quam Copernicana media.
 

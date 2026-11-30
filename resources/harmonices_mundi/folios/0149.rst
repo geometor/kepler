@@ -18,10 +18,6 @@ Corollaria Arithmetica & Mechanica.
       :alt: Archival 1619 three-column monochord arithmetic division table (Harmonices Mundi Book III, p. 59, fol. 0149)
       :caption: Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
 
-   .. picture:: 0149.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Corollaria Arithmetica & Mechanica monochord division table (Harmonices Mundi Book III, p. 59, fol. 0149)
-      :caption: Vectorisatio calibrata (0149.g1.svg): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
-
 *Multiplicatio longitudinis chordae gggg exprimit chordas undecim.*
 
 .. list-table::

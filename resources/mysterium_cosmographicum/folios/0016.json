@@ -6,7 +6,7 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "plate",
       "file": "0016.g1.png",
       "svg_file": "0016.g1.svg",
       "bbox": [
@@ -15,7 +15,9 @@
         1500,
         1500
       ],
-      "caption": "Schema magnarum Coniunctionum Saturni & Iovis — 40-triangle Great Conjunctions rosette (p. 9, fol. 0016)."
+      "caption": "Schema magnarum Coniunctionum Saturni & Iovis — 40-triangle Great Conjunctions rosette (p. 9, fol. 0016).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

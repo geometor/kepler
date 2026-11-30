@@ -44,7 +44,7 @@ def _assert_zero_floats_in_model(model: Model) -> None:
 
 
 def test_version_and_cli() -> None:
-    assert __version__ == "0.3.0"
+    assert __version__ == "0.3.1"
     assert cli_main() == 0
 
 
@@ -278,16 +278,34 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
 
 
 def test_archival_bitmaps_vectorizations_and_3d_studios() -> None:
+    from statistics import median
+
+    from PIL import Image
+
     docsrc_dir = PROJECT_ROOT / "docsrc"
     png_plates = sorted(docsrc_dir.rglob("*.g*.png"))
     svg_plates = sorted(docsrc_dir.rglob("*.g*.svg"))
 
-    assert len(png_plates) >= 45, f"Expected >= 45 extracted archival bitmap plates, found {len(png_plates)}"
-    assert len(svg_plates) >= 43, f"Expected >= 43 calibrated folio SVG vectorizations, found {len(svg_plates)}"
+    assert len(png_plates) == 31, f"Expected 31 curated inverted art PNG plates, found {len(png_plates)}"
+    assert len(svg_plates) == 21, f"Expected 21 pure mathematical/3D vector SVGs, found {len(svg_plates)}"
 
     for png_path in png_plates:
         header = png_path.read_bytes()[:8]
         assert header == b"\x89PNG\r\n\x1a\n", f"Invalid PNG header: {png_path}"
+        with Image.open(png_path) as im:
+            g = im.convert("L").resize((64, 64))
+            px = g.load()
+            border = (
+                [px[x, 0] for x in range(64)]
+                + [px[x, 63] for x in range(64)]
+                + [px[0, y] for y in range(64)]
+                + [px[63, y] for y in range(64)]
+            )
+            bg_med = median(border)
+            assert bg_med < 50, f"Expected inverted dark-theme plate: {png_path} border_median={bg_med}"
+
+    res_crops = sorted((PROJECT_ROOT / "resources").glob("*/folios/*.g*.png"))
+    assert len(res_crops) == 45, f"Expected all 45 original crops preserved in resources/, found {len(res_crops)}"
 
     ns = "{http://www.w3.org/2000/svg}"
     canonical_layers = {"elements", "graphics", "highlights", "points", "labels"}

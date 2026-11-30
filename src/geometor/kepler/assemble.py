@@ -28,8 +28,10 @@ try:
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
         sync_unit_graphics,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout in monorepo
@@ -41,8 +43,10 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
         sync_unit_graphics,
     )
 
@@ -1388,6 +1392,42 @@ def update_notes_provenance(
     return False
 
 
+def _ensure_archival_plate_class(rst_text: str, inverted_files: set[str]) -> str:
+    """Add ``:class: archival-plate`` onto curated inverted ``.. picture::`` directives."""
+    if not inverted_files:
+        return rst_text
+    lines = rst_text.splitlines()
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        m = re.match(r"^(\s*)\.\.\s+picture::\s+(\S+)\s*$", line)
+        if m and Path(m.group(2)).name in inverted_files:
+            indent = m.group(1)
+            opt_indent = indent + "   "
+            out.append(line)
+            i += 1
+            opts: list[str] = []
+            while i < len(lines) and (
+                lines[i].startswith(opt_indent) and lines[i].strip().startswith(":")
+            ):
+                opts.append(lines[i])
+                i += 1
+            has_class = any(o.strip().startswith(":class:") for o in opts)
+            if not has_class:
+                opts.append(f"{opt_indent}:class: archival-plate")
+            elif not any("archival-plate" in o for o in opts if o.strip().startswith(":class:")):
+                opts = [
+                    f"{o} archival-plate" if o.strip().startswith(":class:") else o
+                    for o in opts
+                ]
+            out.extend(opts)
+            continue
+        out.append(line)
+        i += 1
+    return "\n".join(out) + ("\n" if rst_text.endswith("\n") else "")
+
+
 def assemble_edition(
     edition_slug: str,
     *,
@@ -1418,7 +1458,12 @@ def assemble_edition(
             entry = smap.get("folios", {}).get(spec.title_folio_id, {})
             title_rec = parse_folio_rst(title_rst, structure_entry=entry)
             if write:
-                title_gfx_report = sync_unit_graphics([title_rec], docsrc_edition_dir)
+                title_gfx_report = sync_unit_graphics(
+                    [title_rec],
+                    docsrc_edition_dir,
+                    invert_art_pngs=True,
+                    prune_superseded_pngs=True,
+                )
 
     for unit_spec in spec.units:
         folios = list(grouped.get(unit_spec.unit_id, []))
@@ -1427,6 +1472,10 @@ def assemble_edition(
         if unit_spec.folio_order:
             rank = {fid: idx for idx, fid in enumerate(unit_spec.folio_order)}
             folios.sort(key=lambda r: (rank.get(r.folio_id, len(rank)), r.folio_id))
+
+        inverted_art_files = {
+            g.file for f in folios for g in f.graphics if g.publish_png and g.invert_png
+        }
 
         compiled_rst = assemble_unit_folios(
             folios,
@@ -1439,6 +1488,7 @@ def assemble_edition(
             anchor=unit_spec.anchor,
             skip_leading_headings=unit_spec.skip_leading_headings,
         )
+        compiled_rst = _ensure_archival_plate_class(compiled_rst, inverted_art_files)
         compiled_rst = _inject_extra_anchors(
             compiled_rst,
             unit_spec.anchor,
@@ -1447,6 +1497,7 @@ def assemble_edition(
 
         unit_dir = root / "docsrc" / unit_spec.rel_docsrc
         track_path = unit_dir / unit_spec.track_filename
+        en_path = unit_dir / "index.rst"
         notes_path = unit_dir / "notes.rst"
 
         provenance_rst = render_provenance_table(
@@ -1463,7 +1514,22 @@ def assemble_edition(
         if write:
             unit_dir.mkdir(parents=True, exist_ok=True)
             track_path.write_text(compiled_rst, encoding="utf-8")
-            gfx_report = sync_unit_graphics(folios, unit_dir)
+            if en_path.is_file():
+                en_txt = en_path.read_text(encoding="utf-8")
+                en_txt = strip_superseded_png_pictures(en_txt, folios)
+                en_txt = _ensure_archival_plate_class(en_txt, inverted_art_files)
+                en_txt = migrate_inline_folios_to_frontmatter(
+                    en_txt,
+                    edition_slug=spec.edition_slug,
+                    explicit_folios=[f"{spec.edition_slug}:{f.folio_id}" for f in folios],
+                )
+                en_path.write_text(en_txt, encoding="utf-8")
+            gfx_report = sync_unit_graphics(
+                folios,
+                unit_dir,
+                invert_art_pngs=True,
+                prune_superseded_pngs=True,
+            )
             notes_updated = update_notes_provenance(notes_path, provenance_rst)
 
         units_report.append(
@@ -1475,6 +1541,17 @@ def assemble_edition(
                 "notes_updated": notes_updated,
             }
         )
+
+    if write:
+        title_la = docsrc_edition_dir / "title-la.rst"
+        if title_la.is_file():
+            t_txt = title_la.read_text(encoding="utf-8")
+            if ".. folio::" in t_txt:
+                t_migrated = migrate_inline_folios_to_frontmatter(
+                    t_txt,
+                    edition_slug=spec.edition_slug,
+                )
+                title_la.write_text(t_migrated, encoding="utf-8")
 
     return {
         "edition": edition_slug,

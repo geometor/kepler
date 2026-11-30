@@ -14,7 +14,7 @@
 :kicker: Tübingen · 1596 · Preface & 23 Chapters · 194 Folios · 4 Tracks
 :description: Kepler's youthful defense of Copernicus nesting the five Platonic solids between the six planetary spheres, complete with Christoph Leibfried's folding Tabula III.
 :card_image: mysterium_cosmographicum/cap_02/0034.g1.png
-:media_style: inverted-plate
+:media_style: dark-plate
 
 .. _mysterium-cosmographicum-index:
 .. _unit-1-mysterium-cosmographicum:

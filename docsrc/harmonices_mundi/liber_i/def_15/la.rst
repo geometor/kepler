@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XV
 :order: 16
 :folio: harmonices_mundi:0028
+:folios: harmonices_mundi:0028
 
 .. _hm-liber-i-def_15-la:
 
 Definitio XV — Quartus Gradus (Mese, μέση)
 ==========================================
-
-.. folio:: harmonices_mundi:0028
-   :page: p. 10
 
 .. rst-class:: latin-source
 

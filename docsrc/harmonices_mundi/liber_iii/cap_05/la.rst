@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. V
 :order: 6
 :folio: harmonices_mundi:0130
+:folios: harmonices_mundi:0130, harmonices_mundi:0131, harmonices_mundi:0132
 
 .. _hm-liber-iii-cap_05-la:
 
 Caput V — Sectio & Denominatio Consonantiarum per Sua Intervalla Usualia
 ========================================================================
-
-.. folio:: harmonices_mundi:0130
-   :page: p. 40
 
 .. rst-class:: latin-source
 
@@ -24,17 +22,11 @@ Sequitur igitur, ut quia intervallum sesquialterum superaddit tonum unum perfect
 
 Porro quia sic etiam tam 5. 8. quam 3. 5. superaddunt sesquialterae 2\. 3. unum ex jam dictis elementis, illud quidem semitonium 15. 16. hoc vero tonum minorem 9. 10. ; ex hoc appellantur Sextae, [#f_0131_m1]_ illud quidem major, hoc minor.
 
-.. folio:: harmonices_mundi:0131
-   :page: p. 41
-
 Vicissim quia tam 4. 5. quam 5. 6. demunt de sesquitertia unum ex jam dictis Elementis, illud quidem semitonium 15. 16. hoc vero tonum minorem 9. 10. ut ostensum est capite praecedenti, restant igitur iis bina solummodo ex elementis concinnis, illi quidem Toni, major & minor; huic Tonus major & semitonium. Ex hoc quidam Intervalla haec appellant voce Graeca Ditonos, [#f_0131_m3]_ majorem & minorem vel semiditonum, cumque duo intervalla tres requirant terminos seu voces, ideo dicuntur, Tertiae major & minor. [#f_0131_m2]_ Et horum intervallorum per sectiones chordae naturales constitutorum caetera quidem actu sic divisa sunt, at supremum & imum actu divisum est nondum.
 
 Et cum harmonicae 3. 5. & 4. 5. sint ex Pentagono, cujus latus ineffabile, sed & 5. 8. & 5. 6. misceant aliquid de natura Pentagoni ; hinc fit ut biga utraque sit imperfectioris consonantiae ; quae quo minor est, hoc mollior & blandior auribus accidit ; Minor vero est in 5. 6. & 5. 8. quia totum circulum, vel figura perfectiori (sc. Hexagona, cujus latus est effabile longitudine) vel in partes proportionis continue duplae (quae identica est) sc. in 6. & 8. dividunt : Ergo 5. 8. & 5. 6. habentur pro sexta & tertia molli: [#f_0131_m4]_ 3. 5. vero & 4. 5. pro sexta & tertia dura sive aspera; & sic etiam appellantur.
 
 Denique quia proportionis duplae intervallum, [#f_0131_m5]_ ut supra dictum, ex sesquialtero & ex sesquitertio constat, quorum illud Quinta dicitur, hoc Quarta ; quae tamen bina in sui medio habent unum communem terminum, qui unius ultima est, alterius prima, versus plagam eandem in hunc modum:
-
-.. folio:: harmonices_mundi:0132
-   :page: p. 42
 
 .. list-table:: Compositio Octavae ex Quinta et Quarta
    :widths: 12 13 12 13 13 12 12 13

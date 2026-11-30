@@ -2,6 +2,7 @@
 :canonical_id: V.Cap. VI
 :order: 6
 :folio: harmonices_mundi:0298
+:folios: harmonices_mundi:0298, harmonices_mundi:0299
 
 .. _hm-cap_06-en:
 .. _hm-cap_06:
@@ -11,27 +12,16 @@
 Chapter VI: Musical Modes Expressed in the Extremes of Planetary Motions
 ========================================================================
 
-.. folio:: harmonices_mundi:0298
-   :page: p. 206
-
 *Chapter VI. That musical Modes or Tones are expressed in a certain manner in the extremes of the planetary motions.*
 
-This follows from what has already been said, nor is there need of many words; for individual planets mark out, in a certain manner, individual places of the scale, by traversing in their perihelial motion—so far as is granted to each—a certain interval in the Musical Scale, bounded by specific Keys or places of the System; beginning in each case from that Key or place which in the preceding chapter fell to its aphelial motion: namely to Saturn and the Earth *G*; to Jupiter *h* (which can be transposed higher onto *G*); to Mars *fe* [*f*]; to Venus *e*; and to Mercury *A* in the higher System. Behold each of them in the customary musical notes. They do not, indeed, form the intermediate places—which you see filled with notes here—articulately, as they do the extremes: because from one extreme they strive toward the opposite not by leaps and discrete intervals, but by a continuous tension,
-
-.. folio:: harmonices_mundi:0299
-   :page: p. 207
-
-passing actually through all the intermediate pitches (infinite in potential): a thing which could not be expressed by me otherwise than through a continuous series of intermediate notes.
+This follows from what has already been said, nor is there need of many words; for individual planets mark out, in a certain manner, individual places of the scale, by traversing in their perihelial motion—so far as is granted to each—a certain interval in the Musical Scale, bounded by specific Keys or places of the System; beginning in each case from that Key or place which in the preceding chapter fell to its aphelial motion: namely to Saturn and the Earth *G*; to Jupiter *h* (which can be transposed higher onto *G*); to Mars *fe* [*f*]; to Venus *e*; and to Mercury *A* in the higher System. Behold each of them in the customary musical notes. They do not, indeed, form the intermediate places—which you see filled with notes here—articulately, as they do the extremes: because from one extreme they strive toward the opposite not by leaps and discrete intervals, but by a continuous tension, passing actually through all the intermediate pitches (infinite in potential): a thing which could not be expressed by me otherwise than through a continuous series of intermediate notes.
 
 .. container:: kepler-plate-pair
 
    .. picture:: 0299.g1.png
       :alt: Archival 1619 music engraving of the six planetary melodies Saturnus, Iupiter, Mars, Tellus, Venus, Mercurius and Luna (Harmonices Mundi Book V, p. 207)
       :caption: Archival scan (Linz 1619, Lib. V, p. 207, fol. 0299): The engraved musical melodies of all six planets plus the Moon ("Hic locum habet etiam ☽").
-
-   .. picture:: 0299.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 music engraving of the six planetary melodies Saturnus, Iupiter, Mars, Tellus, Venus, Mercurius and Luna (Harmonices Mundi Book V, p. 207)
-      :caption: Calibrated vectorization (0299.g1.svg): Archival scan (Linz 1619, Lib. V, p. 207, fol. 0299): The engraved musical melodies of all six planets plus the Moon ("Hic locum habet etiam ☽").
+      :class: archival-plate
 
 Venus remains almost in unison, not equaling by the amplitude of its tension even the least of the concinnous intervals.
 

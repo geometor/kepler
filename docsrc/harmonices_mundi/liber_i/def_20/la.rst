@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XX
 :order: 21
 :folio: harmonices_mundi:0030
+:folios: harmonices_mundi:0030
 
 .. _hm-liber-i-def_20-la:
 
 Definitio XX — Octavus Gradus (Ex Compositione & Abstractione)
 ==============================================================
-
-.. folio:: harmonices_mundi:0030
-   :page: p. 12
 
 .. rst-class:: latin-source
 

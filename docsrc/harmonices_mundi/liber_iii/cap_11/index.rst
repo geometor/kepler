@@ -1,7 +1,8 @@
 :layout: book
 :canonical_id: III.Cap. XI
 :order: 12
-:folio: harmonices_mundi:0149
+:folio: harmonices_mundi:0147
+:folios: harmonices_mundi:0147, harmonices_mundi:0148, harmonices_mundi:0149
 
 .. _hm-liber-iii-cap_11-en:
 .. _hm-liber-iii-cap_11:
@@ -9,19 +10,11 @@
 Chapter XI: Composition of Greater Systems & Mechanical Monochord Corollaries
 =============================================================================
 
-.. folio:: harmonices_mundi:0147
-   :page: p. 57
-
 **Chapter XI.**
 
 *On the composition of Systems.*
 
-Although the voice of one man mostly turns within the System of a single octave, the concord of several melodies teaches us to order several contiguous octaves. Therefore the ancients, defining all things by the properties of numbers, defined the perfect system as the octave-plus-fifth [*Diapason epidiapente*] by the numbers :math:`1, 2, 3`; whereas to us above, each harmonic section yielded its own System, of which the greatest was the double-octave-plus-fifth [*Disdiapason-epidiapente*], by the numbers :math:`1, 5, 6`. Even though to our composers, as they call them, no boundary
-
-.. folio:: harmonices_mundi:0148
-   :page: p. 58
-
-is set when they multiply sounding melodies together—wherein even God the Creator led the way in tempering the celestial motions, having made a System of seven octaves and even more. Nevertheless, because here we compose a System in order to examine all consonances whatsoever, both perfect and imperfect, for this task two octaves compounded into one interval are sufficient for us, which Ptolemy also called the perfect System, in the following manner.
+Although the voice of one man mostly turns within the System of a single octave, the concord of several melodies teaches us to order several contiguous octaves. Therefore the ancients, defining all things by the properties of numbers, defined the perfect system as the octave-plus-fifth [*Diapason epidiapente*] by the numbers :math:`1, 2, 3`; whereas to us above, each harmonic section yielded its own System, of which the greatest was the double-octave-plus-fifth [*Disdiapason-epidiapente*], by the numbers :math:`1, 5, 6`. Even though to our composers, as they call them, no boundary is set when they multiply sounding melodies together—wherein even God the Creator led the way in tempering the celestial motions, having made a System of seven octaves and even more. Nevertheless, because here we compose a System in order to examine all consonances whatsoever, both perfect and imperfect, for this task two octaves compounded into one interval are sufficient for us, which Ptolemy also called the perfect System, in the following manner.
 
 Our musical scale, which is nothing else than the greatest System of our music, embraces two octaves and one sixth; which I shall set down here, compared with the System of the ancients and the Greek names of the strings.
 
@@ -56,9 +49,6 @@ Here individual lines signify individual principal strings. Here not only the li
 
 It is not my purpose to treat of the remaining parts of modern music; for nothing belongs to the nature of intervals that concerns the measure of notes, their variety, the proportion of modes, rests, and the like.
 
-.. folio:: harmonices_mundi:0149
-   :page: p. 59
-
 **Arithmetical and Mechanical Corollaries.**
 
 .. container:: kepler-plate-pair
@@ -66,10 +56,7 @@ It is not my purpose to treat of the remaining parts of modern music; for nothin
    .. picture:: 0149.g1.png
       :alt: Archival 1619 three-column monochord arithmetic table Corollaria Arithmetica & Mechanica (Harmonices Mundi Book III, p. 59)
       :caption: Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
-
-   .. picture:: 0149.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 three-column monochord arithmetic table Corollaria Arithmetica & Mechanica (Harmonices Mundi Book III, p. 59)
-      :caption: Calibrated vectorization (0149.g1.svg): Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
+      :class: archival-plate
 
 *Multiplication of the length of the string gggg expresses eleven strings.*
 

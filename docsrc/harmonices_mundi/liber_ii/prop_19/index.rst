@@ -2,6 +2,7 @@
 :canonical_id: II.Prop. XIX
 :order: 7
 :folio: harmonices_mundi:0069
+:folios: harmonices_mundi:0069, harmonices_mundi:0070, harmonices_mundi:0076
 
 .. _hm-liber-ii-prop_19-en:
 .. _hm-liber-ii-prop_19:
@@ -11,19 +12,11 @@
 Proposition XIX: Six Ways of Filling a Plane with Two Species of Figures
 ========================================================================
 
-.. folio:: harmonices_mundi:0069
-   :page: p. 51
-
 **Proposition XIX.**
 
 *A plane place is filled by planes of two figures in six ways: twice with five angles, once with four, and thrice with three angles.*
 
-For six planes cannot meet if the angle of even one of them is greater than that of a triangle: since the magnitude of the first, the triangular angle, is two thirds of one right angle, so that taken six times it makes twelve thirds, or four right angles. Therefore, if one of these six is greater—namely, when it becomes a figure
-
-.. folio:: harmonices_mundi:0070
-   :page: p. 52
-
-of more sides—four right angles are exceeded, and then the plane is not paved, by Proposition XVI of this book.
+For six planes cannot meet if the angle of even one of them is greater than that of a triangle: since the magnitude of the first, the triangular angle, is two thirds of one right angle, so that taken six times it makes twelve thirds, or four right angles. Therefore, if one of these six is greater—namely, when it becomes a figure of more sides—four right angles are exceeded, and then the plane is not paved, by Proposition XVI of this book.
 
 1. Five planes, however, meet when to four triangles is joined one angle equal to two triangles, and such is the hexagonal angle; a form such as at letter *L*.
 
@@ -45,15 +38,9 @@ Refer hither the twelve-pointed star, on the ground that its concave angle equal
 
 Refer hither the eight-pointed star, on the ground that its concave angle equals the square angle: thus an octagon is divisible into a star and eight square triangles, two of which make a square. And thus three squares and two rays of two stars fill the place: in a mixed form, as at letter *X*; or mixed in another way also, as at letter *Y*.
 
-.. folio:: harmonices_mundi:0076
-   :page: Tabula A–X
-
 .. container:: kepler-plate-pair
 
    .. picture:: 0076.g1.png
       :alt: Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)
       :caption: Archival scan (Linz 1619, Lib. II, fol. 0076): Regular and semi-regular planar tilings (Plates A–X).
-
-   .. picture:: 0076.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)
-      :caption: Calibrated vectorization (0076.g1.svg): Archival scan (Linz 1619, Lib. II, fol. 0076): Regular and semi-regular planar tilings (Plates A–X).
+      :class: archival-plate

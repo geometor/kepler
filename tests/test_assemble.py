@@ -142,9 +142,9 @@ def test_mysterium_compiled_tracks_purity_and_key_recoveries() -> None:
     cap15_la = (mc_dir / "cap_15" / "la.rst").read_text(encoding="utf-8")
     assert "23345" in cap15_la and "H B T" in cap15_la and "4 39 ♑" in cap15_la
 
-    # Verify split-folio graphic routing on 0068 (0068.g1 routes to cap_17, not cap_16)
+    # Verify split-folio graphic routing on 0068 (0068.g1 routes to cap_17, vector-only in docsrc/)
     assert not (mc_dir / "cap_16" / "0068.g1.png").exists()
-    assert (mc_dir / "cap_17" / "0068.g1.png").is_file()
+    assert not (mc_dir / "cap_17" / "0068.g1.png").exists()
     assert (mc_dir / "cap_17" / "0068.g1.svg").is_file()
 
 
@@ -221,7 +221,10 @@ def test_harmonices_compiled_tracks_purity_and_key_recoveries() -> None:
     assert "Notarum intermediarum." in cap6_la
     assert "MIseriam & FAmem" in cap6_la
     assert (hm_dir / "liber_v" / "cap_06" / "0299.g1.png").is_file()
-    assert (hm_dir / "liber_v" / "cap_06" / "0299.g1.svg").is_file()
+    assert not (hm_dir / "liber_v" / "cap_06" / "0299.g1.svg").exists()
+    assert (hm_dir / "liber_ii" / "prop_27" / "0085.g1.svg").is_file()
+    assert ".. folio::" not in cap6_la
+    assert ":folios:" in cap6_la
 
     cap10_la = (hm_dir / "liber_v" / "cap_10" / "la.rst").read_text(encoding="utf-8")
     assert "IN SOLE POSUIT TABERNACULUM." in cap10_la

@@ -14,7 +14,9 @@
         487,
         488
       ],
-      "caption": "Archival scan (Linz 1619, Lib. I, p. 32, fol. 0050): Regular heptagon BCDEFGH and chord diagonals."
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 32, fol. 0050): Regular heptagon BCDEFGH and chord diagonals.",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

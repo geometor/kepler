@@ -15,7 +15,9 @@
         3434,
         4778
       ],
-      "caption": "Tabella I — Copernican heliocentric orbital proportions and annual parallaxes (after Cap. I, fol. 0026)."
+      "caption": "Tabella I — Copernican heliocentric orbital proportions and annual parallaxes (after Cap. I, fol. 0026).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

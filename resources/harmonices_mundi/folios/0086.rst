@@ -23,10 +23,6 @@
       :alt: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Woodcuts of Archimedean solids numbered 8 through 13
       :caption: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
 
-   .. picture:: 0086.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Archimedea 8–13 (Lincii 1619, p. 62, fol. 0086)
-      :caption: Vectorisatio calibrata (0086.g1.svg): Corpora Archimedea 8–13 (fol. 0086).
-
 *Secundo duo Trigonici & duo Tetragonici minus habent quatuor rectis; Hic igitur congruunt octo Trigoni & sex Tetragoni ad formandum unum Tessareskadecaëdron, quod cuboctaëdron appello.* [#f_p62_ii]_ *Pictum est hic num: octavo. Duo vero Trigonici cum tribus Tetragonicis superant 4 rectos.*
 
 *Tertio unus Trigonicus & tres Tetragonici minus habent 4. rectis. Hic ergo congruunt octo Triangula & octodecim (id est 12 & 6) quadrangula, ad unum Icosihexaëdron, quod appello sectum Rhombum Cuboctaëdricum: vel Rhombicuboctaëdron.* [#f_p62_iii]_ *Pictus est hic numero 10.*

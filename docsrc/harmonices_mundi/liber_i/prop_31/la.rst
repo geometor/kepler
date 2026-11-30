@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXXI
 :order: 32
 :folio: harmonices_mundi:0038
+:folios: harmonices_mundi:0038
 
 .. _hm-liber-i-prop_31-la:
 
 Propositio XXXI — Classes ex Duorum Primorum Multiplicibus
 ==========================================================
-
-.. folio:: harmonices_mundi:0038
-   :page: p. 20
 
 .. rst-class:: latin-source
 

@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. VI
 :order: 7
 :folio: harmonices_mundi:0133
+:folios: harmonices_mundi:0133, harmonices_mundi:0134
 
 .. _hm-liber-iii-cap_06-en:
 .. _hm-liber-iii-cap_06:
 
 Chapter VI: The Soft (Minor) and Hard (Major) Musical Genera
 ============================================================
-
-.. folio:: harmonices_mundi:0133
-   :page: p. 43
 
 **Chapter VI.**
 
@@ -26,10 +24,7 @@ Hence therefore are born two Genera of divisions, of which the one has these div
    .. picture:: 0133.g1.png
       :alt: Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)
       :caption: Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
-
-   .. picture:: 0133.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)
-      :caption: Calibrated vectorization (0133.g1.svg): Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
+      :class: archival-plate
 
 **Soft Genus** (*Genus molle*).
 
@@ -56,7 +51,7 @@ Hence therefore are born two Genera of divisions, of which the one has these div
      - :math:`5/6`
    * - 
      - :math:`24`
-     - 
+     -
 
 *In this genus, out of the six pairs of Means in Chapter III, these are admitted:*
 
@@ -91,16 +86,13 @@ Hence therefore are born two Genera of divisions, of which the one has these div
      - :math:`4/5`
    * - 
      - :math:`60`
-     - 
+     -
 
 *Here are contained these pairs of means from Chapter III:*
 
 * :math:`5, 6, 8, 10` or :math:`30, 36, 48, 60`.
 * :math:`10, 12, 15, 20` or :math:`30, 36, 45, 60`.
 * And :math:`15, 20, 24, 30` or :math:`30, 40, 48, 60`.
-
-.. folio:: harmonices_mundi:0134
-   :page: p. 44
 
 These are those two commonly celebrated genera of Song; and the former is called the *soft song* (*cantus mollis*), because in it the soft Third and Sixth intervals are found ordered from the lowest voice; while the latter is called the *hard song* (*cantus durus*), from intervals of the same designation ordered in the same place of the octave system, the reason for whose names was stated in the preceding Chapter V.
 

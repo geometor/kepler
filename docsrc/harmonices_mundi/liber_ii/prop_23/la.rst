@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XXIII
 :order: 12
 :folio: harmonices_mundi:0073
+:folios: harmonices_mundi:0073
 
 .. _hm-liber-ii-prop_23-la:
 
 Propositio XXIII — Duo Anguli Imparilaterae Cum Tertio
 ======================================================
-
-.. folio:: harmonices_mundi:0073
-   :page: p. 57
 
 .. rst-class:: latin-source
 

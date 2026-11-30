@@ -2,15 +2,13 @@
 :canonical_id: I.Def. IX
 :order: 10
 :folio: harmonices_mundi:0026
+:folios: harmonices_mundi:0026
 
 .. _hm-liber-i-def_09-en:
 .. _hm-liber-i-def_09:
 
 Definition IX: Demonstration (Porima)
 =====================================
-
-.. folio:: harmonices_mundi:0026
-   :page: p. 8
 
 **Demonstration** is the deduction from the Diameter, through possible intermediate steps, of a quantity either to be described or to be known; in Greek it is called Πόριμα (*Porima*).
 

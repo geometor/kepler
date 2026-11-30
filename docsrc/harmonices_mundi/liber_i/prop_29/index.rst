@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XXIX
 :order: 30
 :folio: harmonices_mundi:0036
+:folios: harmonices_mundi:0036, harmonices_mundi:0037, harmonices_mundi:0038
 
 .. _hm-liber-i-prop_29-en:
 .. _hm-liber-i-prop_29:
 
 Proposition XXIX: Proportional Division of a Mizon into Its Elements
 ====================================================================
-
-.. folio:: harmonices_mundi:0036
-   :page: p. 18
 
 **When any Mizon—whose square is equal to the rectangle under a length compounded of the proposed expressible line and a line potent in five quarters of it, and under a breadth potent in five quarters—is cut proportionally, then the lesser part becomes an Elasson (where Elasson is a name not of comparison, but of quality), while the greater part becomes another Mizon, again understood qualitatively, whatever its Elements may be.**
 
@@ -21,9 +19,6 @@ the excess :math:`1` is therefore the square of a line which is incommensurable 
 The Elements composing it are the parts :math:`PG` and :math:`GX`. For since :math:`PA` is an Apotome and :math:`AX` is a Binomial, they are therefore incommensurable with one another in length. But as :math:`PA` is to :math:`AX`, so is the square of :math:`PG` to the square of :math:`GX`. Therefore :math:`PG` and :math:`GX` are incommensurable with one another in power, and thus simply; and they make the sum of their squares expressible, namely equal to the square of :math:`PX`, while the rectangle under :math:`PG` and :math:`GX` is a Meson. 
 Therefore, by Euclid X.39, the line compounded of :math:`PG` and :math:`GX` is a Mizon; and by X.76, when :math:`PG` is taken away from :math:`GX`, an Elasson is left. Now the whole :math:`PGX` is cut proportionally at :math:`G`; for as :math:`PA` is to :math:`AG`, so is :math:`PG` to :math:`XG`. But :math:`PA` is the greater part :math:`OA` of :math:`GA` cut proportionally, because :math:`MP` is potent in the quintuple of :math:`MA`, and the Apotome :math:`AP` is equal to :math:`AO` by Euclid II.11. 
 Therefore :math:`PG` is also the greater part of :math:`GX` cut proportionally; and by Euclid XIII.5, when :math:`PG` (the greater part) is added to the whole :math:`GX`, it produces a new whole :math:`PGX` cut proportionally at :math:`G`, so that now :math:`PG` is the lesser part of this compounded line, and :math:`GX` its greater part. And thus :math:`PGX`, being a certain Mizon, is cut at the same point :math:`G` both into its Elements, from which a Mizon is named, and at the same time into its parts of the divine proportion.
-
-.. folio:: harmonices_mundi:0037
-   :page: p. 19
 
 I say that these same parts of the proportionally cut line are at the same time also an Elasson and a Mizon. For since :math:`AP` is a fourth Apotome, therefore what is contained under the Apotome :math:`AP` and the Expressible :math:`PX` is the square of an Elasson, by Euclid X.94; and since :math:`AX` is a fourth Binomial, what is contained under this and the Expressible :math:`PX` is the square of a Mizon: 
 but the squares of :math:`PG` and :math:`GX` are equal to the Rectangles :math:`APX` and :math:`AXP`, each to each; therefore :math:`PG` is an Elasson, and :math:`GX` a Mizon.
@@ -44,9 +39,4 @@ You ask: if :math:`PGX` is a Mizon in quality, and :math:`GX` is also a Mizon in
 Because although both are a Mizon, both :math:`PGX` and :math:`GX`, yet the formation in the former case is one thing, and in the latter another. For into the square of :math:`PGX` enters the whole square of :math:`PX`, and the whole rectangle under double :math:`GA` and :math:`PX`. But into the square of :math:`GX` enters half of the square of :math:`PX`, namely that under :math:`MX` and :math:`XP`, while of the rectangle under double :math:`GA` and :math:`PX` only the fourth part, namely that under :math:`AM` and :math:`PX`. 
 Here therefore the proportion of the Meson to the Expressible is one thing, and there another. Now our proposition endeavors to demonstrate this concurrence of the divine section and the qualitative composition in the same parts of the line concerning the former :math:`PGX` alone, and its own proportion of Meson to Expressible, and not likewise concerning the latter.
 
-Note this also for the perfection of the analogy: that just as the Mizon :math:`GX`, by the composition of the divine proportion, becomes a greater Mizon, namely :math:`PGX`, when :math:`PG`—which is the greater part of :math:`GX` in the divine section—is added;
-
-.. folio:: harmonices_mundi:0038
-   :page: p. 20
-
-so conversely, the Elasson :math:`PG` of this species, by the section of the divine proportion, gives :math:`PY`, a lesser Elasson than itself—namely, the greater part of :math:`PG` cut, or the lesser part :math:`GV` of :math:`GX` cut: so that as the greatest :math:`PGX` falls by the divine section into the Mizon :math:`XG` and the Elasson :math:`GP`, so the second Mizon :math:`GX` falls into two Elassons :math:`XV` and :math:`VG`, equal namely to :math:`GP` and :math:`PY`; and thus two Elassons compose one Mizon, while a Mizon and an Elasson compose another Greater Mizon.
+Note this also for the perfection of the analogy: that just as the Mizon :math:`GX`, by the composition of the divine proportion, becomes a greater Mizon, namely :math:`PGX`, when :math:`PG`—which is the greater part of :math:`GX` in the divine section—is added; so conversely, the Elasson :math:`PG` of this species, by the section of the divine proportion, gives :math:`PY`, a lesser Elasson than itself—namely, the greater part of :math:`PG` cut, or the lesser part :math:`GV` of :math:`GX` cut: so that as the greatest :math:`PGX` falls by the divine section into the Mizon :math:`XG` and the Elasson :math:`GP`, so the second Mizon :math:`GX` falls into two Elassons :math:`XV` and :math:`VG`, equal namely to :math:`GP` and :math:`PY`; and thus two Elassons compose one Mizon, while a Mizon and an Elasson compose another Greater Mizon.

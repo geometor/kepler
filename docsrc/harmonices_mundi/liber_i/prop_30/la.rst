@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXX
 :order: 31
 :folio: harmonices_mundi:0038
+:folios: harmonices_mundi:0038
 
 .. _hm-liber-i-prop_30-la:
 
 Propositio XXX — Numeri Primi Singulas Figurarum Classes Gignunt
 ================================================================
-
-.. folio:: harmonices_mundi:0038
-   :page: p. 20
 
 .. rst-class:: latin-source
 

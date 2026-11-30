@@ -16,10 +16,6 @@
       :alt: Tabella IIII (Tubingae 1596, ad cap. 14, p. 49, fol. 0059): Vera amplitudo orbium coelestium et interstitiorum
       :caption: Editio princeps (Tubingae 1596, ad cap. 14, p. 49, fol. 0059): Tabella IIII — Vera amplitudo orbium coelestium et interstitiorum secundum numeros & sententiam Copernici.
 
-   .. picture:: 0059.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella IIII (Tubingae 1596, fol. 0059)
-      :caption: Vectorisatio calibrata (0059.g1.svg): Tabella IIII — Sex orbes planetarum (A–F), centrum Solare (G), et spacia intermedia quinque corporum (R, S, T, V, X, Z).
-
 Extremus circulus Zodiacum refert in Orbe stellato, descriptus ex centro Mundi vel Orbis magni, vel etiam ex globo Terreno, quia totus Orbis Magnus ad eum insensibilis est.
 
 * **A**: Saturni systema, concentricum ex ``G`` centro orbis magni.

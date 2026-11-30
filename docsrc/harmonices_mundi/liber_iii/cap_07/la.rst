@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. VII
 :order: 8
 :folio: harmonices_mundi:0134
+:folios: harmonices_mundi:0134, harmonices_mundi:0135, harmonices_mundi:0136
 
 .. _hm-liber-iii-cap_07-la:
 
 Caput VII — Proportio Omnium Octo Sonorum Usualium Unius Diapason
 =================================================================
-
-.. folio:: harmonices_mundi:0134
-   :page: p. 44
 
 .. rst-class:: latin-source
 
@@ -21,9 +19,6 @@ Restant in utroque genere Cantus adhuc tertiae binae, singulae minores & singula
 Primum videamus, in quae Concinna possint illa dividi, deinde quo ordine collocanda sint singula.
 
 Satis autem natura docet, si possimus illa dividere in eadem elementa, ex quibus hactenus vidimus constare, natura monstrante, Diatessaron consonantias; non debere nos uti aliis, quarum exempla natura non monstrat. Docet igitur Arithmetica, 4. 5. constare ex 8. 9. & 9. 10. sic 5. 6. ex 8. 9. & 15. 16. En eadem concinna, quae & hactenus.
-
-.. folio:: harmonices_mundi:0135
-   :page: p. 45
 
 Quod nisi ordinaveris imo loco Tertiae cujusque inferioris, Tonum majorem ; non poterit esse chorda una in utroque genere cantus. Si enim in cantu molli non poteris imo loco ponere tonum majorem, oportet igitur ut ibi colloces semitonium 15. 16. quia haec duo sola insunt in intervallo 5. 6. indiviso. In duro contra esset collocandus imo loco Tonus minor, quia illud consonum indivisum, scilicet Tertia major, non habet semitonium, quod antea in molli ponendum fuisset imo loco ; ita fierent duae Chordae, quarum longior cum maxima constitueret semitonium, pro cantu molli, altera tonum mainrem, [#f_0135_mainrem]_ pro duro.
 
@@ -85,9 +80,6 @@ Igitur chordae octo explicantur his numeris ad eundem communem minimum denominat
      -
      - 36\.
 
-.. folio:: harmonices_mundi:0136
-   :page: p. 46
-
 **In cantu duro.**
 
 .. container:: kepler-plate-pair
@@ -95,10 +87,7 @@ Igitur chordae octo explicantur his numeris ad eundem communem minimum denominat
    .. picture:: 0136.g1.png
       :alt: Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).
       :caption: Editio princeps (Lincii 1619, Lib. III, p. 46, fol. 0136): Tabula Systematis Octavae in cantu duro (chordae 360–720).
-
-   .. picture:: 0136.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720, fol. 0136).
-      :caption: Vectorisatio calibrata (0136.g1.svg): Tabula Systematis Octavae in cantu duro (chordae 360–720).
+      :class: archival-plate
 
 .. list-table:: Systema Octavae — In cantu duro
    :header-rows: 1

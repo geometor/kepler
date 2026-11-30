@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. IV
 :order: 5
 :folio: harmonices_mundi:0121
+:folios: harmonices_mundi:0121, harmonices_mundi:0122, harmonices_mundi:0123, harmonices_mundi:0124, harmonices_mundi:0125, harmonices_mundi:0126, harmonices_mundi:0127, harmonices_mundi:0128, harmonices_mundi:0129
 
 .. _hm-liber-iii-cap_04-en:
 .. _hm-liber-iii-cap_04:
 
 Chapter IV: Origin and Naming of Melodic (Concinnous) Intervals
 ===============================================================
-
-.. folio:: harmonices_mundi:0121
-   :page: p. 31
 
 **Chapter IV.**
 
@@ -22,9 +20,6 @@ Since sense testifies that, among equally stretched strings, the sounds of the l
  For just as in Geometry Acute is smaller than Obtuse, so also in Harmonics, an acute pitch sounds small, and thereby penetrating and high—in German idiom—and hovering as it were aloft on account of a certain lightness. And just as in Physics Heavy things have great weight, Light things little:
  so here too, a Grave pitch sounds great: and just as Heavy things in a balance seek the bottom and lower regions, while light things leap up on high, so also in Harmonics a grave pitch, on account of its magnitude, is reckoned as weighty, and therefore lower or deep (*bassa*);
  an acute pitch, as has been said, as high.
-
-.. folio:: harmonices_mundi:0122
-   :page: p. 32
 
 For as to why on the Lyre *Hypate*, that is *Highest*, gave out a grave sound, that is solely on account of its position on the instrument, as still happens today, not from any likeness of the pitch to light and soaring things.
  Now its position on the instrument has a mechanical reason, from the fact that *Nete*, that is *Last* and *Lowest*, because it sounds most acute, had to be plucked most frequently, since swift motion befits small things; and indeed we pluck downward more readily, owing to the conformation of the thumb, than upward.
@@ -43,12 +38,7 @@ Further, just as in the preceding chapter proportions were considered in two way
  which is the greater term of the one and the lesser of the other verging toward graver pitches), that interval is always called *lower* which is between graver pitches, and that *upper* which is between acuter pitches.
 
 And in Geometry indeed proportions are acknowledged as equal,
- even though the terms of the one are unequal to the terms of the other, and the excess of the terms of the one is unequal to the excess of the terms of the other: as if there be three strings in the proportion of the numbers :math:`4, 6, 9`, the same proportion is reckoned
-
-.. folio:: harmonices_mundi:0123
-   :page: p. 33
-
-:math:`4:6` as :math:`6:9`,
+ even though the terms of the one are unequal to the terms of the other, and the excess of the terms of the one is unequal to the excess of the terms of the other: as if there be three strings in the proportion of the numbers :math:`4, 6, 9`, the same proportion is reckoned :math:`4:6` as :math:`6:9`,
  notwithstanding that both the terms themselves and also the excesses :math:`2` and :math:`3` are unequal.
 
 In Harmonics likewise all intervals of pitches coming from strings which are of the same proportion are both reckoned equal and written by the same numerical mark; nay more, they are painted by equal intervals of lines in a diagram:
@@ -70,12 +60,7 @@ Yet the matter stands far otherwise, as can be taught by many examples.
  a dwarf out of few. For no less in harmonics does this quality, *Consonance*, inform the proportion of strings or interval of pitches, than the form of a human being informs that mass of matter which is encompassed by a human skin.
  And why did they forget Geometry, in which there are very many examples of every kind of incommensurable quantities, whose definition is that they communicate in no common measure at all which is from the same genus of quantities, as in some Element of composition of a certain quantity?
 
-Thus therefore it must be held that consonant Intervals (except those of which one is a Multiple of the other) are, like those proportions themselves, incommensurable;
-
-.. folio:: harmonices_mundi:0124
-   :page: p. 34
-
-in such a way, indeed, that although their differences are expressed in numbers, which in simple numbers is a sign of commensuration,
+Thus therefore it must be held that consonant Intervals (except those of which one is a Multiple of the other) are, like those proportions themselves, incommensurable; in such a way, indeed, that although their differences are expressed in numbers, which in simple numbers is a sign of commensuration,
  yet these differences, inasmuch as they are not simple numbers, but fractions, are not an aliquot part or parts of the differing intervals according to any number. For example, the two proportions :math:`1:2` and :math:`1:4` are to one another as the number :math:`1` to the number :math:`2`;
  they are therefore commensurable, for :math:`1:4` is double of :math:`1:2`. This has place only in the series of continually doubled proportions. For in the series of triples and the rest of the Multiples, two consonant proportions are not given: as :math:`1:9` is indeed triple [*i.e.* duplicate] of :math:`1:3`,
  yet :math:`1:3` alone is among the consonants, while :math:`1:9` is among the dissonants, by Axiom III. The same is also to be seen in non-multiples: as in the consonant sesquialteran :math:`2:3`, a multiple of it is indeed given and so commensurable; for :math:`4:9` is to :math:`2:3`
@@ -95,9 +80,6 @@ In the former sense it must be denied that consonant Intervals are composed eith
 Although consonant intervals also have kindred causes, yet not all have the same cause, but each has its own peculiar cause, distinct from the causes of the rest, as has been explained above. For consonance belongs to the intervals themselves, not simply as they are quantities, nor simply as they are Relations,
  but as they are qualitative (that is, as it were, figured) relations. Therefore, to wish to establish a least interval common to them is an impertinent thing, since least and greatest are considered not in qualitative things, but in bare quantities and their proportions:
  whereas to divide consonant intervals, as consonant, is to abolish the species of the consonant, and in place of it to establish either other species of the consonant, or concinnous dissonant ones, or even altogether Inconcinnous intervals.
-
-.. folio:: harmonices_mundi:0125
-   :page: p. 35
 
 An Interval therefore does not have the causes or Elements of its consonance
  from its parts as principles, as commensurable quantities grow by multiplication of a common measure and subsist under one and the same genus with this measure: but on the contrary, those things which the ancients held as principles of consonances (namely Tones, semitones, and dieses) arise from the Consonances as their genuine principles.
@@ -127,9 +109,6 @@ Therefore there lie between:
 The harmonic comparison of Consonant intervals looks to their origin, and what pitch height each obtains by lot from its origin.
  For through all the greater terms of the proportions to be compared, one and the same Whole circle is represented, and analogous to it the whole string, common to all Harmonic sections.
 
-.. folio:: harmonices_mundi:0126
-   :page: p. 36
-
 Therefore for all the numbers of the greater terms from the 7 Harmonic sections—namely :math:`2, 3, 4, 5, 6, 5, 8`—
  their least common dividend :math:`120` is to be sought; and the whole string is to be divided into as many equal parts, so that the sound of the whole string may be set as the common greater term of all the consonances made through the sections, and the lesser terms accommodated,
  so that compared among themselves they may constitute the concinnous intervals which are investigated in this chapter: and the very same come forth as before arithmetically.
@@ -148,9 +127,6 @@ It follows that I should also speak of the origin of third-order intervals, whic
 * Between :math:`8:9` and :math:`9:10` — :math:`80:81`
 * Between :math:`8:9` and :math:`15:16` — :math:`128:135` (*which is composed of* :math:`24:25` *and* :math:`80:81`, *and is a very little smaller than two* :math:`15:16`)
 * Between :math:`9:10` and :math:`15:16` — :math:`24:25`
-
-.. folio:: harmonices_mundi:0127
-   :page: p. 37
 
 To these may be added the doubled interval :math:`15:16`, namely :math:`225:256`, which exceeds the interval :math:`8:9` by a little less than :math:`15:16` exceeds the interval :math:`128:135`. And the first three indeed arise from the mutual subtraction of different Concinnous intervals: while this arises from the addition of two equal concinnous intervals,
  though less customarily.
@@ -176,12 +152,7 @@ I have spoken hitherto of the origin and order of Intervals which are smaller th
  since I had to depart from them both in the things themselves and in their causes.
 
 It is therefore consonant with what was said above, especially with Axiom II, that each of these intervals pertaining to the nature of the concinnous should retain the nature of those consonant intervals by which it is constituted.
- Since therefore among consonant intervals smaller than the double interval, the most perfect are :math:`2:3` and :math:`3:4`
-
-.. folio:: harmonices_mundi:0128
-   :page: p. 38
-
-on account of the Nobility of the figures from which they draw their origin, their common offspring among concinnous intervals, namely :math:`8:9`, will also be preferred to the rest.
+ Since therefore among consonant intervals smaller than the double interval, the most perfect are :math:`2:3` and :math:`3:4` on account of the Nobility of the figures from which they draw their origin, their common offspring among concinnous intervals, namely :math:`8:9`, will also be preferred to the rest.
  This interval therefore let us call by the name TONE, in common with the ancients; and on account of this excellence, the *perfect Tone*; but on account of the magnitude of its proportion, the *Major Tone*.
 
 Conversely, if you compare the greater perfect consonance :math:`2:3` with the greater imperfect :math:`3:5` above,
@@ -200,9 +171,6 @@ On the contrary, if you have compared imperfect intervals among themselves, aris
  The causes of imperfection are three: its origin, its smallness (since it does not equal the third part of a perfect tone), and because it was also numbered above among the Third-order intervals, among those namely which serve to make concinnous the genera of song: for it also arises from the minor tone and semitone compared.
  For this interval is not concinnous by itself, nor always: for the human voice is not accustomed to lead song by one and the same ἀγωγῇ through this interval, as through the other intervals, but neglects and leaps over it, except only in a variation of song, for the sake of seasoning:
  then it becomes extraordinarily concinnous, yet so that as it were a new genus of song begins; and it requires no small art and labor to attain this with the human voice without an instrument. Therefore this interval only distinguishes the genera of concinnous intervals, and in that way serves them.
-
-.. folio:: harmonices_mundi:0129
-   :page: p. 39
 
 I have begun to speak of the Third-order intervals; for the first of them, :math:`24:25` or the diesis, was also the last of the concinnous ones. Now follow also the appellations of the rest. For :math:`128:135`, which arises from :math:`15:16` and :math:`8:9`, can be called the *major and irregular diesis*;
  which, as was said above, is a very little smaller (namely by the quantity :math:`2025:2048`) than the concinnous interval of a semitone, and is scarcely distinguished from it. And on this account it is among concinnous intervals, because it sustains the place of a legitimate diesis, especially in a change of song.

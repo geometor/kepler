@@ -23,10 +23,6 @@ Hujus igitur diversitatis causa, subjungendum hic ante omnia ex Capite XI. conci
       :alt: Archival 1619 12x12 modal rotation matrix Rete intervallorum in Systematibus (Harmonices Mundi Book III, p. 67, fol. 0157)
       :caption: Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
 
-   .. picture:: 0157.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Rete intervallorum in Systematibus 12x12 matrix (Harmonices Mundi Book III, p. 67, fol. 0157)
-      :caption: Vectorisatio calibrata (0157.g1.svg): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
-
 .. list-table:: Rete intervallorum (Supra -> Infra; Ordines I–XII)
    :header-rows: 1
 

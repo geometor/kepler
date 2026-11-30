@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. III
 :order: 4
 :folio: harmonices_mundi:0118
+:folios: harmonices_mundi:0118, harmonices_mundi:0119, harmonices_mundi:0120, harmonices_mundi:0121
 
 .. _hm-liber-iii-cap_03-la:
 
 Caput III — De Medietatibus Harmonicis & Trinitate Concordantium Sonorum
 ========================================================================
-
-.. folio:: harmonices_mundi:0118
-   :page: p. 28
 
 .. rst-class:: latin-source
 
@@ -19,9 +17,6 @@ Vana est definitio proportionis Harmonicae, quod sit illa, ubi tribus Numeris or
 Inseram tamen modum inveniendi numeros continentes talem proportionem, Musicam ab authoribus dictam: quia crebro ex Harmonica doctrina transsumitur in Ethicam & Politicam. Modus est talis. [#f_0118_m2]_ *Propositis duobus numeris inter se Primis, qui continent proportionem & Extremorum (e tribus musice contemperandis ex sententia veterum) & differentiarum utriusque a Medio; Multiplica utrumque in seipsum & ambos in se mutuo: factorum trium duos minores adde pro Minimo inveniendorum, duos majores adde pro Maximo, Medium duplica pro Medio Musico veterum. Verbi causa, sint inveniendi tres numeri in proportione Musica veterum tali, ut Extremi habeant inter se proportionem eam, quae est inter 3. & 5. Ter 3. sunt 9. Ter 5. sunt 15. Quinquies 5. sunt 25. sunt igitur facti 9. 15. 25. Adde 9. & 15. fiunt 24. Adde 15. & 25. fiunt 40. duplica 15. fiunt 30. Sunt igitur hi tres quaesiti 24. 30. 40. quorum differentiae (Extremorum a medio) 6. 10. Nam ut 3. ad 5. sic 24. ad 40. sic etiam 6. ad 10. In minimis inter se Primis 12. 15. 20.*
 
 Haec quidem vere est harmonica proportio etiam mihi, quia non tantum proposita proportio inter 3. 5. est harmonica, per Prop: VIII. Coroll: sed etiam inventus Medius numerus 15. consonas facit proportiones cum Extremis 12. & 20. per idem Coroll: [#f_0118_m3]_ At hoc non semper fit. Quoties enim inter duos numeros hoc pacto propositos, medium Arithmeticum cum extremis dissonantes proportiones determinat, toties proveniunt etiam ex hac operatione tres numeri in proportione revera non Harmonica, quamvis duo initio propositi proportionem solitarii contineant harmonicam. Sic fit in 1. 6. in 1. 8. in 3. 4. in 4. 5. in 5. 6. in 2. 5. in 3. 8. in 5. 8. Verbi causa inter 2. 5. hoc est 4. 10. medietas Arithmetica est 7. non harmonica, quia 7. neque cum 4. neque cum 10. consonat, per Pr. V. Operare ergo secundum Regulam ; prodibunt numeri 14. 20. 35. cum excessibus 6. 15. ubi 20. secundum veteres dicenda esset medietas harmonica, quia ut 14. ad 35. (id est 2. ad 5.) ita 6. ad 15. Atqui aures omnino repudiant 20. 35. (quippe 4. 7.) & 14. 20. (quippe 7. 10.)
-
-.. folio:: harmonices_mundi:0119
-   :page: p. 29
 
 In sectionibus igitur harmonicis cap II. totidem se offerunt medietates, quot sunt sectiones, una minus: & Medietas in illis quidem sectionibus sumitur strictiori significatu, quod sit chordae harmonice sectae in inaequalia, Pars major, seu numerus illam exprimens. Sic 2. est Medium harmonicum inter 1. 3. sic 3. inter 1. 4. interque 2. 5. sic 4. inter 1. 5. sic 5. inter 1. 6. interque 3. 8.
 
@@ -36,9 +31,6 @@ Tres igitur istae proportiones 3. 4. & 4. 5. & 5. 6. sunt ex consonis minimae, h
 Ex his autem sequitur, unius duplae duas esse posse medietates, [#f_0119_m1]_ inter se quoque consonas, idque sexies. Nam quia dupla habet tria Elementa minima consona; sexies eorum ordo potest variari: Nam 3. 4. vel est primo loco a chorda minori, vel medio, vel ultimo ; & in uno quoque casu, reliquorum Elementorum aut majus 4. 5. est versus chordam minorem, aut minus 5. 6.
 
 Singuli casus sunt exprimendi singulis Numerorum Quadrigis, ut in tabella sequitur;
-
-.. folio:: harmonices_mundi:0120
-   :page: p. 30
 
 .. list-table:: Ordo Proportionum Consonarum minimarum in una dupla & Fasciculus binarum Medietatum Harmonicarum inter chordas Proportionis duplae
    :header-rows: 1
@@ -82,9 +74,6 @@ Quamvis enim existat una consonantia ex omnibus istis chordarum magnitudinibus 3
 Causam hujus rei frustra petunt aliunde, alii ex trina dimensione quantitatis perfectae, seu corporis ; ut quod patet in longum, latum & profundum : alii ex numeri ternarii perfectione : alii ab ipsa adoranda Trinitate, in Divinitate.
 
 Frustra, inquam, omnes: Nam neque solida quantitas hoc negotium ingreditur, cum ortum harmonicarum proportionum ex figuris planis docuerimus, & longissime diversa sit, causa scientiae: solida quantitas, a plana ; quippe illa duabus mediis proportionalibus utitur, quas sciri promiscue est impossibile : neque numeri ulla vis esse potest, quatenus ut numerans consideratur ; neque etiam origo hujus Trinitatis immediate est ab essentia divina, per causationem exemplarem ; cum apparuerit supra, componi causam rei ex principiis explicatis, quae nequaquam intendunt numerum aliquem vocum per se ; sed quae voces ipsas inter se singulas singulis coaptantia harmonice, & sic quasi aliud agentia per accidens efficiunt aliquid simile divinis, propter eundem numerum: quod idem etiam in plurimis rebus aliis frequenter contingit.
-
-.. folio:: harmonices_mundi:0121
-   :page: p. 31
 
 Breviter, Numerus hic ternarius non est efficiens causa Harmoniarum, sed effectus ipsius, seu effectae harmoniae comes ; Non informat harmonias, sed est formae resplendescentia ; Non est materia vocum harmonicarum, sed est soboles procreata ex materiali necessitate : Non est finis οὗ ἕνεκα, sed est extremitas operis ; denique nihil est de re ipsa Harmonica, sed est Ens rationis secundarium, & mentis conceptus, secundae intentionis. Nihilo magis enim est quaerendum, cur voces solum ternae consonent harmonice, quarta & omnes aliae per duplae proportionis consonantiam redeant quodammodo in idem: quam cur sex tantum bigae sint in qualibet Octava, senae consonantiarum triplicium formae. Ut enim Senarius iste non est a sex diebus creationis; sic neque ille Ternarius est propter Trinitatem personarum in Deitate. Sed cum sit Ternarius communis rebus divinis & mundanis : ubicunque is occurrit; superveniens mens humana, causarum ignara, conspirationem hanc miratur.
 

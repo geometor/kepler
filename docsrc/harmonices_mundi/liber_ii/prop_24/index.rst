@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XXIV
 :order: 13
 :folio: harmonices_mundi:0073
+:folios: harmonices_mundi:0073
 
 .. _hm-liber-ii-prop_24-en:
 .. _hm-liber-ii-prop_24:
 
 Proposition XXIV: Three Angles of Three Species with One Odd-Sided
 ==================================================================
-
-.. folio:: harmonices_mundi:0073
-   :page: p. 57
 
 **Proposition XXIV.**
 

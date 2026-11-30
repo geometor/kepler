@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XIX
 :order: 20
 :folio: harmonices_mundi:0030
+:folios: harmonices_mundi:0030
 
 .. _hm-liber-i-def_19-la:
 
 Definitio XIX — Septimus Gradus
 ===============================
-
-.. folio:: harmonices_mundi:0030
-   :page: p. 12
 
 .. rst-class:: latin-source
 

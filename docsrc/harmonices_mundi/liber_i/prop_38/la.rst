@@ -3,21 +3,16 @@
 :canonical_id: I.Prop. XXXVIII
 :order: 39
 :folio: harmonices_mundi:0042
+:folios: harmonices_mundi:0042, harmonices_mundi:0043
 
 .. _hm-liber-i-prop_38-la:
 
 Propositio XXXVIII — De Trigono & Hexagono
 ==========================================
 
-.. folio:: harmonices_mundi:0042
-   :page: p. 24
-
 .. rst-class:: latin-source
 
 Trigoni & Hexagoni latera geometricam habent descriptionem, ex angulis figurarum; & in circulum inscripta, sunt scibilia, illud tertio, hoc secundo gradu; plana vero, seu areae figurarum sunt Mesa, proportionis inter se duplae.
-
-.. folio:: harmonices_mundi:0043
-   :page: p. 25
 
 *Trigoni constructio extra circulum est facilima per 1. primi Euclidis. Inscriptio in circulum expeditissima, ut caeteros modos taceam, fit beneficio Hexagonici lateris. Quia de sex semis sunt tria: Et Hexagoni quidem descriptio & inscriptio sunt libro quarti Euclidis proposit. 15. Sed ostendenda est consecutio quantitatis lateris, ex angulorum rationibus.*
 

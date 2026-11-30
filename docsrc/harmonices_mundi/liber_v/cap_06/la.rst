@@ -3,6 +3,7 @@
 :canonical_id: V.Cap. VI
 :order: 6
 :folio: harmonices_mundi:0298
+:folios: harmonices_mundi:0298, harmonices_mundi:0299
 
 .. _hm-cap_06-la:
 .. _hm-cap_04_09-la:
@@ -10,25 +11,16 @@
 Caput VI — In Extremitatibus Motuum Planetariorum Expressos Esse Modos Seu Tonos Musicos
 ========================================================================================
 
-.. folio:: harmonices_mundi:0298
-   :page: p. 206
-
 .. rst-class:: latin-source
 
 Sequitur hoc ex antedictis, nec opus est multis verbis, singuli enim planetae singula quodammodo signant loca systematis, motu perihelio, quatenus datum est singulis, percurrere certum aliquod intervallum in Scala Musica, certis ejus Clavibus, seu locis Systematis comprehensum ; cujusque ab illa Clave seu loco inceptum, qui capite praecedenti contigit illius motui aphelio, Saturno quidem & Terrae *G*, at Jovi *♮*, quae in *G* altius transponi potest, Marti *fe*, Veneri *e* ; Mercurio *A*, in altiori Systemate. Vide singulos in Notis usitatis. Non formant quidem intermedios locos, quos hic vides notis impletos, articulate, sicut extremos : quia ab uno extremo, non saltibus & intervallis, sed continua tensione nituntur ad oppositum, media omnia (infinita in potentia) permeantes actu : id quod aliter a me non potuit exprimi, quam per continuam seriem Notarum intermediarum.
-
-.. folio:: harmonices_mundi:0299
-   :page: p. 207
 
 .. container:: kepler-plate-pair
 
    .. picture:: 0299.g1.png
       :alt: Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207, fol. 0299)
       :caption: Editio princeps (Lincii 1619, Lib. V, p. 207, fol. 0299): Cantus proprii sex planetarum (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) et Lunae (*Hic locum habet etiam ☽*).
-
-   .. picture:: 0299.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Engraved musical melodies of the six planets and the Moon (Harmonices Mundi V.6, p. 207, fol. 0299)
-      :caption: Vectorisatio calibrata (0299.g1.svg): Cantus proprii sex planetarum et Lunae (*Hic locum habet etiam ☽*).
+      :class: archival-plate
 
 Venus fere manet in unisono non aequans tensionis amplitudine vel minimum ex concinnis intervallis.
 

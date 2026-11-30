@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XVII
 :order: 18
 :folio: harmonices_mundi:0029
+:folios: harmonices_mundi:0029
 
 .. _hm-liber-i-def_17-la:
 
 Definitio XVII — Quintus Gradus
 ===============================
-
-.. folio:: harmonices_mundi:0029
-   :page: p. 11
 
 .. rst-class:: latin-source
 

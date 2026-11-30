@@ -3,14 +3,12 @@
 :canonical_id: Cap. VIII
 :order: 9
 :folio: mysterium_cosmographicum:0042
+:folios: mysterium_cosmographicum:0042
 
 .. _mc-cap_08-la:
 
 Caput VIII — Quòd Octaedron Sit Intra Venerem et Mercurium
 ==========================================================
-
-.. folio:: mysterium_cosmographicum:0042
-   :page: p. 32
 
 .. rst-class:: latin-source
 

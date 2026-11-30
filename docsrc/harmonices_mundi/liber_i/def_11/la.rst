@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XI
 :order: 12
 :folio: harmonices_mundi:0027
+:folios: harmonices_mundi:0027
 
 .. _hm-liber-i-def_11-la:
 
 Definitio XI — Impropria Demonstratio
 =====================================
-
-.. folio:: harmonices_mundi:0027
-   :page: p. 9
 
 .. rst-class:: latin-source
 

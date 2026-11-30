@@ -14,7 +14,9 @@
         867,
         2464
       ],
-      "caption": "Archival scan (Linz 1619, Lib. IV, p. 149, fol. 0239): Decagon/Pentagram and Octagon/Octagram aspect congruences."
+      "caption": "Archival scan (Linz 1619, Lib. IV, p. 149, fol. 0239): Decagon/Pentagram and Octagon/Octagram aspect congruences.",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

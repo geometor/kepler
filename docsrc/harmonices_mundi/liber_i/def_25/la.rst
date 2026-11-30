@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XXV
 :order: 26
 :folio: harmonices_mundi:0032
+:folios: harmonices_mundi:0032
 
 .. _hm-liber-i-def_25-la:
 
 Definitio XXV — Mizon, Elasson & Origines Duodecim Specierum Euclidearum
 ========================================================================
-
-.. folio:: harmonices_mundi:0032
-   :page: p. 14
 
 .. rst-class:: latin-source
 

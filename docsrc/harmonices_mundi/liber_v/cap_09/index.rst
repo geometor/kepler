@@ -2,15 +2,13 @@
 :canonical_id: V.Cap. IX
 :order: 9
 :folio: harmonices_mundi:0306
+:folios: harmonices_mundi:0306, harmonices_mundi:0307, harmonices_mundi:0308, harmonices_mundi:0309, harmonices_mundi:0310, harmonices_mundi:0311, harmonices_mundi:0312, harmonices_mundi:0313, harmonices_mundi:0314, harmonices_mundi:0315, harmonices_mundi:0316, harmonices_mundi:0317, harmonices_mundi:0318, harmonices_mundi:0319, harmonices_mundi:0320, harmonices_mundi:0321, harmonices_mundi:0322, harmonices_mundi:0323, harmonices_mundi:0324, harmonices_mundi:0325, harmonices_mundi:0326, harmonices_mundi:0327, harmonices_mundi:0328, harmonices_mundi:0329, harmonices_mundi:0330, harmonices_mundi:0331, harmonices_mundi:0332, harmonices_mundi:0333, harmonices_mundi:0334, harmonices_mundi:0335
 
 .. _hm-cap_09-en:
 .. _hm-cap_09:
 
 Chapter IX: Origin of the Eccentricities from the Procurement of Harmonies
 ==========================================================================
-
-.. folio:: harmonices_mundi:0306
-   :page: p. 214
 
 *CHAPTER IX. The Origin of the Eccentricities in the Individual Planets from the Procurement of Harmonies among their Motions.*
 
@@ -27,12 +25,7 @@ and by this method at last both the proportions of the Orbs and the Eccentriciti
 While I strive to bring this method forth into the light of the human Intellect through the elements used by Geometers, may the Author of the Heavens Himself, Father of Intellects, Bestower of mortal senses, Himself immortal and superblessed, look favorably upon me;
 and may He prevent the darkness of our mind from bringing forth anything unworthy of His Majesty concerning this His work; and may He bring it about that, as imitators of God by the help of His Holy Spirit, we emulate the perfection of His works
 by holiness of life, unto which He has chosen His Church on earth and cleansed it from sins by the blood of His Son; keeping far away all dissonances of enmities, all contentions, rivalries, wraths, quarrels, dissensions, sects,
-envy, provocations, irritations through taunts, and the other works of the flesh: which all who possess the spirit of Christ
-
-.. folio:: harmonices_mundi:0307
-   :page: p. 215
-
-will not only wish along with me, but will also strive to express in deeds,
+envy, provocations, irritations through taunts, and the other works of the flesh: which all who possess the spirit of Christ will not only wish along with me, but will also strive to express in deeds,
 and to make their calling sure, spurning all the depraved morals of all parties, veiled and painted over under the pretext of Zeal, or love of truth, or singular erudition, or modesty toward contentious teachers, or any other specious excuse whatsoever.
 Holy Father, preserve us in the consonance of mutual love, that we may be one, just as Thou art one with Thy Son our Lord and with the Holy Spirit, and just as Thou hast made all Thy works one through the sweetest bonds of consonances;
 and that from the restored concord of Thy people, the body of Thy Church on this earth may be built up, just as Thou hast built the heaven itself out of Harmonies.
@@ -59,9 +52,6 @@ middling those which correspond to the figures of middling proportion, and great
 the one of Mars and the Earth, the other of the Earth and Venus; and in whatever order the Cube and Octahedron stand, in the same stand the pair of Saturn and Jupiter, and the pair of Venus and Mercury;
 and finally in whatever order the Tetrahedron stands, in the same stands the pair of Jupiter and Mars; see Ch. III. Therefore the proportion between the Planetary orbs first mentioned will be least; between those of Saturn and Jupiter, nearly equal
 to that between Venus and Mercury; and finally greatest between the orbs of Jupiter and Mars.*
-
-.. folio:: harmonices_mundi:0308
-   :page: p. 216
 
 **Axiom IV.**
 
@@ -91,9 +81,6 @@ But the spheres circumscribed about the Dodecahedron and Icosahedron have a grea
 for in the other regular figures the spheres stand farther apart from one another. Now the proportion of the motions is still greater than the proportions of the intervals, unless the proportion of the Eccentricities to the Orbs be huge,
 by Number 13 of Chapter III. Therefore the least proportion of the motions is greater than 4:5 and 5:6 are. Consequently, these Harmonies, hindered indeed by the regular figures, obtain no place among the planets.*
 
-.. folio:: harmonices_mundi:0309
-   :page: p. 217
-
 **Proposition VII.**
 
 The Harmony Diatessaron can have no place between the converging motions of two Planets, unless their proper proportions of extremes, when joined, be more than a Diapente.
@@ -121,9 +108,6 @@ This same thing also follows thus. For if some Harmony stands to some proportion
 Now it is natural that the proportion of diverging motions be much greater than the sesquialterate of the proportion of the Orbs, by the end of Ch. III, that is, it approaches the double proportion of the proportion of the Orbs;
 and 1:3 is also the double of the proportion of the cubic spheres, namely that which we call Semitriple. Therefore the Triple is owed to the diverging motions of Saturn and Jupiter.
 See very many other kinships of these Proportions with the Cube above in Ch. II.*
-
-.. folio:: harmonices_mundi:0310
-   :page: p. 218
 
 **Proposition IX.**
 
@@ -159,9 +143,6 @@ For since the proportion of spheres of the Octahedron is Semitriple—supposing 
 the proportion of the converging motions ought therefore to be less than the sesquialterate of that Semitriple: yet even 1:3 is plainly double the Semitriple, and thus greater than is right; how much greater than is right will 1:4 be,
 since it is greater than 1:3. Therefore not even half of 1:4 is tolerated between the converging motions. Therefore 1:4 cannot be the lesser Harmony of the Octahedron; therefore it will be the Greater.*
 
-.. folio:: harmonices_mundi:0311
-   :page: p. 219
-
 *Moreover, 1:4 is cognate to the Octahedral quadrangle, whose proportion of spheres is Semidouble, just as 1:3 is cognate to the Cube, as being that whose proportion of spheres is Semitriple. For just as 1:3 is a multiple of the Semitriple, namely its double;
 so also here 1:4 is a multiple of the Semidouble, namely its twice double, that is, quadruple. Wherefore if 1:3 ought to become the greater Harmony of the Cube, by VII, therefore 1:4 also ought to become the greater Harmony of its Octahedron.*
 
@@ -192,9 +173,6 @@ and so great ought also to be the proportion of the converging intervals approxi
 and the sesquialterate of the Triple is between 1000 and 193 approximately. Of such parts, therefore, as the aphelion motion of Mars is 1000, that of Jupiter will be a little greater than 193, and much less than 333, the third part of it:
 therefore not the Harmony 10:3, that is 1000:333, but the Harmony 24:5, that is 1000:208, has place between the converging motions of Jupiter and Mars.*
 
-.. folio:: harmonices_mundi:0312
-   :page: p. 220
-
 **Proposition XIV.**
 
 The proper proportion of the extreme motions of Mars ought to become greater than the Diatessaron 3:4, and approximately 18:25.
@@ -221,9 +199,6 @@ but 1:2 is more than the sum 2:3 of the proper proportions of Saturn and Jupiter
 by the same Ch. III. Wherefore it happens by the addition of a greater Eccentricity to the analogy between the Cube and Octahedron, that a lesser proportion of the converging motions of Venus and Mercury than 1:2 is also required.
 This was also fitting to Axiom I, that since the Harmony Diapason was used up on the Cubic planets, another neighboring one should be procured for the Octahedral ones, and by the former demonstration less than 1:2.
 Now the one next less than this is 3:5.*
-
-.. folio:: harmonices_mundi:0313
-   :page: p. 221
 
 *which, as the greatest of the three, was owed to the figure of greater proportion of its spheres, namely the Octahedron:
 Therefore the lesser ones 5:8 and 2:3 or 3:4 were left to the Icosahedron and Dodecahedron, figures of lesser proportion of their Spheres.*
@@ -254,12 +229,7 @@ The Harmony of the diverging Motions of Mars and the Earth could not be less tha
 *For Mars alone obtained in the proper proportion of his motions more than a Diatessaron, and more than 18:25, by XIV.
 Now their lesser Harmony is the Diapente 2:3, by XV; therefore these two parts joined together make 12:25. Yet to the Earth also is owed its own proper proportion, by Axiom IV.
 Therefore, since the Harmony of the Diverging motions consists of the said three elements, it will be greater than 12:25. Now the Harmony next greater than 12:25, that is 60:125, is 5:12, namely 60:144.
-Wherefore if there is need of a Harmony for this greater proportion of the motions of the two Planets,*
-
-.. folio:: harmonices_mundi:0314
-   :page: p. 222
-
-*by Axiom I, it will not be able to be less than 60:144, or 5:12.*
+Wherefore if there is need of a Harmony for this greater proportion of the motions of the two Planets,* *by Axiom I, it will not be able to be less than 60:144, or 5:12.*
 
 Thus far, therefore, to all the remaining pairs of Planets their respective two Harmonies have come by necessary reasons; only the pair of the Earth and Venus has hitherto obtained one single Harmony, 5:8, through the Axioms used up to this point.
 Its remaining Harmony, therefore, namely the Greater, or that of the Diverging motions, we shall now search out further, making a new beginning.
@@ -292,9 +262,6 @@ might be framed out of all possible members of variety; and that through the ext
 The extreme motions of the Planets ought to mark out the places or strings of the Octave system,
 or the keys of the Musical scale.
 
-.. folio:: harmonices_mundi:0315
-   :page: p. 223
-
 *For the origin and comparison of Harmonies begun from one common term begot the Musical scale, or the division of the Octave into its places or sounds,
 as was proved in Book III. Since therefore varied Harmonies are required between the extremes of the motions, by Ax. I, XX, and XXI, wherefore a real distinction of some celestial system or Harmonic scale through the extremes of the motions is required.*
 
@@ -319,12 +286,7 @@ namely the Diesis is less than the greater interval 3:4 which is between 2:3 and
 Two planets which change the genus of Harmony ought to make the difference of their proper proportions between the extremes of motions a Diesis, and the proper proportion of one ought to be greater than a Diesis:
 and by their aphelion motions they ought to make one of the Sixths, and by their perihelion the remaining one.
 
-*For since the extremes of the motions make two Harmonies, differing by a single Diesis,*
-
-.. folio:: harmonices_mundi:0316
-   :page: p. 224
-
-*this can be done in three ways: either so that the motion of one Planet remains constant while the other's varies by a Diesis; or so that each varies by half a Diesis and they make 3:5, a major Sixth, when the upper is at Aphelion and the lower at Perihelion:*
+*For since the extremes of the motions make two Harmonies, differing by a single Diesis,* *this can be done in three ways: either so that the motion of one Planet remains constant while the other's varies by a Diesis; or so that each varies by half a Diesis and they make 3:5, a major Sixth, when the upper is at Aphelion and the lower at Perihelion:*
 *after making their excursion from those spaces, meeting each other—the upper moving all the way to Perihelion, the lower to Aphelion—they make 5:8, a minor Sixth; or finally so that one varies its motion from Aphelion to Perihelion more than the other, the excess being one Diesis,
 and thus the major Sixth is between both aphelia, the minor Sixth between both perihelia. Now the first mode is not legitimate; for one of these Planets would be without Eccentricity, contrary to Axiom IV. The second mode was less beautiful and less convenient; less beautiful, because less Harmonic.
 For the proper proportions of motions of two Planets would have been unmelodic; since whatever is smaller than a Diesis is unmelodic: and it is better that one Planet alone suffer from this unmelodic smallness. Indeed, it could not even happen; because in this way the extreme motions would have strayed from the Places of the system,
@@ -341,9 +303,6 @@ What if the aphelial motions make a hard Sixth 3:5? Then the aphelion of the upp
 the perihelion of the upper and the aphelion of the lower will make less than a soft Sixth: for the lower takes away its whole proper proportion. What if the proper proportion of the lower equaled a semitone 15:16? Then besides the Sixths a Diapente could also occur, because a soft Sixth, diminished by a semitone, becomes a Diapente,
 but this is contrary to Proposition XXIII. Therefore the lower planet has less than a semitone in its own proper interval. And because the proper proportion of the upper is greater than that of the lower by one Diesis, and a Diesis added to a Semitone makes a minor Tone 9:10,
 the proper proportion of the upper is therefore smaller than a minor Tone 9:10.*
-
-.. folio:: harmonices_mundi:0317
-   :page: p. 225
 
 **XXVI. Proposition.**
 
@@ -367,19 +326,13 @@ Dieses succeed immediately one after another in two places. A second argument is
 of the upper planet ought to be 2916:3125, or about 14:15; the proper proportion of the lower, 243:250, or about 35:36.*
 
 It is asked whether the supreme creative Wisdom was occupied in searching out these subtle little arguments? I reply that it is possible many reasons lie hidden from me; yet if
-the Nature of Harmony did not admit weightier ones,
-
-.. folio:: harmonices_mundi:0318
-   :page: p. 226
-
-since in proportions descending below the quantity of all concinnous intervals, it is not absurd that God followed even these, however subtle they may appear, since He ordered nothing without a cause. It would be far
+the Nature of Harmony did not admit weightier ones, since in proportions descending below the quantity of all concinnous intervals, it is not absurd that God followed even these, however subtle they may appear, since He ordered nothing without a cause. It would be far
 more absurd to assert that God seized upon these quantities—within, indeed, the boundary of a minor Tone prescribed for them—by chance. Nor does it suffice to say, "He took them so great because so great they pleased Him"; for in geometrical things subject to freedom of choice, nothing pleased God without some geometrical cause,
 as appears in the edges of leaves, in the scales of fishes, in the hides of wild beasts, and in their spots and the order of those spots, and the like.
 
 **XXVII. Proposition.**
 
 The Major proportion of the motions of Earth and Venus ought to be a hard Sixth, between the aphelial motions; the Minor, a soft Sixth, between the perihelial.
-
 
 *For the genera of Harmonies ought to be distinguished, by Axiom XX. Now this could not be done otherwise than by Sixths, by XXIII. Since therefore Earth and Venus, neighboring Planets and Icosahedral ones, received one of them, 5:8, by XV, the other, 3:5, also ought to be assigned to them—not, however, between
 converging or diverging extremes, but between extremes of the same side, one between the aphelia and the other between the perihelia, by XXIV. Moreover, the Harmony 3:5 is also akin to the Icosahedron, since both are cut by the Pentagonal section. See Chapter II.*
@@ -402,13 +355,7 @@ and Mercury immediately below the latter have remarkable ones, the greatest of a
 The Major Harmony of the motions of
 Mars and Earth, pure of diverging motions, could not be of the greater ones than 5:12.
 
-*Above in Proposition XVII it was none of the smaller ones; now neither is it any of the greater ones. For the other common proportion of these, or Minor, 2:3, with Mars's proper one, which by XIV*
-
-.. folio:: harmonices_mundi:0319
-   :page: p. 227
-
-
-*exceeds 18:25, makes more than 12:25, that is, 60:125. Add therefore Earth's proper proportion 15:16, that is 56:60, by the preceding: there is accumulated more than 56:125, which is very nearly 4:9, namely a little more than an Octave and a major Tone. Now the Harmony next greater than an Octave and a Tone is 5:12,
+*Above in Proposition XVII it was none of the smaller ones; now neither is it any of the greater ones. For the other common proportion of these, or Minor, 2:3, with Mars's proper one, which by XIV* *exceeds 18:25, makes more than 12:25, that is, 60:125. Add therefore Earth's proper proportion 15:16, that is 56:60, by the preceding: there is accumulated more than 56:125, which is very nearly 4:9, namely a little more than an Octave and a major Tone. Now the Harmony next greater than an Octave and a Tone is 5:12,
 a Diapason with a soft Third.*
 
 Note that I do not say this proportion is neither greater nor smaller than 5:12, but I say this: if it were necessary for it to become Harmonic, no other Harmony would belong to it.
@@ -416,7 +363,6 @@ Note that I do not say this proportion is neither greater nor smaller than 5:12,
 **XXX. Proposition.**
 
 Mercury's proper proportion of motions ought to become greater than all other proper ones.
-
 
 *For by XVI, the proper proportions of Venus and Mercury joined together ought to make about 5:12. But the proper proportion of Venus separately is only 243:250, that is 1458:1500; and when this is taken away from 5:12, that is from 625:1500, it leaves 625:1458—greater than a Diapason with a major Tone—for Mercury
 alone; whereas Mars's proper proportion, which among the remaining Planets is the greatest of all, is smaller than the sesquialter 2:3, that is a Diapente.*
@@ -433,13 +379,7 @@ of Saturn through some number of Diapasons.
 *For universal Harmonies had to exist, by XVIII; wherefore also those of Saturn with Earth and Venus. Now if either of Saturn's extreme motions had agreed with neither of these, this would have been less harmonic than if both of its extremes agree with these planets, by Axiom I.
 Therefore Saturn ought to agree with both of its extremes—with its aphelion to one of these two Planets, and with its perihelion to the remaining one, since nothing prevented it, as in the first Planet. These Harmonies will therefore be either Identisonant or Diversisonant, that is, either of a continually doubled
 proportion or of another. Yet both cannot be of another proportion; for between the terms 3 and 5 (defining the Major Harmony between the aphelia of Earth and Venus, by XXVII) two Harmonic means cannot subsist; for a Sixth cannot be divided into three Harmonic intervals. See Book III.
-Saturn therefore could not make a Diapason with both of its motions to the Harmonic Means between 3 and 5; rather, so that its motions may agree both with Earth's 3 and Venus's 5, one of them must agree identically, or*
-
-.. folio:: harmonices_mundi:0320
-   :page: p. 228 (misprinted 225)
-
-
-*through some number of Diapasons, with the other of the terms, namely with one of the said planets themselves. Now since Identical Harmonies are more excellent, they will have to be established also between the more excellent extremes of motions, namely between the aphelia; because they both hold the place of a beginning
+Saturn therefore could not make a Diapason with both of its motions to the Harmonic Means between 3 and 5; rather, so that its motions may agree both with Earth's 3 and Venus's 5, one of them must agree identically, or* *through some number of Diapasons, with the other of the terms, namely with one of the said planets themselves. Now since Identical Harmonies are more excellent, they will have to be established also between the more excellent extremes of motions, namely between the aphelia; because they both hold the place of a beginning
 on account of the elevation of the planets, and in a certain manner claim as their own and by prerogative the Harmony 3:5, of which as the major Harmony of Earth and Venus we now treat. For although that Harmony belongs also to Venus's perihelion and some intermediate motion of Earth, by XXII,
 yet the beginning is made from the Extremes of motions; intermediate motions stand after the principles. Now since on one side we have the aphelial motion of the highest planet Saturn, on the other side the aphelion of Earth rather than of Venus will have to be coupled with it; because of these two
 distinguishing the genus of Harmony, Earth is again the higher. There is also another nearer cause: that the later reasons, in which we are now engaged, detract indeed from the earlier ones, yet only around the least things, which in Harmonics means around intervals smaller than all concinnous ones. But through the earlier reasons,
@@ -458,10 +398,6 @@ Soft genus, the completely aphelial motion of Saturn could not agree exactly wit
 *For Earth does not concur with its aphelial motion to a universal Harmony of the soft genus, because the aphelia of Earth and Venus make the interval 3:5 of the Hard genus, by XXVII. But Saturn with its aphelion makes an
 Identical Harmony with Earth's aphelion, by XXXI. Therefore neither does Saturn concur with its aphelial motion. Yet in place of the aphelial motion, some more intense motion of Saturn, very near the aphelion, succeeds to the soft genus also, as appeared in Chapter VII.*
 
-.. folio:: harmonices_mundi:0321
-   :page: p. 229 (misprinted 226)
-
-
 **XXXIII. Proposition.**
 
 The Hard genus of Harmonies and of the Musical Scale is familiar to aphelial motions, the Soft to perihelial.
@@ -473,7 +409,6 @@ of both, by XX and XXIV. The proper designation of the Hard is therefore only in
 **XXXIV. Proposition.**
 
 The Hard genus is more familiar to the upper Planet in a comparison of two, the Soft to the lower.
-
 
 *For because the Hard genus belongs properly to aphelial motions, and the Soft to perihelial ones, by the preceding; and aphelial motions are slower and lower in pitch than perihelial ones: the Hard therefore belongs to slower motions, the Soft to swifter ones. Now the upper of two Planets relates more familiarly to slow motions,
 and the lower to swift ones, because in the World slowness of proper motion always follows altitude. Therefore also, of two planets that accommodate themselves to either genus, the upper one relates more familiarly to the Hard genus of the Scale, and the lower to the Soft. Moreover, the Hard genus uses the larger intervals
@@ -489,9 +424,6 @@ by XXXIII, embraces the Hard genus. Next, Saturn with its aphelial motion, by th
 
 *Now as concerns Jupiter, it
 is lower in comparison with Saturn; therefore as the Hard genus is owed to Saturn, so the Soft is owed to Jupiter, by the preceding.*
-
-.. folio:: harmonices_mundi:0322
-   :page: p. 230
 
 **XXXVI. Proposition.**
 
@@ -510,18 +442,11 @@ is not Harmonic, since it is the double of 5:6, or a Diapente diminished by one 
 
 To the sum of the proper Harmonies of Saturn and Jupiter 2:3, and to their greater common Harmony 1:3, an interval equal to the interval of Venus ought to be added.
 
-
 *For Venus with its aphelial motion properly assists the designation of the Hard genus, and with its perihelial that of the Soft genus, by XXVII and XXXIII. But Saturn with its aphelion ought to conspire also to the Hard genus, and thus to Venus's aphelion, by XXXV; while Jupiter with its perihelion
 to Venus's perihelion, by the preceding. Therefore, as great an interval as Venus makes from aphelion to perihelion, so much also must be added to that motion of Jupiter which makes 1:3 with Saturn's aphelion, to reach Jupiter's very own perihelion. Now the Harmony of the converging motions of Jupiter and Saturn
 is precisely 1:2, by VIII. Therefore, when the interval 1:2 is taken away from that which is more than 1:3, there remains something which is by the same amount more than 2:3 for the sum of the proper proportions of both.*
 
-Above in Proposition XXXIII the proper proportion of Venus's motions
-
-
-.. folio:: harmonices_mundi:0323
-   :page: p. 231
-
-was 243:250, or very nearly 35:36. Now in Chapter IV, between Saturn's aphelion and Jupiter's perihelion, the excess above 1:3 was found a little greater, namely between 26:27 and 27:28. Yet by a single Second of arc—which I scarcely know whether Astronomy can discern—added to Saturn's aphelial
+Above in Proposition XXXIII the proper proportion of Venus's motions was 243:250, or very nearly 35:36. Now in Chapter IV, between Saturn's aphelion and Jupiter's perihelion, the excess above 1:3 was found a little greater, namely between 26:27 and 27:28. Yet by a single Second of arc—which I scarcely know whether Astronomy can discern—added to Saturn's aphelial
 motion, the quantity here prescribed is plainly equaled.
 
 **XXXVIII. Proposition.**
@@ -544,13 +469,7 @@ in place of a Corollary, the reason why above in Chapter IV, fol. 195, Saturn's 
 In the universal Harmonies of the Planets of the Hard genus, Saturn could not agree with its exactly perihelial motion, nor Jupiter
 with its exactly aphelial motion.
 
-*For since Saturn's aphelion ought to agree exactly with the aphelia of Earth and Venus, by XXXI, that motion of Saturn will also agree with the same which is more intense than its aphelion by one hard Third 4:5; for the aphelia*
-
-.. folio:: harmonices_mundi:0324
-   :page: p. 232
-
-
-*of Earth and Venus make a hard Sixth, which by what was demonstrated in Book III is divisible into a Diatessaron and a hard Third. Therefore a motion of Saturn which is still swifter than this one already in concord, yet within the magnitude of a Concinnous interval, will not agree exactly.
+*For since Saturn's aphelion ought to agree exactly with the aphelia of Earth and Venus, by XXXI, that motion of Saturn will also agree with the same which is more intense than its aphelion by one hard Third 4:5; for the aphelia* *of Earth and Venus make a hard Sixth, which by what was demonstrated in Book III is divisible into a Diatessaron and a hard Third. Therefore a motion of Saturn which is still swifter than this one already in concord, yet within the magnitude of a Concinnous interval, will not agree exactly.
 Now such is Saturn's very own perihelion, because it is distant from its aphelion by more than the interval 4:5, namely more by one Comma 80:81 (which is smaller than the least Concinnous interval), by XXXVIII. Therefore Saturn's perihelion does not agree exactly. Nor yet Jupiter's exact aphelion: for it sounds in concord
 through a perfect Diapason, by VIII, with Saturn's perihelion, which is not in exact consonance; wherefore, by what was said in Book III, neither will it itself be able to sound in exact consonance.*
 
@@ -575,13 +494,7 @@ proportion 5:6, namely 25:36.
 72900:128000. But the proper proportion of Jupiter alone ought to become 6561:8000, that is 104976:128000, by XXXVIII. When this proportion of Jupiter is taken away from the sum of both, there remains Mars's proper proportion 72900:104976, that is 25:36, whose half is 5:6.*
 
 *Otherwise thus. From Saturn's aphelion to Earth's aphelial motion
-is 1:32, or 120:3840; from that same aphelion to Jupiter's perihelion is 1:3, or 120:360, with its addition. From here to Mars's aphelion is 5:24, or 360:1728. Therefore from*
-
-.. folio:: harmonices_mundi:0325
-   :page: p. 233
-
-
-*Mars's aphelion to Earth's aphelion there remains 1728:3840, less that addition of the diverging proportion of Saturn and Jupiter. Now from the same aphelion of Earth to Mars's perihelion is 3:2, that is 3840:2560. Between Mars's aphelial and perihelial motions, therefore, there will remain the proportion 1728:2560, that is 27:40, or 81:120,
+is 1:32, or 120:3840; from that same aphelion to Jupiter's perihelion is 1:3, or 120:360, with its addition. From here to Mars's aphelion is 5:24, or 360:1728. Therefore from* *Mars's aphelion to Earth's aphelion there remains 1728:3840, less that addition of the diverging proportion of Saturn and Jupiter. Now from the same aphelion of Earth to Mars's perihelion is 3:2, that is 3840:2560. Between Mars's aphelial and perihelial motions, therefore, there will remain the proportion 1728:2560, that is 27:40, or 81:120,
 less the said addition. But 81:120 is smaller by a Comma than 80:120, or 2:3. Therefore if from 2:3 a Comma be subtracted, and the said addition (which by XXXVIII is equal to Venus's proper proportion) also be subtracted, there remains Mars's proper proportion. Now Venus's proper proportion is a Diesis diminished by a Comma,
 by XXVI; and a Comma and a Diesis diminished by a Comma make a whole Diesis 24:25. If therefore from 2:3, that is from 24:36, you take away the Diesis 24:25, there will remain for Mars its proper proportion 25:36 as before, whose half 5:6 belongs to the intervals, by Chapter III.*
 
@@ -592,7 +505,6 @@ reason why above in Chapter IV, fol. 195, Mars's extreme intervals were found to
 
 The Major, or common diverging proportion of Mars and Earth, necessarily became 24:125, smaller than the Harmony 5:12 established by the earlier reasons.
 
-
 *For Mars's proper proportion ought to become a Diapente from which a diesis has been taken away, by the preceding. And the common converging proportion of Mars and Earth, or Minor, ought to be a Diapente 2:3, by XV. Finally, Earth's proper proportion is a doubled Diesis from which a Comma has been
 taken away, by XXVI and XXVIII. Out of these elements is compounded the Major, or diverging proportion of Mars and Earth, and it becomes two Diapentes (or 4:9, that is 108:243) with one Diesis docked by a Comma, that is with 243:250: namely, it becomes 108:250, or 54:125, that is 608:1500. Now this is
 smaller than 625:1500, that is than 5:12, by the quantity 608:625, which is about 36:37, smaller than the least Concinnous interval.*
@@ -600,7 +512,6 @@ smaller than 625:1500, that is than 5:12, by the quantity 608:625, which is abou
 **XLIII. Proposition.**
 
 To any universal Harmony Mars's aphelion could not conspire; nevertheless it was necessary that it agree to some extent with the scale of the Soft genus.
-
 
 *For because Jupiter's perihelion holds the place d of the high pitch in the Soft genus, and between it and Mars's aphelion there ought to be the Harmony 5:24, therefore Mars's aphelion holds the adulterine place f of the same high pitch. I say adulterine: for in Book III, Chapter XII, when adulterine
 Consonances were recounted and deduced from the composition of systems, some were omitted which exist in the simple natural system itself. Therefore let the reader write in these words after the line that ends thus, 81:120:*
@@ -613,12 +524,7 @@ And in the Table below let these words occupy the first line:
 *Instead of 5:6 is 27:32, deficient.*
 
 *From which it is clear that in the natural System, the genuine key f,
-as it is ordered from my principles, constitutes with the key d a deficient or adulterine Soft Sixth. Since therefore between Jupiter's perihelion established in the genuine key d,*
-
-.. folio:: harmonices_mundi:0326
-   :page: p. 234
-
-and the aphelion of Mars, there arises a perfect soft Sixth above the double octave, not a deficient one, by XIII: it follows that Mars in its aphelion motion marks a place one comma higher than the genuine key *f*; 
+as it is ordered from my principles, constitutes with the key d a deficient or adulterine Soft Sixth. Since therefore between Jupiter's perihelion established in the genuine key d,* and the aphelion of Mars, there arises a perfect soft Sixth above the double octave, not a deficient one, by XIII: it follows that Mars in its aphelion motion marks a place one comma higher than the genuine key *f*; 
 thus it will obtain only a spurious *f*, and therefore agrees with this scale not completely, but at least to some extent. Yet it enters into no universal concord, neither pure nor spurious. 
 For the perihelion of Venus occupies the place *e* of this tuning. Now between *e* and *f* there is dissonance because of their proximity. Therefore ♂ is dissonant from a single one of the planets, namely from the perihelion of ♀. 
 Moreover, it is also dissonant from the rest of the motions of ♀, for they are slackened by one Comma less than a Diesis: wherefore, since between the perihelion of ♀ and the aphelion of ♀ there is a Semitone and a Comma, 
@@ -640,9 +546,6 @@ For prior are the causes by which individual planets have obtained individual Ha
 once these are laid down, a complete fitting to one natural system is prevented. But if those causes had not necessarily preceded, there is no doubt that either one system and one tuning of it would have embraced the extreme motions of all the Planets, 
 or if there was need of two systems, for the two kinds of song, Hard and Soft, the very order of the natural scale would have been expressed not only in the one of the Hard kind, but also in the other of the Soft kind. 
 Here then you have the causes, promised in the said Ch. V, of the disagreements by the smallest intervals, smaller indeed than all melodic ones.
-
-.. folio:: harmonices_mundi:0327
-   :page: p. 235
 
 **XLV. Proposition.**
 
@@ -670,9 +573,6 @@ in the two pairs of the inferior planets, conversely, perfect Harmonies had to b
 And because two perfect ones were owed to the Earth and ♀, two perfect ones were also owed to ♀ and ☿. 
 And those two indeed had to obtain a perfect one both between their aphelia and between their perihelia, because they had to change the kind of Harmony:*
 
-.. folio:: harmonices_mundi:0328
-   :page: p. 236 (misprinted 225)
-
 *but Venus and Mercury, inasmuch as they do not change the kind of Harmony, did not also require perfect ones between both pairs, of the aphelion motions as well as the perihelion: instead, in place of a perfect Harmony of the aphelia, 
 since that was already fermented, a perfect Harmony of the converging motions took its place: so that just as Venus, the superior of the inferior planets, has the smallest proper ratio of motions of all by XXVIII, while Mercury, the inferior of the inferior planets, 
 has obtained the greatest proper ratio of all by XXX: so also the proper ratio of Venus would be the most imperfect of all proper ratios, or farthest removed from Harmonies; while the proper ratio of ☿ would be the most perfect of all, 
@@ -697,12 +597,7 @@ finally, the Dodecahedral Echinus, standing with its angles on the perihelion or
 
 *For the Tetrahedron is the middle figure of the Primary ones, both in origin and in position in the World; equally therefore, if nothing hindered, it ought to separate both regions, both ♃ and ♂. 
 Since the Cube stood above it and outward, and the Dodecahedron below and inward, it was fitting therefore that their inscription should strive for the contrariety of that whereof the Tetrahedron held the mean, 
-namely that one made an excess of inscription and the other a defect; that is, one penetrated the interior orb to some extent, while the other did not reach it. And because the*
-
-.. folio:: harmonices_mundi:0329
-   :page: p. 237 (misprinted 231)
-
-*Octahedron is akin to the Cube, having an equal ratio of orbs, while the Icosahedron is akin to the Dodecahedron: whatever perfection of inscription the Cube has, the same was owed to the Octahedron; whatever the Dodecahedron has, the same to the Icosahedron. 
+namely that one made an excess of inscription and the other a defect; that is, one penetrated the interior orb to some extent, while the other did not reach it. And because the* *Octahedron is akin to the Cube, having an equal ratio of orbs, while the Icosahedron is akin to the Dodecahedron: whatever perfection of inscription the Cube has, the same was owed to the Octahedron; whatever the Dodecahedron has, the same to the Icosahedron. 
 The position of the Octahedron is also similar to the position of the Cube, and that of the Icosahedron to that of the Dodecahedron: because just as the Cube holds one limit toward the exterior, 
 so the Octahedron holds the other extreme toward the interior of the World, while the Dodecahedron and Icosahedron lie in the middle: therefore a like inscription is also fitting, there penetrating the interior planetary Orb, here falling short of it. 
 As for the Echinus, which by the tips of its angles represents the Icosahedron and by its bases the Dodecahedron, it also had to fill, embrace, or dispose both regions— 
@@ -721,12 +616,7 @@ what else could confine that indefinite looseness within bounds of a certain qua
 Of which quantity we shall now treat in what follows.*
 
 What renders this cause of associating the Echinus with the two cognate figures (namely, that the ratio of the Orbs of Mars and Venus, which those had left indefinite, might be determined) exceedingly probable, 
-is that the Semidiameter of the Earth's Orb, 1000, is found very nearly in the mean proportional place
-
-.. folio:: harmonices_mundi:0330
-   :page: p. 238
-
-between the perihelion orb of Mars and the aphelion of Venus: as though the space which the Echinus claims for its cognate figures were divided proportionally between them, inasmuch as they are similar.
+is that the Semidiameter of the Earth's Orb, 1000, is found very nearly in the mean proportional place between the perihelion orb of Mars and the aphelion of Venus: as though the space which the Echinus claims for its cognate figures were divided proportionally between them, inasmuch as they are similar.
 
 .. admonition:: Marginal Note (fol. 0330, p. 238)
 
@@ -800,9 +690,6 @@ of which it is easy to take the arithmetic mean for the semidiameter of the Orb 
      - 80624
      - 17375
      - 21551
-
-.. folio:: harmonices_mundi:0331
-   :page: p. 239
 
 *For the second of the things proposed, we again have need of Ch. III, number XII, where it was shown that the number which expresses the mean motion in the ratio of the extremes is smaller than their arithmetic Mean, 
 and also smaller than the geometric Mean by half the difference of both Means. And because we seek all the mean motions in the same dimension, 
@@ -880,12 +767,7 @@ Wherefore if our numbers of mean motions (shortened, where necessary, by an equa
 then the Eccentricities written above for each in its own proper dimension of semidiameters will easily be transposed by the rule of proportion into a dimension common to all, 
 so that by adding them to the semidiameters of the orbs and subtracting them thence, the extreme intervals of each from the Sun may be established. Moreover, we shall give the semidiameter of the Earth's Orb the round dimension 100000, as is customary in Astronomy: 
 and this with the design that this number, whether squared or cubed, always consists of mere zeros; therefore we shall also express the mean motion of the Earth by the number 1000000000, 
-making by the rule of proportion, as the number of the mean motion of each planet is to the number of the mean motion of the Earth,*
-
-.. folio:: harmonices_mundi:0332
-   :page: p. 240
-
-*so 1000000000 is to the new dimension. Thus the business can be dispatched with five cube roots alone, each of them being compared with the single number of the Earth.*
+making by the rule of proportion, as the number of the mean motion of each planet is to the number of the mean motion of the Earth,* *so 1000000000 is to the new dimension. Thus the business can be dispatched with five cube roots alone, each of them being compared with the single number of the Earth.*
 
 .. list-table::
    :header-rows: 1
@@ -1015,12 +897,7 @@ because this *kosmos geometrikos* of perfect inscription was no longer compatibl
 So much had to be demonstrated by the very calculation of numbers for the elucidation of the prescribed proposition.*
 
 I do not conceal that if I should increase the Harmony of the converging motions of Venus and Mercury by the proper ratio of Venus's motions, 
-and by the same, as follows, diminish the proper ratio of Mercury, then there emerge for me by this method these distances of Mercury and the Sun: 469, 388, 307, which are very precisely
-
-.. folio:: harmonices_mundi:0333
-   :page: p. 241
-
-represented by Astronomy. Yet first, I cannot defend that diminution by Harmonic reasons; for the aphelion of Mercury will not square with any Musical scale; nor is a full ratio of opposition of all conditions maintained among the Planets placed opposite in the World. 
+and by the same, as follows, diminish the proper ratio of Mercury, then there emerge for me by this method these distances of Mercury and the Sun: 469, 388, 307, which are very precisely represented by Astronomy. Yet first, I cannot defend that diminution by Harmonic reasons; for the aphelion of Mercury will not square with any Musical scale; nor is a full ratio of opposition of all conditions maintained among the Planets placed opposite in the World. 
 Secondly, the mean diurnal motion of Mercury becomes too great; and therefore the periodic time of ☿, which is the most certain thing in all astronomy, is shortened too much. Therefore I abide by the Harmonic polity of motions adopted here and confirmed throughout Ch. IX. 
 Nevertheless, by this example I challenge you all, as many as shall come upon the reading of this book, imbued with the Mathematical disciplines and the knowledge of the highest philosophy: 
 come, vigorous minds, pluck out even one of the Harmonies applied throughout, exchange it for some other, and test whether you will come so close to the astronomy prescribed in Ch. IV; 
@@ -1050,12 +927,7 @@ and the cheaper things curtailed as much as is necessary, the very word *tou kos
 so motion measures out each of the regions assigned to the Planets for its own star; because in order that the star might be able to move, its own region was assigned to it. 
 Now the five solid figures, by the force of the very word, belong to the spaces of the regions and to the number of them and of the bodies; whereas Harmonies belong to the motions. 
 Again, just as Matter is diffuse and indefinite of itself, while Form is definite, unified, and bounding matter itself: so also of Geometric ratios there are infinitely many, whereas Harmonies are few. For although among Geometric ratios too there are certain degrees of definitions, formations, and restrictions, 
-nor can more than three exist from the ascription of orbs to regular figures: nevertheless an accident common to all the rest follows these also, because an infinite possible division of quantities is presupposed, which even those ratios whose terms*
-
-.. folio:: harmonices_mundi:0334
-   :page: p. 242
-
-*are incommensurable with one another in some way involve in act. Yet Harmonic ratios are all expressible, with all their terms commensurable, and drawn from a certain and finite species of plane figures. Now infinity of division represents matter; whereas commensuration, or Expressibility of terms, represents form. 
+nor can more than three exist from the ascription of orbs to regular figures: nevertheless an accident common to all the rest follows these also, because an infinite possible division of quantities is presupposed, which even those ratios whose terms* *are incommensurable with one another in some way involve in act. Yet Harmonic ratios are all expressible, with all their terms commensurable, and drawn from a certain and finite species of plane figures. Now infinity of division represents matter; whereas commensuration, or Expressibility of terms, represents form. 
 As therefore matter desires Form, as a rough stone—of just the right size—desires the Idea of a human body: so Geometric Figural ratios desire Harmonies; not that they fashion and form them, but because this Matter fits this Form, this quantity of stone fits this likeness, 
 and this figural ratio also squares more aptly with this Harmony: so that they may therefore be fashioned and formed further—Matter indeed by its Form, the stone by the Sculptor into the likeness of a living being, 
 and the ratio of the figural orbs by its own, that is, a near and fitting Harmony.*
@@ -1086,12 +958,7 @@ so also the ratio which the solid figures were about to prescribe for the planet
 
 *The second member of the Epiphonema, concerning universal Harmonies, has a proof akin to the former. 
 For the supreme finishing touch, as it were, of perfection is owed rather to that which more perfects the World; conversely, that must be curtailed (if one of the two must be curtailed) which holds the secondary role here. 
-Now the universal Harmony of all perfects the World more than the single twin Harmonies of each*
-
-.. folio:: harmonices_mundi:0335
-   :page: p. 243
-
-*neighboring pair. For Harmony is a certain ratio of unity: therefore they are more united if all together conspire into one Harmony than if each pair separately conspires into twin Harmonies. 
+Now the universal Harmony of all perfects the World more than the single twin Harmonies of each* *neighboring pair. For Harmony is a certain ratio of unity: therefore they are more united if all together conspire into one Harmony than if each pair separately conspires into twin Harmonies. 
 Wherefore in a conflict between the two, one of the two single Harmonies of each pair of Planets had to yield, so that the universal Harmonies of all might stand. Rather, moreover, the Major ones, of diverging motions, had to yield than the Minor ones, of converging motions. 
 For if the former diverge, they look toward Planets not of the proposed pair, but other neighbors; whereas if the latter converge, then the motions of either Planet incline toward the motion of the other, mutually: 
 as in the pair of Jupiter and Mars, the aphelion of the former inclines toward Saturn, the perihelion of the latter toward the Earth; whereas the perihelion of the former inclines toward Mars, the aphelion of the latter toward Jupiter. 

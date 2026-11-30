@@ -3,14 +3,12 @@
 :canonical_id: Cap. XXIII
 :order: 24
 :folio: mysterium_cosmographicum:0092
+:folios: mysterium_cosmographicum:0092, mysterium_cosmographicum:0093, mysterium_cosmographicum:0094, mysterium_cosmographicum:0095
 
 .. _mc-cap_23-la:
 
 Caput XXIII — De Initio et Fine Mundi Astronomico et Anno Platonico
 ===================================================================
-
-.. folio:: mysterium_cosmographicum:0092
-   :page: p. 80
 
 .. rst-class:: latin-source
 
@@ -48,9 +46,6 @@ Post epulas, post fastidium ex saturitate, veniamus ad bellaria. Problemata duo 
 
 Motus ♂ ♀ & ☊ paulisper morare, aut promove, & venient in loca cognata, & forte ☊ in 0. ♎ ad ☽. Scaliger male Novilunium vult. Nam Luna in potestatem noctis condita, nocte utique prima fulsit. Verisimilius initium calculus multis retro porroque annis non suppeditat. Sed si rationes sequamur, oportet hoc initium, ☉ in ♎ versante, quaerere, nempe hac coeli facie,
 
-.. folio:: mysterium_cosmographicum:0093
-   :page: p. 81
-
 .. list-table::
    :widths: 15 15 15
 
@@ -86,9 +81,6 @@ Vult hoc veterum authoritas, Mundum in Autumno creatum, & ratio ipsa ex Copernic
 
 Finem motui nullum cum ratione statui, nullumque fore Platonicum annum ex postulato uno probabo. Detur namque eccentricitatem esse cum orbe in proportione rationali : erunt igitur orbium radii invicem irrationales, quia habent se, ut inscripti & circumscripti corporibus, qui irrationales sunt, quia sequuntur ex ratione subtensae in quadrato, & sectionis secundum extremum & mediam rationem, quae duo sunt exempla irrationalium in Geometria. Iam autem motus cum radiis in proportione sunt ; Ergo motus inter se irrationales, & sic nunquam ad idem redibunt initium, etsi durarent infinitis seculis : quia nunquam, ne in infinita quidem sectione temporis, occurreret communis mensura, qua saepius repetita, motuum omnium unus terminus, & meta anni Platonici constituatur. Et iam vel tandem cum divino Copernico libet exclamare : *Tanta nimirum divina haec est Opt. Max. fabrica* : & cum Plinio : *Sacer est (mundus) immensus, totus in toto, imo vero ipse totum, finitus & infinito similis.*
 
-.. folio:: mysterium_cosmographicum:0094
-   :page: p. 82
-
 *Tu nunc, amice Lector, finem omnium horum ne obliviscare, qui est, Cognitio, admiratio & veneratio Sapientissimi Opificis. Nihil enim est ab oculis ad mentem, a visu ad contemplationem, a cursu aspectabili ad profundissimum Creatoris consilium processisse : si hic quiescere velis ; & non uno impetu, totaque animi devotione sursum in Creatoris notitiam, amorem cultumque efferare. Quare casta mente, & grato animo mecum perfectissimi operis Architecto sequentem Hymnum accine.*
 
 | *Iova Sator Mundi, nostrumque aeterna potestas,*
@@ -105,9 +97,6 @@ Finem motui nullum cum ratione statui, nullumque fore Platonicum annum ex postul
 | *Quinque uti siderios normis distinxeris orbes,*
 | *Quos intra medius Lucisque, animaeque Minister*
 | *Qua lege aeterni cursus moderetur habenas,*
-
-.. folio:: mysterium_cosmographicum:0095
-   :page: p. 83
 
 | *Quas capiat variata vices, quos Luna labores,*
 | *Sparseris immenso quam plurima Sidera campo.*

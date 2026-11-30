@@ -14,10 +14,6 @@
       :alt: Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40, fol. 0050)
       :caption: Editio princeps (Tubingae 1596, p. 40, fol. 0050): Schemata musica septem consonantiarum supra Γ ut earumque divisionum fidis in numeris.
 
-   .. picture:: 0050.g1.svg
-      :alt: Calibrated vectorization (.euclid-graphic): Monochord harmonic consonances and string-division staves (Cap. XII, p. 40, fol. 0050)
-      :caption: Vectorisatio calibrata (0050.g1.svg): Monochordum harmonicum et consonantiae musicae cum numeris partium.
-
 Vide nunc & ipsas harmonias, & fidium proportiones in numeris: ubi Nota ima significat vocem integrae fidis; suprema, vocem partis brevioris; media, vocem partis longioris; Numerus imus indicat in quot partes fides dividenda sit; reliqui, longitudines partium.
 
 Atque hae solae voces mihi naturales videntur, propterea quod habent indubitatum numerum. Caeterae voces non possunt certa proportione ad iam positas exprimi. Nam vocem F fa ut, aliam ex C sol fa ut, desuper, aliam ex B mi molli inferius elicies, utcunque hae duae perfectae quintae esse videantur. Sed ad rem. Prima & secunda concordia quodammodo sociae sunt; sic etiam quinta & sexta. Cum enim imperfectae omnes sint: binae semper, una dura, altera mollis, conspirant, ut singulis perfectis quodammodo aequiparentur. Nec admodum diversas divisiones habent. Nam :math:`\frac{1}{6}` & :math:`\frac{1}{5}` sese habent ad invicem, ut :math:`\frac{5}{30}` & :math:`\frac{6}{30}`, quae tantum una trigesima differunt. Sic :math:`\frac{3}{8}` & :math:`\frac{2}{5}` se habent ad invicem, ut :math:`\frac{15}{40}` & :math:`\frac{16}{40}`. Differunt igitur tantum una quadragesima particula.

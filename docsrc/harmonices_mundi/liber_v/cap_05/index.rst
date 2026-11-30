@@ -2,15 +2,13 @@
 :canonical_id: V.Cap. V
 :order: 5
 :folio: harmonices_mundi:0294
+:folios: harmonices_mundi:0294, harmonices_mundi:0295, harmonices_mundi:0296, harmonices_mundi:0297, harmonices_mundi:0298
 
 .. _hm-cap_05-en:
 .. _hm-cap_05:
 
 Chapter V: Planetary Tuning in the Musical Scale (*Cantus Durus* & *Mollis*)
 ============================================================================
-
-.. folio:: harmonices_mundi:0294
-   :page: p. 202
 
 *CHAPTER V. That in the Proportions of the apparent Planetary motions (as if to spectators from the Sun) are expressed the Places of the System, or Keys of the Musical Scale, and the kinds of song, Hard and Soft.*
 
@@ -20,9 +18,6 @@ or rather, we divided one Diapason of theirs, which embraces the rest in potency
 Although it is easy to conclude even without further inquiry that these Harmonies have been fitted together with the highest design so as to support one another within one framework, so to speak, and not one destroy another; inasmuch as we see that in so manifold a comparison of the same terms, Harmonies nowhere fail to occur.
 For unless all had been fitted to all into one Scale, it could easily have happened (and has happened everywhere, necessity so urging) that several dissonances would exist. As if someone were to establish a major Sixth between the first and second term, and likewise a major Third between the second and third, without regard to the former:
 he would admit between the first and third a dissonance and an inharmonious interval, 12 to 25.
-
-.. folio:: harmonices_mundi:0295
-   :page: p. 203
 
 Come then, let us see whether what we have already gathered by reasoning is found so in fact. Yet let us set out a few cautions beforehand, so that we may stumble the less in our progress.
 First, we must for the present pass over those excesses or defects smaller than a semitone; for what causes they have, we shall see afterwards. Next, by continual doubling or the contrary bisection of motions, we shall reduce everything within the System of a single Octave, because of the Identity of sound of all Diapasons.
@@ -66,12 +61,7 @@ Therefore the aphelion of the Earth will also mark the same place, though five D
 If to this 1 min. 47 sec. you add its fourth part, 27 sec., there will be made 2 min. 14 sec., whereas Saturn's perihelion has 2 min. 15 sec., and Jupiter's aphelion likewise, though higher by one Diapason. Therefore these two motions mark the Key ♮, or become a very little higher.
 Take a third, 36 sec. -, from 1 min. 47 sec. and add it to the whole: you will bring forth 2 min. 23 sec. - for Key c: and behold the perihelion of Mars, of the same magnitude, though higher by four Diapasons. To the same 1 min. 47 sec. add also its half, 54 sec. -, and 2 min. 41 sec. - will be made, for Key d:
 and behold here at hand Jupiter's perihelion, though higher by one Diapason: for it obtains the nearest number, namely 2 min. 45 sec. If you add two thirds, namely 1 min. 11 sec. +, there come forth 2 min. 58 sec. -. And behold Venus's aphelion 2 min. 58 sec. -. It marks here, therefore, the place or Key e, though higher by five Diapasons:
-nor does Mercury's perihelion surpass it by much, having 3 min. 0 sec., though higher by 7 Diapason intervals. Finally, divide the double of 1 min. 47 sec. itself, namely 3 min. 34 sec., into nine,
-
-.. folio:: harmonices_mundi:0296
-   :page: p. 204
-
-and take one part, 24 sec., from the whole; there remains 3 min. 10 sec. + for key f,
+nor does Mercury's perihelion surpass it by much, having 3 min. 0 sec., though higher by 7 Diapason intervals. Finally, divide the double of 1 min. 47 sec. itself, namely 3 min. 34 sec., into nine, and take one part, 24 sec., from the whole; there remains 3 min. 10 sec. + for key f,
 which Mars's aphelion 3 min. 17 sec. nearly marks, though higher by three Diapasons, and the number itself is a little greater than is just, approaching key fe [f♯]. For the sixteenth part of 3 min. 34 sec., namely 13 and a half sec., taken from 3 min. 34 sec. leaves 3 min. 20 and a half sec., to which 3 min. 17 sec. is nearest.
 And indeed in Music too, fe [f♯] is frequently employed in place of f, as may be seen everywhere.
 
@@ -134,9 +124,6 @@ In this manner all the keys within one octave of the soft song, except f, are ex
 
 Whereas before fe [f♯] was marked and A omitted, now A is marked and fe [f♯] omitted; for the Harmonic divisions in Chapter II also omitted key f.
 
-.. folio:: harmonices_mundi:0297
-   :page: p. 205
-
 Thus in the heaven, in a twofold way and as it were in two kinds of song, there is expressed a Musical scale, or system of one Octave, with all the places through which natural song is carried in Music.
 The only difference is in this: that in our Harmonic divisions, indeed, both ways begin conjointly from one and the same term G; whereas here in the motions of the planets, what was formerly ♮ now in the Soft kind becomes G.
 
@@ -145,10 +132,7 @@ The only difference is in this: that in our Harmonic divisions, indeed, both way
    .. picture:: 0297.g1.png
       :alt: Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)
       :caption: Archival scan (Linz 1619, Lib. V, p. 205, fol. 0297): Planetary harmonic scales in the cantus durus and cantus mollis modes with string lengths 2160–864.
-
-   .. picture:: 0297.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)
-      :caption: Calibrated vectorization (0297.g1.svg): Archival scan (Linz 1619, Lib. V, p. 205, fol. 0297): Planetary harmonic scales in the cantus durus and cantus mollis modes with string lengths 2160–864.
+      :class: archival-plate
 
 For just as in Music 2160 stands to 1800, or 6 to 5, so in that system which the heaven expresses, 1728 stands to 1440, namely also as 6 to 5; and so of most of the rest:
 | 2160 to 1800, 1620, 1440, 1350, 1080.
@@ -158,12 +142,7 @@ No longer, therefore, will you wonder that a most excellent order of sounds or s
 
 Yet there remains also another way by which we may understand a double Musical scale in the heaven: where the system indeed is the same, but a twin tension is conceived, the one to the aphelion motion of Venus, the other to the perihelion: because the variety of this planet's motions is of the least quantity, such as contains itself within the magnitude of a Diesis, the least Harmonious interval.
 And the aphelion tension, as above, has the aphelion motions of Saturn, the Earth, Venus, and nearly Jupiter, in G, e, ♮, and the perihelion motions of Mars and nearly Saturn, and as appears at first sight, also of Mercury, in c, e, ♮:
-the perihelion tension, on the contrary, gives place also to the aphelia of Mars, Mercury, and nearly Jupiter, and to the
-
-.. folio:: harmonices_mundi:0298
-   :page: p. 206
-
-perihelia of Jupiter, Venus, and nearly Saturn; in some measure also of the Earth; and without doubt also of Mercury.
+the perihelion tension, on the contrary, gives place also to the aphelia of Mars, Mercury, and nearly Jupiter, and to the perihelia of Jupiter, Venus, and nearly Saturn; in some measure also of the Earth; and without doubt also of Mercury.
 For let it be that now not the aphelion of Venus, but the perihelion 3 min. 3 sec. takes place e; to it very closely approaches also the perihelion of Mercury 3 min. 0 sec. through a Disdiapason, by the end of chapter IV.
 Now if from this perihelion of ♀, 3 min. 3 sec., its tenth part, 18 sec., be taken away, there remains 2 min. 45 sec., the perihelion of Jupiter, obtaining place d: and if its fifteenth part, 12 min. [sec.], be added, it heaps up 3 min. 15 sec., nearly the aphelion of Mars, obtaining place f.
 And thus on ♮, Saturn's perihelion and Jupiter's aphelion will also follow nearly the same tension.

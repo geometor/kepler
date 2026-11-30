@@ -5,6 +5,7 @@
 :book_subtitle: Ioannis Kepleri Strena seu de Nive Sexangula (Francofurti ad Moenum, 1611)
 :author: Ioannes Keplerus
 :folio: strena_sexangula:0023
+:folios: strena_sexangula:0023
 :toc_label: Conspectus
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
@@ -17,9 +18,6 @@ Strena seu de Nive Sexangula
 ============================
 
 .. rubric:: *Ioannes Keplerus* — Francofurti ad Moenum: Tampach, MDCXI
-
-.. folio:: strena_sexangula:0023
-   :page: [1]
 
 .. container:: title-page
 

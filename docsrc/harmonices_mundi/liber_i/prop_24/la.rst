@@ -3,23 +3,18 @@
 :canonical_id: I.Prop. XXIV
 :order: 25
 :folio: harmonices_mundi:0031
+:folios: harmonices_mundi:0031, harmonices_mundi:0032
 
 .. _hm-liber-i-prop_24-la:
 
 Propositio XXIV — Reductio Primae Bigae ad Binominem & Apotomen
 ===============================================================
 
-.. folio:: harmonices_mundi:0031
-   :page: p. 13
-
 .. rst-class:: latin-source
 
 Ex biga vero prima talium plane incommensurabilium, scilic. quae sunt in praemissa XVII. scibiles gradu quinto, componendo abstrahendove rursum nascitur Effabilis; suntque necessario BINOMINIS & APOTOME, vide 112. 113. 114. Decimi :person:`Euclidis <euclid>`. Ut si & summa quadratorum Binominis & Apotomes, & commune Rectangulum illis est Effabile, oportet Nomina singula unius, Nominibus singulis alterius esse commensurabilia, quod non fit in omnibus BINOMINIBUS & APOTOMIS.
 
 *Quod Binae tales lineae, duos requisitos effectus praestantes, necessario fiant* *Binominis & Apotome ; demonstratur ad eundem modum, ad quem 33. decimi est demonstrata, tantum ut pro duabus ῥηταῖς δυνάμει μόνον, adhibeantur ῥηταὶ μήκει, & ubi vox μέσον occurrit, ῥητὸν ponatur : & ultimo comparetur Definitio Binominis & Apotomes.*
-
-.. folio:: harmonices_mundi:0032
-   :page: p. 14
 
 *Quod autem ex compositione & abstractione Binominis & Apotomes, duos requisitos Effectus praestantium, fiat rursum Effabilis ; sic patet. Cum enim summa quadratorum sit Effabilis, & rectangulum Effabile; compositarum igitur in unum, quadratum constabit ex utriusque quadrato, & duobus rectangulis communibus, ex duabus sc. partibus Effabilibus : quare & totum quadratum Effabile erit : igitur & linea composita, potens illud quadratum. Sit Binominis λμ eius quandum κο, sit & apotome λθ, eius quadrum θκ, & sint θκ, κο, iuncta simul Effabilia, sit & Rectangulum ex θλ, λμ, effabile, talium autem duo κμ, κξ complent quadratum totius θμ compositae, quod quadratum est θο.*
 

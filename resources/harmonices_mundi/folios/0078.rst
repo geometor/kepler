@@ -15,10 +15,6 @@
       :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa
       :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II (ad fol. 53v) — Figurae Y, Z et Aa.
 
-   .. picture:: 0078.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabula aenea II — Figurae Y, Z et Aa (Lincii 1619, fol. 0078)
-      :caption: Vectorisatio calibrata (0078.g1.svg): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa (fol. 0078).
-
 | **TABULA AENEA II (ad fol. 53v): Y, Z, Aa**
 | *Y.* Stella Octogonica cum Tetragonis et Octogonis aliter mixta (Prop. XIX.5).
 | *Z.* Decagonus Pentagonis decem coronatus, exterius stellis Pentagonicis decem cinctus (Prop. XIX.6).

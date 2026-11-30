@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. I
 :order: 2
 :folio: harmonices_mundi:0100
+:folios: harmonices_mundi:0100, harmonices_mundi:0101, harmonices_mundi:0102, harmonices_mundi:0103, harmonices_mundi:0104, harmonices_mundi:0105, harmonices_mundi:0106, harmonices_mundi:0107, harmonices_mundi:0108, harmonices_mundi:0109, harmonices_mundi:0110, harmonices_mundi:0111
 
 .. _hm-liber-iii-cap_01-la:
 
 Caput I — Ortus Consonantiarum ex Causis Suis Propriis
 ======================================================
-
-.. folio:: harmonices_mundi:0100
-   :page: p. 10
 
 .. rst-class:: latin-source
 
@@ -32,9 +30,6 @@ Residuum vero illud dicetur, quod ablata portione effabili a Toto, remanet, non 
 
 Chorda hic sumitur non pro subtensa arcui circuli, ut in Geometria, sed pro omni longitudine, quae apta est ad sonum edendum; & quia sonus per motum elicitur; in abstracto chorda intelligenda est de longitudine motus cuiuscunque, vel de quacunque alia longitudine, etiam mente concepta.
 
-.. folio:: harmonices_mundi:0101
-   :page: p. 11
-
 **AXIOMA I.**
 
 Diameter circuli, & latera figurarum Radicalium lib. I. explicatarum, quae propriam habent demonstrationem, determinant partem circuli, consonantem cum toto circulo.
@@ -54,9 +49,6 @@ Quo gradu lateris demonstratio distat a primo; eodem gradu & partis circuli, per
 **AXIOMA III.**
 
 Latera Figurarum Regularium Stellarumque indemonstrabilia, determinant partem circuli, dissonantem a toto circulo; sic etiam latus figurae demonstrabile quidem, sed non per se, nec demonstratione propria. Vel pro defectu demonstrationis propriae, accerse ex Lib. II. defectum congruentiae: utroque modo excluditur Quindecangulum, *Hoc axioma absolvet integritatem causae concordantiarum, quam ego substituo, repudiatis Pythagoreorum numeris abstractis.*
-
-.. folio:: harmonices_mundi:0102
-   :page: p. 12
 
 **Corollarium.**
 
@@ -94,9 +86,6 @@ Chordae vel arcus circuli, tensionis aequalis, habentes inter se, causa longitud
 
 Cum duae Chordae sonos ediderint Identicos, vox tertia, consonans earum uni, consonabit & alteri; dissonans vero ab una, dissonabit & ab altera, qualibuscunque diversis etiam consonantiis vel dissonantiis.
 
-.. folio:: harmonices_mundi:0103
-   :page: p. 13
-
 *Nota in subiecto poni speciem Identisoni, in Praedicato Genus Consoni; ut haec duo intelligamus; Primo, Non sequi, Duae consonant qualitercunque, ergo & tertia consonat utrique, vel dissonat ab utraque. Hoc enim est falsum de Genere, verum vero de specie Identisonorum: deinde, nec hoc sequitur, Si tertia consonat uni Identisonorum aliqua certa consonantia, consonabit & alteri eadem specie consonantiae; hoc enim non semper verum esset, quod declarabo exemplo, licet ex anticipato. Sint duae voces, facientes diapason* G *&* g; *sit tertia* d, *illa facit cum* G *diapente; ergo etiam cum* g *consonat, at non per Diapente, sed per diatessaron.*
 
 *Usus autem praecipuus huius axiomatis est Prop. IV.*
@@ -113,15 +102,9 @@ De his igitur Axiomatibus, [#f_causa_metaphysica]_ praesertim de quinque priorib
 
 Cum igitur typum quendam Creationis sint complexae suis muniis: leges etiam cum Creatore easdem observant operis, ex geometria desumptas: gaudentque proportionibus iisdem, quibus Deus est usus, ubicunque illas invenerint, sive nuda speculatione, sive interpositis sensibus, in rebus sensui subiectis; sive etiam sine discursu Mentis, per occultum & concreatum instinctum: sive Deus ipse proportiones hasce in corporibus & motibus expresserit invariabiliter; sive quadam Geometrica necessitate materiae in infinitum dividuae, motuumque per materiae quantitatem, inter infinitas proportiones non harmonicas, occurrerint etiam harmonicae istae suis temporibus, & sic non in ESSE sed in FIERI consistant. Nec tantum gaudent Mentes, Dei imagines, proportionibus iis: sed utuntur etiam iisdem pro legibus ad peragenda sua munia proportionesque easdem in motibus suorum corporum, qua licet, exprimendas. Exempla luculenta duo proferent libri sequentes, unum ipsius Dei Creatoris, qui proportionibus harmonicis dispertitus est motus coelorum; alterum Animae illius, quam Naturam sublunarem dicere solemus, cientis Meteora ad praescriptum proportionum, quae occurrunt in Radiationibus Astrorum. Tertium igitur & huius libri proprium exemplum esto Animae humanae, adeoque & pecudum quadamtenus. Illae enim perceptis proportionibus Vocum harmonicis gaudent, non harmonicis tristantur; a quibus Animae affectibus illae (Harmonicae) Consonantiae indigetantur, hae (non harmonicae) Dissonantiae. Quod si accesserit etiam altera proportio harmonica, vocum sonorumque longorum & brevium, causa temporis; tunc illae corpora sua saltationibus, linguas pronunciationibus ad easdem leges movent: huc opifices Malleorum ictus, huc milites gressum accommodant; vivunt omnia, durantibus Harmoniis, torpescunt iisdem disturbatis.
 
-.. folio:: harmonices_mundi:0104
-   :page: p. 14
-
 Haec & similia, Consilii sint, Instinctusve, hoc est Mentis opus: an etiam Naturae Elementorum, Materiaeque necessitate fiat, ut temperies sensibus commoda nulla possit esse; nisi quae constet proportionibus figurarum harmonicis; id varie disputatum fuit a philosophis: quaerentibus omnibus, unde existat illa suavitas, quae auribus allabitur ex proportione vocum, qua suavitate Consonantias definimus. Qui ad Materiam & Motum Elementorum inclinant, exemplum afferunt hoc, per se quidem sane quam mirabile, quod Chorda pulsata [#f_exper_chordis]_ chordam aliam non pulsatam secum in sonitum trahit, si tensa fuerit sibi consone, dissone tensam immotam relinquit. Hoc cum non possit ullius Mentis ministerio fieri, quia sonus, hoc causatus, Mentem aut intellectum non habet; sequitur ut id contemperatione motuum fieri dicamus. Sonus enim Chordae, habet acumen vel gravitatem, a celeritate vel tarditate vibrationis, qua tota chordae longitudo libera vibratur; nec insunt hae sonorum differentiae primo & immediate in ipsa longitudine vel brevitate; sed secundario, quia scilicet cum longitudine diminuta tarditas vibrationis diminuitur, celeritas augetur. Inde est, quod manente eadem chordae longitudine libera, tensio ipsa sonum acuit, quia minus laxam chordam relinquens, diminuit etiam spacium; per quod illa reciproco motu vibrari possit.
 
 Cum igitur duarum chordarum fuerit eadem tensio, sic ut unisonum reddere possint, tunc sonus unius, id est species immateriata corporis chordae, constitutae in vibratione, delapsa a sua chorda, ferit chordam alteram; sicut si quis boatum edat versus Chelyn, aut aliud cavum; eo boatu percutit id cavum, facitque resonare chordas eius omnes: ferit autem illa vibrationis species chordam alteram eodem rhythmo celeritatis, quo movetur & haec, quia aeque tensa; ut ita singuli ictus (in quos vibratio divisa esse intelligitur) in singulas percussae alterius chordae cessiunculas perpetuo incidant; ita fit ut omnium maxime moveatur illa chorda, quae ad unisonum est tensa cum prima: movetur vero & illa chorda, quae duplae est aut subduplae celeritatis, quia duo vibrationis ictus in una chordae cessiuncula absolvuntur, & sic semper ictus a priori tertius quisque, congruit in unius cessiunculae extremum; movetur denique & illa chorda non nihil, quae est sesquialterae celeritatis, quia tres ictiunculae fiunt in duabus huius cessiunculis: sed iam incipiunt invicem obviare crebrius illi ictus & hae cessiunculae, seque mutuo impedire; dum duo illius ictus a fine cessiunculae huius aberrant, unus solus incidit congrue: quo occursu motus chordarum caeterarum sistitur, non secus ac si quis digitum vibratae admovisset. Haec mihi videtur causa mirabilis huius experimenti: qui me foelicior est indagine mentis, ei palmam dabo.
-
-.. folio:: harmonices_mundi:0105
-   :page: p. 15
 
 Quid igitur? si celeritas chordae unius valet ad motum chordae alterius proportionatae, quae, quoad visum, manet intacta: an non eaedem celeritates duarum chordarum inter se, valebunt ad titillationem auditus suavem, [#f_0105_m1]_ propterea, quod is quodammodo uniformiter ab utraque chorda movetur, duoque ictus a duobus sonis seu vibrationibus in idem momentum competunt? Nequaquam vero, inquam ego, ita facile transigitur cum hac re; mirorque Porphyrio commentatori super Harmonica Ptolemaei, tale quid circa huius rei causam satis facere potuisse; cum profundissimae indaginis philosophus sit.
  Nisi quod verisimile, difficultate perquirendae causae cohibitum fuisse, quo minus quantum vellet, penetraret; satiusque putavisse, aliquid prodere, quam penitus tacere, quod turpe Philosopho esse dictitant. Nam quae quaeso proportio titillationis auditus, rei corporeae, ad incredibilem illam voluptatem, quam ex harmonicis Consonantiis intus in animo penitissime percipimus.
@@ -130,17 +113,11 @@ Quid igitur? si celeritas chordae unius valet ad motum chordae alterius proporti
  Adde quod haec ratio a motu deducta, potissima est in unisono: suavitas vero non praecipua in unisono, sed in aliis Consonantiis, earumque compositione. Multa possent afferri ad destruendam hanc allatam rationem suavitatis ex Consonantiis; quae mitto in praesens curiosius conscribere:
  Illud unicum inculco, quod iam supra tactum a me, possit esse loco omnium, quod Opera Motusque corporum, aemuli proportionum harmonicarum, ab Animae, Mentisque partibus stent, [#f_0105_m3]_ iis causam assignantes, cur Consonantiae delectent. Nec abhorret authoritas Veterum; qui Animam nunc Motum, nunc Harmoniam definientes, non tam absurde locuti sunt, quam inepte excepti: cum in rebus difficilibus, Mystici plerumque sensus lateant, sub verborum cortices reconditi. Timaei quidem Locrensis philosophia, quomodo composita sit anima ex proportionibus Harmonicis, de qua in praeambulo, refutata est ab Aristotele in eo sensu, ut sonant verba: non ausim tamen affirmare, nihil in iis pagellis latere, nisi quod sonant verba: imo negaturum puto neminem, quin is author hoc ad minimum teneat, quod hic astruo, Mentem esse, Animumque humanum, cuius seu iudicio seu instinctu, sensus auditus, proportiones suaves, hoc est consonas, ab insuavibus & disonis discernat: quippe qui hoc diligenter expendit, Proportiones esse Rationis Entia, ratione sola, non sensu, perceptibilia, & proportiones ceu formam, a re proportionata, ceu materia, distinguere, Mentis opus esse.
 
-.. folio:: harmonices_mundi:0106
-   :page: p. 16
-
 Cum autem duas Figurarum Regularium proprietates explicaverimus, Demonstrabilitatem scientificam Laterum [#f_0106_m1]_ in singulis, & Congruentiam inter se totarum iunctarum, non eiusdem plane latitudinis utramque: de Demonstratione quidem Axiomata nostra sonant potissimum, quia haec magis familiaris est proportionibus motuum, ex quibus etiam soni existunt.
 
 Nam Congruentia inest figuris ut totae sunt; motus vero (quibus accidunt proportiones harmonicae) figurae, a qua derivantur, latera in rectum extendunt (cum plerique omnes ut rectilinei considerentur) & sic figuram suam, ut serpentes Matrem, perimunt & destruunt. Figura in quantum congrua, circulum integrum distinguit in partes: proportiones harmonicae circulum distinctum in rectum extendunt, distinctionis a figura factae actum delent. Sic consonantiae cum figuris demonstrabilibus in infinitum excurrunt; Figurae congruae Numero duodenario finiuntur. Denique distinctionem circuli quaelibet figura facit unicam; at partes in circulo constitutae duas semper faciunt cum Toto Consonantias.
 
 Etsi vero potior in hoc tertio libro, ratio erit demonstrationis scientificae laterum, quam Congruentiae figurarum totarum: [#f_0106_m2]_ haec tamen propter magnam cognationem in loco non erit negligenda. Primum enim Latina significatio vocis, Congruentia, si omnia excutias, idem sonat, quod Graeca vox Harmonia, de quibus hoc libro agemus: nisi quod usus voces has e rebus subiectis parumper distinxit: deinde Congruentia figurarum conciliat motibus, (de quibus hoc & quinto libro) aliquam Congruentiam. Tertio etsi non tam ad figuram totam respicimus, quam ad unum eius latus; quamque id partem rescindit, ea Consona est: at simul & hoc verum, quod non tam id consideremus, quanta pars circuli sit intercepta, quam, cuiusmodi figura id sit factum, demonstrabili & congrua, an contraria: Nam figura quaelibet, ex angulis suis, ex quibus libro II. Congruentiam sortiebatur, adepta est & demonstrationem, libro I. Non est igitur ab Harmoniis auferendus respectus Congruentiae figurarum.
-
-.. folio:: harmonices_mundi:0107
-   :page: p. 17
 
 **PROPOSITIO I.**
 
@@ -151,9 +128,6 @@ Dimidii cum Toto Consonantia post unisonum, sola est in primo gradu simplex, per
 *Sed per Axioma II. Lateris seu lineae, quae circulum dividit consonanter, ingenium transit in consonantiam ipsam. Ergo Partis, quam de circulo rescindit diameter, id est, semicirculi cum toto circulo Consonantia, est simplex perfecta & identica. Et per Axioma V. etiam omnes aliae longitudines, quae sunt inter se ut Totus circulus ad sui dimidium, faciunt eandem, id est Identicam perfectam & simplicem consonantiam. Et in Numeris (non plane quidem abstractis & numerantibus, sed longitudinibus numeratis) Proportio dupla, inter sc. 1. 2. ut & inter eorum aeque multiplices, gignit Consonantiam Identicam.*
 
 *Nota hic, quemadmodum diameter per omnes simplicitates & perfectiones suas, non tamen tam simplex est, ut punctum; sed manet linea, duobus circuli punctis terminata, circulum secans in locis oppositis, & partes duas constituens; & quemadmodum istae partes, licet inter se sint aequales, singulae tamen suo toto sunt minores: sic etiam Consonantia identica, non est tamen unisonus, & vocum licet identice Consonantium altera tamen minor est, altera maior; illa scilicet acuta, haec gravis, illi ex opposito veluti respondens: unde Consonantia haec ex Opposito Identica dicitur.*
-
-.. folio:: harmonices_mundi:0108
-   :page: p. 18
 
 *Habes igitur causam genuinam ex diametro circuli, cur sonus chordae totius cum sono Chordae dimidiae, quamvis inter se diversi sint, ab auditu tamen respectu concordantiarum caeterarum quodammodo pro eodem habeatur.*
 
@@ -177,9 +151,6 @@ Chordae in proportione continue dupla, consonant inter se omnes identice; distan
 
 *Iam vero quae ratio est primae secundae & tertiae proportionalium, eadem* *erit & secundae tertiae & quartae; & sic continue trium inter se proximarum. Omnes igitur proportionales in dupla continua proportione, consonant inter se identice.*
 
-.. folio:: harmonices_mundi:0109
-   :page: p. 19
-
 *Nota igitur in talibus, discrimen Consonantiae in genere, & Identisonantiae in specie. Consonant Partes Quarta, Octava, Sedecima & similes etiam propter Axioma I. & figuras, Tetragonum, Octogonum &c: identice vero consonant, propter accedentem propagationem huius sectae figurarum ex bisectione circuli.*
 
 *Nam si absque hac propagatione fuisset; non fuissent identicae earum consonantiae. Cum enim figurae omnes faciant vel multas partes circuli, si aequales; vel inaequales, si tantum binas; cum aream comprehendant; nec circuli aream in aequalia dividant; nec earum latera per centrum ducantur; nec in seipsa recidant; nec aequentur diametro: Consonantiae etiam ex figuris Tetragonicae sectae ortae, dilatassent se quodommodo* [#f_0109_quodommodo]_ *in auditu, & distendissent animum varietate & diversitate vocum manifesta; ut faciunt consonantiae, quae sunt a figuris caeteris, numero non pariter pari laterum constantibus: per prop. I.*
@@ -198,9 +169,6 @@ Chorda quae consonat cum alterutra Multiplicium proportionis duplae continuae, c
 
 *Huius propositionis causa positum fuit Axioma VI. & servit haec propositio iam Partibus & Residuis circulorum examinandis. Caveant scioli a contractione Propositionum & Axiomatum: nullan.* [#f_0109_nullan]_ *Tautologia est, omnia necessaria: involvet se, quisquis rem brevius transigere voluerit.*
 
-.. folio:: harmonices_mundi:0110
-   :page: p. 20
-
 **PROPOSITIO V.**
 
 Etsi latera Stellarum demonstrabilia caetera, propter demonstrabilitatem, eodem iure consonas Toti partes in Circulo determinant, quo iure id faciunt figurae illarum radicales, ut est in Axiote [#f_0110_axiote]_ primo: excipiuntur tamen illa, quae partem circuli absecant constantem numero (partium quas fecit figura radicalis) proprio alicuius figurae indemonstrabilis; quando Partis & Totius numeri fuerint inter se Primi.
@@ -218,9 +186,6 @@ Residua circulorum vel chordarum, post abscissas Partes consonas Toti, si sunt p
 Si tale Residuum habuerit eandem proportionem ad circuli vel chordae dimidium vel quartam partem, quam Totus circulus habet ad aliam aliquam Partem sui consonam; consonabit etiam cum Toto circulo; si ut ad portionem dissonam, dissonabit.
 
 *Circulus enim totus, eiusque dimidium, & pars Quarta, sunt in proportione continue dupla: quare (per Pr. IV) quae residua Parti tali circuli consonant, consonant & toti; & quae ab illa dissonant, etiam ab hoc dissonabunt. At consonant Parti tali Residua illa, quae proportionem eandem habuerint ad illam, quam* *Totus ad quamcunque partem consonam: dissonantque a Parte tali, quae proportionem ad illam habuerint, quam circulus ad quamcunque partem dissonam: idque per Axioma V.*
-
-.. folio:: harmonices_mundi:0111
-   :page: p. 21
 
 *Ergo talia Residua consonant & Toti circulo; contraria dissonant a toto circulo.*
 

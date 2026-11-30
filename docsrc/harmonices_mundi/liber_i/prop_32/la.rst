@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXXII
 :order: 33
 :folio: harmonices_mundi:0039
+:folios: harmonices_mundi:0039
 
 .. _hm-liber-i-prop_32-la:
 
 Propositio XXXII — Classes ex Quadratis Primorum Numerorum
 ==========================================================
-
-.. folio:: harmonices_mundi:0039
-   :page: p. 21
 
 .. rst-class:: latin-source
 

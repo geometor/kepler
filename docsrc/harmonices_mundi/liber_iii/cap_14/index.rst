@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. XIV
 :order: 15
 :folio: harmonices_mundi:0156
+:folios: harmonices_mundi:0156, harmonices_mundi:0157, harmonices_mundi:0158, harmonices_mundi:0159, harmonices_mundi:0160, harmonices_mundi:0161, harmonices_mundi:0162, harmonices_mundi:0163, harmonices_mundi:0164
 
 .. _hm-liber-iii-cap_14-en:
 .. _hm-liber-iii-cap_14:
 
 Chapter XIV: On the Modes of Melodies, Which They Call Tones
 ============================================================
-
-.. folio:: harmonices_mundi:0156
-   :page: p. 66
 
 **Chapter XIV.**
 
@@ -29,12 +27,7 @@ There are, in fact, three things that vary the Tones and distinguish them from o
 
 First, the two Genera established in Chapter VI for the division of the Octave System constitute for us two principal Tones,
 first by Nature, having arisen with the System of a single Octave itself. Next, in each Genus of the System, both hard and soft, from the composition of two octaves into one greater and perfect System, which we handed down in Chapter XI, there are given Systems of individual Octaves,
-differing by the roots or boundaries by which they are enclosed; and those boundaries are different places of the natural System,
-
-.. folio:: harmonices_mundi:0157
-   :page: p. 67
-
-or, in today's term, various keys, which a different pitch height necessarily follows with respect to the natural System that begins from *G*;
+differing by the roots or boundaries by which they are enclosed; and those boundaries are different places of the natural System, or, in today's term, various keys, which a different pitch height necessarily follows with respect to the natural System that begins from *G*;
 and through it also a different position of the semitone, which is in either the third, the second-to-last, or the lowest place of the Octave. For as to height itself, considered absolutely, that of itself changes nothing in the species of a song, since the same species can be intoned either high or low.
 Nor are we bound to this, that with Ptolemy we take half of the remaining Tones deeper than the principal and natural System *G*, and half higher. For we can take either all higher or all lower, since the same order of concinnous intervals follows either way—namely, if the System of the double octave, naturally composed,
 begins from key *G*. But if with Ptolemy we make part lower and part higher, the natural System must be composed so that we add a fifth below and a fourth above; and thus the composite System of the double Octave will begin from *C*.
@@ -52,13 +45,7 @@ but so that, once these minimal intervals are contracted into the usual concinno
    .. picture:: 0157.g1.png
       :alt: Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)
       :caption: Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
-
-   .. picture:: 0157.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)
-      :caption: Calibrated vectorization (0157.g1.svg): Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
-
-.. folio:: harmonices_mundi:0158
-   :page: p. 68
+      :class: archival-plate
 
 You see that among the twelve differences of height of the Octave, there is none that agrees with another in the order of its elements.
 
@@ -85,15 +72,11 @@ In Octave *A*, according to the threefold possible position of the lower semiton
 
 III. *Third*: ``S. DS. LS. SD. S. LS. LS.``
 
-
 IV. *Fourth*: ``SD. S. LS. SD. S. LS. LS.``
 
 V. *Fifth*: ``SD. SL. S. SD. SL. SL. S.``
 
 V. In Octave *b*, there can be only one contraction of elements, which coincides with the fifth form, nor is any other given, namely ``DS. LS. S. DS. LS. LS. S.``, because the semitone can have no place other than the third from below.
-
-.. folio:: harmonices_mundi:0159
-   :page: p. 69
 
 In Octave *h* [B natural], because it is not lawful to fuse two semitones in the second place by Law 9, nor to arrange them in succession by Law 2, they must therefore be distributed into tones so that the solitary one stands either in the first or in the second place.
 
@@ -127,12 +110,7 @@ XII. *Twelfth*: ``SL. S. LS. SD. SL. S. SD.``
 XIII. *Thirteenth*: ``SL. SL. S. SD. SL. S. SD.``—it is the same as the first form of the following.
 
 In Octave *f*, the semitone has a single place in the third seat, wherefore one species arises, namely the same biform thirteenth: ``LS. LS. S. DS. LS. S. DS.``
-or ``SD. S.``
-
-.. folio:: harmonices_mundi:0160
-   :page: p. 70
-
-Finally, in Octave *fe* there are two places for the semitone, either in the second-to-last seat or in the last. If therefore you arrange thus: ``SL. S. SD. SL. S. SD. SL.``, the species will be the first, as appears from comparison;
+or ``SD. S.`` Finally, in Octave *fe* there are two places for the semitone, either in the second-to-last seat or in the last. If therefore you arrange thus: ``SL. S. SD. SL. S. SD. SL.``, the species will be the first, as appears from comparison;
 otherwise it will be the fourteenth: ``S. LS. SD. SL. S. SD. SL.``
 
 Hence appears the reason why in Order II, IV, V, VII, IX—namely in Octaves *Ge, b, h, ce, de*—no distinct species begins.
@@ -168,9 +146,6 @@ II. That the semitone be in the second-to-last place, which seems to have been d
 * IV. In Octave *A* | ``SD. S. LS. SD. SL. S. LS.`` or ``S. LS. LS.``
 * IX. In Octave *d* | ``SD. S. LS. LS. SD. S. LS.`` or ``S. DS. LS.`` (Moderate equivalence with the preceding.)
 
-.. folio:: harmonices_mundi:0161
-   :page: p. 71
-
 III. That the semitone be in the third place, as I believe it was in the Lydian; these from our species are commonly equivalent:
 
 * II. In Octave *G* | ``LS. SD. S. LS. SD. SL. S.`` or ``S. LS.``
@@ -190,9 +165,6 @@ But if only two Tones follow one another, with semitones intervening, then there
 
 *[Musical examples of the five articulations: (1) Minor Third, Three Tones, Minor Third; (2) Semitone, Three Tones, Semitone, Major Third; (3) Semitone, Three Tones, Semitone, Major Third; (4) Two Tones, Semitone, Two Tones, Minor Third; (5) Minor Third, Two Tones, Semitone, Major Third.]*
 
-.. folio:: harmonices_mundi:0162
-   :page: p. 72
-
 In this manner, interspersed among our XIV species there are found X others, coinciding in their first four or even five places with the preceding; where they begin to differ, the particle *or* [*vel*] has been prefixed.
 
 And if now the final cause distinguishing the Tones be added, namely *tone* [τονὴ] and *petteia* [πεττεία], the number will be tripled, and there will become 72 species. For every Octave skeleton out of all 24 has both the third and the fourth concording with the first, and the fifth and the sixth.
@@ -209,12 +181,7 @@ With these principles of mine I thus reconcile the eight common Tones which they
 These are two species of Soft song, from the species of octave which is First among my XIV.
 Nor do I see any other difference than in mere pitch height, which the first has greater and the second less—unless you wish to distinguish them by the final cause, because the first observes this skeleton and the second that.
 
-*Third common Phrygian* (*Third Abraham*) | *Fourth common Hypophrygian* (*Four Evangelists*)
-
-.. folio:: harmonices_mundi:0163
-   :page: p. 73
-
-Nothing is more manifest than that these two of the Hard Genus belong to our species XI and are to be written from *e*; and again there is scarcely any other difference than of height, unless you wish to adapt these skeletons separately to them.
+*Third common Phrygian* (*Third Abraham*) | *Fourth common Hypophrygian* (*Four Evangelists*) Nothing is more manifest than that these two of the Hard Genus belong to our species XI and are to be written from *e*; and again there is scarcely any other difference than of height, unless you wish to adapt these skeletons separately to them.
 
 *Fifth common Lydian* (*Five books of Moses*) | *Sixth common Hypolydian* (*Six waterpots set*)
 
@@ -223,7 +190,6 @@ of this nothing now. 2. Formal, of the root itself of each Tone in the natural S
 
 *3. Again formal, the height of a Melody with respect to its radical key,
 with which remaining, the Tone indeed remains the same, yet puts on as it were another figure: as if it does not ascend to the Octave of the root, but keeps itself below the sixth, fifth, or fourth, or frequently lets itself down below the root, returning nevertheless at the end to the root.*
-
 
 *Therefore these skeletons are not so to be understood as though a Melody passes through all its joints or notes depicted here: it suffices if it touches some, or their lower octaves. Those therefore that thus let themselves down below the root we could with the ancients call Plagal; the rest, Authentic.*
 
@@ -240,12 +206,7 @@ Those, however, which are from *F* and *e* use adulterated consonances, below by
 
 What then of the remaining ten species, you will ask, since all customary Tones are reduced to four?
 Plainly they serve for this, that musicians may know that if we temper the Systems of the principal Octave described from *G* as nature counsels, then a song can by no means be transposed so easily and variously without changing its purity, as they hold in practice.
-They are free, therefore, either to reject all the remaining 10, and with them also their transpositions, or to confess that more Forms of Melodies—that is, more Modes or Tones—can exist, and those differing from these established ones,
-
-.. folio:: harmonices_mundi:0164
-   :page: p. 74
-
-some more, others less, just as you see the equivalences noted in the margin above.
+They are free, therefore, either to reject all the remaining 10, and with them also their transpositions, or to confess that more Forms of Melodies—that is, more Modes or Tones—can exist, and those differing from these established ones, some more, others less, just as you see the equivalences noted in the margin above.
 For if we take no account of the upper intervals of a single Octave, certainly some transpositions are given from *G* to *c* and from *A* to *d* and others.
 
 You may ask finally, what prevents those transpositions, so often rejected by me already?

@@ -15,7 +15,9 @@
         4050,
         4581
       ],
-      "caption": "Tabella V — Eccentric planetary centers for Ptolemy (AD 140) and Copernicus (AD 1525) (Cap. XV, fol. 0062)."
+      "caption": "Tabella V — Eccentric planetary centers for Ptolemy (AD 140) and Copernicus (AD 1525) (Cap. XV, fol. 0062).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

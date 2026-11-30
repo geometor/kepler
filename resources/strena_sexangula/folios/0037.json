@@ -15,7 +15,9 @@
         178,
         206
       ],
-      "caption": "3\u00d73 cubic vapor-sphere lattice with orthogonal cross-diameters (p. 15, fol. 0037)."
+      "caption": "3×3 cubic vapor-sphere lattice with orthogonal cross-diameters (p. 15, fol. 0037).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

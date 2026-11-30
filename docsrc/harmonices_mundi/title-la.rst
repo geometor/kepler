@@ -8,6 +8,8 @@
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
+:folio: harmonices_mundi:0011
+:folios: harmonices_mundi:0011
 
 .. _harmonices-mundi-title-la:
 
@@ -18,9 +20,6 @@ Harmonices Mundi Libri V
 .. rubric:: *Ioannes Keplerus* — Lincii Austriae: Tampach / Plancus, MDCXIX
 
 .. container:: title-page
-
-   .. folio:: harmonices_mundi:0011
-      :page: Title Page (Sig. \*1r)
 
    | **Ioannis Keppleri HARMONICES MUNDI LIBRI V.**
    | *Primus GEOMETRICUS · Secundus ARCHITECTONICUS · Tertius HARMONICUS · Quartus METAPHYSICUS, PSYCHOLOGICUS & ASTROLOGICUS · Quintus ASTRONOMICUS & METAPHYSICUS*
