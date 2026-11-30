@@ -32,12 +32,10 @@ The reason that led them to think about the System of the tetrachord was this: t
 
 *[Musical example: Tone, Tone, Semitone | Tone, Semitone, Tone | Semitone, Tone, Tone.]*
 
-For me, the forms of tetrachords are multiplied because of the distinction between the minor and major tones; for instead of three, six arise, and in one octave most are doubled; thus we also have the vote of Nature for distinguishing the tetrachords, for the upper is to the lower some-
+For me, the forms of tetrachords are multiplied because of the distinction between the minor and major tones; for instead of three, six arise, and in one octave most are doubled; thus we also have the vote of Nature for distinguishing the tetrachords, for the upper is to the lower somewhat similar in the disposition of the elementary intervals.
 
 .. folio:: harmonices_mundi:0146
    :page: p. 56
-
-what similar in the disposition of the elementary intervals.
 
 .. list-table::
    :header-rows: 1

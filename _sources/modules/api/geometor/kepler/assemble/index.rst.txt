@@ -1,0 +1,197 @@
+geometor.kepler.assemble
+========================
+
+.. py:module:: geometor.kepler.assemble
+
+.. autoapi-nested-parse::
+
+   Folio-to-codex deterministic assembly pipeline for GEOMETOR Kepler.
+
+   Compiles visually vetted per-folio transcriptions under ``resources/<edition>/folios/``
+   into de-paginated multi-track Book Codex sources under ``docsrc/<edition>/``, synchronizes
+   cropped archival woodcuts (``.g<k>.png``) and calibrated ``.euclid-graphic`` vectorizations
+   (``.g<k>.svg``), and injects live GitHub scholar-audit provenance tables into unit ``notes.rst``
+   files.
+
+   Usage::
+
+       python -m geometor.kepler.assemble --edition strena_sexangula
+       python -m geometor.kepler.assemble --edition strena_sexangula --check
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.kepler.assemble.PROVENANCE_BEGIN
+   geometor.kepler.assemble.PROVENANCE_END
+   geometor.kepler.assemble.GH_ORG
+   geometor.kepler.assemble.GH_REPO
+   geometor.kepler.assemble.GH_BRANCH
+   geometor.kepler.assemble.EDITIONS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.kepler.assemble.UnitSpec
+   geometor.kepler.assemble.EditionSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.kepler.assemble.default_repo_root
+   geometor.kepler.assemble.collect_edition_folios
+   geometor.kepler.assemble.update_notes_provenance
+   geometor.kepler.assemble.assemble_edition
+   geometor.kepler.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: PROVENANCE_BEGIN
+   :value: '.. BEGIN FOLIO PROVENANCE'
+
+
+.. py:data:: PROVENANCE_END
+   :value: '.. END FOLIO PROVENANCE'
+
+
+.. py:data:: GH_ORG
+   :value: 'geometor'
+
+
+.. py:data:: GH_REPO
+   :value: 'kepler'
+
+
+.. py:data:: GH_BRANCH
+   :value: 'main'
+
+
+.. py:class:: UnitSpec
+
+   Declarative mapping for a compiled Book Codex unit.
+
+
+   .. py:attribute:: unit_id
+      :type:  str
+
+
+   .. py:attribute:: rel_docsrc
+      :type:  str
+
+
+   .. py:attribute:: heading
+      :type:  str
+
+
+   .. py:attribute:: canonical_id
+      :type:  str
+
+
+   .. py:attribute:: order
+      :type:  int
+
+
+   .. py:attribute:: anchor
+      :type:  str
+
+
+   .. py:attribute:: extra_anchors
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: folio_order
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: track_filename
+      :type:  str
+      :value: 'la.rst'
+
+
+
+   .. py:attribute:: track_type
+      :type:  str
+      :value: 'la'
+
+
+
+   .. py:attribute:: rst_class
+      :type:  str
+      :value: 'latin-source'
+
+
+
+   .. py:attribute:: skip_leading_headings
+      :type:  bool
+      :value: True
+
+
+
+.. py:class:: EditionSpec
+
+   Configuration for a Kepler book edition compiled from vetted per-folio assets.
+
+
+   .. py:attribute:: edition_slug
+      :type:  str
+
+
+   .. py:attribute:: docsrc_subdir
+      :type:  str
+
+
+   .. py:attribute:: title_folio_id
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: units
+      :type:  tuple[UnitSpec, ...]
+      :value: ()
+
+
+
+.. py:data:: EDITIONS
+   :type:  dict[str, EditionSpec]
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/kepler`` repository.
+
+
+.. py:function:: collect_edition_folios(repo_root: pathlib.Path, edition_slug: str) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
+
+   Load vetted per-folio RST files for ``edition_slug`` grouped by target unit.
+
+
+.. py:function:: update_notes_provenance(notes_path: pathlib.Path, provenance_rst: str) -> bool
+
+   Idempotently replace or append the GitHub Folio Audit Trail inside ``notes_path``.
+
+
+.. py:function:: assemble_edition(edition_slug: str, *, repo_root: pathlib.Path | None = None, write: bool = True) -> dict[str, Any]
+
+   Assemble all units and graphics for ``edition_slug`` from vetted per-folio sources.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.kepler.assemble``.
+
+

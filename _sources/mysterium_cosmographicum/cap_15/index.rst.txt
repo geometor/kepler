@@ -49,7 +49,7 @@ That is, the eccentricity of the Great Orb was there nearly greatest, here almos
 
 ``A C`` is the small circle of eccentricity of ♀. Its semidiameter (where the Great Orb's semidiameter is 100000) is 1040, and ``B C`` (in the right figure) is the eccentricity of the small circle's center from the Great Orb's center ``B``, 3120; but ``A C``, its eccentricity from the Sun ``A``, is 1262. Hence the greatest distance of Venus from ☉ is 74232, and the least 69628.
 
-``D`` is the center of the small circle of eccentricity of ☿. Its semidiameter is :math:`2114\frac{1}{2}` of the same parts as above, and its eccentricity from the center of the Great Orb ``D B`` is :math:`7345\frac{1}{2}`, while ``D A``, its eccentricity from the Sun, is 10270. Hence Mercury's greatest distance from ☉ is found to be :math:`48114\frac{1}{2}`, and its least :math:`23245\frac{1}{2}`.
+``D`` is the center of the small circle of eccentricity of ☿. Its semidiameter is :math:`2114\frac{1}{2}` of the same parts as above, and its eccentricity from the center of the Great Orb ``D B`` is :math:`7345\frac{1}{2}`, while ``D A``, its eccentricity from the Sun, is 10270. Hence Mercury's greatest distance from ☉ is found to be :math:`48114\frac{1}{2}`, and its least :math:`23345\frac{1}{2}`.
 
 ``E`` is the center of the small circle of eccentricity of ♂. Its semidiameter is :math:`7602\frac{1}{2}`, and ``B E``, its eccentricity from the center of the Great Orb, is :math:`22807\frac{1}{2}`; but ``A E``, its eccentricity from the Sun, is 20342. Hence the greatest distance of ♂ from ☉ is 164780, and the least 139300.
 
@@ -57,7 +57,7 @@ That is, the eccentricity of the Great Orb was there nearly greatest, here almos
 
 ``G`` is the center of the small circle of eccentricity of ♄. Its semidiameter is 26075, ``B G`` is 78225, and ``A G`` its eccentricity from ☉ is 82290. Saturn's greatest distance from the Sun is 998740, and its least 834160.
 
-The straight line ``H B I`` is the equinoctial line with respect to the Earth, but ``I A S`` with respect to the Sun. Likewise the straight line ``N B β`` is the solstitial line with respect to the Earth, and ``M A γ`` with respect to the Sun.
+The straight line ``H B T`` is the equinoctial line with respect to the Earth, but ``I A S`` with respect to the Sun. Likewise the straight line ``N B β`` is the solstitial line with respect to the Earth, and ``M A γ`` with respect to the Sun.
 
 .. list-table::
    :header-rows: 1
@@ -85,7 +85,7 @@ The straight line ``H B I`` is the equinoctial line with respect to the Earth, b
    * - ♀
      - ``B C K`` 25 ♉
      - 15 44 ♊
-     - ``A C δ`` 4 39 ♌
+     - ``A C δ`` 4 39 ♑
      - 19 48 ♒
    * - ☿
      - ``B D V`` 10 ♎
@@ -95,13 +95,152 @@ The straight line ``H B I`` is the equinoctial line with respect to the Earth, b
    * - ☉ / Earth
      - ``B A L`` 6 8 ♋
      - 6 40 ♋
-     - ``A B a`` 6 8 ♐
+     - ``A B α`` 6 8 ♐
      - 6 40 ♑
 
-With the Author's own permission I share this table with you, Reader, and commend it to you as one that will not only profit you in the present matter, but also untie a most intricate knot before your eyes, and lead you, as it were by the hand, into the inner sanctuaries of the Prutenic Tables and of Copernicus. For from it is delightful to learn how the different apsides of the planets fall into different places of the zodiac—which in Venus yields a difference of more than a whole third of the circle, since her apogee is in ♉ and ♊, while her aphelion is in ♌ and ♒.
-One may also see that the lines of distance from the Sun are far different from those
+With the Author's own permission I share this table with you, Reader, and commend it to you as one that will not only profit you in the present matter, but also untie a most intricate knot before your eyes, and lead you, as it were by the hand, into the inner sanctuaries of the Prutenic Tables and of Copernicus. For from it is delightful to learn how the different apsides of the planets fall into different places of the zodiac—which in Venus yields a difference of more than a whole third of the circle, since her apogee is in ♉ and ♊, while her aphelion is in ♑ and ♒.
+One may also see that the lines of distance from the Sun are far different from those from the center of the terrestrial orb. This difference is greatest in ♄, because the whole eccentricity of the Earth is added to his distance. In Jupiter, however, little changes, since he becomes highest not, like Saturn, opposite the Sun, but in ♎, where he is nearly equidistant from both the center of the Sun and the center of the Great Orb. And from this there also appears before our eyes the demonstration of what :person:`Copernicus <copernicus>` briefly hinted at in *De revolutionibus* Book V, near the ends of chapters 4, 16, and 22, concerning the changing eccentricity of Mars and Venus with the variation of the terrestrial eccentricity—which :person:`Rheticus <rheticus>` pursues more fully in his *Narration*.
 
 .. folio:: mysterium_cosmographicum:0064
    :page: p. 52
 
-from the center of the terrestrial orb. This difference is greatest in ☿, because the whole eccentricity of the Earth is added to his distance. In Jupiter, however, little changes, since he becomes highest not, like Saturn, opposite the Sun, but in ♎, where he is nearly equidistant from both the center of the Sun and the center of the Great Orb.
+There is also another matter of which this table reminds us, which, since it can be told more suitably in another place, I shall now defer. Now to the task. I shall lay open a fourfold series of numbers. In the first will be the distances of the planets from the center of the Great Orb, just as those distances and numbers are drawn simply and without change from :person:`Copernicus <copernicus>` and the Prutenic Tables. In the second will be the distances of the orbs from the center of the Sun, resulting from Copernicus after that resolution of numbers whose table you have just seen. In the third and fourth will come again the distances of the planets from ☉, as altered by the interposition of the five bodies: the third order from that world-structure which takes as its foundation the simple thickness of the terrestrial orb without reckoning the lunar system; the fourth, finally, yielding a thickness of the terrestrial orb large enough to cover the radius of the lunar orb both above and below.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planet
+     - Limit
+     - I (o / //)
+     - II (o / //)
+     - III (o / //)
+     - IV (o / //)
+   * - ♄
+     - Highest
+     - 9 42 0
+     - 9 59 15
+     - 10 35 56
+     - 11 18 16
+   * - ♄
+     - Lowest
+     - 8 39 0
+     - 8 20 30
+     - 8 51 8
+     - 9 26 26
+   * - ♃
+     - Highest
+     - 5 27 29
+     - 5 29 33
+     - 5 6 39
+     - 5 27 2
+   * - ♃
+     - Lowest
+     - 4 58 49
+     - 4 59 58
+     - 4 39 8
+     - 4 57 38
+   * - ♂
+     - Highest
+     - 1 39 56
+     - 1 39 52
+     - 1 33 2
+     - 1 39 13
+   * - ♂
+     - Lowest
+     - 1 22 26
+     - 1 23 35
+     - 1 18 39
+     - 1 23 52
+   * - Earth
+     - Highest
+     - 1 0 0
+     - 1 2 30
+     - 1 2 30
+     - 1 6 6
+   * - Earth
+     - Lowest
+     - 1 0 0
+     - 0 57 30
+     - 0 57 30
+     - 0 53 54
+   * - ♀
+     - Highest
+     - 0 45 40
+     - 0 44 29
+     - 0 45 41
+     - 0 42 50
+   * - ♀
+     - Lowest
+     - 0 40 40
+     - 0 41 47
+     - 0 42 55
+     - 0 40 14
+   * - ☿
+     - Highest
+     - 0 29 24
+     - 0 29 19
+     - 0 30 21
+     - 0 28 27
+   * - ☿
+     - Lowest
+     - 0 18 2
+     - 0 14 0
+     - 0 14 0
+     - 0 13 7
+   * - ☉
+     - Highest
+     - 0 2 30
+     - 0 0 0
+     - 0 0 0
+     - 0 0 0
+   * - ☉
+     - Lowest
+     - 0 1 56
+     - 0 0 0
+     - 0 0 0
+     - 0 0 0
+
+.. folio:: mysterium_cosmographicum:0065
+   :page: p. 53
+
+Such are the distances. I shall now subjoin a small table of the arcs corresponding to those sines formed by the highest distances of Venus and Mercury when the mean distance of the Earth is the whole sine, and by the mean distance of the Earth when the farthest distances of the superior planets are the whole sine: of which arcs the former will be very close to the greatest elongations of Venus and Mercury from the Sun, and the latter to the apogean prosthaphaereses of Saturn, Jupiter, and Mars. In the first column are the arcs arising from the bodies excluding the Moon; in the second, the arcs arising from Copernicus's solar distances; in the third, finally, the arcs following from the bodies with the Moon joined to the Earth; and between them on either side are placed the differences.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planet
+     - From bodies excl. Moon (o /)
+     - Difference I (o /)
+     - From Copernicus (o /)
+     - Difference II (o /)
+     - From bodies incl. Moon (o /)
+   * - ♄
+     - 5 25
+     - - 0 20
+     - 5 45
+     - - 0 41
+     - 5 4
+   * - ♃
+     - 10 17
+     - - 0 12
+     - 10 29
+     - - 0 6
+     - 10 23
+   * - ♂
+     - 40 9
+     - + 2 47
+     - 37 22
+     - + 0 20
+     - 37 52
+   * - ♀
+     - 49 36
+     - + 1 45
+     - 47 51
+     - - 2 18
+     - 45 33
+   * - ☿
+     - 30 23
+     - + 1 4
+     - 29 19
+     - - 1 1
+     - 28 18

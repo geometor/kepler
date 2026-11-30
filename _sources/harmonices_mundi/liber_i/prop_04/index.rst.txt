@@ -1,7 +1,7 @@
 :layout: book
 :canonical_id: I.Prop. IV
 :order: 5
-:folio: harmonices_mundi:0024
+:folio: harmonices_mundi:0025
 
 .. _hm-liber-i-prop_04-en:
 .. _hm-liber-i-prop_04:
@@ -9,7 +9,7 @@
 Proposition IV: Circumscription of Regular Figures
 ==================================================
 
-.. folio:: harmonices_mundi:0024
+.. folio:: harmonices_mundi:0025
    :page: p. 7
 
 **All Regular figures can simultaneously stand with all their angles upon one and the same circle.**

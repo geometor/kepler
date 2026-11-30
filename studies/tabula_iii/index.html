@@ -1,0 +1,289 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tabula III — 3D Parametric CAD Reconstruction — Johannes Kepler • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/kepler/studies/tabula_iii/" />
+  <meta name="description" content="13-group parametric 3D CAD reconstruction of Christoph Leibfried’s 1597 folding copperplate (Tabula III, folio 0034) obeying Kepler’s exact Caput XIII insphere/circumsphere polyhedral ratios." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Tabula III — 3D Parametric CAD Reconstruction — Johannes Kepler • GEOMETOR" />
+  <meta property="og:description" content="13-group parametric 3D CAD reconstruction of Christoph Leibfried’s 1597 folding copperplate (Tabula III, folio 0034) obeying Kepler’s exact Caput XIII insphere/circumsphere polyhedral ratios." />
+  <meta property="og:url" content="https://geometor.github.io/kepler/studies/tabula_iii/" />
+  <meta property="og:image" content="https://geometor.github.io/kepler/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Johannes Kepler — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tabula III — 3D Parametric CAD Reconstruction — Johannes Kepler • GEOMETOR" />
+  <meta name="twitter:description" content="13-group parametric 3D CAD reconstruction of Christoph Leibfried’s 1597 folding copperplate (Tabula III, folio 0034) obeying Kepler’s exact Caput XIII insphere/circumsphere polyhedral ratios." />
+  <meta name="twitter:image" content="https://geometor.github.io/kepler/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Johannes Kepler — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/kepler_codex.css?v=da14ece0" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR kepler"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">kepler</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../mysterium_cosmographicum/index.html"  >Cosmographic Mystery</a>
+        </li>
+        <li>
+          <a href="../../strena_sexangula/index.html"  >Six-Cornered Snowflake</a>
+        </li>
+        <li>
+          <a href="../../harmonices_mundi/index.html"  >Harmony of the World</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Studies</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Studies</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">Tabula III 3D CAD</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../index.html" title="Studies &amp; Interactive Reconstructions">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../celestial_music/index.html" title="Celestial Music &amp; 5-Limit Just-Intonation Studio"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="tabula-iii-3d-parametric-cad-reconstruction">
+        <span id="study-tabula-iii"></span><span id="mysterium-3d-studio"></span><h1>Tabula III — 3D Parametric CAD Reconstruction<a class="headerlink" href="#tabula-iii-3d-parametric-cad-reconstruction" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Parametric 3D Reconstruction of <em>Mysterium Cosmographicum</em> Tabula III (Tübingen, 1597, Folio <code class="docutils literal notranslate"><span class="pre">0034</span></code>)</p>
+        <p>This investigation reconstructs Christoph Leibfried’s famous 1597 folding copperplate (<strong>Tabula III</strong>) in full parametric 3D CAD, obeying the exact algebraic insphere/circumsphere ratios derived by Kepler in <a class="reference internal" href="../../mysterium_cosmographicum/cap_02/index.html#mc-cap-02-en"><span class="std std-ref">Chapter II</span></a>, <a class="reference internal" href="../../mysterium_cosmographicum/cap_13/index.html#mc-cap-13-en"><span class="std std-ref">Chapter XIII</span></a>, and <a class="reference internal" href="../../mysterium_cosmographicum/cap_14/index.html#mc-cap-14-en"><span class="std std-ref">Chapter XIV</span></a> of <em>The Cosmographic Mystery</em> (verified symbolically in <code class="docutils literal notranslate"><span class="pre">geometor.kepler.mysterium_spheres</span></code>).</p>
+        <p>Six cutaway hemispherical planetary shells (<span class="math notranslate nohighlight">\(\alpha\)</span> Saturn through <span class="math notranslate nohighlight">\(\lambda\)</span> Mercury) cradle five watertight mitered open-frame Platonic scaffolds (<strong>Cube</strong> <span class="math notranslate nohighlight">\(\beta \supset\)</span> <strong>Tetrahedron</strong> <span class="math notranslate nohighlight">\(\delta \supset\)</span> <strong>Dodecahedron</strong> <span class="math notranslate nohighlight">\(\zeta \supset\)</span> <strong>Icosahedron</strong> <span class="math notranslate nohighlight">\(\theta \supset\)</span> <strong>Octahedron</strong> <span class="math notranslate nohighlight">\(\kappa\)</span>), centered on the glowing <strong>Sun</strong> (<span class="math notranslate nohighlight">\(\mu\)</span>) above a turned Renaissance pedestal. Drag to orbit, scrub <strong>Explode</strong>, toggle <strong>Cutaway / Full Orbs / Solids</strong>, or switch between <strong>Exact 1:1 Caput XIII</strong> and <strong>Expanded Core</strong> proportions.</p>
+        <section class="level-2" id="interactive-webgl-studio">
+        <h2>Interactive WebGL Studio<a class="headerlink" href="#interactive-webgl-studio" title="Link to this heading">¶</a></h2>
+        <div class="kepler-cad-studio" data-scene="tabula_iii_cad">
+          <iframe class="kepler-cad-iframe" src="../../_static/tabula-iii-3d.html?embed=1" title="Interactive 3D CAD Studio — Kepler Tabula III (Folio 0034)" loading="lazy"></iframe>
+          <div class="kepler-cad-caption">
+            <span><strong>Tabula III (1597, Folio 0034)</strong> · 13-Group Parametric CAD Model (IngeTrazo · Blender · Three.js PBR)</span>
+            <span>
+              <a href="../../_static/tabula-iii-3d.html" target="_blank" rel="noopener">Full-Screen CAD Studio ↗</a> ·
+              <a href="../../_static/models/tabula_iii.igz" download>IngeTrazo .IGZ</a> ·
+              <a href="../../_static/models/tabula_iii.glb" download>glTF .GLB</a> ·
+              <a href="../../_static/models/tabula_iii.obj" download>Wavefront .OBJ</a>
+            </span>
+          </div>
+        </div></section>
+        <section class="level-2" id="photorealistic-views-inner-core-macro">
+        <h2>Photorealistic Views &amp; Inner Core Macro<a class="headerlink" href="#photorealistic-views-inner-core-macro" title="Link to this heading">¶</a></h2>
+        <figure class="photon-picture">
+        <a href="0034.cad.png">
+        <picture>
+        <source srcset="0034.cad_800w_0f8b284c.webp" type="image/webp">
+            <img src="0034.cad.png" alt="Photorealistic Blender 5.x 3D CAD reconstruction of Kepler's Tabula III matching the 1597 copperplate angle">
+        </picture>
+        </a>
+        <figcaption>3D CAD reconstruction (Exact Caput XIII ratios): Six cutaway planetary bowls, five mitered Platonic frames &amp; carved 1597 pedestal.</figcaption>
+        </figure>
+        <figure class="photon-picture archival-plate">
+        <a href="0034.cad_core.png">
+        <picture>
+        <source srcset="0034.cad_core_800w_61e070fc.webp" type="image/webp">
+            <img src="0034.cad_core.png" alt="Close-up 3D CAD macro view of Tabula III inner core: Mars bowl, Dodecahedron, Earth bowl with Moon, Icosahedron, Venus bowl, Octahedron, Mercury bowl, and Sol">
+        </picture>
+        </a>
+        <figcaption>3D CAD inner-core macro (ε–μ): Mars bowl cradling the flat-top Dodecahedron, Earth &amp; Moon bowl, polar-dual Icosahedron, Venus bowl, equatorial Octahedron, Mercury bowl, and glowing Sol.</figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="primary-book-references">
+        <h2>Primary Book References<a class="headerlink" href="#primary-book-references" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><a class="reference internal" href="../../mysterium_cosmographicum/cap_02/index.html#mc-cap-02-en"><span class="std std-ref">Mysterium Cosmographicum, Chapter II</span></a> — Archival folding copperplate <strong>Tabula III</strong> (folio <code class="docutils literal notranslate"><span class="pre">0034</span></code>) and first outline of the polyhedral demonstration.</p></li>
+        <li><p><a class="reference internal" href="../../mysterium_cosmographicum/cap_13/index.html#mc-cap-13-en"><span class="std std-ref">Mysterium Cosmographicum, Chapter XIII</span></a> — Exact insphere/circumsphere polyhedral ratios and polar duality.</p></li>
+        <li><p><a class="reference internal" href="../../mysterium_cosmographicum/cap_14/index.html#mc-cap-14-en"><span class="std std-ref">Mysterium Cosmographicum, Chapter XIV</span></a> — Tabella IV planetary orb thicknesses compared against Copernican distances.</p></li>
+        <li><p><a class="reference internal" href="../../concordance.html#kepler-concordance"><span class="std std-ref">Cross-Corpus Geometric Concordance</span></a> — Exact symbolic verification in <code class="docutils literal notranslate"><span class="pre">geometor.kepler.mysterium_spheres</span></code>.</p></li>
+        </ul>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../index.html" title="Studies &amp; Interactive Reconstructions">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../index.html">Studies</a>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../celestial_music/index.html" title="Celestial Music &amp; 5-Limit Just-Intonation Studio"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.333-205800/index.html">Complete Auditable 442-Folio Codex Pipeline Across All Three Kepler Treatises (v0.3.0)</a></li>
+        <li><a href="../../log/26.323-155100/index.html">Visual & Symbolic Audits: Bringing Kepler’s 3D Polyhedra & Celestial Music to Life</a></li>
+        <li><a href="../../log/26.316-150000/index.html">Initial Bilingual Book Codex & Symbolic Engine of Kepler’s Cosmography, Strena & Harmonices</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/auditable-folio-pipeline.html">auditable-folio-pipeline</a></li>
+        <li><a href="../../tags/chromium-qa.html">chromium-qa</a></li>
+        <li><a href="../../tags/golden-ratio.html">golden-ratio</a></li>
+        <li><a href="../../tags/harmonices-mundi.html">harmonices-mundi</a></li>
+        <li><a href="../../tags/just-intonation.html">just-intonation</a></li>
+        <li><a href="../../tags/kepler.html">kepler</a></li>
+        <li><a href="../../tags/mysterium.html">mysterium</a></li>
+        <li><a href="../../tags/polyhedra.html">polyhedra</a></li>
+        <li><a href="../../tags/strena.html">strena</a></li>
+        <li><a href="../../tags/tabula-iii.html">tabula-iii</a></li>
+        <li><a href="../../tags/web-audio.html">web-audio</a></li>
+        <li><a href="../../tags/webgl.html">webgl</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/3d-cad.html">3d-cad</a></li>
+        <li><a href="../../categories/celestial-music.html">celestial-music</a></li>
+        <li><a href="../../categories/codex.html">codex</a></li>
+        <li><a href="../../categories/folio-audit.html">folio-audit</a></li>
+        <li><a href="../../categories/release.html">release</a></li>
+        <li><a href="../../categories/scriptorium.html">scriptorium</a></li>
+        <li><a href="../../categories/symbolic-geometry.html">symbolic-geometry</a></li>
+        <li><a href="../../categories/translation.html">translation</a></li>
+        <li><a href="../../categories/visual-audit.html">visual-audit</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/la.html">la</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/kepler" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/kepler/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1596 / 1611 / 1619 / 1621 · 1858–1868 Frisch · Digital Codex GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=e259d695"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
+  <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/kepler_3d_mysterium.js?v=1e79cc09"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

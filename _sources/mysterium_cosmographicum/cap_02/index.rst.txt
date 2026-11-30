@@ -89,30 +89,6 @@ To this belongs the Third Plate.
       :alt: Calibrated interactive vectorization: Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs
       :caption: Calibrated vectorization (0034.g1.svg): Tabula III archival copperplate (Tübingen 1597, ad p. 25, fol. 0034): Christoph Leibfried's original engraving.
 
-   .. picture:: 0034.cad.png
-      :alt: Photorealistic Blender 5.x 3D CAD reconstruction of Kepler's Tabula III matching the 1597 copperplate angle
-      :caption: 3D CAD reconstruction (Exact Caput XIII ratios): Six cutaway planetary bowls, five mitered Platonic frames & carved 1597 pedestal.
-
-.. raw:: html
-
-   <div class="kepler-cad-studio" data-scene="tabula_iii_cad">
-     <iframe class="kepler-cad-iframe" src="../../_static/tabula-iii-3d.html?embed=1" title="Interactive 3D CAD Model — Kepler Tabula III (Folio 0034)" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Interactive 3D CAD Studio (Folio 0034)</strong> · Drag to orbit · Scrub Explode · Click Full-Screen for α–μ layer toggles</span>
-       <span>
-         <a href="../../_static/tabula-iii-3d.html" target="_blank" rel="noopener">Full-Screen Studio ↗</a> ·
-         <a href="../../_static/models/tabula_iii.igz" download>.IGZ</a> ·
-         <a href="../../_static/models/tabula_iii.glb" download>.GLB</a> ·
-         <a href="../../_static/models/tabula_iii.obj" download>.OBJ</a>
-       </span>
-     </div>
-   </div>
-
-.. picture:: 0034.cad_core.png
-   :class: archival-plate
-   :alt: Close-up 3D CAD macro view of Tabula III inner core: Mars bowl, Dodecahedron, Earth bowl with Moon, Icosahedron, Venus bowl, Octahedron, Mercury bowl, and Sol
-   :caption: 3D CAD inner-core macro (ε–μ): Mars bowl cradling the flat-top Dodecahedron, Earth & Moon bowl, polar-dual Icosahedron, Venus bowl, equatorial Octahedron, Mercury bowl, and glowing Sol.
-
 *Annotation to the Second Chapter.*
 
 *And that than these five...*) The nobility of the Solids comes from simplicity, and from the equality of the distance of their faces from the center of the figure. For just as God is the norm and rule of creatures, so is the Sphere of solids. Now the sphere has the said properties: 1. It is simplest, because it is bounded by one limit, namely itself. 2. All its points are most equally distant from the center. Among solids, therefore, the regular ones approach nearest to the perfection of the Sphere. Their definition is this, that they have 1. all edges, 2. faces, and 3. angles each equal both in kind and in magnitude, which belongs to simplicity; and from this posited definition there follows of its own accord: 4. that the centers of all faces are equally distant from the middle; 5. that when inscribed they touch the sphere's surface with all their vertices; 6. that they fit snugly against it; 7. that they touch the inscribed globe with all the centers of their faces; 8. that consequently the inscribed globe sits immovable; and 9. that it has the same center as the figure. By these things is wrought a second likeness to the Sphere, which arises from the equality of distance of the faces.

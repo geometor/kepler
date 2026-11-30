@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/notes.html" />
-  <meta name="description" content="Let \zeta = e^{2\pi i / 7} satisfy 1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0. Dividing by \zeta^3 and setting x = \zeta + \zeta^{-1} = 2\cos(2\pi/7):" />
+  <meta name="description" content="Let \zeta = e^{2\pi i / 7} satisfy the cyclotomic equation 1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0. Dividing through by \zeta^3 and setting x = \zeta + \zeta^{-1} =…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="I.Prop. XLV: Proposition XLV: Notes &amp; Provenance — The Harmony of the World • GEOMETOR" />
-  <meta property="og:description" content="Let \zeta = e^{2\pi i / 7} satisfy 1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0. Dividing by \zeta^3 and setting x = \zeta + \zeta^{-1} = 2\cos(2\pi/7):" />
+  <meta property="og:description" content="Let \zeta = e^{2\pi i / 7} satisfy the cyclotomic equation 1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0. Dividing through by \zeta^3 and setting x = \zeta + \zeta^{-1} =…" />
   <meta property="og:url" content="https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/notes.html" />
   <meta property="og:image" content="https://geometor.github.io/kepler/_static/social/harmonices_mundi.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Johannes Kepler — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="I.Prop. XLV: Proposition XLV: Notes &amp; Provenance — The Harmony of the World • GEOMETOR" />
-  <meta name="twitter:description" content="Let \zeta = e^{2\pi i / 7} satisfy 1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0. Dividing by \zeta^3 and setting x = \zeta + \zeta^{-1} = 2\cos(2\pi/7):" />
+  <meta name="twitter:description" content="Let \zeta = e^{2\pi i / 7} satisfy the cyclotomic equation 1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0. Dividing through by \zeta^3 and setting x = \zeta + \zeta^{-1} =…" />
   <meta name="twitter:image" content="https://geometor.github.io/kepler/_static/social/harmonices_mundi.png" />
   <meta name="twitter:image:alt" content="Johannes Kepler — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -68,6 +68,9 @@
           <a href="../../../people/index.html"  >People</a>
         </li>
         <li>
+          <a href="../../../studies/index.html"  >Studies</a>
+        </li>
+        <li>
           <a href="../../../sources/index.html"  >Sources</a>
         </li>
         <li>
@@ -106,7 +109,7 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../prop_29/notes.html" title="Proposition XXIX: Proportional Division of a Mizon into Its Elements">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../prop_44/notes.html" title="Proposition XLIV: The Regular Quindecagon (15-Gon) and Its Stars">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -124,36 +127,110 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../../liber_ii/index.html" title="Book II: On the Congruence of Figures"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../prop_46/notes.html" title="Proposition XLVI: Impossibility of General Arc Trisection and Odd Division"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="proposition-xlv-notes-provenance">
         <span id="hm-liber-i-prop-45-notes"></span><h1>Proposition XLV: Notes &amp; Provenance<a class="headerlink" href="#proposition-xlv-notes-provenance" title="Link to this heading">¶</a></h1>
-        <section class="level-2" id="derivation-of-burgi-s-chord-equation-in-sympy">
-        <h2>Derivation of Bürgi’s Chord Equation in SymPy<a class="headerlink" href="#derivation-of-burgi-s-chord-equation-in-sympy" title="Link to this heading">¶</a></h2>
-        <p>Let <span class="math notranslate nohighlight">\(\zeta = e^{2\pi i / 7}\)</span> satisfy <span class="math notranslate nohighlight">\(1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0\)</span>. Dividing by <span class="math notranslate nohighlight">\(\zeta^3\)</span> and setting <span class="math notranslate nohighlight">\(x = \zeta + \zeta^{-1} = 2\cos(2\pi/7)\)</span>:</p>
+        <section class="level-2" id="derivation-of-burgi-s-chord-equation">
+        <h2>Derivation of Bürgi’s Chord Equation<a class="headerlink" href="#derivation-of-burgi-s-chord-equation" title="Link to this heading">¶</a></h2>
+        <p>Let <span class="math notranslate nohighlight">\(\zeta = e^{2\pi i / 7}\)</span> satisfy the cyclotomic equation <span class="math notranslate nohighlight">\(1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 + \zeta^5 + \zeta^6 = 0\)</span>. Dividing through by <span class="math notranslate nohighlight">\(\zeta^3\)</span> and setting <span class="math notranslate nohighlight">\(x = \zeta + \zeta^{-1} = 2\cos(2\pi/7)\)</span> yields the irreducible cubic:</p>
         <div class="math notranslate nohighlight">
-        \[\left(x^3 - 3x\right) + \left(x^2 - 2\right) + x + 1 = 0 \implies x^3 + x^2 - 2x - 1 = 0.\]</div>
-        <p>Since the heptagon side in a unit circle is <span class="math notranslate nohighlight">\(y = 2\sin(\pi/7)\)</span> with <span class="math notranslate nohighlight">\(x = 2\cos(2\pi/7) = 2 - y^2\)</span>? Wait: <span class="math notranslate nohighlight">\(2\cos(2\pi/7) = 2\left(1 - 2\sin^2\frac{\pi}{7}\right) = 2 - y^2\)</span>? Almost: <span class="math notranslate nohighlight">\(y = 2\sin(\pi/7) \implies y^2 = 4\sin^2(\pi/7) = 2 - 2\cos(2\pi/7) = 2 - x \implies x = 2 - y^2\)</span>! Substitute <span class="math notranslate nohighlight">\(x = 2 - u\)</span> (<span class="math notranslate nohighlight">\(u = y^2\)</span>) into <span class="math notranslate nohighlight">\(x^3 + x^2 - 2x - 1 = 0\)</span>:</p>
+        \[(x^3 - 3x) + (x^2 - 2) + x + 1 = 0 \implies x^3 + x^2 - 2x - 1 = 0.\]</div>
+        <p>In a unit circle (<span class="math notranslate nohighlight">\(R = 1\)</span>), the regular heptagon side is <span class="math notranslate nohighlight">\(y = 2\sin(\pi/7)\)</span>, so <span class="math notranslate nohighlight">\(y^2 = 4\sin^2(\pi/7) = 2 - 2\cos(2\pi/7) = 2 - x\)</span>. Substituting <span class="math notranslate nohighlight">\(x = 2 - u\)</span> (with <span class="math notranslate nohighlight">\(u = y^2\)</span>) gives:</p>
         <div class="math notranslate nohighlight">
         \[(2 - u)^3 + (2 - u)^2 - 2(2 - u) - 1 = -u^3 + 7u^2 - 14u + 7 = 0 \implies y^6 - 7y^4 + 14y^2 - 7 = 0,\]</div>
-        <p>recovering <strong>Jost Bürgi’s exact Cossic sextic</strong> verified in <code class="docutils literal notranslate"><span class="pre">geometor.kepler.harmonices_geometry.verify_heptagon_cubic_obstruction</span></code>!</p>
+        <p>recovering <a class="person-ref" id="occ-person-buergi-1" href="../../../people/buergi.html" data-person="buergi" title="Jost Bürgi (1552 – 1632): Swiss Imperial clockmaker and Cossic algebraist whose chord equation for the regular heptagon Kepler critiqued in Harmonices Mundi Book I…">Jost Bürgi's</a> exact Cossic sextic <code class="docutils literal notranslate"><span class="pre">7</span> <span class="pre">−</span> <span class="pre">14ij</span> <span class="pre">+</span> <span class="pre">7iiij</span> <span class="pre">−</span> <span class="pre">1vj</span> <span class="pre">=</span> <span class="pre">0</span></code> (p. 36, fol. <code class="docutils literal notranslate"><span class="pre">0054</span></code>), verified symbolically in <code class="docutils literal notranslate"><span class="pre">geometor.kepler.harmonices_geometry.verify_heptagon_cubic_obstruction</span></code>. Its three positive roots <span class="math notranslate nohighlight">\(2\sin(\pi/7), 2\sin(2\pi/7), 2\sin(3\pi/7)\)</span> are algebraically indistinguishable Galois conjugates over <span class="math notranslate nohighlight">\(\mathbb{Q}\)</span>, matching Kepler’s geometric observation that the single equation simultaneously represents the heptagon side <span class="math notranslate nohighlight">\(BC\)</span> and both star diagonals <span class="math notranslate nohighlight">\(BD\)</span> and <span class="math notranslate nohighlight">\(BE\)</span>.</p>
         </section>
-        <section class="level-2" id="modern-algebraic-constructibility-commentary">
-        <h2>Modern Algebraic &amp; Constructibility Commentary<a class="headerlink" href="#modern-algebraic-constructibility-commentary" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="modern-algebraic-historical-commentary">
+        <h2>Modern Algebraic &amp; Historical Commentary<a class="headerlink" href="#modern-algebraic-historical-commentary" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p><strong>Prime Polygons Beyond Five</strong>: Kepler groups together all prime-sided regular polygons beyond the pentagon (7, 11, 13, 17, 19, …) and multiples of nine as non-constructible by Euclidean compass and straightedge. Two centuries later, Gauss (1796) discovered that Fermat primes such as <span class="math notranslate nohighlight">\(17\)</span> (<span class="math notranslate nohighlight">\(2^{2^2}+1\)</span>) <em>are</em> constructible, while Wantzel (1837) proved that primes not of Fermat form—beginning with <span class="math notranslate nohighlight">\(7\)</span>, <span class="math notranslate nohighlight">\(11\)</span>, <span class="math notranslate nohighlight">\(13\)</span>, and <span class="math notranslate nohighlight">\(19\)</span>, as well as <span class="math notranslate nohighlight">\(9\)</span>—cannot be constructed, confirming Kepler’s thesis for the heptagon and nonagon.</p></li>
-        <li><p><strong>Pentagon vs. Heptagon</strong>: In the pentagon only two chord species exist (<span class="math notranslate nohighlight">\(s_5\)</span> and <span class="math notranslate nohighlight">\(d_5\)</span>), locking their ratio into the quadratic <span class="math notranslate nohighlight">\(x^2 - x - 1 = 0\)</span> solvable by circle and straight line; in the heptagon three chord species (<span class="math notranslate nohighlight">\(s_7\)</span>, <span class="math notranslate nohighlight">\(d_7\)</span>, and the long diagonal) are governed by the irreducible cubic <span class="math notranslate nohighlight">\(x^3 + x^2 - 2x - 1 = 0\)</span> with <span class="math notranslate nohighlight">\(x = 2\cos(2\pi/7)\)</span>, whose three real roots are Galois conjugates corresponding to the <span class="math notranslate nohighlight">\(\frac{1}{7}\)</span>, <span class="math notranslate nohighlight">\(\frac{2}{7}\)</span>, and <span class="math notranslate nohighlight">\(\frac{3}{7}\)</span> chords.</p></li>
+        <li><p><strong>Prime Polygons Beyond Five</strong>: Kepler classifies all prime-sided regular polygons beyond the pentagon (<span class="math notranslate nohighlight">\(7, 11, 13, 17, 19, \dots\)</span>) as non-constructible by straightedge and compass. Nearly two centuries later, <a class="person-ref" id="occ-person-gauss-1" href="../../../people/gauss.html" data-person="gauss" title="Carl Friedrich Gauss (1777 – 1855): Characterized constructible regular n-gons via Fermat primes in Disquisitiones Arithmeticae (1801).">Carl Friedrich Gauss</a> (<a class="citation-ref" id="occ-cite-gauss-1801-1" href="../../../bibliography.html#cite-gauss-1801" data-cite="gauss:1801" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">1801</a>, §§365–366) proved that a prime-sided <span class="math notranslate nohighlight">\(p\)</span>-gon is constructible if and only if <span class="math notranslate nohighlight">\(p\)</span> is a Fermat prime (<span class="math notranslate nohighlight">\(3, 5, 17, 257, 65537\)</span>), while <a class="person-ref" id="occ-person-wantzel-1" href="../../../people/wantzel.html" data-person="wantzel" title="Pierre Laurent Wantzel (1814 – 1848): Proved in 1837 that irreducible cubics (including the heptagon and nonagon) are non-constructible by ruler and compass.">Pierre Laurent Wantzel</a> (<a class="citation-ref" id="occ-cite-wantzel-1837-1" href="../../../bibliography.html#cite-wantzel-1837" data-cite="wantzel:1837" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">1837</a>) rigorously proved that irreducible cubics—and hence <span class="math notranslate nohighlight">\(n = 7, 9, 11, 13, 19\)</span>—cannot be solved in quadratic radical towers, vindicating Kepler’s degree-obstruction argument for the heptagon and hendecagon.</p></li>
+        <li><p><strong>Quantitative Audit of the Renaissance Approximations (p. 39, fol. ``0057``)</strong>:
+        - <strong>:person:`Albrecht Dürer’s &lt;duerer&gt;` Heptagon</strong> (<a class="citation-ref" id="occ-cite-duerer-1525-1" href="../../../bibliography.html#cite-duerer-1525" data-cite="duerer:1525" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">1525</a>): <span class="math notranslate nohighlight">\(\frac{1}{2}s_3 = \frac{\sqrt{3}}{2} R \approx 0.866025\,R\)</span> vs. exact <span class="math notranslate nohighlight">\(s_7 = 2\sin(\pi/7) R \approx 0.867767\,R\)</span> (short by <span class="math notranslate nohighlight">\(0.20\%\)</span>, confirming Kepler’s <em>nimium breve</em>).
+        - <strong>Marquis of Malaspina’s 1614 Chord</strong>: <span class="math notranslate nohighlight">\(\frac{5}{4} R = 1.25\,R\)</span> vs. exact <span class="math notranslate nohighlight">\(\operatorname{crd}\!\left(\frac{3}{14}\cdot 360^\circ\right) = 2\sin(3\pi/14) R \approx 1.246980\,R\)</span> (excess by <span class="math notranslate nohighlight">\(0.24\%\)</span>).
+        - <strong>Circulating Hendecagon (:math:`GH`)</strong>: Exact symbolic evaluation of Kepler’s diagram in <span class="math notranslate nohighlight">\(\mathbb{Q}(\sqrt{3})\)</span> yields <span class="math notranslate nohighlight">\(GH = \frac{\sqrt{264 + 129\sqrt{3}}}{39} R \approx 0.566101\,R\)</span> vs. exact <span class="math notranslate nohighlight">\(s_{11} = 2\sin(\pi/11) R \approx 0.563465\,R\)</span> (excess by <span class="math notranslate nohighlight">\(0.47\%\)</span>, confirming Kepler’s <em>nimis longa</em> and his structural refutation that <span class="math notranslate nohighlight">\(GH\)</span> belongs to the quadratic species of triangle and square rather than prime <span class="math notranslate nohighlight">\(11\)</span>).</p></li>
+        <li><p><strong>The *Non Entis* Theological Marginal Note (pp. 38–39)</strong>: Kepler’s friend who urged omitting the passage on God’s omniscience was likely Michael Mästlin or Matthias Hafenreffer; Kepler preserved both the text and his bold defense that mathematical impossibilities are contradictions outside even divine action, since eternal geometry is identical with the divine essence.</p></li>
         </ul>
         </section>
         <section class="level-2" id="transcription-provenance">
         <h2>Transcription &amp; Provenance<a class="headerlink" href="#transcription-provenance" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p><strong>Latin Witness</strong>: <em>Public-domain Neo-Latin text from Ioannis Keppleri Harmonices Mundi Liber I, Propositio XLV</em> (<a class="citation-ref" id="occ-cite-kepler-1619-hm-1" href="../../../bibliography.html#cite-kepler-1619-hm" data-cite="kepler:1619:hm" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">Linz, 1619, pp. 32–36</a>; <a class="citation-ref" id="occ-cite-frisch-1864-v5-1" href="../../../bibliography.html#cite-frisch-1864-v5" data-cite="frisch:1864:v5" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">ed. Ch. Frisch, Vol. V</a>).</p></li>
-        <li><p><strong>English Track</strong>: <em>Original GEOMETOR English translation from Johannes Kepler’s Harmonices Mundi Liber I, Propositio XLV</em> (<a class="citation-ref" id="occ-cite-kepler-1619-hm-2" href="../../../bibliography.html#cite-kepler-1619-hm" data-cite="kepler:1619:hm" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">Linz, 1619, pp. 32–36</a>; <a class="citation-ref" id="occ-cite-frisch-1864-v5-2" href="../../../bibliography.html#cite-frisch-1864-v5" data-cite="frisch:1864:v5" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">Frisch V</a>).</p></li>
-        <li><p><strong>Folio Scan</strong>: Verified 300-DPI scans <code class="docutils literal notranslate"><span class="pre">harmonices_mundi:0050</span></code>–<code class="docutils literal notranslate"><span class="pre">0054</span></code> (pp. 32–36).</p></li>
+        <li><p><strong>Latin Witness</strong>: <em>Public-domain Neo-Latin text from Ioannis Keppleri Harmonices Mundi Liber I, Propositio XLV</em> (<a class="citation-ref" id="occ-cite-kepler-1619-hm-1" href="../../../bibliography.html#cite-kepler-1619-hm" data-cite="kepler:1619:hm" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">Linz, 1619, pp. 32–40</a>; <a class="citation-ref" id="occ-cite-frisch-1864-v5-1" href="../../../bibliography.html#cite-frisch-1864-v5" data-cite="frisch:1864:v5" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">ed. Ch. Frisch, Vol. V</a>).</p></li>
+        <li><p><strong>English Track</strong>: <em>Complete GEOMETOR English translation from Johannes Kepler’s Harmonices Mundi Liber I, Propositio XLV</em> (<a class="citation-ref" id="occ-cite-kepler-1619-hm-2" href="../../../bibliography.html#cite-kepler-1619-hm" data-cite="kepler:1619:hm" title="Bibliography: Kepler (1596) — Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum, de admirabili proportione…">Linz, 1619, pp. 32–40</a>), restoring the full second half (pp. 36–40: epistemological critique of Bürgi’s Coss, pentagon analysis, <em>Non Entis</em> scholium, Dürer, Malaspina, and hendecagon).</p></li>
+        <li><p><strong>Folio Scans</strong>: Verified 300-DPI scans <code class="docutils literal notranslate"><span class="pre">harmonices_mundi:0050</span></code>–<code class="docutils literal notranslate"><span class="pre">0058</span></code> (pp. 32–40). Unextracted 1619 woodcuts on <code class="docutils literal notranslate"><span class="pre">0055</span></code> (golden semicircle) and <code class="docutils literal notranslate"><span class="pre">0057</span></code> (Dürer heptagon and circulating hendecagon) are documented in their respective <code class="docutils literal notranslate"><span class="pre">.notes.rst</span></code> logs.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="folio-audit-trail-scholarly-provenance">
+        <h2>Folio Audit Trail &amp; Scholarly Provenance<a class="headerlink" href="#folio-audit-trail-scholarly-provenance" title="Link to this heading">¶</a></h2>
+        <p>Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:</p>
+        <table class="docutils align-default" id="id26">
+        <caption><span class="caption-text">Primary-Source Folio Traceability</span><a class="headerlink" href="#id26" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 14.0%" />
+        <col style="width: 14.0%" />
+        <col style="width: 14.0%" />
+        <col style="width: 58.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Folio</p></th>
+        <th class="head"><p>Printed Page</p></th>
+        <th class="head"><p>Signature</p></th>
+        <th class="head"><p>Source Witness &amp; Decision Log (GitHub)</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0050</span></code></p></td>
+        <td><p>32</p></td>
+        <td><p>D4v</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0050.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0050.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0050.notes.rst">Folio Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0050.json">Graphics (.json)</a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">0051</span></code></p></td>
+        <td><p>33</p></td>
+        <td><p>E1r</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0051.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0051.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0051.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0052</span></code></p></td>
+        <td><p>34</p></td>
+        <td><p>E1v</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0052.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0052.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0052.notes.rst">Folio Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0052.json">Graphics (.json)</a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">0053</span></code></p></td>
+        <td><p>35</p></td>
+        <td><p>E2r</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0053.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0053.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0053.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0054</span></code></p></td>
+        <td><p>36</p></td>
+        <td><p>E2v</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0054.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0054.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0054.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">0055</span></code></p></td>
+        <td><p>37</p></td>
+        <td><p>E3r</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0055.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0055.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0055.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0056</span></code></p></td>
+        <td><p>38</p></td>
+        <td><p>E3v</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0056.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0056.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0056.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">0057</span></code></p></td>
+        <td><p>39</p></td>
+        <td><p>E4r</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0057.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0057.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0057.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0058</span></code></p></td>
+        <td><p>40</p></td>
+        <td><p>E4v</p></td>
+        <td><p><a class="reference external" href="https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0058.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0058.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0058.notes.rst">Folio Notes (.notes.rst)</a></p></td>
+        </tr>
+        </tbody>
+        </table>
+        <ul class="simple">
+        <li><p><strong>Contribute or Audit on GitHub</strong>: Browse or edit this unit’s files at <a class="reference external" href="https://github.com/geometor/kepler/blob/main/docsrc/harmonices_mundi/liber_i/prop_45">harmonices_mundi/liber_i/prop_45</a>.</p></li>
         </ul>
         </section>
         </section>
@@ -163,7 +240,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../prop_29/notes.html" title="Proposition XXIX: Proportional Division of a Mizon into Its Elements">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../prop_44/notes.html" title="Proposition XLIV: The Regular Quindecagon (15-Gon) and Its Stars">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -173,7 +250,7 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../../liber_ii/index.html" title="Book II: On the Congruence of Figures"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../prop_46/notes.html" title="Proposition XLVI: Impossibility of General Arc Trisection and Odd Division"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -222,6 +299,7 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../../../log/26.333-205800/index.html">Complete Auditable 442-Folio Codex Pipeline Across All Three Kepler Treatises (v0.3.0)</a></li>
         <li><a href="../../../log/26.323-155100/index.html">Visual & Symbolic Audits: Bringing Kepler’s 3D Polyhedra & Celestial Music to Life</a></li>
         <li><a href="../../../log/26.316-150000/index.html">Initial Bilingual Book Codex & Symbolic Engine of Kepler’s Cosmography, Strena & Harmonices</a></li>
       </ul>
@@ -229,6 +307,7 @@
     <aside class="aside-tags">
       <h3>Tags</h3>
       <ul>
+        <li><a href="../../../tags/auditable-folio-pipeline.html">auditable-folio-pipeline</a></li>
         <li><a href="../../../tags/chromium-qa.html">chromium-qa</a></li>
         <li><a href="../../../tags/golden-ratio.html">golden-ratio</a></li>
         <li><a href="../../../tags/harmonices-mundi.html">harmonices-mundi</a></li>
@@ -248,6 +327,8 @@
         <li><a href="../../../categories/3d-cad.html">3d-cad</a></li>
         <li><a href="../../../categories/celestial-music.html">celestial-music</a></li>
         <li><a href="../../../categories/codex.html">codex</a></li>
+        <li><a href="../../../categories/folio-audit.html">folio-audit</a></li>
+        <li><a href="../../../categories/release.html">release</a></li>
         <li><a href="../../../categories/scriptorium.html">scriptorium</a></li>
         <li><a href="../../../categories/symbolic-geometry.html">symbolic-geometry</a></li>
         <li><a href="../../../categories/translation.html">translation</a></li>
@@ -286,7 +367,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
+  <script src="../../../_static/documentation_options.js?v=e259d695"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=35d67a15"></script>

@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. VII
-:order: 6
+:order: 7
 :folio: harmonices_mundi:0299
 
 .. _hm-cap_07-en:
@@ -54,16 +54,6 @@ and—which holds the reason for this—through the shortest stretches of motion
 
 Come then, let us set up two skeletons, as it were, of Harmonies, each bounded by a pair of numbers (by which the limits of pitch are marked), and let us search out what agrees with them
 from the variety of motions granted to each Planet. Let the first skeleton have between the Earth and Venus 3, 5; and in the lowest pitch the aphelial diurnal motion of the Earth, 57′ 3″; in the highest, the perihelial of Venus, 97′ 37″; therefore the rest will be as follows:
-
-.. raw:: html
-
-   <div class="kepler-audio-bar">
-     <div class="kepler-audio-card">
-       <div class="kepler-audio-card-title">Four Universal Creation Chords (Folios 0301–0302, pp. 209–210)</div>
-       <div class="kepler-audio-card-meta">Kepler's four rare six-planet harmonic alignments—<em>Genus Durum</em> (G Major &amp; C Major) and <em>Genus Molle</em> (G Minor &amp; E♭/C Minor)—realized in pure harmonic ratios.</div>
-       <audio controls preload="metadata" src="../../../_static/audio/kepler_creation_chords.mp3"></audio>
-     </div>
-   </div>
 
 .. container:: kepler-plate-pair
 

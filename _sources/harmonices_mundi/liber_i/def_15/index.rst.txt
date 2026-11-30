@@ -1,7 +1,7 @@
 :layout: book
 :canonical_id: I.Def. XV
 :order: 16
-:folio: harmonices_mundi:0027
+:folio: harmonices_mundi:0028
 
 .. _hm-liber-i-def_15-en:
 .. _hm-liber-i-def_15:
@@ -9,7 +9,7 @@
 Definition XV: Fourth Degree (Mese)
 ===================================
 
-.. folio:: harmonices_mundi:0027
+.. folio:: harmonices_mundi:0028
    :page: p. 10
 
 The degrees that follow are all called Ἄλογοι, **Inexpressible**. Latin translators have rendered this as *Irrationales*, at great peril of ambiguity and absurdity. Let us bury this usage of the word, because many lines, though Inexpressible, are nevertheless governed by the finest ratios. Arithmeticians by a like translation call them *Surd Numbers*, that is, numbers that speak no more than a deaf man hears; yet under this name they understand both quantities expressible in power only and inexpressible quantities.

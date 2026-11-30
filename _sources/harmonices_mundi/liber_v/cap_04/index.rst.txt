@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. IV
-:order: 3
+:order: 4
 :folio: harmonices_mundi:0284
 
 .. _hm-cap_04-en:

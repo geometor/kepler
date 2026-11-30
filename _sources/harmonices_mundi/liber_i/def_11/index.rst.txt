@@ -1,7 +1,7 @@
 :layout: book
 :canonical_id: I.Def. XI
 :order: 12
-:folio: harmonices_mundi:0026
+:folio: harmonices_mundi:0027
 
 .. _hm-liber-i-def_11-en:
 .. _hm-liber-i-def_11:
@@ -9,7 +9,7 @@
 Definition XI: Improper Demonstration
 =====================================
 
-.. folio:: harmonices_mundi:0026
+.. folio:: harmonices_mundi:0027
    :page: p. 9
 
 **Improper demonstration** occurs when the proportion of the side to the diameter cannot be determined Geometrically from the number of angles itself immediately applied, unless the side of another figure is employed whose number of sides is not double or half.

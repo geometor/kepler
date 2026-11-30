@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. IX
-:order: 8
+:order: 9
 :folio: harmonices_mundi:0306
 
 .. _hm-cap_09-en:
@@ -697,12 +697,12 @@ finally, the Dodecahedral Echinus, standing with its angles on the perihelion or
 
 *For the Tetrahedron is the middle figure of the Primary ones, both in origin and in position in the World; equally therefore, if nothing hindered, it ought to separate both regions, both ♃ and ♂. 
 Since the Cube stood above it and outward, and the Dodecahedron below and inward, it was fitting therefore that their inscription should strive for the contrariety of that whereof the Tetrahedron held the mean, 
-namely that one made an excess of inscription and the other a defect; that is, one penetrated the interior orb to some extent, while the other did not reach it. And because the Octa-*
+namely that one made an excess of inscription and the other a defect; that is, one penetrated the interior orb to some extent, while the other did not reach it. And because the*
 
 .. folio:: harmonices_mundi:0329
    :page: p. 237 (misprinted 231)
 
-*hedron is akin to the Cube, having an equal ratio of orbs, while the Icosahedron is akin to the Dodecahedron: whatever perfection of inscription the Cube has, the same was owed to the Octahedron; whatever the Dodecahedron has, the same to the Icosahedron. 
+*Octahedron is akin to the Cube, having an equal ratio of orbs, while the Icosahedron is akin to the Dodecahedron: whatever perfection of inscription the Cube has, the same was owed to the Octahedron; whatever the Dodecahedron has, the same to the Icosahedron. 
 The position of the Octahedron is also similar to the position of the Cube, and that of the Icosahedron to that of the Dodecahedron: because just as the Cube holds one limit toward the exterior, 
 so the Octahedron holds the other extreme toward the interior of the World, while the Dodecahedron and Icosahedron lie in the middle: therefore a like inscription is also fitting, there penetrating the interior planetary Orb, here falling short of it. 
 As for the Echinus, which by the tips of its angles represents the Icosahedron and by its bases the Dodecahedron, it also had to fill, embrace, or dispose both regions— 
@@ -1015,12 +1015,12 @@ because this *kosmos geometrikos* of perfect inscription was no longer compatibl
 So much had to be demonstrated by the very calculation of numbers for the elucidation of the prescribed proposition.*
 
 I do not conceal that if I should increase the Harmony of the converging motions of Venus and Mercury by the proper ratio of Venus's motions, 
-and by the same, as follows, diminish the proper ratio of Mercury, then there emerge for me by this method these distances of Mercury and the Sun: 469, 388, 307, which are very precisely re-
+and by the same, as follows, diminish the proper ratio of Mercury, then there emerge for me by this method these distances of Mercury and the Sun: 469, 388, 307, which are very precisely
 
 .. folio:: harmonices_mundi:0333
    :page: p. 241
 
-presented by Astronomy. Yet first, I cannot defend that diminution by Harmonic reasons; for the aphelion of Mercury will not square with any Musical scale; nor is a full ratio of opposition of all conditions maintained among the Planets placed opposite in the World. 
+represented by Astronomy. Yet first, I cannot defend that diminution by Harmonic reasons; for the aphelion of Mercury will not square with any Musical scale; nor is a full ratio of opposition of all conditions maintained among the Planets placed opposite in the World. 
 Secondly, the mean diurnal motion of Mercury becomes too great; and therefore the periodic time of ☿, which is the most certain thing in all astronomy, is shortened too much. Therefore I abide by the Harmonic polity of motions adopted here and confirmed throughout Ch. IX. 
 Nevertheless, by this example I challenge you all, as many as shall come upon the reading of this book, imbued with the Mathematical disciplines and the knowledge of the highest philosophy: 
 come, vigorous minds, pluck out even one of the Harmonies applied throughout, exchange it for some other, and test whether you will come so close to the astronomy prescribed in Ch. IV; 
@@ -1086,12 +1086,12 @@ so also the ratio which the solid figures were about to prescribe for the planet
 
 *The second member of the Epiphonema, concerning universal Harmonies, has a proof akin to the former. 
 For the supreme finishing touch, as it were, of perfection is owed rather to that which more perfects the World; conversely, that must be curtailed (if one of the two must be curtailed) which holds the secondary role here. 
-Now the universal Harmony of all perfects the World more than the single twin Harmonies of each neigh-*
+Now the universal Harmony of all perfects the World more than the single twin Harmonies of each*
 
 .. folio:: harmonices_mundi:0335
    :page: p. 243
 
-*boring pair. For Harmony is a certain ratio of unity: therefore they are more united if all together conspire into one Harmony than if each pair separately conspires into twin Harmonies. 
+*neighboring pair. For Harmony is a certain ratio of unity: therefore they are more united if all together conspire into one Harmony than if each pair separately conspires into twin Harmonies. 
 Wherefore in a conflict between the two, one of the two single Harmonies of each pair of Planets had to yield, so that the universal Harmonies of all might stand. Rather, moreover, the Major ones, of diverging motions, had to yield than the Minor ones, of converging motions. 
 For if the former diverge, they look toward Planets not of the proposed pair, but other neighbors; whereas if the latter converge, then the motions of either Planet incline toward the motion of the other, mutually: 
 as in the pair of Jupiter and Mars, the aphelion of the former inclines toward Saturn, the perihelion of the latter toward the Earth; whereas the perihelion of the former inclines toward Mars, the aphelion of the latter toward Jupiter. 

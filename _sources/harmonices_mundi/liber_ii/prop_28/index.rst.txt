@@ -105,22 +105,3 @@ Since therefore there are henceforth only three plane angles, no odd-sided figur
 13. A square with a hexagon and a decagon makes less than four right angles; and 30 squares, 20 hexagons, and 12 decagons are congruent into one sixty-two-faced figure, which I call the **Truncated Icosidodecahedron**, for a like reason as the last. It is depicted as Number 7.
 
 If instead of the decagon a dodecagon succeeds into the partnership, four right angles are filled, nor is a solid formed; so also if instead of the hexagon an octagon succeeds, and some figure greater than an octagon is the third, four right angles are exceeded; nor if the square is absent and three larger figures of distinct even-sided species are associated. Therefore the entire family of Archimedean solids stands within the number thirteen, which was to be demonstrated.
-
-Corollary XXIX
---------------
-
-The congruent figures are twelve in all: eight radical or primary, and four augmented or stars:
-
-1. Triangle. 2. Square. 3. Pentagon. 4. Hexagon. 5. Octagon. 6. Decagon. 7. Dodecagon. 8. Icosigon. 9. Pentagonal Star. 10. Octagonal Star. 11. Decagonal Star. 12. Dodecagonal Star.
-
-Their degrees of congruence are distinct. In the first rank are the Triangle and the Square, because they are congruent both in the solid and in the plane, both of single species among themselves and joined together, and with others.
-
-In the second degree stand the Pentagon with its star. For they are congruent both of single species among themselves in the solid, and render mutual aid in the plane; yet the Pentagon is superior, because it is also congruent with several others both in the plane and in the solid.
-
-The third is that of the Hexagon, because figures of this species are congruent in the plane, and with others both in the solid and in the plane.
-
-The fourth degree is held by the Octagon and the Decagon with their stars. For those radicals are congruent with several others in the solid, and the stars in a certain measure with figures of single species; while in the plane all four are congruent with others, yet more variously and more perfectly the Octagonal sect.
-
-The fifth degree holds the Dodecagon with its star; because in the solid indeed they are congruent least of all, yet in the plane in manifold ways with others; in the solid, therefore, they are hindered solely by magnitude. On account of the plane, this sect is to be preferred to the fourth degree.
-
-The last degree is that of the Icosigon, because it is congruent only in the plane, and only with others, and even with those imperfectly.

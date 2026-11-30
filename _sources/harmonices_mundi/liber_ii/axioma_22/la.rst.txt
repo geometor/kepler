@@ -14,6 +14,6 @@ Axioma XXII — De Tribus Angulis Planis
 
 .. rst-class:: latin-source
 
-**XXII. Axioma.**
+**XXII. AXIOMA.**
 
-*Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.*
+Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.

@@ -14,6 +14,10 @@ Botanical Pentamery & Fibonacci Convergence to :math:`\phi`
 
 Contrasting inanimate sixfold ice crystals with living five-petaled blossoms, :person:`Kepler <kepler>` connected Euclid's self-propagating :term:`Divine Section <sectio-divina>` (:math:`1 : \phi = \phi : (1 + \phi)`) to the integer recurrence :math:`F_{n+1} = F_n + F_{n-1}` (:math:`1, 1, 2, 3, 5, 8, 13, 21\dots`), observing both monotone rational convergence :math:`F_{n+1}/F_n \to \phi` and the alternating overshoot/undershoot captured by Cassini's identity :math:`F_{n+1}F_{n-1} - F_n^2 = (-1)^n` (fol. ``0034``, p. 12).
 
+.. picture:: /_static/figures/fig05_fibonacci_golden_phyllotaxis.svg
+   :alt: Pentamerous Blossom Pentagram and Self-Propagating Fibonacci Golden Spiral
+   :caption: Modern GEOMETOR diagram linking the regular pentagon, golden ratio, and Fibonacci phyllotaxis recurrence (``geometor.kepler.strena_packing``).
+
 Cold, Cubic Vapor Lattices & the Octahedral Hypothesis
 ------------------------------------------------------
 

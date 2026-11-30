@@ -14,8 +14,8 @@ Propositio XXIII — Duo Anguli Imparilaterae Cum Tertio
 
 .. rst-class:: latin-source
 
-**XXIII. Propositio.**
+**XXIII. PROPOSITIO.**
 
-*Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coëuntes, non formant regulare aliquod solidum.*
+Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coeuntes, non formant regulare aliquod solidum.
 
-Nam per XVIII [XVII], anguli solidi fiunt difformes, contra def. à V in X.
+*Nam per XVIII, anguli solidi fiunt difformes, contra def. a V in X.*

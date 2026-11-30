@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: I.Prop. XXIX
-:order: 27
+:order: 30
 :folio: harmonices_mundi:0036
 
 .. _hm-liber-i-prop_29-en:
@@ -41,7 +41,7 @@ are figured by certain degrees of their departure from the first proposed Expres
 and thereby it will remain an Elasson qualitatively; by no means, however, will it become a Mizon in quality, though it becomes the greater part in quantity, so long at least as :math:`GA` is the proposed Expressible line.
 
 You ask: if :math:`PGX` is a Mizon in quality, and :math:`GX` is also a Mizon in quality, why cannot the greater Element of :math:`GX` itself also be some Mizon, just as the greater Element of the Mizon :math:`PGX` was :math:`GX`, itself also a Mizon? 
-Because although both are a Mizon, both :math:`PGX` and :math:`GX`, yet the formation in the former case is one thing, and in the latter another. For into the square of :math:`PGX` enters the whole square of :math:`PX`, and the whole rectangle under double :math:`GA` and :math:`PX`. But into the square of :math:`GX` enters half of the square of :math:`PX`, namely that under :math:`MX` and :math:`XP`, while of the rectangle under double :math:`GA` and :math:`PG` only the fourth part, namely that under :math:`AM` and :math:`PX`. 
+Because although both are a Mizon, both :math:`PGX` and :math:`GX`, yet the formation in the former case is one thing, and in the latter another. For into the square of :math:`PGX` enters the whole square of :math:`PX`, and the whole rectangle under double :math:`GA` and :math:`PX`. But into the square of :math:`GX` enters half of the square of :math:`PX`, namely that under :math:`MX` and :math:`XP`, while of the rectangle under double :math:`GA` and :math:`PX` only the fourth part, namely that under :math:`AM` and :math:`PX`. 
 Here therefore the proportion of the Meson to the Expressible is one thing, and there another. Now our proposition endeavors to demonstrate this concurrence of the divine section and the qualitative composition in the same parts of the line concerning the former :math:`PGX` alone, and its own proportion of Meson to Expressible, and not likewise concerning the latter.
 
 Note this also for the perfection of the analogy: that just as the Mizon :math:`GX`, by the composition of the divine proportion, becomes a greater Mizon, namely :math:`PGX`, when :math:`PG`—which is the greater part of :math:`GX` in the divine section—is added;
