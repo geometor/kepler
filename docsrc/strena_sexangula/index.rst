@@ -11,6 +11,10 @@
 :year: 1611
 :folio: strena_sexangula:0023
 :excerpt: Kepler's New Year's gift on the six-cornered snowflake, founding mathematical crystallography, discovering the space-filling rhombic dodecahedron, asserting the sphere close-packing conjecture, and tracing Fibonacci growth in flowers.
+:kicker: Frankfurt · 1611 · 4 Sections · 64 Folios · 4 Tracks
+:description: A playful New Year's gift to Johannes Matthäus Wacker von Wackenfels that founded mathematical crystallography.
+:card_image: strena_sexangula/sec_03/0031.g1.png
+:media_style: inverted-plate
 
 .. _strena-sexangula-index:
 .. _unit-2-strena-snowflake:

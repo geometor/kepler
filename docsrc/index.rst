@@ -19,66 +19,17 @@ Johannes Kepler
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: mysterium_cosmographicum/index
+   :layout: hero
+   :highlights: Chapter I <mc-cap_01-en>, Tabula III 3D Studio <mysterium-3d-studio>
 
-   .. container:: home-book-thumb
+.. card:: strena_sexangula/index
+   :layout: hero
+   :highlights: Section I <strena_sexangula/sec_01/index>, Sphere Packing & Honeycomb <strena_sexangula/sec_03/index>
 
-      .. image:: studies/tabula_iii/0034.cad.png
-         :alt: 3D CAD cutaway reconstruction of Tabula III — Kepler's five nested Platonic solids and six Copernican planetary bowls (1596)
-         :target: mysterium_cosmographicum/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Tübingen · 1596 · Preface & 23 Chapters · 194 Folios · 4 Tracks
-
-      **The Cosmographic Mystery (*Mysterium Cosmographicum*)** — Kepler's youthful defense of Copernicus and his bold geometric hypothesis nesting the octahedron, icosahedron, dodecahedron, tetrahedron, and cube between the six planetary spheres, complete with Christoph Leibfried's folding **Tabula III** copperplate and a live cutaway 3D CAD studio.
-
-      .. container:: home-actions
-
-         * :doc:`Open Mysterium Cosmographicum → <mysterium_cosmographicum/index>`
-         * :ref:`Start at Chapter I → <mc-cap_01-en>`
-         * :ref:`Launch Tabula III 3D Studio → <mysterium-3d-studio>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: strena_sexangula/sec_03/0031.g1.svg
-         :alt: Hexagonal closest sphere packing and rhombic dodecahedron diagram from Kepler's Six-Cornered Snowflake (1611)
-         :target: strena_sexangula/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Frankfurt · 1611 · 4 Sections · 64 Folios · 4 Tracks
-
-      **On the Six-Cornered Snowflake (*Strena seu de Nive Sexangula*)** — A playful New Year's gift to Johannes Matthäus Wacker von Wackenfels that founded mathematical crystallography—comparing snow crystals, honeycombs, pomegranate seeds, and stacked cannonballs to state the **Kepler Conjecture** on densest sphere packing.
-
-      .. container:: home-actions
-
-         * :doc:`Open Six-Cornered Snowflake → <strena_sexangula/index>`
-         * :doc:`Read Section I → <strena_sexangula/sec_01/index>`
-         * :doc:`Sphere Packing & Honeycomb → <strena_sexangula/sec_03/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: harmonices_mundi/liber_v/cap_06/0299.g1.png
-         :alt: Archival 1619 Linz score of Kepler's seven planetary melodies in Harmonices Mundi Book V, Chapter VI
-         :target: harmonices_mundi/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Linz · 1619 · Books I–V · 78 Atomic Leaves · 358 Folios · 4 Tracks
-
-      **The Harmony of the World (*Harmonices Mundi*)** — Kepler's five-book magnum opus spanning Euclidean polygon constructibility (Book I), planar tilings and star polyhedra (Book II), musical consonance and monochord ratios (Book III), celestial aspects (Book IV), and the Third Law of planetary motion paired with the six-planet polyphonic choir (Book V).
-
-      .. container:: home-actions
-
-         * :doc:`Open Harmonices Mundi → <harmonices_mundi/index>`
-         * :doc:`Book I: Constructibility → <harmonices_mundi/liber_i/index>`
-         * :ref:`Book V: Planetary Melodies & Studio → <hm-cap_04_09-en>`
-         * :ref:`Interactive Music Studio → <harmonices-audio-studio>`
+.. card:: harmonices_mundi/index
+   :layout: hero
+   :highlights: Book I: Constructibility <harmonices_mundi/liber_i/index>, Book V: Planetary Melodies & Studio <hm-cap_04_09-en>, Interactive Music Studio <harmonices-audio-studio>
 
 Interactive Studios & Key Features
 ----------------------------------
