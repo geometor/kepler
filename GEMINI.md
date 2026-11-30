@@ -12,22 +12,24 @@ Multi-treatise Bilingual Book Codex (`:layout: book`) and 100% exact symbolic `S
 - `src/geometor/kepler/strena_packing.py`: Exact 3D analyzers for Rhombic Dodecahedron and Rhombic Triacontahedron, FCC/HCP sphere-packing density, `@proposition("Strena.HexagonalRosette")`, and Fibonacci/Cassini verifier.
 - `src/geometor/kepler/harmonices_geometry.py`: `@proposition("Epistola.1597.KeplerTriangle")` over `get_kepler_field()`, cyclotomic constructibility & Bürgi heptagon polynomials, 11 uniform Archimedean tilings solver, and Book V planetary consonance & Third Law verifiers.
 - `src/geometor/kepler/music.py`: 100% exact `sp.Rational` 5-limit Just-Intonation engine transcribing all 7 planetary voices on folio `0299` (including Mercury's 14-note arpeggio and Luna), all 4 Universal Creation Chords (folios `0301`–`0302`), folio `0297` string-length scales (`2160–864`), microtonal 14-bit pitch-bend `.mid` export, and stereo Cathedral Organ WAV synthesis.
+- `src/geometor/kepler/assemble.py`: Deterministic auditable folio-to-codex compiler powered by `photon_platform.publish.folio_assemble` — compiles all **442** visually verified content folios across all three treatises into **137** de-paginated multi-track Book Codex units with synced plates and GitHub PR provenance tables in `notes.rst`.
 - `tabula_iii_3d/`: 13-group parametric 3D CAD assembly of Tabula III (1597, folio `0034`) obeying exact Caput XIII radial ratios, exported as IngeTrazo `.igz`, Binary glTF `.glb`, Wavefront `.obj`/`.mtl`, and native Blender `.blend`.
-- `docsrc/_static/tabula-iii-3d.html` & `docsrc/_static/harmonices-mundi-studio.html`: Zero-CDN offline WebGL PBR CAD Studio (vendored Three.js) and Live Web Audio Celestial Music & Monochord Studio, plus stereo `.mp3` & microtonal `.mid` assets in `docsrc/_static/audio/`.
-- `docsrc/{mysterium_cosmographicum,strena_sexangula,harmonices_mundi}/`: Three standalone four-track (`-en`, `-la`, `-summary`, `-notes`) English-first Book Codices backed by **616** tracked 300-DPI folio scans (`resources/*/folios/`), **34** cropped archival bitmap plates, and **14** calibrated five-layer `.euclid-graphic` SVG vectorizations (plus **9** symbolic SVG plates in `docsrc/_static/figures/`).
+- `docsrc/studies/` & `docsrc/_static/{tabula-iii-3d,harmonices-mundi-studio}.html`: Interactive 3D CAD and Live Web Audio Celestial Music studios cleanly separated from primary book tracks, plus stereo `.mp3` & microtonal `.mid` assets in `docsrc/_static/audio/`.
+- `docsrc/{mysterium_cosmographicum,strena_sexangula,harmonices_mundi}/`: Three standalone four-track (`index.rst`, `la.rst`, `summary.rst`, `notes.rst`) English-first Book Codices (**137** units + universal container summaries) backed by **616** tracked 300-DPI folio scans (`resources/*/folios/`), **442 / 442** verified `<NNNN>.{rst,notes.rst}` transcriptions, **45** cropped archival bitmap plates, and **43** calibrated five-layer `.euclid-graphic` SVG vectorizations (plus **9** symbolic SVG plates in `docsrc/_static/figures/`).
 
 ## Architectural Invariants
 
 1. **100% Exact Symbolic Coordinates & Ratios**: Never inject `float` or `sp.Float` into `Model` or `KeplerNote`; construct with `Model(..., auto_intersect=False)` and explicit `model.intersect(...)` Euclidean selectors.
 2. **Strict `.. picture::` Options**: Use only `:alt:`, `:caption:`, and `:class:` (never `:width:`, `:name:`, `:align:`, or `.. py_file::` inside historical codex tracks).
-3. **100% Public-Domain Latin & Original English**: Never copy copyrighted translations; keep primary-source folio provenance in `*-notes.rst` and `:folio:` / `.. folio::` directives with zero unresolved links (`publish folio-links`).
+3. **100% Public-Domain Latin & Original English**: Never copy copyrighted translations; keep primary-source folio provenance in `notes.rst` and `:folio:` / `.. folio::` directives with zero unresolved links (`publish folio-links`) and zero strict audit defects (`publish audit-book --strict`).
 4. **Clean Git Tree**: Never commit raw `.pdf` files, `docs/`, or `docsrc/modules/api/`.
 
 ## Offline Sandbox Verification Commands
 
 ```bash
-ruff check src scripts demos tests tabula_iii_3d
+ruff check src tests
 uv run --no-sync pytest -q
-publish folio-links --repo /home/phi/PROJECTS/geometor/kepler --json
-publish build --clean --repo /home/phi/PROJECTS/geometor/kepler --json
+publish folio-links --repo /home/phi/PROJECTS/geometor/kepler
+publish audit-book --repo /home/phi/PROJECTS/geometor/kepler --strict
+publish build --clean --repo /home/phi/PROJECTS/geometor/kepler
 ```

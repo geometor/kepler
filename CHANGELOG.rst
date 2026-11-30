@@ -2,6 +2,20 @@
 Changelog
 =========
 
+0.3.0 (2026-11-29)
+------------------
+
+* **added**:
+
+  * **Auditable 442-Folio Vision Pipeline & ``src/`` Assembler (``geometor.kepler.assemble``)**: Visually transcribed and audited **100% of all 442 content folios** across all 616 tracked *editio princeps* 300-DPI scans — *Strena seu de Nive Sexangula* (1611: 23/23 content folios, 64 scans), *Mysterium Cosmographicum* (1596: 90/90 content folios, 194 scans), and *Harmonices Mundi Libri V* (1619: 329/329 content folios, 358 scans) — into ``resources/<edition>/folios/<NNNN>.{rst,notes.rst,json}``, ``structure_map.json``, and ``resources/folio_reviews.json``, deterministically compiled into **137** multi-track Book Codex units with zero split words across ``.. folio::`` milestones and auto-generated GitHub PR provenance tables in every ``notes.rst``.
+  * **Primary-Source Recoveries**: Recovered the 1596 *Mysterium* Title Page, *Lector Amice Salve*, 5-page *Epistola Dedicatoria* (``mysterium_cosmographicum/dedicatoria/``), full Graz *Praefatio*, and complete *Caput XV* orbital table; recovered **31 previously missing canonical units** in *Harmonices Mundi* including King James I ``dedicatio``, 23 Book I definitions/propositions through ``comparatio_50`` (*FINIS Libri I.*), Book II ``consectarium_29``–``consectarium_30`` (*FINIS LIBRI II.*), extended Books III–IV ``cap_01`` (Proclus), and Book V ``prooemium``, ``cap_01``, ``cap_02``, ``cap_10`` (*Epilogus de Sole* & Proclus's Greek Hymn to the Sun), and ``appendix`` (Ptolemy Book III, Robert Fludd, and p. 255 *Emendanda*).
+  * **Universal Summaries & Studies Separation**: Added ``summary.rst`` at every container and unit node across all treatises, moved interactive 3D CAD and Web Audio studios into ``docsrc/studies/``, relocated modern explanatory ``fig0*`` schematics into sibling ``summary.rst`` files, and elevated ``epistola_1597`` to top level.
+  * **Expanded Verification Suite (``tests/test_assemble.py``)**: Full regression tests covering structure audits, dry-run assembly, cross-folio word healing, split-folio graphic routing, and 1619/1596/1611 textual recoveries across all three treatises (**21/21** pytest passed, ``publish audit-book --strict`` **0 issues / 0 advisories**, ``publish build --clean`` **0 warnings**).
+
+* **removed**:
+
+  * Purged 552 stale raw OCR/dump text files from ``resources/`` in favor of visually verified per-folio ``.rst`` and ``.notes.rst`` witnesses.
+
 0.2.1 (2026-11-29)
 ------------------
 
