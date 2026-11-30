@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XVIII
 :order: 6
 :folio: harmonices_mundi:0069
+:folios: harmonices_mundi:0069
 
 .. _hm-liber-ii-prop_18-la:
 
 Propositio XVIII — Tria Sola Plana Uniformia Ex Una Specie
 ==========================================================
-
-.. folio:: harmonices_mundi:0069
-   :page: p. 51
 
 .. rst-class:: latin-source
 

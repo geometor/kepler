@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. XV
 :order: 16
 :folio: harmonices_mundi:0164
+:folios: harmonices_mundi:0164, harmonices_mundi:0165, harmonices_mundi:0166, harmonices_mundi:0167, harmonices_mundi:0168, harmonices_mundi:0169, harmonices_mundi:0170
 
 .. _hm-liber-iii-cap_15-la:
 
 Caput XV — Qui Modi vel Toni, Quibus Serviant Affectibus
 ========================================================
-
-.. folio:: harmonices_mundi:0164
-   :page: p. 74
 
 .. rst-class:: latin-source
 
@@ -19,9 +17,6 @@ Hactenus de principiis, ex quibus Toni constant, & contra se distinguuntur : jam
 Primum admonendus est lector, non hic agi de dispositionum animi differentia, quae efficiunt, ut homo potius canat, quam ut oratione plana & sedata utatur : neque de iis, quae hinc cantum, inde simplicem orationem consequuntur in auditore. Nam ut alacritas animi est, quae omnem omnino cantum in canente praecedit, eique veluti dictat Melodiam ; sic etiam omne genus Cantionum concinnarum voluptas audientium consequitur.
 
 Separanda est nobis haec generalis dispositio Animi, seu potius, loco materiae subjicienda illi affectuum diversitati, quam hic quaerimus.
-
-.. folio:: harmonices_mundi:0165
-   :page: p. 75
 
 Cum autem omnes partes Cantus concinni & naturalis comparatae sint ad ciendos affectus, imitatione sonorum, quos edunt animalia, ad testificanda sua desideria : hinc patet, variam & multiplicem esse hanc disputationem ; adeoque infinitae similem ; quae cum meos lacertos superet, rectius transmitteretur universa Empiricis, hoc est, Musicis practicis : quippe qui sine praeceptionibus, solo naturae ductu, admirabilium Melodiarum subinde authores existunt : quod ipsis longe est facilius, quam ut, quid sit cantus, & in quo consistat, aut quomodo factus sit, oratione longa & diserta eloquantur.
 
@@ -37,9 +32,6 @@ III\. Est etiam saltus vis magna ; qui est veluti potentialis Agoge : habet enim
 
 IV\. Multum etiam inter est, quantam altitudinem in Octavae systemate ab ima radice cantus potissima pars occupet : Nam si totam Octavam percurrat, aut excedat, animosus cantus est ; sin Diatessaron solum, modestus & jucundus ; Diapente mediocritatem habet ; Tertia mollis demissionem & pusillanimitatem. Hoc quidam tribuunt descensui infra radicem per diatessaron ; hujusque formae tonos appellant plagios, seu plagales suorum Authentorum.
 
-.. folio:: harmonices_mundi:0166
-   :page: p. 76
-
 V\. Inter generalia elementa referenda est potissimum etiam celeritas & tarditas rhythmi, seu tactus ; quarum illa irae, motui, pugnis, hilaritati apta est ; haec affectionibus, quibus per quietem fruimur, moerori, amori, desiderio, voluptati ex potiundo.
 
 VI\. Adde & modum, hoc est Rhythmum ipsum : alia enim tripli dicti, alia dupli est vis ; quam forte multam trahit ex imitatione saltantium chorearum : quarum motuum in iis alternata varietas cum omnibus nota sit, admonet statim audientes, eos velut in rem praesentem adducens. Triplus igitur turbulentus & actuosus est, duplus quietior, pacatior, modestior. Sed de Rhythmis eorumque signis, nihil hoc libro ; quare missos eos faciamus.
@@ -50,15 +42,9 @@ VIII\. Non enim Genera tantum cantus, sed etiam Toni in universum situ semitonii
 
 Primum igitur memineris, Tertiam duram ortam esse ex Pentagono ; pentagonum uti sectione secundum Extrema & Medium, quae proportionem formant divinam. In hac vero proportione pulchra inest Generationis idea. Nam sicut pater gignit filium, filius alium, quisque sibi similem : sic etiam in illa sectione, cum pars major additur toti, continuatur proportio, capitque composita locum Totius, & quae prius erat tota, locum partis majoris. Quae ratio etsi numeris exprimi nequit, datur tamen aliqua series numerorum, quae continue propius ad verum accedit, in qua serie, ipsa differentia numerorum a terminis genuinis (qui sunt non numerabiles sed ineffabiles) admirabili vicissitudine mares foeminas progignit, membris sexus indicibus distinctas. Ut si pars major sit primo 2. minor 1. totum 3. Hic non est plane 1. ad 2. ut 2. ad 3. differentia enim est unitas, quo minus rectangulum extremorum 1. 3. aequet quadratum medii 2. Tunc addito 2. ad 3. fit novum totum 5. & addito 3. ad 5. totum 8. Etc. Rectangulum ex 1. 3. foeminam creat, deficit enim a quadrato de 2. unitate ; Rectangulum ex 2. 5. marem ; excedit enim quadratum 3. unitate ; Rectangulum ex 3. 8. foeminam, deficit enim a quadrato de 5. unitate. Rursum ex 5. 13. mas oritur, respectu quadrati de 8. ex 8. 21. foemina, respectu quadrati de 13. hoc sic in infinitum.
 
-.. folio:: harmonices_mundi:0167
-   :page: p. 77
-
 Haec cum sit natura hujus sectionis, quae ad quinquanguli demonstrationem concurrit ; cumque Creator Deus ad illam conformaverit leges generationis ; ad genuinam quidem & seipsa sola perfectam proportionem ineffabilium terminorum, rationes plantarum seminarias, quae semen suum in semetipsis habere jussae sunt singulae : ad junctas vero binas Numerorum proportiones (quarum unius deficiens unitas alterius excedente compensetur) conjunctionem maris & foeminae [#f_0167_squares]_ : quid mirum igitur, si etiam soboles quinquanguli Tertia dura seu 4. 5. & mollis 5. 6. moveat animos, Dei imagines, ad affectus, generationis negocio comparandos ? Ubi repetendum ex capite III. quod quamvis 1. 6. sit ex sexangulo, Residuum tamen 5. 6. non consonet propter sexangulum, sed propter derivationem ex tribus circuli decimis, per terminorum duplicationem & dimidiationem ; itaque etiam Residuum hoc, ejusque Soboles, Tertia minor, est ex Quinquangulari figurarum classe. Hoc igitur stabilito, quod societas duarum Tertiarum repraesentet societatem maris & foeminae : nullo jam negocio cuique sexui sua assignatur Tertia. Major enim tertia virilis evadet, Minor, foeminea ; cum eadem sit ipsorum etiam corporum, viriumque tam corporis quam animi proportio. Cumque major sit ex imparilatera, sc. ex Quinquangulo, minor vero originaliter ex parilatera Decangula ; consentaneum est etiam :person:`Pythagorae <pythagoras>` placitis, qui numeros impares mares dixit, pares, foeminas ; (quod confirmatur ex excessuum & defectuum speculatione, cum impar sit & excedens) ut illa masculini sexus habeatur, haec foeminei.
 
 Accedat his rationibus etiam intervallorum concinnorum contemplatio, quorum minimum est Semitonium ; semper enim Semitonium succedens, invitat vocem ad se superandum, ob parvitatem ; est enim instar jugi in clivo mollescente ; Et quoties Semitonium versus superiora occurrit ; illa quaedam quasi meta cantus habetur, ad quam tendat, indeque veluti jugo superato, confectoque conatu, reverti crebro solet ad inferiora. Certe, si canamus RE, MI, non satiatur auditus, sed expectat ut & FA addatur. Cum igitur tertia dura, quae habet imum locum in Tono Octavo, careat semitonio, quod demum accedit ad complendum Diatessaron : merito habetur pro actuosa, & conatuum plena, cujus vis γόνιμος, & ἀκμὴ ἄσχετος, quaerens finem suum, scilicet Diatessaron, cujus semitonium est ei quasi ἔκχυσις, toto conatu quaesita. At tertia minor imo loco Toni Primi consistens, cum semitonium complexa sit, a quo superato solet fieri reversio ; quasi seipsa contenta, suaque natura ad superationem & passionem facta : semper se, veluti gallina, sternit humi, promptam insessori gallo. Et ecce causas affectuum in Generibus, inque Tonis systematis primarii, ex *G* surgentis. [#f_0167_period]_
-
-.. folio:: harmonices_mundi:0168
-   :page: p. 78
 
 Nunc eundem semitonii situm contemplemur etiam respectu Tonorum promiscue omnium : ubi attemperabo orationem, ut hactenus etiam, ad Tonos vulgares, uti eos ex meis principiis distinxi. Nam de reliquis X. speciebus Octavae, quas addidi comparationis causa, an Toni dici mereantur, Musicorum erit judicium.
 
@@ -69,9 +55,6 @@ Cum igitur eversa est ratio, ut imo loco sit Semitonium ; quod fit in Tertio & Q
 IX\. Hactenus de situ semitonii ; nec dum tamen omnibus Tonis suas assignavimus proprietates. Sequitur igitur ut etiam de consonantiis imperfectis & adulterinis dicamus, quibus articulantur sceleta octavarum. Et primum quidem illarum veluti essentia erit inspicienda, postea locatio in Systemate.
 
 Cum igitur naturalis & primaeva est systematis Octavae dispositio, in qua cum ima chorda perfecte consonat tertia, quarta, quinta & sexta : Tonus talis omnia illa in animo ciet, quae habent secundum naturam, mollis quidem passiones, durus actiones, vel affectus iis aptos. Haec proprietas competit Primo & Octavo ex *G* surgentibus : quo nomine non injuria Galilaeus affirmaverit Octavum cum primo coincidere : intellige tamen, servata cuique sexus seu generis proprietate. Ita duplici nomine Septimus & Octavus caeteris praestant, tam ob situm semitonii, quam etiam ob perfectionem. [#f_0168_perfectionem]_
-
-.. folio:: harmonices_mundi:0169
-   :page: p. 79
 
 E contrario, Quintus & Sextus, Tertius & quartus consonantiis infra utuntur adulterinis & auctis, ille Diatessaron, hic Diapente : quae res vim illis conciliat moestitiae & affectuum ab humana temperatione discedentium.
 
@@ -88,9 +71,6 @@ Haec de Consonantiis ratione sui : nunc ratione loci in systemate, quid effician
 Cum igitur τονὴ & πεττεία circa quartam & sextam chordas potissimum occupantur, sic ut appareat, Diatessaron loco imo ab iis statui ; quia hoc est Tetrachordi intervallum, quod omnes tres concinnorum species est complexum, eoque praecipuum est in hac Tonorum animatione : tunc haec forma cantum ad humilitatem invitat ; ex causa eadem quam supra No IV. usurpavi. Sin occupentur hae partes cantus circa tertiam & quintam, statuentes Diatessaron superius ; excitatur etiam & elevatur cantus, praesertim si ad octavam excurrat : qualis fuisse videtur Νόμος ὄρθιος veterum : Si denique circa tertiam & sextam ; ut Diatessaron redactum sit in medium, quod in Primo & Secundo frequentius fit, quam in Septimo & Octavo ; medius etiam promovebitur affectus. Crebro autem inter se permiscentur hae sceletôn articulationes, ut in diversis partibus cantus sint diversae, pro varietate textus, & ingenio artificis, textum cantu pingentis.
 
 X\. Quod si verum est, quod quidam imparis numeri Tonos I. III. V. VII. faciunt altiores ; paris II. IV. VI. VIII. humiliores, etiam respectu radicis Octavae : certe altitudo respondet excitationi Animi, profunditas demissioni : tunc sane distribuere poterimus quatuor classium affectus in classes octo, secundum tonos totidem : ut habeat Septimus iram, violentiam, fortitudinem ; Octavus hilaritatem, alacritatem, voluptatem acutam : Tertius dolorem acutum, desiderium ; Quartus fletum, amorem, Primus festivitatem, nuptias, comessationes ; Secundus modestam hilaritatem, colloquia, narrationes ; Quintus Panegyres, exclamationes, fiduciam, spem ; Sextus devotionem, dolorem magnum, &c.
-
-.. folio:: harmonices_mundi:0170
-   :page: p. 80
 
 Et jam tempus est, ut ad principium revertatur oratio. Nam illud admonendus est lector philosophus ; quod Musici nostri omnes promiscue affectus in omnibus Tonis exprimunt, id ipsos ita & facere, quia omnis promiscue cantus voluptatem parit auditori, alacritatem requirit in authore ; & posse facere quia instrumenta ciendis affectibus plura sunt, partim initio recensita, quae passim per omnes promiscue Tonos adhiberi possunt. Si tamen omnia praesidia studuerint adhibere, ad idem intentum facientia ; non facile negligent Tonorum delectus, ad affectuum hypothesin idoneos. Verum ii viderint de eo, quod est illorum praxi permissum ; mihi hactenus Theoretice processisse sufficiat.
 

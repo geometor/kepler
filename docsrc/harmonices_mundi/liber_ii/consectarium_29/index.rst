@@ -2,15 +2,13 @@
 :canonical_id: II.Cons. XXIX
 :order: 18
 :folio: harmonices_mundi:0089
+:folios: harmonices_mundi:0089, harmonices_mundi:0090
 
 .. _hm-liber-ii-consectarium_29-en:
 .. _hm-liber-ii-consectarium_29:
 
 Corollary XXIX: The Twelve Congruent Figures and Their Six Degrees
 ==================================================================
-
-.. folio:: harmonices_mundi:0089
-   :page: p. 65
 
 **Corollary XXIX.**
 
@@ -40,9 +38,6 @@ The fourth degree is held by the Octagon and the Decagon with their stars. For t
 The fifth degree holds the Dodecagon with its star; because in the solid indeed they are congruent least of all, yet in the plane in manifold ways with others; in the solid, therefore, they are hindered solely by magnitude. On account of the plane, this sect is to be preferred to the fourth degree.
 
 The last degree is that of the Icosigon, because it is congruent only in the plane, and only with others, and even with those imperfectly.
-
-.. folio:: harmonices_mundi:0090
-   :page: p. 66
 
 But if we consider the plane alone, the order of the figures will be this: 1. Hexagon. 2. Square. 3. Triangle. 4. Dodecagon. 5. Its star. 6. Octagon. 7. Its star. 8. Pentagon. 9. Its star. 10. Decagon. 11. Its star. 12. Icosigon.
 

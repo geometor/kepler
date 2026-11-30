@@ -2,15 +2,13 @@
 :canonical_id: II.Cons. XXX
 :order: 19
 :folio: harmonices_mundi:0090
+:folios: harmonices_mundi:0090
 
 .. _hm-liber-ii-consectarium_30-en:
 .. _hm-liber-ii-consectarium_30:
 
 Corollary XXX: Demonstrability Distinguished from Congruence
 ============================================================
-
-.. folio:: harmonices_mundi:0090
-   :page: p. 66
 
 **Corollary XXX.**
 

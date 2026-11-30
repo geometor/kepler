@@ -3,14 +3,12 @@
 :canonical_id: Cap. XV
 :order: 16
 :folio: mysterium_cosmographicum:0061
+:folios: mysterium_cosmographicum:0061, mysterium_cosmographicum:0062, mysterium_cosmographicum:0063, mysterium_cosmographicum:0064, mysterium_cosmographicum:0065
 
 .. _mc-cap_15-la:
 
 Caput XV: Correctio distantiarum, et diversitas prosthaphaereseon
 =================================================================
-
-.. folio:: mysterium_cosmographicum:0061
-   :page: p. 50
 
 .. rst-class:: latin-source
 
@@ -19,9 +17,6 @@ Caput XV: Correctio distantiarum, et diversitas prosthaphaereseon
 Ne vero tibi, Lector amice, occasionem ullam praebeam totum hoc negocium propter leviculam discordiam reiiciendi, monendus hic es, quod te probe meminisse velim; :person:`Copernici <copernicus>` intentum non in Cosmographia versari, sed in Astronomia: hoc est, utrum nonnihil in veram orbium proportionem peccet, parum ipsi curae est: modo numeros ex observationibus eos constituat, qui sint ad demonstrandos motus, Planetarumque loca computanda, quantum fieri potuit, maxime apti. At si quis aptiores dare conetur, & hos :person:`Copernici <copernicus>` numeros ita corrigat, ut nihil interea aut parum in prosthaphaeresi turbet: id illi per :person:`Copernicum <copernicus>` facile licebit.
 
 Ut igitur summam denique huic negocio manum imponam, atque ut appareat, quid quantumque penes singulos Planetas in parallaxibus orbis terreni mutetur: novum struam mundum: & cum prius investigata fuerit ab artificibus cuiuslibet ἐκκεντρότητος ad orbis semidiametrum proportio: ideo si quid in longissima vel proxima orbis a centro mundi distantia mutabitur per interpositionem corporum; id in ἐκκεντρότητι animadvertendum erit proportionaliter.
-
-.. folio:: mysterium_cosmographicum:0062
-   :page: Tabella V (ad p. 51)
 
 *TABELLA V. OSTENDENS POSITUS CENTRORUM ECCENTRICARUM SPHAERARUM MUNDI, secundum sententiam Copernici, & numeros Tabularum Prutenicarum.*
 
@@ -32,6 +27,7 @@ Ut igitur summam denique huic negocio manum imponam, atque ut appareat, quid qua
    .. picture:: 0062.g1.png
       :alt: Tabella V (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Positus centrorum eccentricarum sphaerarum mundi
       :caption: Editio princeps (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Tabella V — Positus centrorum eccentricarum sphaerarum mundi ad tempora Ptolemaei (140) et Copernici (1525).
+      :class: archival-plate
 
    .. picture:: 0062.g1.svg
       :alt: Vectorisatio calibrata (.euclid-graphic): Tabella V centrorum eccentricorum
@@ -108,15 +104,9 @@ Recta ``H B T`` est linea aequinoctialis respectu Terrae. Sed ``I A S``, respect
      - 6 8 ♐
      - 6 40 ♑
 
-.. folio:: mysterium_cosmographicum:0063
-   :page: p. 51
-
 Initium erit a maxima terrae distantia sursum, minima deorsum, centrum versum.
 
 Ante omnia autem retexendi numeri :person:`Copernici <copernicus>`, atque peculiariter accommodandi sunt ad praesens institutum. Nam etsi ille sine dubio centrum totius universi in corpore solari constituit: tamen ut calculum iuvet compendio, & ne nimium a :person:`Ptolemaeo <ptolemy>` recedendo, diligentem eius lectorem turbet: distantias omnium Planetarum maximas atque minimas, ut & loca earum in Zodiaco (quae Apogaeorum & Perigaeorum nomen retinuerunt) computavit non a centro Solis, sed a centro orbis Magni, quasi illud esset Universitatis centrum: cum tamen illud a Sole tanto semper intervallo distet, quanta est quovis tempore Telluris (vel Solis) maxima ἐκκεντρότης. Quos numeros si retinerem in praesenti negocio; illud incommodum sequeretur, quod aut error committeretur in inscriptione, dum terrae orbis pro corpore censeretur, qui superficies saltem esset: ut videre est in praeced. Tabella IIII. aut orbi terreno nullam, ut caeteris relinquerem crassitiem. Essent igitur dodecaedricorum planorum centra & Icosaedrici anguli in eadem superficie sphaerica: atque ita totus mundus arctius consideret, fieretque longe angustior, quam experientia motuum & observationes patiuntur. Atque hunc scrupulum cum ego :person:`Michaeli Maestlino <maestlin>`, praeceptori meo Clarissimo aperirem, exploraturus, an probare vellet modo positum hoc Theorema: is insperato mei iuvandi studio hunc laborem in se suscepit, & non tantum ex Prutenicis Tabulis ipsas Planetarum distantias de novo computavit, sed etiam praesentem Tabulam mihi confecit; atque sic me tum aliis non paucis occupationibus detentum magno & difficili atque molesto labore sublevavit. Quam tabulam ipso permittente Authore tecum, Lector, communico: tibique sic eam commendo, ut quae non tantum in praesenti negocio tibi profutura, sed etiam intricatissimum nodum ad oculum solutura, atque adeo te in ipsa Prutenicarum atque :person:`Copernici <copernicus>` adyta, quasi manu, ductura sit. Etenim ex ea iucundum est discere, quomodo Auges Planetarum diversae, in diversa Zodiaci loca cadant: quod in Venere plus integri trientis diversitatem, parit. Nam eius Apogaeum est in ♉ & ♊, ἀφήλιον in ♑ & ♒. Videre etiam est, longe alias esse lineas distantiarum a Sole, quam a centro terreni orbis. Quae diversitas in ♄ maxima est: propterea quod integra Telluris ἐκκεντρότης eius distantiae accedit. In Iove autem parum mutatur, quia is, non ut Saturnus e regione Solis fit altissimus, sed in ♎, ubi fere aequaliter abest ab utroque centro Solis & Orbis magni. Atque inde etiam ad oculum patet demonstratio eius, quod :person:`Copernicus <copernicus>` lib. 5. Revol. cap. 4. 16. & 22. sub finem, de mutabili Eccentricitate Martis & Veneris ad mutationem terrenae, brevissimis verbis innuit: :person:`Rheticus <rheticus>` vero in sua Narratione copiosius persequitur.
-
-.. folio:: mysterium_cosmographicum:0064
-   :page: p. 52
 
 Aliud etiam est, cuius nos isthaec tabula admonet, quod quia commodius alio loco dici potest, nunc differam. Nunc ad rem. Pandam autem quadruplicem ordinem numerorum. In primo erunt Planetarum abscessus a centro magni Orbis: sicut ii abscessus & numeri ex :person:`Copernico <copernicus>` & prutenicis simpliciter & sine mutatione eliciuntur. In Secundo erunt abscessus orbium a Centro Solis, qui proveniunt ex :person:`Copernico <copernicus>` post illam resolutionem numerorum, de qua modo vidisti tabulam. In tertio & quarto venient rursum abscessus planetarum a ☉, prout illi per interpositionem corporum mutati sunt. Et tertius quidem ordo erit ex structura mundi ea, quae pro fundamento habebit orbis terreni crassitiem simplicem, non accensito systemate Lunari. Quartus denique prodet crassitiem orbis terreni tantam, quae supra & infra semidiametrum orbis Lunaris contegere possit.
 
@@ -213,9 +203,6 @@ Aliud etiam est, cuius nos isthaec tabula admonet, quod quia commodius alio loco
      - 0 0 0
      - 0 0 0
      - 0 0 0
-
-.. folio:: mysterium_cosmographicum:0065
-   :page: p. 53
 
 Hae distantiae. Iam porro subiungam laterculum arcuum, qui sinubus debentur iis, quos efficiunt Veneris quidem & Mercurii altissimi abscessus, si media terrae distantia sit sinus totus: Telluris vero media distantia, si superiorum abscessus longissimi sint sinus totus: quorum arcuum illi quidem elongationibus maximis Veneris & Mercurii a Sole, hi vero prosthaphaeresibus ἀπογείοις Saturni Iovis & Martis proximi erunt. In primo ordine sunt arcus, qui proveniunt ex corporibus exclusa Luna, in secundo arcus, qui proveniunt ex distantiis a Sole Copernicanis, in tertio denique, arcus qui ex corporibus, adiuncta Telluri Luna sequuntur; Et interponentur utrinque differentiae.
 

@@ -23,10 +23,6 @@ Itaque fiunt in una octava in universum chordae tredecim, his numeris seu termin
       :alt: Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
       :caption: Editio princeps (Lincii 1619, Lib. III, p. 47, fol. 0137): Systema tredecim chordarum (1080–2160) cum intervallis minimis in notis usitatis.
 
-   .. picture:: 0137.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Thirteen-pitch Just-Intonation octave scale (1080–2160, fol. 0137).
-      :caption: Vectorisatio calibrata (0137.g1.svg): Systema tredecim chordarum (1080–2160) in notis usitatis.
-
 .. list-table:: Systema tredecim chordarum (1080–2160)
    :header-rows: 1
    :widths: 18 32 50

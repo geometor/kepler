@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXVIII
 :order: 29
 :folio: harmonices_mundi:0035
+:folios: harmonices_mundi:0035
 
 .. _hm-liber-i-prop_28-la:
 
 Propositio XXVIII — De Parte Minore ut Apotome Primae Speciei
 =============================================================
-
-.. folio:: harmonices_mundi:0035
-   :page: p. 17
 
 .. rst-class:: latin-source
 

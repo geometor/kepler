@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "score",
       "file": "0301.g1.png",
-      "svg_file": "0301.g1.svg",
+      "svg_file": "",
       "bbox": [
         112,
         1008,
         1440,
         1750
       ],
-      "caption": "Archival scan (Linz 1619, Lib. V, p. 209, fol. 0301): Universal six-planet harmonies of the Genus Durum (Major mode)."
+      "caption": "Archival scan (Linz 1619, Lib. V, p. 209, fol. 0301): Universal six-planet harmonies of the Genus Durum (Major mode).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

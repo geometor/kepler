@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "score",
       "file": "0151.g1.png",
-      "svg_file": "0151.g1.svg",
+      "svg_file": "",
       "bbox": [
         112,
         1776,
         1555,
         335
       ],
-      "caption": "Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'."
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

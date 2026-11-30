@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XX
 :order: 8
 :folio: harmonices_mundi:0071
+:folios: harmonices_mundi:0071, harmonices_mundi:0072, harmonices_mundi:0079
 
 .. _hm-liber-ii-prop_20-la:
 
 Propositio XX — Quatuor Casus Trium Specierum & Tabulae Cc–Nn
 =============================================================
-
-.. folio:: harmonices_mundi:0071
-   :page: p. 55
 
 .. rst-class:: latin-source
 
@@ -29,9 +27,6 @@ Ex planis angulis trium specierum, locus planus congrue impletur quater.
 *Ergo si sit Trigonicus unus, ei tres Tetragoni non addentur, nimium enim conflatur: nec spacii satis angulo tertiae speciei relinquitur.*
 
 *2\. Addantur uni Trigonico duo Tetragonici; in residuum ad quatuor rectos* *congruet Hexagonicus; forma duplex, Literis Ii continuabilis, Kk non continuabilis sine mixtura. Estque hic casus secundus.*
-
-.. folio:: harmonices_mundi:0072
-   :page: p. 56
 
 *Trigonicus unus cum Pentagonicis duobus non jungitur, restat enim hiatus 14 quindecimarum unius recti, alienus a Regularibus figuris: nec cum Pentagonico uno; rursum enim restant 32 quindecimae, cum nulla regularis figura habeat 16 quindecimas: nec cum Hexagonico uno; faciunt enim 2. rectos, cum nullus solus angulus fiat tantus; dimidium vero hujus sit quantitas Tetragonici, de quo jam est actum: nec cum Heptagonico vel Octogonico, vel Enneagonico, singulis; restarent enim pro angulo tertiae speciei figurarum, vel 40 Unevicesimae, vel 11 sextae, vel 16 nonae, quales nulla Regularis figura habet.*
 
@@ -57,18 +52,12 @@ Ex planis angulis trium specierum, locus planus congrue impletur quater.
 
 *Hexagonicus triplex implet locum planum, ergo non potest misceri cum duobus se majoribus. Et sic transactum est cum mistione trium figurarum.*
 
-.. folio:: harmonices_mundi:0079
-   :page: Tab. Bb–Ll (ad p. 54)
-
 .. container:: kepler-plate-pair
 
    .. picture:: 0079.g1.png
       :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III — Congruentiae planae Bb–Ll
       :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
-
-   .. picture:: 0079.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabula aenea III — Figurae Bb–Ll (Lincii 1619, fol. 0079)
-      :caption: Vectorisatio calibrata (0079.g1.svg): Tabula aenea III — Congruentiae planae Bb–Ll (fol. 0079).
+      :class: archival-plate
 
 | **TABULA AENEA III (ad fol. 54): Bb–Ll**
 | *Bb.* Stella Decangula cum Pentagonis inaequalibus et Decagonis vacuis hiulcis (Prop. XIX).

@@ -15,7 +15,9 @@
         476,
         583
       ],
-      "caption": "Equant circle and solar motive-force lever-arm diagram (Cap. XXII, p. 78, fol. 0090)."
+      "caption": "Equant circle and solar motive-force lever-arm diagram (Cap. XXII, p. 78, fol. 0090).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

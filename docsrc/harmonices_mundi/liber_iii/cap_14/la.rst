@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. XIV
 :order: 15
 :folio: harmonices_mundi:0156
+:folios: harmonices_mundi:0156, harmonices_mundi:0157, harmonices_mundi:0158, harmonices_mundi:0159, harmonices_mundi:0160, harmonices_mundi:0161, harmonices_mundi:0162, harmonices_mundi:0163, harmonices_mundi:0164
 
 .. _hm-liber-iii-cap_14-la:
 
 Caput XIV — De Modis Melodiarum, Quas Tonos Vocant
 ==================================================
-
-.. folio:: harmonices_mundi:0156
-   :page: p. 66
 
 .. rst-class:: latin-source
 
@@ -21,9 +19,6 @@ Graeci Τρόπους & ἤθη dixere, illud a forma Systematis, hoc ab Effectu
 De horum igitur Tonorum numero & discriminibus non hodie tantum magnae sunt inter Musicos controversiae, sed & jam olim fuerunt : quarum aliquas apud :person:`Ptolemaeum <ptolemy>`, plerasque apud Vincentium Galilaeum, videre est. Mihi vero nec examinare quorumcunque sententias est propositum, neque refutare : itaque non expectet Musicus a me quicquam aliud in hac quaestione, quam id unicum, ad quod mea me ducunt principia hactenus explicata. Etsi enim Toni ab eo dicti videntur, quod Modus unus altero vel altius vel profundius incipiat unius Toni (vel Semitonii) intervallo ; Tonos tamen Ego non ipsa per se Cantus altitudine vel gravitate discrimino, quod solum observasse quosdam Vincentius Galilaeus testatur : sed numerum eorum ad numerum specierum unius Diapason cum :person:`Ptolemaeo <ptolemy>` exigo ; dicoque totidem esse Tonos, quot possunt esse sceleta Systematis Octavae legitima & Concinna, Generibus, Ordine concinnorum intervallorum, & situ Tetrachordorum, seu electione Medietatum binarum Harmonicarum inter se differentia. Tres nimirum sunt res, quae Tonos variant, interque sese distinguunt : Genus, Sequela Concinnorum, & Articulatio sceleti ex Consonantiis minoribus.
 
 Primum Genera duo, Cap. VI. constituta divisionis Systematis Octavae, constituunt nobis duos principes & Natura primos Tonos, cum ipso sc: Systemate unius solius Octavae ortos. Deinde in utroque genere Systematis tam duro quam molli, ex compositione duorum Diapason in unum majus & perfectum Systema, quam tradidimus Capite XI. dantur Systemata singularum Octavarum, differentia radicibus seu metis, quibus includuntur, sunt autem illae metae Loca Systematis naturalis diversa, seu hodierno vocabulo Claves aliae atque aliae, quas consequitur necessario diversa altitudo, respectu systematis naturalis, quod a *G* incipit ; & per illam diversus etiam situs semitonii, quod est vel tertio vel penimo vel imo loco Octavae. Nam quod attinet altitudinem ipsam, absolute consideratam, illa per se nihil mutat speciem cantus, cum eadem species vel alte possit intonari vel humiliter. Neque astringimur ad hoc, ut Tonorum reliquorum dimidiam partem sumamus cum :person:`Ptolemaeo <ptolemy>` profundiorem Systemate *G* principali & Naturali, dimidiam altiorem. Possumus enim vel omnes altiores, vel omnes humiliores sumere, cum idem utrinque sequatur Ordo Concinnorum, tunc nimirum, si Systema duplicis octavae naturaliter compositum, incipiat a clavi *G*. At si partem humiliores, partem altiores faciamus cum :person:`Ptolemaeo <ptolemy>` ; Systema naturale sic erit componendum, ut infra Diapente addamus, supra Diatessaron ; & sic Systema compositum duplicis Octavae incipiet a *C*. [#f_0157_staff]_
-
-.. folio:: harmonices_mundi:0157
-   :page: p. 67
 
 Tertio denique datur in Systematibus sic constitutis, electio duarum Medietatum Harmonicarum, in quas colliment τονὴ & πεττεία, partes cantus ; seu quod eodem redit, datur situs Tetrachordi vel summo vel imo loco Octavae, vel in medio duarum Tertiarum.
 
@@ -36,10 +31,7 @@ Hujus igitur diversitatis causa, subjungendum hic ante omnia ex Capite XI. conci
    .. picture:: 0157.g1.png
       :alt: Archival 1619 12x12 modal rotation matrix Rete intervallorum in Systematibus (Harmonices Mundi Book III, p. 67, fol. 0157)
       :caption: Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
-
-   .. picture:: 0157.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Rete intervallorum in Systematibus 12x12 matrix (Harmonices Mundi Book III, p. 67, fol. 0157)
-      :caption: Vectorisatio calibrata (0157.g1.svg): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
+      :class: archival-plate
 
 .. list-table:: Rete intervallorum (Supra -> Infra; Ordines I–XII)
    :header-rows: 1
@@ -203,9 +195,6 @@ Hujus igitur diversitatis causa, subjungendum hic ante omnia ex Capite XI. conci
 
 Nota *S* esse Semitonium. *D.* Diesin *L.* Limma.
 
-.. folio:: harmonices_mundi:0158
-   :page: p. 68
-
 Vides, ex duodecim discriminibus altitudinum Octavae nullam esse quae cum altera conveniat in elementorum ordine.
 
 Videamus nunc, quot hinc existant species Systematum Octavae [#f_0158_ortus14]_ si prima differentia Octavarum, quae est Generis, admisceatur ; hoc est, an omnium Ordinum 12. minima 12. intervalla possint concinne contrahi in septem unius Octavae usualia intervalla, distincta locis octonis, & quot modis quilibet.
@@ -235,9 +224,6 @@ IV\. Quarta. *SD. S. LS. SD. S. LS. LS.*
 V\. Quinta. *SD. SL. S. SD. SL. SL. S.*
 
 V\. In Octava *b.* unica potest esse Elementorum contractio, quae coincidit cum quinta forma, nec datur alia, sc. *DS. LS. S. DS. LS. LS. S*, quia semitonium non nisi tertium ab infra locum habere potest.
-
-.. folio:: harmonices_mundi:0159
-   :page: p. 69
 
 In Octava *♮* quia non licet conflare duo semitonia loco secundo, per legem *9.* nec deinceps ordinare, per *2.* distribuenda igitur sunt in tonos sic, ut solitarium stet vel primo, vel secundo loco.
 
@@ -270,9 +256,6 @@ XII\. Duodecima. *SL. S. LS. SD. SL. S. SD.*
 XIII\. Tredecima. *SL. SL. S. SD. SL. S. SD.* est eadem, cum sequentis forma priori.
 
 XIII\. In Octava *f.* semitonium habet unicum situm loco tertio, quare una existit species, sc: eadem tredecima biformis *LS. LS. S. DS. LS. S. DS.* vel *SD. S.*
-
-.. folio:: harmonices_mundi:0160
-   :page: p. 70
 
 Denique in Octava *fe* duo sunt loca semitonio, vel in penultima sede, vel in ultima. Quod si igitur sic ordines *SL. S. SD. SL. S. SD. SL.* species erit prima, ut apparet ex collatione : sin aliter, erit quarta decima *S. LS. SD. SL. S. SD. SL.* [#f_0160_staves]_
 
@@ -332,9 +315,6 @@ II\. Ut semitonium sit loco penimo, quod videtur in Dorio, veteribus dicto, fact
      - *SD. S. LS. LS. SD. S. LS.* vel *S. DS. LS.*
      -
 
-.. folio:: harmonices_mundi:0161
-   :page: p. 71
-
 III\. Ut semitonium sit loco tertio, ut in Lydio fuisse credo, aequipollent vulgo ex speciebus nostris hae.
 
 .. list-table::
@@ -362,9 +342,6 @@ Possunt ergo secundum vulgi de Tono majori & minori sententiam, plurimae fieri t
 
 Restat ut examinemus quaenam ex nostris XIV. speciebus Octavae per articulationem elementorum concinnorum possint fieri multiplices. Nam specierum discrimen quintuplex oritur a contiguitate Tonorum ; aut enim tres toni se invicem sequuntur deinceps, aut bini tantum. Quod si tres, oportet ut vel in medio octavae stent non naturaliter, utrinque habentes singulos tonos & singula semitonia : vel ut ad alterum Systematis extremum vergant, & tunc necessario in illo extremo est semitonium, propter leges 8. & 3. Sin autem bini tantum Toni se insequuntur, intercedentibus semitoniis, tunc semitonio locus in extremitatibus non est ; & duae tonorum bigae vel supra stant, vel infra, tertia mollis in extremo contrario, eaque inferius recta, habens semitonium supra ; superius inversa, Semitonium infra habens. [#f_0161_staves]_
 
-.. folio:: harmonices_mundi:0162
-   :page: p. 72
-
 Hoc pacto in nostris XIV. speciebus reperiuntur interspersae aliae X. quaternis primis locis coincidentes cum prioribus, aut etiam quinis ; ubi vero incipiunt differre, praemissa est particula, *vel*,
 
 Quod si jam accesserit ultima causa, discriminans Tonos, scilicet τονὴ & πεττεία : triplicabitur Numerus, & fient 72. species. Omne enim sceleton Octavae ex omnibus 24, habet & tertiam & quartam concordantem cum prima, & quintam & sextam. Si ergo hae partes cantus potissimum circa quartam & sextam occupentur, tunc statuunt in imo loco Diatessaron : Sin circa tertiam & sextam, Diatessaron est [#f_0162_staff1]_ in medio, sin denique circa tertiam & quintam, Diatessaron est loco supremo.
@@ -389,9 +366,6 @@ Hae sunt duae species Cantus mollis, ex specie octavae, quae est mihi Prima inte
    * - *Tertius Abraham.*
      - *Quatuor Evangelista.*
 
-.. folio:: harmonices_mundi:0163
-   :page: p. 73
-
 Nihil manifestius quam hos duos Generis duri pertinere ad nostram speciem XI. & scribendos ex *e*, estque rursum vix ullum discrimen aliud quam altitudinis [#f_0163_altitudo]_, nisi haec illis velis accomodare sceleta seorsim. [#f_0163_staves34]_
 
 .. list-table::
@@ -415,9 +389,6 @@ Etsi apparet consilium inventorum, quod Primum & Secundum ex *d.* scribere volue
 Hac igitur applicatione vulgarium octo Tonorum ad meas species Octavae I. XI. XIII. II. ego multo evidentius discrimen ostendere possum inter hos Tonos, quam Musici nostri, quia comma contemnunt. Qui enim ex *G.* scribuntur, omnes quatuor habent consonantias legitimas, tertiae, quartae, quintae, & sextae cum prima. Qui vero ex *F.* & *e.* consonantiis utuntur adulterinis, infra quarta majori *e a.* & *f bb.* & quinta majori *e ♮♮.* & *f cc.*
 
 Quid igitur cum reliquis decem speciebus, inquies ? cum omnes usitati Toni redigantur ad quatuor ? Nimirum ad hoc serviunt, ut sciant Musici, si Systemata principalis Octavae ex *G* descriptae, temperemus ut natura suadet ; tunc nequaquam ita facile & varie transponi posse cantum sine mutatione sinceritatis suae, ut ipsi habent in usu. Liberum igitur illis est, vel rejicere omnes residuas 10., & cum iis etiam transpositiones suas : vel fateri, quod plures Formae Melodiarum, plures nempe Modi vel Toni possint existere, iique differentes ab his positis, alii magis alii minus ; pro ut aequipollentias ad marginem supra vides annotatas. Nam si superiorum unius Octavae intervallorum rationem habemus nullam ; dantur sane transpositiones aliquot a *G.* in *c.* & ab *A.* in *d.* & aliae.
-
-.. folio:: harmonices_mundi:0164
-   :page: p. 74
 
 Quaeras ultimo, quid impediat illas transpositiones, toties jam a me rejectas ? Videntur enim aures illas non impedire, cum in confesso sit, Commatis excessum in intervallis, quae disjuncta sunt locis Systematis, ab auribus non dijudicari. Esto enim systema quam optime tensum, ad naturae leges hactenus explicatas, pulsentur *G a.* & *a ♮.* rogenturque omnes homines, quotquot audiunt, utrum intervallorum horum sit majus, nescire se dicent ; nec prius discernent, quam conjuncta fuerint intervalla loco eodem Octavae ; hoc est, ubi spacio chordae per circinum dispuncto, pars octogesima prima chordae intersepiatur, & sic duae longitudines 80. & 81. pulsatae momentis proximis, inter se fuerint comparatae ?
 

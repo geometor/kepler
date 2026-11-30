@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "engraving",
       "file": "0076.g1.png",
-      "svg_file": "0076.g1.svg",
+      "svg_file": "",
       "bbox": [
         0,
         752,
         801,
         1700
       ],
-      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0076): Regular and semi-regular planar tilings (Plates A–X)."
+      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0076): Regular and semi-regular planar tilings (Plates A–X).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

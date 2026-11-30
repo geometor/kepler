@@ -3,14 +3,12 @@
 :canonical_id: Cap. X
 :order: 11
 :folio: mysterium_cosmographicum:0045
+:folios: mysterium_cosmographicum:0045, mysterium_cosmographicum:0046
 
 .. _mc-cap_10-la:
 
 Caput X — De Origine Numerorum Nobilium
 =======================================
-
-.. folio:: mysterium_cosmographicum:0045
-   :page: p. 35
 
 .. rst-class:: latin-source
 
@@ -21,9 +19,6 @@ Infinitum est singula persequi: neque sine fructu de his Astrologus amplius cogi
 Unus est Cubus, Una pyramis, Unum Dodecaedron, Unum Icosaedron, Unum Octaedron, Unum solitarium sine simili.
 
 Duo corpora secundaria; Duo ordines corporum; Bina semper sibi similia; Duae eiusmodi similitudines.
-
-.. folio:: mysterium_cosmographicum:0046
-   :page: p. 36
 
 Tres anguli basium pyramide, Icosaedro, Octaedro, quia bases trilaterae. Tria primaria corpora. Tres angulorum differentiae.
 

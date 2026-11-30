@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XLII
 :order: 43
 :folio: harmonices_mundi:0047
+:folios: harmonices_mundi:0047, harmonices_mundi:0048
 
 .. _hm-liber-i-prop_42-la:
 
 Propositio XLII — De Pentagono & Stella Pentagonica
 ===================================================
-
-.. folio:: harmonices_mundi:0047
-   :page: p. 29
 
 .. rst-class:: latin-source
 
@@ -25,9 +23,6 @@ Latera Pentagoni & Stellae Pentagonicae, seu subtensa duabus quintis partibus Ci
 *A terminis lateris Pentagonici B. D. ducantur per A centrum rectae BG, & DI: & ut DB subtendit duas decimas, sic proxima DL tres, & DK quatuor subtendat, secantes BG in S. R. punctis. Igitur LDI angulus, id est SDA habet duas quintas unius Recti, quia LI est una quinta pars circuli, sicut & FH, & vero aequalibus arcubus, anguli ad circumferentiam insistunt aequales, per XXI vel XXVII. Tertii Eucl. Est vero DAB, id est DAS quatuor quintae unius recti, quia DB pars quinta est circuli, mensurantis quatuor rectos circa A. Juncti igitur SAD, ADS sunt sex quintae unius recti. At omnes tres sunt decem quintae. Ergo etiam residuus DSA est quatuor quintae. Est igitur DSA aequalis ipsi DAS, latus igitur DS aequale est lateri DA semidiametro. Ergo per priora, semidiametri DA proportionaliter sectae pars major aequat SA, est igitur SA aequalis lateri Decagoni, per dicta. Et DA est semidiameter, latus sc. Hexagoni. Dico latus Pentagoni DB, posse utramque & SA, & AD.* [#f_0047_m3]_
 
 *Connexo enim K cum S & cum A, quia DA, AK sunt aequales, & DS, SK iisdem aequales, erunt & partes SR, RA aequales, & DRB rectus est. Ergo DB, potest DR, RB. Atqui DR minus potest, quam DA, quantitate potentiae RA, & BR minus potest quam BA quantitate & rectanguli, sub BR, RA bis, & potentiae ipsius RA junctorum. Junctae igitur potentiae DR, RB* *minores sunt junctis potentiis DA, AB, rectangulo sub RA, AB bis, hoc est, rectangulo sub SA, AB semel. Atqui duo rectangula sub SA, AB, & sub SB, BA constituunt totum quadratum BA. Ablato ergo rectangulo sub SA, AB, relinquitur quadratum ipsius DA, & rectangulum sub SB, BA, junctaque aequantur quadrato DB. Cum vero BA semidiameter sit proportionaliter secta in S, & pars major AS: rectangulum igitur SB, BA est aequale quadrato SA. Ergo latus Pentagoni potest duo quadrata DA & AS; laterum scilicet Hexagoni & Decagoni.*
-
-.. folio:: harmonices_mundi:0048
-   :page: p. 30
 
 *Quod attinet stellae Pentagonicae latus BF: illud est compositum ex BD, vel BQ, latere Pentagoni, & ex QF, ejus secti proportionaliter parte majori: per 8. Tredecimi: quod idem etiam probari potest ex triangulo quinquangulari FBH, ut supra.*
 

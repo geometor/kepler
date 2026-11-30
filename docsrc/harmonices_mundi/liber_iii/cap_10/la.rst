@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. X
 :order: 11
 :folio: harmonices_mundi:0145
+:folios: harmonices_mundi:0145, harmonices_mundi:0146, harmonices_mundi:0147
 
 .. _hm-liber-iii-cap_10-la:
 
 Caput X — De Tetrachordis & Usu Syllabarum Ut, Re, Mi, Fa, Sol, La
 ==================================================================
-
-.. folio:: harmonices_mundi:0145
-   :page: p. 55
 
 .. rst-class:: latin-source
 
@@ -21,17 +19,11 @@ Veteribus usitatum erat, Systema octavae distinguere in duo Tetrachorda, idque d
    .. picture:: 0145.g1.png
       :alt: Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55, fol. 0145)
       :caption: Archival scan (Linz 1619, Lib. III, p. 55, fol. 0145): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct).
-
-   .. picture:: 0145.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55, fol. 0145)
-      :caption: Vectorisatio calibrata (0145.g1.svg): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct).
+      :class: archival-plate
 
 Causa ipsis cogitandi de Systemate Tetrachordi, fuit ista, quod videbant in una diatessaron consonantia, esse Tonos duos semis : & nos habemus Tonum majorem, minorem & semitonium in Diatessaron perfecto, in Concordantia scilicet minori (nam 4. 5. & 5. 5. [#f_0145_55]_ ne quidem pro concordantiis habebantur) omnia elementa concinna ; & semitonium quidem vel imo loco, vel medio, vel summo. Omnis igitur Cantus videbatur ipsis comprehendi tribus Tetrachordorum formis. [#f_0145_staff2]_
 
 Mihi multiplicantur formae tetrachordorum, propter distinctionem inter Tonos, minorem & majorem ; pro tribus enim sex fiunt [#f_0145_lineola]_, & in uno Diapason pleraeque geminae ; itaque habemus etiam Naturae quoddam suffragium ad distinguenda Tetrachorda, nam superius est inferiori quodammodo simile in dispositione intervallorum elementarium.
-
-.. folio:: harmonices_mundi:0146
-   :page: p. 56
 
 .. list-table::
    :header-rows: 1
@@ -83,9 +75,6 @@ Huic igitur Tetrachordorum similitudini est innixa Transpositio [#f_0146_transpo
 Rursum haec Tetrachordorum similitudo & triplex varietas, peperit in Musica recentiori, sex illas syllabas [#f_0146_syllabarum]_ *ut, re, mi, fa, sol, la* : quibus sublevatur memoria discentium. Quod si una sola Octava caneretur, composita ex duobus Tetrachordis similibus, poteramus esse contenti quatuor solis syllabis, *ut, re, mi, fa, ut, re, mi, fa*, dissimulato discrimine inter Tonos, majorem & minorem.
 
 Sed quia sunt tria loca semitonii in Tetrachordo ; ne igitur nimium generales essent hae syllabae, quin potius ut semper denotaretur semitonium per *Mi Fa*, vel *Fa Mi* : oportuit duas alias accedere syllabas ; ut in his [*Ut, re, mi, fa*,] esset semitonium loco supremo; in his vero [*Re, mi, fa, sol*] semitonium esset loco medio ; denique in his [*Mi, fa, sol, la*,] semitonium esset imo loco. Atque haec causa est, cur sex syllabis usi sint inventores Musices, non octo. Itaque videat Belga ille, qui pro sex septem fecit, *Bo, ce, di, ga, lo, ma, ni*, quod ex hoc augmento lucrum habeat ; Nam si censuit, voces usurpandas aequali numero cum chordis unius octavae, una minus ; ut octava propter identitatem repraesentaretur a prima syllaba *Bo* ; quid quaeso desiderat in literis *a. b. c. d. e. f. g.* jam dudum in hunc usum receptis?
-
-.. folio:: harmonices_mundi:0147
-   :page: p. 57
 
 Cum igitur hoc modo sint natae sex syllabae, propter triplicem Tetrachordi formam : inde nata est doctrina Mutationum [#f_0147_mutatio]_, per scalam Musicalem modernam, quae doctrina solummodo circa syllabas has, literis superius explicatis aptandas, occupatur, ostenditque, superfluas syllabas *Sol, la*, aequipollere interdum primis *ut, re*, interdum succedentibus, *Re, mi*, ut possit interdum extra ordinem & sine mutatione, post *sol, la*, inferri *fa*. [#f_0147_staff1]_
 

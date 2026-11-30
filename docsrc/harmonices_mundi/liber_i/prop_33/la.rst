@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXXIII
 :order: 34
 :folio: harmonices_mundi:0039
+:folios: harmonices_mundi:0039
 
 .. _hm-liber-i-prop_33-la:
 
 Propositio XXXIII — De Mensura Anguli Figurae Regularis
 =======================================================
-
-.. folio:: harmonices_mundi:0039
-   :page: p. 21
 
 .. rst-class:: latin-source
 

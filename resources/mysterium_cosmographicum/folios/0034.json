@@ -6,16 +6,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "plate",
+      "type": "engraving",
       "file": "0034.g1.png",
-      "svg_file": "0034.g1.svg",
+      "svg_file": "",
       "bbox": [
         0,
         0,
         4345,
         5624
       ],
-      "caption": "Tabula III — Folding copperplate of the five nested Platonic solids between the six planetary orbs (ad p. 24, fol. 0034)."
+      "caption": "Tabula III — Folding copperplate of the five nested Platonic solids between the six planetary orbs (ad p. 24, fol. 0034).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

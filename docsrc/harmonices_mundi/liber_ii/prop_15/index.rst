@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XV
 :order: 3
 :folio: harmonices_mundi:0068
+:folios: harmonices_mundi:0068
 
 .. _hm-liber-ii-prop_15-en:
 .. _hm-liber-ii-prop_15:
 
 Proposition XV: At Least Three Plane Angles Form a Solid Angle
 ==============================================================
-
-.. folio:: harmonices_mundi:0068
-   :page: p. 50
 
 **Proposition XV.**
 

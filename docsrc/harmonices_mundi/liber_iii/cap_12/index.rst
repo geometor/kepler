@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. XII
 :order: 13
 :folio: harmonices_mundi:0150
+:folios: harmonices_mundi:0150
 
 .. _hm-liber-iii-cap_12-en:
 .. _hm-liber-iii-cap_12:
 
 Chapter XII: Adulterate (Comma-Impure) Consonances
 ==================================================
-
-.. folio:: harmonices_mundi:0150
-   :page: p. 60
 
 **Chapter XII.**
 

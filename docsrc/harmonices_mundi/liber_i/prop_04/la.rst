@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. IV
 :order: 5
 :folio: harmonices_mundi:0025
+:folios: harmonices_mundi:0025
 
 .. _hm-liber-i-prop_04-la:
 
 Propositio IV — Inscriptio in Unum Circulum
 ===========================================
-
-.. folio:: harmonices_mundi:0025
-   :page: p. 7
 
 .. rst-class:: latin-source
 

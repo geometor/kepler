@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. VI
 :order: 7
 :folio: harmonices_mundi:0133
+:folios: harmonices_mundi:0133, harmonices_mundi:0134
 
 .. _hm-liber-iii-cap_06-la:
 
 Caput VI — De Cantus Generibus, Duro & Molli
 ============================================
-
-.. folio:: harmonices_mundi:0133
-   :page: p. 43
 
 .. rst-class:: latin-source
 
@@ -23,10 +21,7 @@ Hinc ergo nascuntur duo sectionum Genera, unum quidem habet sectiones has
    .. picture:: 0133.g1.png
       :alt: Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
       :caption: Editio princeps (Lincii 1619, Lib. III, p. 43, fol. 0133): Divisiones Generis Mollis (12–24) & Generis Duri (30–60) cum Medietatibus in Notis.
-
-   .. picture:: 0133.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis (fol. 0133).
-      :caption: Vectorisatio calibrata (0133.g1.svg): Divisiones Generis Mollis (12–24) & Generis Duri (30–60) cum Medietatibus in Notis.
+      :class: archival-plate
 
 **Genus molle.**
 
@@ -97,9 +92,6 @@ Hic insunt bigae medietatum ex Cap. III. istae
 - 5\. 6. 8. 10. vel 30. 36. 48. 60.
 - 10\. 12. 15. 20. vel 30. 36. 45. 60.
 - & 15. 20. 24. 30. vel 30. 40. 48. 60.
-
-.. folio:: harmonices_mundi:0134
-   :page: p. 44
 
 Haec sunt illa vulgo celebrata duo Cantus genera; & prior quidem dicitur cantus mollis, quia inveniuntur in eo ordinata ab ima voce, intervalla, Tertia & Sexta, molles; posterior vero cantus durus, ab ejusdem denominationis intervallis eodem loco systematis octavae ordinatis, quorum nominum ratio dicta est, capite V. praecedente.
 

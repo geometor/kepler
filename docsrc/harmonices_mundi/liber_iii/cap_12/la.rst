@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. XII
 :order: 13
 :folio: harmonices_mundi:0150
+:folios: harmonices_mundi:0150
 
 .. _hm-liber-iii-cap_12-la:
 
 Caput XII — De Consonantiis Adulterinis
 =======================================
-
-.. folio:: harmonices_mundi:0150
-   :page: p. 60
 
 .. rst-class:: latin-source
 

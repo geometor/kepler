@@ -5,7 +5,7 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "plate",
       "file": "0278.g1.png",
       "svg_file": "0278.g1.svg",
       "bbox": [
@@ -14,7 +14,9 @@
         546,
         1600
       ],
-      "caption": "Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals."
+      "caption": "Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

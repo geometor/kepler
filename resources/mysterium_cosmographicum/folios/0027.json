@@ -15,7 +15,9 @@
         3248,
         5001
       ],
-      "caption": "Tabella II — Ptolemaic epicycles and arcs of prosthaphaeresis (after Cap. I, fol. 0027)."
+      "caption": "Tabella II — Ptolemaic epicycles and arcs of prosthaphaeresis (after Cap. I, fol. 0027).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

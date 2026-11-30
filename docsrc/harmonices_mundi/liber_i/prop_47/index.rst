@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XLVII
 :order: 48
 :folio: harmonices_mundi:0062
+:folios: harmonices_mundi:0062, harmonices_mundi:0063
 
 .. _hm-liber-i-prop_47-en:
 .. _hm-liber-i-prop_47:
 
 Proposition XLVII: Composite Odd Polygons Greater Than Five and the Nonagon
 ===========================================================================
-
-.. folio:: harmonices_mundi:0062
-   :page: p. 44
 
 **Proposition XLVII. Figures with an odd number of sides greater than 5 (excepting the Fifteen-gon), together with the chords of aliquot parts and all their derived Classes, all stand in the same rank as the Heptagon and the other figures having a Prime number of sides.**
 
@@ -21,9 +19,6 @@ Now if these figures were describable, inscribable, and knowable, then they woul
 Concerning the Enneagon [#f_0062_nonang_en]_, whose number :math:`9` is the square of the first odd number among the Primes, namely three, there has been contention hitherto among Geometers, with very many striving to demonstrate the side of this figure as well; yet all have labored in vain, nor would they ever have undertaken this problem had they attended to the distinction between knowables and unknowables.
 
 :person:`Campanus <campanus>` [#f_0062_camp_en]_ wished to demonstrate the Nonagon through the Trisection of an angle, which was shown to be unknowable in the preceding Proposition XLVI. And even if by the method of :person:`Pappus <pappus>` and Clavius an angle is necessarily trisected—given, that is, Geometrical motion—yet what is that to plane figures, of which we treat here, when solids are needed to construct the auxiliary lines of trisection, the Hyperbola, Quadratrix, Spiral (*Helix*), and Conchoid?
-
-.. folio:: harmonices_mundi:0063
-   :page: p. 45
 
 Indeed :person:`Campanus <campanus>` himself, attempting trisection, did not notice that he was assuming the third part of the angle as though already determined, when it was precisely what had to be sought. The passage stands in my copy at the end of the Euclidean Work, fol. 586, belonging to the end of Book IV.
 

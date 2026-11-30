@@ -2,6 +2,7 @@
 :canonical_id: V.Cap. IV
 :order: 4
 :folio: harmonices_mundi:0284
+:folios: harmonices_mundi:0284, harmonices_mundi:0285, harmonices_mundi:0286, harmonices_mundi:0287, harmonices_mundi:0288, harmonices_mundi:0289, harmonices_mundi:0290, harmonices_mundi:0291, harmonices_mundi:0292, harmonices_mundi:0293, harmonices_mundi:0294
 
 .. _hm-cap_04-en:
 .. _hm-cap_04:
@@ -9,18 +10,10 @@
 Chapter IV: Consonances of Extremal Planetary Motions
 =====================================================
 
-.. folio:: harmonices_mundi:0284
-   :page: p. 192
-
 *CHAPTER IV. In what things pertaining to the motions of the Planets Harmonic proportions have been expressed by the Creator, and how?*
 
 Therefore, once the illusion of retrogradations and stations has been removed, and the proper motions of the planets in their genuine eccentric Orbits have been laid bare, there still remain these distinct things in the planets:
-1. Distances from the Sun. 2. Periodic times. 3. Daily eccentric arcs. 4. Daily delays in those arcs. 5. Angles at the Sun, or daily arcs appearing as if to spectators from the Sun. And again, all these (periodic times excepted) are variable throughout the whole circuit, most indeed at the mean longitudes, but least at the extremities,
-
-.. folio:: harmonices_mundi:0285
-   :page: p. 193
-
-when the turns made from one of them revert toward the opposite; as when a Planet is lowest and nearest to the Sun, and therefore lingers as little as possible in one degree of the Eccentric, and in turn completes the greatest daily arc of the Eccentric in one day, and appears swiftest from the Sun: then its motion remains for a little while in this vigor, without sensible variation:
+1. Distances from the Sun. 2. Periodic times. 3. Daily eccentric arcs. 4. Daily delays in those arcs. 5. Angles at the Sun, or daily arcs appearing as if to spectators from the Sun. And again, all these (periodic times excepted) are variable throughout the whole circuit, most indeed at the mean longitudes, but least at the extremities, when the turns made from one of them revert toward the opposite; as when a Planet is lowest and nearest to the Sun, and therefore lingers as little as possible in one degree of the Eccentric, and in turn completes the greatest daily arc of the Eccentric in one day, and appears swiftest from the Sun: then its motion remains for a little while in this vigor, without sensible variation:
 until, having passed perihelion, the planet gradually begins to depart farther from the Sun in a straight line; then at the same time it also lingers longer in the degrees of the Eccentric; or if you consider one day's motion, on the following day too it advances less, and appears much slower from the Sun:
 until it approaches the highest Apsis, making its distance from the Sun greatest; for then it both lingers longest in one degree of the Eccentric, or on the contrary completes its smallest arc in one day, and makes both a much smaller appearance and the smallest of its whole circuit.
 
@@ -56,9 +49,6 @@ And it has been discovered from antiquity down to us that the Planets accomplish
    * - Mercury
      - 87. 58
      - 245. 32. 25.
-
-.. folio:: harmonices_mundi:0286
-   :page: p. 194
 
 In these periodic times, therefore, there are no harmonic proportions, which easily appears if the greater periods are continually bisected and the smaller continually doubled, so that, disregarding Diapason intervals, we may search out those which lie within a single Diapason.
 
@@ -97,12 +87,7 @@ Jupiter twelve times, Mars less than twice, the Earth greater by half than the g
 
 Yet since God established nothing without Geometrical beauty that is not bound by a certain law of necessity from something prior,
 we easily gather that periodic times derive their lengths, and indeed the movable Bodies derive their bulks, from something prior in the Archetype; to express which, those seemingly disproportionate bulks and periods have been fitted to this measure. But I said that Periods are gathered from Delays, longest, middling, and slowest:
-therefore Geometrical harmonies must be found either in these Delays, or in something prior to them in the Mind of the Craftsman. Now the proportions of Delays are bound to the proportions of daily
-
-.. folio:: harmonices_mundi:0287
-   :page: p. 195
-
-arcs; because the arcs have the inverse proportion of the Delays.
+therefore Geometrical harmonies must be found either in these Delays, or in something prior to them in the Mind of the Craftsman. Now the proportions of Delays are bound to the proportions of daily arcs; because the arcs have the inverse proportion of the Delays.
 Again, we said that the proportions both of the Delays and of the Distances of any single Planet are the same. As regards individual Planets, therefore, one and the same will be the consideration of these three: Arcs, Delays in equal Arcs, and Remoteness of the arcs from the Sun, or Distances.
 
 And since all these are now variable in the Planets,
@@ -140,12 +125,7 @@ Thus the Extreme distances of no single Planet allude to Harmonies, except those
 
 Yet if you compare the extreme distances of diverse Planets among themselves, some light of Harmony already begins to shine forth.
 For the diverging Extremes of ♄ and ♃ make a little more than a Diapason; the Converging ones, a mean between the major and minor Sixths. Thus the Diverging Extremes of ♃ and ♂ embrace nearly a Disdiapason, the Converging ones nearly a Diapente with a diapason. But the Diverging ones of the Earth and ♂ embrace somewhat more than a major Sixth, the Converging ones an abundant Diatessaron.
-In the following pair, the Earth and ♀, again between the Converging ones is the same
-
-.. folio:: harmonices_mundi:0288
-   :page: p. 196
-
-abundant diatessaron, yet among the diverging we are left bereft of a Harmonic proportion: for it is less than a Hemidiapason (if one may speak thus), that is, less than a subduple.
+In the following pair, the Earth and ♀, again between the Converging ones is the same abundant diatessaron, yet among the diverging we are left bereft of a Harmonic proportion: for it is less than a Hemidiapason (if one may speak thus), that is, less than a subduple.
 Finally, between the diverging extremes of Venus and Mercury lies a little less than that composed of a Diapason and a minor third; between the converging is an abundant Diapente, a little more.
 
 Although, therefore, one interval departs a little farther from Harmonies, yet this success was an invitation to advance further. Now these were my reasonings. First, these distances, insofar as they are lengths without motion, are not aptly examined for Harmonics,
@@ -160,9 +140,6 @@ Yet this again I judged happened to me deservedly; inasmuch as I was comparing a
 save only at the center of each Eccentric, which is supported by no body, and hence it is also incredible that there is any sense or natural instinct in that place of the world capable of this appearance; nay even impossible, since I was comparing the Eccentric arcs of diverse planets because of their appearance at their own centers, which diverse planets hold diverse:
 whereas diverse apparent magnitudes being compared ought to appear in one place of the World in such wise that what has the faculty of comparing them is present in that common place of appearance. Therefore I judged that either the appearance of these eccentric arcs must be removed from the mind, or it must be formed otherwise.
 Now if I should remove the appearance, and turn my mind to the true daily journeys of the Planets themselves, I saw that I must use that rule which I delivered in the preceding chapter, Number IX. Having therefore multiplied the daily arcs of the Eccentrics into the Mean distances of the Orbs, these journeys came forth.
-
-.. folio:: harmonices_mundi:0289
-   :page: p. 197
 
 .. list-table::
    :header-rows: 1
@@ -209,9 +186,6 @@ There remains light: if this must teach concerning the journeys of the Planets, 
 There will therefore be a sense in the whole World, namely so that one and the same sense may be present at the motions of all the Planets at once. For that path—led from observations through the longest windings of Geometry and Arithmetic,
 through the proportions of the orbs and the rest to be learned beforehand, all the way to these journeys themselves—is too long for any natural instinct, for the sake of moving which it seems agreed that harmonies were introduced.
 
-.. folio:: harmonices_mundi:0290
-   :page: p. 198
-
 Gathering all things, therefore, into one view, I rightly concluded that, dismissing the true journeys of the Planets through the ethereal air,
 we ought to turn our eyes to the Apparent daily arcs, and indeed all appearing from one certain and signal place of the World, namely from the Solar body itself, the source of Motion of all the Planets; and we must look, not how high each Planet is from the Sun, nor through how great a space it traverses in one day—for this is a matter of reasoning and astronomy, not of instinct—
 but how great an angle the daily motion of each subtends at the body of the Sun itself, or how great an arc it seems to complete each day under one common circle described from the Sun, such as the Ecliptic; so that thus this appearance, borne to the body of the Sun by the benefit of light, can flow straight with the light itself into creatures partaking of this instinct:
@@ -246,12 +220,7 @@ Therefore Tychonic Astronomy teaches (once the parallaxes of the annual orb, whi
 
 Note that the great Eccentricity of Mercury causes the proportion of the motions to differ somewhat from the duplicate proportion of the distances.
 For if you make, as 100, the mean distance, to 121, the Aphelion distance, twice as great the proportion of the Aphelion motion to the mean motion 245 m. 32 s., then the aphelion motion comes out 167; and if, as 100 to 79, the perihelion distance, twice as great the proportion of the perihelion motion to the same mean,
-the Perihelion motion will become 393, greater on both sides than I have placed here; namely because the mean motion at the Mean Anomaly, viewed very obliquely, does not appear so great, namely not 245 m. 32 sec., but less, by about 5
-
-.. folio:: harmonices_mundi:0291
-   :page: p. 199
-
-minutes; therefore both the Aphelion and Perihelion motions will be drawn out smaller.
+the Perihelion motion will become 393, greater on both sides than I have placed here; namely because the mean motion at the Mean Anomaly, viewed very obliquely, does not appear so great, namely not 245 m. 32 sec., but less, by about 5 minutes; therefore both the Aphelion and Perihelion motions will be drawn out smaller.
 Yet less at Aphelion and more at Perihelion, because of Proposition 8 of Euclid's Optics, as I cautioned in the preceding chapter, Number VI.
 
 That, therefore, among these extreme apparent motions of individual planets there should be Harmonies and Harmonious intervals, I was able to presume in mind even from the proportions of the daily eccentric arcs reported above:
@@ -267,12 +236,7 @@ But in the extreme motions of pairs of Planets compared with one another, the br
 between the diverging, a very little more than triple, or a Diapason with a Diapente. For of 5 min. 30 sec. the third part is 1 min. 50 sec., whereas Saturn has 1 min. 46 sec. for that. Therefore the Planetary proportion has one Diesis more, or a little less, namely 26 to 27 or 27 to 28:
 and with a single Second less added to the Aphelion of ♄, the excess will be 34 to 35, as great as is that of the extreme motions of ♀. Between the diverging and converging extremes of Jupiter and Mars reign the Trisdiapason and the Disdiapason epidiatriton, not perfectly. For the eighth part of 38 min. 1 sec. is 4 min. 45 sec., whereas Jupiter has 4 min. 30 sec.,
 between which numbers there still lies 18 : 19, which is a mean between 15 to 16 and 24 to 25, Semitone and Diesis, namely very nearly the perfect Limma 128 to 125. Thus the fifth part of 26 min. 14 sec. is 5 min. 15 sec., whereas Jupiter has 5 min. 30 sec.; here therefore there is wanting to the quintuple proportion about 21 to 22,
-by as much as the other exceeded before, namely nearly a Diesis 24 to 25. Closer approaches
-
-.. folio:: harmonices_mundi:0292
-   :page: p. 200
-
-the Harmony 5 to 24, which adopts a minor Sixth instead of a major onto the Disdiapason. For of 5. 30. the fifth part is 1. 6, which taken twenty-four times makes 26. 24, with which 26. 14 makes no more than half a comma.
+by as much as the other exceeded before, namely nearly a Diesis 24 to 25. Closer approaches the Harmony 5 to 24, which adopts a minor Sixth instead of a major onto the Disdiapason. For of 5. 30. the fifth part is 1. 6, which taken twenty-four times makes 26. 24, with which 26. 14 makes no more than half a comma.
 Mars with the Earth has obtained the smallest proportion, most exactly sesquialtera, or a Diapente: for the third part of 57 min. 3 sec. is 19 min. 1 sec., whose double is 38 min. 2 sec., which very number Mars has, namely 38 min. 1 sec. The greater proportion they have obtained is a Diapason with a minor Third, 5 to 12, a little less perfectly.
 For the twelfth part of 61 min. 18 sec. is 5 min. 6 and a half sec., which taken five times becomes 25 min. 33 sec., whereas Mars has 26 min. 14 sec. for that. There is wanting, therefore, about a diminished Diesis, namely 35 to 36.
 Now the Earth and Venus have obtained common harmonies, the greatest 3 to 5, the smallest 5 to 8, major and minor Sixths, again not most perfectly. For the fifth part of 97 min. 37 sec. is 19 min. 31 sec., and its triple becomes 58 min. 34 sec.,
@@ -289,12 +253,7 @@ Now it follows that neither then shall we stray far from Harmonies if we compare
 For adding Saturn's 4 to 5 with 53 to 54 to the intermediate 1 to 2, there is compounded 2 to 5 with 53 to 54, which is between the Aphelion motions of ♄ and ♃. Add Jupiter's 5 to 6 with 54 to 55, and there is gathered 5 to 12 with 54 to 55, which is between the Perihelion motions of Saturn and Jupiter.
 Thus add Jupiter's 5 to 6 with 54 to 55 to the following intermediate 5 to 24 minus 157 to 158, and there comes forth 1 to 6 minus 35 to 36 between the aphelia; add to the same 5 to 24 minus 157 to 158 also 2 to 3 minus 29 to 30, and there comes forth 5 to 36 minus about 24 to 25,
 that is 125 to 864, or nearly 1 to 7, between the perihelia: this indeed is hitherto the only inharmonious one. To the third of the intermediates, 2 to 3, add Mars's 2 to 3 minus 29 to 30, and there results 4 to 9 minus 29 to 30, that is 40 to 87, the second inharmonious one between the Aphelia;
-if instead of Mars's you add the Earth's 15 to 16 plus 137 to 138, you will create 5 to 8 plus
-
-.. folio:: harmonices_mundi:0293
-   :page: p. 201
-
-137 to 138 between the perihelia. And to the fourth of the intermediates, 5 to 8 minus 30 to 31 or 2 to 3 plus 31 to 32, if you add the Earth's 15 to 16 with 137 to 138,
+if instead of Mars's you add the Earth's 15 to 16 plus 137 to 138, you will create 5 to 8 plus 137 to 138 between the perihelia. And to the fourth of the intermediates, 5 to 8 minus 30 to 31 or 2 to 3 plus 31 to 32, if you add the Earth's 15 to 16 with 137 to 138,
 you will gather as nearly as possible 3 to 5 between the aphelion motions of the Earth and Venus. For the fifth part of 94 min. 50 sec. is 18 min. 58 sec., whose triple is 56 min. 54 sec., whereas the Earth has 57 min. 3 sec. To the same, if you add Venus's 34 to 35, you heap up 5 to 8 between the perihelia.
 For the eighth part of 97 min. 37 sec. is 12 min. 12 sec. +, which taken five times yields 61 min. 1 sec., whereas the Earth has 61 min. 18 sec.
 
@@ -312,10 +271,5 @@ Note fourthly also that between the aphelia of Saturn and the Earth there are ve
 
 Furthermore, a great difference lies between the unfolded Harmonies of individual Planets and those of joined ones.
 For the former indeed cannot exist at the same moment of time, because the same Planet, dwelling in its Aphelion, cannot at the same time be also in its opposite Perihelion: whereas of two Planets, the one can be in its Aphelion and the other in its Perihelion at the same moment of time.
-And so the same proportion as exists between simple Song or Monody, which we call Choral Music and which alone was
-
-.. folio:: harmonices_mundi:0294
-   :page: p. 202
-
-known to the Ancients, and song of several voices, called Figured, the invention of recent centuries: the same is the proportion of the Harmonies which individual Planets mark out to the Harmonies of joined ones.
+And so the same proportion as exists between simple Song or Monody, which we call Choral Music and which alone was known to the Ancients, and song of several voices, called Figured, the invention of recent centuries: the same is the proportion of the Harmonies which individual Planets mark out to the Harmonies of joined ones.
 Accordingly, in Chapters V and VI henceforth, the individual planets will be compared with the Choral Music of the ancients, and its properties will be shown in the motions of the planets: while in the following chapters, the joined planets will be demonstrated to match modern figured Music.

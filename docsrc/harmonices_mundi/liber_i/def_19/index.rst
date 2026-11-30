@@ -2,15 +2,13 @@
 :canonical_id: I.Def. XIX
 :order: 20
 :folio: harmonices_mundi:0030
+:folios: harmonices_mundi:0030
 
 .. _hm-liber-i-def_19-en:
 .. _hm-liber-i-def_19:
 
 Definition XIX: Seventh Degree of Knowledge
 ===========================================
-
-.. folio:: harmonices_mundi:0030
-   :page: p. 12
 
 The **seventh, yet lower degree of knowledge** is when neither effect of two lines incommensurable with one another is expressible—neither the sum of their squares, nor their common Rectangle—yet both are still *Meson*.
 

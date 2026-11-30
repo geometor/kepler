@@ -15,10 +15,6 @@
       :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III — Congruentiae planae Bb–Ll
       :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
 
-   .. picture:: 0079.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabula aenea III — Figurae Bb–Ll (Lincii 1619, fol. 0079)
-      :caption: Vectorisatio calibrata (0079.g1.svg): Tabula aenea III — Congruentiae planae Bb–Ll (fol. 0079).
-
 | **TABULA AENEA III (ad fol. 54): Bb–Ll**
 | *Bb.* Stella Decangula cum Pentagonis inaequalibus et Decagonis vacuis hiulcis (Prop. XIX).
 | *Cc, Dd, Ee.* Duo Trigoni, Tetragonus et Dodecagonus (Prop. XX.1).

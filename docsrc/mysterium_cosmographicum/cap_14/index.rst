@@ -1,7 +1,8 @@
 :layout: book
 :canonical_id: Cap. XIV
 :order: 15
-:folio: mysterium_cosmographicum:0059
+:folio: mysterium_cosmographicum:0057
+:folios: mysterium_cosmographicum:0057, mysterium_cosmographicum:0058, mysterium_cosmographicum:0059, mysterium_cosmographicum:0060, mysterium_cosmographicum:0061
 
 .. _mc-cap_14-en:
 .. _mc-cap_14:
@@ -9,37 +10,20 @@
 Chapter XIV: The Principal Aim of This Little Book, and the Astronomical Proof That These Five Bodies Lie Between the Orbs
 ===========================================================================================================================
 
-.. folio:: mysterium_cosmographicum:0057
-   :page: p. 47
-
 *The principal aim of this little book, and the astronomical proof that these five bodies lie between the orbs.*
 
-To come, therefore, to my principal design: it is well known that the paths of the planets are eccentric, and hence the opinion has been received among natural philosophers that the orbs obtain as great a thickness as is required for demonstrating the varieties of their motions. And up to this point, indeed, :person:`Copernicus <copernicus>` agrees with our philosophers. Yet now, going further, no small difference of opinion is discerned. For the natural philosophers judge that from the lowest
-
-.. folio:: mysterium_cosmographicum:0058
-   :page: p. 48
-
-surface of the lunar heaven all the way to the tenth sphere there is nothing empty of celestial orbs; rather, orb is always touched by orb, and the lowest surface of the upper is thoroughly joined with the highest surface of the lower. For if someone asks, for example, what the physical place of the heaven of Mars is, one answers: the inner surface of Jupiter. And in :person:`Ptolemy <ptolemy>`, and in the customary description of astronomy, they can perhaps maintain this plea, for the reason that there is no occasion and no means there for investigating the proportions of the orbs. For just as nobody easily contradicts those who have written about the new Indies if he has not himself surveyed those places, so an astronomer cannot refute the petty reasonings of the natural philosophers concerning the contact of the orbs if the experience of observations and the condition of his hypotheses have not carried him up into the heaven itself and between the orbs.
+To come, therefore, to my principal design: it is well known that the paths of the planets are eccentric, and hence the opinion has been received among natural philosophers that the orbs obtain as great a thickness as is required for demonstrating the varieties of their motions. And up to this point, indeed, :person:`Copernicus <copernicus>` agrees with our philosophers. Yet now, going further, no small difference of opinion is discerned. For the natural philosophers judge that from the lowest surface of the lunar heaven all the way to the tenth sphere there is nothing empty of celestial orbs; rather, orb is always touched by orb, and the lowest surface of the upper is thoroughly joined with the highest surface of the lower. For if someone asks, for example, what the physical place of the heaven of Mars is, one answers: the inner surface of Jupiter. And in :person:`Ptolemy <ptolemy>`, and in the customary description of astronomy, they can perhaps maintain this plea, for the reason that there is no occasion and no means there for investigating the proportions of the orbs. For just as nobody easily contradicts those who have written about the new Indies if he has not himself surveyed those places, so an astronomer cannot refute the petty reasonings of the natural philosophers concerning the contact of the orbs if the experience of observations and the condition of his hypotheses have not carried him up into the heaven itself and between the orbs.
 
 Now, however, from the hypotheses of Copernicus and from that motion of the Earth it follows that there is no interval between neighboring orbs that does not exceed the eccentricity of either orb by many parts. And take an example of this matter from the orbs of Earth and Venus—those very ones, namely, that stand least far apart from each other. In parts of which the mean distance of Earth from the center of the universe is 60, the mean distance of Venus from the same is :math:`43\frac{1}{6}`. *(Margin: Copern. Bk. 5, ch. 21, 22; and below in the Table.)* The difference is :math:`16\frac{5}{6}` minutes. Now Earth at perigee approaches Venus by :math:`2\frac{1}{2}` minutes; Venus advances to meet her at apogee likewise by :math:`2\frac{1}{2}` minutes, a sum of 5 minutes. Therefore by twelve remaining minutes these two bodies stand apart even when they are nearest to each other. And if someone asserts that this intermediate space is filled by their own orbs carrying the nodes and circles of latitude, let him consider that those offices can also be performed by far thinner orbs than such as would fill so great a gap, and that nature is not to be burdened with the monstrous bulk of such enormous orbs. Although, in truth, all of Copernicus's hypotheses are so arranged, so fitted, and so serve one another, that we scarcely seem to need any orb wandering beyond the planet's path in order to render the motions. Yet grant that among neighboring planets the spaces are filled by these orbs: let us see, I pray, of what sort that space is. Since from the perigean distance of Jupiter to the apogean distance of Mars a space is reckoned twice as long as from Mars himself to the center of the universe (for Jupiter's distance is triple that of Mars), shall so huge a space, twice as thick as all of Mars, be filled with such portentous orbs merely for varying tiny motions to the senses in longitude and latitude?
 
-.. folio:: mysterium_cosmographicum:0060
-   :page: p. 49
-
 What luxury of nature is this? How absurd? How useless? How little customary with her! And from this one may see that in Copernicus no orb is touched by another, but vast intervals are left between the systems, certainly full of celestial air, yet belonging to neither of the neighboring systems. By this plate *(Margin: Here belongs the Fifth Table)* I set before your eyes the magnitudes of the orbs and of the interstices according to their true proportions, as expressed from the numbers by Copernicus.
-
-.. folio:: mysterium_cosmographicum:0059
-   :page: Tabella IIII (ad p. 49)
 
 .. container:: kepler-plate-pair
 
    .. picture:: 0059.g1.png
       :alt: Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)
       :caption: Tabella IIII archival scan (Tübingen 1596, p. 49, fol. 0059): Planetary orb thicknesses and polyhedral intervals.
-
-   .. picture:: 0059.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)
-      :caption: Calibrated vectorization (0059.g1.svg): Tabella IIII archival scan (Tübingen 1596, p. 49, fol. 0059): Planetary orb thicknesses and polyhedral intervals.
+      :class: archival-plate
 
 *TABLE IV. Showing the true amplitude of the celestial orbs and of the interstices, according to the numbers and teaching of Copernicus.*
 
@@ -90,11 +74,6 @@ Now, since at the beginning I professed to give the causes of these spaces from 
 
 Now if the lunar system be reckoned into the thickness of the terrestrial orb, then if the lowest surface of the terrestrial orb, comprehending the Moon also, is 1000, the highest of Venus in Copernicus is 847. And the highest margin of the terrestrial orb with the Moon is 801, if the lowest of ♂ has 1000. Here I would have you look back repeatedly to the table of the second chapter, namely to a representation of this interposition of whatever sort.
 
-Behold these parallel numbers close to one another: those of Mars and Venus are the very same, those of Earth and Mercury are not very different, and those of Jupiter alone disagree immoderately—though at
-
-.. folio:: mysterium_cosmographicum:0061
-   :page: p. 50
-
-so great a distance nobody should wonder at it. And in Mars and Venus, neighbors to the orb of Earth, you see how great a difference the tiny orb of the Moon produces when reckoned into the thickness of the terrestrial orb—yet that tiny orb scarcely equals :math:`3'` minutes, in parts of which the orb of Earth has 60.
+Behold these parallel numbers close to one another: those of Mars and Venus are the very same, those of Earth and Mercury are not very different, and those of Jupiter alone disagree immoderately—though at so great a distance nobody should wonder at it. And in Mars and Venus, neighbors to the orb of Earth, you see how great a difference the tiny orb of the Moon produces when reckoned into the thickness of the terrestrial orb—yet that tiny orb scarcely equals :math:`3'` minutes, in parts of which the orb of Earth has 60.
 
 From this you can gather how easily it would have been noticed, and how great an inequality of numbers would have appeared, if these things were being attempted against the nature of the heaven—that is, if God himself in Creation had not had regard to these proportions. Certainly this cannot be by chance, that the proportions of the bodies are so near to these intervals: both for other reasons and most of all because the order of the intervals is the very same which I assigned to the bodies above among the best intervals; see Chapter 3. For even though 635 differs from 577, yet it is nearer to none than to this very one.

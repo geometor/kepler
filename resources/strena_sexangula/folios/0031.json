@@ -15,7 +15,9 @@
         496,
         424
       ],
-      "caption": "Planar sphere-packing woodcut: Square order (A) above Triangular close-packed order (B) (p. 9, fol. 0031)."
+      "caption": "Planar sphere-packing woodcut: Square order (A) above Triangular close-packed order (B) (p. 9, fol. 0031).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

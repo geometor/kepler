@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XIV
 :order: 2
 :folio: harmonices_mundi:0068
+:folios: harmonices_mundi:0068
 
 .. _hm-liber-ii-prop_14-la:
 
 Propositio XIV — Angulorum Planorum Non Pauciores Quam Terni in Plano Congruunt
 ===============================================================================
-
-.. folio:: harmonices_mundi:0068
-   :page: p. 50
 
 .. rst-class:: latin-source
 

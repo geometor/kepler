@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.3.1 (2026-11-30)
+------------------
+
+* **changed**:
+
+  * **Curated Inverted Renaissance Art Plates & Zero Sketch SVGs (``publish v0.9.0``)**: Retained and inverted all **31** curated Renaissance archival plates, engravings, woodcuts, and movable-type musical scores across *Mysterium Cosmographicum* (7), *Strena Sexangula* (2), and *Harmonices Mundi* (22) to crisp white-on-black dark-theme plates (``:class: archival-plate``), promoted all **14** routine 2D geometric diagrams to vector-only ``.euclid-graphic`` SVGs in ``docsrc/`` (preserving all 45 original crops in ``resources/``), updated all three book hero cards to ``:media_style: dark-plate``, purged all **22** legacy Hough-line bitmap-trace sketch SVGs, replaced ``0074.g1.svg`` (Five Platonic Solids) and ``0085.g1.svg`` (Rhombic Dodecahedron & Triacontahedron) with genuine 3D projections rendered via ``geometor.polyhedra``, and replaced ``0239.g1.svg`` with an exact 2D mathematical star-polygon construction.
+  * **Footer Navigation Bar Folio Links & Unbroken Prose (``publish v0.10.0``)**: Removed all inline ``.. folio::`` directives across all 137 compiled units (``index.rst`` + ``la.rst``) and Latin title pages, restoring unbroken cross-folio prose and moving all source folio links into ``:folios:`` frontmatter rendered inside the Book Codex bottom navigation bar.
+
 0.3.0 (2026-11-29)
 ------------------
 

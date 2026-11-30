@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXXV
 :order: 36
 :folio: harmonices_mundi:0040
+:folios: harmonices_mundi:0040
 
 .. _hm-liber-i-prop_35-la:
 
 Propositio XXXV — De Latere & Area Tetragoni
 ============================================
-
-.. folio:: harmonices_mundi:0040
-   :page: p. 22
 
 .. rst-class:: latin-source
 

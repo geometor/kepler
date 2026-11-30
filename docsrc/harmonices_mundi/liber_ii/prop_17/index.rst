@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XVII
 :order: 5
 :folio: harmonices_mundi:0069
+:folios: harmonices_mundi:0069
 
 .. _hm-liber-ii-prop_17-en:
 .. _hm-liber-ii-prop_17:
 
 Proposition XVII: Odd-Sided Figures with Two Neighboring Species
 ================================================================
-
-.. folio:: harmonices_mundi:0069
-   :page: p. 51
 
 **Proposition XVII.**
 

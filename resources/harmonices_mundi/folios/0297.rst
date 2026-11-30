@@ -17,10 +17,6 @@ Est igitur in coelo duplici via, & in duobus quasi generibus cantus, expressa sc
       :alt: Archival 1619 woodcut comparing planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205, fol. 0297)
       :caption: Editio princeps (Lincii 1619, Lib. V, p. 205, fol. 0297): Scalae harmonicae planetarum (*In motibus caelorum sic* et *Per sectiones Harmonicas sic*) cum chordarum numeris 2160–864.
 
-   .. picture:: 0297.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205, fol. 0297)
-      :caption: Vectorisatio calibrata (0297.g1.svg): Scalae harmonicae in cantu duro et molli cum numeris 2160–864.
-
 Nam sicut in Musica se habet 2160 ad 1800. vel 6 ad 5. sic in illo systemate, quod coelum exprimit, se habent 1728 ad 1440, scilicet etiam ut 6 ad 5. & sic de caeteris plerisque
 
 | 2160 ad 1800. 1620. 1440. 1350. 1080.

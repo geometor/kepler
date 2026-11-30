@@ -3,21 +3,16 @@
 :canonical_id: III.Cap. XI
 :order: 12
 :folio: harmonices_mundi:0147
+:folios: harmonices_mundi:0147, harmonices_mundi:0148, harmonices_mundi:0149
 
 .. _hm-liber-iii-cap_11-la:
 
 Caput XI — De Compositione Systematum Majorum & Corollaria Arithmetica
 ======================================================================
 
-.. folio:: harmonices_mundi:0147
-   :page: p. 57
-
 .. rst-class:: latin-source
 
 Etsi unius hominis vox plerunque intra unius octavae systema vertitur, plurium tamen Melodiarum concentus docet octavas plures contiguas ordinare. Veteres igitur numerorum affectionibus omnia definientes, Diapason epidiapente Numeris 1. 2. 3., systema perfectum definiverunt : nobis supra sectiones harmonicae singulae singula reddiderunt systemata, quorum erat maximum Disdiapason-epidiapente, numeris 1. 5. 6. Etsi nostris Componistis, ut vocant, limes nullus est positus, dum Melodias concinentes multiplicant : quod etiam Creator Deus, in contemperatione motuum coelestium praeivit, Systemate facto ex septem diapason, & eo amplius. Veruntamen quia hic componimus systema, ut omnes omnino consonantias speculemur, perfectas, imperfectas ; ad hoc opus sufficiunt nobis duo diapason in unum composita intervallum, quod etiam :person:`Ptolemaeus <ptolemy>` perfectum systema appellavit, in hunc, qui sequitur modum. [#f_0148_staff]_
-
-.. folio:: harmonices_mundi:0148
-   :page: p. 58
 
 Nostra scala Musica, quae nihil est aliud quam Systema Musices nostrae Maximum, complectitur duo diapason & unam sextam ; quam huc apponam, comparatam cum systemate veterum, & appellationibus chordarum graecis.
 
@@ -180,9 +175,6 @@ Hic non lineae tantum sed etiam intervalla interlineas singula significant singu
 
 De caeteris partibus Musices hodiernae agere non est instituti mei ; nihil enim pertinet ad naturam Intervallorum, quae sit Notarum mensura, varietas, proportio Modorum, Pausae & similia.
 
-.. folio:: harmonices_mundi:0149
-   :page: p. 59
-
 Corollaria Arithmetica & Mechanica.
 -----------------------------------
 
@@ -191,10 +183,7 @@ Corollaria Arithmetica & Mechanica.
    .. picture:: 0149.g1.png
       :alt: Archival 1619 three-column monochord arithmetic division table (Harmonices Mundi Book III, p. 59, fol. 0149)
       :caption: Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
-
-   .. picture:: 0149.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Corollaria Arithmetica & Mechanica monochord division table (Harmonices Mundi Book III, p. 59, fol. 0149)
-      :caption: Vectorisatio calibrata (0149.g1.svg): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
+      :class: archival-plate
 
 *Multiplicatio longitudinis chordae gggg exprimit chordas undecim.*
 

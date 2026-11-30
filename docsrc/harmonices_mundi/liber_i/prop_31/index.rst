@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XXXI
 :order: 32
 :folio: harmonices_mundi:0038
+:folios: harmonices_mundi:0038
 
 .. _hm-liber-i-prop_31-en:
 .. _hm-liber-i-prop_31:
 
 Proposition XXXI: Composite Classes from Products of Distinct Odd Primes
 ========================================================================
-
-.. folio:: harmonices_mundi:0038
-   :page: p. 20
 
 **Numbers of sides that are the least multiples of two Primes (the binary excepted) individually create individual Classes of Figures.**
 

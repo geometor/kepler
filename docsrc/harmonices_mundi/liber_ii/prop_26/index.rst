@@ -2,15 +2,13 @@
 :canonical_id: Prop. XXVI
 :order: 15
 :folio: harmonices_mundi:0084
+:folios: harmonices_mundi:0084, harmonices_mundi:0081
 
 .. _hm-liber-ii-prop_26-en:
 .. _hm-liber-ii-prop_26:
 
 Proposition XXVI: The Two Regular Star Polyhedra and Two Semisolid Star Congruences
 ===================================================================================
-
-.. folio:: harmonices_mundi:0084
-   :page: p. 60
 
 **Proposition XXVI.**
 
@@ -22,15 +20,9 @@ The octagonal and decagonal stars, on the other hand—by the sides of their ray
 
 They are called *most perfect* congruences—the former solid, the latter semisolid—because Definition VI of this book applies to them as regards solidity; while to the planes themselves applies the definition of a perfect figure, which is the second in Book I, namely they are perfect secondarily. Nor do we speak absurdly in calling a semisolid *most perfect*, because we intimate that something is begun to which not Definition IX or X, but Definition VI would apply, if it could be completed.
 
-.. folio:: harmonices_mundi:0081
-   :page: Plates Ss & Tt
-
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g2.png
       :alt: Archival 1619 copperplate Plates Ss and Tt showing the Small and Great Stellated Dodecahedra
       :caption: Archival scan (Linz 1619, Lib. II, fol. 0081): Kepler's Small (Ss) and Great (Tt) Stellated Dodecahedra.
-
-   .. picture:: 0081.g2.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 copperplate Plates Ss and Tt showing the Small and Great Stellated Dodecahedra
-      :caption: Calibrated vectorization (0081.g2.svg): Archival scan (Linz 1619, Lib. II, fol. 0081): Kepler's Small (Ss) and Great (Tt) Stellated Dodecahedra.
+      :class: archival-plate

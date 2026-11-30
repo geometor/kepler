@@ -2,6 +2,7 @@
 :canonical_id: I.Prop. XXXIX
 :order: 40
 :folio: harmonices_mundi:0043
+:folios: harmonices_mundi:0043, harmonices_mundi:0044, harmonices_mundi:0045
 
 .. _hm-liber-i-prop_39-en:
 .. _hm-liber-i-prop_39:
@@ -9,13 +10,7 @@
 Proposition XXXIX: The Regular Dodecagon and Star Dodecagram
 ============================================================
 
-.. folio:: harmonices_mundi:0043
-   :page: p. 25
-
 **The sides of a Dodecagon and of its namesake Star—that is, the chord subtending five twelfth parts of the circle—can be constructed Geometrically, and when inscribed in the same circle they are knowable: singly in the eighth degree of nobler cognition, and jointly in the fifth degree; while the Plane (area) of the Dodecagon is Expressible.**
-
-.. folio:: harmonices_mundi:0044
-   :page: p. 26
 
 Let the Dodecagon be :math:`BMHLCKGQDPFN`, and the Dodecagonal star :math:`BKFLDMGNCPHQB`.
 
@@ -28,8 +23,5 @@ The Names of this compounded line :math:`PH` and diminished line :math:`HL` are 
 The binomial :math:`PH` is also compounded of :math:`PR`, the side of the square, and :math:`RH`, the side of the Dodecagon; yet it is not called a Binomial on account of this composition, because by Euclid X.42, besides one point—which here was :math:`S`—no other point can be given that divides it into its Names.
 
 And since :math:`HO, LP` are Expressible in length, the rectangle under them—that is, under :math:`LH, HP`—will be Expressible, and the sum of the squares of :math:`LH, HP` is likewise Expressible, being equal to the square of :math:`LP`. Therefore on this account :math:`LH, HP` taken together stand in the fifth degree of knowledge. Nor when joined do they create anything new, nor again a Binomial or Apotome: for :math:`LH` added to :math:`HP` produces a line Expressible in power only—namely one whose square is three-halves of the square of :math:`LP`—while :math:`LH` (or :math:`HR`) subtracted from :math:`HP` constitutes again a line Expressible in power, :math:`PR`, the side of the square, whose square is half the square of :math:`LP`.
-
-.. folio:: harmonices_mundi:0045
-   :page: p. 27
 
 And since the Area of the Dodecagon consists of :math:`12` Triangles, of which :math:`LAC` is one, while in the Expressible rectangle :math:`LHPD` four of them—that is, one Third of the whole Area—are contained, therefore the whole area is also Expressible, namely as much as :math:`HO` multiplied into :math:`LP` three times creates. Thus the Area is Three-Quarters of the square of the diameter, or the Arithmetic Mean between the Tetragon circumscribed about the circle and the Tetragon inscribed in the same—just as the Area of the Octagon is the Geometric Mean between them.

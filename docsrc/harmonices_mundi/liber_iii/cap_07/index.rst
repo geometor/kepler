@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. VII
 :order: 8
 :folio: harmonices_mundi:0134
+:folios: harmonices_mundi:0134, harmonices_mundi:0135, harmonices_mundi:0136
 
 .. _hm-liber-iii-cap_07-en:
 .. _hm-liber-iii-cap_07:
 
 Chapter VII: Proportions of the Eight Diatonic Notes of an Octave
 =================================================================
-
-.. folio:: harmonices_mundi:0134
-   :page: p. 44
 
 **Chapter VII.**
 
@@ -22,12 +20,7 @@ There remain in both genera of song two pairs of thirds, one minor and one major
 
 First let us see into what melodic intervals they can be divided, and then in what order each is to be placed.
 
-Now Nature teaches plainly enough that, if we can divide them into the same elements out of which we have seen the fourth (*diatessaron*)
-
-.. folio:: harmonices_mundi:0135
-   :page: p. 45
-
-consonances to be composed, we ought not to use others of which Nature shows no examples. Arithmetic therefore teaches that 4:5 consists of 8:9 and 9:10, and likewise 5:6 of 8:9 and 15:16. Behold the very same melodic intervals as before.
+Now Nature teaches plainly enough that, if we can divide them into the same elements out of which we have seen the fourth (*diatessaron*) consonances to be composed, we ought not to use others of which Nature shows no examples. Arithmetic therefore teaches that 4:5 consists of 8:9 and 9:10, and likewise 5:6 of 8:9 and 15:16. Behold the very same melodic intervals as before.
 
 Now unless you place the major tone at the bottom of each lower third, there cannot be a single common string in both genera of song. For if in soft song you cannot place the major tone at the bottom, you must put the semitone 15:16 there, since these two alone lie within the undivided interval 5:6. In hard song, on the contrary, the minor tone would have to be placed at the bottom, because that undivided consonance, namely the major third, does not contain the semitone which beforehand in soft song would have had to be placed at the bottom; thus two strings would arise, of which the longer would form a semitone with the longest string for soft song, and the other a major tone for hard song.
 
@@ -57,9 +50,6 @@ Therefore the eight strings are set forth by these numbers, reduced to the same 
 | I.               | 144 (or 720)     |             |                    | 36        |
 +------------------+------------------+-------------+--------------------+-----------+
 
-.. folio:: harmonices_mundi:0136
-   :page: p. 46
-
 **In hard song.**
 
 .. container:: kepler-plate-pair
@@ -67,10 +57,7 @@ Therefore the eight strings are set forth by these numbers, reduced to the same 
    .. picture:: 0136.g1.png
       :alt: Archival 1619 table In cantu duro showing pitches I–VIII, staff notation, string lengths 360–720, and upper/lower fourths (Harmonices Mundi Book III, p. 46)
       :caption: Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).
-
-   .. picture:: 0136.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 table In cantu duro showing pitches I–VIII, staff notation, string lengths 360–720, and upper/lower fourths (Harmonices Mundi Book III, p. 46)
-      :caption: Calibrated vectorization (0136.g1.svg): Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).
+      :class: archival-plate
 
 You see expressed in least numbers not only the proportions of all eight lengths, but also of the four highest and the four lowest in smaller numbers; and especially of the three highest and the three lowest, concerning whose middle ones and their numbers a controversy stands between me and the authorities in this chapter. For VII in both genera of song is 405, and II in both is 640.
 

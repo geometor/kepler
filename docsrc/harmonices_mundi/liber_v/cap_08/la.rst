@@ -3,14 +3,12 @@
 :canonical_id: V.Cap. VIII
 :order: 8
 :folio: harmonices_mundi:0305
+:folios: harmonices_mundi:0305
 
 .. _hm-cap_08-la:
 
 Caput VIII — Quatuor Vocum Coelestium Officia in Cantu Sphaerarum
 =================================================================
-
-.. folio:: harmonices_mundi:0305
-   :page: p. 213
 
 .. rst-class:: latin-source
 

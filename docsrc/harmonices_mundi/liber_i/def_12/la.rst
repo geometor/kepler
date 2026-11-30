@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XII
 :order: 13
 :folio: harmonices_mundi:0027
+:folios: harmonices_mundi:0027
 
 .. _hm-liber-i-def_12-la:
 
 Definitio XII — Primus Scientiae Gradus
 =======================================
-
-.. folio:: harmonices_mundi:0027
-   :page: p. 9
 
 .. rst-class:: latin-source
 

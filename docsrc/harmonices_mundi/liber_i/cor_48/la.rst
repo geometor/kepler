@@ -3,14 +3,12 @@
 :canonical_id: I.Cor. XLVIII
 :order: 49
 :folio: harmonices_mundi:0063
+:folios: harmonices_mundi:0063
 
 .. _hm-liber-i-cor_48-la:
 
 Corollarium XLVIII — Quatuor Classes Figurarum Scibilium
 ========================================================
-
-.. folio:: harmonices_mundi:0063
-   :page: p. 45
 
 .. rst-class:: latin-source
 

@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XL
 :order: 41
 :folio: harmonices_mundi:0045
+:folios: harmonices_mundi:0045
 
 .. _hm-liber-i-prop_40-la:
 
 Propositio XL — De Figura Viginti Quatuor Laterum
 =================================================
-
-.. folio:: harmonices_mundi:0045
-   :page: p. 27
 
 .. rst-class:: latin-source
 

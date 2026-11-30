@@ -3,23 +3,18 @@
 :canonical_id: I.Prop. XLI
 :order: 42
 :folio: harmonices_mundi:0045
+:folios: harmonices_mundi:0045, harmonices_mundi:0046
 
 .. _hm-liber-i-prop_41-la:
 
 Propositio XLI — De Decagono & Stella Decagonica
 ================================================
 
-.. folio:: harmonices_mundi:0045
-   :page: p. 27
-
 .. rst-class:: latin-source
 
 Latera Decagoni & stellae decagonicae, seu subtensa tribus decimis partibus Circuli, descriptionem habent Geometricam ex angulis, inscriptionemque in circulum; suntque scibilia, seorsim quidem singula Gradu octavo scientiae, juncta vero, gradu quinto; & cum semidiametro juncta, gradu quarto.
 
 *Sit Decagonus BCDEFGHIKL, & stella ejus BEHLDGKCFIB. Cum ergo sint anguli decem, figurae planum erit compositum ex decem triangulis coeuntibus in centro A, quale unum est FAG. Distributa igitur quatuor rectorum summa, quae est circa unum A punctum, in decem illorum triangulorum vertices, veniunt singulis 4. decimae vel 2. quintae unius recti. Atqui summa trium angulorum hujus trianguli, est 10 quintae id est 2. Recti; hinc igitur ablato verticali ad A 2. quintis, relinquitur duobus ad basim 8. quintae: & cum sint aequales; singulis igitur 4. quintae Ita quilibet ad basin duplus est anguli ad verticem. Hoc est vinculum demonstrationis sequentis.*
-
-.. folio:: harmonices_mundi:0046
-   :page: p. 28
 
 *Secto enim angulo AFG in duas partes aequales, per FO lineam, per 9. primi Euclidis; erunt AFO, OFG inter se aequales, & quilibet 2. quintae Recti; uterque igitur ipsi FAO aequalis. Quare per 3. sexti Euclidis, ut AF ad FG, sic AO ad OG.*
 

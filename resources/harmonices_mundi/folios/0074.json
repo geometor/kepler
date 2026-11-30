@@ -5,7 +5,7 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "woodcut",
       "file": "0074.g1.png",
       "svg_file": "0074.g1.svg",
       "bbox": [
@@ -14,7 +14,9 @@
         781,
         1248
       ],
-      "caption": "Archival scan (Linz 1619, Lib. II, p. 58, fol. 0074): Solid-angle closure diagrams."
+      "caption": "Archival scan (Linz 1619, Lib. II, p. 58, fol. 0074): Solid-angle closure diagrams.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

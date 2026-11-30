@@ -15,7 +15,9 @@
         297,
         1175
       ],
-      "caption": "Six circle-inscribed regular and star polygons illustrating planetary aspects (Cap. XII, p. 42, fol. 0052)."
+      "caption": "Six circle-inscribed regular and star polygons illustrating planetary aspects (Cap. XII, p. 42, fol. 0052).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXIII
 :order: 24
 :folio: harmonices_mundi:0031
+:folios: harmonices_mundi:0031
 
 .. _hm-liber-i-prop_23-la:
 
 Propositio XXIII — Exclusio Bigarum Inutilium
 =============================================
-
-.. folio:: harmonices_mundi:0031
-   :page: p. 13
 
 .. rst-class:: latin-source
 

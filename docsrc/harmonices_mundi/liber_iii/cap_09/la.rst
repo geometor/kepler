@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. IX
 :order: 10
 :folio: harmonices_mundi:0140
+:folios: harmonices_mundi:0140, harmonices_mundi:0141, harmonices_mundi:0142, harmonices_mundi:0143, harmonices_mundi:0144
 
 .. _hm-liber-iii-cap_09-la:
 
 Caput IX — De Diagrammate, Lineis, Notis & Scala Musica
 =======================================================
-
-.. folio:: harmonices_mundi:0140
-   :page: p. 50 [impr. 47]
 
 .. rst-class:: latin-source
 
@@ -19,9 +17,6 @@ Non sine lite res est ; sed sequor ego rationes necessarias. Musici nostrae aeta
 Hoc pacto 4. lineae transversae cum tribus intervallis, denotant 7. chordas, & 5. lineae cum 4. intervallis, chordas novem. Deinde exprimunt voces canori Systematis vel Notis peculiaribus, [#f_0140_m3]_ suo quamlibet loco diagrammatis ; quae Notae simul temporis mensuram innuunt, vel literis alphabeti primis septem, vel denique sex syllabis, *ut, re, mi, fa, sol, la,* vel ut hodie Belgae, septem istis, *Bo, ce, di, ga, lo, ma, ni.*
 
 Nam quia cantus genera duo sunt, durum & molle, quorum ab una communi voce ima inceptorum, haec est differentia, quod tertia & sexta in duro cantu, sunt una diesi altiores quam in molli ; chordae itaque, tertia & sexta, non possunt manere stabiles in utroque cantu, [#f_0140_m4]_ sed oportet illas vel geminas facere in instrumentis & organis, ut factum in numeris, fine Cap. VII. vel tactu variare, ut credo factum olim in lyra & syringibus. Eadem de Diagrammate & voce humana sunt dicenda. Cum enim pro utriusque generis octavis ab eadem radice surgentibus unum solum diagramma fiat, inque eo tantum octo loca, octo sonorum indices; ab utroque vero genere cantus in unam octavam coacerventur principales chordae decem, per cap. VII. omnivariae vero tredecim, per Cap. VIII : fit ut duo soni, Diesi vel Limmate distantes, pingantur eodem diagrammatis loco, seu is linea sit, seu interlineare intervallum : quia dieses & limmata non canuntur deinceps, ut Toni & semitonia ; qua de causa etiam nolui illas, cum aliquibus, semitonia minora dicere. Hac igitur de causa praefigendae fuere lineis & intervallis, chordarum imaginibus, certae Notae, ex quibus cantus durus a molli internosceretur, constaretque locus semitonii, sive ordinarii, seu etiam caeterorum, ex tonis majoribus abscissorum. Est & alia necessitas occultior, non ex diversitate Generum, sed in quolibet cantu, ex inaequalitate Tonorum majoris & minoris ; ut ii in diagrammatibus sint contra se distincti. Nam syllabas *Ut, Re, Mi,* necesse est esse generales & applicabiles tam majori quam minori Tono; quare utcunque satisfaciant hae denominationes, canere discentibus, & Organicis practicis : at Theoricis minime satisfaciunt. Ex hoc igitur officio hae literae, quando praefiguntur Diagrammatis, Claves appellari solent, quod sine iis, cantori non pateat ingressus in diagramma.
-
-.. folio:: harmonices_mundi:0141
-   :page: p. 51
 
 Eaedem vero literae etiam adhibentur in organis Musicis: inscribuntur enim manubriis plectorum in Tensis, aut Epistomiorum in inflatis, a qua inscriptione Manubria illa, privato jure Claves dicuntur, & ordo ipse, seu Systema ex Manubriis omnibus, Claviarium, *das Clavier*, & instrumenti genus Clavichordium ; quod chordae clavibus, hoc est manubriis foris depressis, plectrisque intus exsilientibus, pulsentur.
 
@@ -33,9 +28,6 @@ Deinde litera *C.* habet signum longe diversum quale sc: hic ad latus pictum : [
 
 Occurrit tamen & hoc, an non signum hoc ex usu vocis, Scala Musica, fuerit natum, cum figuram prae se ferat scalae : quasi principium Scalae Musicae notaverit, ubi ponebatur. An verius, prius ex litera *C.* scalae effigiem factam, postea ex hujus effigiei crebro usu, scalam dici ceptam, quod proprie diagramma erat ?
 
-.. folio:: harmonices_mundi:0142
-   :page: p. 52
-
 Cum vero locus non est literae *C.* in linea (quia olim ut plurimum lineae erant tantum quatuor.) tunc locus est literae *F.* [#f_0142_m1]_ in linearum una : quae scribitur in caeteris vocibus altioribus genuina sua nota, in Basso semicirculo recurvo cum duobus juxta punctis : quod signum puto inter initia, priusquam detorqueretur, fuisse graecum γ gamma minusculum, sic ut duo puncta addita significent Digamma, quia nostrum *F.* est Graecorum duplex Γ. Nam a Graecis defluxisse hanc rationem signandi sonos Systematis per literas Alphabeti, fidem facit Vincentius Galilaeus, prolatis Graecarum Cantilenarum exemplis antiquissimis. Et in confesso est, etiam simplex Graecum Γ, in latina nostra Musica locum invenisse ; ut jam dicetur.
 
 Haec igitur *F*, est altera signata clavis: signantur autem ambae juxta invicem, ubi commodi loci pro utraque occurrunt. Tertia est *G*, [#f_0142_m2]_ quae in vocibus altioribus exprimitur, cum ei locus est in linea. Signatur ex antiquo more etiam in ima linea diagrammatis. Nam scala Musica hodie incipit a voce Γ *ut*, seu *Gammut*, quae indicat *G* phthongum gravissimum: ut ita Digamma & Gamma, sint idem quod *F. & G.*
@@ -45,9 +37,6 @@ Sed & *b.* [#f_0142_m3]_ in molliscantus diagrammate pingitur insuper, ad discri
 Contra quando extraordinarie Semitonium statuitur loco toni, & Syllaba *Mi*, loco *Syllabae Fa*, tunc notae praemittitur litera *h.* [#f_0142_m4]_ aut signum ab ea derivatum. Nam veteres procul dubio sic pingebant ♮ ; at pro eo nos ♯ vel ※ ; quod Galilaeus idem lectori dicere velle existimat, quod olim Graeca vox diaschisma ; satis enim evidenter fissuram exprimit, & indicat nobis abscissiones semitoniorum, de quibus egimus capite praecedenti VIII.
 
 In Manubriis Tensorum Organorum non committimus hanc ambiguitatem cum litera *b.* loco sc. non suo. Nam primo omnes Claves seu manubria sonorum illorum, qui constituuntur abscissis semitoniis a tono, & qui augent numerum octonarium Systematis octavae ; & eminentia sunt, seu extantia supra manubria principalia plana ; & nigra colore ; deinde cuilibet nigrae Clavi inscribitur litera vicinae Clavis, sed caudata, ad distinctionem ; (excepto *h.* loco cujus *b.* simplex nigra clavi ponitur) & cauda significat vocem altiorem, ut *f. fe. g. ge. b. h. c. ce. d. de.* sed inter *f fe. g ge. c ce.* est limma, & inter *b h.* diesis, inter easdem sc. literas, sicut etiam earum binae voces in uno solo loco diagrammatis exprimuntur. At inter *d de.* est semitonium ; sic ut hae duae literae, licet eaedem, non tamen adscribantur loco eidem, sed succedentibus. Diesis vero est inter *de, e.* & competunt hae diversae literae in locum eundem : quae diversitas concedenda est mori antiquo, & usu mollienda. Denique inter *fe g, ge a, a b, h c, d de, ef.* sunt Semitonia. Itaque cautio hic est adhibenda, ne per analogiam aliquam ex scriptura eadem, de intervalli identitate quicquam praesumamus.
-
-.. folio:: harmonices_mundi:0143
-   :page: p. 53
 
 Illud etiam praecipue mirum, & condonandum similiter antiquo mori ; quod in nonnullis Clavichordiis & organis (in quibus continuantur octavae) cum propter identitatem consonantiae Diapason eaedem literae jure merito repetantur, non id tamen fit initio facto a prima *A*, sed a secunda *b.* Hic enim est ordo characterum. *C. D. E. F. G. A. b. c. d. e. f. g. a. bb. cc. dd. ee. ff. gg. aa. bbb. ccc. ddd. eee. fff. ggg. aaa. &c.*
 
@@ -60,9 +49,6 @@ Igitur veteres :person:`Aristotelis <aristotle>` tempore sic numerarunt chordas,
 Cumque affirmet :person:`Aristoteles <aristotle>`, inter Hypaten & Parhypaten interfuisse diesin (hoc est Platonicum semitonium, qui duobus tonis majoribus ablatis a Diatessaron, relinquebat 243. 256. quod appellavit Diesin) Ergo Hypate eadem erat, quam signamus litera *A.* Parhypate, quam litera *b.* signat. Ergo Lichanos (a digito indice sic dicta) est *c.* Mese vero est *d* : dictaque est hoc nomine, quod inter septem erat media, quo tempore septem solae erant chordae in Psalterio, & pro octava pulsabatur prima. Paramese habet literam *de.* vel *e:* hanc vetustiores omittebant, Trite literam *f*; dicta sic est, quod esset tertia in ordine ab acuto, sicut nos sextam dicimus a gravi *A.* Paranete signatur litera *g.* Et Nete quasi quae ultima tangatur a plectro deorsum tracto, redit ad literam *a.* Confirmat hanc distributionem & hoc, quod inter Neten & Mesen Diapente interfuisse dicitur.
 
 Tale autem Systema chordarum octo, non poterat aliter utrique generi cantus inservire, nisi vel tactu digiti abbreviarentur Parhypate *b.* & paramese *de.* ut fierent *h. e.* vel verticillis intenderentur in duro, aut remitterentur in molli cantu. Et hac occasione nata est distinctio phthongorum in stabiles & mobiles, [#f_0144_m1]_ ipsaque appellatio διέσεως, a remissione chordarum mobilium.
-
-.. folio:: harmonices_mundi:0144
-   :page: p. 54
 
 In compositione plurium Systematum Diapason, ratio veterum fuit intricatior ; illud tamen observandum, quod assumpserunt unam graviorem ipsa Hypate, quae ab hoc ipso Proslambanomenos [#f_0144_m2]_ est dicta. Hujus rei vestigium superest in Scala Musica, quam ediscunt nostri pueri, quae assumit infra literam latinam *A.* aliquam quae significat sonum graviorem, eum enim extra ordinem signat graeca litera Γ: sic enim incipit scala, *Gammut, Are,* &c.
 

@@ -15,7 +15,9 @@
         291,
         362
       ],
-      "caption": "Regular polyhedron circumsphere/insphere trigonometric derivation diagram (Cap. XIII, p. 44, fol. 0054)."
+      "caption": "Regular polyhedron circumsphere/insphere trigonometric derivation diagram (Cap. XIII, p. 44, fol. 0054).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

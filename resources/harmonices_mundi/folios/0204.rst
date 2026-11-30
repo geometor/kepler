@@ -13,7 +13,6 @@ aliam esse illorum subsistentiam, ne quidem in Mente, nisi ea ratione, qua caete
 
 Hujus igitur :person:`Procli <proclus>` philosophiam [#f_procli_philosophia]_ de speciebus rerum mathematicarum, quas ego terminos profiteor proportionis Harmonicae purae & secretae a sensilibus, operae precium est ex ejus libro 1. in Eucl: huc transcribere de verbo ad verbum.
 
-
 Sic ille: *Reliquum est, ut videamus, quaenam Subsistentia, seu Essentia debeat assignari Mathematicis Generibus & speciebus? Concedendumne sit, illa a sensilibus subsistentiam accipere, sive per abstractionem, ut mos est loquendi, sive per collectionem eorum, quae sunt per partes dispersa, in unam communem Rationem (seu definitionem) anne etiam ante haec, ipsis danda subsistentia, ut* :person:`Plato <plato>` *usurpat, & universitatis rerum progressio demonstrat?*
 
 *Primum itaque, si affirmamus, species Mathematicas* [#f_species_mathematica]_ *a sensilibus constitui, dum Anima a Trigonis aut Circulis materialibus, speciem circularem aut Trigonicam, secundaria quadam genitura, in seipsa format, : quaero un-*

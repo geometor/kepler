@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "score",
       "file": "0133.g1.png",
-      "svg_file": "0133.g1.svg",
+      "svg_file": "",
       "bbox": [
         96,
         1200,
         1574,
         1582
       ],
-      "caption": "Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis."
+      "caption": "Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

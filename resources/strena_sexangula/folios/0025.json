@@ -6,7 +6,7 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "ornament",
+      "type": "woodcut",
       "file": "0025.g1.png",
       "bbox": [
         126,
@@ -14,7 +14,9 @@
         1228,
         266
       ],
-      "caption": "Ornamental woodcut headpiece opening the 1611 dedication to Johann Matth\u00e4us Wackher von Wackenfels (p. 3, fol. 0025)."
+      "caption": "Ornamental woodcut headpiece opening the 1611 dedication to Johann Matthäus Wackher von Wackenfels (p. 3, fol. 0025).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

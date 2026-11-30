@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. II
 :order: 3
 :folio: harmonices_mundi:0112
+:folios: harmonices_mundi:0112, harmonices_mundi:0113, harmonices_mundi:0114, harmonices_mundi:0115, harmonices_mundi:0116, harmonices_mundi:0117, harmonices_mundi:0118
 
 .. _hm-liber-iii-cap_02-en:
 .. _hm-liber-iii-cap_02:
 
 Chapter II: The Seven Harmonic Sections of a Vibrating String
 =============================================================
-
-.. folio:: harmonices_mundi:0112
-   :page: p. 22
 
 **Chapter II.**
 
@@ -36,9 +34,6 @@ The mean of this section—musically (that is, consonantly) proportioned—is ei
 
 The section of a string into two equal parts is harmonic.
 
-.. folio:: harmonices_mundi:0113
-   :page: p. 23
-
 *For since equal parts emit the same sound under any single tension, by Axiom II, while the whole is double each part, it therefore sounds identically consonant with either of them, by Prop. I. Thus there are three consonances; hence, by definition, the string is divided harmonically.*
 
 **PROPOSITION X.**
@@ -62,9 +57,6 @@ The section of a string into two parts in quadruple ratio to one another is harm
 
 *For since the parts are in quadruple ratio, they sound identically consonant with one another, by Prop. III. And since 1 and 4 make 5, part 1 is consonant with the whole 5, by Axiom I and the said Corollary. Wherefore the whole 5 also sounds consonant with 4, the quadruple of part 1, by Prop. IV.*
 *Thus three consonances arise. Therefore, etc.*
-
-.. folio:: harmonices_mundi:0114
-   :page: p. 24
 
 **PROPOSITION XIII.**
 
@@ -90,9 +82,6 @@ The section of a string into two parts in sesquialter ratio (3:2) to one another
 The section of a string into two parts in superbipartient-third ratio, or 5 to 3, to one another is harmonic.
 
 *For since the ratio of part 3 to remainder 5 is the same as that of a consonant remainder 3 to the whole 5, by the Corollary, therefore by Axiom V our part 3 will also sound consonant with our remainder 5. And since part 3 with remainder 5 makes the whole 8, by the Corollary part 3 will sound consonant with the whole 8.*
-
-.. folio:: harmonices_mundi:0115
-   :page: p. 25
 
 *Finally, since remainder 5 stands to half of the whole 8 (which is 4) as the whole circle 5 to the consonant remainder 4, or to a fourth part of the whole 8 (which is 2) as the whole circle 5 to the consonant part 2, by the Corollary, our remainder will also sound consonant with the whole 8, by Prop. VII. Here too three consonances arise; therefore it is harmonic.*
 
@@ -123,9 +112,6 @@ in which either the whole or one of the parts acquires a number of shares proper
 
 *This is proved like XVI. For of the three ratios of three terms, at least two become dissonant, contrary to the foregoing Definition.*
 
-.. folio:: harmonices_mundi:0116
-   :page: p. 26
-
 Here are three examples: in the first, the greater part is seven eighths; in the last, the lesser is one ninth; in the middle, the whole takes seven parts—all dissonant.
 
 *Places marked thus cannot be expressed by the usual notes of music.*
@@ -149,9 +135,6 @@ I. The harmonic sections of a single string are seven in number, and no more.
 II. The propagation of numbers that are the marks of the sections takes place in this way: at the start the whole is set in the form of a fraction, namely unity above as numerator and unity below as denominator;
 then each number separately is placed above, and the sum of both on either side below, so that from any single fraction two branches spring forth, until from the sum there arises a number marking an unconstructible figure.
 
-.. folio:: harmonices_mundi:0117
-   :page: p. 27
-
 These seven sections of a string I first discovered with hearing as my guide—just as many, indeed, as there are harmonies no greater than a single octave; afterward, not without toil, I unearthed the causes both of the individual sections and of their total number from the deepest springs of geometry.
 Let the curious reader read what I wrote about these sections twenty-two years ago in the *Mysterium Cosmographicum*, Chapter XII, and weigh how I was mistaken in that place concerning the causes of the sections and harmonies, wrongly striving to derive their number and ratios from the number of the five regular solid bodies;
 whereas the truth is rather this: both the five solid figures and the musical harmonies and string sections share a common origin in the regular plane figures. And Ptolemy's *Harmonics* with Porphyry's commentary, which I mentioned in that cited passage, I later obtained in manuscript through the generosity of Johann Georg Herwart, Chancellor of Bavaria;
@@ -162,11 +145,6 @@ next, the cause had to be found why, though these sections came from figures, th
 And individual chapters had their own concise safeguards, any one of which kept me occupied for a long time. Let Prop. V serve as an example, which last of all, when I was already copying out the work, I saw must be added—something I had hitherto overlooked. For unless that too stood among the principles,
 and if, for instance, seven twentieths were fit to establish a harmony merely because they are constructible through three twentieths (with which they make a semicircle), then seven tenths and five sevenths, and therefore two sevenths and one seventh, would be proved to make harmonies—which both our ears and our axioms reject in every way.
 
-Therefore, even by the sole testimony of my cited book *Mysterium Cosmographicum*, hearing is sufficiently armed against the slanders of sophists
-
-.. folio:: harmonices_mundi:0118
-   :page: p. 28
-
-who would dare detract from the trustworthiness of the ears regarding such minute divisions and the subtlest discernment of concords; for the reader sees that at that time I followed the testimony of the ears
+Therefore, even by the sole testimony of my cited book *Mysterium Cosmographicum*, hearing is sufficiently armed against the slanders of sophists who would dare detract from the trustworthiness of the ears regarding such minute divisions and the subtlest discernment of concords; for the reader sees that at that time I followed the testimony of the ears
 in establishing the number of sections, while I was still laboring over their causes; nor did I do here what the ancients did, who advanced a little way by the judgment of the ears, then soon spurned their guides, followed an erroneous reason for the rest of the journey, and ordered their ears, dragged as it were by force, to grow wholly deaf.
 For greater assurance, however, below in Chapter VIII of this book I have taken care that anyone may have ready means to consult his own hearing on these and other divisions of a string, and weigh their testimony—so that he may be certain that what we investigate rests on the surest experience of the senses, not forged by my whim (a fault of which the Pythagoreans stand partly guilty) nor thrust forward as truth.

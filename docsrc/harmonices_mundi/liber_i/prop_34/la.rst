@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXXIV
 :order: 35
 :folio: harmonices_mundi:0040
+:folios: harmonices_mundi:0040
 
 .. _hm-liber-i-prop_34-la:
 
 Propositio XXXIV — Bisectio Circuli per Diametrum
 =================================================
-
-.. folio:: harmonices_mundi:0040
-   :page: p. 22
 
 .. rst-class:: latin-source
 

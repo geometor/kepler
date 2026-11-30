@@ -19,10 +19,6 @@
       :alt: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Woodcuts of truncated Archimedean solids numbered 1 through 7
       :caption: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Corpora Archimedea truncata 1–7 (1. Cubus Truncus, 2. Truncum Tetraëdron, 3. Truncum Dodecaëdron, 4. Truncum Icosihedron, 5. Truncum Octaëdron, 6. Truncum Cuboctaëdron, 7. Truncum Icosidodecaëdron).
 
-   .. picture:: 0088.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Archimedea 1–7 (Lincii 1619, p. 64, fol. 0088)
-      :caption: Vectorisatio calibrata (0088.g1.svg): Corpora Archimedea truncata 1–7 (fol. 0088).
-
 *Unus ergo Pentagonicus cum duobus Hexagonicis minus facit 4 rectis; & congruunt duodecim Pentagoni cum viginti Hexagonis in unum Triacontakaedyhedron, quod appello Truncum Icosihedron.* [#f_p64_x]_ *Formam habes signatam numero 4. Nec plura expectanda a Pentagono. Nam unus Pentagonus cum duobus Heptagonicis jam superat 4. rectos.*
 
 *Hexagonicus cum duobus aliis implet planitiem, cum majoribus superat 4 rectos. Itaque hic finis est mixtorum ex duabus speciebus.*

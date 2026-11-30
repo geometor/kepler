@@ -17,10 +17,6 @@ mnia (infinita in potentia) permeantes actu : id quod aliter a me non potuit exp
       :alt: Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207, fol. 0299)
       :caption: Editio princeps (Lincii 1619, Lib. V, p. 207, fol. 0299): Cantus proprii sex planetarum (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) et Lunae (*Hic locum habet etiam ☽*).
 
-   .. picture:: 0299.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Engraved musical melodies of the six planets and the Moon (Harmonices Mundi V.6, p. 207, fol. 0299)
-      :caption: Vectorisatio calibrata (0299.g1.svg): Cantus proprii sex planetarum et Lunae (*Hic locum habet etiam ☽*).
-
 Venus fere manet in unisono non aequans tensionis amplitudine vel minimum ex concinnis intervallis.
 
 Atqui signatura duarum in communi Systemate Clavium, & formatio sceleti Octavae, per comprehensionem certi intervalli concinni, est rudimentum quoddam distinctionis Tonorum seu Modorum : sunt ergo Modi Musici inter Planetas dispertiti. Scio equidem, ad formationem & definitionem distinctorum Modorum requiri plura, quae cantus humani, quippe intervallati, sunt propria : itaque voce quodammodo sum usus.

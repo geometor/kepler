@@ -3,23 +3,18 @@
 :canonical_id: Prop. XXVIII
 :order: 17
 :folio: harmonices_mundi:0085
+:folios: harmonices_mundi:0085, harmonices_mundi:0086, harmonices_mundi:0087, harmonices_mundi:0088, harmonices_mundi:0089
 
 .. _hm-liber-ii-prop_28-la:
 
 Propositio XXVIII: Tredecim Corpora Archimedea
 ==============================================
 
-.. folio:: harmonices_mundi:0085
-   :page: p. 61
-
 .. rst-class:: latin-source
 
 **XXVIII. PROPOSITIO.**
 
 Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex quibus tredecim oriuntur :term:`Archimedea Corpora <archimedean-solids>`. [#f_p61_archimedes]_
-
-.. folio:: harmonices_mundi:0086
-   :page: p. 62
 
 *Cum enim misceantur in hoc gradu figurae diversae, quare per propos. XXI. miscebuntur aut duarum aut trium specierum figurae. Quod si duarum; tunc inter eas vel sunt Trigoni vel non sunt.*
 
@@ -34,10 +29,7 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
    .. picture:: 0086.g1.png
       :alt: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Woodcuts of Archimedean solids numbered 8 through 13
       :caption: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
-
-   .. picture:: 0086.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Archimedea 8–13 (Lincii 1619, p. 62, fol. 0086)
-      :caption: Vectorisatio calibrata (0086.g1.svg): Corpora Archimedea 8–13 (fol. 0086).
+      :class: archival-plate
 
 *Secundo duo Trigonici & duo Tetragonici minus habent quatuor rectis; Hic igitur congruunt octo Trigoni & sex Tetragoni ad formandum unum Tessareskadecaëdron, quod cuboctaëdron appello.* [#f_p62_ii]_ *Pictum est hic num: octavo. Duo vero Trigonici cum tribus Tetragonicis superant 4 rectos.*
 
@@ -46,9 +38,6 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
 *In his igitur tribus sunt Tetragoni juxta Trigonos: sequitur ut & Pentagonicos iis seorsim associemus.*
 
 *Quinque plani Trigonici juxta unum Pentagonicum non stant, quia neque juxta minorem eo, Tetragonicum, stare poterant. Quatuor ergo Trigonici, cum uno Pentagonico, minus efficiunt 4 rectis, & congruunt octoginta (id est 20. & 60) Trigoni, cum duodecim Pentagonis, ad formandam Ennenecontakaedyhedron, quod appello Dodecaëdron simum:* [#f_p62_iv]_ *Pingitur hic numero 13. Et in hoc ordine simorum, Icosaëdron posset esse tertium, quod est quasi Tetraëdron simum.*
-
-.. folio:: harmonices_mundi:0087
-   :page: p. 63
 
 *Tres planos Trigonicos si uni Pentagonico associaveris, fit quod supra, ut duo solum Pentagoni veniant in solidum; & si duos Trigonicos uni pentagonico, venit unus solus Pentagonus in solidum: fitque illic Zona vel columna media, hic Pyramis, partes Icosaëdri:* [#f_p63_pp]_ *nec anguli solidi sunt hic ejusdem speciei; quia unus ambitur, ut in Icosiëdro, quinque Trigonicis. Et transactum est cum unico Pentagonico.*
 
@@ -64,9 +53,6 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
 
 *Cum ergo inter binas planorum species non amplius sunt Trigoni: minima porro figura erit Tetragonus. Atqui Tetragonici tres, cum uno majoris plani angulo, superant 4 rectos: duo vero Tetragonici cum uno majoris, non tolerantur, ob definitionem IX, quia majoris speciei figurae tantum duae reciperentur in solidum. Unus igitur Tetragonicus cum duobus Pentagonicis rejicitur per XXIII: cum duobus Hexagonicis coit; & congruunt sex Tetragoni cum octo Hexagonis in unum Tessarakadecaëdron, quod Appello Truncum Octaëdron,* [#f_p63_ix]_ *Pingitur numero 5. sequentis schematis. Unus Tetragonicus cum duobus Heptagonicis aliisque imparilaterarum rejicitur, per XXIII. cum duobus Octogonicis, planum locum implet: cum majoribus etiam superat 4 rectos; nec assurgit ad solidum angulum formandum. Ita transactum est cum Tetragono, cum duae solae debent esse planorum species.*
 
-.. folio:: harmonices_mundi:0088
-   :page: p. 64
-
 *Duo Pentagonici cum uno Hexagonico aut quocunque alio unico rejectitium quid inchoant, per XXIII, quod supra etiam de Trigonico & Tetragonico cum binis Pentagonicis usurpavimus. Insuper cum uno Decagonico planitiem sternunt, nec cum illo aut majoribus assurgunt in soliditatem.*
 
 .. container:: kepler-plate-pair
@@ -74,10 +60,7 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
    .. picture:: 0088.g1.png
       :alt: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Woodcuts of truncated Archimedean solids numbered 1 through 7
       :caption: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Corpora Archimedea truncata 1–7 (1. Cubus Truncus, 2. Truncum Tetraëdron, 3. Truncum Dodecaëdron, 4. Truncum Icosihedron, 5. Truncum Octaëdron, 6. Truncum Cuboctaëdron, 7. Truncum Icosidodecaëdron).
-
-   .. picture:: 0088.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Archimedea 1–7 (Lincii 1619, p. 64, fol. 0088)
-      :caption: Vectorisatio calibrata (0088.g1.svg): Corpora Archimedea truncata 1–7 (fol. 0088).
+      :class: archival-plate
 
 *Unus ergo Pentagonicus cum duobus Hexagonicis minus facit 4 rectis; & congruunt duodecim Pentagoni cum viginti Hexagonis in unum Triacontakaedyhedron, quod appello Truncum Icosihedron.* [#f_p64_x]_ *Formam habes signatam numero 4. Nec plura expectanda a Pentagono. Nam unus Pentagonus cum duobus Heptagonicis jam superat 4. rectos.*
 
@@ -90,9 +73,6 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
 *Unus Trigonicus, duo Tetragonici, cum uno Hexagonico, aequant rectos quatuor; cum uno majori, superant; nec ad solidum assurgunt. Mittamus igitur duos Tetragonicos.*
 
 *Unus Trigonicus, unus Tetragonicus, & duo Pentagonici superant 4 rectos; multoque magis si bini majores plani anguli admiscerentur. Desinunt igitur misceri anguli plani quaterni ad formandum unum solidum: desinit ergo & Trigonus ingredi mixturam triplicem. Nam unus Trigonicus, unus Tetragonicus & unus pentagonicus, aut quicunque alius hujus loco, rejiciuntur per XXIV, quia trigonus est imparilatera figura.*
-
-.. folio:: harmonices_mundi:0089
-   :page: p. 65
 
 *Cum igitur porro sint tres solum anguli plani: nulla inter figuras toleratur imparilatera, per eandem XXIV.*
 

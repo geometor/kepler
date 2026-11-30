@@ -6,16 +6,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "plate",
+      "type": "engraving",
       "file": "0059.g1.png",
-      "svg_file": "0059.g1.svg",
+      "svg_file": "",
       "bbox": [
         0,
         0,
         3506,
         4809
       ],
-      "caption": "Tabella IIII — True widths of the six Copernican planetary shells and intervening polyhedral gaps (Cap. XIV, fol. 0059)."
+      "caption": "Tabella IIII — True widths of the six Copernican planetary shells and intervening polyhedral gaps (Cap. XIV, fol. 0059).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

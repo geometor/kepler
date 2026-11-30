@@ -15,7 +15,9 @@
         998,
         934
       ],
-      "caption": "Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014)."
+      "caption": "Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

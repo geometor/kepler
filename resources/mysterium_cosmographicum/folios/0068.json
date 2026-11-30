@@ -15,7 +15,9 @@
         457,
         461
       ],
-      "caption": "Octahedron equatorial square XSHQ illustrating Mercury's spherical containment (Cap. XVII, p. 56, fol. 0068)."
+      "caption": "Octahedron equatorial square XSHQ illustrating Mercury's spherical containment (Cap. XVII, p. 56, fol. 0068).",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

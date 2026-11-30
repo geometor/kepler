@@ -3,14 +3,12 @@
 :canonical_id: III.Cap. II
 :order: 3
 :folio: harmonices_mundi:0112
+:folios: harmonices_mundi:0112, harmonices_mundi:0113, harmonices_mundi:0114, harmonices_mundi:0115, harmonices_mundi:0116, harmonices_mundi:0117, harmonices_mundi:0118
 
 .. _hm-liber-iii-cap_02-la:
 
 Caput II — De Septem Chordae Sectionibus Harmonicis
 ===================================================
-
-.. folio:: harmonices_mundi:0112
-   :page: p. 22
 
 .. rst-class:: latin-source
 
@@ -27,9 +25,6 @@ Cum tota chorda secatur in partes tales, quae & inter se, & cum tota singulae co
 **PROPOSITIO IX.**
 
 Sectio chordae in partes duas aequales, est Harmonica.
-
-.. folio:: harmonices_mundi:0113
-   :page: p. 23
 
 *Nam quia partes aequales sonum edunt eundem in una aliqua tensione, per Axioma II. Tota vero est singularum dupla; consonat igitur identice cum earum unaquaque, per Prop. I. Tres igitur consonantiae; quare per definitionem, Chorda secta est harmonice.* [#f_0113_m1]_
 
@@ -53,9 +48,6 @@ Sectio chordae in duas partes proportionis inter se quadruplae, est Harmonica.
 
 *Nam quia partes sunt in quadrupla prop: consonant igitur inter se identice, per Prop. III. & quia 1. & 4. faciunt 5. ergo pars 1. cum tota 5. consonat, per Axioma I. & Corollarium dictum. Quare tota 5. consonat etiam cum partis 1. quadrupla 4. per Pr. IV. Tres igitur fiunt consonantiae. Ergo &c.*
 
-.. folio:: harmonices_mundi:0114
-   :page: p. 24
-
 **PROPOSITIO XIII.**
 
 Sectio chordae in duas partes proportionis inter se quintuplae, est Harmonica.
@@ -73,9 +65,6 @@ Sectio chordae in duas partes, proportionis inter se sesquialterae, est Harmonic
 Sectio chordae in partes duas, proportionis inter se, super-bipartientis tertias, seu 5. ad 3. est Harmonica.
 
 *Nam quia proportio partis 3. ad Residuum 5. est eadem, quae alicuius Residui 3. consoni ad totam 5. per Corollarium: quare per Axioma V. etiam nostra pars 3. cum nostro residuo 5. consonabit. Et quia pars 3. cum residuo 5. facit totam 8. quare per Corollarium, pars 3. consonabit cum tota 8. Denique quia Residuum* *5. ad totius 8. partem dimidiam 4. se habet ut totus circulus 5. ad Residuum 4. consonum; vel ad totius 8. Partem quartam 2. ut totus circulus 5. ad partem consonam 2. per Corollarium: consonabit igitur Residuum nostrum etiam cum Toto 8. per Prop: VII. Tres igitur & hic fiunt consonantiae, Ergo.*
-
-.. folio:: harmonices_mundi:0115
-   :page: p. 25
 
 **PROPOSITIO XVI.**
 
@@ -101,9 +90,6 @@ Sectio chordae in partes duas longitudine Effabiles, in qua vel Tota vel Partium
 
 *Demonstratur ut XVI. Fiunt enim ex tribus trium terminorum proportionibus ad minus duae dissonae, contra Definitionem praemissam.*
 
-.. folio:: harmonices_mundi:0116
-   :page: p. 26
-
 Hic sunt tria exempla, in primo maior pars, est septem octavae, in ultimo Minor est una Nona: in medio, Totum capit partes septem, omnia dissona.
 
 Loca sic [#f_0116_signum]_ notata, Notis usitatae Musicae nequeunt exprimi.
@@ -120,9 +106,6 @@ I. Sectiones unius chordae Harmonicae sunt numero septem, non plures.
 
 II. Propagatio numerorum, qui sunt characteres sectionum, fit hoc pacto. Initio ponitur Fractionis forma Totum, unitas scilicet supra pro numeratore, & unitas infra pro denominatore: deinde uterque numerus seorsim ponitur supra, & summa utriusque utrinque infra; ut ex una qualibet fractione duo oriantur rami, eousque dum ex summa fiat numerus index figurae indemonstrabilis. [#f_0117_arbor]_
 
-.. folio:: harmonices_mundi:0117
-   :page: p. 27
-
 Has sectiones chordae septem primum auditu indice inveni, totidem nempe, quot sunt Harmoniae non maiores una Diapason: postea causas & sectionum singularum, & universarum Numeri, non sine labore ex penitissimis Geometriae fontibus erui. [#f_0117_m1]_ Legat curiosus lector, quae de his sectionibus ante annos 22. scripsi in Mysterio Cosmographico, Capite XII. & perpendat, quomodo fuerim illo loco hallucinatus super causis sectionum & Harmoniarum; perperam nisus earum numerum & rationes deducere ex numero quinque corporum Regularium solidorum:
  cum verum sit hoc potius, tam quinque figuras solidas, quam Harmonias Musicas & chordae sectiones, communem habere originem ex figuris Regularibus planis: Et Ptolemaei quidem Musica cum expositione Porphyrii, [#f_0117_m2]_ quorum loco allegato mentionem feci, hactenus manuscripta nactus sum, ex liberalitate Io: Georgii Heervvardi Cancellarii Bavarici; ex quorum libro tertio partem potiorem in Appendicem ad libros IV. & V. huius operis transtuli: causas vero Harmoniarum genuinas in iis non inveni; adeoque ne sectionum quidem harum, Numerique earum septenarii, ulla fit mentio.
 
@@ -130,9 +113,6 @@ Etsi vero mature satis animadverti, causas a figuris planis petendas; ut cuius r
  Et habebant singula capita suas cautiones concisiores, quarum una quaelibet me diu tenuit occupatum. Exemplo sit propos: V. quam ultimo omnium, cum iam describerem opus, vidi addendam, quod hactenus ignoraveram. Nisi enim & illa inter principia esset, et, si verbi causa, septem vicesimae propterea essent aptae ad statuendam harmoniam, quia sunt per tres vicesimas (cum quibus semicirculum faciunt) demonstrabiles; tunc & septem decimae, & quinque septimae, eoque & duae, & una, septimae, harmonias facere convincerentur, quod omnibus modis repudiant & aures, & Axiomata nostra.
 
 Igitur vel solo allegato libri mei Mysterii cosmographici testimonio, satis est munitus auditus, contra Sophistarum obtrectationes, fidem auribus derogare ausuros circa divisiones adeo minutas, & dijudicationem concordantiarum subtilissimam: quippe cum videat lector me fidem aurium illo tempore secutum esse, in constituendo sectionum numero, [#f_0118_m1]_ cum adhuc de causis laborarem; nec idem hic fecisse, quod fecere Veteres; qui aurium judicio progressi aliquatenus, mox contemptis ducibus, reliquum itineris, Rationem erroneam secuti, perfecerunt; auribus vi quasi pertractis, & plane obsurdescere jussis. Ex abundanti vero infra cap. VIII. hujus libri operam dedi, ut cuilibet esset in promptu facultas suopte Marte consulendi auditum super his aliisque chordae divisionibus; earumque testimonium pensiculandi; ut certus sit, ea, de quorum causis laboramus, sensuum experientia certissima niti, nec sponte mea (cujus criminis Pythagorei in parte rei sunt) esse conficta, proque veris obtrusa.
-
-.. folio:: harmonices_mundi:0118
-   :page: p. 28
 
 ----
 

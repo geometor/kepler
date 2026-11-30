@@ -17,10 +17,6 @@
       :alt: Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).
       :caption: Editio princeps (Lincii 1619, Lib. III, p. 46, fol. 0136): Tabula Systematis Octavae in cantu duro (chordae 360–720).
 
-   .. picture:: 0136.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720, fol. 0136).
-      :caption: Vectorisatio calibrata (0136.g1.svg): Tabula Systematis Octavae in cantu duro (chordae 360–720).
-
 .. list-table:: Systema Octavae — In cantu duro
    :header-rows: 1
    :widths: 16 24 20 22 18

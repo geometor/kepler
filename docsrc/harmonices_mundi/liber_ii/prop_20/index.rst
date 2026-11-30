@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XX
 :order: 8
 :folio: harmonices_mundi:0071
+:folios: harmonices_mundi:0071, harmonices_mundi:0072, harmonices_mundi:0079
 
 .. _hm-liber-ii-prop_20-en:
 .. _hm-liber-ii-prop_20:
 
 Proposition XX: Four Cases of Filling a Plane with Three Species (Plates Cc–Nn)
 ===============================================================================
-
-.. folio:: harmonices_mundi:0071
-   :page: p. 55
 
 **Proposition XX.**
 
@@ -26,12 +24,7 @@ If one pentagon is joined to two triangles, the remainder will be incongruent, :
 
 Therefore, if there is one triangle, three squares will not be added to it, for too much is amassed, nor is enough space left for an angle of a third species.
 
-Let two squares be added to one triangle; into the remainder up to four right angles
-
-.. folio:: harmonices_mundi:0072
-   :page: p. 56
-
-a hexagon will be congruent; a twofold form, continuable at letters *Ii*, not continuable without admixture at *Kk*. And this is the second case.
+Let two squares be added to one triangle; into the remainder up to four right angles a hexagon will be congruent; a twofold form, continuable at letters *Ii*, not continuable without admixture at *Kk*. And this is the second case.
 
 One triangle is not joined with two pentagons, for there remains a gap of :math:`\frac{14}{15}` of one right angle, foreign to regular figures; nor with one pentagon, for again :math:`\frac{32}{15}` remain, whereas no regular figure has :math:`\frac{16}{15}`; nor with one hexagon, for they make two right angles, whereas no single angle becomes so large, and half of this is the size of a square, which has already been treated; nor with a heptagon, or an octagon, or an enneagon taken singly, for there would remain for the angle of the third species of figures either :math:`\frac{40}{21}`, or :math:`\frac{11}{6}`, or :math:`\frac{16}{9}`, such as no regular figure has.
 
@@ -57,15 +50,9 @@ A pentagon with a hexagon leaves a gap of :math:`\frac{22}{15}`; with a heptagon
 
 A triple hexagon fills a plane place, and therefore cannot be mingled with two figures greater than itself. And thus we have done with the mingling of three figures.
 
-.. folio:: harmonices_mundi:0079
-   :page: Tabula Cc–Pp
-
 .. container:: kepler-plate-pair
 
    .. picture:: 0079.g1.png
       :alt: Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II, fol. 0079)
       :caption: Archival scan (Linz 1619, Lib. II, fol. 0079): Extended semi-regular planar congruences and vertex obstructions (Cc–Pp).
-
-   .. picture:: 0079.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II, fol. 0079)
-      :caption: Calibrated vectorization (0079.g1.svg): Archival scan (Linz 1619, Lib. II, fol. 0079): Extended semi-regular planar congruences and vertex obstructions (Cc–Pp).
+      :class: archival-plate

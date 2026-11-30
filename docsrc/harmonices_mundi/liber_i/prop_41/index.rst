@@ -2,6 +2,7 @@
 :canonical_id: I.Prop. XLI
 :order: 42
 :folio: harmonices_mundi:0045
+:folios: harmonices_mundi:0045, harmonices_mundi:0046
 
 .. _hm-liber-i-prop_41-en:
 .. _hm-liber-i-prop_41:
@@ -9,15 +10,9 @@
 Proposition XLI: The Regular Decagon and Star Decagram
 ======================================================
 
-.. folio:: harmonices_mundi:0045
-   :page: p. 27
-
 **The sides of a Decagon and of the decagonal star—that is, the chord subtending three tenth parts of the Circle—possess a Geometric construction from their angles and inscription in a circle; and they are knowable: separately each in the Eighth degree of knowledge, jointly in the fifth degree, and joined with the semidiameter in the fourth degree.**
 
 Let the Decagon be :math:`BCDEFGHIKL`, and its star :math:`BEHLDGKCFIB`. Since therefore there are ten angles, the plane of the figure will be composed of ten triangles meeting at the center :math:`A`, of which one is :math:`FAG`.
-
-.. folio:: harmonices_mundi:0046
-   :page: p. 28
 
 Distributing therefore the sum of the four right angles around the single point :math:`A` among the vertices of those ten triangles, there fall to each :math:`4` tenths, or :math:`2` fifths, of one right angle. Now the sum of the three angles of this triangle is :math:`10` fifths, that is :math:`2` Right angles; taking away from this the vertical angle at :math:`A` (:math:`2` fifths), there remain to the two angles at the base :math:`8` fifths, and since they are equal, to each therefore :math:`4` fifths. Thus each angle at the base is double the angle at the vertex. This is the bond of the following demonstration.
 

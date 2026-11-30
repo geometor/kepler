@@ -2,15 +2,13 @@
 :canonical_id: V.Cap. VIII
 :order: 8
 :folio: harmonices_mundi:0305
+:folios: harmonices_mundi:0305
 
 .. _hm-cap_08-en:
 .. _hm-cap_08:
 
 Chapter VIII: The Four-Part Planetary Choir (Bass, Tenor, Alto, Soprano)
 ========================================================================
-
-.. folio:: harmonices_mundi:0305
-   :page: p. 213
 
 *Which among the celestial consonances takes the part of the Discantus, which the Alto, which the Tenor, and which the Bass?*
 

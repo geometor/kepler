@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "score",
       "file": "0145.g1.png",
-      "svg_file": "0145.g1.svg",
+      "svg_file": "",
       "bbox": [
         144,
         1424,
         1441,
         225
       ],
-      "caption": "Archival scan (Linz 1619, Lib. III, p. 55, fol. 0145): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct)."
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 55, fol. 0145): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

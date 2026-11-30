@@ -5,16 +5,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "plate_sheet",
       "file": "0149.g1.png",
-      "svg_file": "0149.g1.svg",
+      "svg_file": "",
       "bbox": [
         96,
         448,
         1498,
         2424
       ],
-      "caption": "Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction."
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction.",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

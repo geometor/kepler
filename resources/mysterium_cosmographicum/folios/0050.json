@@ -6,16 +6,18 @@
   "graphics": [
     {
       "id": "g1",
-      "type": "diagram",
+      "type": "score",
       "file": "0050.g1.png",
-      "svg_file": "0050.g1.svg",
+      "svg_file": "",
       "bbox": [
         224,
         280,
         1394,
         746
       ],
-      "caption": "Harmonic monochord string-division musical staves (Cap. XII, p. 40, fol. 0050)."
+      "caption": "Harmonic monochord string-division musical staves (Cap. XII, p. 40, fol. 0050).",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

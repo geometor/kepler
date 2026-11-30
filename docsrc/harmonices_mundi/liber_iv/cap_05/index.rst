@@ -2,15 +2,13 @@
 :canonical_id: IV.Cap. V
 :order: 6
 :folio: harmonices_mundi:0223
+:folios: harmonices_mundi:0223, harmonices_mundi:0224, harmonices_mundi:0225, harmonices_mundi:0226, harmonices_mundi:0227, harmonices_mundi:0228, harmonices_mundi:0229, harmonices_mundi:0230, harmonices_mundi:0231, harmonices_mundi:0232, harmonices_mundi:0233, harmonices_mundi:0234, harmonices_mundi:0235, harmonices_mundi:0236, harmonices_mundi:0237, harmonices_mundi:0238, harmonices_mundi:0239, harmonices_mundi:0240
 
 .. _hm-liber-iv-cap_05-en:
 .. _hm-liber-iv-cap_05:
 
 Chapter V: Causes, Congruence, and Ranking of Efficacious Planetary Aspects
 ===========================================================================
-
-.. folio:: harmonices_mundi:0223
-   :page: p. 133
 
 **CHAPTER V.**
 
@@ -35,9 +33,6 @@ or, what comes to the same thing, it is taken for the arc of a great circle desc
 *Thirdly, the mention was not added in vain that the Earth has the ratio of a point: for from this it follows that, even though living beings on earth are innumerable,*
 *and rays from any Planet onto them and the remaining points of the earth are infinite, nevertheless, to sense, the angle of rays coming from two Planets at the same time is the same through all points of the earth, whether in the center, or on the surface, or in the caverns of mountains:*
 *all those aspects, though infinite in number, are held for one aspect: for all are equal to one another to sense.*
-
-.. folio:: harmonices_mundi:0224
-   :page: p. 134
 
 **DEFINITION II.**
 
@@ -64,14 +59,7 @@ The angle of a knowable and congruent figure or star is the modulus of the angle
 *of the Configurations which exist at any time. For either they perceive that figure whose side cuts off from the Zodiac circle the arc that is the measure of the Configuration or of the ray-angle; or that figure whose element becomes that very angle of the configuration.*
 *What difference there is between these figures, and what kinship in turn, is plain to the eye from these Diagrams following one another in order from this point.*
 
-.. folio:: harmonices_mundi:0225
-   :page: p. 135
-
 .. container:: kepler-plate-pair
-
-   .. picture:: 0225.g1.png
-      :alt: Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)
-      :caption: Archival scan (Linz 1619, Lib. IV, p. 135, fol. 0225): Figura I (Diameter / Opposition 180°) & Figura II (Square 90° reciprocally inscribed).
 
    .. picture:: 0225.g1.svg
       :alt: Calibrated interactive vectorization: Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)
@@ -92,12 +80,7 @@ The angle of a knowable and congruent figure or star is the modulus of the angle
 
 *Furthermore, as to the fact that in the first axiom the word congruent comes first, and in the second the word knowable, this was done not by chance but deliberately. For that any Aspect is efficacious, both figures are in cause, both that which is inscribed in the circumference,*
 *and that of which one angle is formed by rays at the center: each both on account of Knowability and on account of Congruence, yet not equally. All which things need a somewhat more prolix explanation; and why this is so thorny, there is a single cause:*
-*so that the number of Aspects may by philosophical reasons be diminished, or at least*
-
-.. folio:: harmonices_mundi:0226
-   :page: p. 136
-
-*distinguished into certain degrees. For if in addition to the customary eight I had wished to admit four more without any discrimination,*
+*so that the number of Aspects may by philosophical reasons be diminished, or at least* *distinguished into certain degrees. For if in addition to the customary eight I had wished to admit four more without any discrimination,*
 *this disputation could have done without several of the following propositions as it were, occupied as they are only in comparison.*
 
 **Proposition I.**
@@ -116,12 +99,7 @@ Greater is the kinship of Radiations with the Circle and its arcs than was that 
 
 **Proposition II.**
 
-Greater is the kinship of Radiations with
-
-.. folio:: harmonices_mundi:0227
-   :page: p. 137
-
-Regular figures than was that of Consonances.
+Greater is the kinship of Radiations with Regular figures than was that of Consonances.
 
 *It is proved first from the circumferential figure. For where the circle is whole, there also the regular figure is whole: but the circle is more whole in measuring the angles of radiations, by I; therefore the figure also can be considered more as whole in respect of radiations.*
 *[In the margin: Figure V.]* *On the contrary, in Consonances, as the circle and its parts could be stretched out into a straight line while preserving consonances, so too all the sides of a figure could be stretched out into one and the same straight line, and make a Consonance with one rectilinear side of the figure.*
@@ -139,12 +117,7 @@ The Congruence of figures has greater power in establishing efficacious Configur
 *Wherefore on both accounts, both on the private title of the figure and on the common title of the figure and the circle, the force of Congruence of figures is also greater in configurations than in consonances.*
 
 *2. From the number of figures. For we have assumed this, by the Axioms laid down beforehand,*
-*that figures are efficacious through their properties. Where therefore the Number*
-
-.. folio:: harmonices_mundi:0228
-   :page: p. 138
-
-*of things to be effected corresponds more, there is the greater kinship of cause with effect, at least probably. Now just as Congruent figures are few, so also Aspects are few,*
+*that figures are efficacious through their properties. Where therefore the Number* *of things to be effected corresponds more, there is the greater kinship of cause with effect, at least probably. Now just as Congruent figures are few, so also Aspects are few,*
 *as experience testifies: for unless they were few, great would be their confusion, great their frequency, so that they could not be observed singly apart on their own days: but they can be observed, therefore they are not infinite in number;*
 *[In the margin: Figure VII.]* *on the contrary, consonances can be infinite by the augmentation of intervals through the Octave, as knowable figures are infinite.*
 
@@ -161,12 +134,7 @@ For the Efficacy of configurations, the Congruence of figures has greater power 
 
 *It is proved from the condition of the sublunary Soul, and also of the faculties of the human soul which perceive aspects. For all these are lower than the discursive faculty and the Intellect,*
 *and more akin to the sensitive faculty and that set over sensible works: nay even its instinct, as we said in Ch. III, is by so much duller than the human instinct as the body of the Earth is grosser than the body of man. Moreover, Congruence is something posterior to Knowability,*
-*and as it were stretched forth outward into some*
-
-.. folio:: harmonices_mundi:0229
-   :page: p. 139
-
-*work, which has the Idea of sensible works. It is therefore reasonable to believe that these animal faculties are moved and affected by Congruence rather than by the Knowability of figures.*
+*and as it were stretched forth outward into some* *work, which has the Idea of sensible works. It is therefore reasonable to believe that these animal faculties are moved and affected by Congruence rather than by the Knowability of figures.*
 
 Congruity and Science were being opposed to each other in the same kind of Configurations. Now two figures will be opposed to each other, first on account of Congruence alone, afterward on account of Configurations.
 
@@ -189,12 +157,7 @@ Of the two figures which each Aspect claims for itself, the Circumferential is s
 
 *And although every Soul bears a certain Idea of a circle, one abstracted indeed not only from matter but also in some degree from magnitude, as was said in Ch. III,*
 *and therefore circle and center almost coincide here, and it itself can be called either a potential circle or a point distinguished by directions, and thus in a certain way qualitative:* *[In the margin: Figure X.]* *yet this distinction seems worth observing, that some faculties of the soul are to be considered rather as a circle,*
-*others rather as a point. For just as a circle cannot be thought without a center, every*
-
-.. folio:: harmonices_mundi:0230
-   :page: p. 140
-
-*point in turn has a region around itself for describing a circle: so in the Soul also no operation exists without an imaginative impression;*
+*others rather as a point. For just as a circle cannot be thought without a center, every* *point in turn has a region around itself for describing a circle: so in the Soul also no operation exists without an imaginative impression;*
 *every internal reception or meditation in turn is for the sake of external motion; every interior faculty of the soul is for the sake of the more exterior ones. The principal and supreme faculty of the Soul itself, called Mind, what is it if not the Center? what the Ratiocinative faculty, if not the Circle?*
 *For just as the center is within, the circle without: so Mind abides with itself, while ratiocination weaves a certain outer web; and just as the center is of the circle, so Mind is the basis, fountain, and origin of ratiocinations.*
 *Again, all this faculty of the Soul, both Intellect and Discourse, and finally even the Sensitive, are a certain Center; while the motive faculties of the Soul are a Circle:* *[In the margin: Figure XI.]* *because again as the outer circle is set round the center, so operation is outward,*
@@ -211,9 +174,6 @@ Of the two figures which each Aspect claims for itself, the Circumferential is s
 *It follows therefore that insofar as it knows Harmonies of rays,*
 *it is chiefly occupied about the central figure; whereas insofar as it operates, stirring up meteors (and like things in man), it accommodates itself to the circumferential. And indeed in an aspect, our care for efficacy is prior to the manner in which it is perceived by the operating Soul;*
 *prior therefore also is the respect of the circumferential figure than of the central.*
-
-.. folio:: harmonices_mundi:0231
-   :page: p. 141
 
 Here figure has been compared with figure in one and the same aspect; in the following twin proposition, the same figure being supposed, its Congruity will be opposed to Knowability.
 
@@ -240,9 +200,6 @@ In a circumferential figure Congruence excels the Knowability of the side; in a 
 *Where therefore the angle of the figure becomes known before the side, there the parts of Congruence seem prior and stronger than those of Knowability; where afterward, posterior. Now of a figure reaching to the center the angle becomes known first;*
 *of a figure described on the surface (for instance by two planets alone) the side becomes known first: rightly therefore does it seem to be done, if in the central figure a stronger account is taken of congruence, and in the superficial figure a stronger account of knowability.*
 
-.. folio:: harmonices_mundi:0232
-   :page: p. 142
-
 *These objections, then, brought against our proposition, must be dissolved by us; and by the same labor the order of the properties, Congruence and Knowability, must be strengthened with true arguments.*
 
 *First, therefore, although it is true that from a central figure one angle is formed*
@@ -268,12 +225,7 @@ In a circumferential figure Congruence excels the Knowability of the side; in a 
 *Again, therefore, the path to the perception of the central figure is demonstrated to be longer, and so too to its Congruence. Thus the objection, which placed predominance in prior perception, overturns itself.*
 
 *To the reasons for the other member we must reply thus: it is indeed true*
-*that in the circumferential figure also the Knowability of the side is prior to the Congruence of the whole figure, on account of the arguments stated, which hold here too. Yet it does not follow that of two things,*
-
-.. folio:: harmonices_mundi:0233
-   :page: p. 143
-
-*whereof one is the cause of the other, that which is the cause must further move some third thing more strongly. For according to the capacity of the soul that is to be moved, the cause often has less force upon it than the effect;*
+*that in the circumferential figure also the Knowability of the side is prior to the Congruence of the whole figure, on account of the arguments stated, which hold here too. Yet it does not follow that of two things,* *whereof one is the cause of the other, that which is the cause must further move some third thing more strongly. For according to the capacity of the soul that is to be moved, the cause often has less force upon it than the effect;*
 *as here, the sublunary Soul, insofar as it is perceptive, is moved more by the knowability of the central figure; insofar as it is operative, more by the congruence of the circumferential figure.*
 
 *[In the margin: Previously Prop. VI.]* *Now my own arguments for proving the proposition are these:*
@@ -302,9 +254,6 @@ to the radiations of two planets determining the arc.
 **AXIOM III.**
 
 Arcs of a circle whose figures excel in more numerous and more potent degrees of congruence and knowability also receive more efficacious configurations.
-
-.. folio:: harmonices_mundi:0234
-   :page: p. 144
 
 *If the first two axioms agree with the truth, this too will do so: because that through which each thing is such, when it is intensified, that thing will also be even more such. Understand it thus: that in the circumferential figure*
 *the comparison of degrees of Congruence is prior, in the central figure that of degrees of Knowability, and finally the role of the circumferential figure is the more potent.*
@@ -335,12 +284,7 @@ The first and strongest degree of Efficacy of the Aspects is that of Conjunction
 
 *[In the margin: Usual characters. ☌]* *For in Conjunction two rays congrue into the same line, and descend from the same quarter; in Opposition ☍, though descending from opposite quarters,*
 *they nevertheless become parts of one continuous line. Now this is the most perfect Congruence and a certain principle of all congruence. Thus, since conjunction is represented by a point marked on the circumference of a circle, and opposition by the Diameter,*
-*these are certainly the principles, and the latter is the measure of everything in this kind of knowledge; since all knowledge of a straight line in a circle is contained in demonstrative determination through either the length or the square of the Diameter, as in the book*
-
-.. folio:: harmonices_mundi:0235
-   :page: p. 145
-
-*first appeared. Therefore, by Axiom III, the principle of Efficacy is also in these Aspects.*
+*these are certainly the principles, and the latter is the measure of everything in this kind of knowledge; since all knowledge of a straight line in a circle is contained in demonstrative determination through either the length or the square of the Diameter, as in the book* *first appeared. Therefore, by Axiom III, the principle of Efficacy is also in these Aspects.*
 
 **Proposition XI.**
 
@@ -366,12 +310,7 @@ The second degree in the Efficacy of the Aspects is that of the Square □.
 
 The third Degree of Efficacy is that of the Trine △, Sextile ⚹, and Semisextile ✳.
 
-*That I place the Trine, Sextile, and Semisextile in the same degree,*
-
-.. folio:: harmonices_mundi:0236
-   :page: p. 146
-
-*is brought about not by an identity of properties, but by an equivalence.* *[In the margin: △]* *First, their principal figures render mutual services in plane congruence:*
+*That I place the Trine, Sextile, and Semisextile in the same degree,* *is brought about not by an identity of properties, but by an equivalence.* *[In the margin: △]* *First, their principal figures render mutual services in plane congruence:*
 *for they unite both variously among themselves and with others, as with the square. Here indeed the Triangle and Hexagon excel, because each species also congrues with itself; the Hexagon excels the Triangle, because it obtains the most perfect congruence in the plane,*
 *namely with three angles alone: both excel the Dodecagon, because they also congrue in solid with other figures, which the Dodecagon cannot do. Yet conversely the Dodecagon excels the rest in expressibility of area, since their areas are medial and thus less noble:*
 *which difference of areas, as has just been said, redounds to the perfection of congruence.*
@@ -384,9 +323,6 @@ The third Degree of Efficacy is that of the Trine △, Sextile ⚹, and Semisext
 *because the side of the central figure is of the noblest species among the Inexpressibles, namely the Binomial, and in their double subdivision always holds the prior places, so that with its partner, the side of the circumferential figure, it forms an expressible rectangle,*
 *which is a mark of almost absolute perfection; and therefore it makes this figure contend even with the Triangle and Hexagon in knowability, on account of this very weighty compensation for its inexpressibility.*
 
-.. folio:: harmonices_mundi:0237
-   :page: p. 147
-
 **Proposition XIII.**
 
 The fourth Degree in Efficacy of Configurations is that of the Quintile, Biquintile, and Quincunx.
@@ -398,12 +334,7 @@ The fourth Degree in Efficacy of Configurations is that of the Quintile, Biquint
 *As regards the knowability of sides in the central figures, here too the sides of the Decagon, Tridecile, and Dodecagon, which are central in this class, stand in a middle place between the side of the preceding Triangle and the sides of the Pentagon and Pentagonal star,*
 *the central figures in the following class. For in Book I it was demonstrated that the Decagonal side is prior in knowledge to the Pentagonal, and the Tridecile to the Pentagonal star. Accordingly Knowability also leads to the same result as Congruence, by Prop. VII,*
 *which had to be premised chiefly for the sake of this demonstration, lest the Decile or Tridecile be preferred to the Quintile and Biquintile. But if someone, setting aside the central figure, wishes to seek Knowability rather in the circumferential figure, no less than Congruence:*
-*although it must be confessed that in this way the Decile would be preferred to the Quintile, and the Tridecile to the Biquintile, yet let him remember that the chief role belongs to Congruence, as we*
-
-.. folio:: harmonices_mundi:0238
-   :page: p. 148
-
-*showed in Prop. IV. Therefore it is greater, and avails more toward efficacy, to create a solid figure (which is as it were a certain mathematical idea of physical efficacy) than to have a side knowable in a more perfect degree.*
+*although it must be confessed that in this way the Decile would be preferred to the Quintile, and the Tridecile to the Biquintile, yet let him remember that the chief role belongs to Congruence, as we* *showed in Prop. IV. Therefore it is greater, and avails more toward efficacy, to create a solid figure (which is as it were a certain mathematical idea of physical efficacy) than to have a side knowable in a more perfect degree.*
 *Indeed, the side of the Dodecagon in this way brings its aspect into the same class with the chords subtending one tenth of the circle and three tenths, because they contend with each other in excellence of knowability.*
 *For just as those two chords are associated with each other, and the lesser becomes a part of the greater, in the divine proportion of the section according to extreme and mean ratio, so also the side of the Dodecagon and the side of its star are associated,*
 *and this too with respect to a certain section and composition, though not proportional. And this latter pair falls into the first species of Inexpressibles, which embraces Binomials and Apotomes; while conversely that former pair acquires the new property of the section according to extreme and mean ratio,*
@@ -424,14 +355,7 @@ The fifth, last, and weakest Degree of aspects is that of the Decile and Trideci
 *but do not complete it: in the plane also their congruence is less noble, because each figure does not render mutual services with its own star alone, as the Pentagon does with its star: but with those stars of theirs, and the Octagon with the Tetragon,*
 *they enter into partnership of a foreign congru-*
 
-.. folio:: harmonices_mundi:0239
-   :page: p. 149
-
 .. container:: kepler-plate-pair
-
-   .. picture:: 0239.g1.png
-      :alt: Archival 1619 woodcuts showing Decagon-Pentagon and Octagon reciprocal star congruences for planetary aspects (Harmonices Mundi Book IV, p. 149)
-      :caption: Archival scan (Linz 1619, Lib. IV, p. 149, fol. 0239): Decagon/Pentagram and Octagon/Octagram aspect congruences.
 
    .. picture:: 0239.g1.svg
       :alt: Calibrated interactive vectorization: Archival 1619 woodcuts showing Decagon-Pentagon and Octagon reciprocal star congruences for planetary aspects (Harmonices Mundi Book IV, p. 149)
@@ -447,12 +371,7 @@ The fifth, last, and weakest Degree of aspects is that of the Decile and Trideci
 *here now in turn it is much more strongly pushed down by the Pentagonal. Rightly therefore have I brought both together into one class, as contending for pre-eminence, yet putting the Pentagonal first. Let Book I be consulted repeatedly on these matters.*
 
 *There is also a peculiar prerogative of the Biquintile before the Tridecile and Trioctile, and even the Quincunx, in that the Pentagonal star, namely its primary figure, has a most fit angle emulating the Triangular: because just as the three angles of the Triangle,*
-*so also the five angles of the Pentagonal star, taken together on either side, equal two right angles, so that thus the sides forming the angles intercept arcs of the circle,*
-
-.. folio:: harmonices_mundi:0240
-   :page: p. 149bis
-
-*each its own, and not two by two some portion of the circle in common:*
+*so also the five angles of the Pentagonal star, taken together on either side, equal two right angles, so that thus the sides forming the angles intercept arcs of the circle,* *each its own, and not two by two some portion of the circle in common:*
 *which cannot happen in a star of eight, ten, or twelve rays on account of the condition of an Even number, nor in the remaining original figures on account of the magnitude of the angle.*
 
 *I have searched through every drawer to establish trust with suitable arguments,*

@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XLV
 :order: 46
 :folio: harmonices_mundi:0050
+:folios: harmonices_mundi:0050, harmonices_mundi:0051, harmonices_mundi:0052, harmonices_mundi:0053, harmonices_mundi:0054, harmonices_mundi:0055, harmonices_mundi:0056, harmonices_mundi:0057, harmonices_mundi:0058
 
 .. _hm-liber-i-prop_45-la:
 
 Propositio XLV — De Septangulo aliisque Figuris Inscibilibus
 ============================================================
-
-.. folio:: harmonices_mundi:0050
-   :page: p. 32
 
 .. rst-class:: latin-source
 
@@ -19,10 +17,6 @@ Propositio XLV — De Septangulo aliisque Figuris Inscibilibus
 Magna res agitur, per hunc enim effectum stetit, quo minus Heptagonus, & caeterae hujus generis figurae, a Deo fuerint adhibitae ad ornatum Mundi, ut sunt quidem adhibitae scibiles figurae in superioribus explicatae.
 
 .. container:: kepler-plate-pair
-
-   .. picture:: 0050.g1.png
-      :alt: Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32, fol. 0050)
-      :caption: Editio princeps (Lincii 1619, Lib. I, p. 32, fol. 0050): Septangulum regulare BCDEFGH cum diagonalibus et triangulo BEF.
 
    .. picture:: 0050.g1.svg
       :alt: Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32, fol. 0050)
@@ -35,9 +29,6 @@ Primum igitur tales figurae impropriam supra dictam demonstrationem nullam nanci
 Sed neque propriam habent hujusmodi figurae demonstrationem ex angulorum numero : quia quicquid ex hoc elicitur, id vagum & multiplex minimeque determinatum est.
 
 Secetur enim Heptagonus in sua triangula quinque, duo extrema aequicrura Obtusangula BDC, BGH, unum intimum aequicrurum Acutangulum BEF, & duo Scalena interjecta BED, BFG. Cum igitur circumferentia, super qua stant crura anguli, ad circumferentiae partem oppositam facti, admetiatur angulo suam quantitatem, angulus BEF stat super tribus circumferentiae partibus, BH, HG, GF : angulus BFE similiter super tribus, BC, CD, DE; at EBF super una EF. Ergo BEF est tale triangulum, quod habet utrumque angulum ad basin triplum ejus qui ad verticem. Eodem modo probatur Scalenum BED habere angulos in proportione continue dupla. Simplum enim est, angulus B, duplum E, quadruplum D, hoc est ipsius E duplum.
-
-.. folio:: harmonices_mundi:0051
-   :page: p. 33
 
 Quod si haec figura descriptionem suam certam habet extra circulum, non minus quam habebat supra quinquangulum, oportet, (ut jam olim monuerunt :person:`Campanus <campanus>` & Hieronymus Cardanus, & Candalla Flussas) ante omnia talia triangula dari posse, sicut ante Pentagonum dabatur triangulum, cujus uterque ad basin erat duplus anguli ad verticem. Atqui dabatur nobis in illo Triangulo Pentagonico, laterum proportio certa ex angulis : in hoc Heptagonico triangulo, certa proportio nulla datur. Sint enim I, K signa, quibus BF secatur ab EH, EG, trisecantibus angulum BEF. Igitur in FEI, quia bisectus est angulus FEI; ut igitur in eo FE ad EI, sic FK ad KI. Sed EF aequatur toti FI. Est enim FEI partium 4 septimarum unius recti, qualium EFI est 6 septimarum, ergo EIF est etiam 4. septimarum. Crura igitur FE, FI, aequalibus angulis opposita, sunt aequalia. Eademque de causa etiam EI, & IB sunt aequales : quare etiam ut FI ad IB, sic FK ad KI. Amplius, in KEB, quia angulus KEB bisectus est per EIH : ut igitur KE ad EB; sic KI ad IB. At KE & FE sunt aequales, quia KEF aequicrurum & simile ipsi EBF; erat vero EF aequalis ipsi IF, & EB est aequalis ipsi FB; quare etiam ut IF ad FB sic KI ad IB. In eadem igitur BF subtensa tribus septimis circuli, duae sunt inventae proportiones, partium trium : primum ut media KI, ad minimam KF; sic maxima IB ad IF compositam ex utraque minore, hoc est ad FE latus septanguli : iterum ut maxima IB ad mediam IK : sic tota BF ad FI compositam ex 2. minimis. Haec proportio [#f_0051_card]_ speciem quidem prae se fert necessariae determinationis ad certam & unam proportionem ipsius EF ad FB; imposuitque Cardano, qui cum tale quid in lateribus Scaleni trianguli BED animadvertisset, quod Proportionem Reflexam appellavit, de invento septanguli latere frustra gloriatus est. Nam nulla certa sequitur quantitas, ipsius EF vel IF; quia id quod putamus nos nancisci novum in secunda vice, coincidit cum primo. Quotiescunque enim sunt 4. Proportionales, in quibus duae primae aequant tertiam : fit etiam, ut sicut prima est ad tertiam, secunda ad quartam, sic sit & tertia ad compositam ex tertia & quarta, quae composita fit numero quinta. Horum vero Casuum sunt infiniti, tam in terminis commensurabilibus, quam in incommensurabilibus. Et nominatim commensurabilium terminorum casus totidem sunt, quot proportiones superparticulares, scilicet quot quadrati Numeri impares.
 
@@ -56,18 +47,11 @@ Quod si haec figura descriptionem suam certam habet extra circulum, non minus qu
    vel                     64.  40. 15. 9. &c.
    ======================= ==== === === =======
 
-.. folio:: harmonices_mundi:0052
-   :page: p. 34
-
 Nam ut 15. ad 9. sic 40. ad 24, compositum ex 15 & 9. Et ut 40. ad 15, sic 64 (constans ex 40. 15. & 9) ad 24. compositum ex 15. & 9.
 
 Ecce communem affectionem multarum proportionum, quae constitutum quidem septangulum necessario consequitur; sed ex qua sola data, triangulum septangulare strui nequit. Causa cur in Pentagono proportio lateris certa pendeat ex angulis, etiam extra circulum; in Heptagono & reliquis talibus non item; facile ex dictis patet.
 
 .. container:: kepler-plate-pair
-
-   .. picture:: 0052.g1.png
-      :alt: Archival 1619 woodcut of the regular pentagon and pentagram BDFHK for comparison with the heptagon (Harmonices Mundi I.45, p. 34, fol. 0052)
-      :caption: Editio princeps (Lincii 1619, Lib. I, p. 34, fol. 0052): Pentagonum et pentagramma BDFHK cum triangulo pentagonico.
 
    .. picture:: 0052.g1.svg
       :alt: Calibrated interactive vectorization (.euclid-graphic): Regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34, fol. 0052)
@@ -80,9 +64,6 @@ Latet igitur proportio Lateris EF ad latus stellae FB, latet inquam in materia q
 Itaque nullum unquam Regulare Septangulum a quoquam constructum est, sciente & volente, & ex proposito agente : nec construi potest ex proposito : sed bene fortuito construi posset : & tamen ignorari necesse est, sitne constructum an non.
 
 Objiciat hic mihi aliquis doctrinam Analyticam, ab Arabe Gebri denominatam Algebram [#f_0052_alg]_, Italico vocabulo Cossam : videntur enim in ea determinari posse omnis generis Polygonorum latera. Verbi causa in Septangulo sic procedit :person:`Justus Byrgius <buergi>` [#f_0053_cossa]_, Mechanicus Caesaris & Landgravii Hassiae; qui in hoc genere ingeniosissima & inopinabilia multa est commentus. Primo ille diametro circuli BP numerum 2. assignat, ut AB sit unitas totalis, qua in partes infinita sectione divisa, per illas longitudo lateris BC enumeretur. Deinde ponit, notam esse proportionem ipsius AB ad BC, quae tamen proportio demum quaeritur. In hac proportione continuitatem fingit, ut sicut est AB 1. ad BC 1ℛ, sic sit 1ℛ ad ʒ, & 1ʒ ad 1ℭ, & 1ℭ ad 1ʒʒ, & 1ʒʒ ad 1ß & sic perpetuo, quod nos commodius signabimus per apices sic, 1. 1j. 1ij. 1iij. 1iiij. 1v. 1vj. 1vij. &c.
-
-.. folio:: harmonices_mundi:0053
-   :page: p. 35
 
 Hisce sic positis consideratur primo quadrangulum BEDC. Cum igitur demonstratum sit a :person:`Ptolemaeo <ptolemy>`, :person:`Copernico <copernicus>`, Regiomontano, Pitisco, & caeteris qui de doctrina sinuum scripserunt; quod in quadrangulo circuli quocunque, rectangulum unum Diagoniorum CE, DB, aequet juncta duo rectangula oppositorum laterum, scilicet, quod sub DC & EB, & quod sub CB & DE : Rursumque cum sit certum ex Geometria, CO dimidiam subtensae CH, & OB sagittam [#f_0053_o]_, junctis potentiis, aequare potentiam lateris CB.
 
@@ -108,11 +89,6 @@ Vel pergimus ulterius ad DB, EG. Est enim quadratum DG, EB 9ij − 6iiij + 1vj. 
 
 Hic iterum aequatio prodit quantitatem lateris Heptagonici : sed :person:`Byrgius <buergi>` oculos avertit ab integritate circuli, eumque considerat tantummodo ut arcum dividendum in 7. Cum igitur subtensa partibus 2. habeatur hoc processu cossice, quaerit jam subtensam partibus 4, eamque invenit (eadem methodo qua supra) quod sit Radix de 16ij − 20iiij + 8vj − 1viij. Jamque hac utitur Diagonali in novo quadrilatero, cujus latera sint, subtensae tribus partibus, eoque earum Rectangulum 9ij − 6iiij + 1vj, quod ablatum a Rectangulo 16ij − 20iiij + 8vj − 1viij, relinquit reliquorum laterum rectangulum 7ij − 14iiij + 7vj − 1viij. Hac ille subtensa utitur, comparans eam, vel cum numero, quo certi arcus septisecandi subtensa enunciatur, vel cum figura nihili, si totus circulus, ut hic, est septisecandus : & tunc illi vel numero, vel figurae nihili aeque valent quantitates hae :
 
-.. folio:: harmonices_mundi:0054
-   :page: p. 36
-
-..
-
    7j − 14iij + 7v − 1vij vel 7 − 14ij + 7iiij − 1vj.
 
 Prodit autem illi ex aequatione, quam juvat mechanice, valor radicis non unus, sed in Quinquangulo duo, in Septangulo tres, in Nonangulo quatuor, & sic consequenter : unus enim valor est BC, alter BD, tertius BE.
@@ -125,9 +101,6 @@ At sicut non sufficit mihi ad scientiam & ad mensurationem plani, scire illud es
 
 Ut clarius appareat discrimen utriusque rei; videamus Pentagonicum latus, cujus describendi modus in superioribus hic erat, ut conjunctis quadratis duobus, uno semidiametri, altero ejus dimidiae partis, in formam quadratam, ab hujus quadrati latere auferremus dimidiam partem semidiametri; Relictae lineae quadratum rursum cum quadrato semidiametri compositum in formam redigeremus quadratum, hujus enim quadrati latus fore latus Pentagoni. Haec omnia erant factu & possibilia, & faciliora quam dictu, ut norunt qui circinos tractant. Quid enim facilius, quam rectum angulum GAM facere, & in ejus cruribus signare ut lubet AM, ejusque duplam AG, & posito pede circini uno in M, altero in G extenso, scribere circulum GP, continuata MA in P, denique GP circino comprehendere, & in alium circulum, cujus GA semidiameter, inferre?
 
-.. folio:: harmonices_mundi:0055
-   :page: p. 37
-
 At vide nunc, quid nobis de latere Pentagonico dicat Cossa Byrgiana. Illa methodo prius deducta, prodit numerum 5j − 5iij + 1v aequalem subtensae nullae; id est; si quinque fiant ordine continuo proportionales, quarum prima sit latus Pentagoni; proportio vero sit illa, quae est lateris Pentagonici ad semidiametrum; tunc quinque primas cum una quinta, fore aequales quinque tertiis.
 
 Rursum, ut in septangulo, non docet constituere continuam proportionem, in qua hoc fiat, nec exprimit longitudinem proportionalium per ante nota, sed docet, ea constituta, quae sequatur affectio. Jubeor igitur repraesentare affectionem, fore enim, ut habeam & proportionem. At quomodo repraesentabo affectionem, quo actu Geometrico? Nullo alio id doceor facere, quam usurpando proportionem, quam quaero; principium petitur : & miser Calculator, destitutus omnibus Geometriae praesidiis, haerens inter spineta Numerorum, frustra cossam suam respectat. Hoc unum est discrimen inter Cossicas & inter Geometricas determinationes.
@@ -138,9 +111,6 @@ Tertio hactenus & lateri Figurae, & lateri stellae cognominis, cuique sua certa 
 
 Quarto, posito, quod una sola proportio faciat imperatum; illam tamen non doceor absolvere, sed saltem venari eminus. Cum enim species linearum causa scientiae versentur in genere Ineffabilium (id est non numerabilium, seu numeros respuentium) eoque nulla unquam multitudine consummetur ratio, quin semper aliquid in incerto relinquatur : haec contra ratio, ut loco secundo dictum, praeter numeros non assumit alia praesidia, sed diametrum varie semper dividit in multas Myriadas Myriadum, ut exactior fiat ratio; at sic nunquam fit exactissima; & breviter : Hoc non est scire rem ipsam, sed saltem aliquid proxime majus vel minus; potestque semper posterior aliquis computator approximare magis; pervenire ad punctum ipsum, nulli unquam datur. Talia nimirum sunt omnia, quae latent in sola possibilitate materiae quantitativae; neque formationem habent scibilem, qua in actum quandoque scibilitatis humanae constituantur.
 
-.. folio:: harmonices_mundi:0056
-   :page: p. 38
-
 Quinto, ut in specie de septangulo, figurisque hujus generis consequentibus agamus, cum per eas ordine suo sese consequentes, proportionalitas continua extendatur cum ipso numero laterum : ergo si maxime innotesceret ultima, ut in septangulo, proportionalium septima; non tamen per eam haberi possent intermediae. Nam inter duas, quae non habent proportionem inter se, quam duo numeri proportionalitatis continuatae, ut cubicae, sursolidae, &c: nequeunt Geometrice constitui continue proportionales intermediae quotcunque, sed solum una vel tres vel septem vel quindecim &c. duae vero vel quatuor quinque, sex, octo, novem, &c. constitui tunc non possunt in plano; cum hic de planis figuris agamus.
 
 Jam vero inter semidiametrum 1 & septimam proportionalem 1vij proportionis septangularis, sunt mediae proportionales sex, & est 1 ad 1vij non ut numerus, ad numerum proportionis continuae aeque longae; non est scilicet proportio semidiametri ad latus septanguli secundum duos numeros, hoc est, non Effabilis est. Nam si esset Effabilis, caderet in species prius explicatas, classium priorum, & septem anguli non essent septem, sed tres vel quatuor, quod contradictionem involvit. Ex angulis enim primarum figurarum erat laterum proportio. Oporteret igitur uno actu omnes sex medias proportionales constitui, inter scilicet 1 & 1vij. Vicissim si daretur 1vj quantitate; tunc inter 1. & 1vj quinque mediae caderent. Quod si tunc 1 ad 1vj esset ut cubicus numerus, ad cubicum, tunc primo constitui possent uno actu 1ij & 1iiij deinde inter 1. 1ij. 1iiij. 1vj. tribus actibus tres mediae proportionales. Sin autem 1v. daretur quantitate, rursum omnes quatuor intermediae uno actu constitui deberent; quod fieri non posset, nisi in proportione Effabili, ut prius. Caetera secundum haec subintelligantur.
@@ -149,9 +119,6 @@ Concludimus igitur, Analyses istas Cossicas, alienas esse a praesenti contemplat
 
 Illud autem obiter monendi sunt Metaphysici, occasione hujus cossae; considerent, si quid hinc transsumere possint ad explicationem illius Axiomatis, cum *Non Entis nullae dicuntur esse conditiones, nullae proprietates*. Nam hic quidem versamur nos in Entibus scientialibus; & pronunciamus recte, quod latus Septanguli sit ex *Non Entibus*; puta scientialibus; Cum enim sit impossibilis ejus formalis descriptio; neque igitur sciri potest a mente humana, cum scientiae possibilitatem praecedat descriptionis possibilitas : neque scitur a Mente Omniscia [#f_0056_blaspheme]_ actu simplici aeterno : quia sua Natura ex inscibilibus est. Et tamen hujus non Entis scientialis sunt aliquae proprietates scientiales; tanquam Entia conditionalia. SI enim ESSET Septangulum descriptum in circulo; laterum ejus proportio tales haberet affectiones. Sufficiat monuisse.
 
-.. folio:: harmonices_mundi:0057
-   :page: p. 39
-
 Sunt & aliae propositiones falsae Geometrarum, de lateribus hujusmodi figurarum, sed quas vel ipsa sollertior Mechanica refutet; cum tamen Mechanices causa obtrudantur juventuti : ut cum Septanguli latus AC ab :person:`Alberto Durero <duerer>` [#f_0057_durer]_ ponitur aequale semilateri Trigonico AB ejusdem circuli. Hoc vero nimium breve esse, etsi vel ipsa Mechanica docet : tamen ne cui imponat experimentatio manuaria nimium rudis; is vel hac sola ratiocinatione falsum ante manuum accommodationem deprehendere poterit. Trigonicum latus ex numero angulorum probatur esse Effabile potentia; quare sic etiam ejus dimidium. Heptagoni latus non est Effabile potentia, eo ipso, quia Heptagonus est; & quia septem neque sex sunt, neque quinque, neque tria. Numeri enim Primi gignunt species; at species sunt incommensurabiles inter se, nec una est alia.
 
 De Caroli Mariani Cremonensis & Francisci Flussatis Candallae [#f_0057_aliorum]_ paralogismis circa Heptagonum vide Chr. Clavium Geometriae Practicae lib. VIII. prop. 30, & in commentariis in :person:`Euclidis <euclid>` lib. IV. Pr. 16.
@@ -159,9 +126,6 @@ De Caroli Mariani Cremonensis & Francisci Flussatis Candallae [#f_0057_aliorum]_
 Excitavit haec palaestra etiam Illustrissimum D. Marchionem de Mala Spina, Legatum anno 1614. Serenissimi Ducis Parmensis ad aulam Caesaream; qui diagrammate ingeniosissimo omnes omnium descriptiones superavit; existimans, subtensam tribus decimis quartis circuli, aequalem esse quinque quartis semidiametri, & sic effabilem longitudine : demonstrationis apparatus tantae fuit sollertiae, ut vel ipsum :person:`Euclidem <euclid>` lateret, assumtum aliquid fuisse indemonstratum.
 
 Pro latere Hendecagoni [#f_0057_undec]_ circumfertur talis descriptio : In circulo ab eodem puncto A, ducatur latus Tetragoni AC, ad unam partem circumferentiae, Trigonicum AD, ad contrariam, Hexagonicum AB, AF ad utramque : & duorum illorum Hexagonicorum angulus FAB subtendatur alio Trigonico latere BF, quod secabit prius Trigonicum AD in G : ducatur etiam a fine Tetragonici C diameter CE per I centrum, & a fine altero diametri E, per sectionem Trigonicorum G, ducatur recta EG, secans Tetragonicum AC in H : linea GH inter has duas sectiones, dicitur esse latus Undecanguli. Est vero nimis longa, vel Mechanica docente : At sollers Geometra speciem lineae considerat, quae necessario communicat aliquid ex Trigonico & Tetragonico lateribus, quantumvis remoto gradu. Atqui numerus 11, Primus existens, nullo modo ad has figuras ducit, cum sit Primus, nihil cum 3. & cum 4. commune habens. Securus igitur est Geometra, falsam esse descriptionem; & potest facile supersedere labore computandi.
-
-.. folio:: harmonices_mundi:0058
-   :page: p. 40
 
 Manet igitur per omnes objectiones, per omnes omnium frustraneos conatus, latera figurarum hujusmodi suapte Natura esse ignota & inscibilia. Ut nihil mirum sit, id quod in Archetypo Mundi non potuit inveniri, neque etiam expressum esse in conformatione ipsius Mundi partium.
 
