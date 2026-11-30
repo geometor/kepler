@@ -1,0 +1,39 @@
+Folio 0176 (Page 86, Sig. L3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0175.rst``): Page 85 (sig. ``L3r``, catchword ``DI-``) — closes the musical treatise proper of Cap. XVI.
+- **Current Folio** (``0176.rst``): Page 86 (running header ``86   DE PROPORTIONIBUS``, no chapter marginal header, unsigned verso ``L3v``, catchword ``Vt``). Opens **De tribus Medietatibus. Digressio Politica.**, beginning with a printer's omission notice restoring a paragraph accidentally dropped from folio 29 line 9 (cue ``(quippe 7. 10.)`` ... ``In sectionibus igitur &c.``) together with Kepler's broader definition of a harmonic mean (*Medietas Harmonica quid vere sit*). Kepler then explains in an italic preface (*Hactenus omissa...*) that having cited Jean Bodin's *De Republica* in the margin, he decided at the close of Book III to present and clarify Bodin's political analogies of the three means for non-mathematical readers. Begins the mathematical exposition with **Arithmetic Proportion** (disjunct and conjunct/continuous progressions, with two worked numerical addition tables) and introduces **Geometric Proportion** at the bottom.
+- **Following Folio** (``0177.rst``): Page 87 (sig. ``L4r``) — opens ``Ut`` followed by the disjunct geometric proportion numerical table.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 3–6 (anchored at ``(quippe 7. 10.)`` via ``[#f_bodinus_repub]_``): ``Vide locum pulcherri-mum in Bo-dino de Re-pub:`` -> ``Vide locum pulcherrimum in Bodino de Repub:``
+- Left margin, beside lines 14–16 (anchored after the italic definition via ``[#f_medietas_harmonica]_``): ``Medietas Harmoni-ca quid ve-rè sit.`` -> ``Medietas Harmonica quid vere sit.``
+
+Graphics & Ornaments
+--------------------
+
+- **2-line Roman Drop-Cap ``F``** opening ``FOlio 29.`` at line 3 (normalized to ``*Folio 29.*``).
+- **Two Typeset Arithmetic Addition Tables**:
+  1. Disjunct arithmetic addition table (lines 29–31: ``3. 9. 5. 10. 17. 38.`` + ``Adde 3.`` across -> ``6. 12. 8. 13. 20. 41.``) set with a horizontal rule above the sums and italic commentary to the right; encoded as a ``.. list-table::`` in ``0176.rst``.
+  2. Continuous arithmetic progression table (bottom left, separated from the right-column prose by a vertical rule: ``Ut 3`` + ``3`` = ``6`` + ``3`` = ``9`` + ``3`` = ``12``; ``vel 38`` + ``3`` = ``41`` + ``3`` = ``44`` + ``3`` = ``47``); encoded as a ``.. list-table::`` in ``0176.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 33 prints ``proportio conjuncta vel progessio arithmetica`` (omitted second ``r`` for ``progressio``); preserved verbatim and annotated via ``[#f_progessio]_``.
+- **Typeface & Editorial Structure**:
+  - Italic editorial framing notes (``Folio 29... distribuissent.``, the harmonic mean definition ``Quod sit omne id... utraque.``, ``Hactenus omissa... accommodatiori.``, and ``Quantum enim 6... quam 9.``) preserved in italics, while the Roman cue phrases ``(quippe 7. 10.)`` and ``In sectionibus igitur &c.`` remain Roman exactly as printed.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``utrâq;`` -> ``utraque``, ``jamq;`` -> ``iamque``, ``ususq;`` -> ``ususque``, ``adq;`` -> ``adque``, ``quocunq;`` -> ``quocunque``.
+  - Standard abbreviations ``Remp.``, ``Rep.``, ``sc.``, ``&c.`` retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``ß`` (`omißa`, line 16) -> ``ss`` (``omissa``), ligatures ``æ`` -> ``ae``, ``Vt`` -> ``Ut`` (lines 28, 35).
+  - ``hujusmodi`` / ``hujus`` -> ``huiusmodi`` / ``huius``, ``Harmonijs`` -> ``Harmoniis``, ``jamq;`` -> ``iamque``, ``præsidij`` -> ``praesidii``, ``jucundæ`` -> ``iucundae``, ``ejus`` -> ``eius``, ``major`` -> ``maior``, ``disjuncta`` -> ``disiuncta``, ``conjuncta`` -> ``coniuncta``.
+  - Preserved Kepler's spacing ``non nullius`` (line 24).
+  - Latin diacritics stripped (``incautè``, ``quippè``, ``Arithmeticâ``, ``Geometricâ``, ``quâ``, ``verò``, ``Quòd``, ``finitâ``, ``attentâ``, ``quàm``, ``continuè``, ``ergò``).

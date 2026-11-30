@@ -1,0 +1,34 @@
+Folio 0246 (Page 156, Sig. V2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0245.rst``): Page 155 (sig. ``V2r``, catchword ``Ex his``) — concludes the Roman civic allegory comparing musical and meteorological laws of aspect nobility.
+- **Current Folio** (``0246.rst``): Page 156 (running header ``156   DE CONFIGURATIONIBUS``, unsigned verso ``V2v``, catchword ``CAP.``). Reconciles the present Book IV ranking of aspects with Kepler's earlier remarks in the *Prolegomena Ephemeridum* (quoted extensively in italic spans), reviewing the five sub-grades of auxiliary planar congruence down to the 15-gon and 20-gon and closing **Caput VI** cleanly at the foot of the page.
+- **Following Folio** (``0247.rst``): Page 157 (sig. ``V3r``) — opens **CAPUT VII** (*Epilogus, de Natura sublunari...*) cleanly at the top of the page.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. VI.`` (not anchored as footnote).
+- No body marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page with italicized self-quotations from the *Prolegomena Ephemeridum*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 1 prints ``Ephemer: dixi,`` with a colon after the abbreviation ``Ephemer:``.
+  - Exact 1619 italic quotation spans restored against scan: ``*aliqua nobilitas est communis cum Trino & Quadrato*`` (lines 24–25), ``*secundum* gradum habent Quintilis & Biquintilis`` (lines 30–31, only ``secundum`` italicized), ``item Trioctilis, *Decilis & Tridecilis*`` (lines 32–33), ``*in Tertium gradum*`` (line 36).
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, line 5) retained as ``sc.``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``-us`` suspension ``⁹``: ``quib⁹`` -> ``quibus`` (line 5), ``Quadrat⁹`` -> ``Quadratus`` (line 16).
+  - Nasal macrons: ``quædā`` -> ``quaedam`` (line 4), ``Sextilē,`` -> ``Sextilem,`` (line 9), ``obtinēt`` -> ``obtinent`` (line 28), ``Congruentiā;`` -> ``Congruentiam;`` (line 33).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``copijs`` -> ``copiis``, ``suffragijs`` -> ``suffragiis``, ``ijdem`` -> ``iidem``, ``indubij`` -> ``indubii``), and Latin grave/circumflex diacritics (``figurâ``, ``primâ``, ``validissimâ``, ``causâ``, ``multò``, ``verùm``, ``illâ``, ``eâ``, ``priùs``, ``solùm``, ``verò``, ``particulâ``, ``quòd``, ``secundùm``, ``exceptâ``, ``Dodecagonicâ``, ``ideò``, ``ulteriùs``, ``dictâ``, ``solâ``, ``Congruentiâ``, ``longissimè``, ``Verùm``, ``cùm``, ``planè``, ``speciosè``, ``perfectâ``, ``potiùs``) normalized.
+- **Unit Boundary**: **Caput VI** terminates cleanly at the bottom of p. 156 (catchword ``CAP.``), with **Caput VII** beginning at the top of fol. 0247 (p. 157); no mid-folio ``.. unit-break::`` is needed here.

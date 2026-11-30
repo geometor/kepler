@@ -1,0 +1,40 @@
+Folio 0329 (Page 237 [impr. 231], Sig. Gg3r) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0328.rst``): Page 236 [impr. 225] (sig. ``Gg2v``, catchword ``edron``) — ends mid-word ``Et quia Octa-`` in the proof of **XLVII. Propositio.**
+- **Current Folio** (``0329.rst``): Page 237 (misprinted ``231`` in running header ``HARMONICIS LIB. V.   231``, signature ``Gg 3``, catchword ``nalis``). Completes the proof of **XLVII. Propositio.**, matching the geometric expressibility (*Effabilitas*) of each regular solid's inscribed sphere to its physical mode of inscription among planetary orbs (perfect for Tetrahedron, semi-perfect/penetrating for Cube and Octahedron, imperfect/falling short for Dodecahedron and Icosahedron, and intermediate bounding for the dodecahedral *Echinus*), and adds a concluding observation on Earth's semidiameter 1000 standing near the mean proportional between Mars's perihelion and Venus's aphelion.
+- **Following Folio** (``0330.rst``): Page 238 (sig. ``Gg3v``) — opens mid-word ``nalis inter orbem Martis perihelium``, completing ``proportio-`` / ``nalis``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Pagination Error**:
+  - Running header prints ``231`` instead of ``237`` (continuing signature ``Gg 3`` after ``Gg2v``); recorded in ``:page: 237 [impr. 231]``.
+- **1619 Readings Verified Against Scan (Correction Over Earlier Draft ``cap_09/la.rst``)**:
+  - Lines 18–19 print ``non ipsa Orbis planetarij Extremi- / tas,`` (``Extremitas``, correcting the earlier draft's truncated ``Extremi,``).
+  - Line 14 prints ``per cap. I.`` (with period after ``I``).
+  - Line 37 prints a comma before capitalized ``Nam`` (``potuerunt, Nam``); preserved verbatim.
+  - Line 46 breaks mid-word ``proportio-`` (catchword ``nalis``); preserved verbatim in ``0329.rst``.
+  - Renaissance spellings ``Icosiedron`` (lines 1, 3, 4, 6, 8, 40) alongside ``Icosaedro`` (line 10), ``Icosiëdricum`` (line 34), and ``spacio`` / ``spacium`` (lines 33, 34) preserved faithfully.
+  - Diaereses in ``ëdron``, ``Dodecaëdro``, ``Octaëdro``, ``Tetraëdro``, ``Tetraëdricam``, ``Dodecaëdricam``, ``Icosiëdricum``, ``coërcere`` normalized to plain ``e``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``utramq;`` -> ``utramque``, ``utrinq;`` -> ``utrinque``, ``Itaq;`` -> ``Itaque``, ``legesq;`` -> ``legesque``.
+  - ``cū`` -> ``cum`` (line 21), ``summū`` -> ``summum`` (line 34), ``p̄ximè`` -> ``proxime`` (line 34), ``admodū`` -> ``admodum`` (line 46).
+  - Standard scholarly abbreviations retained: ``cap.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``planetarij`` -> ``planetarii``, ``Planetarij`` -> ``Planetarii``, ``radij`` -> ``radii``, ``intermedij`` -> ``intermedii``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``verò``, ``illîc``, ``hîc``, ``quàm``, ``quarùm``, ``Naturâ``, ``sociâ``, ``solâ``, ``potentiâ``, ``contrà``, ``planè``, ``ferè``, ``proximè``, ``Imò``, ``suâ``, ``Valdè``, ``quòd``, ``propè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``edron`` (healing ``Octa-`` from ``0328.rst`` as ``Octaedron``) and breaks mid-word at ``proportio-`` (catchword ``nalis`` leads into ``0330.rst``).

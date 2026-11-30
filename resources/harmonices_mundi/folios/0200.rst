@@ -1,0 +1,23 @@
+:folio: 0200
+:page: 110
+:signature: O3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 110)
+:language: la
+:kind: body
+:status: ok
+
+partim agendo, partim patiendo ; agendo, dum species emittunt, pulsata motus sui, sonos ; lucida luminis & coloris sui, radios, & sicut loquimur, cum obiecta dicimus movere sensus ; movere vero est agere : patiendo vero, non ipsae res per se, sed speciebus suis, quae dum sentiuntur ; memorantur, comparantur, semper aliquid pati debent ex usu loquendi. Et omnino haec ipsa duorum terminorum adunatio in Animo, per quam resultat Essentia Harmoniae sensibilis, ipsum scilicet referri & comparari est rebus junctim sumptis tale quippiam, quale quippiam est rebus singulis, videri, audiri, eoque minus etiam. Sunt quippe haec omnia, passiones quaedam, sed aequivoce dictae, magno significationis ambitu.
+
+Sed constituamus gradus passionum. [#f_passionum_gradus]_ Primum patitur verbi causa, Aqua, cum egelida existens, ignibus admotis tepescit. Alter significatus, pati dicit humorem, cum aliquid agit ipse, scil. humectando arida : nam pars eius rapitur in meatus exsiccati, eique miscetur, quod est pati : sic & patitur aqua cum gustatur : partem enim deglutit siticulosus, digeritque. Sed tertio etiam significatu patitur aqua in gustatu, cum a lingua saltem contingitur, non tantum quia linguae calore calesit, [#f_calesit]_ cum ipsa suo frigore linguam frigefaciat; nec tantum ideo, quia haeret aliquid aquae in lingua, sed simpliciter quia tangitur a lingua, quod est quasi lenissime feriri, aut pulsari, aut impelli, unde est motus localis partium in toto; Moveri vero est Pati. Quartus esto significatus, quo pati dicitur aqua, cum emisso vapore ferit nares, odoratuque percipitur, percipi autem, est pati : & hic quidem patitur non ipsa, sed effluxus eius corporeus, qua passione etiam absumitur eius aliquid. Quintus gradus, quo pati intelligitur aqua, cum strepitus ejus auditur : primum enim ipsa aqua in motu est, deinde species immateriata aquae, ut movetur, diffunditur ab ipsa in omnem ambitum, recipiturque in meatus aurium ; haec receptio est passio, non ipsius aquae, sed speciei eius, seu defluxus eius immateriati: & in hac receptione deperditur aliquid tempore & multiplicitate receptionum. Nam obtusior est sonus, qui magnae multitudinis auribus, aut vestibus, accidit, aut qui inter nives decidentes emittitur.
+
+Sexto etiam cum videtur aqua, patitur aliquid : emittit enim a superficie vel quasi, nimirum a coloribus suis, in quantum colorata, radios ad oculum, qui radii tanguntur, repercutiuntur, refringuntur, coguntur ad punctum, excipiuntur a retiformi tunica coacti : quae omnia sunt passiones non ipsius aquae, sed speciei immateriatae, seu radiorum. Et hi radii, jam in hac receptione nihil perdunt, neque locis, neque tempore: remoto enim quod tangit, pergunt ulteruis, [#f_ulteruis]_ penitus illibati, quod non facit sonus.
+
+Septimo, postquam hae species, ipsumque adeo corpus aquae in corporea sensuum instrumenta prius aliquid egerunt, illa sc. sibi conformiter affecerunt, sibique assimilarunt, ut & linguae & cutis membranulae frigus & saporem, narium spiritus odorem perceperint, spiritus auditorii ejus sonitu perstrepant, visorii ejus luce colluceant, itaque typus & species ejus sensensoria [#f_sensensoria]_ fuerit formata, quam oculi certe circumgestant, etiam ablata illa, saepe invito homine: jam hae species sensiles ab sensuum vestibulis
+
+.. [#f_passionum_gradus] *Marginalis Kepleri (1619, p. 110)*: Passionum aequivocarum gradus
+.. [#f_calesit] *Nota diplomatica (1619, p. 110)*: The 1619 Linz print omits ``c`` in ``calesit`` for ``calescit``.
+.. [#f_ulteruis] *Nota diplomatica (1619, p. 110)*: The 1619 Linz print contains the letter-transposition misprint ``ulteruis`` (``ulterùis``) for ``ulterius``.
+.. [#f_sensensoria] *Nota diplomatica (1619, p. 110)*: The 1619 Linz print contains the line-break dittography ``ſen-ſenſoria`` (``sensensoria``) for ``sensoria``.

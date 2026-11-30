@@ -1,0 +1,20 @@
+:folio: 0179
+:page: 89
+:signature: M1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 89)
+:language: la
+:kind: body
+:status: ok
+
+pularem [#f_pularem]_ ille comparat Arithmeticae proportioni, Optimatum Geometricae, Regiam Harmonicae. Nam sicut in Arithmetica aequalia sunt incrementa numerorum omnium, tam magnorum, quam parvorum, sic in Rep. populus vult aequalia esse omnium onera, & commoda, & honores, & magistratus ; nec vult tolerare respectum ullum personarum ; vult exempli gratia omnibus esse ius venandi, sive nobiles sint, sive ignobiles, sive divites, sive pauperes. Quod si qua res est, quae non patitur divisionem inter multos ; eam populus vult sortiri ; quia sors caeca est, non internoscens nobilem ab ignobili, divitem a paupere, bene meritum ab immerito, virtuti deditum a vitioso, ingeniosum a stupido. Tum demum enim aliquis se putat aequari caeteris, si cum iis sortitur super talibus, sive iam bona, sive mala sorte adipiscatur. Ubi sortis loco possunt esse etiam alia acquirendi media ; ut si electio permittatur ei, cuius nihil interest, aut qui personas non respicere creditur. Ita Romae Consulatus erat communis omnium certi ordinis ; eumque licebat petere a populo, at non largitionibus, ne corrumperetur populus, & divites praeferrentur tenuioribus. Etsi in hoc casu tacito consensu respicitur virtus, deque ea & de bene meritis, iudicium permittitur populo.
+
+E contrario sicut in Geometria, Excessus numerorum assimilantur numeris ipsis, ut magnus numerus magnum habeat excessum, parvus parvum : sic in Optimatum Rep. distinguuntur personae, distinguuntur & onera, praemia, Magistratus, munia ; & praestantissima reservantur Optimatibus, reliqua relinquuntur populo. Ubi necesse est, seorsim inter singulas factiones admitti etiam arithmeticam proportionem : de iis enim quae sunt populi, sortientur omnes, qui sunt in populo ; de iis, quae Optimatum, omnes Optimates. Nisi enim hoc fiat, perpetui erunt etiam in populo gradus Optimatum, usque ad imam populi faecem ; perpetui etiam inter Optimates, usque ad Reip. Principem ; qua ratione Resp. non erit, sed Regium civitatis genus.
+
+Regius vero status, etsi vel maxime proportioni Geometricae assimilatur ; eo quod omnia iura Maiestatis Regi reservantur, sicut ipse vel Nobili prosapia, vel armis vel virtutibus praestat caeteris omnibus : gubernandi tamen ratio in hoc statu rectissime potest temperari ex utroque Proportionis genere. Nam unus Rex arbiter omnium, non coeco impetu, ut sors, sed virtutis, meritorum, ordinis, graduumque rationibus, qua licet, omnia inter Optimates populumque dispensat, omnes iustitiae distributivae & commutativae partes exsequitur ; quae utriusque proportionis coniunctio Bodino sufficit ad proportionem Harmonicam constituendam ; at iuxta omnia consilia non tam ad singulos, vel Ordines vel homines, quam ad totum Civitatis corpus, eiusque salutem mutuamque charitatem & concordiam refert ; non secus ac si in numeris, proportiones ab aequalitate & a similitudine nonnihil deflexae, sic ut illae destruantur si est opus, ad communem omnium harmoniam referantur : quomodo meis medietatibus Harmonicis utetur.
+
+II. Ex Cyri paedia exemplum proponit Bodinus, quo omnia tria genera proportionis explicari possunt. Cyrus puer, cum hominem pro-
+
+.. [#f_pularem] *Nota diplomatica (1619, p. 89)*: The 1619 Linz print omits the initial syllable ``po-`` at the top of p. 89, printing ``pularem`` for ``popularem`` despite the catchword ``popula-`` on p. 88.

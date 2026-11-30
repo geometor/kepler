@@ -1,0 +1,27 @@
+:folio: 0079
+:page: Tab. Bb–Ll (ad p. 54)
+:signature: Tab. III
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_20
+:title: Liber II Copperplate III — Planar Congruences Bb–Ll
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0079.g1.png
+      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III — Congruentiae planae Bb–Ll
+      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
+
+   .. picture:: 0079.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabula aenea III — Figurae Bb–Ll (Lincii 1619, fol. 0079)
+      :caption: Vectorisatio calibrata (0079.g1.svg): Tabula aenea III — Congruentiae planae Bb–Ll (fol. 0079).
+
+| **TABULA AENEA III (ad fol. 54): Bb–Ll**
+| *Bb.* Stella Decangula cum Pentagonis inaequalibus et Decagonis vacuis hiulcis (Prop. XIX).
+| *Cc, Dd, Ee.* Duo Trigoni, Tetragonus et Dodecagonus (Prop. XX.1).
+| *Ff, Gg, Hh.* Stella Dodecagonica cum Trigonis et Tetragonis (Prop. XX.1).
+| *Ii, Kk.* Trigonus, duo Tetragoni et Hexagonus, continuabilis (Ii) et non continuabilis (Kk) (Prop. XX.2).
+| *Ll.* Tetragonus, Pentagonus et Icosigonus, congruentia imperfecta (Prop. XX.3).

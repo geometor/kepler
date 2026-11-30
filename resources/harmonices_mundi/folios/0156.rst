@@ -1,0 +1,28 @@
+:folio: 0156
+:page: 66
+:signature: I1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_13
+:title: Liber III cap_13 (p. 66)
+:language: la
+:kind: body
+:status: ok
+
+caventque quantum fieri potest, ne primum tactus semissem alia occupet syllaba, quam quae est acute proferenda, neve longae binae in ultimam tactus partem intrudantur.
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_14
+
+CAPUT XIV.
+==========
+
+De Modis Melodiarum, quas Tonos vocant.
+----------------------------------------
+
+De modis dicturus primum hodiernos admoneo Musicos, quos illi Modos appellare solent, sc: proportionem tactus duplam, triplam & similes, (quales Modos forte fecerunt olim tibiis, in comoediis Romanorum) de iis mihi praeterquam quod jam est dictum, sermonem non fore. Modos ego dico, quos ipsi cum veteribus solent appellare Tonos, cum quaeritur, cujus Toni sit Cantus. Sunt enim certae Cantus concinni seu qualitates seu species, duabus summis Generum differentiis, Duri & Mollis, contra se dirempti.
+
+Graeci Τρόπους & ἤθη dixere, illud a forma Systematis, hoc ab Effectu Cantus in homine, quia plerique legislatorum censuerunt, Modos cantuum facere ad Mores conformandos.
+
+De horum igitur Tonorum numero & discriminibus non hodie tantum magnae sunt inter Musicos controversiae, sed & jam olim fuerunt : quarum aliquas apud :person:`Ptolemaeum <ptolemy>`, plerasque apud Vincentium Galilaeum, videre est. Mihi vero nec examinare quorumcunque sententias est propositum, neque refutare : itaque non expectet Musicus a me quicquam aliud in hac quaestione, quam id unicum, ad quod mea me ducunt principia hactenus explicata. Etsi enim Toni ab eo dicti videntur, quod Modus unus altero vel altius vel profundius incipiat unius Toni (vel Semitonii) intervallo ; Tonos tamen Ego non ipsa per se Cantus altitudine vel gravitate discrimino, quod solum observasse quosdam Vincentius Galilaeus testatur : sed numerum eorum ad numerum specierum unius Diapason cum :person:`Ptolemaeo <ptolemy>` exigo ; dicoque totidem esse Tonos, quot possunt esse sceleta Systematis Octavae legitima & Concinna, Generibus, Ordine concinnorum intervallorum, & situ Tetrachordorum, seu electione Medietatum binarum Harmonicarum inter se differentia. Tres nimirum sunt res, quae Tonos variant, interque sese distinguunt : Genus, Sequela Concinnorum, & Articulatio sceleti ex Consonantiis minoribus.
+
+Primum Genera duo, Cap. VI. constituta divisionis Systematis Octavae, constituunt nobis duos principes & Natura primos Tonos, cum ipso sc: Systemate unius solius Octavae ortos. Deinde in utroque genere Systematis tam duro quam molli, ex compositione duorum Diapason in unum majus & perfectum Systema, quam tradidimus Capite XI. dantur Systemata singularum Octavarum, differentia radicibus seu metis, quibus includuntur, sunt autem illae metae Loca Systematis natu-

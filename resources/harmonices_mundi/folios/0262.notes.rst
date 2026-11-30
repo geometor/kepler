@@ -1,0 +1,48 @@
+Folio 0262 (Page 172, Sig. Y2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0261.rst``): Page 171 (sig. ``Y2r``, catchword ``Itaque``) — concludes the first foundation of human fortune (character/manners).
+- **Current Folio** (``0262.rst``): Page 172 (running header ``172   DE CONFIGURATIONIBUS``, unsigned verso ``Y2v``, catchword ``eſſet``). Concludes that natal charts yield at best fallible conjectures on fortune; treats the second foundation—bodily physiognomy and the magnetic *fascinum* of the countenance shaped by maternal imagination and stellar groupings before the Sun (``δορυφορίας``, citing Girolamo Cardano on Martin Luther's nativity); and opens the third, conjectural foundation—the Guardian Angel (*Genius tutelaris*, citing Job 33, Matt. 18, Luke 15) and purely fortuitous accidents or windfalls, introducing Kepler's empirical account of two men born under violent constellations. Ends mid-sentence ``adeo ut alteri eorum ludus``.
+- **Following Folio** (``0263.rst``): Page 173 (sig. ``Y3r``) — opens ``esset saltu per praecipitia ferri,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside line 6 (anchored at ``Nam`` via ``[#f_0262_m1]_``): ``Fol. 122.``
+- Left margin, beside lines 7–8 (anchored after ``accersam,`` via ``[#f_0262_m2]_``): ``Faciei faſci-num`` -> ``Faciei fascinum`` (no terminal period in 1619).
+- Left margin, beside line 12 (anchored after ``supra`` via ``[#f_0262_m3]_``): ``Fol. 117.``
+- Left margin, beside lines 13–15 (anchored after ``vitalia,`` via ``[#f_0262_m4]_``): ``Geneſis in facie ex-preſſa.`` -> ``Genesis in facie expressa.``
+- Left margin, beside lines 19–21 (anchored at ``Cujus`` via ``[#f_0262_m5]_``): ``Vnde vis do ryphorijs Planetarū.`` -> ``Unde vis doryphoriis Planetarum.``
+- Left margin, beside line 26 (anchored at ``Refer`` via ``[#f_0262_m6]_``): ``Fol. 122.``
+- Left margin, beside lines 28–31 (anchored at ``De`` via ``[#f_0262_m7]_``): ``Geniorum cuſtodia. Job. 33. Matth. 18. Luc. 15.`` -> ``Geniorum custodia. Job. 33. Matth. 18. Luc. 15.``
+- Left margin, beside lines 44–47 (anchored after ``contineat,`` via ``[#f_0262_m8]_``): ``An planè fortuita ma la pendeant ab aſtris?`` -> ``An plane fortuita mala pendeant ab astris?``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 20 prints ``Hier: Cardanum`` (with colon) and line 24 prints ``Reip:`` (with colon).
+  - Line 31 prints ``rerum ſenſilium:`` (``sensilium``, not ``sensibilium`` as in ``cap_07/la.rst``).
+  - Line 48 ends ``adeò ut alteri eorum ludus`` (catchword ``eſſet``); the earlier draft placed ``esset`` at the end of p. 172 rather than the top of p. 173.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 5 omits the terminal period after ``naturalium``; annotated via ``[#f_0262_n1]_``.
+  - Line 23 prints ``grariâ`` (misprinted ``r`` for ``t`` in ``gratiâ``); preserved verbatim as ``graria`` and annotated via ``[#f_0262_n2]_``.
+  - Line 30 omits the period between ``providentiæ dei`` and ``Nullam``; annotated via ``[#f_0262_n3]_``.
+- **Polytonic Greek Preserved Verbatim**:
+  - Line 17: ``δορυφορίας`` (accusative plural of *δορυφορία*, planetary "bodyguard / spear-bearing escort" preceding the Sun).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``adeòq;`` -> ``adeoque`` (line 9), ``com̄endatum`` -> ``commendatum`` (line 19), ``caſuū`` -> ``casuum`` (line 41).
+  - Margin: ``Planetarū.`` -> ``Planetarum.``.
+  - Standard scholarly abbreviations retained: ``sc.``, ``Hier:``, ``Reip:``, ``Job.``, ``Matth.``, ``Luc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ij`` -> ``ii``, ``ſuffragijs`` -> ``suffragiis``, ``alijs`` -> ``aliis``, ``ijs`` -> ``iis``, marginal ``doryphorijs`` -> ``doryphoriis``), initial ``Vnde`` -> ``Unde`` (margin), and Latin grave/circumflex diacritics (``figurâ``, ``Genethliacâ``, ``fortunâ``, ``quàm``, ``ſæpè``, ``adeòq;``, ``crebrò``, ``hîc``, ``occultâ``, ``quanquàm``, ``plurimùm``, ``grariâ``, ``à``, ``planè``, ``intemperantiâ``, ``quòd``, ``ruinâ``, ``fortuitò``, ``cùm``, ``adeò``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at paragraph start ``Itaque si quis`` and ends mid-sentence ``adeo ut alteri eorum ludus`` (catchword ``eſſet``), continuing into ``esset saltu per praecipitia`` on ``0263.rst``.

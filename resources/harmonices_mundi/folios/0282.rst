@@ -1,0 +1,25 @@
+:folio: 0282
+:page: 190
+:signature: Aa3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Prop. VIII cont. & Axioms IX–XI (p. 190)
+:language: la
+:kind: body
+:status: ok
+
+*est Orbium* ipsorum; attento tamen hoc, quod *medium arithmeticum* [#f_0282_m1]_ *inter utramque diametrum ellipticae Orbitae sit paulo minus longiore diametro.* Itaque si quis *ex periodo*, verbi causa Telluris, quae est annus unus, *& ex Periodo* Saturni, triginta annorum, sumpserit tertiam proportionis partem; id est, *radices cubicas*, & hujus proportionis duplum fecerit, *radicibus quadrate multiplicatis, is habet in prodeuntibus numeris intervallorum Terrae & Saturni a Sole mediorum, proportionem justissimam*. Nam cubica radix de 1. est 1. ejus quadratum 1. Et cubica radix de 30. est major quam 3. ejus igitur quadratum majus quam 9. Et Saturnus mediocriter distans a Sole, paulo altior est noncuplo mediocris distantiae Telluris a Sole. Hujus Theorematis usus infra Cap. IX. necessarius erit ad demonstrationem Eccentricitatum.
+
+Nono [#f_0282_m2]_ si jam ipsa verissima itinera diurna cujusque planetae per auram aetheriam eadem veluti decempeda volueris metiri: conjungendae erunt proportiones duae, una diurnorum arcuum Eccentrici verorum (non apparentium) altera intervallorum cujusque a Sole mediocrium, quia eadem est & amplitudinis orbium; hoc est, *multiplicandus cujusque Planetae arcus verus diornus* [#f_0282_n1]_ *in sui orbis semidiametrum*: quo facto, prodibunt numeri idonei ad exquirendum, Num illa itinera faciant proportiones Harmonicas.
+
+Decimo, [#f_0282_m3]_ ut vero habeas, quantam quodlibet talium diurnorum itinerum faciat apparentiam, oculo velut in Sole collocato; etsi hoc idem ex Astronomia potest immediate peti; tamen etiam sic patebit, si addideris Itinerum proportioni proportionem eversam intervallorum non mediorum, sed verorum, quae sunt quovis loco Eccentricorum: *Multiplicato itinere superioris in intervallum inferioris a Sole, & vicissim itinere inferioris in intervallum superioris a Sole.*
+
+Undecimo, [#f_0282_m4]_ nec minus etiam ex datis motibus apparentibus, Aphelio unius & Perihelio alterius, vel vicissim alternisve, proportiones eliciuntur Intervallorum, Aphelii unius ad Perihelium alterius: ubi tamen medios motus oportet esse praecognitos, sc: proportionem periodicorum Temporum eversam, ex quibus elicitur Orbium proportio, per Num. VIII. praemissum: tunc *sumpto medio proportionali inter motum alterutrum apparentem & suum medium, sit ut hoc medium proportionale ad semidiametrum orbis jam patefactam, sic medius motus, ad distantiam vel intervallum quaesitum*. Sint duorum planetarum periodica tempora 27. & 8. ergo medii motus diurni illius ad hunc, est illa, quae 8. ad 27. quare erunt semidiametri orbium ut 9. ad 4. Nam radix cubica de 27. est 3. de 8. est 2: harum radicum 3. & 2. quadrata sunt 9. & 4. Sint jam motus apparentes, Aphelius unius 2. & Perilielius [#f_0282_n2]_ alterius 33 cum tertia parte. Media proportionalia inter motus medios 8. 27. & hos apparentes, erunt 4. & 30. Si ergo medium 4. dat mediocrem distantiam planetae 9. tunc medius motus 8. dat aphelium intervallum 18. respondens apparenti motui 2. Et si medium alterum 30. dat mediocrem distantiam alterius planetae 4. tunc medius illius motus 27. dat perihelium illius intervallum 3 cum 3 quintis. Dico igitur, distantiam Apheliam illius, esse ad Periheliam hujus, ut 18. ad 3 cum 3 quintis. Ex quo patet, quod
+
+.. [#f_0282_m1] *Marginalis Kepleri (1619, p. 190)*: Nam in Commentariis Martis cap. XLVIII. fo: 232. probavi *Medium hoc arithmeticum vel ipsam esse diametrum circuli quae longitudine aequat ellipticam orbitam vel ea proxime minus.*
+.. [#f_0282_m2] *Marginalis Kepleri (1619, p. 190)*: IX. Quantum spacii quilibet planeta respectu alterius trajiciat quovis tempore
+.. [#f_0282_m3] *Marginalis Kepleri (1619, p. 190)*: X. Quomodo ex veris itineribus, & veris planetarum a Sole intervallis, habeatur motus ex Sole apparens, subjectum Harmoniae coelestis.
+.. [#f_0282_m4] *Marginalis Kepleri (1619, p. 190)*: XI. Quomodo ex apparentibus (velut ex Sole) diurnis motibus, eliciantur intervalla Planetarum a Sole.
+.. [#f_0282_n1] *Nota diplomatica (1619, p. 190)*: The 1619 Linz print reads ``diornus`` (``o`` for ``u``, misprint for ``diurnus``); preserved verbatim.
+.. [#f_0282_n2] *Nota diplomatica (1619, p. 190)*: The 1619 Linz print reads ``Perilielius`` (``li`` for ``h``, misprint for ``Perihelius``); preserved verbatim.

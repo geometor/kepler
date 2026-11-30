@@ -1,0 +1,36 @@
+Folio 0320 (Page 228 [impr. 225], Sig. Ff2v) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0319.rst``): Page 227 (sig. ``Ff2r``, catchword ``per ali-``) — ends mid-phrase ``identice, seu`` in *XXXI. Propositio.*
+- **Current Folio** (``0320.rst``): Page 228 (misprinted ``225`` in the 1619 edition; running header ``225   DE MOTIBUS PLANETARUM``, unsigned verso ``Ff2v``, catchword ``XXXIII. Pro-``). Completes **XXXI. Propositio.** (summing the four ratios ``4:5``, ``1:2``, ``1:8``, ``2:3`` from Saturn's aphelion to Earth's aphelion to obtain ``1:30``, within a single semitone ``15:16`` of five octaves ``1:32`` *Pentakis Diapason*, whereas Saturn's aphelion to Venus's aphelion yields ``1:50``, far from both ``1:32`` and ``1:64``) and proves **XXXII. Propositio.** (in universal harmonies of the *Molle* genus, Saturn's exact aphelion cannot concur because it sounds identically with Earth's aphelion, which belongs to *Durum*).
+- **Following Folio** (``0321.rst``): Page 229 [impr. 226] (sig. ``Ff3r``) — opens with **XXXIII. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``I`` opens *XXXII. Propositio.*)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Misprinted Page Number (1619 Print)**:
+  - Running header misprints page number ``225`` instead of ``228`` (continuing on the facing recto p. 229, misprinted ``226``); folio metadata records ``228 [impr. 225]``.
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Line 17 preserves the planetary glyph ``a perihelio ♄ ad aphelium Iovis`` and ``Iovis`` with capital ``I`` (lines 17–18).
+  - Line 18 prints ``ex XIV ;`` (Kepler's cross-reference slip for Prop. ``XIII``); line 29 prints ``differt ab 1. 32,`` (``ab``, not ``a`` as in draft); *XXXII. Propositio.* statement italicizes ``*Saturni*`` inside the Roman text; all preserved verbatim.
+  - All ratios verified against the 1619 scan: ``3. 5.``, ``4. 5.``, ``1. 2.``, ``1. 8.``, ``2. 3.``, ``1. 30.``, ``30. 32.``, ``15. 16.``, ``1. 32,``, ``3. 5``, ``1. 50.``, ``32. 50.``, ``16. 25.``, ``1. 64.``, ``50. 64.``, ``25. 32,``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``neq;`` -> ``neque``.
+  - ``-us`` suspension ``⁹``: ``apheli⁹`` -> ``aphelius``, ``priorib⁹`` -> ``prioribus``, ``proxim⁹`` -> ``proximus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``IN`` -> ``In`` (*XXXII. Propositio.*).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``principij`` -> ``principii``, ``intermedij`` -> ``intermedii``, ``Harmonijs`` -> ``Harmoniis``, ``aphelij`` -> ``aphelii`` 2x), and Latin grave/circumflex diacritics (``Cùm``, ``quâ``, ``quodammodò``, ``prærogativâ``, ``à``, ``potiùs``, ``quàm``, ``quòd``, ``tantùm``, ``primò``, ``ſecundò``, ``tertiò``, ``quartò``, ``ferè``, ``minùs``, ``unâ``, ``planè``, ``exactè``, ``verò``, ``Ergò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-phrase ``*per aliquot Diapason.`` (continuing ``identice, seu`` from ``0319.rst``) and ends cleanly at the end of *XXXII. Propositio.* (catchword ``XXXIII. Pro-``).

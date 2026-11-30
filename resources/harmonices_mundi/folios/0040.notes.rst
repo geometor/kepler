@@ -1,0 +1,36 @@
+Folio 0040 (Page 22, Sig. C3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0039.rst``): Page 21 — concludes **Prop. XXXIII** (catchword ``XXXIV.``).
+- **Current Folio** (``0040.rst``): Page 22 (running header ``22   DE FIGURARUM HARMON.``, unsigned verso ``C3v``, catchword ``singula``). Presents **XXXIV. Propositio.** (the diameter bisects the circle and stands in the 1st degree of knowability), **XXXV. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_35`` (the inscribed square ``OQPR`` has side rational in power only — 3rd degree — and rational square/area — 2nd degree — accompanied by a left-column woodcut), and opens **XXXVI. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_36`` (regular octagon and star octagram ``{8/3}``).
+- **Following Folio** (``0041.rst``): Page 23 — opens ``singula quidem, per se; juncta autem...`` completing the enunciation and presenting the full proof and woodcut of **Prop. XXXVI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Mid-left woodcut (beside Prop. XXXV demonstration, ll. 18–25)**:
+  - **Geometry**: Circle centered at ``L`` with inscribed square ``OQPR`` (top edge ``QP``, bottom edge ``OR`` [with a small gap near center], left edge ``QO``, right edge ``PR``). No diagonals or cross-lines are drawn.
+  - **Printed labels**: ``Q``, ``P`` (top vertices inside square); ``M``, ``L``, ``N`` (middle horizontal row: midpoint of ``OQ``, circle center ``L``, midpoint of ``PR``); ``O``, ``R`` (bottom vertices inside square).
+  - **Status**: Unextracted 1619 woodcut (no ``0040.g1.png`` / ``0040.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundaries & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_35`` and ``.. unit-break:: harmonices_mundi/liber_i/prop_36`` split the folio cleanly across ``prop_34``, ``prop_35``, and ``prop_36``.
+  - Enunciations open with display drop-caps ``C``+``Irculus``, ``T``+``Etragoni``, ``O``+``ctogoni``; enunciations in Roman, demonstrations in italic.
+- **1619 Print Readings Preserved**:
+  - Line 13 prints capitalized ``Ipsa`` (agreeing with understood *linea* / side of the square).
+  - Line 27 prints ``diamettri`` with double ``t``; preserved diplomatically in ``0040.rst``.
+- **Expanded Abbreviations & Regularizations**:
+  - ``quousq;`` → ``quousque`` (l. 5), ``Cumq;`` → ``Cumque`` (l. 18), ``Tertij`` → ``Tertii`` (l. 8), ``coëuntia`` → ``coeuntia`` (l. 19).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``scientiâ``, ``Porrò``, ``Mensurâ``, ``facilè``, ``verò``, ``ergò``, ``solâ``, ``potentiâ``, ``figurâ``).
+- **Cross-Folio Continuity**: Ends mid-sentence ``in gradu scientiae octavo,`` (catchword ``singula``), merging seamlessly with ``singula quidem, per se;`` on ``0041.rst``.

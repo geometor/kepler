@@ -1,0 +1,27 @@
+:folio: 0258
+:page: 168
+:signature: X4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 168)
+:language: la
+:kind: body
+:status: ok
+
+hisce, dat & Harmoniis, Esse suum intellectuale. Haec omnia requirat lector ex superioribus: hic pluribus non est opus. Unum [#f_0258_m1]_ hoc moneo de :person:`Procli <proclus>` argumentatione; Non videri illam niti bonis exemplis: dum inculcat, Ideo lineas superficies & puncta in anima statuenda: quia in sensilibus nullae purae & separatae superficies, lineae vel puncta sint. Atque nec in Anima est linea pura, seipsa subsistens; sed inexistit in superficie mentali, cujus est extremitas, non minus quam in sensilibus quantitatibus corporeis, inest superficies mera in extremitate corporis, linea mera in extremitate superficiei, punctum merum in extremo lineae: imperfectarum enim quantitatum ESSE, est INESSE IN PERFECTIS.
+
+Scilicet [#f_0258_m2]_ GENERA quidem Mathematica, non sunt aliter in Anima quam universalia caetera, conceptusque varii, abstracti a sensilibus: at SPECIERUM Mathematicarum illa, quae Circulus dicitur, longe alia ratione inest Animae, non tantum ut Idea rerum externarum, sed etiam ut forma quaedam ipsius Animae; denique ut promptuarium unicum omnis Geometricae & Arithmeticae scientiae: quorum illud in doctrina [#f_0258_m3]_ Sinuum, hoc in mirabili Logarithmorum negocio est evidentissimum; ut in quibus ex circulo ortis, abacus quidam inest omnium multiplicationum & divisionum, quae unquam fieri possunt, veluti jam confectarum. Sed satis de Principe Animae facultate; Veniamus nunc ad inferiores.
+
+Facultas [#f_0258_m4]_ itaque vitalis in Homine, non Harmonias tantum radiis lucidis involutas secum habet, sed etiam Harmonias, sonorum speciebus incrustatas. Et sonos quidem auribus haurit, ut objectum proprium; Radios vero siderum, non ut oculis eos, sed ut illo ipso perceptionis paulo superius explicatae obscuriori modo admittit, ad Harmoniae connatas Ideas examinat. Nam ea quae videntur oculis, serviunt discursui; Harmoniarum agnitio sine discursu est. Sic innatam esse pullo gallinaceo [#f_0258_m5]_ ideam milvii, sciscit I. C. Scaliger; non eam quidem simplicem, sed cum nota fugiendae perniciei.
+
+Hinc [#f_0258_m6]_ igitur habent hoc Animae humanae, quod sub tempus aspectuum coelestium praecipuos capiunt impetus, ad negocia, quae sub manibus habent, peragenda. Quod enim est bovi stimulus, equo calcar aut celetismus, militi tympanum & classicum, auditoribus oratio incentiva, turbae rusticorum modulatio per fistulam, utriculos & panduram; hoc est universis, praecipue vero in unum congregatis, configuratio coelestis idoneorum Planetarum; ut & singuli in suis meditationibus operisque incitentur; & universi ad conspirandum, sociandasque dexteras promptiores fiant. Itaque [#f_0258_m7]_ in militia videas plerumque praelia, pugnas, invasiones, assultus, expugnationes, tumultus, Panicos terrores, sub tempora Aspectuum Martis & Mercurii, Jovis & Martis, Solis & Martis, Saturni & Martis &c. existere: In [#f_0258_m8]_ Epidemicis morbis plures tempore validorum Aspectuum decumbere, gravius torqueri; aut etiam mori, Natura sc. deficiente in lucta cum morbo, ad quam luctam (non vero ad mortem) incitatur ab Aspectu. Quae omnia non coelum ipsum facit sine medio, sed Animae facultas vitalis, cum coelestibus Harmoniis opera sua consocians, principatum tenet in hoc, vulgo sic dicto, influxu coeli. Scilicet haec vox Influxus fascinavit philosophos nonnullos, ut
+
+.. [#f_0258_m1] *Marginalis Kepleri (1619, p. 168)*: Aliter in mente Genera Mathematica.
+.. [#f_0258_m2] *Marginalis Kepleri (1619, p. 168)*: Aliter Species & Circulus.
+.. [#f_0258_m3] *Marginalis Kepleri (1619, p. 168)*: Sinus. Logarithmi Ill. L. B. Neperi
+.. [#f_0258_m4] *Marginalis Kepleri (1619, p. 168)*: De Vitali facultate.
+.. [#f_0258_m5] *Marginalis Kepleri (1619, p. 168)*: Scaliger de Ideis.
+.. [#f_0258_m6] *Marginalis Kepleri (1619, p. 168)*: Quid possint astra in vitalem facultatem.
+.. [#f_0258_m7] *Marginalis Kepleri (1619, p. 168)*: Quomodo tumultus bellici a coelo.
+.. [#f_0258_m8] *Marginalis Kepleri (1619, p. 168)*: Quomodo lues.

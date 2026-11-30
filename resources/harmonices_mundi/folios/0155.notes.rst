@@ -1,0 +1,41 @@
+Folio 0155 (Page 65, Sig. I1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0154.rst``): Page 64 (sig. ``H4v``, catchword ``In``) — enumerates melodic Laws ``I.``–``IX.`` under Caput XIII section V.
+- **Current Folio** (``0155.rst``): Page 65 (running header ``HARMONICIS LIB. III.   65``, right-margin running chapter mark ``CAP. XIII.``, printed signature ``I`` = ``I1r``, catchword ``cavent-``). Completes the ten laws of melodic concinnity with Law ``X.`` (requiring both a fourth and a fifth in the lower part of every octave system), then turns to observation ``VI.`` on musical mensuration (*De Mensuris*): classical quantitative meter vs. accentual prose (*In Prosa*), Byzantine Greek *versus Politici*, Latin hexameter/spondee/dactyl settings (*In Metris*), vernacular German/French/Spanish/Italian accentual rhythms illustrated by four German Lutheran hymn incipits (*In hodiernis Metris*), and duple/triple *tactus* (*In tactu*).
+- **Following Folio** (``0156.rst``): Page 66 (sig. ``I1v``) — opens ``caventque quantum fieri potest,``, concluding Caput XIII in three lines before opening **Caput XIV** (*De Modis Melodiarum, quas Tonos vocant.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 2: ``CAP. XIII.`` (running chapter marker, logged here rather than as a body footnote).
+- Right margin, beside section VI, lines 1–2 (anchored at ``de mensuris`` via ``[#f_0155_mensuris]_``): ``De Menſu- / ris.`` -> ``De Mensuris.``
+- Right margin, beside section VI, line 7 (anchored at ``prosa`` via ``[#f_0155_prosa]_``): ``In Proſa.`` -> ``In Prosa.``
+- Right margin, beside paragraph 4, lines 6–8 (anchored at ``versus Politicos`` via ``[#f_0155_politici]_``): ``Græcorum / verſus Poli- / tici.`` -> ``Graecorum versus Politici.``
+- Right margin, beside paragraph 4, line 11 (anchored at ``carminibus`` via ``[#f_0155_metris]_``): ``In Metris.``
+- Right margin, beside paragraph 5, lines 1–2 (anchored at ``Rhythmo utuntur`` via ``[#f_0155_hodiernis]_``): ``In hodier- / nis Metris.`` -> ``In hodiernis Metris.``
+- Right margin, beside paragraph 6, line 1 (anchored at ``Tactu`` via ``[#f_0155_tactu]_``): ``In tactu.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff (top-right, beside Law X)**: 5-line bass-clef musical staff with flat signature illustrating the fourth and fifth (*G – b – c – d – g*) within an octave system. Not registered in ``0155.json``; documented via ``[#f_0155_law10]_``.
+- **Fraktur Type for Vernacular Hymn Incipits**: The four German hymn lines (*Schöpffer Himmels und der Erden. Nun bitten wir den Heylgen Geist.* and *Deß sich wundert alle Welt. Er ist der Morgensterne.*) are set in German Fraktur (blackletter) type; rendered in italics in ``0155.rst`` while preserving 1619 orthography (``Schöpffer``, ``Heylgen``, ``Deß``, ``Morgensterne``; vocalic ``vnd`` regularized to ``und``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Paragraph 4, line 3 clearly prints ``ſunt amplexi`` (NOT ``amplexati`` as altered in legacy ``la.rst``).
+  - Paragraph 4, line 7 prints ``ceperunt`` (Renaissance Latin spelling without ``o``, preserved verbatim rather than silently changed to ``coeperunt``).
+  - All six right-margin glosses (omitted from legacy ``la.rst``) are faithfully transcribed and anchored.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``pleręq;`` -> ``pleraeque``, ``habeturq;`` -> ``habeturque``, ``quæcunq;`` -> ``quaecunque``, ``Itaq;`` -> ``Itaque``, ``obtinetq;`` -> ``obtinetque``, ``efferuntq;`` -> ``efferuntque``, ``ijſq;`` -> ``iisque``, ``atq;`` -> ``atque``.
+  - ``proferendā`` -> ``proferendam``; ``-us`` suspension ``⁹`` in ``cant⁹`` -> ``cantus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, e-caudata ``ę`` -> ``ae`` (``pleręq;`` -> ``pleraeque``, ``ſyllabę`` -> ``syllabae``), ``ij`` -> ``ii`` (``ijſq;`` -> ``iisque``); Latin grave/circumflex diacritics stripped (``generaliſſimè``, ``Primùm``, ``tantùm``, ``verò``, ``unicè``, ``longâ``, ``Syllabâ``, ``cùm``, ``purè``, ``à``, ``adeò``, ``perrarò``, ``duplâ``, ``perfectâ``, ``Secundò``, ``mutuò``, ``crebrò``, ``Tertiò``, ``potiſſimùm``).
+  - Preserved ``acuta vel gravis syllabae`` (exact 1619 print with e-caudata ``ſyllabę``) and ``linguae Ionicae``.
+- **Cross-Folio Boundary**: Opens cleanly with Law ``X.`` and closes mid-sentence at a colon ``dissonis potissimum reservant :`` (catchword ``cavent-``), continuing ``caventque quantum fieri potest,`` on ``0156.rst``.

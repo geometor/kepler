@@ -1,0 +1,16 @@
+:folio: 0268
+:page: 178
+:signature: Z1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/prooemium
+:title: Liber V Prooemium — Jacio en Aleam (p. 178)
+:language: la
+:kind: body
+:status: ok
+
+Prooemium.
+==========
+
+Quod ante duos & viginti annos, primum atque figuras quinque solidas inter orbes coelestes reperi; sum auguratus; quod firmiter animo persuasi meo, priusquam :person:`Ptolemaei <ptolemy>` Harmonica vidissem; quod titulo libri hujus quinti nuncupato, priusquam de re ipsa certus essem, pollicitus sum amicis; quod ante sedecim annos publico scripto quaerendum inculcavi; cujus causa vitae partem optimam Astronomicis contemplationibus impendi, :person:`Tychonem Braheum <brahe>` conveni, Pragam sedem elegi: id tandem, Deo Opt. Maximo, qui mentem inspiraverat, desiderium ingens excitaverat, vitam etiam & vires ingenii prorogante, mediaque caetera, per duorum Imperatorum, hujusque provinciae Austriae Supr-Anisanae Procerum liberalitatem, suppeditante, defunctus prius Astronomica provincia, quantum sufficiebat, tandem inquam in lucem protuli, supraque quam sperare unquam potui, verissimum deprehendi; Totam Harmonices naturam, quantaquanta est, cum omnibus suis partibus, libro III. explicatis, inter Motus coelestes reperiri; non eo quidem modo, quem ego conceperam animo; pars haec est non postrema mei gaudii; sed diversissimo alio, simulque & praestantissimo & perfectissimo. 
+Accessit hoc intermedio tempore, quo me suspensum tenuit Motuum restitutio laboriosissima, praecipuum & cupiditatis meae incrementum, & propositi incitamentum, lectio Harmonicorum :person:`Ptolemaei <ptolemy>`, quae manuscripta mihi transmisit Vir eximius, adque philosophiam, omneque adeo genus eruditionis promovendum natus, Johannes Georgius Herwardus, Bavariae Cancellarius: ubi praeter expectationem, & summa cum admiratione, inveni, totum fere librum ejus tertium in eadem contemplatione Harmoniae coelestis insumptum, ante mille & quingentos annos. Verum id aetatis multum adhuc deerat Astronomiae; potuitque :person:`Ptolemaeus <ptolemy>`, re infoeliciter tentata, desperationem aliis objicere; ut qui cum Scipione Ciceroniano potius suave quoddam somnium Pythagoricum recitasse, quam philosophiam adjuvisse videretur: at me cum illa veteris Astronomiae ruditas, tum hic ipse meditationum utriusque, ex quindecim saeculorum intervallo, consensus ad amussim exactus, vehementer confirmavit in urgendo proposito. Nam quid multis opus? Ipsa rerum Natura sese proditum ibat hominibus, per diversos distantium saeculorum interpretes: digitus Dei erat, ut cum Hebraeis loquar, hic in Animis duorum, qui se totos contemplationi Naturae dedidissent, de conformatione Mundi, conceptus idem: cum neuter alteri dux fuisset ad hoc iter ingrediendum. Jam postquam a mensibus octodecim prima lux, a tribus, dies justa, a paucissimis vero diebus, Sol ipse merus illuxit contemplationis admirabilissimae; nihil me retinet, lubet indulgere sacro furori, lubet insultare mortalibus confessione ingenua, me

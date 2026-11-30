@@ -1,0 +1,34 @@
+Folio 0014 (Page [ded. 2], Sig. \*2v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0013.rst``): First page of the *Epistola Dedicatoria* (sig. ``*2r``, catchword ``uem``), ending mid-word ``in sua-``.
+- **Current Folio** (``0014.rst``): Second unnumbered page of the *Epistola Dedicatoria* (running header ``DEDICATIO.``, unsigned verso ``*2v``, catchword ``proui-``). Opens mid-word ``vem Clausulam desituram.`` (completing ``suavem``). Celebrates King James I's Platonic learning, his youthful admiration of Tycho Brahe's astronomy (visited at Uraniborg in 1590), and his public censure of astrological vanity (*Daemonologie*, 1597; addressed in Book IV), before recounting how Kepler conceived *Harmonices Mundi* nearly twenty years earlier (c. 1599) and pledged its patronage to James through the king's ambassadors at the Imperial court, viewing the dissonances of human affairs as articulated musical intervals promising future concord under God's providence.
+- **Following Folio** (``0015.rst``): Third page of the *Epistola Dedicatoria* (sig. ``*3r``) — opens ``providentiam lente agere``, continuing ``non Dei``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None printed.
+- **Library Stamp**: Small ink stamp ``DSI`` (Smithsonian Institution Libraries / Dibner Library) appears directly beneath the catchword ``proui-`` at bottom right.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Presswork & Ink Artifacts**:
+  - Line 11 ``notauit?`` has a lightly inked ``a``; line 13 ``quin to-`` has a lightly inked ``o``.
+  - Line 17 ``paulò`` shows a small circular ink smudge above ``p``; line 33 ``moderatur`` shows an ink speck over ``at`` (singular verb governing ``Deum ... qui``).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``uem`` -> ``vem``, ``conuenientiorem`` -> ``convenientiorem``, ``Vt`` -> ``Ut``, ``notauit`` -> ``notavit``, ``destinaui`` -> ``destinavi``, ``vt`` -> ``ut``, ``interuallis`` -> ``intervallis``, ``suauis`` -> ``suavis``, ``Enimuerò`` -> ``Enimvero``.
+  - Long-s ``ſ``, e-caudata ``ę``, and ligatures ``æ``: ``Imperatorię`` -> ``Imperatoriae``, ``quę`` -> ``quae``, ``tuę`` -> ``tuae``, ``Cælorum`` -> ``Coelorum`` (note: 1619 prints ``Cælorum``, regularized to ``Coelorum`` for consistency with the edition's standard ``coel-`` orthography), ``æſtimatorem`` -> ``aestimatorem``, ``Platonicæ`` -> ``Platonicae``, ``ſapientiæ`` -> ``sapientiae``, ``ſucceſſuræ`` -> ``successurae``, ``concordiæ`` -> ``concordiae``, ``vitæ`` -> ``vitae``, ``humanæ`` -> ``humanae``.
+  - Diacritics stripped: ``verò`` -> ``vero``, ``Harmoniâ`` -> ``Harmonia``, ``publicâ cenſurâ`` -> ``publica censura``, ``paulò`` -> ``paulo``, ``mediâ diſcordantiâ`` -> ``media discordantia``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``titulumq;`` -> ``titulumque``, ``hocq;`` -> ``hocque``, ``eiuſdemq;`` -> ``eiusdemque``.
+- **Cross-Folio Boundary**: Opens mid-word ``vem`` (healing ``sua-`` from ``0013.rst`` -> ``suavem``) and ends mid-sentence ``non Dei`` (continuing into ``providentiam`` on ``0015.rst``).

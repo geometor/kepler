@@ -1,0 +1,42 @@
+Folio 0125 (Page 35, Sig. E2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0124.rst``): Page 34 (sig. ``E1v``) — distinguishes qualitative consonance from bare quantity, ending mid-word ``Non ha-`` (catchword ``bet igi-``).
+- **Current Folio** (``0125.rst``): Page 35 (running header ``HARMONICIS LIB. III.   35``, shoulder heading ``CAP. IV.``, printed signature ``E 2`` [``E2r``], catchword ``monicis.``). Defines melodic steps (*concinna*) strictly as the differences of consonances smaller than an octave—likening them to Euclidean *apotomae*—tabulates the seven arithmetic subtractions yielding ``8/9``, ``9/10``, ``15/16``, and ``24/25`` with accompanying musical notation (*In notis, ex anticipato.*), and introduces the harmonic (common-string) comparison method.
+- **Following Folio** (``0126.rst``): Page 36 (sig. ``E2v``) — opens mid-word ``monicis. Igitur omnibus numeris...`` (completing ``Har-`` as ``Harmonicis.``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. IV.``
+- Right margin, beside paragraph 2 lines 1–7 (anchored at ``consonantiam.`` via ``[#f_0125_m1]_``): ``Speciem Conſoni ut tale non ori-ri ex nume-ro concin-norum ut partium.`` -> ``Speciem Consoni ut tale non oriri ex numero concinnorum ut partium.``
+- Right margin, beside paragraph 4 lines 1–3 (anchored at ``definiuntur esse,`` via ``[#f_0125_m2]_``): ``Definitio Intervalli Concinni.`` -> ``Definitio Intervalli Concinni.``
+- Right margin, beside paragraph 5 lines 1–3 (anchored at ``Arithmetice quidem`` via ``[#f_0125_m3]_``): ``Ortus Con-cinnorum ex conſonis`` -> ``Ortus Concinnorum ex consonis.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staves (``In notis, ex anticipato.``)** (middle-right block opposite the seven-row fraction table): Two 5-line bass F-clef musical staves divided into seven bar-separated triads illustrating each consonance-difference subtraction:
+  1. Staff 1, bar 1: ``3:4`` and ``2:3`` on common terms ``6, 8, 9`` (yielding ``8:9``).
+  2. Staff 1, bar 2: ``2:3`` and ``3:5`` on ``9, 10, 15`` (yielding ``9:10``).
+  3. Staff 1, bar 3: ``2:3`` and ``5:8`` on ``15, 16, 24`` with flat on ``15`` (yielding ``15:16``).
+  4. Staff 1, bar 4: ``3:4`` and ``4:5`` on ``15, 16, 20`` (yielding ``15:16``).
+  5. Staff 2, bar 1: ``3:4`` and ``5:6`` on ``9, 10, 12`` with flat on ``10`` (yielding ``9:10``).
+  6. Staff 2, bar 2: ``4:5`` and ``5:6`` on ``24, 25, 30`` with flat on ``25`` (yielding ``24:25``).
+  7. Staff 2, bar 3: ``3:5`` and ``5:8`` on ``24, 25, 40`` with flat on ``25`` (yielding ``24:25``).
+  Not extracted into ``0125.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Typo**:
+  - Paragraph 4, line 6 prints ``quemodmodum`` (``o`` for ``a``); emended to ``quemadmodum``.
+- **Cross-Folio Hyphens Preserved**: Opens mid-word ``bet igitur`` (completing ``Non ha-`` from ``0124.rst`` as ``Non habet``) and ends mid-word ``Har-`` (catchword ``monicis.``), joining ``monicis.`` on ``0126.rst``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``eodē`` -> ``eodem``, ``quacunq;`` -> ``quacunque``, ``concinnorū`` -> ``concinnorum``, ``fitq;`` -> ``fitque``, ``ſintq;`` -> ``sintque``, ``quidē`` -> ``quidem``, ``eiq;`` -> ``eique``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``principijs`` -> ``principiis``, ``Conſonantijs`` -> ``Consonantiis``), and Latin grave/circumflex diacritics (``à``, ``è``, ``diverſimodè``, ``infrà``, ``planè``, ``tantummodò``, ``verò``, ``potentiâ``, ``lineâ``, ``Porrò``, ``Arithmeticè``, ``ergò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``bet igitur`` and ends mid-word ``Har-``.

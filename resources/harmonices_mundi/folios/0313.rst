@@ -1,0 +1,28 @@
+:folio: 0313
+:page: 221
+:signature: Ee3r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 221)
+:language: la
+:kind: body
+:status: ok
+
+*major ex tribus, debebatur figurae majoris orbium suorum proportionis, Octaedro scilicet : Minores igitur 5. 8. & 2. 3. vel 3. 4. relinquebantur Icosiedro & Dodecaedro, figuris proportionis Orbium suorum minoris.*
+
+*Hae vero residuae, inter duas residuas sic sunt distributae. Sicut enim ex figuris, licet aequalium inter suos orbes proportionum, Cubus quidem sortitus est Harmoniam 1: 2. Octaedron vero 3. 5. minorem. eo quod summa propriarum Veneris & Mercurii superaret summam propriarum Saturni & Iovis: sic etiam hic Dodecaedro, quamvis id eandem faciat orbium suorum proportionem, quam Icosiedron, debebatur minor quam Icosiedro, proxima tamen propter, similem causam, sc. quia haec figura est inter Tellurem & Martem, cujus in superioribus magna facta erat Eccentricitas; Veneris vero & Telluris, ut in sequentibus audiemus, Minimae sunt Eccentricitates. Ac cum Octaedron habeat 3. 5. Icosiedron, cujus orbium proportio minor, succedentem, paulo minorem illa, sc. 5. 8: relinquebatur igitur Dodecaedro vel 2. 3. residua, vel 3: 4: potius vero illa, quippe propior Icosaedricae 5. 8. quia & figurae similes sunt.*
+
+*At ne possibilis quidem fuit 3. 4. Etsi enim satis magna erat in superioribus propria proportio motuum extremorum Martis: At Tellus, ut jam dictum, & in sequentibus patebit, conferebat propriam minorem, quam ut summa utriusque superaret Diapente. Non poterat igitur locum habere 3. 4. per VII. Id eo amplius, quia ut sequetur prop. XLVII. major esse debuit intervallorum convergentium proportio, quam 1000. 795.*
+
+**XVI. Propositio.**
+
+Veneris & Mercurii motuum proportiones, cujusque propriae, junctae debuerunt efficere 5. 12. circiter.
+
+*Aufer enim minorem harmonicam 3. 5. huic bigae communiter tributam Prop. XV. ab illorum majori 1. 4. vel 3. 12. per. XII. restat 5. 12. summa propriarum utriusque. Itaque Mercurii solius propria motuum extremorum proportio, minor est quam 5. 12. quantitate propriae Veneris. Intellige hoc de his primis rationibus. Nam infra per secundas rationes, accedente communibus utriusque Harmoniis aliquo fermento, efficietur, ut sola propria Mercurii perfecte obtineat 5. 12.*
+
+**XVII. Propositio.**
+
+Harmonia Motuum, Martis & Telluris, divergentium, non potuit esse minor quam 5. 12.
+
+*Nam solus Mars nactus fuit in propria suorum motuum proportione plus quam Diatessaron ; & plus quam 18. 25. per XIV. Minor vero Harmonia illorum est Diapente 2. 3. per XV. junctae igitur hae duae partes, faciunt 12. 25. At debetur & Telluri sua propria proportio, per Axioma IIII. Ergo, cum Divergentium Harmonia ex dictis tribus constet elementis ; erit illa major quam 12. 25, Sed Harmonia proxime major quam 12. 25, hoc est 60. 125, est 5. 12, scilicet 60. 144. Quare si Harmonia opus est pro hac majori duorum Planetarum*

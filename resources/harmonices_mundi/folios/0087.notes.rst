@@ -1,0 +1,49 @@
+Folio 0087 (Page 63, Sig. H3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0086.rst``): Page 62 (Sig. ``H2v``) — closes Archimedean solid IV (*Dodecaëdron simum*) at ``quasi Tetraëdron simum.`` (catchword ``Tres``).
+- **Current Folio** (``0087.rst``): Page 63 (running header ``Congruentia Lib. II.   63``, signed with swash italic ``H 3`` = ``H3r``, catchword ``que``). Continues **Proposition XXVIII** (text-only page; no woodcuts appear on p. 63), deriving Archimedean solids V through IX: V. *Icosidodecahedron* (No. 9), VI. *Truncum Tetraëdron* (No. 2), VII. *Cubus Truncus* (No. 1), VIII. *Truncum Dodecaëdron* (No. 3), and IX. *Truncum Octaëdron* (No. 5).
+- **Following Folio** (``0088.rst``): Page 64 (Sig. ``H3v``) — continues mid-word ``que imparilaterarum...`` and presents Archimedean solids X and XI alongside woodcuts Nos. ``1.``–``7.`` (``0088.g1``).
+
+Printed Marginalia (1619)
+-------------------------
+
+Six right-margin labels, all anchored cleanly as bottom RST footnotes (folio ``0087`` belongs wholly to ``prop_28``):
+
+- ``Pp.`` (beside ``partes Icosaëdri``) → ``[#f_p63_pp]_``.
+- ``V. Icosido- / decahe- / dron.`` → ``[#f_p63_v]_``.
+- ``VI Tetrae- / dron trun- / cum.`` → ``[#f_p63_vi]_``.
+- ``VII Cubus / truncus.`` → ``[#f_p63_vii]_``.
+- ``VIII. Do- / decaëdron / truncum.`` → ``[#f_p63_viii]_``.
+- ``IX. Octae- / dron trū- / cum.`` (expanded ``truncum``) → ``[#f_p63_ix]_``.
+
+Graphics & Calibration
+----------------------
+
+- None (verified visually on ``0087.png``: text-only recto; woodcuts Nos. ``8``–``13`` appear on facing verso p. 62 / ``0086`` and woodcuts Nos. ``1``–``7`` on following verso p. 64 / ``0088``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - **Recovered Deleted Clause (Homoioteleuton Restoration in Solid VI)**: The prior draft corrupted ``duo cum duobus`` into ``duorum duobus`` and skipped from ``duos`` to ``duo``, omitting an entire mathematical exclusion clause. The 1619 scan explicitly reads: ``& duo cum duobus Hexagonicis implent planitiem; at tres cum duobus sunt majores 4 rectis, cum uno Hexagonico duos solos Hexagonos in figuram recipiunt; rejectis igitur tribus Trigonicis, duo sunt aequales uni Hexagonico, quare rejecti per XXII.`` — fully restored!
+  - Paragraph 6 (Solid VII) prints genitive plural ``duo vero cum figurarum Hexagono majorum binis planis`` (where the prior draft had ``cum figurâ unâ Hexagono majori in binis planis``); restored verbatim from the 1619 scan.
+  - Paragraphs 3 & 6 print ``Triacontakaedyhedron`` (with ``æ`` → ``ae``, not ``Triacontakadyhedron``); restored both occurrences.
+  - Paragraph 7 (Solid IX) prints genitive ``quia majoris speciei figurae tantum duae`` (not nominative ``species`` as in the prior draft); restored ``speciei``.
+  - Preserved 1619 alternation ``Icosaëdri`` / ``Icosiëdro`` (paragraph 1) and capitalized ``Appello`` (paragraphs 6–7).
+- **Emended 1619 Printer's Slip**:
+  - Paragraph 6, line 13 prints ``cnm majoribus`` (turned ``u`` printed as ``n``); emended to ``cum majoribus``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 1: ``fitq;`` → ``fitque``.
+  - Paragraph 3: ``igr`` → ``igitur``.
+  - Paragraph 4: ``Sicq;`` → ``Sicque``.
+  - Paragraph 5: ``implēt`` → ``implent``; ``igr`` → ``igitur``; ``Itaq;`` → ``Itaque``.
+  - Paragraph 6: ``neq;`` → ``neque``; ``multoq;`` → ``multoque``.
+  - Paragraph 7: ``igr`` → ``igitur``; marginal ``trūcum`` → ``truncum``.
+- **1619 Orthography & Typography**:
+  - Preserved diaereses in ``Icosaëdri``, ``Icosiëdro``, ``Octaëdron``, ``Tetraëdron``, ``Dodecaëdron``, ``Tessarakadecaëdron``.
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßociaveris`` → ``associaveris``, ``Teßarakadecahedron`` → ``Tessarakadecahedron``, ``Teßarakadecaëdron`` → ``Tessarakadecaëdron``), ``ij`` → ``ii`` (``alijs-`` → ``aliis-``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, and stripped early-modern grave/circumflex diacritics (``suprà``, ``verò``, ``porrò``, ``Hexagonâ``, ``Cùm``, ``ergò``).
+- **Cross-Folio Continuity**: Opens with ``*Tres planos Trigonicos`` (matching catchword ``Tres`` on p. 62) and ends hyphenated mid-word at ``cum duobus Heptagonicis aliis-*`` (catchword ``que`` anticipating ``que imparilaterarum`` on ``0088.rst``).

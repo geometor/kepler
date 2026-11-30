@@ -1,0 +1,30 @@
+Folio 0055 (Page 37, Sig. E3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0054.rst``): Page 36 (sig. ``E2v``) — ends mid-word ``Quid enim fa-`` (catchword ``cilius``).
+- **Current Folio** (``0055.rst``): Page 37 (running header ``DEMONSTRATIONE LIB. I.   37``, printed signature ``E 3`` = ``E3r``, catchword ``lin-``). Completes the direct ruler-and-compass pentagon construction via the golden semicircle ``GP`` (right angle ``GAM``, ``AG = 2 AM``, arc ``GP`` with center ``M``), contrasts it with Bürgi's quintic Cossic equation for the pentagon ``5j − 5iij + 1v = 0`` (:math:`x^5 - 5x^3 + 5x = 0`), and develops Kepler's four fundamental objections distinguishing algebraic/Cossic root-finding from Euclidean geometric knowability: (1) begging the question (*principium petitur*, leaving the *miser Calculator* stuck *inter spineta Numerorum*), (2) dependence on discrete arithmetic rather than continuous magnitude, (3) root ambiguity (mixing polygon side and star diagonals in one polynomial), and (4) infinite numerical approximation rather than exact finite determination.
+- **Following Folio** (``0056.rst``): Page 38 (sig. ``E3v``) — opens mid-word ``linquatur :``, completing ``re-`` as ``relinquatur``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut (Golden Semicircle Diagram, top-right inset beside lines 1–9)**: Reuses Kepler's golden-section semicircle block from Book I (Props. XXVI / XXIX) showing semicircle ``P G T X`` over horizontal diameter ``P A M X`` with right angle ``G A M``, vertical radius ``G A``, chords ``G P``, ``G M``, ``G X``, horizontal chord ``Y O U``, and point ``T`` on the upper-right arc. Not yet extracted as a ``0055.g1.{png,svg}`` pair; no ``.. picture::`` directive is emitted in ``0055.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - ``deniq;`` → ``denique``, ``quãtitatis`` → ``quantitatis``, ``quãtitatibus`` → ``quantitatibus``, ``Itaq;`` → ``Itaque``.
+- **Preserved Cossic Notation**:
+  - Line 11 prints ``5i -- 5iij + 1v`` (short ``i`` without descender in the first term ``5i``; regularized to ``5j − 5iij + 1v`` for consistency with Bürgi's ``1j`` notation on pp. 35–36, representing :math:`5x - 5x^3 + x^5 = 0`).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ij`` → ``ii`` (``præſidijs`` → ``praesidiis``, ``tertijs`` → ``tertiis``, ``Diagonij`` → ``Diagonii``), ``cæptum`` → ``coeptum``, Latin diacritics (``quàm``, ``continuatâ``, ``Byrgianâ``, ``deductâ``, ``verò``, ``quâ``, ``eâ``, ``conſtitutâ``, ``quòd``, ``ſuperiùs``, ``ſanè``, ``Tertiò``, ``Algebraicâ``, ``Analyſi``, ``maximè``, ``præcipuè``, ``unâ``, ``viâ``, ``Quanquàm``, ``ſuprà``, ``figurâ``, ``propriâ``, ``Quartò``, ``Cùm``, ``cauſâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``cilius, quam`` (completing ``fa-`` from ``0054.rst`` as ``facilius``) and ends mid-word ``in incerto re-`` (catchword ``lin-``), joining ``linquatur :`` on ``0056.rst`` as ``relinquatur``.

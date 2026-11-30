@@ -1,0 +1,35 @@
+Folio 0242 (Page 152, Sig. T4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0241.rst``): Page 151 (sig. ``T4r``, catchword ``cim``) — ends mid-word inside **Caput VI**: ``residuum, partium unde-``.
+- **Current Folio** (``0242.rst``): Page 152 (running header ``152   DE CONFIGURATIONIBUS``, unsigned verso ``T4v``, catchword ``4. &``). Opens mid-word ``cim, non consonet cum Tota;`` (healing ``undecim``), quotes Kepler's *Prolegomena Ephemeridum* (fol. 35) on why musical harmonic sections differ from zodiacal aspects, and proves geometrically why a straight chord's remainder (*Residuum*) can be re-divided like a whole circle (making 5:8 consonant via the pentagon while 7:8 is dissonant via the unconstructible heptagon), whereas a truncated circular arc cannot. Ends mid-sentence ``quare etiam cum``.
+- **Following Folio** (``0243.rst``): Page 153 (sig. ``V1r``) — opens ``4. & 8. quae sunt cum 2. in proportione continue dupla.``, concluding the *Residuum* refutation of the musical-aspect axiom.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. VI.`` (corrected from the erroneous ``CAP. V.`` on p. 151; not anchored as footnote).
+- Left margin, beside lines 9–16 (anchored at ``Causa igitur`` via ``[#f_0242_m1]_``): ``1. In formā-`` / ``da concor-`` / ``dantia, va-`` / ``let Residuū`` / ``circuli, non`` / ``valet in for-`` / ``mando A-`` / ``spectu.`` -> ``1. In formanda concordantia, valet Residuum circuli, non valet in formando Aspectu.`` (omitted in secondary editions).
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page with an italicized self-quotation from the *Prolegomena Ephemeridum*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Lines 8–9 print ``Ephe-meredis`` (spelling ``Ephemeredis`` preserved verbatim).
+  - Line 36 sets ``SECTIO`` in italic small capitals (``*SECTIO* harmonica``).
+  - Line 41 prints ``in 7. & 1`` (no period after ``1``) and line 46 prints ``quæ est 2 portiones longa`` (no period after ``2``).
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, line 31) retained as ``sc.``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Nasal macrons: ``sūmam`` -> ``summam`` (line 6), ``consonantiā`` -> ``consonantiam`` (line 42), ``Residuū`` -> ``Residuum`` (line 43), marginal ``formā-da`` -> ``formanda``, ``Residuū`` -> ``Residuum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Initial italic ``v`` -> ``u``: ``vt ex chordæ`` -> ``ut ex chordae`` (line 12).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``septenarij`` -> ``septenarii``), and Latin grave/circumflex diacritics (``cùm``, ``chordâ``, ``omninò``, ``profundiùs``, ``rectè``, ``iteratò``, ``concisiùs``, ``ipsâ``, ``iterùm``, ``minùs``, ``quàm``, ``clariùs``, ``demonstrativè``, ``causâ``, ``ideò``, ``figurâ``, ``demonstrativâ``, ``totâ``, ``proptereà``, ``quòd``, ``verò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``cim, non consonet...`` healing ``unde-`` from ``0241.rst``; ends mid-sentence ``quare etiam cum`` (catchword ``4. &``).

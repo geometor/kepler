@@ -1,0 +1,44 @@
+:folio: 0290
+:page: 198
+:signature: Bb3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 198)
+:language: la
+:kind: body
+:status: ok
+
+Omnibus igitur in unum conspectum coactis, conclusi recte, dimissis veris itineribus Planetarum per auram aetheriam, oportere nos oculos convertere ad Apparentes arcus diurnos, & apparentes quidem omnes ex uno certo & insigni Mundi loco, scilicet ex ipso corpore Solari, fonte Motus omnium Planetarum ; videndumque, non quam altus a Sole sit Planetarum quilibet, nec per quantum spacium in una die trajiciat ; hoc enim ratiocinativum est & astronomicum, non instinguibile : sed quantum angulum in ipso solis corpore diurnus cujusque motus subtendat, vel quantum arcum sub uno communi circulo, ex Sole descripto, qualis est Ecliptica, quolibet die conficere videatur ; ut ita haec apparentia, beneficio luminis ad corpus Solis perlata, cum ipso lumine recta in creaturas, instinctus hujus participes, sic influere possit : sicut libro quarto, schema coeli in foetum, beneficio radiorum diximus influere.
+
+Docet igitur Astronomia Tychonica, (remotis a planetario motu proprio, parallaxibus orbis annui, quae speciem ipsis induit stationum & retrogradationum) motus diurnos Planetarum in suis orbitis (apparentes veluti spectantibus ex Sole) esse hosce.
+
+.. list-table:: Apparentes diurni
+   :header-rows: 1
+
+   * - *Harmonia binorum* (*Diver.* / *Conv.*)
+     - diurni. (*Prim. Sec.*)
+     - *Harmoniae singulorum propriae* (*Prim. Sec.*)
+   * - a/d = 1/3 ; b/c = 1/2
+     - ♄ Aphelius 1. 46. a. ; Perihelius 2. 15. b.
+     - Inter 1. 48 & 2. 15. est 4/5 Tertia major.
+   * - c/f = 8/1 [#f_0290_8_1]_ ; d/e = 1/5
+     - ♃ Aphelius 4. 30. c. ; Perihelius 5. 30. d.
+     - Inter 4. 35. & 5. 30. est 5/6 Tertia minor.
+   * - e/h = 5/12 ; f/g = 2/3
+     - ♂ Aphelius 26. 14. e. ; Perihelius 3. 81. [#f_0290_381]_ f.
+     - Inter 25. 21. & 38. 1. est 2/3 Diapente
+   * - g/k = 3/5 ; h/i = 5/8
+     - Tel. Aphelius 57. 3. g ; Perihelius 61. 18. h
+     - Inter 57. 28. & 61. 18. est 15/16 Semitonii
+   * - i/m = 1/4 ; k/l = 3/5
+     - ♀ Aphelius 94. 50. i. ; Perihelius 97. 37. k.
+     - Inter 94. 50. & 98. 47. est 24/25 Diesis
+   * - —
+     - ☿ Aphelius 164. 0. l. ; Perihelius 384. 0. m.
+     - Inter 164. 0. & 394. 0. est 5/12 Diapason. cum tertia minore
+
+Nota, quod Mercurii magna Eccentricitas, faciat motuum proportionem nonnihil differre a duplicata distantiarum proportione. Nam si feceris, ut 100. mediocrem distantiam, ad 121. Apheliam, duplo tantam proportionem motus Aphelii, ad motum medium 245 *m.* 32 *s.* tunc prodit motus aphelius 167. & si, ut 100 ad 79. distantiam periheliam ; duplo tantam proportionem motus perihelii ad mediocrem eundem ; Perihelius motus fiet 393. utrinque major, quam hic posui ; quia scilicet medius motus in Anomalia media valde ex obliquo inspectus, non apparet tantus, sc. non 245 *m.* 32 *sec.* sed minor, circiter 5.
+
+.. [#f_0290_8_1] *Nota diplomatica (1619, p. 198)*: The 1619 Linz print inverts the fraction for ``c/f`` (Jupiter aphelion ``4'30"`` to Mars perihelion ``38'1"``) as ``8/1`` instead of ``1/8``, whereas all other pairwise fractions in the column place the smaller (outer planet) term in the numerator; preserved verbatim.
+.. [#f_0290_381] *Nota diplomatica (1619, p. 198)*: The 1619 Linz print contains the period-placement misprint ``3. 81. f.`` for Mars's perihelion daily motion ``38. 1. f.`` (printed correctly as ``38. 1.`` in the adjacent right column); preserved verbatim.

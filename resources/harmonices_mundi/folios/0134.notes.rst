@@ -1,0 +1,32 @@
+Folio 0134 (Page 44, Sig. F2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0133.rst``): Page 43 (sig. ``F2r``) — opens Caput VI and displays the comparative plate of *Genus molle* and *Genus durum* (catchword ``Haec``).
+- **Current Folio** (``0134.rst``): Page 44 (running header ``44   De Proportionibus``, shoulder heading ``CAP. VI.``, unsigned verso ``F2v``, catchword ``tessa-``). Concludes **Liber III Caput VI** (``harmonices_mundi/liber_iii/cap_06``), explaining the mutual exclusion ("natural hedge", *naturalis sepes*) of *cantus mollis* and *cantus durus* across the diesis ``24:25``, noting their expression in Book V planetary motions and briefly relating them to the ancients' Diatonic, Chromatic, and Enharmonic genera (referencing the Appendix on :person:`Ptolemy <ptolemy>`), then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_07`` and opens **Caput VII** (*De plenaria sectione unius Octavae in utroque genere cantus, & de ordine naturali concinnorum omnium.*), setting up the division of the remaining undivided upper and lower thirds.
+- **Following Folio** (``0135.rst``): Page 45 (sig. ``F3r``) — opens mid-word ``tessaron consonantias;`` (completing ``Dia-`` as ``Diatessaron``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. VI.``
+- No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- No figures, tables, or musical staves appear on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``cap_06`` -> ``cap_07``)**: Top six paragraphs conclude ``harmonices_mundi/liber_iii/cap_06``; ``.. unit-break:: harmonices_mundi/liber_iii/cap_07`` introduces ``CAPUT VII.``.
+- **Cross-Folio Hyphen Preserved**: Ends mid-word ``Dia-`` (catchword ``tessa-``), joining ``tessaron`` on ``0135.rst`` as ``Diatessaron``.
+- **Preserved 1619 Reading**: Retained two-word ``nec dum`` (Cap. VII, paragraph 2, line 2).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``quidē`` -> ``quidem``, ``utriuſq;`` -> ``utriusque``, ``utroq;`` -> ``utroque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ordinarijs`` -> ``ordinariis``), and Latin grave/circumflex diacritics (``imâ``, ``verò``, ``cùm``, ``ergò``, ``eâdem``, ``illâ``, ``receptâ``, ``conſultò``, ``Primùm``) normalized.
+- **Cross-Folio Boundary**: Opens a fresh paragraph ``Haec sunt illa`` and ends mid-word ``Dia-`` (catchword ``tessa-``).

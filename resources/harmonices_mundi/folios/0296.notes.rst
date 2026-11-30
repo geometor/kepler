@@ -1,0 +1,36 @@
+Folio 0296 (Page 204, Sig. Cc2v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0295.rst``): Page 203 (sig. ``Cc2r``) — closes mid-sentence ``in novem,`` with catchword ``& par-``.
+- **Current Folio** (``0296.rst``): Page 204 (running header ``204   DE MOTIBUS PLANETARUM``, left-margin running chapter mark ``CAP. V.``, unsigned verso ``Cc2v``, catchword ``Est igi-``). Continues **Liber V, Caput V**, completing the derivation of the *cantus durus* planetary scale (``G``–``g``, with ``A`` vacant) and displaying it on an engraved musical staff, then resetting ``G`` to Saturn's perihelion (``2'15"``) to generate the complementary *cantus mollis* planetary scale (``G``–``g``, with ``f`` vacant and ``A``, ``b``, ``de`` filled by the previously omitted extremes) on a second engraved musical staff.
+- **Following Folio** (``0297.rst``): Page 205 (sig. ``Cc3r``) — opens ``Est igitur in coelo duplici via``, pairing the engraved *cantus durus* / *cantus mollis* string-length plate (``0297.g1``) with the numerical correspondence ``2160..1080 :: 1728..864``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at line 1: ``CAP. V.``
+- No substantive glosses in the outer margin.
+
+Graphics & Musical Staves
+-------------------------
+
+- **Unextracted Musical Staff 1 (*Scala Cantus Duri*, middle of page, below ``ut vides in tabella.``)**: 5-line bass F-clef (F on 4th line) woodcut musical staff displaying nine ascending diamond semibreves (``G, A, ♮, c, ce [c♯], d, e, fe [f♯], g`` — with double-cross sharp signs ``※`` before ``c♯`` and ``f♯``) over vertical italic planetary labels (``♄ aphelius``, ``Vacat.``, ``♄ perihelius / ♃ aphelius``, ``♂ perihelius``, ``☿ aphelius fere.``, ``♃ perihelius fere.``, ``☿ perihelius fere. / ♀ aphelius.``, ``♂ aphelius``, ``Terra aphelius``). Not extracted into ``0296.json``; transcribed structurally as a ``.. list-table::`` in ``0296.rst``.
+- **Unextracted Musical Staff 2 (*Scala Cantus Mollis*, lower page, below ``ut vides in Tabella :``)**: 5-line bass F-clef (F on 4th line, flat ``♭`` key signature on line 2 = ``b``) woodcut musical staff displaying nine ascending diamond semibreves (``G, A, b, c, d, de [e♭], e [with sharp cancelling flat], f, g``) over vertical italic planetary labels (``♄ perihelius``, ``☿ aphelius``, ``♃ perihelius``, ``☿ perihelius / ♀ perihelius``, ``♂ aphelius fere``, ``Terra aphelius``, ``Terra perihelius fere.``, ``Vacat.``, ``♃ aphelius``). Not extracted into ``0296.json``; transcribed structurally as a ``.. list-table::`` in ``0296.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 2 prints ``3 pr. 7 sec.`` (missing digit ``1`` for ``3 pr. 17 sec.``, printed correctly three lines later); preserved verbatim and annotated via ``[#f_0296_3_7]_``.
+  - Line 4 prints ``13 sem. pr.`` (unit slip ``pr.`` for ``sec.``); preserved verbatim and annotated via ``[#f_0296_pr]_``.
+  - Line 7 prints ``intra una Octavam`` (missing ``m`` for ``unam``); preserved verbatim and annotated via ``[#f_0296_una]_``.
+  - Line 10 prints ``10 pr +.`` (unit slip ``pr`` for ``sec.``); preserved verbatim and annotated via ``[#f_0296_10pr]_``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``jubeaturq;`` -> ``jubeaturque`` (line 19), ``q̄`` -> ``quae`` (lines 19, 20), ``p̄`` -> ``per`` (line 20).
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``perihelijs`` -> ``periheliis``, ``Mercurij`` -> ``Mercurii``, ``aphelijs`` -> ``apheliis``, ``ijs`` -> ``iis``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``à``, ``ferè``, ``altiùs``, ``paulò``, ``ſanè``, ``crebrò``, ``exceptâ``, ``Contrà``, ``valdè``, ``proximè``, ``multò``, ``ſuâ``, ``priùs``, ``verò``, ``exceptà``).
+  - Preserved exact nominative ``Terra`` (not ``Terrae``) in all three vertical staff labels (``Terra aphelius`` on both staves, ``Terra perihelius fere.`` on Staff 2), ``CAP: II.`` on the penultimate line, and planetary glyphs ``♄ ♃ ♂ ♀ ☿`` verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``& partem unam 24 sec.`` (continuing ``in novem,`` from ``0295.rst``) and closes cleanly ``clavem f etiam omiserunt.`` (catchword ``Est igi-`` introducing ``Est igitur`` on ``0297.rst``).

@@ -1,0 +1,35 @@
+Folio 0241 (Page 151, Sig. T4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0240.rst``): Page 149bis [p. 150] (sig. ``T3v``, catchword ``com-``) — opens **Caput VI** and breaks mid-sentence ``inter Aspectus & inter caetera``.
+- **Current Folio** (``0241.rst``): Page 151 (running header ``HARMONICIS LIB. IV.   151``, unsigned recto ``T4r``, catchword ``cim``). Reviews Kepler's earlier astrological polemics (against Pico della Mirandola, Helisaeus Röslin, and Philipp Feselius, and in the *Prolegomena Ephemeridum*), formulates the 1606 musical-aspect axiom correlating the seven musical consonances below the octave with seven aspects, and introduces the two empirical anomalies (Semisextus 30° being efficacious despite 11/12 being dissonant, and Sesquadrus 135° being unreliable despite 5/8 being consonant). Ends mid-word ``partium unde-``.
+- **Following Folio** (``0242.rst``): Page 152 (sig. ``T4v``) — opens mid-word ``cim, non consonet cum Tota;`` (healing ``unde-`` + ``cim`` as ``undecim``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric erroneously prints ``CAP. V.`` (left over from the preceding chapter; corrected to ``CAP. VI.`` on fol. 0242, p. 152; not anchored as footnote).
+- No body marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page with italicized book titles and an italicized quotation.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Lines 4 and 10 preserve the German umlaut in ``Helisæus Röslinus`` and ``Responsio ad objecta Röslini`` (dropped in secondary editions).
+  - Line 33 capitalizes ``cuilibet Aspectui``.
+  - Line 47 ends mid-word ``residuum, partium unde-`` (catchword ``cim``), preserved with trailing hyphen so ``folio_assemble.py`` heals ``undecim`` across ``0241`` -> ``0242``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Enclitic ``-q;`` -> ``-que``: ``Cùmq;`` -> ``Cumque`` (line 4).
+  - ``-us`` suspension ``⁹``: ``Quadrat⁹`` -> ``Quadratus`` (line 29).
+  - Nasal macrons: ``Ephemeridū`` -> ``Ephemeridum`` (line 23), ``tantā`` -> ``tantam`` (line 31).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - E-caudata normalized: ``durę,`` -> ``durae,`` (line 30).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``consonantijs`` -> ``consonantiis``, ``ijs`` -> ``iis``), and Latin grave/acute/circumflex diacritics (``verè``, ``solidè``, ``quâ``, ``Cùmq;``, ``Teutonicâ``, ``linguâ``, ``promiscuè``, ``verò``, ``à``, ``certè``, ``paulò``, ``undiquáque``, ``totâ``, ``hîc``, ``Cùm``, ``quàm``, ``Geometriâ``, ``sanè``, ``suprà``, ``crebrò``, ``ablatâ``, ``duodecimâ``, ``chordâ``) normalized.

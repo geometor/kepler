@@ -1,0 +1,37 @@
+Folio 0083 (Page 59, Sig. H1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folios**: Continuous *Prop. XXV* prose ended on **Page 58** (``0074.rst``, Sig. ``G4v``) at ``est latens qua-`` (catchword ``drilate-``); in the scanned archival copy, the four tipped-in copperplates with blank versos (``0075``–``0082``) are bound between p. 58 and p. 59.
+- **Current Folio** (``0083.rst``): Page 59 (running header ``Congruentia Lib. II.   59``, signed with swash italic ``H`` = ``H1r``, catchword ``inter-``). Continues **Proposition XXV**, expounding and critiquing the ancient elemental symbolism of the five Platonic solids (Octahedron/Air, Tetrahedron/Fire, Icosahedron/Water, Dodecahedron/Heavens) and introducing Kepler's own twenty-four-year-old *Mysterium Cosmographicum* (1596) discovery nesting the five regular polyhedra between the six Copernican planetary orbs.
+- **Following Folio** (``0084.rst``): Page 60 (Sig. ``H1v``) — completes the planetary-polyhedral ordering (``intervalla quinque...``) and transitions into **Proposition XXVI** (the two regular stellated dodecahedra and two semi-solid star congruences).
+
+Printed Marginalia (1619)
+-------------------------
+
+Four right-margin elemental-key notes (all anchored cleanly as bottom RST footnotes, since ``0083`` belongs wholly to ``prop_25``):
+
+- ``5. Octae- / dron aeris / Symbolum`` → ``[#f_p59_octaedron]_`` (corresponding to Fig. 5 on p. 58).
+- ``2. Tetrae- / dron ignis / symbolum`` → ``[#f_p59_tetraedron]_`` (Fig. 2 on p. 58).
+- ``4 Icosie- / dron A- / quae Sym- / bolum.`` → ``[#f_p59_icosiedron]_`` (Fig. 4 on p. 58).
+- ``3. Dodeca- / edron coe- / li Symbo- / lum.`` → ``[#f_p59_dodecaedron]_`` (Fig. 3 on p. 58; numeral ``3.`` lightly inked on upper curve).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Paragraph 2, final clause prints nominative ``moles corporea multo major quam superficies:`` (not genitive ``superficiei`` as in the prior draft); restored ``superficies``.
+  - Paragraph 4 prints ``Icosiedri`` (1619 spelling without ``a``, matching marginal ``Icosiedron``, not ``Icosaedri``); restored ``Icosiedri``.
+  - Paragraph 5 prints ``Pythagorei`` (without ``a`` here, vs. ``Pythagoraei`` on p. 58); preserved verbatim.
+- **Emended 1619 Printer's Slip**:
+  - Paragraph 5, line 1 prints ``Quòd ſhic substiterunt`` (dropped ``i`` in ``si`` fused with ``hic``); emended to ``Quod si hic substiterunt``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 3: ``demonstraturq;`` → ``demonstraturque``.
+  - Paragraph 4: ``Christianisq;`` → ``Christianisque``.
+  - Paragraph 5: ``magnisq;`` → ``magnisque``.
+- **1619 Orthography & Typography**:
+  - Preserved 1619 diaeresis variations exactly as printed (``aër``, ``Icosaëdro``/``Icosaedri``/``Icosaedro``, ``Tetraëdrica``/``Tetraëdri``/``Tetraedro``, ``Dodecaedron``/``Dodecaedri``).
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``Samij`` → ``Samii``, ``Mercurij`` → ``Mercurii``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ``/``œ`` → ``ae``/``oe``, and stripped early-modern grave/circumflex diacritics (``à``, ``cùm``, ``verò``, ``macilentiâ``, ``multò``, ``quàm``, ``Aquâ``, ``anteà``, ``nullâ``, ``eâdem``, ``analogiâ``, ``Quòd``, ``quòd``, ``longè``, ``fabricâ``).
+- **Cross-Folio Continuity**: Opens mid-word ``*drilaterum`` (healing ``qua-`` from ``0074.rst``; see assembly ordering note in ``0074.notes.rst`` regarding interposed plate ``0081``) and ends mid-sentence at ``sex illorum coelestium orbium*`` (catchword ``inter-`` anticipating ``intervalla`` on ``0084.rst``).

@@ -1,0 +1,36 @@
+Folio 0045 (Page 27, Sig. D2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0044.rst``): Page 26 — ends mid-sentence ``quantam scilicet`` (catchword ``creat``).
+- **Current Folio** (``0045.rst``): Page 27 (running header ``DEMONSTRATIONE. LIB: I.   27``, printed lowercase signature ``d 2`` = ``D2r``, catchword ``lorum``). Completes **Prop. XXXIX** (proving the dodecagon's area is ``3/4 d²``, the arithmetic mean between inscribed and circumscribed squares, just as the octagon's area is their geometric mean), presents the complete text and 24-pointed star woodcut of **XL. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_40`` (regular 24-gon and its ``5/24``, ``7/24``, ``11/24`` stars fall beyond Book X's degrees), and opens **XLI. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_41`` (regular decagon and decagram ``{10/3}``).
+- **Following Folio** (``0046.rst``): Page 28 — opens italic ``*lorum vertices, veniunt singulis...*``, healing ``triangu-`` into ``triangulorum``, and completes **Prop. XLI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Mid-right woodcut (beside Prop. XL demonstration, ll. 19–27)**:
+  - **Geometry**: Unlabeled circle enclosing the regular 24-pointed star polygon ``{24/11}``, illustrating the sharpest star chord subtending ``11/24`` of the circumference around a tiny central circular aperture.
+  - **Printed labels**: None.
+  - **Status**: Unextracted 1619 woodcut (no ``0045.g1.png`` / ``0045.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundaries & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_40`` and ``.. unit-break:: harmonices_mundi/liber_i/prop_41`` split the folio cleanly across ``prop_39``, ``prop_40``, and ``prop_41``.
+  - Printed signature at bottom center is lowercase ``d 2`` (collation ``D2r``).
+  - ``XL. Propositio.`` opens with drop-cap ``F`` + small-cap ``I`` (``F`` + ``Igura`` → ``Figura``); ``XLI. Propositio.`` opens with drop-cap ``L`` + small-cap ``A`` (``L`` + ``Atera`` → ``Latera``); enunciations in Roman, demonstrations in italic.
+- **1619 Print Reading Preserved**:
+  - Line 11 prints ``sunt Binomines prima,`` (singular/neuter ``prima`` with plural ``Binomines``); preserved diplomatically as ``prima``.
+- **Expanded Abbreviations & Regularizations**:
+  - ``ijs`` → ``iis`` (l. 8), ``ejusq;`` → ``ejusque`` (l. 11), ``coëuntibus`` → ``coeuntibus`` (l. 36), ``&c.`` preserved diplomatically (l. 18).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``continuè``, ``multò``, ``à``, ``verò``, ``Cùm``, ``ergò``, ``Distributâ``, ``summâ``).
+- **Cross-Folio Hyphenation**: Ends mid-word in italic ``*...illorum triangu-*`` (catchword ``lorum``), joining ``*lorum vertices*`` on ``0046.rst`` as ``*...illorum triangulorum vertices*``.

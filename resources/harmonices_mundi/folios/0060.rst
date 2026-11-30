@@ -1,0 +1,27 @@
+:folio: 0060
+:page: 42
+:signature: F1v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_46
+:title: Liber I Prop. XLVI cont. — Multiplicity of Roots, Pappus & Clavius (p. 42)
+:language: la
+:kind: body
+:status: ok
+
+At si majorem constituas numerum cubice multiplicandum, & omnino tantum fere, quantum circinus indicat deberi tertiae parti de residuo circuli, post ablatos Gr. 48, scilicet Gr. 312, cujus tertia est 104 : tunc etiam subtensam arcus 104, & complementi 256. hoc modo perficies. Neque hoc tantum; sed si etiam ad 48. & ad 312. adjeceris circulum integrum 360. invenies etiam pro summarum istarum 408, 672. trientibus, scilicet 136, & 224. subtensam aliam, per idem Nomen Cossicum. Et in genere, quot restant unitates in numero sectionis, binario ablato, toties licet addere circulum integrum, vel arcum secandum propositum, ut eodem nomine cossico novorum arcuum subtensae indagentur. Ex quo apparet ingens discrimen nominum horum cossicorum, & scientificorum graduum, quos in superioribus explicavi.
+
+An vero non possit aliqua nobilior ars inveniri, qua sectiones arcuum omnimodae perficiantur? Respondeo, si omnes subtensae arcuum dividendorum sub communi notione considerentur, & si illa tantum habemus praesidia, quae sunt omnibus quaesitis subtensis communia : ut sunt, illarum in proportione quaesita, continue proportionales quotcunque : tunc nobilius aliquid haud quisquam comminiscetur, actumque agit, quicunque hic annititur; & oppositum in adjecto statuit, confusus. Ex communibus enim, nihil cuique proprium concludetur.
+
+Sin autem de differentiis specificis linearum, quae dividendis arcubus subtenduntur, sermonem instituimus : jam mutatur status quaestionis, & pro sectione arcus omnivaria, substituitur sectio totius circuli, per figuram Regularem, quae propositae subtensae suam specificam proprietatem conciliat : de quibus figuris Regularibus nos jam supra egimus, & in sequentibus amplius agemus : quippe qui hac ipsa in quaestione medium quaerebamus, quo figurarum illarum aliquas describere possemus. Cum itaque tale medium natura debeat esse prius re ipsa, per hoc medium efficienda; principium utique peteremus, si Medio nostro expediendo praesidium a figuris Regularibus peteremus.
+
+Verum hic adversarius aliquis objecerit mihi : quod :person:`Pappus <pappus>` Alexandrinus [#f_0060_pappus]_ libro quarto Mathematicarum collectionum, Proposit. XXXI. Tripartitam anguli sectionem tradat per Hyperbolam; & Proposit. XXXV, Data quacunque ratione angulum secare, Per Quadratricem & Helicen : Et Clavius Geometriae Practicae lib. VIII. proposit. 25. praestat idem per Conchoidea Nicomedis.
+
+Verum illorum authorum inventa nullam stabiliunt possibilitatem Omnivariae sectionis Geometricae scientificae. Ut hoc appareat; primum :person:`Pappi <pappus>` machinationes circa trisectionem explicabo : deinde differentiam inter illas & descriptiones scientificas, in luce locabo.
+
+Primum ipse :person:`Pappus <pappus>` [#f_0060_trisect]_ in praeambulo ante propositionem 31. dividit problemata; (quae generaliori significatu vocabuli, Geometrica, appellat, cum nobis, Geometricum, specialem sensum habeat) in Plana, Solida, & Linearia : fateturque, Trisectionem anguli, per Plana (quae mihi sunt speciali sensu Geometrica, scientifica, graduum explicatorum) expediri non posse, eaque de causa coarguit antiquos Geometras inconsulti conatus, qui hic frustra desudaverint.
+
+Ipse igitur trisectionem suam expedit per Solida, omnivariam vero sectionem, per lineas figuratas.
+
+.. [#f_0060_pappus] *Marginalis (1619, p. 42)*: Pappi & Clavii sectiones arcuum omnifariae.
+.. [#f_0060_trisect] *Marginalis (1619, p. 42)*: Pappi trisectio anguli.

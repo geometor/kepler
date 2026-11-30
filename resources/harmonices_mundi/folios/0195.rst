@@ -1,0 +1,29 @@
+:folio: 0195
+:page: 105
+:signature: O1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/praeambulum
+:title: Liber IV Title Page — De Configurationibus Harmonicis
+:language: la
+:kind: frontmatter
+:status: ok
+
+IO: KEPLERI HARMONICES MUNDI LIBER IV.
+======================================
+
+**IO: KEPLERI HARMONICES MUNDI LIBER IV.** DE CONFIGURATIONIBUS HARMONICIS RADIORUM sideralium in Terra, earumque effectu in ciendis Meteoris, aliisque Naturalibus.
+
+:person:`PROCLUS DIADOCHUS <proclus>`
+Libro I. comment: in I Euclidis
+*De Mathematices usu in Physiologia & Politica: quae potissimum partem illius Harmonicam de Radiationibus concernunt.*
+
+   Ad contemplationem Naturae praecipua omnia suppeditat, declarans Rationum ordinem pulcherrimum, secundum quem fabricatum est totum hoc Universum; proportionumque Analogiam, quae omnia mundana inter se connectit, ut loquitur alicubi Timaeus, quaeque amicitiam inter pugnantia, responsum & mutuam affectionem inter longissime dissita, conciliat. *Et post pauca* Inde & angulationes commodas possibile est ratiocinando venari. *Rursum*, Hoc opinor & Timaeus significare voluit, dum passim per voces mathematicas, tradit contemplationem de Natura totius universi, ortumque elementorum, Numeris & Figuris depingit, facultatesque & affectiones illorum, etiamque effectus, his *(figuris)* acceptos fert; angulorum acuta vel obtusa, laterumque aspera vel laevia, *&c.* causas constituens omnivariarum mutationum.
+
+   Ad Politicam vero dictam doctrinam, qui negari possit, illam plurima & mirabilia conferre; dum opportunitates rerum gerendarum dimetitur, variosque circuitus totius universi *&c.* Numerosque Harmonicos, vitae moderatores, aut incongruentiae authores, & in universum impetus aut remissionis opitulatores *&c.*
+
+*Cum S. C. M. Privilegio ad annos XV.*
+
+| LINCII AUSTRIAE,
+| Excudebat Johannes Plancus.
+| ANNO M. DC. XIX.

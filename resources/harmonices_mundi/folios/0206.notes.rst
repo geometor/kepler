@@ -1,0 +1,33 @@
+Folio 0206 (Page 116, Sig. P2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0205.rst``): Page 115 (sig. ``P2r``, catchword ``angu-``), ending mid-sentence ``Aequicrurum habere``.
+- **Current Folio** (``0206.rst``): Page 116 (running header ``116   DE CONFIGURATIONIBUS``, marginal section label ``CAP. I.`` at top left, unsigned verso ``P2v``, catchword ``ter est``). Opens ``angulos duobus rectis aequales``, continuing :person:`Proclus's <proclus>` citation of Aristotle's *Posterior Analytics* on universal versus particular demonstrations, his third argument (empirical abstraction would render the Soul baser than matter), and his positive doctrine that the Soul is never a *tabula rasa* but a living tablet written by itself and by Mind, accompanied by two substantial marginal notes in which Kepler Christianizes Proclus's *Mens* (Creator God) and *Anima* (created souls sustained by the irradiation of the divine countenance). Ends mid-word ``intellectuali-`` (catchword ``ter est``).
+- **Following Folio** (``0207.rst``): Page 117 (sig. ``P3r``) — opens mid-word ``ter est`` (healing ``intellectuali-`` -> ``intellectualiter``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAP. I.`` (section locator header; not footnoted).
+- Left margin, beside lines 24–40 (anchored after ``Anima`` via ``[#f_0206_animam_hic]_``): ``Animam hic intelligit Mundi praecipue, Deum creatum Platonis [1619: Patonis]: Mentem vero, quam Christiani dicerent ipsum Deum Creatorem: cujus imagines sunt omnes Animae creatae, corporibus vivificandis praefectae.``
+- Left margin, beside lines 40–48 (anchored after ``ESSE sortiuntur.`` via ``[#f_0206_christianis_sunt]_``): ``Christianis & sunt Animae exemplaria Creatoris, & sustentantur etiamnum ab illo per quandam velut irradiationem vultus divini in ipsas.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Punctuation Preserved**:
+  - Line 3 prints ``Item, :`` (comma followed by colon); preserved verbatim.
+  - First left marginal note omits the ``l`` in ``Platonis`` (printing ``P atonis:``); normalized to ``Platonis`` with bracketed 1619 reading noted.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``ipſi⁹`` -> ``ipsius``, ``ſecũdarijs`` -> ``secundariis``, marginal ``Animã`` -> ``Animam``, ``Deũ`` -> ``Deum``, ``Mẽ-tem`` -> ``Mentem``, ``q̃`` -> ``quam``, ``dicerẽt`` -> ``dicerent``, ``ipſũ`` -> ``ipsum``, ``cuj⁹`` -> ``cujus``, ``corporib⁹`` -> ``corporibus``, ``vivificãdis`` -> ``vivificandis``, ``ſuſtẽtãtur`` -> ``sustentantur``, ``etiãnum`` -> ``etiamnum``, ``p̄quandam`` -> ``per quandam``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ`` -> ``ae``, ``ſecundarijs`` -> ``secundariis``, grave/circumflex accents stripped (``propriè``, ``quàm``, ``verò``, ``naturâ``, ``seipsâ``, ``materiâ``, ``à``, ``cùm``).
+  - Italic Proclus quotation enclosed in ``*...*`` with footnote anchors placed outside emphasis spans.

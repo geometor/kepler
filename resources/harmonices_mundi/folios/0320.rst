@@ -1,0 +1,18 @@
+:folio: 0320
+:page: 228 [impr. 225]
+:signature: Ff2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 228 [impr. 225])
+:language: la
+:kind: body
+:status: ok
+
+*per aliquot Diapason. Cum autem praestantiores sint Identicae ; statuendae erunt etiam inter extrema motuum praestantiora, sc. inter aphelios ; quia & principii locum obtinent ob elevationem planetarum, & Harmoniam 3. 5. de qua ut majore Telluris & Veneris nunc agimus, propriam sibi quodammodo & cum praerogativa vindicant. Etsi enim Harmonia ista etiam perihelio Veneris ; & aliquo Telluris intermedio competit, per XXII: at initium fit a motuum Extremis, Motus intermedii stant post principia. Jam cum ex altera parte habeamus Saturni altissimi motum aphelium ; ex altera parte cum illo copulandus erit aphelius Telluris potius quam Veneris ; quia horum duorum, genus Harmoniae distinguentium, illa iterum est altior. Est & alia propior causa : quod rationes posteriores, in quibus jam versamur, derogant quidem prioribus, sed tantum circa minima, quod est in Harmonice, circa intervalla omnibus concinnis minora. Sed per rationes priores, non Veneris sed Telluris aphelius, approximabat Harmoniae Diapason aliquot, cum Saturni aphelio constituendae. Collige enim in unam summam primo propriam Saturninorum motuum proportionem 4. 5. id est ab aphelio in perihelium Saturni, ex XI. secundo convergentium Saturni & Iovis 1. 2. id est a perihelio ♄ ad aphelium Iovis, ex VIII, tertio divergentium Iovis & Martis 1. 8. id est ab aphelio Iovis ad perihelium Martis, ex XIV ; quarto convergentium Martis & Telluris, 2. 3. id est, a perihelio Martis ad aphelium Telluris, ex XV : accumulabis inter aphelium Saturni & aphelium Telluris, proportionem 1. 30. cui deest non plus quam 30. 32. id est 15. 16. seu semitonium, quo minus sit 1. 32, seu quinque Diapason. Itaque si semitonium in particulas minimo concinno minores sectum, quatuor his elementis addatur ; perfecta erit inter propositos Saturni & Telluris aphelios Harmonia Pentakis Diapason. At ut idem aphelius Saturni cum aphelio Veneris, Diapason aliquot faceret ; oportuisset Rationibus prioribus integrum fere Diatessaron eripere : addito enim 3. 5 quod est inter aphelios Telluris & Veneris, ad summam 1. 30. ex quatuor prioribus elementis conflatam ; colligitur tanquam ex prioribus rationibus, inter aphelios Saturni & Veneris 1. 50. quod intervallum differt ab 1. 32, Pentakis Diapason, per 32. 50. hoc est per 16. 25. quod est Diapente cum Diesi ; & ab Hexakisdiapason seu 1. 64. differt per 50. 64. quod est 25. 32, seu Diatessaron, minus una Diesi : Non igitur inter Veneris & Saturni, sed inter Telluris & Saturni aphelios, Identica Harmonia statui debuit, ut Saturno cum Venere diversisona Harmonia restaret.*
+
+**XXXII. Propositio.**
+
+In Harmoniis Planetarum universalibus generis Mollis, motus *Saturni* plane aphelius cum caeteris Planetis exacte concordare non potuit.
+
+*Nam Tellus motu suo aphelio ad Harmoniam universalem generis mollis non concurrit, quia aphelii Telluris & Veneris faciunt intervallum 3. 5. generis Duri, per XXVII. Saturnus vero aphelio suo facit Identicam Harmoniam cum aphelio Telluris, per XXXI. Ergo neque Saturnus aphelio suo motu concurrit. Succedit tamen loco aphelii motus, intensior aliquis Saturni motus, aphelio proximus, ad genus etiam molle, ut Cap. VII. apparuit.*

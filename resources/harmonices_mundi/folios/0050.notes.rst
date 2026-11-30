@@ -1,0 +1,35 @@
+Folio 0050 (Page 32, Sig. D4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0049.rst``): Page 31 (sig. ``D4r``) — opens Proposition XLIV (*Pentekaedecagoni...*) and ends mid-word ``Sed EN est residuum hu-`` (catchword ``jus no-``).
+- **Current Folio** (``0050.rst``): Page 32 (running header ``32   DE FIGURARUM HARMON.``, unsigned verso ``D4v``, catchword ``in pro-``). Concludes **Proposition XLIV** (``harmonices_mundi/liber_i/prop_44``) on the fifteen-sided polygon (*Pentekaedecagonus*), thirty-sided polygon (*Triacontagonus*), and their star chords, then introduces ``.. unit-break:: harmonices_mundi/liber_i/prop_45`` and opens **Proposition XLV** (*Heptagonus & figurae ab eo omnes...*) on the non-constructibility of the regular heptagon and prime-sided polygons beyond the pentagon, dissecting heptagon ``BCDEFGH`` into five triangles including isosceles ``BEF`` (angles in ratio ``3:3:1``) and scalene ``BED`` (angles in ratio ``1:2:4``).
+- **Following Folio** (``0051.rst``): Page 33 (sig. ``E1r``) — continues mid-sentence ``in proportione continue dupla.`` (completing ``habere angulos``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin beside ``verbicausa, subtensa MF`` (Prop. XLIV closing paragraph, lines 11–13), anchored as ``[#f_0050_m]_``: ``M repone medio loco inter I. C.`` (authorial erratum correcting the placement of point ``M`` on the Proposition XLIV diagram on p. 31, fol. ``0049``).
+
+Graphics & Ornaments
+--------------------
+
+- **``0050.g1``** (`0050.g1.png` + `0050.g1.svg`, registered in `0050.json`, bbox ``[352, 1536, 487, 488]``): Regular heptagon ``BCDEFGH`` inscribed in circle with center ``A``, dashed vertical diameter ``BP``, dashed radius ``AE``, full chord star, and interior intersection points ``I`` and ``K`` marked along chord ``BF``. Embedded via ``.. container:: kepler-plate-pair``.
+- Ornamental 2-line Roman drop-cap ``H`` in ``HEptagonus`` at the opening of ``XLV. Propositio.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_44`` → ``prop_45``)**: Top 13 lines belong to ``harmonices_mundi/liber_i/prop_44``; ``.. unit-break:: harmonices_mundi/liber_i/prop_45`` separates Proposition XLIV from ``XLV. Propositio.``. Note that ``structure_map.json`` should map ``0050`` initially to ``harmonices_mundi/liber_i/prop_44``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``Deniq́;`` → ``Denique``, ``igŕ`` → ``igitur``, ``Prætereàq́;`` → ``Praetereaque``, ``biſectionẽ`` → ``bisectionem``, ``eademq́;`` → ``eademque``, ``Utroq́;`` → ``Utroque``, ``utriuſq́;`` → ``utriusque``, ``neq́;`` → ``neque``, ``quinq́;`` → ``quinque``, ``utrumq́;`` → ``utrumque``.
+- **Emended 1619 Printer's Typos**:
+  - Proof line 2: ``& cætera hujus generis figuræ`` → ``& caeterae hujus generis figurae`` (omitted feminine plural ``-e``).
+  - Proof paragraph 3, line 3: ``præmiſarum`` → ``praemissarum`` (single ``ſ``).
+  - Proof paragraph 5, line 4: ``circnmferentiæ`` → ``circumferentiae`` (turned ``u`` printed as ``n``).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ``/``œ`` → ``ae``/``oe``, ``ijs`` → ``iis``, Latin grave/circumflex diacritics (``adeò``, ``Geometricâ``, ``à``, ``æquè``, ``ſuprà``, ``Cùm``, ``quâ``, ``unâ``, ``Ergò``, ``verbicauſâ``) normalized.
+  - Preserved Keplerian spellings/syntax: ``Pentekaedecagoni`` / ``Pentekaedecagonici``, ``verbicausa`` (one word), ``eo posterius`` (neuter predicate matching 1619 print).
+- **Cross-Folio Boundary**: Opens mid-word ``jus novae,`` (completing ``hu-`` from ``0049.rst`` as ``hujus``) and ends mid-sentence ``habere angulos`` (catchword ``in pro-``), joining ``in proportione continue dupla.`` on ``0051.rst``.

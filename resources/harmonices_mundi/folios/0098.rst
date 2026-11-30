@@ -1,0 +1,23 @@
+:folio: 0098
+:page: 8
+:signature: A4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 8)
+:language: la
+:kind: body
+:status: ok
+
+mam pro semitonio; nec tantum superparticulares alias addidit ab auribus probatas, ut sesquiquartam sesquiquintam; sed etiam ex superpartientibus adscivit aliquas; ut inter 3. 5. & inter 5. 8. & alias.
+
+Hoc pacto :person:`Ptolemaeus <ptolemy>` [#f_error_ptol_num]_ speculationem Pythagoricam de ortu proportionum harmonicarum ut impingentem emendavit quidem, at non omnino ut falsam, sustulit: quique aurium iudicium suae dignitati restituit verbis & dogmate; idem tamen rursum deseruit, inhaerens & ipse contemplationi numerorum abstractorum. Causa enim numeri singularumque proportionum harmonicarum, ne sic quidem est adaequata suo effectui; sed in definiendis Consonantiis deficit, in Concinnis aliis excedit: Negat :person:`Ptolemaeus <ptolemy>` etiam, Tertias Sextasque, minorem & maiorem (quae continentur his proportionibus 4. 5. & 5. 6. & 3. 5. & 5. 8.) esse consonas, quod affirmant omnes hodierni Musici bene auriti; recipit vicissim proportiones 6. 7. & 7. 8. aliasque inter Concinna Musica intervalla, sic, ut Cantu procedente ab UT in FA, statuatur aliqua vox media inter RE & MI, in proportione, qua 7. medius est inter 6. & 8. quae notationis causa sit RI, & iam cani possit UT. RI. FA. sicut cani potest, UT. RE. MI. FA. quod est ab omnium hominum auribus & usu canendi abhorrentissimum; utcunque chordae sic attemperari possint; quippe quae, cum sint inanimae, iudicium suum non interponunt, sed manum inepti speculatoris, nullatenus repugnantes, sequuntur.
+
+Praeterea, [#f_error_ptol_causa]_ si maxime aequales essent latitudine, & illa causa, ex Numeris abstractis petita, & hic effectus, Consonantiae: possetque non absurde videri archetypalis causa, testans de eo, quod Pater rerum, Mens aeterna, Numeros illos contemplata, Ideam inde desumpserit vocum intervallorumque; quae, ut Animis humanis placerent, conformatione Animorum procurandum ipsi fuerit: nondum tamen res adeo esset liquida, cur hi numeri 1. 2. 3. 4. 5. 6. &c. ad intervalla Musica concurrant, at 7. 11. 13. & similes non concurrant; nec huius rei causam ex seipsis exhiberent numeri ut numeri. Nam causa illa de Ternario principiorum, & familia quadratorum & cuborum inde deducta, causa est nulla; cum quinarius ab illa exulet, qui sibi inter Musicorum intervallorum Ortum ius civitatis eripi non patitur.
+
+Sed nec hoc satisfacit speculatori, quod scit, Numeros 1. 2. 3. esse symbola Principiorum, quibus res Naturales constant. Intervallum enim, res est non naturalis, sed Geometrica; nisi igitur hi numeri aliud aliquid numerent, quod magis cognatum sit intervallis, nullam fidem philosophus adhibere poterit huic causae, sed eam, ut non causam, suspectam habebit.
+
+His igitur de causis ego ab annis viginti in hoc elaborandum mihi censui; ut hanc Mathematices Physicesque partem illustriorem redderem, inventis causis talibus, quae ex una parte & iudicio auri-
+
+.. [#f_error_ptol_num] *Marginalis Kepleri (1619, Liber III p. 8)*: Error Ptolemaei circa Numerum Harmoniarum & Concinnorum.
+.. [#f_error_ptol_causa] *Marginalis Kepleri (1619, Liber III p. 8)*: Error eiusdem in non causa, ut causa.

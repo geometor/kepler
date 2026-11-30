@@ -1,0 +1,36 @@
+Folio 0023 (Page 5, Sig. A3r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0022.rst``): Page 4 (sig. ``A2v``, catchword ``tem``), ending mid-word ``& si nullus con-``.
+- **Current Folio** (``0023.rst``): Page 5 (running header ``Demonstratione. Lib. I.   5``, printed signature ``A 3`` = ``A3r``, catchword ``ferrem``). Opens mid-word ``templationum`` (completing ``contemplationum``). Rebuts :person:`Willebrord Snellius's <snellius>` critique of :person:`Euclid <euclid>` Book X (*Crux tantum defixa est ingeniis?*), defends the structural unity of the *Elements* (``Στοιχείωσις``), and explains the occasion of Book I (*Occasio huius Libri I.*): transcribing and reordering Book X's divisions to distinguish knowable and unknowable regular plane figures.
+- **Following Folio** (``0024.rst``): Page 6 (sig. ``A3v``) — opens mid-word ``ferrem, causas indicarem``, completing ``pro-`` as ``proferrem``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 38–39 (anchored at ``Proportionum,`` via ``[#f_occasio_lib_i]_``): ``Occaſio hu-jus Libri I.`` -> ``Occasio huius Libri I.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek**: Preserved verbatim from the 1619 print:
+  - Line 19: ``στοιχειώσει`` (printed with ``στ`` ligature).
+  - Line 26: ``Στοιχεῖα``.
+  - Line 29: ``Στοιχείωσις``.
+- **Presswork Artifacts**:
+  - Line 20 prints ``lō- / cat`` with an accidental macron/ink bar over ``o`` in ``lo-``; transcribed cleanly as ``locat`` (*nec ineptam locat operam*).
+  - Line 39 shows a minor ink speck immediately after the line-end hyphen in ``ob- / turbante``.
+- **Italic Quotation**: Snellius's taunt *Crux tantum defixa est ingeniis?* preserved in italics as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` and ``ij`` -> ``ii``: ``majus`` -> ``maius``, ``ijs`` -> ``iis``, ``subjecta`` -> ``subiecta``, ``ingenijs`` -> ``ingeniis``, ``cujus`` -> ``cuius``, ``alijs`` -> ``aliis``, ``interjectis`` -> ``interiectis``, marginal ``hujus`` -> ``huius``.
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized (``Ædificio`` -> ``Aedificio``, ``Cæmentum`` -> ``Caementum``); grave/circumflex accents stripped (``quàm``, ``Sanè``, ``manifeſtè``, ``potiſſimùm``, ``eâ``, ``verò``, ``tantùm``, ``à``, ``Omninò``, ``dextrè``, ``ideò``, ``quòd``, ``cùm``, ``formâ``, ``nullâ``, ``Cùm``, ``vulgò``, ``præcipuè``).
+  - Renaissance spellings preserved: ``authores``, ``foelicem``, ``exscriberem``; standard abbreviation ``sc.`` (*scilicet*) retained.
+- **Cross-Folio Hyphenation**: Opens mid-word ``templationum`` (healing ``con-`` from ``0022.rst`` -> ``contemplationum``) and ends mid-word ``in lucem pro-`` (catchword ``ferrem``), joining ``ferrem`` on ``0024.rst`` as ``proferrem``.

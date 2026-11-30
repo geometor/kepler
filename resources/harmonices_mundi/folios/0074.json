@@ -1,0 +1,20 @@
+{
+  "folio": "0074",
+  "section": "liber_ii_prop_25",
+  "title": "Harmonices Mundi — liber_ii/prop_25 (fol. 0074)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0074.g1.png",
+      "svg_file": "0074.g1.svg",
+      "bbox": [
+        272,
+        1424,
+        781,
+        1248
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, p. 58, fol. 0074): Solid-angle closure diagrams."
+    }
+  ]
+}

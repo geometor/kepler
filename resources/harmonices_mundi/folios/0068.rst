@@ -1,0 +1,48 @@
+:folio: 0068
+:page: 50
+:signature: G1v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/definitiones
+:title: Liber II Def. XI–XIII & Prop. XIV–XVI (p. 50)
+:language: la
+:kind: body
+:status: ok
+
+**XI. DEFINITIO.**
+
+Semisolida est, quae non sustinet omnes definitionis quintae particulas; ut cum aptatis figuris planis, congruentia non plane in seipsam redit, sed relinquit hiatus; de caetero tueans praescripta Def. VI. & VII.
+
+**XII. DEFINITIO.**
+
+Figurae Planae congruae sunt, quae vel solidam figuram concludunt, vel planitiem sine hiatu explent, existentes ipsae figurae Regulares vel semiregulares.
+
+**XIII. DEFINITIO.**
+
+Incongruae dicantur illae figurae planae Regulares circuloque inscriptae (siquidem sunt inscriptiles), quae neque solidam figuram sphaerico inscriptilem secum ipsae, aut cum aliis suae vel alterius classis, efformant, nisi imperfectam tantum: neque planum sternunt, vel ipsae inter se singulae, vel cum Stellis suae classis, vel cum figuris & stellis classis alterius circumcirca.
+
+*Ubi nota excludi septangulum & talia, non obstante, quod bina parallela septangula vel septem quadratis, vel quatuordecim triangulis adjuta regularibus, solidum omnino claudunt; quia tantum bina septangula concurrunt, fitque figura disciformis & planae similis, nequaquam vero globiformis, sphaeroides. Vide in figura ex aere fol. 53. seq. literas A. B. Sic etiam excluditur Quindecangulum, non obstante, quod aliquibus angulis cum figuris cognatis locum in plano explet; quia hoc non facit circumcirca omnibus angulis.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_14
+
+**XIV. PROPOSITIO.**
+
+Angulorum planorum non pauciores quam terni in plano congruunt.
+
+*Nam circa quodlibet concursus punctum est summa quatuor Rectorum angulorum: at nullius figurae angulus aequat summam duorum Rectorum, igitur duo quanticunque anguli, sunt adhuc minores quatuor rectis: duo igitur non explent planitiem, per Def. I.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_15
+
+**XV. PROPOSITIO.**
+
+Angulorum planorum non pauciores, quam terni, ad solidum angulum formandum congruunt vel assurgunt.
+
+*Bini enim non lateribus tantum, sed totis planitiebus congruerent, nihilque de corpore solido complecterentur: quod est contra def. anguli solidi ap.* :person:`Euclidem <euclid>`.
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_16
+
+**XVI. PROPOSITIO.**
+
+Angulorum, in plano congruentium, summa semper est 4 rectorum, nunquam major: congruentium in solido est minor hac summa.
+
+*In plano enim non plures 4 rectis unum punctum circumstant: ergo cum aequatur summa 4 rectorum, tunc hiatus nullus relinquitur, & per def. I. congruentia tunc est in plano. Si planum sternunt anguli, ad soliditatem non assurgunt. Et vicissim, si anguli aptati in plano relinquunt hiatum, quando sc. sunt minores 4 rectis,*

@@ -1,0 +1,39 @@
+Folio 0221 (Page 131, Sig. R2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0220.rst``): Page 130 (sig. ``R1v``, catchword ``denti``) — ends mid-word ``commotione insigni & evi-``.
+- **Current Folio** (``0221.rst``): Page 131 (running header ``HARMONICIS LIB. IV.   131``, printed signature ``R 2`` = ``R2r``, catchword ``binae``). Completes **Difference III** of Liber IV Caput IV (confirming that the sublunary Earth-Soul resides within Earth's body, generating vapors and meteors from subterranean mountain workshops under planetary aspects), then opens **Difference IV** (mode of inherence): whereas Book III musical songs and instruments leap discretely across silent intermediates from one consonance to another, Book IV planetary angles pass continuously through every inharmonious intermediate (``ἀνάρμοστα``), producing only momentary harmonic configurations amid ongoing dissonance—like seven organ pipes gliding continuously in pitch.
+- **Following Folio** (``0222.rst``): Page 132 (sig. ``R2v``) — continues mid-sentence ``binae vel trinae consonarent, caeteris dissonantibus.`` (completing ``ut interdum``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. IV.`` (not anchored as footnote).
+- Right margin, beside lines 11–12 (anchored at ``quam in Terra existunt`` via ``[#f_0221_m1]_``): ``Vide Cap. / VII.`` -> ``Vide Cap. VII.``
+- Right margin, beside lines 16–22 (anchored at ``in illo toto inerant, toto`` via ``[#f_0221_m2]_``): ``Diſſimilitu= / do harmo- / niarum ha- / rum & Mu- / ſicarum, in / continui- / tate.`` -> ``Dissimilitudo harmoniarum harum & Musicarum, in continuitate.``
+- Right margin, beside lines 41–42 (anchored at ``occupant configurationes`` via ``[#f_0221_m3]_``): ``Sunt mo- / mentaneæ.`` -> ``Sunt momentaneae.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Pure prose folio with 3 right-margin notes.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Paragraph 1, line 5 prints ``pollet facultatem naturali`` (printer's case slip for ``facultate naturali``); preserved verbatim and annotated via ``[#f_0221_facultatem]_``.
+  - Paragraph 4, line 22 prints ``cōmoratio`` (nasal macron over ``o``) -> ``commoratio`` (secondary transcriptions missed the macron and printed ``comoratio``).
+  - Paragraph 4, line 34 prints ``sed fit continua separatio planetarum,`` (restoring ``fit``, omitted in secondary transcriptions).
+  - Paragraph 4, line 35 prints ``ἀνάρμοϛα`` with the standard 17th-century Greek ``στ`` stigma ligature -> ``ἀνάρμοστα`` (neuter plural of ``ἀνάρμοστος`` agreeing with ``intervalla ... omnia``; secondary transcriptions misread the ``στ`` ligature as ``σ``, printing ``ἀνάρμοσα``).
+  - Paragraph 4, line 37 prints ``retrogrado ordines`` (printer's slip for ablative singular ``ordine``); preserved verbatim and annotated via ``[#f_0221_ordines]_``.
+  - Paragraph 4, line 44 prints ``harmonicę:`` (e-caudata ``ę``) -> ``harmonicae:``.
+  - Preserved Keplerian spellings ``ceptum`` (line 32, for ``coeptum``), ``Dihex``, ``Harpe``, ``Clavichordio``, ``Pandura``, ``Chely``, ``Cythara``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Nasal macrons: ``cōmoratio`` -> ``commoratio``, ``tamē`` -> ``tamen``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` & e-caudata ``ę`` (``harmonicę``) -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``harmonicè``, ``quàm``, ``nebularumqúe``, ``Terrâ``, ``montiumqúe``, ``à``, ``verò``, ``continuâ``, ``mutuâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``denti viscerum`` (completing ``evi-`` from ``0220.rst`` as ``evidenti``) and ends mid-sentence ``ut interdum`` (catchword ``binae``), joining ``binae vel trinae consonarent`` on ``0222.rst``.

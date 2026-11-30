@@ -1,0 +1,32 @@
+Folio 0107 (Liber III, Page 17, Sig. C1r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0106.rst``): Liber III, Page 16 (sig. ``B4v``, catchword ``PROPO-``), completing the discussion of figure demonstrability vs. congruence.
+- **Current Folio** (``0107.rst``): Liber III, Page 17 (running header ``HARMONICIS LIB. III.   17``, signed ``C``, catchword ``li pun-``). Presents **PROPOSITIO I.** (the consonance of the half with the whole — the octave / *diapason* — is uniquely simple, perfect, and identical by opposition after the unison), proving it in seven numbered points contrasting the circle's diameter with all regular polygons, deriving the double ratio ``1:2`` via Axioms II and V, and beginning a final remark comparing the diameter's simplicity with that of a point.
+- **Following Folio** (``0108.rst``): Liber III, Page 18 (sig. ``C1v``) — opens mid-word ``*li punctis...*``, completing ``circu-`` as ``circuli``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Print Spelling Preserved**:
+  - Proof point 3, line 12 prints ``ſuperficiem area,`` (for ``areae``); preserved verbatim.
+- **Emended 1619 Printer's Typo**:
+  - Proof paragraph 2, line 8 prints ``æque mnltiplices`` (turned ``u`` set as ``n``); emended to ``multiplices``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``eáq;`` -> ``eaque``, ``laterū`` -> ``laterum``, ``ſc.`` -> ``sc.``, ``Cùmq;`` -> ``Cumque``, ``imperfectioriq;`` -> ``imperfectiorique``, ``æquatq;`` -> ``aequatque``, ``ſuiq;`` -> ``suique``, ``Deniq;`` -> ``Denique``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``Dimidij`` -> ``Dimidii``, ``hujuſmodi`` -> ``huiusmodi``, ``major`` -> ``maior``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Italicized Proof & Cross-Folio Hyphenation**: The entire demonstration under **PROPOSITIO I.** is set in italic in 1619; paragraph 3 closes temporarily with ``duobus circu-*`` (catchword ``li pun-``) to keep the folio standalone-valid in RST while preserving the cross-folio word split ``circu-`` + ``li`` -> ``circuli`` on ``0108.rst``.

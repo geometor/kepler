@@ -1,0 +1,37 @@
+Folio 0032 (Page 14, Sig. b3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0031.rst``): Page 13 (sig. ``b3r``, catchword ``Bino-``) — opens Propositio XXIV.
+- **Current Folio** (``0032.rst``): Page 14 (running header ``14   De Figurarum Harmon.``, unsigned verso ``b3v``, catchword ``XXVI.``). Completes the geometric proof of **Propositio XXIV** (showing via the subdivided binomial square ``θο`` that both the sum ``θμ = θλ + λμ`` and the difference ``λσ = λμ - μσ`` of a fifth-degree conjugate Binomial and Apotome are Rational / *Effabilis*), then presents **Definitio XXV** (completing the taxonomy of Euclid's twelve Book X irrational species—*Mizon/Maior*, *Elasson/Minor*, *Potens Effabile et Meson*, *Faciens cum Effabili Meson Totum*, *Potens Bina Media*, and *Faciens cum Meso Meson Totum*; ``.. unit-break:: harmonices_mundi/liber_i/def_25``).
+- **Following Folio** (``0033.rst``): Page 15 (sig. ``b4r``) — opens **Definitio XXVI** (*Sectio Divina* / Extreme and Mean Ratio).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut Diagram (Left side, beside Prop. XXIV para. 2)**: Subdivided geometric square ``θο`` illustrating the binomial identity ``(θλ + λμ)² = θλ² + λμ² + 2·θλ·λμ`` and the subtraction proof. Outer corners clockwise: top-left ``θ``, top-right ``μ``, bottom-right ``ο``, bottom-left ``ξ``. Top edge carries subdivision points left-to-right ``θ``, ``λ``, ``π``, ``σ``, ``μ`` (with ``π`` midpoint of ``θμ`` and ``μσ = θλ``). A vertical line from ``λ`` and a horizontal line meet at interior point ``κ``, partitioning square ``θο`` into upper-left square ``θκ`` (on apotome ``θλ``), lower-right square ``κο`` (on binomial ``λμ``), and two congruent rectangles ``κμ`` and ``κξ`` (each ``θλ × λμ``). Not yet extracted into ``0032.json`` / ``0032.g1.png``; therefore no ``.. picture::`` block is embedded in ``0032.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Break**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_25`` before ``XXV. Definitio.``.
+- **Polytonic Greek & Geometric Labels**:
+  - Para. 1 Greek terms preserved verbatim: ``ῥηταῖς δυνάμει μόνον``, ``ῥηταὶ μήκει``, ``μέσον``, ``ῥητὸν`` (all ``ητ`` ligatures expanded cleanly).
+  - Para. 2–3 Greek diagram labels preserved verbatim: ``λμ``, ``κο``, ``λθ``, ``θκ``, ``θλ``, ``κμ``, ``κξ``, ``θμ``, ``θο``, ``μλ``, ``θπ``, ``πλ``, ``πμ``, ``μσ``, ``πσ``, ``λσ``.
+- **1619 Printer's & Authorial Slips Preserved Diplomatically**:
+  - Para. 2 line 7 prints ``eius quandum κο`` (compositor's misprint for ``quadrum``, cf. ``eius quadrum θκ`` on the very next clause); preserved verbatim as ``quandum``.
+  - Para. 2 line 10 shows a lightly inked/abraded final ``s`` in ``totius θμ``; read as ``totius``.
+  - Para. 3 penultimate sentence prints ``At πσ eſt reſidua post ablationem Apotomes μσ, a Binomine λμ`` (Kepler's own slip writing ``πσ`` for ``λσ = 2·πσ``, since ``λμ - μσ = λσ``); preserved verbatim as ``πσ``.
+  - Def. XXV preserves the 1619 trailing commas after ``MINOR,`` and ``MESON TOTUM,``.
+- **Display Initials, Abbreviations & Orthography**:
+  - Two-line initial ``I`` + ``Gitur`` normalized to ``Igitur``; Euclid Book X species names preserved in uppercase/small-caps form as printed.
+  - Contractions expanded: ``duab⁹`` -> ``duabus``, ``utriusq;`` -> ``utriusque``; standard abbreviations ``sc.`` (*scilicet*) and ``Num.`` / ``Num:`` (*Numero*) retained verbatim.
+  - ``juncta`` -> ``iuncta``, ``majus`` -> ``maius``; long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped.

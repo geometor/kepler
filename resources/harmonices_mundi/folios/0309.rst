@@ -1,0 +1,27 @@
+:folio: 0309
+:page: 217
+:signature: Ee1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 217)
+:language: la
+:kind: body
+:status: ok
+
+**VII Propositio.**
+
+Harmonia Diatessaron inter convergentes motus binorum Planetarum locum nullum habere potest, nisi sint illis propriae extremorum proportiones junctae plus quam Diapente.
+
+*Sit enim 3. 4. inter convergentes, & sit primo nulla Eccentricitas, nulla Planetis singulis propria motuum proportio, sed iidem motus & convergentes & Medii : tunc sequitur, ut intervalla respondentia, quae per hanc suppositionem erunt Orbium semidiametri, constituant hujus proportionis bessem, scilicet 4480. 5424. per cap. III. Atqui haec proportio jam est minor quam cujuscunque figurae Regularis orbium proportio: Itaque Orbis interior totus secaretur a planis regularis figurae cuicunque Orbi exteriori inscripta.* [#f_0309_n1]_ *Hoc vero est contra Axioma II.*
+
+*Sit secundo aliqua summa propriarum proportionum inter motus extremos : & sit convergentium motuum proportio 3. 4. vel 75. 100. intervallorum vero respondentium sit proportio 1000. 795. cum nulla figura regularis faciat minorem, orbium proportionem. Et quia superat illa motuum eversa hanc intervallorum excessu 750. 795 : auferatur igitur hic excessus etiam a proportione 1000. 795. secundum doctrinam Cap. III, restat 9434. 7950. dimidium proportionis orbium. Ergo duplum hujus sc. 8901. 6320. id est : 10000. 7100. est proportio orbium. Huic aufer proportionem intervallorum convergentium 1000. 795. restabit 7100. 795.* [#f_0309_n2]_ *circiter Tonus major. Tanta debet esse ad minimum summa binarum proportionum, quas medii habent ad convergentes utrinque, ut inter motus convergentes possit esse Diatessaron. Divergentia igitur extrema intervalla, ad convergentia extrema, summam proportionum faciunt, hujus circiter duplam, id est duos Tonos, & motus convergentes rursum duplum hujus, id est, quatuor Tonos ; quod est plus quam Diapente. Si igitur duorum vicinorum planetarum summa propriorum est minor, quam Diapente : inter eorum convergentes non poterit esse Diatessaron.*
+
+**VIII. Propositio.**
+
+Saturno & Iovi debebantur Harmoniae 1. 2. & 1. 3. id est Diapason & Diapente epi Diapason.
+
+*Nam ipsi sunt primi & supremi ex Planetis, & nacti sunt figuram primam Cubum, per cap. I. hujus : & hae Harmoniae sunt primae ordine naturae & sunt capita primarum familiarum figuralium, Bisectoriae seu Tetragonicae, & Trigonicae, per dicta lib. I. Quod vero caput est, Diapason 1. 2, est proxime major proportione orbium Cubi Semitripla; quare apta est ut fiat minor proportio motuum planetarum cubicorum. per cap. III. Num. 13; & per consequens, 1. 3. servit pro majori proportione. Hoc vero idem etiam sic. Si enim aliqua Harmonia se habet ad proportionem aliquam orbium figuralium, sicut se habet proportio motuum ex Sole apparentium ad proportionem intervallorum mediocrium, merito talis Harmonia tribuetur motibus. At naturale est, ut proportio motuum divergentium, sit multo major, proportionis Orbium sesquialtera, per finem cap. III. hoc est, appropinquat duplae proportioni proportionis Orbium; & 1. 3. est etiam dupla proportionis orbium cubicorum: quippe quam dicimus esse Semitriplam. Ergo Tripla debetur divergentibus Saturni & Iovis. Plurimas alias cognationes harum Proportionum cum Cubo vide supra Cap. II.*
+
+.. [#f_0309_n1] *Nota diplomatica (1619, p. 217)*: The 1619 Linz print reads ``inscripta.`` (for ``inscriptae``, agreeing with ``regularis figurae``); preserved verbatim.
+.. [#f_0309_n2] *Nota diplomatica (1619, p. 217)*: The 1619 Linz print omits the trailing zero in ``7100. 795.`` (for ``7100. 7950.``, approximately a major tone ``8:9``); preserved verbatim.

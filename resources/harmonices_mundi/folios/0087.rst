@@ -1,0 +1,31 @@
+:folio: 0087
+:page: 63
+:signature: H3r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_28
+:title: Liber II Prop. XXVIII cont. (p. 63)
+:language: la
+:kind: body
+:status: ok
+
+*Tres planos Trigonicos si uni Pentagonico associaveris, fit quod supra, ut duo solum Pentagoni veniant in solidum; & si duos Trigonicos uni pentagonico, venit unus solus Pentagonus in solidum: fitque illic Zona vel columna media, hic Pyramis, partes Icosaëdri:* [#f_p63_pp]_ *nec anguli solidi sunt hic ejusdem speciei; quia unus ambitur, ut in Icosiëdro, quinque Trigonicis. Et transactum est cum unico Pentagonico.*
+
+*At tres Trigonici cum duobus Pentagonicis plus efficiunt 4 rectis. Transactum igitur est cum tribus Trigonicis in societatem Pentagonicorum adsciscendis.*
+
+*Duo Trigonici cum duobus Pentagonicis minus efficiunt 4 Rectis. Congruunt igitur viginti Trigoni & duodecim Pentagoni in unum Triacontakaedyhedron, quod appello Icosidodecahedron.* [#f_p63_v]_ *Pingitur hic Numero 9. Cum uno Pentagonico duos Trigonicos jam rejecimus, Transactum igitur est cum duobus Trigonis.*
+
+*Unus Trigonicus cum tribus Pentagonicis plus quam 4 rectos efficit, cum duobus vero per XXIII. nihil regulare, quia Pentagonus est figura imparilatera. Sicque transactum est cum Pentagonis in societate Trigonorum.*
+
+*Trigonici quatuor cum uno Hexagonico, & duo cum duobus Hexagonicis implent planitiem; at tres cum duobus sunt majores 4 rectis, cum uno Hexagonico duos solos Hexagonos in figuram recipiunt; rejectis igitur tribus Trigonicis, duo sunt aequales uni Hexagonico, quare rejecti per XXII. Restat ut unus Trigonicus cum duobus Hexagonicis copuletur. Itaque congruunt quatuor Trigoni cum quatuor Hexagonis in unum Octaëdron, quod appello Truncum Tetraëdron.* [#f_p63_vi]_ *Pingitur Numero 2 fol. sequenti.*
+
+*Trigonici quatuor cum uno Heptagonico & majoribus, superant 4 rectos; nulla igitur porro mentio facienda est quatuor Trigonicorum: nulla etiam trium, ob causas saepe allegatas: duo vero cum figurarum Hexagono majorum binis planis, superant 4 rectos: nulla igitur neque duorum porro est facienda mentio; cum binis planis figurae majoris; nec duorum cum uno plano figurae majoris, quia illi superantur ab hoc, quod rejectum est ax: XXII. Restat examinandus hic casus, cum unus Trigonicus duobus planis figurae majoris Hexagona copulatur: atqui cum duobus Heptagonicis rejicitur per XXIII. ut & cum omnium imparilaterarum duobus: cum duobus vero Octogonicis, fit corpus, in quo congruunt octo Trigoni & sex Octogoni in unum Tessarakadecahedron, quod appello Cubum Truncum.* [#f_p63_vii]_ *Ejus figuram habes signatam Num: 1. fol. seq. Cum duobus Decagonicis, fit corpus, in quo congruunt viginti Trigoni & 12 Decagoni, in unum Triacontakaedyhedron, quod Appello Truncum Dodecaëdron.* [#f_p63_viii]_ *Id signatum est inter figuras sequentes Num. 3. Cum duobus Dodecagonicis impletur planities, nec fit solidus angulus, multoque minus cum majoribus. Et transactum est in universum cum Trigonis: in dualitate quidem specierum.*
+
+*Cum ergo inter binas planorum species non amplius sunt Trigoni: minima porro figura erit Tetragonus. Atqui Tetragonici tres, cum uno majoris plani angulo, superant 4 rectos: duo vero Tetragonici cum uno majoris, non tolerantur, ob definitionem IX, quia majoris speciei figurae tantum duae reciperentur in solidum. Unus igitur Tetragonicus cum duobus Pentagonicis rejicitur per XXIII: cum duobus Hexagonicis coit; & congruunt sex Tetragoni cum octo Hexagonis in unum Tessarakadecaëdron, quod Appello Truncum Octaëdron,* [#f_p63_ix]_ *Pingitur numero 5. sequentis schematis. Unus Tetragonicus cum duobus Heptagonicis aliis-*
+
+.. [#f_p63_pp] *Marginalis (1619, p. 63)*: Pp.
+.. [#f_p63_v] *Marginalis (1619, p. 63)*: V. Icosidodecahedron.
+.. [#f_p63_vi] *Marginalis (1619, p. 63)*: VI Tetraedron truncum.
+.. [#f_p63_vii] *Marginalis (1619, p. 63)*: VII Cubus truncus.
+.. [#f_p63_viii] *Marginalis (1619, p. 63)*: VIII. Dodecaëdron truncum.
+.. [#f_p63_ix] *Marginalis (1619, p. 63)*: IX. Octaedron truncum.

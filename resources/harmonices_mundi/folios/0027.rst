@@ -1,0 +1,42 @@
+:folio: 0027
+:page: 9
+:signature: b1r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/def_10
+:title: Liber I Def. X–XIII (p. 9)
+:language: la
+:kind: body
+:status: ok
+
+X. Definitio.
+-------------
+
+Propria demonstratio est, cum numerus angulorum Figurae vel ipsius, vel ei cognatae numero laterum duplo aut dimidio, fit medius terminus ad determinandam proportionem lateris, quam id habet ad Diametrum.
+
+*Omnis enim figura regularis, est aut ipsa triangulum, aut resolvitur in triangula, ductis diagonalibus. Cum autem omne tale triangulum habeat tres duobus rectis aequales ; in Trigonico igitur angulo est pars tertia, in Tetragonici elementaris angulo minimo, pars quarta, in Pentagonici pars quinta, in Heptagonici, pars septima &c: duorum rectorum. Et ab hac quantitate anguli, incipit demonstratio cuiusque.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_11
+
+XI. Definitio.
+--------------
+
+Impropria demonstratio est, cum proportio lateris ad diametrum ex ipso angulorum numero immediate adhibito nequit determinari Geometrice, nisi adhibeatur latus figurae alterius, non duplo aut dimidio numero laterum.
+
+.. unit-break:: harmonices_mundi/liber_i/def_12
+
+XII. Definitio.
+---------------
+
+Gradus scientiae diversi sunt, alii remoti, alii propinqui. Primus & proximus gradus, cum lineam aliquam scio & demonstrare possum, esse diametro aequalem, aut planum, licet aliter formatum, quadrato diametri aequale.
+
+*Hic mensura nota, perfecte, scilicet seipsa & uno actu, mensurat noscibile.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_13
+
+XIII. Definitio.
+----------------
+
+Secundus gradus, cum diametro in aliquot partes aequales certo numero divisa, vel eius quadrato similiter, linea vel planum propositum aequatur tali parti vel partibus. Talis linea dicitur Graece ῥητὴ μήκει Effabilis longitudine. Planum vero tale simpliciter dicitur ῥητὸν, Effabile. Numerus enim est Geometrarum sermo.
+
+*Ad hunc scientiae gradum, vel per descriptionem, inscriptionemque pervenimus; vel aliter etiam, per cognationem cum alia aliqua quantitate, ad quam per illa media perveniebatur. Eoque non determinat haec qualitas unam aliquam quantitatem; neque enim sufficit ad determinationem, ut sciam, aliquid causa commensurationis sic vel sic esse comparatum, oportet etiam hoc scire, quomodo, id est, quo numero sit Effabile.*

@@ -1,0 +1,25 @@
+:folio: 0220
+:page: 130
+:signature: R1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_04
+:title: Liber IV cap_04 (p. 130)
+:language: la
+:kind: body
+:status: ok
+
+sui subjecti materialis (sonorum) in sensus, recipiebantur & dijudicabantur, ratione suae formalis essentiae, qua harmoniae sunt (id est formabantur) ab instinctu Menti concreato, rationis sine discursu participe. Et hactenus Harmoniae tantummodo seipsis considerabantur.
+
+Deinde vero per occultum sed confessum tamen commercium facultatum animae, transfundebantur harmoniae introrsum receptae in affectus cordis varios, per quasdam sui similitudines seu Icones; transfundebantur & in locomotivam, ut homo conceptam animo speciem harmoniae non voce tantum exprimeret, sed etiam motu corporis imitaretur. Ita Harmoniae vices alicujus causae subierunt.
+
+Similiter & hic Animam supponere necesse est, cui inde a creatione rerum sit instinctum hoc proportionum Harmonicarum κριτήριον, & quae angulum duorum radiantium siderum, quomodocunque intro receptum (seu id fiat aliqua re sensuum analoga, sive suae essentiae, qua anima est, proprietate; de quo & dictum capite praecedenti, & dicentur in sequentibus plura) secum ipsa aestimet, ad quatuor rectos comparet, harmonicum a non harmonico dijudicet, & sic harmoniae suum ESSE intellectuale conciliet, quod anguli hi foris extra mentis limina nondum habebant.
+
+Quod si quaeratur, cujusmodi haec anima sit, ubi vel in quo corpore collocetur [#f_0220_m1]_: respondeo, primum tales esse omnium hominum animas. Sed libro tertio erat facultas quae praeest auditui, & sic sensibus: hic non est sensitiva facultas, Oculi enim, quorum objectum sunt Lux, & radii lucidi, nullum faciunt idoneum indicium harmonicae radiationis binorum planetarum. Nec est Ratiocinativa facultas: etsi enim ex Observationibus Astronomicis per oculos administrandis, ratio invenit & computat, qui quovis tempore sint aspectus: id tamen non agit naturaliter, quippe non apud omnes promiscue homines, sed voluntarie, apud paucos astronomiae singulariter deditos. Sed sunt animae humanae subjectum harmoniarum illarum, primum ratione instinctus naturalis, in quantum animae sunt exemplaria Creatoris, ut dictum Cap. IV. secundo ratione facultatum, Vitalis & Naturalis motuumque vitalium & naturalium, seu Platonico more, Concupiscibilis & Irascibilis partium: ratione quidem illius, in quantum Harmoniae sunt, ratione vero harum, in quantum species Harmoniarum imprimuntur in has facultates, fiuntque causae operum Naturae, tam in animo quam in corpore, impultrices & stimulatrices.
+
+Deinde praecipua anima in quam hae radiationum Harmoniae influunt [#f_0220_m2]_, est illa philosophis dicta Natura sublunaris, per totum Telluris, alumnae nostrae, corpus diffusa, inque ejus aliqua certa parte non aliter quam anima humana in corde, radicata; ex quo ceu foco, fonte, vel penetrali, per speciem sui exit in circumfusum Terris Oceanum & superfusum utrisque Aerem.
+
+Quemadmodum vero, qui Melodo suaviter canenti auscultat, is laetitia frontis, voce, plausu manuum pedumve, ad Melodiae mensuram attemperato, testatur, se quod est in melodia harmonicum, percipere & approbare; non aliter Natura sublunaris, commotione insigni & evi-
+
+.. [#f_0220_m1] *Marginalis (1619, p. 130)*: Harmoniae istae relucent, 1. in Anima hominis.
+.. [#f_0220_m2] *Marginalis (1619, p. 130)*: 2. In Natura sublunari seu anima Terrae.

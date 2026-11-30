@@ -1,0 +1,41 @@
+Folio 0213 (Page 123, Sig. Q2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0212.rst``): Page 122 (running header ``122   DE CONFIGURATIONIBUS``, unsigned verso ``Q1v``, catchword ``Nunc``) — ends the exposition of the lower receptive harmonic faculties with ``ut iam statim pluribus explicabo.``
+- **Current Folio** (``0213.rst``): Page 123 (running header ``HARMONICIS LIB. IV.   123``, printed signature ``Q 2`` = ``Q2r``, catchword ``Res``). Concludes **Liber IV Caput II** (``harmonices_mundi/liber_iv/cap_02``), distinguishing the energetic harmonic faculties (self-affecting *vital* operation vs. voluntary *animal* and *intellectual* musical performance, citing :person:`Proclus <proclus>` with marginal Greek glosses ``νοερῶς`` and ``ζωτικῶς`, and closing with God as ``οὐσία ἐνεργείᾳ``), then introduces ``.. unit-break:: harmonices_mundi/liber_iv/cap_03`` and opens **Caput III** (*Quae sint Genera τῶν ἡρμοσμένων...*) distinguishing harmonies in the forming agent from harmonies in the formed work.
+- **Following Folio** (``0214.rst``): Page 124 (sig. ``Q2v``) — opens ``Res igitur omnes vel sunt immateriatae, vel materia participant.``
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 2: chapter rubric ``CAP. II.`` (not anchored as footnote).
+- Right margin, beside lines 9–13 (anchored at ``Quod enim delectamur Harmoniis sonorum`` via ``[#f_0213_m1]_``): ``Quid ſecū-dum Har-monias pa-tiatur Ani-mus.`` -> ``Quid secundum Harmonias patiatur Animus.``
+- Right margin, beside lines 19–21 (anchored by printed ``*`` at ``intellectualiter`` via ``[#f_0213_g1]_``): ``* νοερῶς,``
+- Right margin, beside lines 21–24 (anchored by printed ``†`` at ``vitaliter`` via ``[#f_0213_g2]_``): ``† ζωτικῶς`` (set with tall Renaissance Greek ``τ`` before ``ι``).
+- Right margin, beside lines 25–29 (anchored at ``Harmonias intelligibiles accommodamus`` via ``[#f_0213_m2]_``): ``Vt Animi a-gant ſecun-dum ratio-nes harmo-nias.`` -> ``Ut Animi agant secundum rationes harmonias.`` (printed ``harmonias`` preserved verbatim; likely authorial/printer variant for ``harmonicas``).
+- Right margin, beside lines 32–36 (anchored at ``essentialis illa Harmonia`` via ``[#f_0213_m3]_``): ``Vnde Ani-mis inſint facultates Harmoni-cæ.`` -> ``Unde Animis insint facultates Harmonicae.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Drop-Cap ``D``**: Large 2-line Roman display initial ``D`` opening ``Distinctas esse quaestiones`` in Caput III (followed by a larger display line of Roman type for the opening line, per Johann Planck's 1619 chapter-head style). Also a large swash italic/roman initial ``Q`` opens the Caput III subtitle ``Quae sint Genera``. Neither is extracted into a JSON manifest.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``cap_02`` -> ``cap_03``)**: Top 36 lines conclude ``harmonices_mundi/liber_iv/cap_02``; ``.. unit-break:: harmonices_mundi/liber_iv/cap_03`` precedes ``CAPUT III.``.
+- **1619 Readings Verified Against Scan**:
+  - Paragraph 1, line 12 prints ``ſeseq; exuſcitantis:`` -> ``seseque exuscitantis:`` (single ``s`` after ``x``, preserved rather than secondary ``exsuscitantis``).
+  - Paragraph 2, line 30 prints ``inplantatas`` (unassimilated ``np``; compare ``im-plantata`` on lines 15–16); both preserved as printed.
+  - Paragraph 3, line 33 prints ``οὐσία ἐνεργείᾳ`` (with ``ου`` ligature under smooth breathing and iota subscript under ``α``).
+  - Caput III subtitle line 2 prints a small colon-like mark after ``ſunt`` (``expreſſæ ſunt: Har-moniæ``); omitted in the heading text to preserve syntactic continuity, as it appears to be an accidental punctuation mark / rising spacer.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``n.`` -> ``enim`` (lines 2, 20), ``iḡr`` -> ``igitur`` (line 5), ``op̄a`` -> ``opera`` (line 3), ``quoq;`` -> ``quoque``, ``utrinq;`` -> ``utrinque``, ``demulſionisq;`` -> ``demulsionisque``, ``ſeſeq;`` -> ``seseque``, ``habetq;`` -> ``habetque``, ``eſtq;`` -> ``estque``, ``multòq;`` -> ``multoque``, ``corporisq;`` -> ``corporisque``, ``infimisq;`` -> ``infimisque``, ``inſpiravitq;`` -> ``inspiravitque``.
+  - ``-us`` glyph ``⁹``: ``proportionib⁹`` -> ``proportionibus``, ``audit⁹`` -> ``auditus``, ``exprimim⁹`` -> ``exprimimus``, ``omnib⁹`` -> ``omnibus``.
+  - Nasal macrons: ``affectionū`` -> ``affectionum``, ``accōmodamus`` -> ``accommodamus``, ``intervallorū`` -> ``intervallorum``, marginal ``ſecūdum`` -> ``secundum``.
+  - Scholarly abbreviation ``ſc.`` (*scilicet*) retained as ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` & e-caudata ``ę`` (``Animę``, ``Naturę``, ``hęc``) -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``), display ``V`` -> ``U`` (``CAPVT`` -> ``CAPUT``, marginal ``Vt`` -> ``Ut``, ``Vnde`` -> ``Unde``), and Latin grave/circumflex diacritics (``ipſâ``, ``ſanè``, ``omninò``, ``à``, ``reverâ``, ``quàm``, ``cùm``, ``verò``, ``ſonorè``, ``radioſè``, ``operativè``, ``foràs``, ``Quòd``, ``tantùm``, ``Harmoniâ``, ``junctâ``, ``hîc``, ``naturâ``, ``ſecundùm``, ``porrò``, ``accuratiùs``) normalized.

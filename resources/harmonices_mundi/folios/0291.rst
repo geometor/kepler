@@ -1,0 +1,25 @@
+:folio: 0291
+:page: 199
+:signature: Bb4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 199)
+:language: la
+:kind: body
+:status: ok
+
+scrupulis ; ergo etiam Aphelius & Perihelius minores elicientur. Minus autem Aphelius, & plus perihelius, propter 1 h. [#f_0291_1h]_ Opt: :person:`Eucl: <euclid>` ut cavi capite praecedenti, Numero VI.
+
+Quod igitur inter hos apparentes motus singulorum extremos essent Harmoniae, & Concinna intervalla, id vel ex proportionibus diurnorum arcuum eccentricorum, supra relatis, potui praesumere animo : cum viderem ibi passim semisses regnare proportionum harmonicarum ; scirem vero, apparentium motuum esse duplam proportionem, proportionis motuum eccentricorum. Sed datur experientia ipsa, vel sine ratiocinatione, quod affirmatur, comprobare ; ut vides in tabella proxima. Valde enim prope ad harmonias accedunt proportiones apparentium motuum singulorum ; sicut Saturnus & Jupiter paulo admodum plus quam Tertias complectantur, Majorem & Minorem : excessus illic 53. 54. hic 54. 55. aut minus, sc. sesquicommata fere ; Terra paulo admodum, scilicet 137. 138. vix semicommate, plus quam semitonium ; Mars aliquanto (scilicet 29. 30. quod ad 34. 35. vel 35. 36. accedit) minus quam Diapente ; Mercurius supra Diapason, propius obtinet Tertiam Minorem, quam Tonum, minus sc. habet per 38. 39. circiter, quod est circiter duo commata, scilicet fere 34. 35. vel 35. 36. Sola Venus minus aliquid obtinet, quam sunt omnia concinna, ipsaque adeo Diesis : est enim proportio ejus inter duo & tria commata, superatque bessem Dieseos, existens circiter 34. 35. fere 35. 36. commate diminuta Diesis.
+
+In hanc considerationem etiam Luna venit : Nam deprehenditur ejus Apogaeae motu [#f_0291_motu]_ horarius in Quadris, omnium sc. tardissimus, 26 *pr.* 26 *sec.* Perigaeae in Copulis, omnium scilicet velocissimus, 35 *pr.* 12 *sec.* qua ratione formatur exactissime Diatessaron. Nam pars tertia de 26. 26 est 8. 49. - cujus quadruplum est 35. 15. - Et nota, quod Harmonia Diatessaron inter motus apparentes alibi nuspiam inveniatur : nota etiam analogiam Quartae in Harmoniis, cum Quadra in Phasibus. Haec itaque inveniuntur in motibus singulorum.
+
+At in binorum inter se collatorum Planetarum motibus extremis, [#f_0291_m1]_ clarissimus sol Harmoniarum coelestium statim ad primum aspectum enititur, sive diversos motus extremos inter se compares, sive conversos. Nam inter conversos Saturni & Jovis, proportio est exactissime dupla, seu Diapason ; inter diversos, paulo admodum amplius quam tripla, seu Diapason cum Diapente. Nam de 5 *pr.* 30 *sec.* tertia pars est 1 *pr.* 50 *sec.* cum Saturnus pro eo habeat 1 *pr.* 46 *sec.* Igitur Planetaria habet plus unam Diesin, aut paulo quid minus sc. 26. 27. vel 27. 28. & minus unico Secundo ad Aphelium ♄ accedente, excessus erit 34. 35. quanta est motuum extremorum ♀. Inter Jovis & Martis diversos & conversos regnant Trisdiapason, & Disdiapason epidiatrion [#f_0291_epidiatrion]_, non perfecte. Nam pars octava de 38 *pr.* 1 *sec.* est 4 *pr.* 45 *sec.* cum Jupiter habeat 4 *pr.* 30 *sec.* quos inter numeros adhuc interest 18 : 19. quod est medium inter 15. 16 & 24. 25. Semitonium & Diesin, scilicet proxime perfectum Limma [#f_0291_m2]_ 128. 125. [#f_0291_limma]_ Sic pars quinta de 26 *pr.* 14 *sec.* est 5 *pr.* 15 *sec.* cum Jupiter habeat 5 *pr.* 30 *sec.* deest igitur hic proportioni quintuplae circiter 21. 22, quantum prius altera abundabat, fere sc. Diesis 24. 25. Propius accedit
+
+.. [#f_0291_1h] *Nota diplomatica (1619, p. 199)*: The 1619 Linz print reads ``1 h.`` (garbled print for ``Th. 8.`` or ``8.`` referring to Euclid's *Optics* Prop. 8, cited in Caput III Num. VI); preserved verbatim.
+.. [#f_0291_motu] *Nota diplomatica (1619, p. 199)*: The 1619 Linz print drops the final ``s``, setting ``motu horarius`` for ``motus horarius``; preserved verbatim.
+.. [#f_0291_m1] *Marginalis Kepleri (1619, p. 199)*: Quae Harmoniae inter binorum conversos & diversos motus.
+.. [#f_0291_epidiatrion] *Nota diplomatica (1619, p. 199)*: The 1619 Linz print reads ``epidiatrion`` (where secondary editions print ``epidiatriton``; referring here to the quintuple ratio ``1:5``, two octaves plus a major third); preserved verbatim.
+.. [#f_0291_m2] *Marginalis Kepleri (1619, p. 199)*: Vide librum III. Cap. IV. fol. 39.
+.. [#f_0291_limma] *Nota diplomatica (1619, p. 199)*: The 1619 Linz print reads ``128. 125.`` for Kepler's *Limma* (``128. 135.`` on Lib. III Cap. IV p. 39, which lies directly between ``15:16`` and ``24:25`` and closely approximates ``18:19``); preserved verbatim.

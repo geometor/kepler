@@ -1,0 +1,30 @@
+:folio: 0321
+:page: 229 [impr. 226]
+:signature: Ff3r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 229 [impr. 226])
+:language: la
+:kind: body
+:status: ok
+
+**XXXIII. Propositio.**
+
+Durum Harmoniarum & Scalae Musicae genus, est familiare motibus apheliis, molle periheliis.
+
+*Nam etsi Dura constituitur Harmonia inter Telluris non aphelium tantum, cum Veneris aphelio ; sed etiam inter Telluris motus aphelio inferiores cum Veneris inferioribus, usque in ejus perihelium : & vicissim Mollis Harmonia non tantum inter Veneris perihelium cum Telluris perihelio, sed etiam inter Veneris superiores usque in aphelium, cum Telluris superioribus, per XXVII : propria tamen & evidens designatio generis, fit tantum extremis utriusque, per XX & XXIV. Propria igitur Duri designatio, est tantum in apheliis motibus, propria Mollis, tantum in periheliis.*
+
+**XXXIV. Propositio.**
+
+Durum genus familiarius est Planetae in comparatione duorum superiori, Molle inferiori.
+
+*Nam quia Durum genus est apheliorum motuum proprium, Molle periheliorum, per praemissam ; aphelii vero sunt tardiores & graviores periheliis : Durum igitur est motuum tardiorum, Molle celeriorum. Atqui ad tardos motus familiarius se habet Planetarum duorum superior, ad celeres inferior, quia semper in Mundo altitudinem consequitur motus proprii tarditas. Ergo etiam ad Durum Scalae genus familiarius se habet, duorum, qui utrique se accommodant generi, is qui superior; ad Molle, is qui inferior. Amplius, Durum genus utitur intervallis majoribus 4. 5. & 3. 5. Molle minoribus 5. 6. & 5. 8. Atqui etiam superior Planeta & majorem orbem habet, & tardiores, id est majores motus, prolixioremque circuitum : quibus vero utrinque magna conveniunt, illa inter se familiarius coëunt.*
+
+**XXXV. Propositio.**
+
+Saturnus cum Tellure, Durum genus amplectuntur familiarius, Jupiter cum Venere, genus Molle.
+
+*Nam primo Tellus cum Venere comparata, & cum eadem utrumque genus designans, superior est ; Terra igitur Durum potissimum genus amplectitur, Venus genus Molle, per praemissam. Saturnus vero aphelio suo per Diapason consonat cum Telluris aphelio per XXXI. Quare etiam Saturnus, per XXXIII, Durum genus amplectitur. Deinde Saturnus aphelio motu, per eandem, fovet magis genus Durum, respuit genus Molle, per XXXII. Habet se igitur familiarius ad genus Durum, quam ad Molle, quia genera proprie designantur motibus Extremis.*
+
+*Iam quod Iovem attinet; is in comparatione cum Saturno, est inferior : ergo ut Saturno debetur Durum genus, sic Iovi debetur Molle, per praemissam.*

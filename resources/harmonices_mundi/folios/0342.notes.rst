@@ -1,0 +1,33 @@
+Folio 0342 (Page 250, Sig. Ii1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0341.rst``): Page 249 (sig. ``Ii1r``, catchword ``ros``) — opens ``APPENDIX AD L. V. HARMONICORUM.`` and ends mid-word ``pro iis nume-``.
+- **Current Folio** (``0342.rst``): Page 250 (running header ``250   APPENDIX.``, unsigned verso ``Ii1v``, catchword ``Pla-``). Summarizes and critiques :person:`Ptolemy's <ptolemy>` *Harmonics* Book III, chapters 3–9: rejecting Ptolemy's poetic/oratorical correlations between musical consonances and the parts or virtues of the rational soul (chaps. 5–6), affirming the natural causal relation between musical modes (*toni*) and human passions (chap. 7) by referencing Kepler's own Book III chap. 15 and Book IV chaps. 1–3 & 7 (circular geometry innate in souls), and beginning the astronomical survey of Book III chaps. 8–9 (the Zodiac and planetary Aspects).
+- **Following Folio** (``0343.rst``): Page 251 (sig. ``Ii2r``) — opens ``Planetarum & fixarum.`` (Note: 1619 catchword ``Pla-`` anticipates ``Planetarum``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 29 prints ``comparisonibus`` (for ``comparationibus``); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``qđ`` -> ``quod``, ``ꝑportionem`` -> ``proportionem``, ``ꝑportiones`` -> ``proportiones``, ``p̄miſi`` -> ``praemisi``, ``ꝑ`` -> ``per``, ``iḡr`` -> ``igitur``.
+  - ``-que`` and ``-us`` contractions: ``ejuſq;`` -> ``ejusque``, ``inq;`` -> ``inque``, ``utri-usq;`` -> ``utriusque``, ``adeòq;`` -> ``adeoque``, ``deniq;`` -> ``denique``, ``Deniq;`` -> ``Denique``, ``Diſtributivāq;`` -> ``Distributivamque``, ``atq;`` -> ``atque``, ``ej⁹dem`` -> ``ejusdem``, ``comparisonib⁹`` -> ``comparisonibus``, ``affectib⁹`` -> ``affectibus``, ``morib⁹`` -> ``moribus``, ``text⁹`` -> ``textus``, ``quib⁹`` -> ``quibus``, ``effect⁹`` -> ``effectus``, ``complex⁹`` -> ``complexus``, ``quaten⁹`` -> ``quatenus``, ``circul⁹`` -> ``circulus``, ``Ptolemæ⁹`` -> ``Ptolemaeus``, ``Aſpectib⁹`` -> ``Aspectibus``.
+  - Nasal macrons: ``reſpōdere`` -> ``respondere``, ``numerū`` -> ``numerum``, ``tamē`` -> ``tamen``, ``quantitatū`` -> ``quantitatum``, ``quātitatum`` -> ``quantitatum``, ``comparātur`` -> ``comparantur``, ``Philosophorū`` -> ``Philosophorum``, ``variorū`` -> ``variorum``, ``tonorū`` -> ``tonorum``, ``materiā`` -> ``materiam``, ``Diſtributivāq;`` -> ``Distributivamque``, ``Digreſsionē`` -> ``Digressionem``, ``inſcriptionē`` -> ``inscriptionem``, ``planarū`` -> ``planarum``, ``Zodiacū`` -> ``Zodiacum``, ``conſonātias`` -> ``consonantias``.
+  - Standard scholarly abbreviations retained: ``sc.``, ``cap.``, ``cap:``, ``lib.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``), ``Iuſtitiam`` -> ``Justitiam``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``neceſſariò``, ``quòd``, ``maximè``, ``concisè``, ``potiùs``, ``malè``, ``operâ``, ``dexterrimè``, ``ſecundùm``, ``cùm``, ``verò``, ``diversimodè``, ``materiâ``, ``ferè``/``geometricè``, ``explicatâ``, ``verè``, ``propriè``, ``abstractè``, ``tantùm``, ``ipsâ``, ``consideratâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``ros`` (healing ``nume-`` from ``0341.rst`` as ``numeros``) and ends mid-phrase ``cum Aspectibus`` (catchword ``Pla-`` leads into ``0343.rst``).

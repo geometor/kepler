@@ -1,7 +1,7 @@
 :type: summary
 :layout: book
 :canonical_id: I.Prop. XXIX
-:order: 27
+:order: 30
 :folio: harmonices_mundi:0036
 
 .. _hm-liber-i-prop_29-summary:

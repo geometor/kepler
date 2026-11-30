@@ -1,0 +1,35 @@
+Folio 0020 (Page 2, Sig. A1v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0019.rst``): Page 1 (sig. ``A1r``) — Liber I Title Page with Proclus Greek epigraph and Upper Austrian crest.
+- **Current Folio** (``0020.rst``): Page 2 (running header ``2   De Figurarum Harmon:``, unsigned verso ``A1v``, catchword ``Verum``). Opens the **Liber I Prooemium** with a woodcut drop-cap ``C``, declaring that the mental distinctions among geometrical entities are unknown in his own age except in :person:`Euclid <euclid>` and :person:`Proclus <proclus>`, and expounding Proclus's Pythagorean-Platonic thesis that figuration (Limit) and proportion bestow an intellectual essence upon quantities.
+- **Following Folio** (``0021.rst``): Page 3 (sig. ``A2r``) — opens ``Verum nostrae aetati``, turning to Kepler's critique of Petrus Ramus's dismissal of Euclid Book X.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 15–19 (anchored at ``Proclus Diadochus`` via ``[#f_proclus_essentia]_``): ``Proclus de intellectua-li eſſentia rerum Geo-metricarū.`` -> ``Proclus de intellectuali essentia rerum Geometricarum.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Drop-Cap ``C``**: Square ornamental foliate-bordered woodcut initial ``C`` (4 lines tall) opening ``Cum a divisionibus circuli``; not extracted into ``0020.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 12 prints ``ſubjecti Geometrici patrem`` (letter transposition for ``partem``); preserved verbatim and annotated via ``[#f_patrem]_``.
+  - Line 45 prints ``undiqua`` at the tight right line margin (truncated ``undiquaque``); preserved verbatim and annotated via ``[#f_undiqua]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Adeòq;`` -> ``Adeoque``, ``ejuſq;`` -> ``eiusque``, ``veterumq;`` -> ``veterumque``, ``unamq̄q;`` -> ``unamquamque``, ``omniaq;`` -> ``omniaque``.
+  - ``com̄entatorem`` -> ``commentatorem``, ``com̄entaria`` -> ``commentaria``, ``tamē`` -> ``tamen``, ``cōprehēdi`` -> ``comprehendi``, ``eſſētia`` -> ``essentia``, ``quātitates`` -> ``quantitates``, ``argumētatione`` -> ``argumentatione``, ``ſolitariū`` -> ``solitarium``, marginal ``Geometricarū`` -> ``Geometricarum``.
+  - ``quiſq̄`` -> ``quisquam``, ``ſeq̄tur`` -> ``sequitur``, ``nunq̄`` -> ``nunquam``, ``q̄`` -> ``qui`` (lines 17, 39), ``p̄`` -> ``per`` (line 22), ``p̄ficitur`` -> ``perficitur``, ``p̄ficiatur`` -> ``perficiatur``, ``ſup̄ficies`` -> ``superficies``, ``p̄p̄`` -> ``propter``, ``n.`` -> ``enim`` (lines 26, 27, 36, 45), ``iḡr`` / ``Iḡr`` -> ``igitur`` / ``Igitur``, ``q̄dem`` -> ``quidem``, ``q̄dam`` -> ``quaedam``.
+  - ``-us`` suspension glyph ``⁹``: ``quaten⁹`` -> ``quatenus``, ``proportionib⁹`` -> ``proportionibus``, ``quantitatib⁹`` -> ``quantitatibus``, ``ej⁹`` -> ``eius``.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*) retained as ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CVm`` -> ``Cum``, ``ejuſq;`` / ``ejus`` -> ``eiusque`` / ``eius``, ``ſubjecti`` -> ``subiecti``, ``hujus`` -> ``huius``, ``junctarum`` -> ``iunctarum``, ``ſententijs`` -> ``sententiis``.
+  - Long-s ``ſ``, e-caudata ``ę``, and ligatures ``æ``/``œ`` normalized (``Proœmium`` -> ``Prooemium``, ``quę`` -> ``quae``); grave/acute/circumflex accents stripped (``Geometricè``, ``ſcientificè``, ``à``, ``Adeòq;``, ``exactè``, ``verò``, ``totâ``, ``theoriâ``, ``facilè``, ``cùm``, ``quàm``, ``divinâ``, ``eâdem``, ``formâ``, ``multò``, ``Eóque``, ``probè``).

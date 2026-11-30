@@ -1,0 +1,23 @@
+:folio: 0180
+:page: 90
+:signature: M1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 90)
+:language: la
+:kind: body
+:status: ok
+
+cerum curta tunica indutum conspicatus esset, [#f_iudicium_cyri]_ pumilum iuxta tunica laxa, censuit commutandas illis esse tunicas, ut cuique quod commodum esset obveniret : Magister cuique suum relinquendum edixit. Quod si procero fuisset iniunctum, ut pumilo aliquid pecuniae solveret, & sic demum permutatio fieret : optime conciliatus fuisset Magister discipulo. Hic Cyrus Geometricam ursit proportionem, admensus corporibus vestes, Magister arithmeticam, possessiones utrique suas tuitus : at tertius ille, respexisset utrumque simul, tam corporum indigentiam, quam copias cuique suas salvas : itaque Harmonicam in sensu Bodini asseruisset proportionem, quippe ex utraque priorum mixtam : harmonicam vero etiam in sensu meo ; quia non dubitaret, alteri quod esset panni superfluum, alteri pecuniam eripere, ut utrique consuleretur : quia commune utriusque commodum comparatur suavitati concentus. Accidere autem dixi, ut interdum Geometrica proportio sit etiam harmonica, ut 1. 2. 4., sicut hic commodum est, ut procerus longam vestem habeat ; interdum vero Arithmetica proportio est etiam Harmonica ut 2. 3. 4. : sicut hic commodum est, ut possessor longae vestis pumilus, retineat quidem suum, sed in pecuniam commutatum, qua rectius uti potest, quam superfluo vestis.
+
+III. Cum gubernandi, rationes omnes complexa sit iustitia, [#f_iustitiae_species]_ ex :person:`Aristotele <aristotle>` allegat partes eius duas, commutativam in aequalitate arithmetica versantem, distributivam in similitudine Geometrica ; Ipse tertiam speciem iustitiae suadet ex utraque priorum conflatam, quae & rerum copiam certis personis viliori precio vendi vult, quam caeteris, & non semper magnis magna distribui ; & sic, utrumque genus iusti violari quadamtenus, si salus universorum id postulet, aut si commodum inde publicum emergat. Non bene conflatur proportio ex speciebus duabus aliis, si utramque peremit. Est igitur applicatio haec meis medietatibus Harmonicis aptior. Ut in numeris 2. 3. 5. nec arithmetica est excessuum aequalitas, nec Geometria [#f_geometria]_ progressio, est tamen inter eos Harmonica.
+
+Huc in fine libri Poetas accommodat, qui Themidis (quae iustitia est) tres fingunt filias Εὐνομίαν, ἐπιείκειαν, εἰρήνην : Leges, Aequitatem, Pacem, quasi trium proportionum Tutelares, Arithmeticae, Geometricae, Harmonicae.
+
+IV. Leges connubiorum, [#f_leges_connubiales]_ praecipuum civitatis vinculum, luculentum exemplum subministrant trium proportionum. Si Patricii patricias ducere iubeantur, plebeii plebeias, Geometrica similitudo est. Sin ius omnibus promiscue connubia vel sorte quaerere, vel forma, opibus, virtute, sine generis respectu, contendere quantum possis, nec ulla conditio vetita : haec erit aequalitas arithmetica. Verum ibi civium animi divelluntur in factiones, hic confunduntur ordines ; utrumque perniciosum Reipub. Suadet igitur Bodinus, Patriciis tenuioribus interdum permittere connubia plebeia opulenta, Plebeiis divitibus patricias inopes. Hoc enim utrique ordini commodum, nobilibus quidem, ut aucti opibus tueantur locum quem obtinent, & foeminae huius ordinis maritentur ; plebi vero, ut patefacto ad honores aditu, virtuti
+
+.. [#f_iudicium_cyri] *Marginalis Kepleri (1619, p. 90)*: Iudicium Cyri pueri.
+.. [#f_iustitiae_species] *Marginalis Kepleri (1619, p. 90)*: Iustitiae species.
+.. [#f_geometria] *Nota diplomatica (1619, p. 90)*: The 1619 Linz print has ``Geometria`` for ``Geometrica`` (*nec Geometrica progressio*).
+.. [#f_leges_connubiales] *Marginalis Kepleri (1619, p. 90)*: Leges connubiales.

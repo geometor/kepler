@@ -1,0 +1,33 @@
+:folio: 0297
+:page: 205
+:signature: Cc3r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_05
+:title: Liber V cap_05 (p. 205)
+:language: la
+:kind: body
+:status: ok
+
+Est igitur in coelo duplici via, & in duobus quasi generibus cantus, expressa scala Musica, seu systema unius Octavae, cum locis omnibus, per quae in Musica traducitur cantus naturalis. Sola in hoc est differentia, quod in sectionibus quidem nostris Harmonicis, utraque via conjunctim incipit ab uno & eodem termino *G* ; hic vero in motibus planetarum, qui prius erat *♮*, jam in Molli genere fit *G*.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0297.g1.png
+      :alt: Archival 1619 woodcut comparing planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205, fol. 0297)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 205, fol. 0297): Scalae harmonicae planetarum (*In motibus caelorum sic* et *Per sectiones Harmonicas sic*) cum chordarum numeris 2160–864.
+
+   .. picture:: 0297.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205, fol. 0297)
+      :caption: Vectorisatio calibrata (0297.g1.svg): Scalae harmonicae in cantu duro et molli cum numeris 2160–864.
+
+Nam sicut in Musica se habet 2160 ad 1800. vel 6 ad 5. sic in illo systemate, quod coelum exprimit, se habent 1728 ad 1440, scilicet etiam ut 6 ad 5. & sic de caeteris plerisque
+
+| 2160 ad 1800. 1620. 1440. 1350. 1080.
+| Ut 1728 ad 1440. 1296. 1152. 1080. 864.
+
+Jam igitur non amplius miraberis, excellentissimum ordinem sonorum seu graduum in systemate vel scala Musica, constitui ab hominibus : cum videas, ipsos hac in re nihil aliud, quam Dei Creatoris simias agere, & ludere veluti drama quoddam ordinationis motuum coelestium.
+
+Verum supest [#f_0297_supest]_ etiam alius modus, quo duplicem intelligamus in coelo scalam Musicam : ubi systema quidem idem, tensio vero gemina concipitur, altera ad aphelium motum Veneris, altera ad perihelium : quia hujus planetae motuum varietas est minimae quantitatis ; ut quae se continet intra magnitudinem Diesios, Concinni minimi. Et aphelia quidem tensio, ut supra, habet aphelios motus Saturni, Telluris, Veneris, & fere Jovis, in *G. e. ♮*, perihelios vero Martis & fere Saturni, & ut prima fronte apparet, etiam Mercurii, in *c. e. ♮*: perihelia contra tensio locum dat etiam apheliis Martis, Mercurii, & fere Jovis, peri-
+
+.. [#f_0297_supest] *Nota diplomatica (1619, p. 205)*: The 1619 Linz print omits ``r`` (or an ``er`` suspension), setting ``supest`` for ``superest``; preserved verbatim.

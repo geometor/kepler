@@ -1,0 +1,24 @@
+:folio: 0181
+:page: 91
+:signature: M2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 91)
+:language: la
+:kind: body
+:status: ok
+
+dent operam ; denique Reip. ipsi, ut Ordines mutua sese charitate complectantur.
+
+Rursum hic peremit Geometricam Analogiam, ut Harmonicam efficeret, neque tamen eam ad meram aequalitatem Arithmeticae progressionis redegit. Ut si 1. 3. 9. Geometrica perimatur, fiatque 1. 3. 8. quantum hic recessum est ab 1. 3. 9. tantum illic derogatum patriciis : & quantum in 1. 3. 8. quorum excessus 2. 5. (cum prius essent 2. 6.) accessimus ad progressionem arithmeticam 1. 3. 5. (quia horum excessus 2. 2. aequales) tantum illic datum plebi : ut in numeris quidem Concordantia constitueretur inter 1. 3. 8. in Rep. vero concordia inter Patritios & plebem, manente tamen distinctione ordinum. Haec commutatio 1. 9. in 1. 8. occurret libro V. etiam in coelo ipso.
+
+V. Inepta est Arithmetica aequalitas in Symposiis, [#f_lex_symposiorum]_ si promiscue omnes accumbant, nulla sexus, conditionis, aetatis, habita ratione : insulsa vicissim mera similitudo Geometrica. Nam si docti tantum doctis iungantur, quid proderunt imperitis? si foeminae solis foeminis, quae voluptas? si clamosi clamosis ; quis author iis modestiae? At si neque caecam aequalitatem admittas, neque morosam similitudinem, sed misceas utramque, modice tamen, & cum iudicio rationis, proportio erit harmonica : Efficies enim, ut Senes iuvenum, Viri foeminarum aspectu gaudeant, iuvenes prudentia senum, foeminae virorum authoritate regantur, tetricos urbani excitent, vicissimque & vereantur, nec in scurrilitatem sese profundant. Rursum haec non compositio est integrarum specierum. sed violatio nonnulla, ut Harmonica existat.
+
+VI. Ad arithmeticam pertinet aequalitatem, quod antiquitus Patres cum plebe promiscuo consessu ludos spectare soliti ; [#f_consessus_ludis]_ ad geometricam proportionem, quod postea Patres a plebe seiuncti. Hoc quidem sic est, si solos ludos consideres. At si universa Reip: commoda uno mentis complexu teneas ; cum ex iis plurima Patribus vindicata fuerint ratione geometrica, populo secluso ; pertinuit equidem haec ipsa in ludis, utriusque ordinis exaequatio, ad contemperationem illam, sensu Bodini harmonicam totius gubernandi formae : quippe qua & plebs deliniebatur, ut pueri solent rebus leviculis, adque diligendos Ordines superiores invitabatur, neque quicquam derogabatur dignitati ordinum. Quadrat etiam ad meas Medietates, quatenus proportio non tenetur, ut teneatur concordia. Prius in certis personis Ordinum, derogabatur Analogiae, nunc in certis praemiis.
+
+VII. Amicitias animat harmonica contemperatio. [#f_amicitia]_ Quod enim est in proportione Concordantia, hoc est in totius humanae vitae ambitu Amor, qui fundamentum est Amicitiae. Quod si mera aequalitas officiorum inducitur, lege arithmetica, nulla erit nisi inter aequales amicitia : et si inter inaequales mera & exquisita similitudo Officiorum Geometrica : neutrobique amicitia erit, sed ibi perpetua negociatio nundinatioque officiorum, commodi sui causa ; hic necessaria Patroni & Clientis consociatio, nulla Amoris demonstrandi libertas, nihil spontaneum. Amicitia etsi consistere cum crebris iniuriis non potest, leges tamen respuit, omniaque ad sobrium & sanum Amoris arbitrium refert, nunc ae-
+
+.. [#f_lex_symposiorum] *Marginalis Kepleri (1619, p. 91)*: Lex Symposiorum.
+.. [#f_consessus_ludis] *Marginalis Kepleri (1619, p. 91)*: Consessus in ludis.
+.. [#f_amicitia] *Marginalis Kepleri (1619, p. 91)*: Amicitia.

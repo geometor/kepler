@@ -1,0 +1,38 @@
+Folio 0068 (Page 50, Sig. G1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0067.rst``): Page 49 (Sig. ``G1r``) — ends Def. X *Nota* at ``cetera omnes imperfecta sunt.`` (catchword ``XI. De-``).
+- **Current Folio** (``0068.rst``): Page 50 (running header ``50   De Figurarum Harmon:``, unsigned verso ``G1v``, italic catchword ``tunc``). Completes the Definitions block (**Definitions XI–XIII**: semi-solid, congruent, and incongruent plane figures, excluding heptagonal prisms/antiprisms and the 15-gon), then splits via ``.. unit-break::`` across **Propositions XIV, XV, and XVI** (opening the proof of Prop. XVI on the 4-right-angle threshold).
+- **Following Folio** (``0069.rst``): Page 51 (Sig. ``G2r``) — completes the proof of Prop. XVI (``tunc...``) and presents Propositions XVII, XVIII, and the opening of Proposition XIX.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin beside line 4 of the Def. XIII *Nota* (``gura disciformis & planae similis...``): ``A. B.`` (pointing directly to the adjacent sentence ``Vide in figura ex aere fol. 53. seq. literas A. B.``). Logged here rather than as a bottom RST footnote because ``0068.rst`` contains three ``.. unit-break::`` directives and ``assemble.py`` attaches file-bottom footnotes exclusively to the trailing segment (``prop_16``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundaries (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/definitiones`` (Defs. XI–XIII).
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_14`` before ``XIV. PROPOSITIO.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_15`` before ``XV. PROPOSITIO.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_16`` before ``XVI. PROPOSITIO.``
+- **Emended 1619 Compositor's Transposition**:
+  - Prop. XVI enunciation, lines 1–2 print ``ANulorum, in plano congruentium, summa semper est 4 rectorum, / gnunquam major:`` (the ``g`` of ``Angulorum`` dropped into the start of line 2 before ``nunquam``); emended to ``Angulorum, ... nunquam major:``.
+- **1619 Forms Preserved**:
+  - Def. XI prints ``tueans`` (active-participial variant for deponent ``tuens``); preserved faithfully.
+  - Def. XIII prints ``sphaerico inscriptilem`` (dative of *sphaericus*, sc. *corpori* or *superficiei*, where Frisch prints ``sphaerae``); preserved faithfully from the 1619 scan.
+  - Note that in the 1619 print of Liber II, proposition enunciations (XIV–XVI) are set in upright Roman type with two-line display capitals, while their demonstrations are set in italic type; preserved faithfully here.
+- **Expanded Abbreviations (1619 Print)**:
+  - Def. XI, line 2: ``congruētia`` → ``congruentia``.
+  - Def. XIII *Nota*, line 3: ``fitq;`` → ``fitque``.
+  - Prop. XIV: ``planorū`` → ``planorum``; ``congruūt.`` → ``congruunt.``; ``quanticunq;`` → ``quanticunque``.
+  - Prop. XV: ``congruerēt`` → ``congruerent``; ``nihilq;`` → ``nihilque``; ``ap.`` (*apud*) retained.
+  - Prop. XVI: ``sum̄â`` → ``summa``; ``n.`` → ``enim`` (standard Neo-Latin abbreviation in Kepler); ``sternūt`` → ``sternunt``; ``aßurgūt`` → ``assurgunt``; ``relinquūt`` → ``relinquunt``; ``sc.`` (*scilicet*) retained.
+- **1619 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßurgūt`` → ``assurgunt``), ``ij`` → ``ii`` (``alijs`` → ``aliis``), ligatures ``æ`` → ``ae`` (``quæ``, ``quintæ``, ``cætero``, ``præscripta``, ``Figuræ``, ``Planæ``, ``congruæ``, ``Incongruæ``, ``inscriptæ``, ``sphærico``, ``suæ``, ``planæ``, ``sphæroides``, ``figurâ``, ``ære``, ``æquat``), two-line display capitals (``SEmisolida``, ``FIgurae``, ``INcongruae``, ``ANgulorum``), and stripped early-modern grave/circumflex diacritics (``cùm``, ``planè``, ``tantùm``, ``circumcircà``, ``omninò``, ``verò``, ``figurâ``, ``quòd``, ``quàm``, ``contrà``, ``sum̄â``, ``ergò``).
+- **Cross-Folio Continuity**: Ends mid-sentence inside the Prop. XVI italic demonstration at ``quando sc. sunt minores 4 rectis,*`` (catchword ``tunc``), continuing seamlessly into ``0069.rst`` (p. 51).

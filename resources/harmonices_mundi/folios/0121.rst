@@ -1,0 +1,26 @@
+:folio: 0121
+:page: 31
+:signature: D4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_03
+:title: Liber III cap_03 end & cap_04 start (p. 31)
+:language: la
+:kind: body
+:status: ok
+
+sciri promiscue est impossibile : neque numeri ulla vis esse potest, quatenus ut numerans consideratur ; neque etiam origo hujus Trinitatis immediate est ab essentia divina, per causationem exemplarem ; cum apparuerit supra, componi causam rei ex principiis explicatis, quae nequaquam intendunt numerum aliquem vocum per se ; sed quae voces ipsas inter se singulas singulis coaptantia harmonice, & sic quasi aliud agentia per accidens efficiunt aliquid simile divinis, propter eundem numerum: quod idem etiam in plurimis rebus aliis frequenter contingit.
+
+Breviter, Numerus hic ternarius non est efficiens causa Harmoniarum, sed effectus ipsius, seu effectae harmoniae comes ; Non informat harmonias, sed est formae resplendescentia ; Non est materia vocum harmonicarum, sed est soboles procreata ex materiali necessitate : Non est finis οὗ ἕνεκα, sed est extremitas operis ; denique nihil est de re ipsa Harmonica, sed est Ens rationis secundarium, & mentis conceptus, secundae intentionis. Nihilo magis enim est quaerendum, cur voces solum ternae consonent harmonice, quarta & omnes aliae per duplae proportionis consonantiam redeant quodammodo in idem: quam cur sex tantum bigae sint in qualibet Octava, senae consonantiarum triplicium formae. Ut enim Senarius iste non est a sex diebus creationis; sic neque ille Ternarius est propter Trinitatem personarum in Deitate. Sed cum sit Ternarius communis rebus divinis & mundanis : ubicunque is occurrit; superveniens mens humana, causarum ignara, conspirationem hanc miratur.
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_04
+
+CAPUT IV.
+=========
+
+De ortu concinnorum intervallorum quae Consonis minora sunt.
+------------------------------------------------------------
+
+Cum sensus testetur, Ex chordis aequaliter tensis, illarum sonitus esse graviores, quae sunt longiores, illarum acutiores, quae breviores : hinc voces istae junctae *Acutum & Grave*, [#f_0121_m1]_ differentiae sunt Harmonices propriae. Nam singulae quidem seorsim aliarum singularum sunt scientiarum : in quibus copulantur cum oppositis aliis; Acutum cum Obtuso, in Geometria; Grave cum Levi, in Physica. Et aliter, Acutum in Mechanicis sonat subtile & penetrans; Grave in sensualibus sumitur de odoribus, qui, ut gravia pondera, ob quandam magnitudinem, sunt minus tolerabiles. At junctae *Acutum & Grave*, interque se oppositae, non nisi de vocibus accipiuntur. Retinent tamen aliquid de pristino significatu. Nam ut in Geometria Acutum est minus Obtuso, sic etiam in Harmonice, vox acuta sonat parvam, eoque penetrantem & altam, idiotismo Teutonico, & volitantem quasi in sublimi, propter quandam levitatem. Et ut in Physica Gravia habent magnum pondus, Levia parvum: sic etiam hic, Gravis vox sonat magnam: utque Gravia in libra fundum & inferiora petunt, levia in altum exsiliunt ; sic etiam in Harmonice, vox gravis propter magnitudinem reputatur pro ponderosa, eoque inferiori seu profunda (*bassa.*) ; vox acuta, uti dictum, pro alta.
+
+.. [#f_0121_m1] *Marginalis (1619, p. 31)*: Quid Grave? Quid Acutum? Quid Profundum? Quid Altum?

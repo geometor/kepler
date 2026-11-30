@@ -1,0 +1,18 @@
+:folio: 0104
+:page: 14
+:signature: B3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III Caput I (p. 14)
+:language: la
+:kind: body
+:status: ok
+
+Dei imagines, proportionibus iis: sed utuntur etiam iisdem pro legibus ad peragenda sua munia proportionesque easdem in motibus suorum corporum, qua licet, exprimendas. Exempla luculenta duo proferent libri sequentes, unum ipsius Dei Creatoris, qui proportionibus harmonicis dispertitus est motus coelorum; alterum Animae illius, quam Naturam sublunarem dicere solemus, cientis Meteora ad praescriptum proportionum, quae occurrunt in Radiationibus Astrorum. Tertium igitur & huius libri proprium exemplum esto Animae humanae, adeoque & pecudum quadamtenus. Illae enim perceptis proportionibus Vocum harmonicis gaudent, non harmonicis tristantur; a quibus Animae affectibus illae (Harmonicae) Consonantiae indigetantur, hae (non harmonicae) Dissonantiae. Quod si accesserit etiam altera proportio harmonica, vocum sonorumque longorum & brevium, causa temporis; tunc illae corpora sua saltationibus, linguas pronunciationibus ad easdem leges movent: huc opifices Malleorum ictus, huc milites gressum accommodant; vivunt omnia, durantibus Harmoniis, torpescunt iisdem disturbatis.
+
+Haec & similia, Consilii sint, Instinctusve, hoc est Mentis opus: an etiam Naturae Elementorum, Materiaeque necessitate fiat, ut temperies sensibus commoda nulla possit esse; nisi quae constet proportionibus figurarum harmonicis; id varie disputatum fuit a philosophis: quaerentibus omnibus, unde existat illa suavitas, quae auribus allabitur ex proportione vocum, qua suavitate Consonantias definimus. Qui ad Materiam & Motum Elementorum inclinant, exemplum afferunt hoc, per se quidem sane quam mirabile, quod Chorda pulsata [#f_exper_chordis]_ chordam aliam non pulsatam secum in sonitum trahit, si tensa fuerit sibi consone, dissone tensam immotam relinquit. Hoc cum non possit ullius Mentis ministerio fieri, quia sonus, hoc causatus, Mentem aut intellectum non habet; sequitur ut id contemperatione motuum fieri dicamus. Sonus enim Chordae, habet acumen vel gravitatem, a celeritate vel tarditate vibrationis, qua tota chordae longitudo libera vibratur; nec insunt hae sonorum differentiae primo & immediate in ipsa longitudine vel brevitate; sed secundario, quia scilicet cum longitudine diminuta tarditas vibrationis diminuitur, celeritas augetur. Inde est, quod manente eadem chordae longitudine libera, tensio ipsa sonum acuit, quia minus laxam chordam relinquens, diminuit etiam spacium; per quod illa reciproco motu vibrari possit.
+
+Cum igitur duarum chordarum fuerit eadem tensio, sic ut unisonum reddere possint, tunc sonus unius, id est species immateriata corporis chordae, constitutae in vibratione, delapsa a sua chorda, ferit chordam alteram; sicut si quis boatum edat versus Chelyn, aut aliud cavum; eo boatu percutit id cavum, facitque resonare chordas eius omnes: ferit autem illa vibrationis species chordam alteram eodem rhythmo celeritatis, quo movetur & haec, quia aeque tensa; ut ita singuli ictus (in quos vibratio divisa esse intelligitur) in singulas per-
+
+.. [#f_exper_chordis] *Marginalis Kepleri (1619, Liber III p. 14)*: Experimentum mirabile in chordis.

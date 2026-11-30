@@ -1,0 +1,37 @@
+Folio 0335 (Page 243, Sig. Hh2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0334.rst``): Page 242 (sig. ``Hh1v``, catchword ``rum ge-``) — ends mid-word ``binorum vicino-`` in the second member of **IL. Epiphonema.**
+- **Current Folio** (``0335.rst``): Page 243 (running header ``HARMONICIS LIB. V.   243``, signature ``Hh 2``, catchword ``CAPUT``). Completes **IL. Epiphonema.** and closes **Caput IX** with Kepler's celebrated solemn prayer of thanksgiving to the Father of Lights (*O qui lumine Naturae desiderium in nobis promoves luminis Gratiae...*), tapered into an inverted pyramid (*cul-de-lampe*) at the foot of the page.
+- **Following Folio** (``0336.rst``): Page 244 (sig. ``Hh2v``) — opens **CAPUT X. Epilogus de Sole, coniecturalis.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Inverted Pyramid (*Cul-de-Lampe*)**: Final two lines of the prayer (``marum saluti cedant, nec ei ullatenus obsint, propitius`` / ``efficere digneris.``) taper symmetrically to the bottom center above signature ``Hh 2``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 36 prints ``in volutabro peſcatorum`` (long-s ``ſ`` mispicked for ``c`` in ``peccatorum``); preserved verbatim as ``pescatorum`` and annotated via ``[#f_0335_n1]_``.
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_09/la.rst``)**:
+  - Line 6 prints genitive ``non bigæ propositæ,`` (``bigae``, correcting ``biga`` in ``cap_09/la.rst``).
+  - Line 8 prints ``Jovis`` with ``J``, whereas lines 10, 11, and 22 print ``Iovem``, ``Iovi``, ``Iove``, ``Iovis`` with italic capital ``I``; preserved faithfully.
+  - Line 24 prints polytonic Greek ``ἐπιπεφωνήσθω`` using 17th-century ``ἐπι`` and ``σθ`` ligatures; transcribed cleanly as ``ἐπιπεφωνήσθω``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``quiq;`` -> ``quique``, ``utrarumq;`` -> ``utrarumque``, ``Neq;`` -> ``Neque``, ``eæq;`` -> ``eaeque``, ``undiquaq;`` -> ``undiquaque``.
+  - ``iḡr`` -> ``igitur`` (line 24).
+  - Standard scholarly abbreviation retained: ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``ingenij`` -> ``ingenii``, ``consilijs`` -> ``consiliis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``quàm``, ``Potiùs``, ``à``, ``quodammodò``, ``Minùs``, ``valdè``, ``quâ``, ``aliquâ``, ``unâ``, ``verò``, ``ferè``, ``perpetuò``, ``unicâ``, ``tabulâ``, ``facturâ``, ``tuâ``, ``emendatissimè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``rum`` (healing ``vicino-`` from ``0334.rst`` as ``vicinorum``) and closes **Caput IX** cleanly at ``efficere digneris.`` (catchword ``CAPUT`` leads into **CAPUT X.** on ``0336.rst``).

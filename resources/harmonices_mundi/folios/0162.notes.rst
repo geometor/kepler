@@ -1,0 +1,40 @@
+Folio 0162 (Page 72, Sig. I4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0161.rst``): Page 71 (sig. ``I4r``, catchword ``Hoc``) — completes Order ``III.`` and the fivefold articulation of contiguous tones.
+- **Current Folio** (``0162.rst``): Page 72 (running header ``72   HARMONICIS LIB. III.`` — irregular recto header printed on a verso page instead of ``DE PROPORTIONIBUS``; left-margin running chapter mark ``CAP. XIV.``, unsigned verso ``I4v``, catchword ``Nihil``). Tallies the 10 ``vel`` variants raising the count to 24 species and, when combined with the three *Diatessaron* placements (``τονὴ & πεττεία``), to 72 finite modes (summarized as ``3``, ``14``, ``24``, or ``72``); then begins reconciling the eight Ecclesiastical Modes (*Dorius*, *Hypodorius*, *Phrygius*, *Hypophrygius*) with his principles using the standard mnemonic Latin incipits (*Adam primus Homo*, *Noe secundus*, *Tertius Abraham*, *Quatuor Evangelista*).
+- **Following Folio** (``0163.rst``): Page 73 (sig. ``K1r``) — opens ``Nihil manifestius quam hos duos Generis duri``, continuing the Ecclesiastical Modes through Modes V–VIII and adding a long right-margin gloss on the three senses of modal *altitudo*.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 1: ``CAP. XIV.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **Five Unextracted 5-Line Musical Staves**: None are registered in a ``0162.json`` manifest; all are documented via footnotes ``[#f_0162_staff1]_``, ``[#f_0162_hypod]_``, ``[#f_0162_sceleta12]_``, and ``[#f_0162_staff3]_`` without referencing non-existent ``.g*.png`` files:
+  1. Full-width bass-clef staff splitting paragraph 2: three 4-note octave skeletons showing the *Diatessaron* in bottom, middle, and top positions.
+  2. Full-width treble/G-clef staff (with flat) under *I. Dorius* | *I. Hypodorius*: traditional chant formulas for *Adam primus Homo.* and *Noe secundus.*.
+  3. Left-flanking small bass-clef staff (with flat) beside paragraph 5: Mode I octave skeleton.
+  4. Right-flanking small bass-clef staff (with flat) beside paragraph 5: Mode II octave skeleton.
+  5. Full-width alto-clef staff under *Tertius vulgaris Phrygius* | *Quartus vulgaris Hypophrygius.*: traditional chant formulas for *Tertius Abraham.* and *Quatuor Evangelista.*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Bibliographic & Print Quirks Preserved**:
+  - Verso page 72 carries the recto running header ``HARMONICIS LIB. III.`` instead of ``DE PROPORTIONIBUS``.
+  - Paragraph 1 ends with a printed comma after ``*vel*,`` (preserved verbatim).
+  - Heading for Mode II prints ``I. Hypodorius`` (repeating ``I.`` instead of ``II.``); mnemonic caption for Mode IV prints singular ``Quatuor Evangelista.``. Both preserved verbatim and noted in footnotes.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``deniq;`` -> ``denique``, ``plerumq;`` -> ``plerumque``, ``utcunq;`` -> ``utcunque``, ``quacunq;`` -> ``quacunque``, ``erantq;`` -> ``erantque``.
+  - ``-us`` suspension ``⁹`` in ``diſcriminib⁹`` -> ``discriminibus``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Vocalic ``v`` -> ``u``: ``vt`` -> ``ut``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``principijs`` -> ``principiis``); Latin grave/circumflex diacritics stripped (``verò``, ``primâ``, ``ergò``, ``potiſſimùm``, ``ideò``, ``cùm``, ``omninò``, ``ſummâ``, ``ipſâ``, ``à``, ``altâ``, ``profundâ``, ``tantùm``, ``quàm``, ``merâ``, ``quòd``).
+  - Polytonic Greek ``τονὴ & πεττεία`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens cleanly with ``Hoc pacto`` and closes after the Mode III–IV chant staff (catchword ``Nihil`` introducing ``Nihil manifestius`` on ``0163.rst``).

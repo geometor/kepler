@@ -1,0 +1,31 @@
+Folio 0306 (Page 214, Sig. Dd3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0305.rst``): Page 213 (unsigned recto ``Dd3r``) — concludes **Liber V, Caput VIII** cleanly at ``nunc Eccentricitatum causas.`` with catchword ``CAP.``.
+- **Current Folio** (``0306.rst``): Page 214 (running header ``214   DE MOTIBUS PLANETARUM``, unsigned verso ``Dd3v``, catchword ``Christi``). Opens **Liber V, Caput IX** (*Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus.*) — the monumental axiomatic climax of *Harmonices Mundi* — declaring that the Creator united the five regular solids (governing orbital intervals) with the harmonic proportions generated from constructible plane polygons (governing eccentricities and apparent motions) into a single celestial Archetype, and opening Kepler's solemn prayer for divine illumination and Christian concord as he sets out the axiomatic *stoecheiosis*.
+- **Following Folio** (``0307.rst``): Page 215 (unsigned recto ``Dd4r``) — opens mid-sentence ``Christi habent, non optabunt tantum, sed & factis exprimere ;``, concluding Kepler's prayer and launching *Rationes priores* with Axioms I–II and Proposition III.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Display Drop-Cap ``C``**: Plain 2-line roman initial ``C`` followed by small-cap ``V`` in ``CVm igitur videamus``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Primary Witness Restorations (1619 Print vs. Secondary Editions)**:
+  - Line 18 of paragraph 1 clearly prints passive ``continerentur :`` (``Eccentricitatum in singulis orbibus mensurae ... continerentur :``; altered to active ``continerent:`` in secondary editions); restored verbatim.
+  - Final line ends with ``qui spiritum`` (with ``Christi`` set as the bottom catchword and opening line 1 of ``0307.png`` as ``Christi habent``; secondary ``docsrc`` had shifted ``Christi`` onto p. 214).
+- **Orthographic & Typographic Regularizations**:
+  - Display ``CAPVT IX.`` -> ``CAPUT IX.``, ``CVm`` -> ``Cum``.
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``filij`` -> ``filii``), ``æ``/``œ`` -> ``ae``/``oe`` (including ``ſtœcheioſin`` -> ``stoecheiosin``); Latin grave/acute/circumflex accents stripped (``temerè``, ``cùm``, ``multò``, ``minùs``, ``verò``, ``minimè``, ``potiſſimùm``, ``quâque``, ``figurâ``, ``quâ``, ``eâque``, ``impediatquè``, ``à``).
+  - Preserved 1619 Renaissance Latin orthography ``negocium`` and ``Author`` verbatim.
+- **Cross-Folio Boundary**: Opens cleanly at the top with ``CAPUT IX.`` and closes mid-sentence ``quod mecum omnes, qui spiritum`` (catchword ``Christi`` introducing ``Christi habent, non optabunt`` on ``0307.rst``).

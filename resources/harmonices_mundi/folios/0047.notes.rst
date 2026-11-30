@@ -1,0 +1,37 @@
+Folio 0047 (Page 29, Sig. D3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0046.rst``): Page 28 — concludes **Prop. XLI** (catchword ``XLII``).
+- **Current Folio** (``0047.rst``): Page 29 (running header ``DEMONSTRATIONE. LIB. I.   29``, printed lowercase signature ``d 3`` = ``D3r``, catchword ``minores``). Opens **XLII. Propositio.** (*Pentagon and Pentagram*), constructing the pentagon directly from the golden triangle, presenting Kepler's simplified geometric proof of Euclid XIII.10 (the square on the pentagon side equals the sum of the squares on the hexagon and decagon sides), accompanied by the pentagram woodcut and three printed marginal notes.
+- **Following Folio** (``0048.rst``): Page 30 [impr. 50] — opens italic ``*minores sunt junctis potentiis DA, AB...*`` completing **Prop. XLII**, followed by **Prop. XLIII** (areas of decagon & pentagon, and the 20-gon).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside ll. 7–8 (anchored via ``[#f_0047_m1]_``): ``Ut hic FB: BH crura, FH basis.`` (printed across three lines ``Ut hic FB: / BH crura, / FH basis.``).
+- Right margin, beside ll. 12–13 (anchored via ``[#f_0047_m2]_``): ``Ut hic FDB super FB & BKH super BH.`` (printed across four lines ``Ut hic FDB / super FB & / BKH super / BH.``).
+- Right margin, beside the pentagram woodcut (anchored via ``[#f_0047_m3]_``): ``Pone O ubi DH, FK & AG se mutuo secant.`` (printed across four lines ``Pone O ubi / DH, FK & / AG se mu- / tuò secant.``), supplying the point ``O`` omitted from the woodcut block.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Mid-right woodcut (beside Prop. XLII demonstration, ll. 24–37)**:
+  - **Geometry**: Circle centered at ``A``, inscribed regular pentagon ``BDFHK`` (solid perimeter), inscribed regular star pentagram ``{5/2}`` ``BFKDHB`` (solid internal star chords), dashed vertical diameter ``BG`` (cutting chords ``DL`` at ``S`` and ``DK`` at ``R``), dashed diameter ``DI``, plus chords ``DL``, ``DK``, ``KS``, ``AK``.
+  - **Printed labels**: Exterior around circumference clockwise from top: ``B``, ``L``, ``K``, ``I``, ``H``, ``G``, ``F``, ``D``. Interior along vertical diameter ``BG``: ``S``, ``R``, ``A``. (Point ``O``, where ``DH``, ``FK``, and ``AG`` intersect, is supplied by marginal note ``[#f_0047_m3]_``.)
+  - **Status**: Unextracted 1619 woodcut (no ``0047.g1.png`` / ``0047.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography & Drop-Cap**:
+  - Heading ``XLII. Propositio.`` in Roman display; enunciation opens with drop-cap ``L`` + small-cap ``A`` (``L`` + ``Atera`` → ``Latera``); demonstration in italic.
+- **1619 Print Readings**:
+  - Line 14 prints ``facilima`` (single ``l``, preserved).
+  - Line 43: initial ``D`` of ``DB`` at left margin is slightly cropped/worn in the scan; geometrically and textually certain ``DB``.
+- **Expanded Abbreviations & Regularizations**:
+  - ``eiq;`` → ``eique`` (l. 6), ``duob'`` → ``duobus`` (l. 7), ``ejusq;`` → ``ejusque`` (ll. 9, 10), ``eoq;`` → ``eoque`` (l. 10–11), ``lineaq;`` → ``lineaque`` (l. 16), ``Pentagon'`` → ``Pentagonus`` (l. 17), ``Tertij`` → ``Tertii`` (l. 30), ``igr`` (macron) → ``igitur`` (l. 37), ``utramq;`` → ``utramque`` (l. 39), ``ijsdem`` → ``iisdem`` (l. 42).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``quàm``, ``propositâ``, ``verò``, ``factâ``, ``totâ``, ``captûs``, ``hîc``, ``Ergò``, ``mutuò``).
+- **Cross-Folio Continuity**: Ends mid-sentence in italic ``*Junctae igitur potentiae DR, RB*`` (catchword ``minores``), joining ``*minores sunt junctis potentiis DA, AB...*`` on ``0048.rst``.

@@ -1,0 +1,32 @@
+Folio 0101 (Liber III, Page 11, Sig. B2r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0100.rst``): Liber III, Page 10 (sig. ``B1v``, catchword ``AXIO-``) — opens *Caput I* with the three foundational definitions.
+- **Current Folio** (``0101.rst``): Liber III, Page 11 (running header ``HARMONICIS LIB. III.   11``, signed ``B 2``, catchword ``Hoc``). Presents **Axioma I** (sides of constructible radical polygons cut off consonant arcs of the circle), its **Corollarium** (infinitely many consonances exist in the abstract; human hearing rather than Pythagorean numbers sets practical limits), **Axioma II** (degree of consonance tracks degree of geometric constructibility), and **Axioma III** (indemonstrable figures and improperly demonstrable/incongruent figures such as the 15-gon yield dissonant arcs).
+- **Following Folio** (``0102.rst``): Liber III, Page 12 (sig. ``B2v``) — opens with the italicized scholium to Axioma III (``*Hoc axioma absolvet...*``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Readings Restored Against Earlier Transcripts**:
+  - In the *Corollarium* to Axioma I, the 1619 print sets the explanatory passage from ``*Nondum autem...*`` onward in italics and includes the crucial word ``abstractis`` (``Harmonicis intervallis abstractis tantum accidentaria``), omitted in earlier secondary transcripts.
+  - In *Axioma III*, the 1619 print includes the full clause ``Vel pro defectu demonstrationis propriae, accerse ex Lib. II. defectum congruentiae:`` (omitted in earlier secondary transcripts) and terminates the page with a trailing comma after ``Quindecangulum,`` (preserved verbatim).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``Stellarumq;`` -> ``Stellarumque``, ``utroq;`` -> ``utroque``.
+  - Standard citation abbreviations ``lib. I.`` and ``Lib. II.`` preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u`` (``vt`` -> ``ut`` throughout, ``vno`` -> ``uno``, ``vfurpabitur`` -> ``usurpabitur``); ``j`` -> ``i`` (``jam`` -> ``iam``, ``cujus`` -> ``cuius``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized (``cœleſtibus`` -> ``coelestibus``, ``cæteras`` -> ``caeteras``); grave/circumflex accents stripped (``à``, ``tantùm``, ``cùm``, ``porrò``, ``verò``, ``causâ``).

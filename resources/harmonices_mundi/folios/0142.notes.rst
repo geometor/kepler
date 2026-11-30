@@ -1,0 +1,40 @@
+Folio 0142 (Page 52, Sig. G2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0141.rst``): Page 51 (sig. ``G2r``) — explains the need for clef letters and the paleography of the C-clef, ending mid-sentence ``quasi principium`` (catchword ``Scalae``).
+- **Current Folio** (``0142.rst``): Page 52 (running header ``52   De Proportionibus``, shoulder heading ``CAP. IX.``, unsigned verso ``G2v``, catchword ``gram-``). Explains the origins and musical uses of the remaining clef and accidental letters: *F* (deriving the bass F-clef from lowercase Greek ``γ`` plus two dots = Digamma ``Γ``), *G* (deriving *Gammut* from Greek ``Γ ut``), flat *b* (and its secondary *Fa* semitone abuse), natural/sharp *h* / ``♮`` / ``♯`` / ``※`` (*diaschisma*, citing Vincenzo Galilei), and the German keyboard convention of raised black keys (*nigra colore*) marked with tailed pitch letters (*fe, ge, ce, de*).
+- **Following Folio** (``0143.rst``): Page 53 (sig. ``G3r``) — opens mid-word ``grammatis exprimuntur.`` (completing ``dia-`` as ``diagrammatis``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. IX.``
+- Left margin, beside paragraph 2 lines 2–5 (anchored at ``literae *F.*`` via ``[#f_0142_m1]_``): ``De litera f.`` followed directly by a miniature 5-line bass F-clef staff woodcut.
+- Left margin, beside paragraph 3 line 1 (anchored at ``Tertia est *G*,`` via ``[#f_0142_m2]_``): ``De litera g.``
+- Left margin, beside paragraph 4 line 1 (anchored at ``Sed & *b.*`` via ``[#f_0142_m3]_``): ``De litera b.``
+- Left margin, beside paragraph 5 line 1 (anchored at ``litera *h.*`` via ``[#f_0142_m4]_``): ``De litera h.`` (printed with German blackletter ``h`` for B-natural).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Left-Margin Miniature F-Clef Staff** (beneath ``De litera f.``, beside paragraph 2 lines 3–5): Miniature 5-line staff illustrating the bass F-clef (*semicirculo recurvo cum duobus juxta punctis*). Not extracted into ``0142.json``.
+- **Inline Musical Accidental Glyphs** (paragraph 5, lines 3–4): Square *b quadratum* natural ``♮``, slender diagonal sharp-cross ``♯``, and ornate 4-dot St. Andrew's-cross sharp ``※``; also German blackletter ``h`` throughout paragraphs 5–6 and tailed/caudate pitch letters (*f_e, g_e, c_e, d_e* — printed as ``f, g, c, d`` with a small curved tail/loop attached to denote ``fis, gis, cis, dis``) rendered as ``fe, ge, ce, de``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Restorations from 1619 Scan**:
+  - Paragraph 5, line 5 prints ``Græca vox diaſchiſma`` in **Roman Latin letters** (not Greek script); preserved verbatim as ``diaschisma``.
+  - Paragraph 6, lines 5–6 print ``& ni-gra colore ;`` (nominative feminine plural agreeing with ``Claves``, with ``colore`` as ablative of respect); restored verbatim (secondary text previously altered ``nigra`` to ``nigro``).
+  - Paragraph 6, line 9 clearly prints ``ſed inter *f fe. g ge. c ce.* eſt limma, & inter *b h.* dieſis,`` (restoring the tailed ``fe.`` that secondary text had corrupted to ``f. e.``).
+- **Cross-Folio Hyphen Preserved**: Last line ends mid-word ``dia-`` (catchword ``gram-``), joining ``grammatis`` on ``0143.rst`` as ``diagrammatis``.
+- **Greek Characters Preserved**: Paragraph 2 prints lowercase ``γ`` and capital ``Γ`` (twice); paragraph 3 prints ``Γ`` before ``*ut*``.
+- **Preserved 1619 Readings**: Retained ``ceptam`` (paragraph 1, line 3), ``molliscantus`` (paragraph 4, line 1, one word), and ``Vincentius Galilaeus`` / ``Galilaeus`` (Vincenzo Galilei, intentionally untagged against ``persons.json``).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``locū`` -> ``locum``, ``utrâq;`` -> ``utraque``, ``ſūt`` -> ``sunt``, ``etiā`` -> ``etiam``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``, ``ſemitonij`` -> ``semitonii``, ``Manubrijs`` -> ``Manubriis``, ``ſemitonijs`` -> ``semitoniis``), and Latin grave/circumflex diacritics (``propriè``, ``Cùm``, ``verò``, ``plurimùm``, ``genuinâ``, ``ſuâ``, ``notâ``, ``priuſquàm``, ``à``, ``utrâq;``, ``lineâ``, ``verùm``, ``Contrà``, ``extraordinariè``, ``eâ``, ``primò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``Scalae Musicae`` (continuing ``0141.rst``) and ends mid-word ``dia-`` (catchword ``gram-``).

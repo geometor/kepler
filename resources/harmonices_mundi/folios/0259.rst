@@ -1,0 +1,26 @@
+:folio: 0259
+:page: 169
+:signature: Y1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 169)
+:language: la
+:kind: body
+:status: ok
+
+cum ineptiente vulgo ipsi insanire, quam mecum sapere mallent. Quorum sane quam infirma est cathena, Astra agere in aerem, hunc in temperamentum corporis; hoc jam in Animam. Esto hoc in quibusdam, at quid hoc ad Aspectum; ens rationis? quomodo hunc capiet elementum aeris; quomodo corpus? nisi sua uterque anima, quae aspectum primo per se percipiat, modo a me dicto.
+
+Flammam [#f_0259_m1]_ aliquam esse, vitalem hanc facultatem, incensam in corde (eoque mori absumpto pabulo; cum Mens perennet), probavi in Opt: Astronomiae parte, fol. 26. luculenta comparatione cordis, ejusque reciprocorum motuum, Systoles & Diastoles, cum clausa lampade, in qua flamma sit fovenda oleo, ventilatione, effumatione.
+
+Hac [#f_0259_m2]_ igitur essentiae ejus proprietate nititur imprimis admirabile illud negocium genethliacum. Cum enim vitalis facultas, incensa in corde, flagransque quamdiu vita superest; sit quidam circulus Zodiacus; cum consistat ejus essentia in energia, & veluti fluxu flammeo: hinc fit, ut totius Zodiaci sensilis figura influat in illam, recens a partu incensam, inque illam inolescat penitus, (coelo licet post partus momentum in alia omnia eunte & transfigurato): in hac idea animali circuli Zodiaci, loca omnia signet, quae Planetae sub fixis, quae ortus, occasus, aut medium coeli obtinuerunt.
+
+Prae reliquis vero rebus Astronomicis, multo maxima necessitudo intercedit Harmoniis radiosis, cum ortu primo & formatione hujus vitalis in homine facultatis. Diximus [#f_0259_m3]_ enim, quamlibet Animae facultatem esse circulum, ratione essentiae, ut essentia; ut vero agit aliquid in seipsam ex instinctu, ut scilicet comparat circulum suum cum [#f_0259_m4]_ partibus ejus, esse Harmonias archetypicas. Jam vero facultas vitalis tunc incipit agere, tunc in actum perducitur, cum per partum inflammatur intus in cordis lampade, sic ut ipsi porro sit opus respiratione, quippe ad fovendam flammam vitae. Quando igitur incipit esse id, quod est tunc, cum Harmonias architectatur: tunc maxime in illam influit Harmonia radiosa Planetarum sensilis.
+
+Haec adeo causa est, cur qui nascuntur sub tempus multorum Aspectuum [#f_0259_m5]_ inter planetas, ii plerumque & laboriosi evadant & industrii, sive ad opes cumulandas inde a pueris assuefiant, sive rerum publicarum moderatores vel nati vel delecti fuerint, seu denique in studia incubuerint? Quo in genere vitae si cui videor ego exemplo esse posse; ei genesis meae notitiam non invidi, libro de stella nova, fol: 43: quam etiam hac vice explicare commodum fuerit. Jactantiae crimen non moror, criminentur, licet, ii, qui totum hoc scriptionis genus stultitiae damnant, seu oratione seu vitae instituto; idiotae, semidocti, titulorum, & phalerarum, ad populum dementandum, institores, Theologi etiam, ut Picus appellat, plebeji: apud veros sapientiae amatores cujuscunque ordinis, crimen hoc facile diluo, utilitate lectoris mei; quia nullius neque genesin, neque internam animi dispositionem aeque certo exploratam habeo. Jupiter igitur nonagesimo proximus, quatuor gradibus super-
+
+.. [#f_0259_m1] *Marginalis Kepleri (1619, p. 169)*: Vitalis facultas est flamma.
+.. [#f_0259_m2] *Marginalis Kepleri (1619, p. 169)*: Quomodo genesis quaeque sua gubernet, quo fundamento.
+.. [#f_0259_m3] *Marginalis Kepleri (1619, p. 169)*: fol. 120. 124
+.. [#f_0259_m4] *Marginalis Kepleri (1619, p. 169)*: Cur sit potius thema nativitatis, themate conceptionis.
+.. [#f_0259_m5] *Marginalis Kepleri (1619, p. 169)*: Quod possint Aspectus in Genesi.

@@ -1,0 +1,70 @@
+:folio: 0160
+:page: 70
+:signature: I3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 70)
+:language: la
+:kind: body
+:status: ok
+
+Denique in Octava *fe* duo sunt loca semitonio, vel in penultima sede, vel in ultima. Quod si igitur sic ordines *SL. S. SD. SL. S. SD. SL.* species erit prima, ut apparet ex collatione : sin aliter, erit quarta decima *S. LS. SD. SL. S. SD. SL.* [#f_0160_staves]_
+
+Apparet igitur causa cur in Ordine II. IV. V. VII. IX. sc: in Octavis *Ge. b. ♮. ce. de.* nulla peculiaris species incipiat.
+
+Apparet secundo, nullam posse fieri genuinam transpositionem, ut maneat eadem species Octavae, nisi has, I. ab *fe.* in *g.* II. a *ge.* in *a*, sed formae rejectae. III. ab *a*, in *b*, IV. a *♮.* in *c.* V. a *ce*, in *d.* VI. a *d.* in *de.* formae rejectae. VII. ab *e.* in *f.*
+
+At si vulgo Musicorum Organicorum obtemperemus, qui Comma negligunt, nec inter Tonos, majorem minoremque discernunt ; tunc omnes quatuordecim nostrae species Octavarum, constituent non plures, quam tres Modos, pro triplici situ semitonii (ut quidem & Galilaeus tempus fuisse ait, cum non plures tribus haberentur Toni, Dorius, Phrygius, Lydius) multiplicantur vero in plures per solam altitudinem.
+
+Nam quod tertiam causam attinet, articulationem sceletôn Octavae, ea nobis cum illis adhuc communis est ; propter quam etiam nobis plures quam XIV. species nascuntur.
+
+*Ecce tres ordines vulgares Octavarum.*
+
+I\. Ut semitonium sit loco imo, quem puto a veteribus dictum Phrygium, aequipollent illis ex nostris speciebus hae.
+
+.. list-table::
+
+   * - III\. In Octava *A.*
+     - *S. DS. LS. SD. S. LS. LS.*
+     - Aequipollentia quoad imum Tetrachordum, est vera.
+   * - VIII\. In Octava *ce.*
+     - *S. SD. SL. SL. S. SD. SL.*
+     -
+   * - In Octava *d.*
+     - *S. DS. LS. LS. S. DS. LS.*
+     -
+   * - XI\. In Octava *e.*
+     - *S. LS. LS. SD. S. LS. SD.*
+     - Mediocris aequipollentia.
+   * - XIV\. In Octava *fe.*
+     - *S. LS. SD. SL. S. SD. SL.*
+     -
+
+II\. Ut semitonium sit loco penimo, quod videtur in Dorio, veteribus dicto, factum esse, aequipollent vulgo ex speciebus nostris hae.
+
+.. list-table::
+
+   * - I\. In Octava *G.*
+     - *LS. S. DS. LS. SD. S. LS.* vel *S. DS. LS.*
+     - Aequipollentia quoad imum systema diapente est vera.
+   * - In Octava *fe.*
+     - *SL. S. SD. SL. S. SD. SL.*
+     -
+   * - VI\. In Octava *c*
+     - *LS. S. DS. LS. LS. S. DS.*
+     -
+   * - In Octava *♮*
+     - *SL. S. SD. SL. SL. S. SD.* vel *S. LS. SD.*
+     -
+   * - XII\. In Octava *e.*
+     - *SL. S. LS. SD. SL. S. SD.* vel *S. LS. SD.*
+     - Hic aequipollentia minima.
+   * - IV\. In Octava *A.*
+     - *SD. S. LS. SD. SL. S. LS.* vel *S. LS. LS.*
+     - Aequipollentia mediocris cum superioribus.
+   * - IX\. In Octava *d.*
+     - *SD. S. LS. LS. SD. S. LS.* vel *S. DS. LS.*
+     -
+
+.. [#f_0160_staves] *Nota diplomatica (1619, p. 70)*: To the left of the opening paragraph stand two unextracted 5-line bass-clef musical staves labeled ``I.`` and ``XIV.`` illustrating the two octave species beginning on *fe* (the first coinciding with Species I, the second yielding Species XIV).

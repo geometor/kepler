@@ -1,0 +1,41 @@
+:folio: 0039
+:page: 21
+:signature: C3r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_32
+:title: Liber I Prop. XXXII & Prop. XXXIII (p. 21)
+:language: la
+:kind: body
+:status: ok
+
+XXXII. Propositio.
+------------------
+
+Sed & quadrati Primorum numerorum, excepto Binarii quadrato, & facti a quadratis & alio Primo, Primive quadrato, classes gignunt singulas, & distinctas a prioribus.
+
+*Quod quadratus numeri Primi, non eandem cum Primo classem facit, causa est, quia cum Primus ipse novam figurarum classem faciat, dividentium circulum totum, per XXX hujus: jam idem Primus, non totum, sed partem circuli dividens, omnino aliam faciet demonstrationem, si quidem illa possibilis fuerit: cum Pars circuli a Toto multum differat causa speciei, figurationisque absolutae: in qua figuratione nunc occupamur, quippe quae demonstrationem format.*
+
+*Quod autem binarii quadratus excipitur; causa est, quia figura, bis duos habens angulos, hoc est, Tetragonus, cadit in classem primam: multiplicatus vero Quaternarius in Primum, cadit in Primi classem, quia quatuor sunt bis duo: omnis vero figura, duplo laterum Numero, eodem refertur, quo figura simplo laterum Numero.*
+
+| *Harum prima est, in qua figurae 9. 18. 36. 72. 144. 288. laterum & infinitae.*
+| *Secunda, in qua 25. 50. 100. 200. 400. & infinitae.*
+| *Tertia, in qua 49. 98. & infinitae.*
+| *Infinitae aliae classes a quadratis.*
+| *Sic 27. 54. 108. 216. 432. & infinitae, ex 3. & 9.*
+| *Sic 75. 150. 300. & infinitae, ex 3. & 25.*
+| *Sic 147. 294. & infinitae, ex 3. & 49.*
+| *Sic 45. 90. 180. 360 & infinitae, ex 5. & 9.*
+| *Sic 125. 250. 500. 1000. & infinitae, ex 5. & 25.*
+| *Sic etiam 225. 450. 900. & infinitae ex 9. & 25. duobus quadratis.*
+
+*Infinitae aliae classes, ex Primis in quadrasos, aut ex Primorum quadratis in se multiplicatis.*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_33
+
+XXXIII. Propositio.
+-------------------
+
+Si a duplo numeri angulorum Figurae abstuleris quatuor, formabis Numeratorem partium anguli recti, quas valet angulus figurae: Denominator vero partium est ipse numerus Angulorum.
+
+*Ut in Trigono bis tria sunt sex, aufer 4, restant 2. Ergo angulus Trigonicus valet duas tertias Recti. Sic in Icosigono, bis 20. sunt 40, aufer 4. Ergo angulus Icosigonicus valet 36. vicesimas vel 9. quintas unius Recti. Nam cujusque figurae anguli distribuuntur in totidem triangula, quot habet latera, duobus minus. At cujuslibet Trianguli anguli valent duos Rectos: ergo cujuslibet figurae anguli valent duplo plures Rectos, quam Figura habet angulos, quatuor minus. Hic vero numerus Rectorum distribuendus est in numerum angulorum figurae, ergo hic denominat, ille numerat partes unius Recti.*

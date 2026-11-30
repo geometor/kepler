@@ -1,0 +1,37 @@
+:folio: 0225
+:page: 135
+:signature: R4r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 135)
+:language: la
+:kind: body
+:status: ok
+
+*consequuntur, ad oculum patet.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0225.g1.png
+      :alt: Archival 1619 woodcut of Figura I (Diameter / Opposition 180°) and Figura II (Square 90° reciprocally inscribed) (Harmonices Mundi IV.5, p. 135, fol. 0225)
+      :caption: Editio princeps (Lincii 1619, Lib. IV, p. 135, fol. 0225): Figura I (Diameter / Oppositio 180°) & Figura II (Tetragonus 90°).
+
+   .. picture:: 0225.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Figura I (Opposition 180°) and Figura II (Quartile 90°) (Harmonices Mundi IV.5, p. 135, fol. 0225)
+      :caption: Vectorisatio calibrata (0225.g1.svg): Figura I (Oppositio 180°) & Figura II (Quadratus 90°).
+
+*Bina namque Schemata sunt ἀντιπεπονθότα, primum diameter sibi ipsi, seu bisecet circulum, ducta per centrum, seu tangat, cum duo radii pro angulo duos rectos seu potius angulum nullum faciunt, in lineam unam rectam ordinati. Idem cogitandum de Conjunctione ☌. vel ☌.* [#f_0225_conj]_ [#f_0225_m1]_ *Planetarum, quae improprie configuratio dicitur. Nam si duo Planetae fuerint sub eodem puncto Zodiaci; tunc in centro angulus nullus est, in circumferentia infiniti, & latera figurae sunt puncta: circulus scilicet est veluti Figura Infinitangula. Haec configuratio non habuit opus repraesentatione oculari.*
+
+*Deinde Tetragonus etiam sibi ipsi ἀντιπέπονθε, quia angulus, quem duo latera formant in circumferentia, aequatur angulo in centro, quem subtendit unum latus. Ex eo Trigonus* [#f_0225_m2]_ *Hexagono, Pentagonus stellae Quinquangulae, Octogonus stellae Octangulae, Decagonus Stellae Decangulae, Dodecagonus Duodecangulae ἀντιπεπόνθασιν; ut si unius ex sociis anguli omnes inscripti sunt in circumferentiam; latus ejus subtendit angulum reliqui unum in centro collocatum.*
+
+*Centra autem circulorum omnium adumbrant Terram, velut in medio sitam; circuli ipsi vel Zodiacum, ex terra imaginatum, repraesentant, vel quemcunque alium circulum Zodiaco subordinatum, metiendorum angulorum causa imaginatum: quales circuli, potestate, sunt animae ipsae, quae moventur aspectibus, circuli scil. ab ipsa veluti quantitate abstracti, inque puncti qualitativi, & plagarum capacis, angustias redacti.*
+
+*Posui autem stellas duas radiantes, extra hunc circulum, alium* [#f_0225_alium]_ *alia altiorem; ut oculari repraesentatione monerem, nihil referre ad Configurationem in terra, altus an humilis Planeta sit in coelo; & posse unum alio multis vicibus esse altiorem, manente eadem Configuratione in Terra.*
+
+*Porro quod in axiomate primo vox congrua praecedit, in secundo vox scibilis; id non fortuito sed studio factum est. Nam quod aliquis Aspectus est efficax, in causa est utraque figura, tam illa quae inscripta est in circumferentiam, quam illa cujus unus angulus formatur per radios in centro: utraque tam propter Scibilitatem, quam propter Congruentiam; non id tamen aequaliter. Quae omnia indigent explicatione paulo prolixiori; quae cur tam sit spinosa, causa est unica; ut Aspectuum numerus philosophicis rationibus minui, vel saltem in gradus cer-*
+
+.. [#f_0225_conj] *Nota diplomatica (1619, p. 135)*: The 1619 Linz print gives both orientations of the Conjunction glyph—standard tail-up ``☌`` and its 180°-rotated tail-down variant (a single circle with descending tail, not Opposition ``☍``), matching the singular feminine relative ``quae`` and the ensuing definition ``sub eodem puncto Zodiaci``.
+.. [#f_0225_m1] *Marginalis (1619, p. 135)*: Figura I.
+.. [#f_0225_m2] *Marginalis (1619, p. 135)*: Figura II.
+.. [#f_0225_alium] *Nota diplomatica (1619, p. 135)*: The 1619 Linz print reads ``alium aliâ altiorem`` (masculine ``alium`` with feminine ``aliâ`` for ``stellas duas``, anticipating masculine ``Planeta`` in the next clause).

@@ -1,0 +1,79 @@
+:folio: 0330
+:page: 238
+:signature: Gg3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 238)
+:language: la
+:kind: body
+:status: ok
+
+nalis inter orbem Martis perihelium & Veneris aphelium : quasi spacium quod Echinus [#f_0330_m1]_ vindicat cognatis figuris, inter illas, ut pote similes, proportionaliter sit divisum.
+
+XLVIII. Propositio.
+-------------------
+
+Inscriptio Figurarum regularium solidarum inter Orbes Planetarios non fuit merae libertatis: impediebatur enim circa minima ab Harmoniis inter motus Extremos statutis.
+
+*Nam per Ax. I. & II. Proportio orbium cujusque Figurae non ipsa per seipsam immediate debuit exprimi, sed per illam quaerendae prius fuerunt, motibusque extremis accommodandae Harmoniae, ipsis Orbium proportionibus familiarissimae.*
+
+*Deinde, ut per Ax. XIIX. XX Harmoniae universales duorum generum esse possent, fermenti nonnihil addi oportuit Harmoniis singularum bigarum Majoribus, per rationes posteriores. Ut igitur ista stare possent, suisque propriis niti rationibus; requirebantur intervalla dissidentia nonnihil ab iis, quae sunt ex inscriptione perfecta figurarum inter Orbes, legibus motuum Cap. III. explicatis. Id ut comprobetur, & ut appareat quantum derogetur singulis figuris per Harmonias propriis rationibus stabilitas: age ex illis extruamus intervalla planetarum a Sole, nova forma calculi nec atnea* [#f_0330_n1]_ *tentata a quoquam.*
+
+*Erunt* [#f_0330_m2]_ *autem inquisitionis hujus tria capita: Primum ex cujusque planetae motibus binis extremis, inquirentur ejus & Solis intervalla itidem Extrema, ex iis Radius orbis in illa Extremorum intervallorum dimensione, cujusque planetae propria. Secundo, ex iisdem motibus extremis, in dimensione omnibus eadem, inquirentur motus medii, eorumque proportio. Tertio ex proportione motuum mediorum jam patefacta, proportio Orbium seu Mediorum intervallorum investigabitur, & una etiam extremorum; illaque comparabitur cum proportionibus figuralibus.*
+
+*Quod primum attinet: repetendum est ex Cap. III. numero VI. quod proportio motuum extremorum sit dupla proportionis eversae respondentium intervallorum a Sole. Cum igitur etiam quadratorum proportio sit dupla proportionis suorum laterum: ergo numeri quibus extremi motus singulorum exprimuntur, considerabuntur ut Quadrati, & quaesitae illorum radices dabunt extrema intervalla, quorum facile est medium arithmeticum accipere, pro semidiametro Orbis & Eccentricitate. Igitur Harmoniae hactenus stabilitae praescripserunt*
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planetis.
+     - Motuum proportiones
+     - Horum Radiees [#f_0330_n2]_ aut prolongatae aut multiplieium. [#f_0330_n3]_
+     - Ergo semidiameter Orbis.
+     - Eccentricitas.
+     - In dimensione semidiametri Orbis 100000
+   * - Saturno per XXXVIII.
+     - 64 / 81
+     - 80 / 90
+     - 85
+     - 5
+     - 5882
+   * - Jovi per XXXVIII.
+     - 6561 / 8000
+     - 81000 / 89444
+     - 85222
+     - 4222
+     - 4954
+   * - Marti per XLI.
+     - 25 / 36
+     - 50 / 60
+     - 55
+     - 5
+     - 9091
+   * - Telluri per XXVIII.
+     - 2916 / 3125
+     - 93531 / 96825
+     - 95178
+     - 1647
+     - 1730
+   * - Veneri per XXVIII.
+     - 243 / 250
+     - 9859 / 10000
+     - 99295
+     - 705
+     - 710
+   * - Mereurio [#f_0330_n4]_ per XLIV.
+     - 5 / 12
+     - 63250 / 98000
+     - 80624 [#f_0330_n5]_
+     - 17375
+     - 21551
+
+.. [#f_0330_m1] *Marginalis Kepleri (1619, p. 238)*: Echini speciem vide lib V. fol. 182. ubi P. P solidi anguli O O. media inversa latera
+.. [#f_0330_n1] *Nota diplomatica (1619, p. 238)*: The 1619 Linz print transposes ``antea`` to ``atnea`` (``nec atneà tentatâ``); preserved verbatim.
+.. [#f_0330_m2] *Marginalis Kepleri (1619, p. 238)*: Calculus intervallorum Planetariorum ex Harmonica politica emergentium.
+.. [#f_0330_n2] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table header prints ``Radi- / ees`` (wrong sort ``e`` for ``c`` in ``Radices``); preserved verbatim.
+.. [#f_0330_n3] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table header prints ``multiplieium.`` (wrong sort ``e`` for ``c`` in ``multiplicium.``); preserved verbatim.
+.. [#f_0330_n4] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``Mereurio`` (wrong sort ``e`` for ``c`` in ``Mercurio``); preserved verbatim.
+.. [#f_0330_n5] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``80624`` as the arithmetic mean of ``63250`` and ``98000`` (exact mean ``80625``, as silently corrected on p. 240 / fol. ``0332``); preserved verbatim.

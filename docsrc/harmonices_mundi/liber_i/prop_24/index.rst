@@ -1,7 +1,7 @@
 :layout: book
 :canonical_id: I.Prop. XXIV
 :order: 25
-:folio: harmonices_mundi:0030
+:folio: harmonices_mundi:0031
 
 .. _hm-liber-i-prop_24-en:
 .. _hm-liber-i-prop_24:

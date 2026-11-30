@@ -1,0 +1,26 @@
+:folio: 0186
+:page: 96
+:signature: M4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 96)
+:language: la
+:kind: body
+:status: ok
+
+mes, liberorum studium, fiducia latendi, alienae opulentiae opinio, fures facit ; cum ipsum per se facinus, ad alia comparatum, naturali iudicio vilipendatur, quod etiam lex divina, quae quadrupli tantum restitutione furtum punit, confirmare videtur. Si tamen aequum & sanctum est, illam hominum partem, quae dolis & tenebris nata, murium naturam refert, parietes perfodit, non fortunarum tantum, sed etiam vitae securitatem publicam turbat, Reip. potius causa, ut caeteras feras rapaces, minui ; certe respectus Reip. ut saepe dictum, respondet concentui harmonico, nec sine accuratissima temperatione harmonica, quaestio haec exerceri debet ; ne, dum Reip. consulitur, multis qui spem boni civis in posterum praebere possunt, vita temere ob hoc genus criminis eripiatur.
+
+XVI. Etiam illud in poenis irrogandis ad Geometricam pertinet aequitatem, [#f_poena_excusati]_ quod pueri quam adulti, iuvenis quam senis, foeminae quam viri poena est lenior. Nihil hic iniquius aequalitate arithmetica perpetua ; quae tamen si adimatur prudentiae iudicis, pro re nata usurpanda ; turbabitur nihilominus Harmonica proportio.
+
+XVII. Harmonicam proportionem Bodinus in iis legibus demonstrat, [#f_relapsi]_ quae cum primum actum sceleris aequaliter in omnibus levi mulcta ulciscuntur, veluti admonitionis loco, relabentes postea gravius puniunt, tertio peccantes iterum gravius, & denique morte plectunt. Est enim mixta aequalitas arithmetica in primo actu, Geometricae proportioni in repetiti, eoque gravioris sceleris graviori poena. Haec Bodino compositio duarum in unam, visa est harmonicam constituere proportionem.
+
+XVIII. In genere quod poenae sive legibus sive iudicis arbitrio pro diversitate & magnitudine criminum dispensantur, universumque adeo ius Talionis [#f_talionis]_ Geometricae analogiae tribuendum est : quod quidam legislatores aequaliter inaequalia generibus peccata vindicant : arithmetica haec ratio inter homines locum non habet, in Deo, cuius aequaliter omnes creatura sumus, querelis nostris ut reprehendatur, fas non est. At quod legumlatores quaedam leviora per se crimina gravissimis, irrogatione poenarum, Reip. causa exaequant, & quod in iure talionis non dens pro dente, sed loco dentis aestimatum precium, de quo inter litigantes convenire potest, rependitur, nec ei qui mihi de duobus oculis unum eruit, cum ipse unoculus esset, caecitas mera infligitur, eruto suo : id Harmonicae Bodino contemperationis est : Sic enim & singula peccata poenas habent arithmetice aequales ; & diversa, poenis etiam distinguuntur.
+
+XIX. Qui conatus animi puniunt poena non leviori, quam si voluntatem consequatur effectus, [#f_propositi]_ & qui factum puniunt, a quo aberat animus, plebeiam arithmeticam aequalitatem vitio non levi stabiliunt, illic in dissimilibus animi conatibus, hic in dissimilibus facinoribus. Qui distinguit hic inter conatuum varias formas, ut poenam sceleris habeat, qui omnia fecit, quae animus meditatus ad eventum afferre potest, sive perpetraverit, sive scopo aberraverit ; non habeat, qui occasionibus quidem insidiatus est ; ad rem tamen, cuius imagine conscelerata ad [#f_dittographia_0186]_
+
+.. [#f_poena_excusati] *Marginalis Kepleri (1619, p. 96)*: Poena excusati.
+.. [#f_relapsi] *Marginalis Kepleri (1619, p. 96)*: Relapsi.
+.. [#f_talionis] *Marginalis Kepleri (1619, p. 96)*: Talionis.
+.. [#f_propositi] *Marginalis Kepleri (1619, p. 96)*: propositi.
+.. [#f_dittographia_0186] *Nota diplomatica (1619, pp. 96–97)*: Cross-page dittography in the 1619 Linz print: the bottom line of p. 96 prints ``ad rem tamen, cuius imagine conscelerata ad`` (catchword ``rem``), and the top line of p. 97 repeats ``rem tamen, cuius imagine conscelerata poterat absterreri, non venit :`` (duplicating ``rem tamen, cuius imagine conscelerata``).

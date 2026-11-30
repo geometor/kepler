@@ -1,0 +1,39 @@
+:folio: 0206
+:page: 116
+:signature: P2v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 116)
+:language: la
+:kind: body
+:status: ok
+
+*angulos duobus rectis aequales, idem Aequilaterum, idem Scalenum, hoc scire est
+legitimum; sed is scientiam proprie dictam habebit, qui de omni Triangulo simpli-
+citer hoc demonstraverit.*
+*Item, : universalia meliora esse ad demonstrationem, quam particularia; Amplius; magis universalium esse demonstrationes; ex quibus vero constant demonstrationes, illa priora esse, & natura praecedere singularia, & causas esse eorum, quae probantur.*
+*Multum igitur absunt scientiae Apodicticae ab hoc, ut circa posteriora ortu & obscuriora sensilia, propositiones suas mendicato colligant. Dicam insuper & hoc tertium; illos Animam viliorem facere ipsis speciebus, qui haec dicunt.*
+*Nam si materia suscipit a Natura illa, quae sunt essentialia, & magis Entia, & evidentiora; Anima vero posteriori actu accipit ab illis, Exemplaque & Imagines ortu posteriori fingit in seipsa,*
+*respiciens ad Essentias viliores, & abstrahens a materia, quae secundum ipsius naturam sunt inseparabilia; nonne Animam ipsa materia obscuriorem, indigentioremque faciunt? Nam & materia locus est materiatis rationibus, sicut Anima speciebus (immateriatis)*
+*Esset vero illa locus prioribus, ista secundariis & illa ducatum obtinentibus in essendo, ista subsistentiam habentibus ab illis: denique illa factis secundum essentiam, ista nuncupatis secundum intentionem.*
+*Quomodo igitur Anima, Mentis & intellectualis primae Essentiae particeps, & quae cognitionem inde consummatam habet; quomodo inquam etiam obscurissimarum totius vitae specierum erit receptaculum,*
+*infimi scilicet in rebus gradus, omniumque imperfectissimi ad essendum? Verum hanc opinionem oppugnare pluribus, quae dudum a multis est flagellata ex merito, supervacuum existimo.*
+
+*Quod si non existunt Mathematicae species per abstractionem materiatorum, neque per collectionem eorum, quae insunt in singularibus communia: neque omnino sunt ortu posteriores aut ex sensilibus:*
+*necesse utique fuerit, ut Anima* [#f_0206_animam_hic]_ *vel a seipsa vel a Mente transsumat illas, vel denique & a se & a Mente simul. Verum si a se sola, quomodo erunt imagines intellectualium specierum,*
+*quomodo erunt mediae inter partibilem & impartibilem naturam, cum nullam a primis consummationem ad essendum sortiantur? quomodo denique Prima Exempla, Paradigmata vel Ideae, quae sunt in mente, sunt universorum Principes?*
+*quomodo erunt mediae inter partibilem & impartibilem naturam, cum nullam a primis consummationem ad essendum sortiantur?*
+*quomodo denique Prima Exempla, Paradigmata vel Ideae, quae sunt in mente, sunt universorum Principes?*
+
+*Sin vero a Mente sola transsumuntur in Animam; quomodo Anima manebit ipsa seipsa operans, seque ipsam movens;*
+*si Rationes, quae sunt in ipsa, ad normam subsistentiae illarum rerum, quae ab alio cientur, influxerunt in ipsam aliunde?*
+*Et quid differet Anima a Materia, quae solum potestate est omnia, nihil vero de materiatis speciebus generat?*
+
+*Restat igitur, ut Anima & a seipsa & a mente transsumat ista, & ut ipsa sit absoluta consummatio specierum,*
+*quae ab intellectualibus primis Exemplis seu Paradigmatibus a seipsis genitis subsistentiam habent, & accessum ad ipsum ESSE sortiuntur.* [#f_0206_christianis_sunt]_
+*Itaque nequaquam est Anima Tabula rasa, ab omnibus rationibus vacua; sed est scripta semper tabula; scribitque & ipsa in seipsam, & scripturis impletur a Mente.*
+*Est enim Anima, Mens, seu Intellectus quidam, qui seipsum secundum priorem se Intellectum revolvit, imago illius, & figura seu typus foris factus. Si igitur ille omnia intellectuali-*
+
+.. [#f_0206_animam_hic] *Marginalis Kepleri (1619, p. 116)*: Animam hic intelligit Mundi praecipue, Deum creatum Platonis [1619: *Patonis*]: Mentem vero, quam Christiani dicerent ipsum Deum Creatorem: cujus imagines sunt omnes Animae creatae, corporibus vivificandis praefectae.
+.. [#f_0206_christianis_sunt] *Marginalis Kepleri (1619, p. 116)*: Christianis & sunt Animae exemplaria Creatoris, & sustentantur etiamnum ab illo per quandam velut irradiationem vultus divini in ipsas.

@@ -1,0 +1,40 @@
+:folio: 0026
+:page: 8
+:signature: A4v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/def_06
+:title: Liber I Def. VI–IX (p. 8)
+:language: la
+:kind: body
+:status: ok
+
+VI. Definitio.
+--------------
+
+Inscribere Figuram circulo, est proportionem lateris figurae ad diametrum circuli, cui est inscribenda, Geometrico actu determinare, qua constituta proportione; facile in circulo figura proposita delineatur.
+
+*Ut si detur LD semidiameter, vel eius dupla diameter, si sciamus, quid faciendo cum ea, iustam longitudinem lateri DE indulgeamus ; facile postea repetitione ipsius DE, per circumferentiam, consummamus figuram.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_07
+
+VII. Definitio.
+---------------
+
+Scire in geometricis, est mensurare per notam mensuram; quae mensura nota in hoc negocio inscriptionis Figurarum in circulum, est diameter circuli.
+
+.. unit-break:: harmonices_mundi/liber_i/def_08
+
+VIII. Definitio.
+----------------
+
+Scibile dicitur, quod vel ipsum per se immediate est mensurabile per diametrum, si linea; vel per eius quadratum, si superficies: vel quod formatur ad minimum ex talibus quantitatibus, certa & geometrica ratione, quae quantumcunque longa serie, tandem tamen a Diametro, eiusve quadrato dependeant. Graece dicitur γνώριμον.
+
+.. unit-break:: harmonices_mundi/liber_i/def_09
+
+IX. Definitio.
+--------------
+
+Demonstratio est quantitatis vel describendae vel sciendae, ex Diametro deductio, per intermedia possibilia, Graece Πόριμα.
+
+*Ita demonstratio communiter vel descriptionem parit vel scientiam. Et Descriptio quidem quantitatem nudam, scientia vero insuper & qualitatem, quantitatemve certam profitetur. Potest autem aliqua linea esse geometrice determinata, Graece τακτὴ, quae tamen actu mentis, qualis sit, nondum sciatur. Potest vicissim alicuius vel aliquarum linearum qualitas aliqua sciri, quae tamen ipsas nondum determinet, vel necessitet : si nimirum qualitas illa multis aliis rebus, quantitate differentibus sit communis. Est etiam quarundam linearum descriptio facilis, scientia difficilima. Denique multa describi possunt actu Geometrico qualicunque ; sciri tamen non possunt natura sua : ut quidem scibile supra descripsimus.*

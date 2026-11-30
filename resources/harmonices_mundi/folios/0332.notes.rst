@@ -1,0 +1,45 @@
+Folio 0332 (Page 240, Sig. Gg4v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0331.rst``): Page 239 (sig. ``Gg4r``, catchword ``ris; sic``) — ends mid-word ``motus medii Tellu-``.
+- **Current Folio** (``0332.rst``): Page 240 (running header ``240   DE MOTIBUS PLANETARUM``, unsigned verso ``Gg4v``, catchword ``præsen-``). Executes the third and final stage of Kepler's calculation in **XLVIII. Propositio.**: Table 1 derives planetary orbital semidiameters and aphelion/perihelion distances from the Harmonic Third Law (via Clavius's cube/square table) and compares them against Tycho Brahe's observations; Table 2 compares those harmonic distances against the inscribed/circumscribed sphere ratios of the five Platonic solids plus the *Echinus* and octahedral square, citing Galen's *κόσμος γεωμετρικὸς* vs. *κόσμος ἁρμονικὸς ἐνδεχόμενος* from the Liber V title page; and opens Kepler's closing note on testing an alternative tuning for Mercury.
+- **Following Folio** (``0333.rst``): Page 241 (sig. ``Hh1r``) — opens mid-word ``praesentantur ab Astronomia.``, completing ``re-`` / ``praesentantur``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside lines 1–2: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Printed 9-Column Calculation Table 1 (Top of Page)**: Bounded above by a horizontal rule and divided into five boxed column groups by six vertical rules, deriving orbital radii, eccentricities, and extreme distances for all six planets; transcribed as ``.. list-table::``.
+- **Printed Unruled Polyhedral Comparison Table 2 (Center of Page)**: Eight rows comparing inscribed radii of Cube, Tetrahedron, Dodecahedron, Icosahedron, *Echinus*, Octahedron, and Octahedral Square against harmonic planetary intervals; transcribed as ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Table 1 rows 3 and 4 swap the row labels ``T.`` (printed on Mars's row ``2467584. ... 1661. 1384``) and ``♂.`` (printed on Earth's row ``4635322. ... 1017. 983``); preserved verbatim and annotated via ``[#f_0332_n1]_``.
+  - Table 2 row 5 (``In Echino``) prints ``aphelium ☿. 726.`` instead of ``♀. 726.`` (Venus's aphelion); preserved verbatim and annotated via ``[#f_0332_n2]_``.
+  - Table 2 row 7 prints ``In Quadraro Octaedri`` (``r`` for ``t`` in ``Quadrato``); preserved verbatim and annotated via ``[#f_0332_n3]_``.
+  - Line 21 prints Greek ``κόσμον ἁρμονικὸν ἐνδεχόμενος`` (nominative ``-ος`` ligature instead of accusative ``ἐνδεχόμενον``); preserved verbatim and annotated via ``[#f_0332_n4]_``.
+  - Note also that line 19 cites ``prop. XLV.`` where Kepler means Prop. XLVII (free inscription of figures), and Table 2 row 3 prints ``aphelium T. 1018.`` (vs. ``1017.`` in Table 1).
+- **1619 Readings Verified Against Scan**:
+  - Line 1 prints ``1000 000 000`` with triad spacing; preserved verbatim.
+  - Line 9 begins a new indented paragraph ``Iam enim facile est,`` (italic capital ``I``); preserved as a distinct paragraph.
+  - Line 11 prints ``Iovis`` (italic capital ``I``); preserved verbatim.
+  - Table 2 header prints abbreviated ``Semidr`` (*Semidiameter*); preserved verbatim.
+  - Planetary glyphs ``♄``, ``♃``, ``♂``, ``♀``, ``☿`` and ``T.`` preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``quinq;`` -> ``quinque``, ``deniq;`` -> ``denique``, ``eâdemq;`` -> ``eademque``.
+  - ``q̄rendâ`` -> ``quaerenda`` (Table 1 header), ``p̄portionis`` -> ``proportionis`` (Table 1 header), ``iḡr`` -> ``igitur`` (line 16).
+  - ``Observationū`` -> ``Observationum`` (line 7).
+  - Standard scholarly abbreviations retained: ``cap.``, ``Semidr``, ``sc.``, ``prop.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``medijs`` -> ``mediis``, ``dissidij`` -> ``dissidii``, ``Harmonijs`` -> ``Harmoniis``, ``Mercurij`` -> ``Mercurii``), ligature ``æ`` -> ``ae``, diaereses in ``Tetraëdro``, ``Dodecaëdro``, ``Octaëdrica``, ``Tetraëdrica``, ``Dodecaëdri`` normalized to plain ``e``, and Latin grave/circumflex diacritics (``Pristinâ``, ``Novâ``, ``eversâ``, ``quaerendâ``, ``Propriâ``, ``suprà``, ``ultimâ``, ``valdè``, ``propè``, ``Paulò``, ``planè``, ``longè``, ``verò``, ``ferè``, ``propriâ``, ``eâdemque``, ``præcisè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``ris;`` (healing ``Tellu-`` from ``0331.rst`` as ``Telluris;``) and breaks mid-word at ``re-`` (catchword ``præsen-`` leads into ``0333.rst``).

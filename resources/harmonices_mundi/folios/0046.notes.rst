@@ -1,0 +1,38 @@
+Folio 0046 (Page 28, Sig. D2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0045.rst``): Page 27 — opens **Prop. XLI** ending mid-word in italic ``*...illorum triangu-*`` (catchword ``lorum``).
+- **Current Folio** (``0046.rst``): Page 28 (running header ``28   DE FIGURARUM HARMON:``, unsigned verso ``D2v``, catchword ``XLII``). Completes **Prop. XLI** with two woodcuts: deriving the golden-triangle (36°–72°–72°) division of the radius ``AG`` in extreme and mean ratio at ``O``, proving the decagon side ``FG`` is a 4th-species Apotome and the decagram ``{10/3}`` chord ``FI`` is a 4th-species Binomial, and showing their sum ``PX`` is potent in ``5/4`` of the radius squared while their difference ``OI`` equals the radius.
+- **Following Folio** (``0047.rst``): Page 29 — opens **XLII. Propositio.** (*Pentagon and Pentagram*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Upper-left woodcut (beside Prop. XLI demonstration, ll. 2–12)**:
+  - **Geometry**: Circle centered at ``A`` containing the regular decagon ``BCDEFGHIKL`` (solid perimeter), regular star decagram ``{10/3}`` ``BEHLDGKCFIB`` (solid internal star chords), and dashed internal radii/diameters/subdivisions forming the golden triangle ``FAG`` and its angle bisector ``FO`` extended along ``FI``.
+  - **Printed labels**: Exterior vertices counter-clockwise from upper-left: ``B``, ``C``, ``D``, ``E``, ``F``, ``G``, ``H``, ``I``, ``K``, ``L``. Interior labels: ``A`` (center), ``S`` and ``R`` (above ``A``), ``Q`` (below-left of ``A``), ``N`` (near bottom on radius ``AG``, midpoint of ``OG``).
+  - **Status**: Unextracted 1619 woodcut (no ``0046.g1.png`` / ``0046.json`` manifest yet).
+- **Mid-left woodcut (beside Prop. XLI demonstration, ll. 14–22)**:
+  - **Geometry**: Identical woodblock reprint of Kepler's Prop. XXVII master semicircle ``PGX`` from folio ``0034`` (p. 16), with labels ``G``, ``T``, ``Y``, ``O``, ``U``, ``P``, ``A``, ``M``, ``X``, illustrating ``PX = PA + AX`` with ``PA = OA`` and ``GA`` as mean proportional.
+  - **Status**: Unextracted 1619 woodcut (no ``0046.g2.png`` / ``0046.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Print Readings Preserved**:
+  - Lines 4 and 6 alternate accusatives ``ad basim`` and ``ad basin``; preserved diplomatically.
+  - Line 15 prints comma after ``erit`` (``4. quintae erit, igitur & FOG 4. quintae.``); preserved diplomatically.
+  - Line 37 prints subtractive Roman numeral ``XXIIX`` (for ``XXVIII``) and ``Apotoma`` (first-declension feminine form); preserved diplomatically.
+  - Line 44 prints ``OA`` with a tiny ink fleck under ``O`` (visually resembling ``QA``, geometrically ``OA`` per Prop. XXVII); transcribed ``OA``.
+- **Expanded Abbreviations & Regularizations**:
+  - ``veniūt`` → ``veniunt`` (l. 1), ``igr`` (macron) → ``igitur`` (l. 5), ``eoq;`` → ``eoque`` (ll. 26, 37), ``Cùmq;`` → ``Cumque`` (l. 32), ``utrumq;`` → ``utrumque`` (l. 34), ``planéq;`` → ``planeque`` (l. 35), ``Deniq;`` → ``Denique`` (l. 39).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``cùm``, ``verò``, ``ergò``, ``continuatâ``, ``junctâ``, ``proximè``, ``potentiâ``, ``solâ``, ``à``).
+- **Cross-Folio Healing**: Opening ``*lorum vertices*`` joins ``*...triangu-*`` from ``0045.rst`` to form ``*...triangulorum vertices*``.

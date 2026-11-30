@@ -1,0 +1,44 @@
+Folio 0174 (Page 84, Sig. L2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0173.rst``): Page 83 (sig. ``L2r``, catchword ``jores``) — ends mid-word ``tendit ad ma-``.
+- **Current Folio** (``0174.rst``): Page 84 (running header ``84   DE PROPORTIONIBUS``, left margin ``CAP: XVI.``, unsigned verso ``L2v``, catchword ``Deinde``). Concludes Section **III.**, presents Section **IV.** (imperfect consonances vs. perfect cadential *Clausulae*), Section **V.** (why composers allow consecutive thirds and sixths—illustrated with parallel solmization *Ut Re Mi Fa* against *Mi Fa Sol La*—but prohibit consecutive fourths, fifths, and octaves, citing :person:`Aristotle's <aristotle>` *Problemata*), and opens Section **VI.** on the expressive choice of consonances (citing Orlando di Lasso's motets *Ubi est Abel* and *Tristis est Anima mea*).
+- **Following Folio** (``0175.rst``): Page 85 (sig. ``L3r``) — opens ``Deinde cum cantus harmonicus plerunque desinat in Identisonantiam:``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 3–5 (anchored at ``imperfectae,`` via ``[#f_imperfectae]_``): ``Imperfectæ conſonan-tiæ.`` -> ``Imperfectae consonantiae.``
+- Left margin, beside line 8 (anchored at ``Clausulae.`` via ``[#f_clausulae]_``): ``Clauſulæ.`` -> ``Clausulae.``
+- Left margin, beside lines 9–11 (anchored at ``consideratae,`` via ``[#f_perfectae_non_deinceps]_``): ``Perfectæ nõ deinceps locandæ.`` -> ``Perfectae non deinceps locandae.``
+- Left margin, beside lines 15–17 (anchored at ``legum,`` via ``[#f_cur_duo_diapente]_``): ``Cur duo di-apente &c. deinceps.`` -> ``Cur duo diapente &c. deinceps.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Typeset Musical Example (left inset beside lines 23–29, ``Respondeo...``)**:
+  - Two stacked 5-line bass-clef (``F``-clef) staves illustrating parallel thirds between two ascending hexachord voices:
+
+    - **Upper staff**: Four ascending hollow diamond semibreves representing *Mi Fa Sol La*.
+    - **Lower staff**: Four ascending hollow diamond semibreves a third lower representing *Ut Re Mi Fa*.
+
+  - This musical diagram is not yet extracted into ``0174.json`` / ``0174.g<k>.png``; therefore no ``.. picture::`` directive is embedded in ``0174.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Italics Verified Against 1619 Scan**:
+  - Solmization syllables in lines 24–28 are printed in italic type in 1619 (*Ut Re Mi Fa*, *Mi Fa Sol La.*, *Ut Mi*, *Re, Fa*, *Mi, Sol*, *Fa La*) and preserved in italics (tight spacing ``MiFa`` in line 24 spaced cleanly as ``Mi Fa``).
+  - Motet titles in line 46 (*Ubi est Abel*, *Tristis est Anima mea*) preserved in italics.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``plerumq;`` -> ``plerumque`` (lines 1, 21), ``Itaq;`` -> ``Itaque`` (line 30).
+  - ``p̄fectæ`` -> ``perfectae`` (line 8), ``q;-dammodò`` -> ``quodammodo`` (lines 10–11), marginal ``nõ`` -> ``non``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``Fœminis`` -> ``Foeminis``).
+  - ``jores`` -> ``iores`` (healing ``ma-`` + ``iores`` -> ``maiores``), ``jam`` -> ``iam``, ``concordantijs`` -> ``concordantiis``, ``major`` / ``Major`` -> ``maior`` / ``Maior``, ``ijsdem`` -> ``iisdem``, ``ejusdem`` -> ``eiusdem``, ``conſonantijs`` -> ``consonantiis``.
+  - ``Vt`` / ``vt`` -> ``Ut`` / ``ut`` (lines 24, 26, 46), ``Vbi`` -> ``Ubi`` (line 46), ``Octauæ`` / ``Octauas`` -> ``Octavae`` / ``Octavas`` (lines 38, 40).
+  - Latin diacritics stripped (``verò``, ``ideò``, ``quòd``, ``planè``, ``identicè``, ``à``, ``mutuò``, ``reverâ``, ``proximè``, ``vulgò``, ``multò``, ``maximè``, ``cùm``, ``contrà``, ``ergò``, ``hîc``, ``primò``).
+  - Tagged ``Aristoteles`` with ``:person:`Aristoteles <aristotle>```.

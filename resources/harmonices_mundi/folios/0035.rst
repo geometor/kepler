@@ -1,0 +1,29 @@
+:folio: 0035
+:page: 17
+:signature: C1r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_27
+:title: Liber I Prop. XXVII & Prop. XXVIII (p. 17)
+:language: la
+:kind: body
+:status: ok
+
+*quae potest tam GA, quam AM illius dimidiam: ut si potentia ipsius GA sit 4. erit ipsius AM 1. Et ipsius igitur GM potentia erit 5. In quantum igitur AO vel AP est Apotome, respondet ei binominis AX: suntque nomina ipsius communia MX, vel MP, vel MG, & AM.*
+
+*Quod autem AP sit Apotome, & AX Binominis, utraque quartae speciei, sic probatur; Est enim utrunque nomen effabile & MX & MA; sunt tamen sola potentia commensurabiles, quia MX (id est MG) potest 5. qualium MA potest 1. At 1. ad 5. non est ut numerus quadratus ad quadratum. Denique differentia potentiarum 1. & 5. est 4. numerus quadratus, cujus latus 2. longitudine Effabile, aequale sc. ipsi GA propositae. Hae vero sunt notae speciei quartae Binominum, in definitionibus ante P. 74: & Apotomarum, ante pr. 85. decimi Euclidis.*
+
+*Denique si GA Effabilis secetur proportionaliter, pars ejus major OA & composita ex utraque OA, AG cadunt in gradum scientiae quintum. Nam quadrata ipsarum juncta, summam faciunt Effabilem, triplum scilicet ipsius GA effabilis, per 4. Tredecimi Euclidis: Rectangulum vero etiam Effabile fit, quia est aequale quadrato ipsius GA effabili, cum sit GA media proportionalis inter OA partem, & OA, AG compositam, per praemissa.*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_28
+
+XXVIII. Propositio.
+-------------------
+
+Vicissim, si aliqua Effabilis longitudine sic proportionaliter fuerit secta, pars ejus minor fit Apotome primae speciei.
+
+*Ut si Effabilis sit GA, ut antea, & ejus sectae proportionaliter pars major AO, minor OG; erit etiam OG Apotome, per 6. Tredecimi Euclidis.*
+
+*Rursum autem OG dicitur Apotome qualitative non relatione ad GA effabilem longitudine, cujus est pars minor; nec relatione ad MG, vel MP, cujus ipsa AO vel AP est Apotome; sed habet GO, Nomina peculiaria. Cum enim per Prop. 97. decimi Euclidis, quadratum cujuscunque Apotomes, & sic etiam quadratum PO, extensum ad Effabilem (ut hic ad GT, ipsi GA aequalem) faciat latitudinem GO, primae speciei Apotomen: ipsa vicissim AO erat Apotome speciei quartae. Illius igitur GO nomen majus, est Effabile longitudine; hujus AO majus nomen MP erat sola potentia effabile. Et vicissim, quia nomina sunt sola potentia commensurabilia; oportet Minus nomen, seu Prosharmozusan ipsius GO, esse sola potentia effabilem: cum ipsius AO nomen minus AM esset longitudine effabile: utrique tamen hoc manet, quod differentia quadratorum a nominibus descriptorum, sit quadratum alicujus effabilis longitudine.*
+
+*Quae autem sint hujus GO, primae Apotomes Nomina, relinquo aliis quaerendum. Prosharmozusa quidem ipsi GO ut Apotomae Primae est unica sola per 79. Decimi Euclidis. Quae debet esse talis, ut ejus quadratum sit Effabile non tamen numero quadrato: ipsa vero cum GO debet facere lineam unam Effabilem longitudine: & per 30. Decimi, si ex hac una tota fiet diameter circuli, verbi causa PX; & si Prosharmozusa, paulo longior quam PA (siquidem tota esset aequalis ipsi PX) ab uno termino Diametri X, applicetur circumferentiae XG; tunc qua signa GP connectit, debet esse ipsi PX toti commensurabilis longitudine.*

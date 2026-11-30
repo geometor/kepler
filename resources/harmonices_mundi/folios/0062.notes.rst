@@ -1,0 +1,35 @@
+Folio 0062 (Page 44, Sig. F2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0061.rst``): Page 43 (sig. ``F2r``) — ends complete paragraph ``infinitate quadam mutationum gubernandos.`` (catchword ``Nam``).
+- **Current Folio** (``0062.rst``): Page 44 (running header ``44   DE FIGURARUM HARMON:``, unsigned verso ``F2v``, catchword ``lineas``). Closes **Proposition XLVI** with Kepler's celebrated bridge metaphor (*veluti ponte abrupto*; *pons jacet in adversa ripa*) explaining why there is no scientific passage from plane to solid problems without constructing two mean proportionals (cube duplication), then introduces ``.. unit-break:: harmonices_mundi/liber_i/prop_47`` and opens **Proposition XLVII** extending non-constructibility to all composite odd-sided polygons greater than 5 (except the 15-gon, e.g., the 21-gon *Unetvigintangulum* and the 9-gon *Enneagonus* / *Nonangulum*), and begins critiquing Campanus of Novara's circular attempt to construct the regular nonagon by angle trisection.
+- **Following Folio** (``0063.rst``): Page 45 (sig. ``F3r``) — continues mid-sentence ``lineas, Hyperbolam, Quadratricem, Helica, Conchoidea?`` (completing ``administras``), critiques Giordano Bruno's nonagon, presents Corollary XLVIII, and opens Proposition XLIX.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin beside ``Verum esse de hoc problemate solido`` (lines 5–9, Prop. XLVI), anchored as ``[#f_0062_planis]_``: ``A Planis ad ſolida non eſt tranſitus ſcientificus.`` (regularized to ``A Planis ad solida non est transitus scientificus.``).
+- Left margin beside ``Et duas medias proportionales invenire`` (lines 11–16, Prop. XLVI), anchored as ``[#f_0062_medias]_``: ``Duas medias proportionales ſcientificè invenire impoſſibile.`` (regularized to ``Duas medias proportionales scientifice invenire impossibile.``).
+- Left margin beside ``De Enneagono`` (lines 28–30, Prop. XLVII), anchored as ``[#f_0062_nonang]_``: ``Nonanguli latus non ſcibile`` (regularized to ``Nonanguli latus non scibile.``).
+- Left margin beside ``Campanus Nonangulum`` (lines 33–35, Prop. XLVII), anchored as ``[#f_0062_camp]_``: ``Campanus de Nonangulo.``.
+
+Graphics & Ornaments
+--------------------
+
+- Ornamental 2-line Roman drop-cap ``F`` in ``FIguræ`` at the opening of ``XLVII. Propositio.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_46`` → ``prop_47``)**: First two paragraphs close ``harmonices_mundi/liber_i/prop_46`` (with marginalia ``[#f_0062_planis]_`` and ``[#f_0062_medias]_``); ``.. unit-break:: harmonices_mundi/liber_i/prop_47`` marks the boundary immediately before ``XLVII. Propositio.`` (with marginalia ``[#f_0062_nonang]_`` and ``[#f_0062_camp]_``).
+- **Expanded Abbreviations (1619 Print)**:
+  - ``quoscunq;`` → ``quoscunque``, ``totæq;`` → ``totaeque``, ``v. c.`` → ``verbi causa`` (line 25), ``ſc.`` → ``scilicet`` (lines 29 and 35).
+- **Emended 1619 Printer's Typo**:
+  - Prop. XLVII enunciation line 3: ``totæq; ades Claſſes`` → ``totaeque adeo Classes`` (``s`` misprinted for ``o`` in ``adeo``).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ij`` → ``ii`` (``medijs`` → ``mediis``, ``alij`` → ``alii``, ``ijs`` → ``iis``, ``ternarij`` → ``ternarii``, ``Clavij`` → ``Clavii``), Latin diacritics (``quæſitâ``, ``proximè``, ``exactè``, ``à``, ``adversâ``, ``ripâ``, ``cauſâ``, ``fruſtrà``, ``verò``, ``viâ``, ``neceſſariò``, ``præmiſsâ``) normalized.
+  - Preserved 1619 spellings ``maiori``, ``Unetvigintangulum``, ``Pentekaedecagono`` / ``Pentekaedecagonus``, ``impraestabile``.
+- **Cross-Folio Boundary**: Opens fresh paragraph ``Nam ubi omnia fuerint in promptu`` (matching catchword ``Nam`` on ``0061.rst``) and ends mid-sentence ``ad faciendas trisectionis administras`` (catchword ``lineas``), joining ``lineas, Hyperbolam...`` on ``0063.rst``.

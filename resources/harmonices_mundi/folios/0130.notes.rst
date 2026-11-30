@@ -1,0 +1,34 @@
+Folio 0130 (Page 40, Sig. E4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0129.rst``): Page 39 (sig. ``E4r``) — concludes Caput IV on tertiary and micro-intervals (catchword ``CAP. V.``).
+- **Current Folio** (``0130.rst``): Page 40 (running header ``40   De Proportionibus``, unsigned verso ``E4v``, catchword ``2. 3. u-``). Opens **Liber III Caput V** (*De Consonorum intervallorum sectione naturali in Concinna, & hinc ortis eorum appellationibus.*), deriving the natural division of the two fourths (``75:100`` and ``72:96``) into major tone, minor tone, and semitone—explaining the names *Quarta* (Greek ``Διὰ τεσσάρων`` / *Diatessaron*) and *Quinta* (*Diapente*, noting that the fifth lacks one dividing number in the primary sections, a defect echoed in Book V planetary motions)—and begins deriving the *Sextae* (``5:8`` and ``3:5``).
+- **Following Folio** (``0131.rst``): Page 41 (sig. ``F1r``) — continues mid-sentence ``2. 3. unum ex jam dictis elementis...`` (following ``superaddunt sesquialterae``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside paragraph 3 lines 12–13 (anchored at ``Quarta,`` via ``[#f_0130_m1]_``): ``Quarta ſeu Diateſſaron`` -> ``Quarta seu Diatessaron.``
+- Left margin, beside paragraph 4 lines 2–3 (anchored at ``Quinta,`` via ``[#f_0130_m2]_``): ``Quinta ſeu diapente.`` -> ``Quinta seu diapente.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Right-Inset Musical Staff 1** (beside paragraph 2, lines 3–6): 5-line bass F-clef musical staff with flat ``b`` displaying four descending semibreves labeled ``75, 80, 90, 100`` in bar 1, and interval labels ``15/16``, ``8/9``, ``9/10`` summing to ``3:4`` in bar 2. Not extracted into ``0130.json``.
+- **Unextracted Right-Inset Musical Staff 2** (beside paragraph 3, lines 3–6): 5-line bass F-clef musical staff displaying four descending semibreves labeled ``72, 80, 90, 96`` in bar 1, and interval labels ``9/10``, ``8/9``, ``15/16`` summing to ``3:4`` in bar 2. Not extracted into ``0130.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Preserved**: Paragraph 3, line 15 prints ``Διὰ τεσσάρων``; preserved verbatim.
+- **Orthographic & Typographical Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT V.`` -> ``CAPUT V.``
+  - ``dici cæpit`` (paragraph 3, line 13, common 1619 ``æ``/``œ`` confusion for *coepit*) -> ``dici coepit``.
+  - Preserved double-``t`` ``litteris`` (paragraph 3, line 15) and ``pronunciationis`` (paragraph 4, line 3).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijſdem`` -> ``iisdem``, ``ab-ijſſe`` -> ``abiisse``), and Latin grave/circumflex diacritics (``naturâ``, ``verò``, ``quàm``, ``â``, ``primâ``, ``Eâdem``, ``eâq;``, ``cauſâ``, ``Porrò``, ``tàm``) normalized.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``deniq;`` -> ``denique``, ``Utrinq;`` -> ``Utrinque``, ``tonū`` -> ``tonum``, ``ſemitoniū`` -> ``semitonium``, ``eâq;`` -> ``eaque``.
+- **Cross-Folio Boundary**: Opens cleanly with ``CAPUT V.`` and ends mid-sentence ``superaddunt sesquialterae`` (catchword ``2. 3. u-``), joining ``2. 3. unum`` on ``0131.rst``.

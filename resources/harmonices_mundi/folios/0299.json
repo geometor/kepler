@@ -1,0 +1,20 @@
+{
+  "folio": "0299",
+  "section": "liber_v_cap_06",
+  "title": "Harmonices Mundi — liber_v/cap_06 (fol. 0299)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0299.g1.png",
+      "svg_file": "0299.g1.svg",
+      "bbox": [
+        432,
+        784,
+        1400,
+        497
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. V, p. 207, fol. 0299): The engraved musical melodies of all six planets plus the Moon (\"Hic locum habet etiam ☽\")."
+    }
+  ]
+}

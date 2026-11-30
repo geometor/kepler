@@ -1,0 +1,23 @@
+:folio: 0278
+:page: ad pag. 186
+:signature: Tab. V
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Folding Copperplate — Planetary Orbs & Polyhedra
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0278.g1.png
+      :alt: Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
+      :caption: Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
+
+   .. picture:: 0278.g1.svg
+      :alt: Calibrated vectorization (0278.g1.svg): Polyhedral spheres and celestial solid intervals (Linz 1619, Lib. V, ad pag. 186, fol. 0278).
+      :caption: Calibrated vectorization (0278.g1.svg): Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
+
+| **TABULA AENEA (ad pag. 186): ORBES PLANETARUM ET QUINQUE CORPORA REGULARIA**
+| *ad pag. 186* — **SATURNI orbis** (*Aphelius*, *Medius*, *Perihelius*) — **CUBUS** — **JOVIS orbis** (*Aphelius*, *Medius*, *Perihelius*) — **TETRAHEDRON** — *G · Tychoni Iter Solis · H* — **MARTIS** (*A, B, C* supra; *D, E, F* infra) — **DODECAHEDRON** — **TELLURIS ET LUNAE** — **ICOSIHEDRON** — **VENERIS** — **OCTOHEDRON** — **MERCURII** — *Sol in centro*.

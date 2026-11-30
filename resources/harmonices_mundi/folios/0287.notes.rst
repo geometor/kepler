@@ -1,0 +1,37 @@
+Folio 0287 (Page 195, Sig. Bb2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0286.rst``): Page 194 (unsigned verso ``Bb1v``) — closes mid-sentence ``Morarum vero proportiones nexae sunt ab arcuum`` with catchword ``diurno-``.
+- **Current Folio** (``0287.rst``): Page 195 (running header ``DE MOTIBUS PLANETARUM   195``, right-margin running chapter mark ``CAP. IV.``, printed signature ``Bb 2`` = ``Bb2r``, catchword ``abun-``). Continues **Liber V, Caput IV**, demonstrating that single-planet extreme solar distances (taken from :person:`Tycho Brahe <brahe>`'s observations in *Commentarii Martis*) do not yet exhibit clean harmonic ratios except roughly in Mars and Mercury, whereas pairwise divergent and convergent extreme distances between adjacent planets begin to show a glimmer of harmonic proportion (``aliqua lux Harmonices``).
+- **Following Folio** (``0288.rst``): Page 196 (unsigned verso ``Bb2v``) — opens ``abundans, at inter divergentia destituimur``, concluding the extreme-distance comparison and shifting investigation toward daily eccentric arcs and linear daily paths.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at top right: ``CAP. IV.``
+- No substantive glosses in the outer margin.
+
+Graphics & Tables
+-----------------
+
+- **Typeset Comparative Table** (*Comparata Intervalla cum Harmonicis*): Three-zone layout spanning lines 16–40 with stacked fractional ratios in the outer left (*Binorum*) and right (*Singulorum propr.*) columns, aligned around the central column of planetary aphelion/perihelion distances (lettered ``a``–``m``); encoded as a ``.. list-table::`` with inline fractional ratios. Note that the pairwise ratios in the left column sit vertically staggered between adjacent planets (``a/d``, ``b/c`` between Saturn and Jupiter; ``c/f``, ``d/e`` between Jupiter and Mars; ``e/h``, ``f/g`` between Mars and Earth; ``g/k``, ``h/i`` between Earth and Venus; ``i/m``, ``k/l`` between Venus and Mercury).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Table left subheaders ``Converg`` and ``Diverg:`` are transposed relative to the ratios printed directly beneath them (``a/d 2/1`` is divergent; ``b/c 5/3`` is convergent); preserved and annotated via ``[#f_0287_conv_div]_``.
+  - Saturn right column prints ``10000/8935`` under ``Min⁹ tono majore.`` (for ``10000/8889``); preserved verbatim and annotated via ``[#f_0287_8935]_``.
+  - Earth–Venus divergent ratio prints ``1000/7071`` (missing one zero for ``10000/7071``); preserved verbatim and annotated via ``[#f_0287_1000]_``.
+  - Earth's perihelion label prints ``Ferihelium`` (italic ``F`` for ``P``); preserved verbatim and annotated via ``[#f_0287_ferihelium]_``.
+  - Bottom row misprints ``Saturni Aphel. 470. l`` for ``Mercurii Aphel. 470. l``; preserved verbatim and annotated via ``[#f_0287_saturni]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Table header ``Singulorum propr̄.`` -> ``Singulorum proportiones``; ``Min⁹`` -> ``Minus``; ``Divergētia`` -> ``Divergentia``, ``Convergētia`` -> ``Convergentia``.
+  - Retained standard scholarly abbreviations ``Aphel.``, ``dim.``, ``sc.``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Aphelijs`` -> ``Apheliis``, ``Perihelijs`` -> ``Periheliis``, ``planetarij`` -> ``planetarii``, ``Commentarijs`` -> ``Commentariis``, ``Mercurij`` -> ``Mercurii``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``Quòd``, ``à``, ``ultrò``, ``traditâ``, ``ferè``, ``quàm``, ``ergò``, ``paulò``, ``verò``, ``aliquantò``, ``copulâ``).
+  - Planetary glyphs ``♄``, ``♃``, ``♂``, ``♀`` preserved verbatim as printed in the final paragraph.
+- **Cross-Folio Boundary**: Opens mid-sentence with ``diurnorum proportionibus ;`` (continuing ``arcuum`` from ``0286.rst``) and closes mid-sentence with ``est idem diatessaron`` (catchword ``abun-`` introducing ``abundans`` on ``0288.rst``).

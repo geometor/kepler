@@ -1,0 +1,26 @@
+:folio: 0184
+:page: 94
+:signature: M3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 94)
+:language: la
+:kind: body
+:status: ok
+
+poenarum intensio & remissio, legumque ipsarum interpretatio, & ad facti circumstantias applicatio. Hic non de triplici Reip. forma, sed de uniuscuiusque gubernandi forma triplici agitur ; mera aequitatis ratio, soluta legibus, est aristocratica gubernandi ratio, etiam in Populari, inque Regio statu. Legum vincula, gubernationem popularem faciunt, etiam in Regio. At si Leges quidem sint, iis vero derogetur in loco & tempore, pro arbitrio gubernatoris, a summa potestate constituti ; gubernator iste, licet a populo detur, Regulum quendam agit. Tales plerumque Praesides Provinciarum, Is igitur aut leges observat, aut ex aequo iudicat, eatenus, dum Reip. salus patitur : si secus, non dubitat exorbitare. Ut si quis proportionum species, quae harmoniam faciunt, admittat, ut 2. 3. 4. vel 1. 2. 4 : quae dissonantiam, eas turbet, inque consonantes commutet, ut 1. 3. 9. in 1. 3. 8. & 3. 5. 7. in 3. 5. 8.
+
+X. In legibus ipsis, quae sunt de mulctis pecuniariis, [#f_mulctae]_ ut plurimum quidem arithmetica servatur aequalitas, ut mulctam legibus statutam solvat, quicunque deliquit, sive dives sive pauper. Videre tamen est, ubi & Geometrica similitudo sit, ut si mulcta cuique pro ratione census irrogetur, aut si temere litigans aliquotam partem amittat aestimatae litis. Sin autem inter locupletes omnes, maior aliqua mulcta nuncupetur, inter tenues levior, eaque a singulis cuiusque ordinis exigatur aequaliter ; temperamentum, id erit proportionis, Bodino dictae Harmonicae. Non mutantur hic proportionum species, sed componuntur, aut distribuuntur potius in distincta subiecta, ad idem totum pertinentia.
+
+XI. Leges vestiariae plurimum habent de proportione Geometrica ; [#f_leges_sumptuariae]_ ut quanto quisque altiori dignitatis gradu consistit ; tanto preciosior ei permittatur ornatus vestium : aequalitas Arithmetica intolerabilis hic est. Quia tamen neque sola varietas ordinum, in vestitu distinctionem postulat, sed aliqua hic ratio habenda copiarum, aliqua meritorum ; neque facile omnes Ordines una lege possunt enunciari : temperamentum aliquod utriusque proportionis, partim legibus ipsis inseri solet, paritm [#f_paritm]_ arbitrio Moderatorum permittitur. Id temperamentum Bodinus harmonicum censet, quia Harmonias coniunctione duarum specierum proportionis definit. Mihi harmonicum non, est cum affectetur proportio alia, & exprimeretur perfecte, si posset.
+
+XII. Idem fere de iis Legibus dicendum, quae cum de poenis sint, [#f_poenae]_ personas illustres periculo capitis, Nobiles suspendio eximunt, poenarumque genus commutant, more a plurimis gentibus recepto. Nam reus dignitatem quam habebat amittens gravius hoc dedecore punitur, (Geometrica lege observata) quam si qui in dignitate nulla fuit, virgis caedatur publice : itaque dissimilium poenarum aequalitas quaedam esse potest, & distributio Harmonica sensu Bodini, qui hic :person:`Aristotelem <aristotle>` reiicit, qui in praemiis quidem Geometricam proportionem, in poenis vero Arithmeticam servandam docuerat.
+
+XIII. Est & alia in Legibus poenalibus observabilis proportio eodem temperamento ; [#f_satisfactio]_ quae non delinquentem attinet, sed personae laesae honorem & vindictam. Gravius enim punitur qui Principem Civitatis,
+
+.. [#f_mulctae] *Marginalis Kepleri (1619, p. 94)*: Mulctae.
+.. [#f_leges_sumptuariae] *Marginalis Kepleri (1619, p. 94)*: Leges sumptuariae.
+.. [#f_paritm] *Nota diplomatica (1619, p. 94)*: The 1619 Linz print contains the transposition misprint ``paritm`` for ``partim`` (*partim arbitrio Moderatorum permittitur*).
+.. [#f_poenae] *Marginalis Kepleri (1619, p. 94)*: Poenae.
+.. [#f_satisfactio] *Marginalis Kepleri (1619, p. 94)*: Satisfactio.

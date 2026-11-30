@@ -1,0 +1,34 @@
+Folio 0105 (Liber III, Page 15, Sig. B4r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0104.rst``): Liber III, Page 14 (sig. ``B3v``, catchword ``cuſſæ``), ending mid-word ``in singulas per-``.
+- **Current Folio** (``0105.rst``): Liber III, Page 15 (running header ``HARMONICIS LIB. III.   15``, unsigned recto ``B4r``, catchword ``veterum``). Completes the mechanical explanation of sympathetic string vibration (unison, octave, fifth), then critiques :person:`Porphyry` / :person:`Ptolemy`'s purely corporeal vibration-coincidence ("titillation of the ear") account of musical pleasure, citing Kepler's *Dioptrice* on the nature of sensation and arguing that consonances delight the mind through intellectual/soulful approbation rather than bodily tickling alone.
+- **Following Folio** (``0106.rst``): Liber III, Page 16 (sig. ``B4v``) — opens ``veterum philosophorum...`` (completing ``Nec abhorret authoritas``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside paragraph 2 lines 1–4 (anchored at ``titillationem auditus suavem`` via ``[#f_0105_m1]_``): ``Qualis cau-ſa volupta-tis ex con-centibus?`` -> ``Qualis causa voluptatis ex concentibus?``
+- Right margin, beside paragraph 2 lines 17–18 (anchored at ``sensus omnis`` via ``[#f_0105_m2]_``): ``Quid ſen-ſus?`` -> ``Quid sensus?``
+- Right margin, beside paragraph 2 lines 29–34 (anchored at ``ab Animae, Mentisque partibus stent`` via ``[#f_0105_m3]_``): ``Cauſam ſva-vitatis Har-moniarum ex Mentis approbatio-ne peten-dam.`` -> ``Causam suavitatis Harmoniarum ex Mentis approbatione petendam.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Word Join (Start)**: Opens mid-word ``cussae alterius chordae``, completing ``per-`` from ``0104.rst`` as ``percussae``.
+- **Emended 1619 Printer's Typo**:
+  - Paragraph 1, line 10 prints ``ceſſiunculæ hnjus`` (turned ``u`` set as ``n``); emended to ``huius``.
+- **Expanded Renaissance Contractions & Typography (1619 Print)**:
+  - ``quiſq;`` -> ``quisque``, ``deniq;`` -> ``denique``, ``ſeq;`` -> ``seque``, ``utraq;`` -> ``utraque``, ``duoq;`` -> ``duoque``, ``inq̄m`` -> ``inquam``, ``mirorq;`` -> ``mirorque``, ``ſatiuſq;`` -> ``satiusque``, ``earumq;`` -> ``earumque``, ``Motuſq;`` -> ``Motusque``, ``Mentiſq;`` -> ``Mentisque``.
+  - ``uni⁹`` (line 5) and ``illi⁹`` (line 9) using the ``-us`` ligature -> ``unius``, ``illius``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``hujus`` -> ``huius``, ``Conſonantijs`` -> ``Consonantiis``, ``nimijs`` -> ``nimiis``, ``alijs`` -> ``aliis``, ``ijs`` -> ``iis``), ``ſ`` -> ``s``, ``æ``/``œ`` -> ``ae``/``oe`` (``fœlicior`` -> ``foelicior``), vocalic ``v`` -> ``u`` (``ſvavitatis`` -> ``suavitatis``), and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary (End)**: Ends mid-sentence ``Nec abhorret authoritas`` (catchword ``veterum``), continuing on ``0106.rst``.

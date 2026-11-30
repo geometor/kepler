@@ -1,0 +1,37 @@
+Folio 0230 (Page 140, Sig. S2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0229.rst``): Page 139 (sig. ``S2r``, catchword ``vicissim``) — ends mid-sentence inside the italicized proof of **Propositio VI**: ``*...cogitari nequit, omne*``.
+- **Current Folio** (``0230.rst``): Page 140 (running header ``140   DE CONFIGURATIONIBUS``, unsigned verso ``S2v``, catchword ``Hic``). Completes the italicized proof of **Propositio VI** via Kepler's celebrated center/circle psychology of the Soul (comparing sovereign *Mens* and receptive sensation to the Center, discursive reasoning and external motive action to the Circle, so that the perceiving Soul corresponds to the central figure while the active, meteor-producing Soul corresponds to the circumferential figure—hence the circumferential figure holds primacy for astrological efficacy), accompanied by the final two unextracted woodcuts **Figura XI** (Pentagram ``{5/2}`` / 144° Biquintile) and **Figura XII** (Decagon / 36° Decile).
+- **Following Folio** (``0231.rst``): Page 141 (sig. ``S3r``) — opens cleanly with the Roman transition paragraph ``Hic figura figurae in uno & eodem aspectu fuit collata;`` leading into **Propositio VII**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Left margin, beside upper woodcut (anchored at ``facultates Animae motrices, Circulus:`` via ``[#f_0230_m1]_``): ``Figura XI.``
+- Left margin, beside lower woodcut (anchored at the opening of paragraph 2 ``Comparando etiam utramque`` via ``[#f_0230_m2]_``): ``Figura XII.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut ``Figura XI.``** (upper left inset beside Prop. VI proof paragraph 1): Circle with inscribed regular 5-pointed star / pentagram ``{5/2}`` (144° Biquintile), central Earth dot, two exterior planetary star rays at 144°, and a small regular decagon (interior angle 144°) fitted at the Earth center (reciprocal pair *Stella Pentagonica* ↔ *Decagonus*). Not extracted into a JSON manifest.
+- **Unextracted Woodcut ``Figura XII.``** (lower left inset beside Prop. VI proof paragraph 2): Circle with inscribed regular decagon (36° Decile / *Semiquintilis*), central Earth dot, two exterior planetary star rays at 36°, and a small regular 5-pointed star / pentagram ``{5/2}`` (point angle 36°) placed at the Earth center (reciprocal pair *Decagonus* ↔ *Stella Pentagonica*). Not extracted into a JSON manifest.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Entire page is set in italic type, completing the four-paragraph proof of **Propositio VI**.
+  - Paragraph 2, line 32 prints ``Vt`` -> ``Ut``.
+  - Paragraph 3, lines 39 and 41 print ``ijs`` and ``ijsque`` -> ``iis`` and ``iisque``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``undiq;`` -> ``undique`` (line 19), ``utraq;`` -> ``utraque`` (line 38).
+  - Nasal macrons: ``Contemplationē`` -> ``Contemplationem`` (line 17), ``internā`` -> ``internam`` (line 17), ``Radiationū`` -> ``Radiationum`` (line 22).
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, line 24) retained as ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``ijsque`` -> ``iisque``), initial ``Vt`` -> ``Ut``, and Latin grave/circumflex diacritics (``imaginativâ``, ``exteriùs``, ``tàm``, ``quàm``, ``extrà``, ``quodammodò``, ``hîc``, ``verò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``*vicissim punctum circa se...*`` (continuing ``omne`` from ``0229.rst``) and closes **Propositio VI** cleanly at paragraph end ``*...quam centralis figurae respectus.*`` (catchword ``Hic`` leading into ``Hic figura figurae...`` on ``0231.rst``).

@@ -1,0 +1,32 @@
+Folio 0189 (Page 99, Sig. N2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0188.rst``): Page 98 (sig. ``N1v``, catchword ``rerum``) — opens Section **XXII.** (``Ut cum Populus ipse``).
+- **Current Folio** (``0189.rst``): Page 99 (running header ``HARMONICIS LIB. III.   99``, right margin ``POLITICA.``, printed signature ``N 2`` = ``N2r``, catchword ``non``). Expounds Section **XXII.** on harmonic mixing among social orders (*Patricii*, *Optimates*, *Plebs*) in popular, aristocratic, and royal states, critiques Bodin's numerical model ``4 : 6 : 7`` (proposing ``4 : 6 : 9`` instead, where ``6`` is the geometric mean consonating with both ``4`` and ``9`` just as nobility mediates between king and commons), and introduces Bodin's disjunct geometric representation ``3 : 6 : 5 : 10``.
+- **Following Folio** (``0190.rst``): Page 100 (sig. ``N2v``) — opens ``non inepte. At hoc male, quod hanc disiunctionem discordantiae ream agit.``
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (right margin carries only the section running label ``POLITICA.``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Verification**:
+  - Line 31 verified at high magnification: prints ``patritiorum`` (with ``t``, matching Kepler's alternation with ``patriciis`` / ``patricius`` on lines 1 and 34); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``sũmum`` -> ``summum`` (line 9), ``deniq;`` -> ``denique`` (line 12), ``cõtemnerent`` -> ``contemnerent`` (line 36), ``interq;`` -> ``interque`` (line 39), ``utroq;`` -> ``utroque`` (line 40).
+  - Standard abbreviations ``No: IX.`` (line 18) and ``Reip.`` (line 19) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``.
+  - ``patricijs`` -> ``patriciis``, ``plebejis`` / ``plebeij`` -> ``plebeiis`` / ``plebeii``, ``injurias`` -> ``iniurias``, ``suffragij`` -> ``suffragii``, ``jus`` -> ``ius``, ``ejus`` -> ``eius``, ``imperij`` -> ``imperii``, ``majestati`` -> ``maiestati``, ``interjecto`` / ``interjecta`` -> ``interiecto`` / ``interiecta``, ``ejuratâ`` -> ``eiurata``, ``disjunctæ`` / ``Disjunctionem`` -> ``disiunctae`` / ``Disiunctionem``, ``dissidijs`` -> ``dissidiis``.
+  - Latin diacritics stripped (``potissimùm``, ``cùm``, ``gravissimè``, ``primùm``, ``à``, ``imò``, ``harmonicâ``, ``argutiùs``, ``firmâ``, ``concordiâ``, ``adeò``, ``verò``, ``quàm``, ``accuratâ``).

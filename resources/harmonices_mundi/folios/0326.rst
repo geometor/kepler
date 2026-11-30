@@ -1,0 +1,20 @@
+:folio: 0326
+:page: 234
+:signature: Gg1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 234)
+:language: la
+:kind: body
+:status: ok
+
+*& inter aphelium Martis, sit perfecta Sexta mollis supra Disdiapason, non vero deficiens, per XIII : sequitur Martem aphelio motu signare locum, qui sit uno commate altior clave genuina* f *itaque, non nisi* f *adulterinum obtinebit : eoque non plane, sed saltem quadamtenus in hanc scalam consentit. Concordantiam vero universalem neque puram neque adulterinam ingreditur. Nam Veneris perihelius obtinet locum* e *tensionis hujus. At inter* e. f *est dissonantia, ob vicinitatem. Dissonat igitur ♂, ab unius planetarum sc. a ♀ perihelio. Sed & a caeteris ♀ motibus dissonat, remittuntur enim ii uno Commate minus, quam per unam Diesin : quare cum inter perihelium ♀ & aphelium ♂ sit Semitonium & Comma, inter igitur aphelium ♀ & aphelium ♂ erit Semitonium & Diesis (dissimulatis Octavis), hoc est Tonus minor ; quod adhuc dissonum est intervallum. Tantum autem in Mollis generis Scalam aphelius Martis consentit, non etiam in Duri. Nam cum aphelius Veneris conspiret in* e *generis Duri ; Martis vero aphelius (dissimulatis Octavis) sit factus altior quam* e, *Tono minore ; necessario igitur aphelius ♂ in hac tensione medius inter* f *&* f♯ *caderet, faciens cum* g *(quem in hac tensione occupat aphelius Telluris) intervallum 25. 27. plane inconcinnum, Tonum sc. majorem, cui adempta sit Diesis.*
+
+*Eodem modo probabitur Martis aphelius etiam a Telluris motibus dissidere. Nam quia cum perihelio Veneris Semitonium & Comma facit, per dicta, id est 14. 15. sed perihelii Terrae & Veneris faciunt Sextam Mollem 5. 8. seu 15. 24. per XXVII ; Martis igitur aphelius cum perihelio Telluris (additis illi Octavis) faciet 14. 24. seu 7. 12. inconcinnum intervallum, nedum Harmonicum, ut & 7. 6. Est enim dissonum & inconcinnum, quicquid est inter 5. 6. & 8. 9. ut hic 6. 7. Sed nec ullus alius Telluris motus concordare potest cum aphelio Martis. Nam supra dictum, quod is cum aphelio Telluris faciat 25. 27. inconcinnum (dissimulatis Octavis) : jam vero a 6. 7. vel 24, 28. usque in 25. 27. omnia sunt minora minimo intervallo Harmonico.*
+
+**XLVI. Corollarium.** [#f_0326_n1]_
+
+Patet igitur ex hac XLIII. de Iove & Marte, & ex XXXIX. de Saturno & Jove, & ex XXXVI. de Jove & Tellure, & ex XXXII. de Saturno : cur supra cap. V. planetarum motus extremos neque omnes ad unum Systema naturale seu scalam musicam perfectissime accommodatos esse, neque qui ad systema tensionis ejusdem accommodati erant ; omnes illos, loca illius naturali ratione divisisse, seu successionem Concinnorum intervallorum mere naturalem effecisse deprehensum sit. Nam priores sunt causae, quibus singuli planetae singulas sunt nacti Harmonias, quibus & omnes planetae Harmonias universales ; quibus denique & Harmoniae universales duo genera, Durum & Molle : quibus positis, jam impeditur omnimoda accommodatio ad unum naturale systema. Quod si illae causae non praecessissent necessario : dubium nullum est, quin vel unum systema, unaque ejus tensio Planetarum omnium motus extremos complexum esset : vel si duobus systematibus opus fuit, pro duobus cantus generibus, Duro & Molli ; non in altera tantum generis duri, sed etiam in reliqua generis Mollis, ipsissimus ordo scalae naturalis fuisset expressus. Habes igitur hic dicto cap. V. promissas causas dissidiorum per minima, & omnibus quidem concinnis minora.
+
+.. [#f_0326_n1] *Nota diplomatica (1619, p. 234)*: The 1619 Linz print misnumbers this corollary ``XLVI. Corollarium.`` (for ``XLIV. Corollarium.``, immediately following ``XLIII. Propositio.``), and accordingly prints the catchword ``XLVII. Pro-`` at foot right, whereas the following recto p. 235 (``0327.rst``) restores the proper sequence with ``XLV. Propositio.``; preserved verbatim.

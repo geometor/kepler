@@ -1,0 +1,25 @@
+:folio: 0251
+:page: 161
+:signature: X1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 161)
+:language: la
+:kind: body
+:status: ok
+
+querer, comparans etiam corpora Animantum cum corpore Terrae: videbam pleraque omnia, quae ex corpore animantis provenientia, testantur animam in illo in esse, provenire etiam ex Telluris corpore. Ut [#f_0251_m1]_ enim corpus in cutis superficie pilos, sic terra plantas arboresque profert; inque iis ibi pediculi, hic erucae, cicadae, variaque insecta & monstra marina nascuntur: & ut corpus lachrymas, blennam, auriumque recrementa, est ubi & gummi ex faciei pustulis, sic Tellus electrum, bitumen: utque vesica urinam: sic montes flumina fundunt; & ut corpus excrementum sulphurei odoris, crepitusque, qui etiam inflammari possunt, sic Terra Sulphur, ignes subterraneos, tonitrua, fulgura: utque in venis animantis generatur sanguis, & cum eo sudor, extra corpus ejectus: sic in venis terrae, Metalla & fossilia, vaporque pluvius.
+
+Oportet [#f_0251_m2]_ igitur, ut sicut Animantia reliqua cibum potumque hauriunt, sic etiam Tellus, canalibus certis, aliquid materiae trahat: ex qua illa tam multiplicia excoquat, quia ex nihilo nihil fit; trahit autem sorbetque aquam marinam; quae causa est cur aeternis tot fluminum infusionibus mare nunquam redundet. Hic quam absurdi sint, qui metalla solius Solis operationi tribuunt, citra Telluris operam, ex antedictis colligere potes.
+
+Respondi etiam in libro de stella nova ad vulgarem illam objectionem, quod Terra, si animam haberet, etiam crescere debere videatur; [#f_0251_m3]_ membraque motui apta habere: Nam prout corpus est, pro eo & anima respondet, facultatesque ejus; cum haec anima sit ob Terrae corpus; non vero hoc corpus, sic sit ob Animam, sicut corpus hominis est ob Mentem, principem Animae facultatem: si igitur incrementis Terra opus habuisset, si pastu alio, quam dixi, velut ex venatu; fuissent & ista munia huic Animae commissa, & idonea instrumenta data: quae Socratis morituri philosophia fuit in Phaedone, omnia Menti gubernatrici, omnia deliberationi de eo quod optimum, tribuens. Itaque si quis argumentetur: quatuor solas esse facultates Animae; quarum nulla huic Animae Terrenae competat, non esse ergo aliquam in Terra animam; hunc ego jubebo hanc quintam ad numerum addere, eodem exemplo, iisdemque argumentandi legibus, quibus illae numero quatuor, in homine scilicet, inventae sunt.
+
+Ut autem Terrae tanto confidentius Animam tribuerem, moverunt me etiam alia, quae passim per libros meos caeteros inculcata, in Epitome Astronomiae Copernicanae fol. 125. fasciculo collegi: praecipue hoc, quod formatrix facultas est in visceribus Terrae, quae faeminae praegnantis more, occursantes foris res humanas, veluti eas videret, [#f_0251_m4]_ in fissilibus lapidibus exprimit, ut Militum, Monachorum, Pontificum, Regum, & quicquid in ore hominum est, novos insolentesque habitus. Hoc quidem rarius; illud perpetuo, [#f_0251_m5]_ quod in gemmis & fossilibus exprimit quinque corpora regularia Geometrica: Nam de opifice testatur opus. Quibus addat, qui :person:`Copernicum <copernicus>` sequitur, [#f_0251_m6]_ volutionem globi Telluris diurnam, perpetuam & aequabilissimam: quam inter hujus Animae munia rectissime accensebit.
+
+.. [#f_0251_m1] *Marginalis Kepleri (1619, p. 161)*: Animae Terrenae opera.
+.. [#f_0251_m2] *Marginalis Kepleri (1619, p. 161)*: Terrae pabulum.
+.. [#f_0251_m3] *Marginalis Kepleri (1619, p. 161)*: Quae species Animae Telluris.
+.. [#f_0251_m4] *Marginalis Kepleri (1619, p. 161)*: Animae Telluris imaginatio.
+.. [#f_0251_m5] *Marginalis Kepleri (1619, p. 161)*: Geometria in gemmis.
+.. [#f_0251_m6] *Marginalis Kepleri (1619, p. 161)*: Motus corporis sui.

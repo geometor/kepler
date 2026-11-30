@@ -1,0 +1,39 @@
+Folio 0291 (Page 199, Sig. Bb4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0290.rst``): Page 198 (unsigned verso ``Bb3v``) — closes mid-sentence ``sed minor, circiter 5.`` with catchword ``scrupu-``.
+- **Current Folio** (``0291.rst``): Page 199 (running header ``HARMONICIS LIB. V.   199``, right-margin running chapter mark ``CAP. IV`` at line 2, unsigned recto ``Bb4r``, catchword ``Har-``). Continues **Liber V, Caput IV**, finishing the optical-angle caveat on Mercury (citing :person:`Euclid <euclid>`'s *Optics*), examining the single-planet apparent-motion intervals (including the Moon's exact fourth ``3:4`` between apogee at quadrature and perigee at syzygy, noting the analogy between the musical *Quarta* and lunar *Quadra*), and launching into the pairwise (*binorum*) celestial harmonies of Saturn–Jupiter and Jupiter–Mars.
+- **Following Folio** (``0292.rst``): Page 200 [misprinted ``100``] (unsigned verso ``Bb4v``) — opens ``Harmonia 5. 24. quae ad Disdiapason pro majori Sexta adsciscit minorem.``, continuing the pairwise harmonic analysis through Mercury and extending it to same-side (*ejusdem plagae*) comparisons.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 2: ``CAP. IV``.
+- Right margin, beside lines 30–34 (anchored at ``motibus extremis,`` via ``[#f_0291_m1]_``): ``Quæ Har-moniæ in-ter binorū converſos & diverſos motus.`` -> ``Quae Harmoniae inter binorum conversos & diversos motus.``
+- Right margin, beside lines 41–43 (anchored at ``Limma`` via ``[#f_0291_m2]_``): ``Vide librū III. Cap. IV. fol. 39`` -> ``Vide librum III. Cap. IV. fol. 39.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Notable Readings Preserved & Annotated**:
+  - Line 2 prints ``propter 1 h. Opt: Eucl:`` (garbled ``Th. 8.`` or ``8.``); preserved verbatim and annotated via ``[#f_0291_1h]_``.
+  - Line 23 prints ``ejus Apogææ motu horarius`` (missing final ``s`` on ``motus``); preserved verbatim and annotated via ``[#f_0291_motu]_``.
+  - Line 26 prints trailing minus signs (indicating "slightly less than") on ``8. 49. -`` and ``35. 15. -`` (omitted in secondary editions); preserved verbatim.
+  - Line 38 prints ``Diſdiapaſon epidiatrion`` (rendered ``epidiatriton`` in secondary editions); preserved verbatim and annotated via ``[#f_0291_epidiatrion]_``.
+  - Line 40 prints ``18: 19.`` with faint ink on the left stroke of ``8`` (confirmed by ``4'30" : 4'45" = 270 : 285 = 18 : 19``).
+  - Line 42 prints ``Limma 128. 125.`` (slip for ``128. 135.`` as defined on Lib. III Cap. IV fol. 39); preserved verbatim and annotated via ``[#f_0291_limma]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Valdè n.`` -> ``Valde enim``, ``conciña`` -> ``concinna``, ``com̄ata`` -> ``commata``, ``com̄ate`` -> ``commate``, ``mot⁹`` -> ``motus``, ``Planetarū`` -> ``Planetarum``, ``extremorū`` -> ``extremorum``; marginal ``binorū`` -> ``binorum``, ``librū`` -> ``librum``.
+  - Standard scholarly abbreviations ``sc.``, ``pr.``, ``sec.`` retained as printed.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``Miniùs``/``Minùs``, ``plùs``, ``Quòd``, ``ſuprà``, ``cùm``, ``verò``, ``experientiâ``, ``ipsâ``, ``tabellâ``, ``proximâ``, ``Valdè``, ``propè``, ``quàm``, ``ferè``, ``paulò``, ``propiùs``, ``ipſaquè``, ``adeò``, ``quâ``, ``exactiſſimè``, ``perfectè``, ``proximè``, ``hîc``, ``Propiùs``).
+  - Planetary glyphs ``♄`` and ``♀`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``scrupulis ;`` (continuing ``circiter 5.`` from ``0290.rst``) and closes mid-sentence ``Propius accedit`` (catchword ``Har-`` introducing ``Harmonia 5. 24.`` on ``0292.rst``).

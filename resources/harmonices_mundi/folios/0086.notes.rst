@@ -1,0 +1,43 @@
+Folio 0086 (Page 62, Sig. H2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0085.rst``): Page 61 (Sig. ``H2r``) — states the enunciation of Prop. XXVIII (catchword ``Cùm``).
+- **Current Folio** (``0086.rst``): Page 62 (running header ``62   De Figurarum Harmon:``, unsigned verso ``H2v``, catchword ``Tres``). Opens the proof of **Proposition XXVIII**, deriving the first four of the thirteen Archimedean solids—I. *Cubus simus* (Snub Cube, No. 12), II. *Cuboctaëdron* (No. 8), III. *Rhombicuboctaëdron* (No. 10), and IV. *Dodecaëdron simum* (Snub Dodecahedron, No. 13)—alongside the woodcut block depicting Archimedean solids Nos. ``8.``–``13.`` (``0086.g1``).
+- **Following Folio** (``0087.rst``): Page 63 (Sig. ``H3r``) — continues Prop. XXVIII through Archimedean solids V–IX (Icosidodecahedron, Truncated Tetrahedron, Truncated Cube, Truncated Dodecahedron, Truncated Octahedron).
+
+Printed Marginalia (1619)
+-------------------------
+
+Five left-margin notes, all anchored cleanly as bottom RST footnotes (folio ``0086`` belongs wholly to ``prop_28``):
+
+- ``Oo.`` (beside ``fitque dimidium Octaëdri;``) → ``[#f_p62_oo]_``.
+- ``I. Cubus / simus.`` → ``[#f_p62_i]_``.
+- ``II. Rh. Cub- / octaedron`` (final ``n`` slightly blotted) → ``[#f_p62_ii]_``.
+- ``III. Rhom- / bici Cubo- / ctaedron`` → ``[#f_p62_iii]_``.
+- ``IV. Dodeca- / edron simū`` (expanded ``simum``) → ``[#f_p62_iv]_``.
+
+Graphics & Calibration
+----------------------
+
+- **Woodcut Plate Manifest** (``0086.json``): Cropped woodcut group ``0086.g1.png`` (``bbox: [304, 1120, 768, 1300]``) paired with calibrated ``.euclid-graphic`` vectorization ``0086.g1.svg``, embedded via ``.. container:: kepler-plate-pair``. Depicts six shaded woodcuts of Archimedean solids numbered ``8.`` (Cuboctahedron), ``9.`` (Icosidodecahedron), ``10.`` (Rhombicuboctahedron), ``11.`` (Rhombicosidodecahedron), ``12.`` (Snub Cube), and ``13.`` (Snub Dodecahedron).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Paragraph 8 (Snub Dodecahedron) prints ``ad formandam Ennenecontakaedyhedron`` (Greek *ἐννενήκοντα καὶ δύ(ο) ἕδρον* transliterated with ``-kae-``, not ``-ka-``); restored ``Ennenecontakaedyhedron``.
+  - Paragraph 2 prints ``imperfecta congruentia`` (singular nominative ``imperfecta congruentia``? Verified closely on scan line 7: ``quæ p̄ X, sunt imperfectæ congruentiæ`` — ligatures ``æ`` slightly light; preserved plural ``imperfectae congruentiae`` agreeing with ``quae ... sunt``!).
+  - Paragraph 3 prints capitalized ``Plani`` (slightly broken ``P``) and ``Primum`` (without grave accent), and omits inline Arabic numerals ``1.``–``4.`` (which are actually printed as Roman numerals ``I.``–``IV.`` in the left margin, anchored here as footnotes).
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 2: ``Igr`` → ``Igitur``; ``fitq;`` → ``fitque``; ``p̄ X`` → ``per X``.
+  - Paragraph 4: ``Quinq;`` → ``Quinque``.
+  - Paragraph 6: ``Rhombū`` → ``Rhombum``.
+  - Paragraph 7: ``igr`` → ``igitur``.
+  - Paragraph 8: ``Quinq;`` → ``Quinque``; ``neq;`` → ``neque``; marginal ``simū`` → ``simum``.
+- **1619 Orthography & Typography**:
+  - Preserved diaereses in ``Octaëdri``, ``Tessareskadecaëdron``, ``cuboctaëdron``, ``Icosihexaëdron``, ``Cuboctaëdricum``, ``Rhombicuboctaëdron``, ``Dodecaëdron``, ``Icosaëdron``, ``Tetraëdron``.
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``Teßareskadecaëdron`` → ``Tessareskadecaëdron``, ``poßet`` → ``posset``), ``ij`` → ``ii`` (``ijs`` → ``iis``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, and stripped early-modern grave/circumflex diacritics (``Cùm``, ``quàm``, ``ergò``, ``cùm``, ``verò``, ``Secundò``, ``Tertiò``).
+- **Cross-Folio Continuity**: Opens Prop. XXVIII proof with ``*Cum enim misceantur`` (matching catchword ``Cùm`` on p. 61) and closes Case IV cleanly at ``quasi Tetraëdron simum.*`` (catchword ``Tres`` anticipating ``Tres planos Trigonicos`` on ``0087.rst``).

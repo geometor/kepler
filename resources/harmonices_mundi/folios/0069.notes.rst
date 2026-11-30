@@ -1,0 +1,40 @@
+Folio 0069 (Page 51, Sig. G2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0068.rst``): Page 50 (Sig. ``G1v``) — ends mid-sentence inside Prop. XVI demonstration at ``quando sc. sunt minores 4 rectis,`` (catchword ``tunc``).
+- **Current Folio** (``0069.rst``): Page 51 (running header ``Congruentia Lib. II.   51``, signed ``G 2`` = ``G2r``, catchword ``gura plu-``). Completes **Proposition XVI** (noting three pentagons gapping on a plane in Fig. H), presents **Proposition XVII** (odd-sided figure with alternating two species, Fig. C) and **Proposition XVIII** (the three unique monohedral regular planar tilings: 6 triangles D, 4 squares E, 3 hexagons F, plus rhombuses G and 6-pointed dodecagonal stars K), and opens **Proposition XIX** (the six two-species planar tilings).
+- **Following Folio** (``0070.rst``): Page 52 (Sig. ``G2v``) — continues Prop. XIX across Cases 1–5 and transitions into Case 6 (pentagonal/decagonal congruence & Figure Aa).
+
+Printed Marginalia (1619)
+-------------------------
+
+Right-margin diagram index letters (each mirroring the exact figure letter cited in the adjacent body line):
+
+- Prop. XVI: ``H.`` (beside ``In figura H typi aenei Fol. sequ. 53``).
+- Prop. XVII: ``C.`` (beside ``vide figuram C, typi aenei seq.``).
+- Prop. XVIII: ``D.``, ``E.``, ``F.``, ``H.``, ``I.``, ``G.``, ``K.`` (beside the respective tiling figures).
+
+Logged here rather than as bottom RST footnotes because ``0069.rst`` splits across four units (``prop_16`` → ``prop_17`` → ``prop_18`` → ``prop_19``) via ``.. unit-break::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundaries (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/prop_16``.
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_17`` before ``XVII. PROPOSITIO.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_18`` before ``XVIII. PROPOSITIO.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_19`` before ``XIX. PROPOSITIO.``
+- **Major Scan Corrections Against Prior Draft**:
+  - Prop. XVIII, paragraph 2 prints ``octo sextae unius recti`` (plural ``sextae``, not singular ``sexta`` as in the prior draft); restored ``sextae``.
+  - Prop. XVIII, paragraph 3 prints ``etsi ipsi sunt figurae semiregularis`` (genitive singular ``figurae semiregularis``, not nominative plural ``figurae semiregulares`` as in the prior draft); restored ``figurae semiregularis``. (Also separated unspaced print ``constantesèx`` → ``constantes ex``.)
+  - Prop. XVIII, paragraph 1–2 begins a new indented italic paragraph at ``Sic Tetragoni angulus...``; preserved paragraph structure.
+- **Expanded Abbreviations (1619 Print)**:
+  - Prop. XVII: ``utrinq;`` → ``utrinque``.
+  - Prop. XIX: ``itaq;`` → ``itaque``; ``sumptū`` → ``sumptum``; ``igr`` → ``igitur``; ``sc.`` (*scilicet*) retained.
+- **1619 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßurgere`` → ``assurgere``), ``ij`` → ``ii`` (``radij`` → ``radii``, ``radijs`` → ``radiis``), ``u/v`` (``vt`` → ``ut``, ``Vno`` → ``Uno``), ligatures ``æ`` → ``ae`` (``ænei``, ``figuræ``, ``æquali``, ``cæteris``, ``tertiæ``, ``sextæ``, ``ære``, ``æqualis``, ``duæ``), two-line display capitals (``FIgura``, ``PLanum``, ``EX``), and stripped early-modern grave/circumflex diacritics (``formâ``, ``causâ``, ``perfectissimè``, ``tantùm``, ``ergò``, ``senûm``, ``Literâ``).
+- **Cross-Folio Continuity & 1619 Page-Turn Omission**:
+  - Ends hyphenated mid-word at ``ut sc. sit fi-`` with catchword ``gura plu-`` (anticipating ``gura plurilatera``). On the verso p. 52 (``0070.png``), the 1619 compositor accidentally omitted the syllable ``gura``, printing ``plurilatera`` directly on line 1; restored ``gura`` at the opening of ``0070.rst`` so ``assemble.py`` heals ``fi-`` + ``gura`` → ``figura`` seamlessly.

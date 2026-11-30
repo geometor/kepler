@@ -1,0 +1,38 @@
+Folio 0096 (Liber III, Page 6, Sig. A3v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0095.rst``): Liber III, Page 5 (sig. ``A3r``, catchword ``(compo-``), ending mid-sentence inside Camerarius's italicized commentary at ``primum perfectum*``.
+- **Current Folio** (``0096.rst``): Liber III, Page 6 (running header ``6   DE PROPORTIONIBUS``, unsigned verso ``A3v``, catchword ``Quater``). Continues Camerarius's italicized treatise on the Pythagorean Tetractys and Decad: ``36 = 4 x 9 = 1^3 + 2^3 + 3^3``, the Valentinian Tetractys (Epiphanius/Irenaeus), Plutarch's psychic Tetractys with Golden Verse, the cosmic triangular Decad with central point (*cor aut nucleum*), Proclus's verse on the Decad, the ten cosmic perfections of the Platonic universe, and the progression from Unity through Dyad and Triad.
+- **Following Folio** (``0097.rst``): Liber III, Page 7 (sig. ``A4r``) — opens ``*Quaternarius, est numerus Elementorum...``, continuing the italicized Camerarius quotation after ``non est possibile.*``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 1–7 (anchored at ``4. & 9.`` via ``[#f_fig_4x9]_``): Typeset ``4 x 9`` rectangle of ``36`` units (``1``s).
+- Left margin, beside lines 8–11 (anchored at ``unitate cubica.`` via ``[#f_sum_36]_``): Vertical summation ``27`` / ``8`` / ``1`` / rule / ``36``.
+- Left margin, beside lines 15–24 (anchored at ``Trigonus 10. basi 4.`` via ``[#f_trig_3_6_10]_``): Three stacked triangular arrays of units representing ``3`` (``1`` / ``1 1``), ``6`` (``1`` / ``1 1`` / ``1 1 1``), and ``10`` with ``0`` marking the enclosed center point (``1`` / ``1 1`` / ``1 0 1`` / ``1 1 1 1``).
+
+Graphics & Ornaments
+--------------------
+
+- None. (All marginal diagrams are typeset with movable numerals ``1`` and ``0`` plus a short horizontal rule in the ``27+8+1=36`` sum.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Readings Verified Against Earlier Transcripts**:
+  - Line 6 reads ``tranſſumſerunt`` (``transsumserunt``, *adopted/transferred*), NOT ``transtulerunt`` as printed in earlier secondary transcripts.
+  - Line 31 reads ``ſenſilis`` (``sensilis``), preserved verbatim.
+  - Line 38 reads ``aves äerj`` -> ``aves aëri`` (preserving vocalic diaeresis).
+  - Line 40 reads ``Munadis ex antro`` (1619 spelling ``Munadis`` for *Monadis*, set in upright Roman inside italic text, as are ``donec veniatur ad ipsam / Tetrada divinam`` on lines 41–42).
+  - Line 13 preserves semicolon ``Scientia; Mens;`` from the 1619 print.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``itaq;`` -> ``itaque``, ``maximeq;`` -> ``maximeque``, ``addiditq;`` -> ``addiditque``, ``Quaternarijſq;`` -> ``Quaternariisque``, ``caſtamq;`` -> ``castamque``, ``Atq;`` -> ``Atque``, ``Undiquaq;`` -> ``Undiquaque``, ``uſq;`` -> ``usque``, ``ſicq;`` -> ``sicque``.
+  - Standard abbreviation ``sc.`` (*scilicet*) preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``hujus`` -> ``huius``, ``juramentum`` -> ``iuramentum``, ``juramenti`` -> ``iuramenti``, ``Quaternarijſq;`` -> ``Quaternariisque``, ``cujus`` -> ``cuius``, ``Pythagorej`` -> ``Pythagorei``, ``ejus`` -> ``eius``, ``äerj`` -> ``aëri``, ``hujusmodi`` -> ``huiusmodi``); vocalic ``v`` -> ``u`` (``vfum`` -> ``usum``, ``vt`` -> ``ut``, ``vti`` -> ``uti``, ``vnus`` -> ``unus``, ``vnum`` -> ``unum``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized; grave/circumflex accents stripped (``à``, ``physicè``, ``circùm``, ``verò``, ``quòd``, ``productâ``, ``cùm``, ``hîc``, ``hâc``, ``seorsìm``).
+- **Cross-Folio Continuity**: Closes a complete sentence ``non est possibile.*`` (catchword ``Quater``); folio ``0097.rst`` continues the italicized Camerarius quotation with ``*Quaternarius, est numerus...``.

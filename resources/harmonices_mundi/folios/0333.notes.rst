@@ -1,0 +1,40 @@
+Folio 0333 (Page 241, Sig. Hh1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0332.rst``): Page 240 (sig. ``Gg4v``, catchword ``præsen-``) — ends mid-word ``quae valde praecise re-`` in Kepler's Mercury tuning remark.
+- **Current Folio** (``0333.rst``): Page 241 (running header ``HARMONICIS LIB. V.   241``, signature ``Hh``, catchword ``sunt``). Completes **XLVIII. Propositio.** with Kepler's famous challenge (*Provocatio*) inviting future mathematicians to try replacing even a single harmony without losing agreement with Tycho's astronomy, and opens **IL. Epiphonema.** (the 49th utterance, *septenarii Quadratum*, a Sabbath after six octonaries of propositions), beginning the first part of its proof on why Harmonies (Form, commensurable, finite) take precedence over solid Figures (Matter, infinitely divisible).
+- **Following Folio** (``0334.rst``): Page 242 (sig. ``Hh1v``) — continues ``sunt inter se incommensurabiles.``
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- Right margin, beside line 8 (anchored at ``Veruntamen`` via ``[#f_0333_m1]_``): ``Provocatio`` (no terminal period in 1619).
+- Right margin, beside lines 33–34 (anchored after ``natae;`` via ``[#f_0333_m2]_``): ``Vide lib. IV. / fol. 163.`` -> ``Vide lib. IV. fol. 163.``
+- Right margin, beside line 37 (anchored at ``Harmoniae`` via ``[#f_0333_m3]_``): ``vide lib. IV.`` (Note: earlier draft ``cap_09/la.rst`` misplaced this marginal note onto p. 242 / fol. ``0334``.)
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initial ``B``**: Two-line tall Roman display capital ``B`` opening ``BOnum erat,``; not extracted into ``0333.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_09/la.rst``)**:
+  - Lines 11–12 print ``cum aliâ aliquâ permutate;`` (``permutate``, not ``mutate`` as in ``cap_09/la.rst``).
+  - Line 33 prints ``quia ad hanc agendam sunt natæ;`` (``agendam`` + feminine ``natae``, whereas ``cap_09/la.rst`` had ``agenda sunt nata``); preserved verbatim with diplomatic note ``[#f_0333_n1]_`` on ``natae``.
+  - Line 31 prints polytonic Greek ``τοῦ κόσμου`` using 17th-century ``-ου`` ligatures; transcribed cleanly as ``τοῦ κόσμου``.
+  - Line 44 prints ``quàm`` (with grave accent, normalized ``quam``, relative pronoun referring to ``infinita quantitatum sectio``).
+  - Planetary glyph ``☿`` (line 5) preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``eòq;`` -> ``eoque``, ``derogandumq;`` -> ``derogandumque``, ``quamq;`` -> ``quamque``, ``quinq;`` -> ``quinque``, ``corporumq;`` -> ``corporumque``.
+  - ``librū`` -> ``librum`` (line 16), ``quantū`` -> ``quantum`` (line 30).
+  - ``-us`` suspension ``⁹``: ``viliorib⁹`` -> ``vilioribus`` (line 30).
+  - Standard scholarly abbreviations retained: ``cap.``, ``lib.``, ``fol.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``BOnum`` -> ``Bonum``, long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``Harmonijs`` -> ``Harmoniis``, ``septenarij`` -> ``septenarii``, ``Octonarijs`` -> ``Octonariis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Astronomiâ``, ``primò``, ``nimiùm``, ``politiâ``, ``Harmonicâ``, ``hîc``, ``usurpatâ``, ``confirmatâ``, ``aliâ``, ``aliquâ``, ``verò``, ``à``, ``æquè``, ``curâ``, ``præposterè``, ``Meritò``, ``operâ``, ``valdè``, ``mutuò``, ``materiâ``, ``tantò``, ``seipsâ``, ``quòd``, ``quàm``, ``quodammodò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``praesentantur`` (healing ``re-`` from ``0332.rst`` as ``repraesentantur``) and ends mid-clause at ``quarum termini`` (catchword ``sunt`` leads into ``0334.rst``).

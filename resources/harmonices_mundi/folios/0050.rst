@@ -1,0 +1,43 @@
+:folio: 0050
+:page: 32
+:signature: D4v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_44
+:title: Liber I Prop. XLIV end & Prop. XLV — Unconstructibility of Heptagon (p. 32)
+:language: la
+:kind: body
+:status: ok
+
+jus novae, post ablatam Effabilem longitudine AE. Est igitur EN bis remotiori gradu. Denique CF latus Pentekaedecagoni potest CL, & LE novas species; est igitur illic bis, hic ter, & sic quinquies remotius. Praetereaque, componuntur diversarum Classium, Trigonicae & Pentagonicae, proprietates in unum, est igitur scientia heterogenea. Quid jam de Triacontagoni latere sentiendum? cum semper augeatur gradus remotionis, cum ipsa duplicatione laterum prioris.
+
+At subtensa septem quindecimis, hoc est 14 Tricesimis, utitur latere Triacontagonico, est igitur eo posterius. Subtensa vero 7 Tricesimis est ab illa, per bisectionem; eademque gignit subtensam 8 Tricesimis, id est 4 quindecimis, a qua est etiam subtensa 2 quindecimis, per bisectionem. Quanquam haec habet ortum etiam alium; verbicausa, subtensa MF [#f_0050_m]_, quadratum habet compositum ex quadrato CF lateris Pentekaedecagonici, & rectangulo sub eodem CF & FI latere Pentagonico. Utroque modo posterior est superioribus figuris.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_45
+
+XLV. Propositio.
+----------------
+
+**Heptagonus & figurae ab eo omnes, quae numerum laterum ex Primis (sic dictis) unum habent, earumque stellae, totaeque adeo classes ab iis derivatae, extra circulum descriptione Geometrica carent : in circulo, etsi laterum quantitas est necessaria, illam tamen ignorari aeque necesse est.**
+
+Magna res agitur, per hunc enim effectum stetit, quo minus Heptagonus, & caeterae hujus generis figurae, a Deo fuerint adhibitae ad ornatum Mundi, ut sunt quidem adhibitae scibiles figurae in superioribus explicatae.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0050.g1.png
+      :alt: Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32, fol. 0050)
+      :caption: Editio princeps (Lincii 1619, Lib. I, p. 32, fol. 0050): Septangulum regulare BCDEFGH cum diagonalibus et triangulo BEF.
+
+   .. picture:: 0050.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32, fol. 0050)
+      :caption: Vectorisatio calibrata (0050.g1.svg): Septangulum BCDEFGH cum triangulo aequicruro BEF.
+
+Sit igitur Heptagonus BCDEFGH, & connectantur anguli omnes cum omnibus, & sit A centrum circuli, & Diameter BAP, & A connectatur cum E.
+
+Primum igitur tales figurae impropriam supra dictam demonstrationem nullam nanciscuntur : est enim earum numerus laterum & angulorum, ex Primis unus : at nulla biga figurarum praemissarum, totum circulum dividit in partes Numero aliquo Primo numerabiles : sed sortiuntur illae Numerum Multiplicem Numerorum utriusque figurae.
+
+Sed neque propriam habent hujusmodi figurae demonstrationem ex angulorum numero : quia quicquid ex hoc elicitur, id vagum & multiplex minimeque determinatum est.
+
+Secetur enim Heptagonus in sua triangula quinque, duo extrema aequicrura Obtusangula BDC, BGH, unum intimum aequicrurum Acutangulum BEF, & duo Scalena interjecta BED, BFG. Cum igitur circumferentia, super qua stant crura anguli, ad circumferentiae partem oppositam facti, admetiatur angulo suam quantitatem, angulus BEF stat super tribus circumferentiae partibus, BH, HG, GF : angulus BFE similiter super tribus, BC, CD, DE; at EBF super una EF. Ergo BEF est tale triangulum, quod habet utrumque angulum ad basin triplum ejus qui ad verticem. Eodem modo probatur Scalenum BED habere angulos
+
+.. [#f_0050_m] *Marginalis (1619, p. 32)*: M repone medio loco inter I. C.

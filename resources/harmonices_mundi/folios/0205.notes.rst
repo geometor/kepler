@@ -1,0 +1,36 @@
+Folio 0205 (Page 115, Sig. P2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0204.rst``): Page 114 (sig. ``P1v``, catchword ``de ve-``). Introduces Kepler's verbatim Latin transcription of :person:`Proclus <proclus>` (*In Euclidem*, Book I), ending on the 1619 printed page with ``un-`` (though ``0204.rst`` stops at ``transcribere de verbo ad verbum.``).
+- **Current Folio** (``0205.rst``): Page 115 (running header ``HARMONICIS LIB. IV.   115``, marginal section label ``CAP. I.`` at top right, printed signature ``P 2`` = ``P2r``, catchword ``angu-``). Opens mid-word ``de veniat`` (continuing ``un-`` from the bottom of p. 114), presenting Proclus's first and second arguments against deriving mathematical species by empirical abstraction from mutable sensible bodies (with Kepler's Christianized parenthetical glosses on divine exemplars, creation, and the human soul as image of God, plus the textual emendation ``μόνιμα non γόνιμα lego``). Ends mid-sentence ``Aequicrurum habere`` (catchword ``angu-``).
+- **Following Folio** (``0206.rst``): Page 116 (sig. ``P2v``) — opens ``angulos duobus rectis aequales``, continuing Proclus's citation of Aristotle's *Posterior Analytics* on universal versus particular demonstrations.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: ``CAP. I.`` (section locator header; not footnoted).
+- Right margin, beside lines 18–22 (anchored at ``Atqui si illa`` via ``[#f_0205_vera_essentia]_``): ``Vera mathematicarum rerum essentia in Anima.`` (printed with ``eſſē- | tia``).
+- Right margin, beside lines 37–41 (anchored at ``Secundo si ab infra`` via ``[#f_0205_species_non_collectas]_``): ``Mathematicas species non esse collectas in unum à singularibus quantis.`` -> ``Mathematicas species non esse collectas in unum a singularibus quantis.``
+- Right margin, beside lines 44–46 (anchored after ``probemus?`` via ``[#f_0205_allegationes]_``): ``Allegationes ex Aristotele.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Quotations**:
+  - Lines 29–30: ``(μόνιμα non γόνιμα lego)`` preserved verbatim in Unicode polytonic Greek inside Kepler's parenthetical remark.
+- **1619 Printer's Slips & Spacing Preserved & Annotated**:
+  - Line 23 prints ``imaniges,`` (letter transposition for ``imagines,``); preserved verbatim and annotated via ``[#f_0205_imaniges]_``.
+  - Line 35 prints ``illispropagantur`` with omitted word space; separated cleanly as ``illis propagantur``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``tantaq;`` -> ``tantaque``, ``namq;`` -> ``namque``, ``aliásq;`` -> ``aliasque``, ``ergò`` -> ``ergo``, ``Quib⁹`` -> ``Quibus``, ``necq;`` -> ``necque``, marginal ``eſſē-tia`` -> ``essentia``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ`` -> ``ae``, ``eſſentijs`` -> ``essentiis``, grave/circumflex accents stripped (``à``, ``multò``, ``minimè``, ``priùs``, ``verò``, ``cùm``, ``potiùs``, ``quàm``, ``Imò``, ``Secundò``, ``infrà``).
+  - Italic Proclus quotation enclosed in ``*...*`` with roman Keplerian parentheticals, ``:person:`` roles, and footnote anchors placed outside emphasis spans.

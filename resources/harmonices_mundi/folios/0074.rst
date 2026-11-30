@@ -1,0 +1,37 @@
+:folio: 0074
+:page: 58
+:signature: G4v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_25
+:title: Liber II Prop. XXV — Five Platonic Solids (p. 58)
+:language: la
+:kind: body
+:status: ok
+
+*lumna fit, hians infra ut supra, figura quinquangulari; in quam congruit alia Pyramis pentahedrica; ut figura claudatur undique. Hinc Icosaëdron.* [#f_p58_pp]_
+
+*Sic est transactum cum Trigonis meris.*
+
+*Tres Tetragonici anguli, sunt tres recti, minus quam quatuor recti plani: congruunt ergo ad formandum angulum solidum, hiantque coagmentati tetragoni, tribus rectis planis angulis, & vicissim extant tres anguli trium illorum planorum: tres igitur alii Tetragoni, singulis angulis in unum solidum congruentes, apti sunt & congrui, qui suis extantibus illos hiatus expleant, suisque hiatibus illos extantes recipiant. Hinc Hexaëdron vel Cubus.* [#f_p58_qq]_
+
+*Quatuor Tetragonici aequant quatuor rectos, quare per XVI non solidum quid formant. Sic est transactum cum Tetragonis meris.*
+
+*Tres Pentagonici anguli sunt 18 quintae unius plani recti, minus quam 20 quintae seu quatuor recti: congruunt igitur ad unum solidum formandum; quod si Pentagonus unus in basi cingatur hoc pacto quinque aliis, figura sursum hiat 5. angulis planis pentagonicis, habetque extantes quinque angulos planos pentagonicos. Alia igitur ex adverso figura est struenda, hujus similis; & quini alterutrius anguli plani extantes congruent in quinos reliquae hiatus, & vicissim. Hinc nascitur Dodecahedron.* [#f_p58_rr]_ *Transactum sic est cum Pentagonis meris, & simul cum figuris omnibus unius solius speciei coaptandis: quia tres Hexagonici per XVI, non assurgunt ad solidandum.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0074.g1.png
+      :alt: Archival 1619 woodcuts of the five regular Platonic solids inscribed in spheres (Harmonices Mundi Lib. II, p. 58, fol. 0074)
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 58, fol. 0074): Quinque corpora regularia circulis inscripta (1. Cubus, 2. Tetrahedron, 3. Dodecahedron, 4. Icosaëdron, 5. Octaëdron).
+
+   .. picture:: 0074.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Quinque corpora regularia (Lincii 1619, Lib. II, p. 58, fol. 0074)
+      :caption: Vectorisatio calibrata (0074.g1.svg): Quinque corpora regularia circulis inscripta (fol. 0074).
+
+*Haec sunt illa corpora quinque, quae figuras mundanas appellare* [#f_p58_mundanae]_ *sunt soliti Pythagoraei &* :person:`Plato <plato>`, *&* :person:`Euclidis <euclid>` *commentator* :person:`Proclus <proclus>`: *quae quomodo fuerint applicata corporibus mundanis, in praeambulo lib. I. dixi, incertum esse. Communis quidem persuasio est, ducta ex* :person:`Aristotele <aristotle>`, *Philosophos illos ad quinque simplicia Corpora Mundi respexisse secundum quinarium numerum harum figurarum, scilicet ad quatuor Elementa, Ignem, Aërem, Aquam, Terram, & ad sic dictam Quintam Essentiam, seu Materiam coelestem; comparatis figurarum proprietatibus, cum simplicium illorum corporum affectionibus. Nam in Cubo rectitudo super basi quadrata stabilitatis quandam adumbrationem habet, quae eadem proprietas est & Materiae terrestris, gravitatis momentis ima petentis: cum etiam totus Terrae globus vulgo credatur in medio Mundi quiescere. Vicissim Octahedri congruus est situs aspectui, si is a duobus oppositis angulis velut in torno suspendatur, inter quos medio praecise loco est latens qua-*
+
+.. [#f_p58_pp] *Marginalis (1619, p. 58)*: Pp. & hic num. 4.
+.. [#f_p58_qq] *Marginalis (1619, p. 58)*: Q q & hic num. 1.
+.. [#f_p58_rr] *Marginalis (1619, p. 58)*: R r. & hic num. 3.
+.. [#f_p58_mundanae] *Marginalis (1619, p. 58)*: Figurae Mundanae.

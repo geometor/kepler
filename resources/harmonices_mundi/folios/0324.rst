@@ -1,0 +1,30 @@
+:folio: 0324
+:page: 232
+:signature: Ff4v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 232)
+:language: la
+:kind: body
+:status: ok
+
+*Telluris & Veneris faciunt Sextam duram, quae per demonstrata libri III. divisibilis est in Diatessaron & Tertiam duram. Ergo motus Saturni, qui adhuc celerior est hoc jam concordato, infra tamen magnitudinem intervalli Concinni, is non exacte concordabit. At talis est perihelius Saturni ipsissimus, quia distat ab ejus aphelio plus quam intervallo 4 5. plus scilicet uno Commate 80. 81. (quod minus est Concinno minimo) per XXXVIII. Non concordat igitur exacte perihelius Saturni. At nec exacte aphelius Iovis : is enim cum perihelio Saturni, non exacte consonante, consonat per Diapason perfectum, per VIII. quare per dicta libro III. nec ipse exacte consonare poterit.*
+
+**XL. Propositio.**
+
+Ad communem Iovis & Martis divergentium motuum Harmoniam 1. 8. Trisdiapason, prioribus rationibus stabilitam, addi oportuit Limma Platonicum.
+
+*Nam quia inter aphelios Saturni & Telluris debuit esse 1. 32. hoc est 12, 384, per XXXI ; ab aphelio vero Telluris ad perihelium Martis debuit esse 3. 2. hoc est 384. 256. per XV ; & ab aphelio Saturni ad ejus perihelium 4. 5. vel 12. 15. cum additamento, per XXXVIII ; denique a perihelio Saturni ad aphelium Iovis 1. 2. vel 15. 30. per VIII : restat igitur ab aphelio Iovis ad perihelium Martis 30. 256, dempto Saturni additamento. Atqui 30. 256. superat 32. 256. hoc est 1. 8. quantitate 30. 32. hoc est 15. 16. vel 140.* [#f_0324_n1]_ *256. quod est Semitonium. Detractum igitur a 240. 256. Saturni additamentum, quod prop. XXXVIII. debuit esse 80. 81. hoc est 240. 243, relinquit 243. 256 ; id vero est Limma Platonicum, scilicet 19. 20. fere : vide lib. III. Ad 1. 8. igitur addendum fuit Limma Platonicum.*
+
+Itaque major Jovis & Martis proportio, divergentium sc. motuum, esse debet 243. 2048. quod est medium quodammodo inter 243. 2187. & 243. 1944. id est inter 1. 9. & 1. 8. quarum illam supra requirebat Analogia, hanc Harmonica concinnitas vicinior.
+
+**XLI. Propositio.**
+
+Martis motuum propria proportio necessario dupla est facta proportionis Harmonicae 5. 6. scilicet 25. 36.
+
+*Nam quia proportio Iovis & Martis motuum divergentium, debuit esse 243. 2048. id est 729. 6144. per praecedentem : convergentium vero 5. 24, id est 1280. 6144. per XIII : summa ergo propriarum utriusque necessario fuit 729. 1280. vel 72900. 128000. Sed Iovis solius propria debuit fieri 6561. 8000, id est 104976. 128000, per XXXVIII. Ablata ergo hac Ioviali, ab utriusque summa, relinquitur propria Martis 72900. 104976. id est 25. 36. cujus dimidia est 5. 6.*
+
+*Aliter sic. Ab aphelio Saturni ad aphelium Telluris motum est 1. 32. seu 120. 3840. ab eodem illo ad perihelium Iovis est 1. 3. seu 120. 360. cum suo additamento. Hinc vero ad aphelium Martis est 5. 24. seu 360. 1728. Igitur ab*
+
+.. [#f_0324_n1] *Nota diplomatica (1619, p. 232)*: The 1619 Linz print reads ``140. 256.`` (compositor's digit slip ``1`` for ``2`` in ``240. 256.``, which is printed correctly immediately below on the next line); preserved verbatim.

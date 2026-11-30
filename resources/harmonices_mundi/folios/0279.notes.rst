@@ -1,0 +1,37 @@
+Folio 0279 (Page 187, Sig. Aa2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folios**: Text page 186 (``0276.rst``, sig. ``Aa1v``, ending mid-word ``infra Mercurii cir-``, catchword ``culum``), separated by the tipped-in folding copperplate leaf (blank verso ``0277.png``, skipped; engraved plate ``0278.rst``).
+- **Current Folio** (``0279.rst``): Page 187 (running header ``HARMONICIS LIB. V.   187``, signed recto ``Aa 2``, catchword ``Quod``). Concludes **Axiom IV**: reports that the Dodecahedron and Icosahedron fall slightly short of the Mars–Earth and Earth–Venus intervals (a gap not bridged even by the lunar orb), notes that the Small Stellated Dodecahedron (*Echinus*, cross-referenced to ``Fol. 182``) spans from Mars's perihelion to Venus's mean circle, and deduces — invoking :person:`Plato's <plato>` dictum that God *ever practices geometry* (*aeternam exercens Geometriam*) — that additional harmonic principles beyond the five solids must govern the twenty pairwise comparisons of planetary eccentricities. Opens **Axiom V** (true orbital speeds / area law from *Astronomia Nova*): delays in equal arcs of an eccentric orbit are directly proportional to their distances from the Sun.
+- **Following Folio** (``0280.rst``): Page 188 (sig. ``Aa2v``) — continues Axiom V (sub-axioms 2–8: elliptical orbit, Sun at focus, mean-anomaly speed) and expounds **Axiom VI** (apparent daily angular velocities from the Sun, varying inversely as the square of distance).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. III.`` (lightly inked/smudged third numeral; not anchored as footnote).
+- Right margin, beside line 16 (anchored after ``cui nomen Echino feci;`` via ``[#f_0279_m1]_``): ``Fol. 182.`` (referring back to the woodcut of the *stella solida* on p. 182 / fol. ``0272``; the final digit ``2`` is slightly smudged in the 1619 impression).
+- Right margin, beside lines 40–45 (anchored after ``Quinto`` via ``[#f_0279_m2]_``): ``V. Axiomata aſtronomica motuum verorum.`` -> ``V. Axiomata astronomica motuum verorum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Compositor's Duplication Preserved & Annotated**:
+  - Line 1 opens with full ``circulum`` (repeating the ``cir-`` already printed at the foot of p. 186 / fol. ``0276`` with catchword ``culum``); preserved verbatim and annotated via ``[#f_0279_n1]_``.
+  - Line 38 prints a faint double dot/speck after ``corpora.``; normalized to single period ``corpora.``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 34: ``etiā`` -> ``etiam``.
+  - Line 35: ``eamq;`` -> ``eamque``.
+  - Line 37: ``Orbiū`` -> ``Orbium``.
+  - Line 38: ``plurib⁹`` -> ``pluribus``, ``op⁹`` -> ``opus``, ``quinq;`` -> ``quinque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Diaereses preserved verbatim: ``Dodecaëdricorum``, ``Icosaëdricorum``, ``Dodecaëdri``, ``Dodecaëdron``, ``Octaëdron``, ``Icosaëdron``, ``Tetraëdron``.
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``principijs`` -> ``principiis``, ``commentarijs`` -> ``commentariis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``à``, ``verò``, ``quàm``, ``ſuprà``, ``infrà``, ``eòque``, ``planè``, ``præcisè``, ``illîc``, ``iſtîc``, ``hîc``, ``ſanè``, ``quòd``, ``cùm``, ``è``, ``ſolùm``, ``alterâ``, ``Quintò``) normalized.
+- **Cross-Folio Boundary**: Opens with compositor-duplicated ``circulum`` (continuing ``infra Mercurii cir-`` from ``0276.rst``) and ends mid-sentence ``& vicissim,`` (catchword ``Quod``, continuing directly onto ``0280.rst``).

@@ -1,0 +1,31 @@
+Folio 0015 (Page [ded. 3], Sig. \*3r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0014.rst``): Second page of the *Epistola Dedicatoria* (sig. ``*2v``, catchword ``proui-``), ending mid-sentence ``reputantem, non Dei``.
+- **Current Folio** (``0015.rst``): Third unnumbered page of the *Epistola Dedicatoria* (running header ``DEDICATIO.``, unsigned recto ``*3r``, catchword ``bus``). Praises King James I as a peacemaking *Harmostes* who united England and Scotland under the shared name of Great Britain (*Magnae Britanniae*), ending centuries of bloody strife—an omen Kepler had earlier celebrated in *De Stella Nova* (1606) with the Scottish verse comparing the new star to a burning carbuncle (*veluti Carbunculus*). In the final paragraph Kepler laments the threefold public dissonance of Christendom's confessional factions (*Vocum trifariam obstrepentium*).
+- **Following Folio** (``0016.rst``): Fourth page of the *Epistola Dedicatoria* (sig. ``*3v``) — opens mid-word ``bus``, completing ``qui-`` as ``quibus``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None printed. (Faint show-through ink visible in the outer right margin beside lines 12–13 is bleed-through from the verso ``0016.png``.)
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``prouidentiam`` -> ``providentiam``, ``auolare`` -> ``avolare``, ``vſibus`` -> ``usibus``, ``ſuauitatem`` -> ``suavitatem``, ``Dauidicâ`` -> ``Davidica``, ``breui`` -> ``brevi``, ``vtraq;`` -> ``utraque``, ``prouinciâ`` -> ``provincia``, ``vnam`` -> ``unam``, ``vt`` -> ``ut``, ``nouâ`` -> ``nova``, ``euentus`` -> ``eventus``.
+  - Long-s ``ſ``, e-caudata ``ę``, and ligatures ``æ``/``œ``: ``æui`` -> ``aevi``, ``hęreditate`` -> ``haereditate``, ``hęreditariam`` -> ``haereditariam``, ``fœliciſſimè`` -> ``foelicissime``, ``ſęculorum`` -> ``seculorum`` (1619 prints ``ſęculorum``; normalized to ``seculorum``), ``cętera`` -> ``caetera``, ``pręſtantius`` -> ``praestantius``, ``Scotię`` -> ``Scotiae``, ``Harmoſtę`` -> ``Harmostae``, ``quę`` -> ``quae``.
+  - Diacritics stripped: ``lentè`` -> ``lente``, ``à`` -> ``a``, ``tuâ`` -> ``tua``, ``Dauidicâ`` -> ``Davidica``, ``prouinciâ`` -> ``provincia``, ``fœliciſſimè`` -> ``foelicissime``, ``Hôc`` -> ``Hoc``, ``publicâ`` -> ``publica``, ``ſtellâ nouâ`` -> ``stella nova``, ``paulò`` -> ``paulo``, ``publicè`` -> ``publice``, ``ſententiâ`` -> ``sententia``.
+  - Renaissance spellings preserved: ``spacium``, ``foelicissime``, ``caetera``, ``adspirare``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``vtraq;`` -> ``utraque``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``qui-`` (catchword ``bus``), joining ``bus`` on ``0016.rst`` as ``quibus``.

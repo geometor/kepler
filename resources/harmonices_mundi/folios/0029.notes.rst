@@ -1,0 +1,37 @@
+Folio 0029 (Page 11, Sig. b2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0028.rst``): Page 10 (sig. ``b1v``, catchword ``nus ex-``), ending mid-word ``plana hacte-``.
+- **Current Folio** (``0029.rst``): Page 11 (running header ``Demonstratione. Lib: I.   11``, printed signature ``b 2`` = ``b2r``, catchword ``Hic``). Opens mid-word ``nus explicata`` (completing ``hactenus``) to conclude **Definitio XVI**, then presents **Definitio XVII** (Fifth Degree: pairs whose sum of squares and common rectangle are both *Effabile*, with the numerical illustration ``sqrt(2)`` and ``sqrt(8)``; ``.. unit-break:: harmonices_mundi/liber_i/def_17``) and opens **Definitio XVIII** (Sixth Degree: twin cases where one of sum-of-squares / common-rectangle is *Effabile* and the other is *Meson*, citing Euclid X.22, X.24, X.26, X.28; ``.. unit-break:: harmonices_mundi/liber_i/def_18``).
+- **Following Folio** (``0030.rst``): Page 12 (sig. ``b2v``) — opens ``Hic Rectangulum binarum``, completing Definitio XVIII before proceeding to Def. XIX, Def. XX, and Prop. XXI.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_17`` before ``XVII. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_18`` before ``XVIII. Definitio.``.
+- **Presswork & Authentic 1619 Readings**:
+  - Line 2 prints an inverted ``u`` sort in ``commenſnrabiles`` and a stray dot after ``inter ſe.``; corrected silently to ``inter se commensurabiles.``.
+  - Def. XVII prints ``latus de quadro 8.`` and ``quia quadra ſunt`` (compact Latin *quadrum*/*quadra* alongside *quadrato*/*quadrata*); preserved verbatim.
+  - Def. XVIII final italic line prints ``per. 24. decimi Eucl.`` (stray period after ``per``); normalized to ``per 24. decimi Eucl.``.
+- **Display Initials & Italics**:
+  - Two-line Roman initials ``S`` + ``it`` and ``S`` + ``extus`` normalized to ``Sit`` and ``Sextus``.
+  - Italic scholia under Def. XVIII preserved in italics (keeping ``Eucl.`` untagged inside italic spans).
+- **Expanded Abbreviations & Orthographic Regularizations**:
+  - ``utrumq;`` -> ``utrumque`` (twice), ``ampliusq;`` -> ``ampliusque``; standard abbreviation ``Eucl.`` retained verbatim.
+  - ``juncta`` / ``junctæ`` -> ``iuncta`` / ``iunctae``; long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``planè``, ``ampliùsque``, ``minùs``, ``quàm``, ``ſolâ potentiâ``, ``ergò``, ``eòque``, ``quòd``, ``exactè``, ``verò``, ``mutuò``).
+- **Cross-Folio Boundary**: Opens mid-word ``nus`` (healing ``hacte-`` from ``0028.rst`` -> ``hactenus``); ends Def. XVIII's second italic scholium cleanly before the Roman closing paragraph ``Hic Rectangulum`` on ``0030.rst``.

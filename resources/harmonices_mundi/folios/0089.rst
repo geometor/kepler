@@ -1,0 +1,51 @@
+:folio: 0089
+:page: 65
+:signature: H4r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_28
+:title: Liber II Prop. XXVIII end & Consectarium XXIX (p. 65)
+:language: la
+:kind: body
+:status: ok
+
+*cus & unus pentagonicus, aut quicunque alius hujus loco, rejiciuntur per XXIV, quia trigonus est imparilatera figura.*
+
+*Cum igitur porro sint tres solum anguli plani: nulla inter figuras toleratur imparilatera, per eandem XXIV.*
+
+*Tetragonicus igitur, cum Hexagonico & Octogonico minimis, minus faciunt 4 rectis; & congruunt 12 Tetragoni, 8 Hexagoni, & 6 Octogoni, in unum Icosihexaëdron, quod appello truncum Cuboctaëdron: non quod truncatione nasci possit; sed quia simile est truncato Cuboctaëdro. Pingitur num. 6.*
+
+*Tetragonicus cum Hexagonico & Decagonico, minus 4 rectis efficiunt: & congruunt 30 Tetragoni, 20 Hexagoni & 12 Decagoni, in unum Hexacontadyhedron, quod appello truncum Icosidodecaëdron, simili de causa ut proximum. Pingitur num. 7.*
+
+*Si pro Decagonico succedat in societatem Dodecagonicus; implentur 4 recti, nec fit solidum; sic etiam si pro Hexagonico succedat Octogonicus, & aliquis, Octogonico major, sit tertius; superantur 4 recti: nec minus, si absit Tetragonicus, & socientur tres distinctarum figurarum parilaterarum majores. Igitur stat omnis Archimedeorum familia intra num. 13. quod erat demonstrandum.*
+
+.. unit-break:: harmonices_mundi/liber_ii/consectarium_29
+
+**XXIX. CONSECTARIUM.**
+
+Figurae congruae sunt in universum duodecim, octo Radicales seu Primae, & quatuor auctae seu Stellae.
+
+1. Trigonus
+2. Tetragonus.
+3. Pentagonus
+4. Hexagonus
+5. Octogonus
+6. Decagonus
+7. Dodecagonus
+8. Icosigonus
+9. Stella Pentagonica
+10. Stella Octogonica
+11. Stella Decagonica
+12. Stella Dodecagonica.
+
+Gradus congruentiae distincti sunt. In primo sunt Trigonus & Tetragonus, *quia congruunt tam in solido, quam in plano, tam singularum specierum inter se, quam junctarum, & cum aliis.*
+
+*Secundo gradu consistunt Pentagonus cum stella sua. Nam congruunt & singularum specierum inter se, in solido: & tradunt mutuas operas in plano: sed potior est Pentagonus; quia congruit etiam cum aliis nonnullis tam in plano, quam in solido.*
+
+*Tertius est Hexagoni, quia figurae hujus speciei congruunt in plano, cum aliis vero tam in solido quam in plano.*
+
+*Quartum gradum tenent Octogonus & Decagonus cum stellis suis. Nam Radicales illae, cum aliis nonnullis congruunt in solido, stellae vero cum figuris singularum specierum quadamtenus: in plano vero omnes quatuor congruunt cum aliis, magis tamen varie magisque perfecte Octogonica secta.*
+
+*Quintus gradus habet Dodecagonum cum stella sua; quia in solido quidem minime; at in plano multifariam congruunt cum aliis; in solido igitur sola magnitudine impediuntur. Causa planitiei praeferenda est haec secta gradui quarto.*
+
+*Ultimus gradus est Icosigoni, quia is non nisi in plano, nec nisi cum aliis, & cum illis ipsis quoque imperfecte congruit.*

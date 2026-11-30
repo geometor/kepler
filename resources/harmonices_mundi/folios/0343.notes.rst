@@ -1,0 +1,33 @@
+Folio 0343 (Page 251, Sig. Ii2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0342.rst``): Page 250 (sig. ``Ii1v``, catchword ``Pla-``) — closes mid-phrase ``cum Aspectibus``.
+- **Current Folio** (``0343.rst``): Page 251 (running header ``APPENDIX   251``, signature ``Ii 2``, catchword ``Medici``). Completes the survey of :person:`Ptolemy's <ptolemy>` *Harmonics* Book III, chapters 9–16: comparing ch. 9 (Aspects) to Kepler's Book IV chaps. 4–6; dismissing chaps. 10–13 as poetic/oratorical analogies rather than real celestial ratios; showing why ch. 14's harmonic sphere ratios failed under Ptolemaic astronomy (superseded by Kepler's *Mysterium Cosmographicum* and Book V); noting that chaps. 14–16 lacked text in the manuscript (Kepler supplied text for chaps. 15–16, the latter from Macrobius, noting its astrological divergence from solar-centered harmonies); and transitioning to the comparison with Robert Fludd (*D. Roberti de Fluctibus*).
+- **Following Folio** (``0344.rst``): Page 252 (sig. ``Ii2v``) — opens ``Medici Londinensis...``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 39 prints ``negocio`` (Renaissance ``c`` for ``t``); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄ced:`` -> ``praeced:``, ``p̄ſertim`` -> ``praesertim``, ``ꝑ`` -> ``per``, ``ꝑportione`` -> ``proportione``, ``ꝑpriam`` -> ``propriam``, ``iḡr`` -> ``igitur``, ``ſcđm`` -> ``secundum``, ``qͦ`` -> ``quo``.
+  - ``-que`` and ``-us`` contractions: ``pleraſq;`` -> ``plerasque``, ``deniq;`` -> ``denique``, ``Atq;`` -> ``Atque``, ``context⁹`` -> ``contextus``, ``Ptolemæ⁹`` -> ``Ptolemaeus``, ``familiaritatib⁹`` -> ``familiaritatibus``, ``min⁹`` -> ``minus``.
+  - Nasal macrons: ``conſentaneū`` -> ``consentaneum``, ``motuū`` -> ``motuum``, ``propriorū`` -> ``priorum``/``propriorum``, ``conſiderādum`` -> ``considerandum``, ``aſtronomiā`` -> ``astronomiam``, ``menſurabilē`` -> ``mensurabilem``, ``Harmoniarū`` -> ``Harmoniarum``, ``Erronū`` -> ``Erronum``, ``ſonorū`` -> ``sonorum``, ``cū`` -> ``cum``.
+  - Standard scholarly abbreviations retained: ``cap.``, ``cap:``, ``lib:``, ``sc.``, ``D.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``varijs`` -> ``variis``, ``principijs`` -> ``principiis``, ``repetij`` -> ``repetii``, ``apparentijs`` -> ``apparentiis``, ``ijs`` -> ``iis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, diaeresis in ``poëtico`` normalized, and Latin grave/circumflex diacritics (``verò``, ``cùm``, ``exceptâ``, ``particulâ``, ``naturâ``, ``accidentariè``, ``suâ``, ``usitatâ``, ``quàm``, ``secùndum``, ``à``, ``terrâ``, ``per``/``cùm``) normalized.
+- **Cross-Folio Boundary**: Opens ``Planetarum.`` (matching catchword ``Pla-`` on ``0342.rst``) and ends mid-title ``D. Roberti de Fluctibus`` (catchword ``Medici`` leads into ``0344.rst``).

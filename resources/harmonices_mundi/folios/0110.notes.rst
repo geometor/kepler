@@ -1,0 +1,32 @@
+Folio 0110 (Liber III, Page 20, Sig. C2v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0109.rst``): Liber III, Page 19 (sig. ``C2r``, catchword ``PRO-``), completing **PROPOSITIO III.** and **PROPOSITIO IV.**
+- **Current Folio** (``0110.rst``): Liber III, Page 20 (running header ``20   De Proportionibus``, unsigned verso ``C2v``, catchword ``Totus``). Presents **PROPOSITIO V.** (star polygons of constructible figures yield consonant arcs except when the numerator of the coprime cut-off part is characteristic of an indemonstrable figure, proved on the 20-gon star ``9/20`` via ``9 : 2 1/2 = 18 : 5``), **PROPOSITIO VI.** (remainders that are continuous doubles of their consonant part are consonant with both the part and the whole), and opens **PROPOSITIO VII.** (remainders standing to the half or quarter of the circle as the whole stands to a consonant or dissonant part are correspondingly consonant or dissonant with the whole).
+- **Following Folio** (``0111.rst``): Liber III, Page 21 (sig. ``C3r``) — opens ``*Totus circulus...*`` (completing **PROPOSITIO VII.**).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Print Slip Preserved & Annotated**:
+  - Prop. V enunciation, lines 3–4 print ``ut eſt in Axio-te primo:`` (omitted syllable ``ma``); preserved verbatim as ``Axiote`` and annotated via ``[#f_0110_axiote]_``.
+- **Half-Fraction Notation (``∫`` = *semis*)**:
+  - Prop. V proof prints ``2 ∫.`` (lines 10, 12) and ``2 ∫`` (line 16) using the long-s *semis* symbol for ``1/2``; normalized to ``2 1/2`` (preserving ``2 1/2.,`` punctuation in line 12).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``eodē`` -> ``eodem``, ``namq;`` -> ``namque``, ``uſq;`` -> ``usque``, ``iterumq;`` -> ``iterumque``, ``etiamq;`` -> ``etiamque``, ``ejuſq;`` -> ``eiusque``, ``quā`` -> ``quam``, ``ſc.`` -> ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``jure`` -> ``iure``, ``alicujus`` -> ``alicuius``, ``hujus`` -> ``huius``, ``cujus`` -> ``cuius``, ``jam`` -> ``iam``, ``major`` -> ``maior``, ``ejus`` -> ``eius``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens **PROPOSITIO V.** cleanly and ends mid-sentence ``ad illam, quam*`` (catchword ``Totus``), continuing the italicized proof of Prop. VII on ``0111.rst``.

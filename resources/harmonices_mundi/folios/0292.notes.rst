@@ -1,0 +1,36 @@
+Folio 0292 (Page 200 [impr. 100], Sig. Bb4v) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0291.rst``): Page 199 (unsigned recto ``Bb4r``) — closes mid-sentence ``Propius accedit`` with catchword ``Har-``.
+- **Current Folio** (``0292.rst``): Page 200 (running header misprints page numeral ``100`` for ``200``: ``100   DE MOTIBUS PLANETARUM``, left-margin running chapter mark ``CAP. IV``, unsigned verso ``Bb4v``, catchword ``137. 138``). Continues **Liber V, Caput IV**, finishing the pairwise extreme-motion ratios (Jupiter–Mars ``5:24``, Mars–Earth ``2:3`` and ``5:12``, Earth–Venus ``3:5`` and ``5:8``, Venus–Mercury ``1:4`` and ``3:5``), summarizing how close every pair comes to exact musical harmony, and beginning the derivation of same-side (*ejusdem plagae*: aphelion-to-aphelion and perihelion-to-perihelion) ratios.
+- **Following Folio** (``0293.rst``): Page 201 (sig. ``Cc1r``) — opens mid-sentence ``137. 138. inter perihelias.``, completing same-side ratios and contrasting single-planet monody with multi-planet polyphony.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at top left: ``CAP. IV``.
+- Left margin, beside lines 31–36 (anchored at ``ab Harmoniis,`` via ``[#f_0292_m1]_``): ``Quæ Har-moniæ in-ter ejuſdē plagæ mo-tus bino-rum.`` -> ``Quae Harmoniae inter ejusdem plagae motus binorum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Pagination Misprint**:
+  - Top-left page number is misprinted ``100`` instead of ``200`` (between p. 199 on ``0291`` and p. 201 on ``0293``). Recorded in ``:page: 200 [impr. 100]``.
+- **Notable 1619 Print Readings Preserved**:
+  - Line 38 prints the Mars glyph ``♂`` before ``2. 3.`` (``5. 24. min⁹ 157. 158. ♂ 2. 3. minus 29. 30``), where secondary editions print ``& 2. 3.``; preserved verbatim and annotated via ``[#f_0292_mars]_``.
+  - Preserved ``Iovis`` (lines 33, 34, 35) vs. ``Jovem`` (line 29), ``11 pr. 51 sec. +`` (line 13), and ``137. 138.,`` (line 42) faithfully as printed.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``min⁹`` -> ``minus`` (lines 36, 37, 38); marginal ``ejuſdē`` -> ``ejusdem``.
+  - Standard scholarly abbreviations ``sc.``, ``pr.``, ``sec.``, ``sem. sec.`` retained as printed.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``intermedijs`` -> ``intermediis``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``Sextâ``, ``quàm``, ``exactiſſimè``, ``paulò``, ``imperfectiùs``, ``cùm``, ``verò``, ``perfectiſſimè``, ``ferè``, ``hîc``, ``harmonicâ``, ``adeòque``, ``à``, ``particulâ``, ``exactè``, ``planè``, ``adeò``, ``facilè``, ``multùm``, ``Additâ``).
+  - Planetary glyphs ``♄``, ``♃``, and ``♂`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``Harmonia 5. 24.`` (continuing ``Propius accedit`` from ``0291.rst``) and closes mid-sentence ``creabis 5. 8. plus`` (catchword ``137. 138`` introducing ``137. 138. inter perihelias.`` on ``0293.rst``).

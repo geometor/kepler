@@ -1,0 +1,32 @@
+:folio: 0233
+:page: 143
+:signature: S4r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 143)
+:language: la
+:kind: body
+:status: ok
+
+*bus, quarum altera alterius est causa, illa quae causa est, porro etiam fortius moveat tertium aliquid. Nam pro captu animae, quae debet moveri, saepe minus in illam valet causa, quam effectus; ut hic Animam sublunarem, in quantum quidem perceptiva est, plus movet scibilitas figurae centralis; in quantum vero operativa, plus congruentia figurae circumferentialis.*
+
+*Argumenta vero mea propria ad propositionem probandam sunt ista:* [#f_0233_m1]_ *enim usurpavimus ex centrum esse quandam ideam mentis Theoreticae, seu intellectus; circumferentiam facultatis Practicae seu operativae: quia ut centrum circuli basis est & origo, sic meditatio actionis. Figura igitur, quae porrigit angulum ad centrum, sc. ad Terram, ubi Anima sedet, figurae perceptrix, porrigit se quasi ad sciendum & dijudicandum, cum centrum tribunal scientiae repraesentet. Igitur in centrali figura potius spectari debet scientia; non obstante, quod illa per circulum tanquam instrumentum comparetur, ut paulo ante dictum.*
+
+*Contra figura, quae ordinat angulos in circumferentia, magis se applicat ad imitandum, exprimendumque in opere Animae, veluti ad ideam operum concurrens. Atqui potius congruentia, quam scibilitas habet operum sensilium aedificationumque ideam, quia sequitur figuras totas, cum latus, quo figura scitur, sit ejus saltem elementum. Quare in figura circumferentiali potius congruentia est respicienda, quam scibilitas.*
+
+*Alterum argumentum pro hac secunda parte nititur eadem consideratione Animae. Praestat id, propter quod sunt caetera. At propter opus Naturae sublunaris, adeoque etiam Animae humanae, facultatum inferiorum, percipiuntur configurationes; scilicet in id percipiuntur, ut opere exprimantur; major est igitur dignitas facultatis motoriae in hoc negocio. Sed scibilitas figurae Circumferentialis, perceptioni servit, Congruentia operationi, ut hactenus: igitur & congruentia figurae circumferentialis, praestat ejusdem scibilitati.*
+
+**Propositio VIII.**
+
+Arcus circuli, qui constituitur a figura incongrua, nullam conciliat Efficaciam radiationibus binorum planetarum, arcum determinantium.
+
+*Nam si congruentia est causa potissima Efficaciae, per Prop: III. IV. & VII. hac igitur deficiente, non erit sufficiens, causa hoc loco vilior, scibilitas. Etsi enim haec praepollet congruentiae in Centrali figura, per alteram partem Pr. VII: at vicissim circumferentialis figura est centrali potior, per VI. Et in illa potior congruentia, per primam partem Pr. VII. Adhuc igitur congruentia figurae circumferentialis praepollet scibilitati figurae centralis.*
+
+En causam, cur cum figurae scibiles sint infinitae, diversorum quidem graduum: Aspectus tamen pauci sint.
+
+**AXIOMA III.**
+
+Arcus circuli, quorum figurae pluribus potioribusque congruentiae, scibilitatisque gradibus pollent, efficaciores etiam recipiunt configurationes.
+
+.. [#f_0233_m1] *Marginalis & nota diplomatica (1619, p. 143)*: ``Priùs Prop. VI.`` In the 1619 Linz print the words ``Prius`` (before ``enim``) and ``Prop. VI.`` (after ``ex``) were pulled out into the right margin, leaving ``enim usurpavimus ex centrum esse`` in the body text; preserved verbatim as printed.

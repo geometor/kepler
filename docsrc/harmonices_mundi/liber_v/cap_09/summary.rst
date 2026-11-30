@@ -1,7 +1,7 @@
 :type: summary
 :layout: book
 :canonical_id: V.Cap. IX
-:order: 8
+:order: 9
 :folio: harmonices_mundi:0306
 
 .. _hm-cap_09-summary:

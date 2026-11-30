@@ -1,0 +1,20 @@
+:folio: 0279
+:page: 187
+:signature: Aa2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Echinus & Axiom V (p. 187)
+:language: la
+:kind: body
+:status: ok
+
+circulum [#f_0279_n1]_ extimum, neque tamen venire usque ad medium Mercurii circulum: denique Dodecaëdricorum quidem & Icosaëdricorum Orbium proportionibus inter se aequalibus, omnium proximas esse proportiones seu intervalla inter Martis & Telluris, interque Telluris & Veneris circulos, easque ipsas inter se similiter aequales; si ab intimo Martis ad medium Telluris, a medio vero Telluris ad medium Veneris computemus; Telluris enim medium intervallum est Medium proportionale, inter minimum Martis & medium Veneris: attamen has duas proportiones inter Planetarum circulos, adhuc esse majores, quam sunt binorum illorum in figuris orbium; sic, ut Planorum Dodecaëdri centra non tangant circulum extimum Telluris, neque Icosaëdricorum planorum centra, circulum extimum Veneris: sed nec expleri hunc hiatum, per semidiametrum orbis Lunae, supra additam Telluris intervallo maximo, infra vero ademptam ejusdem minimo: sed aliam quandam deprehendo proportionem figuralem; si nempe auctum Dodecaëdron, cui nomen Echino feci; [#f_0279_m1]_ conformatum scilicet ex duodecim stellis quinquangularibus, eoque proximum quinque corporibus Regularibus; hoc inquam, si duodecim mucrones suos collocet in circulo Martis intimo, tunc latera Pentagonorum, qui singuli singulorum radiorum seu mucronum sunt bases, attingere medium circulum Veneris. Breviter, Cubus & Octaëdron conjuges, penetrant suos planetarios orbes nonnihil; Dodecaëdron & Icosaëdron conjuges, non plane assequuntur suos, Tetraëdron praecise tangit utrumque: illic minus, istic plus, hic aequale est in Planetarum intervallis.
+
+Ex qua re patet, proportiones ipsissimas intervallorum Planetariorum a Sole, ex solis figuris Regularibus desumptas non esse; non aberrat enim ab Archetypo suo Creator, Geometriae fons ipsissimus, &, ut :person:`Plato <plato>` scripsit, *aeternam exercens Geometriam*. Et potuit sane hoc ipsum colligi vel ex eo, quod Planetae omnes intervalla per certas temporum periodos mutant: sic, ut unusquisque duo habeat insignia intervalla a Sole, Maximum & Minimum; daturque inter binos Planetas comparatio intervallorum a Sole quadruplex, vel maximorum, vel minimorum, vel contrariorum remotissimorum inter se, vel proximorum: ita fiunt binorum & binorum vicinorum planetarum comparationes numero viginti: cum e contrario, figurae solidae solum quinque sint. At vero consentaneum est, Creatorem, si curam habuit proportionis Orbium in genere, curam etiam habuisse proportionis, quae est inter singulorum in specie intervalla variantia; eamque curam utrinque eandem esse, alteramque ex altera necti: quo perpenso, obtinebimus sane & hoc, quod ad constituendas Orbium & diametros & Eccentricitates junctim, pluribus sit opus principiis, praeter quinque regularia corpora.
+
+Quinto [#f_0279_m2]_ ut ad motus veniamus, inter quos constitutae sunt Harmoniae; rursum inculco lectori, demonstratum esse a me in commentariis de Marte, ex certissimis :person:`Brahei <brahe>` observationibus, quod arcus diurni aequales in Eccentrico uno & eodem, non aequali permeentur celeritate; sed quod hae diversae *Morae in partibus aequalibus Eccentrici, observent proportionem suorum intervallorum a Sole*, fonte motus: & vicissim,
+
+.. [#f_0279_n1] *Nota diplomatica (1619, p. 187)*: Following the hyphenated ``cir-`` (catchword ``culum``) at the foot of p. 186 (fol. ``0276``), the 1619 compositor inadvertently repeated the syllable ``cir-`` at the start of line 1 of p. 187 (printing full ``circulum``); preserved verbatim.
+.. [#f_0279_m1] *Marginalis Kepleri (1619, p. 187)*: Fol. 182.
+.. [#f_0279_m2] *Marginalis Kepleri (1619, p. 187)*: V. Axiomata astronomica motuum verorum.

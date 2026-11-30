@@ -1,0 +1,50 @@
+:folio: 0289
+:page: 197
+:signature: Bb3r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 197)
+:language: la
+:kind: body
+:status: ok
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - Diurni (*Prim. Sec.*)
+     - Intervalla mediocria
+     - Itinera diurna. [#f_0289_m1]_
+   * - *Saturni Aphelii* / *Perihelii*
+     - 1. 53. / 2. 7.
+     - 9510.
+     - 1065 / 1208
+   * - *Iovis Aphelii* / *Perihelii*
+     - 4. 44 / 5. 15.
+     - 5200.
+     - 1477 / 1638
+   * - *Martis Aphelii* / *Perihelii*
+     - 28. 44. / 34. 34.
+     - 1524.
+     - 2627 / 3161
+   * - *Telluris Apheliae* / *Periheliae*
+     - 58. 6. / 60. 13.
+     - 1000.
+     - 3486 / 3613
+   * - *Veneris Apheliae* / *Periheliae*
+     - 95. 29. / 96. 50.
+     - 724
+     - 4149 / 4207
+   * - *Mercurii Aphelii* / *Perihelii*
+     - 201. 0. / 307. 3.
+     - 388.
+     - 4680 / 7148
+
+Quod igitur attinet singulorum itinera diurna, proportiones iis comprehensas oportet easdem magnitudine esse, quae prius fuerunt in intervallis, sed specie eversas : quia arcus Eccentrici, ut dictum, habent suorum intervallorum a Sole proportionem eversam.
+
+Itinera vero binorum extrema vel diversa vel conversa si consideremus, multo minus harmonicum quicquam apparet, quam prius, cum ipsos arcus considerassemus.
+
+Et sane si rem pensitemus diligentius, apparebit, non valde verisimile esse, Creatorem sapientissimum Harmonias inter ipsa potissimum itinera Planetaria procurasse. Nam si sunt Harmonicae proportiones itinerum : erunt reliqua omnia, quae habent planetae, coacta, & ex itineribus nexa, ut non sit locus alibi procurandi Harmonias. At cui bono Harmoniae inter itinera ; aut quis has harmonias percipiet ? Duo sunt, quae nobis harmonias in rebus naturalibus patefaciunt, vel lux vel sonus : illa per oculos, sensusve occultos oculis analogos, hic per aures, recepti ; quas species occupans mens, sive instinctu (de quo lib. IV. abunde) sive per ratiocinationem Astronomicam vel Harmonicam, dijudicat concinnum ab inconcinno. Jam soni in coelo nulli existunt, nec tam turbulentus est motus ; ut ex attritu aurae coelestis eliciatur stridor. Restat lux : si haec docere debet de itineribus Planetarum ; docebit vel Oculos, vel sensorium iis analogon, situm in certo loco ; & ut statim ipsa per se lux edoceat, coram videtur adesse oportere sensum. Erit igitur sensus in toto Mundo ; scilicet ut unus & idem omnium Planetarum motibus simul adsit. Nam illa via, ab observationibus, per longissimas Geometriae & Arithmeticae ambages, per proportiones orbium & caetera antea discenda, usque ad itinera haec ipsa, traducta, nimis est longa pro instinctu aliquo naturali, cujus movendi causa harmonias introductas esse consentaneum videtur.
+
+.. [#f_0289_m1] *Marginalis Kepleri (1619, p. 197)*: Ita Saturnus vix septimam partem conficit, itineris Mercurialis fitque quod :person:`Aristoteles <aristotle>` lib. II. de coelo rationi consentaneum censuit, ut semper is, qui Soli propior, majus spacium conficiat, quam qui remotior : quod in antiqua astronomia obtineri non potest.

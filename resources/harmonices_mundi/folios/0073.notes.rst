@@ -1,0 +1,40 @@
+Folio 0073 (Page 57, Sig. G4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0072.rst``): Page 56 (Sig. ``G3v``) — concludes Prop. XX at ``cum mistione trium figurarum.`` (catchword ``XXI. Pro-``).
+- **Current Folio** (``0073.rst``): Page 57 (running header ``Congruentia Lib. II.   57``, unsigned recto ``G4r``, catchword ``lumna``). Presents **Proposition XXI** (impossibility of four or more polygon species around a solid vertex), **Axiom XXII** (Euclid XI.20 triangle inequality for trihedral solid angles), **Propositions XXIII–XXIV** (odd-sided figure obstructions), and opens **Proposition XXV** (the five regular Platonic solids: Tetrahedron, Octahedron, and opening of Icosahedron).
+- **Following Folio** (``0074.rst``): Page 58 (Sig. ``G4v``) — completes the Icosahedron (``lumna fit...``), Cube, and Dodecahedron, displays the five-solid woodcut plate (``0074.g1``), and opens the discussion of the five mundane bodies.
+
+Printed Marginalia (1619)
+-------------------------
+
+All three printed right-margin notes occur within the final unit segment (``prop_25``) and are anchored cleanly as bottom RST footnotes:
+
+- Beside Tetrahedron paragraph: ``Num: 2. / fig. sequē- / tis.`` → ``[#f_p57_num2]_`` (expanded ``sequentis.``).
+- Beside Octahedron paragraph: ``Oo. & Nu. / 5. fol. seq.`` → ``[#f_p57_oo]_``.
+- Beside Icosahedron paragraph: ``Pp. & nu: / 4. fol. seq.`` → ``[#f_p57_pp]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundaries (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/prop_21``.
+  - ``.. unit-break:: harmonices_mundi/liber_ii/axioma_22`` before ``XXII. AXIOMA.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_23`` before ``XXIII. PROPOSITIO.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_24`` before ``XXIV. PROPOSITIO.``
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_25`` before ``XXV. PROPOSITIO.``
+- **1619 Errata & Typographical Emendations**:
+  - Prop. XXIII proof prints ``per XVIII`` (erroneous cross-reference for ``XVII``, the odd-sided figure proposition; preserved verbatim in ``0073.rst`` and noted here because Prop. XXIII precedes ``.. unit-break::``).
+  - Prop. XXV proof line 4 prints ``per XVII.`` (erroneous cross-reference for ``XVIII.``); preserved verbatim and annotated via ``[#f_p57_xvii]_``.
+  - Prop. XXV Icosahedron paragraph prints ``quinqueplanij`` (doubled final ``i``) and ``alos ternos`` (omitted ``i`` in ``alios``); emended to ``quinqueplani`` and ``alios``.
+- **Major Scan Corrections Against Prior Draft**:
+  - Prop. XXV prints ``Hexagonicis`` (prior draft misprinted ``Hexangonicis``), ``Tetrahedron`` (prior draft had ``Tetrahedrum``), ``quod minus est quam 12 tertiae`` (prior draft inverted ``est minus``), and ``Pyramis basi quinquelatera`` (printed ``quinq;laterâ``, where prior draft substituted ``quinquangulari``). All four restored directly from the 1619 scan.
+- **Expanded Abbreviations (1619 Print)**:
+  - Prop. XXIII: ``angul:`` → ``anguli``.
+  - Prop. XXV: ``undiq;`` → ``undique``; ``Quinq;`` → ``Quinque``; ``fitq;`` → ``fitque``; ``quinq;laterâ`` → ``quinquelatera``; marginal ``sequētis`` → ``sequentis``.
+- **1619 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, two-line display capitals (``QUatuor``, ``CUm``, ``DUo``, ``TRes``, ``COngruentiae``), and stripped early-modern grave/circumflex diacritics (``verò``, ``unâ``, ``quintâ``, ``Multò``, ``à``, ``quàm``, ``quadrilaterâ``, ``quinq;laterâ``, ``eâ``) while preserving diaeresis in ``Octaëdron``.
+- **Cross-Folio Continuity**: Ends hyphenated mid-word at ``in medio Zona vel co-*`` (catchword ``lumna``), continuing seamlessly into ``0074.rst`` (p. 58).

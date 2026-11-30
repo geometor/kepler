@@ -1,0 +1,21 @@
+:folio: 0236
+:page: 146
+:signature: T1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 146)
+:language: la
+:kind: body
+:status: ok
+
+*facit proprietatum non identitas, sed aequipollentia.* [#f_0236_m1]_ *Primum eorum figurae principales, in congruentia plana tradunt mutuas operas: coeunt enim & inter se varie & cum aliis, ut quadrato. Praecellunt quidem hic Trigonus & Hexagonus, quia etiam secum ipsae singulae species congruunt; praecellit Trigono Hexagonus, quia perfectissimam obtinet in plano congruentiam, solis sc. ternis angulis: praecellunt ambo Dodecagono, quia etiam in solido congruunt illi cum figuris aliis, quod non potest Dodecagonus.* [#f_0236_dodec]_ *At vicissim praecellit reliquis Dodecagonus effabilitate areae, cum illorum areae sint mediales & sic ignobiliores: quae arearum differentia, ut jam modo dictum, redundat in congruentiae perfectionem.*
+
+[#f_0236_m2]_ *Sic etiam Trigonus praecellit rursum Hexagono, eo quod secum ipsa Trigonica species in solido congruit varie, gignitque tria corpora regularia; Hexagonus tantum cum figuris aliis congruit. Ita pensatis inter se diversarum proprietatum ponderibus, Congruentia, quae primum & praecipuum elementum est efficaciae, penes hos tres propemodum ad aequilibrium perducitur. In scibilitate primas tenet Sexangulum, cujus latus effabile; secundas Trigonus, occupat enim eundem cum Tetragono gradum, habens latus effabile potentia; viliori tamen proportione: ultimus hic est Dodecagonus, habens latus ineffabile. Verum scibilitas nec praecipuum est ad Efficaciam argumentum, nec in figura praecipua, hoc est circumferentiali, consideratur, sed tantum in centrali minus praecipua. Quae* [#f_0236_quae]_ *si quid potest, Trinum paulo reddit efficaciorem Sextili, quia Trinum format angulus Hexagoni in centro; paulo minus utrisque efficacem Semisextum, quem metitur angulus Stellae Dodecagonicae in centro.* [#f_0236_m3]_ *Est tamen caeteris sequentibus nobilior scientia Semisexti, quia latus centralis figurae, in Ineffabilibus nobilissimae est speciei, sc. Binominum* [#f_0236_binominum]_, *& in earum subdivisione duplici, semper priores tenet, adeo ut cum socia sua, latere circumferentialis figurae, rectangulum effabile formet, quod est nota perfectionis pene absoluta; adeoque etiam cum Trigono & Hexagono hanc figuram scibilitate facit contendere, propter hanc pensationem ineffabilitatis suae, ponderosam admodum.*
+
+.. [#f_0236_m1] *Marginalis (1619, p. 146)*: △ (printed in the left margin beside the upper Trine woodcut).
+.. [#f_0236_dodec] *Nota diplomatica (1619, p. 146)*: The 1619 Linz print sets ``Dodecagon⁹`` flush against the right edge of the narrow column without space for a full stop before ``At vicissim``; full stop supplied after expanding ``-⁹`` -> ``-us``.
+.. [#f_0236_m2] *Marginalis (1619, p. 146)*: ⚹ (printed in the left margin beside the middle Sextile woodcut).
+.. [#f_0236_quae] *Nota diplomatica (1619, p. 146)*: The 1619 Linz print clearly reads ``Quæ si quid potest`` (feminine nominative referring to ``scibilitas``), whereas secondary transcriptions print ``Qua``.
+.. [#f_0236_m3] *Marginalis (1619, p. 146)*: ✳ (printed in the left margin beside the lower Semisextile woodcut using Kepler's horizontally bisected multi-rayed starburst punch).
+.. [#f_0236_binominum] *Nota diplomatica (1619, p. 146)*: The 1619 Linz print reads ``Binomi-nū`` (``Binominum``, genitive plural of ``Binomis``, matching ``Binomines`` on p. 148 and ``Binominum`` on p. 149), misread as ``Binomium`` in secondary editions.

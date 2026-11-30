@@ -1,0 +1,35 @@
+Folio 0122 (Page 32, Sig. D4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0121.rst``): Page 31 (sig. ``D4r``) — concludes Caput III and opens Caput IV on *Acutum* and *Grave*, ending cleanly at ``pro alta.`` (catchword ``Nam``).
+- **Current Folio** (``0122.rst``): Page 32 (running header ``32   De Proportionibus``, unsigned verso ``D4v``, catchword ``4. 6.``). Explains why the ancients named the lowest-pitched lute string *Hypate* ("highest") and highest-pitched string *Nete* ("lowest") for mechanical thumb-plucking convenience, correlates pitch height with the human throat, derives the spatial term *Intervallum* (Greek ``διαστήματα``, from ``διϊστάναι``) and its later astronomical contrast in Book V, defines higher vs. lower intervals in continuous order, and introduces geometric ratio equality (exemplified by ``4. 6. 9``).
+- **Following Folio** (``0123.rst``): Page 33 (sig. ``E1r``) — continues mid-sentence ``4. 6. quae 6. 9. non obstante...`` (completing ``eadem censetur proportio``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside paragraph 2 lines 4–6 (anchored at ``διαστήματα.`` via ``[#f_0122_m1]_``): ``Quid Dia-ſtema Inter-vallum.`` -> ``Quid Diastema Intervallum.``
+- Left margin, beside paragraph 5 lines 1–4 (anchored at ``considerabantur,`` via ``[#f_0122_m2]_``): ``Quid ſupe-rius quid in-ferius inter-vallum.`` -> ``Quid superius quid inferius intervallum.``
+- Left margin, beside paragraph 6 lines 1–3 (anchored at ``aequales,`` via ``[#f_0122_m3]_``): ``Quæ Inter-valla æqua-lia.`` -> ``Quae Intervalla aequalia.``
+
+Graphics & Ornaments
+--------------------
+
+- No figures, tables, or musical staves appear on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Preserved**: Paragraph 2 prints ``διαστήματα`` (using 17th-century stigma ``στ`` ligature) and ``διϊστάναι`` (with diaeresis on the second iota and stigma ``στ`` ligature); normalized to standard polytonic Unicode ``διαστήματα`` and ``διϊστάναι``.
+- **Emended 1619 Printer's Typos**:
+  - Paragraph 1, line 7 prints ``conformationem poilicis`` (``i`` set for ``l``); emended to ``pollicis``.
+  - Paragraph 2, line 4 prints ``hæc ſua principa ſecuta`` (dropped ``i`` in ``principia``); emended to ``principia``.
+- **Preserved Neo-Latin Orthography**: Retained 1619 ``spacio`` (paragraph 4, line 3) and ``foeminis`` (paragraph 1, line 10).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``tantū`` -> ``tantum``, ``aliquā`` -> ``aliquam``, ``Deniq;`` -> ``Denique``, ``etiā`` -> ``etiam``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, initial vocalic ``v`` -> ``u`` (``vt`` -> ``ut``), and Latin grave/circumflex diacritics (``quòd``, ``acutiſſimè``, ``creberrimè``, ``cùm``, ``verò``, ``expeditiùs``, ``quàm``, ``profundiùs``, ``ſuperiùs``, ``graviſſimè``, ``profundiſſimè``, ``acutè``, ``crebrò``, ``aliâs``, ``Græcè``, ``ferè``, ``æquè``, ``proptereà``, ``Porrò``, ``cauſâ``, ``à``) normalized.
+- **Cross-Folio Boundary**: Opens a new paragraph ``Nam quod in Testudine`` and ends mid-sentence ``eadem censetur proportio`` (catchword ``4. 6.``), joining ``4. 6. quae 6. 9.`` on ``0123.rst``.

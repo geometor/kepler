@@ -1,0 +1,34 @@
+Folio 0054 (Page 36, Sig. E2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0053.rst``): Page 35 (sig. ``E2r``) — ends mid-sentence ``Jamque hac`` with catchword ``utitur``.
+- **Current Folio** (``0054.rst``): Page 36 (running header ``36   DE FIGURARUM HARMON:``, unsigned verso ``E2v``, catchword ``cilius``). Completes Bürgi's derivation of the 7-fold chord equation ``7j − 14iij + 7v − 1vij = 0`` (and reduced sextic ``7 − 14ij + 7iiij − 1vj = 0``), notes its root multiplicity (2 roots for the pentagon, 3 for the heptagon ``BC, BD, BE``, 4 for the nonagon), and launches Kepler's fourfold epistemological critique of algebraic/Cossic analysis—contrasting an *a posteriori* algebraic property with genuine geometric construction, and recalling the ruler-and-compass construction of the regular pentagon.
+- **Following Folio** (``0055.rst``): Page 37 (sig. ``E3r``) — opens mid-word ``cilius, quam rectum angulum GAM facere,`` completing ``fa-`` as ``facilius``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Omissions & Typos**:
+  - Top of page (line 1): 1619 compositor accidentally dropped the word ``utitur`` carried by the catchword at the foot of p. 35 (``0053.png``), opening directly with ``Diagonali in novo quadrilatero``; restored ``utitur`` at the start of line 1 so the de-paginated text reads ``Jamque hac utitur Diagonali``.
+  - Paragraph 2 (lines 8–9): 1619 print sets ``Prodita, illi ex æquatione... valor radicis non / nus,``—emended ``Prodita,`` → ``Prodit autem`` (compositor misread manuscript abbreviation *Prodit a.* for *Prodit autem*) and ``non nus`` → ``non unus`` (dropped initial ``u`` across line break).
+  - Paragraph 6 (line 37): ``Relictæ lineæ quadratam`` → ``Relictae lineae quadratum`` (misprinted feminine accusative before ``compositum``; preserved ``in formam redigeremus quadratum,`` on line 38 as printed).
+- **Expanded Abbreviations (1619 Print)**:
+  - ``eóq;`` → ``eoque``, ``utriuſq;`` → ``utriusque``, ``n.`` → ``enim`` (twice, lines 38 and 40).
+- **Preserved Cossic Notation**:
+  - Retained Bürgi's Roman-numeral power apices ``j, ij, iij, iiij, v, vj, vij, viij`` verbatim; normalized 1619 double-bar minus ``--`` to Unicode ``−``.
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``Byrgij`` → ``Byrgii``, Latin diacritics (``à``, ``arcûs``, ``figurâ``, ``hîc``, ``æquè``, ``mechanicè``, ``conſequentèr``, ``planè``, ``primò``, ``Nimirùm``, ``eâ``, ``unâ``, ``ſeptimâ``, ``minùs``, ``quàm``, ``quòd``, ``cùm``, ``notitiâ``, ``tantummodò``, ``priùs``, ``clariùs``) normalized.
+- **Cross-Folio Boundary**: Restores catchword ``utitur`` from ``0053.rst`` before ``Diagonali`` and ends mid-word ``Quid enim fa-`` (catchword ``cilius``), joining ``cilius, quam`` on ``0055.rst`` as ``facilius``.

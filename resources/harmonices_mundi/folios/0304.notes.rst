@@ -1,0 +1,34 @@
+Folio 0304 (Page 212 [impr. 213], Sig. Dd2v) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0303.rst``): Page 211 (sig. ``Dd2r``) — closes cleanly ``circiter dimidia Diesi.`` with catchword ``Quatuor``.
+- **Current Folio** (``0304.rst``): Page 212 (running header misprints page numeral ``213`` for ``212``: ``213   DE MOTIBUS PLANETARUM``, left-margin running chapter mark ``CAP. VII``, unsigned verso ``Dd2v``, catchword ``CAP.``). Concludes **Liber V, Caput VII**, presenting the four-planet harmony (Saturn, Jupiter, Mars, Mercury) without tuning latitude that admits Mars's aphelion ``fe`` (``26'14"``), followed by Kepler's celebrated finale comparing the motions of the heavens to a perennial rational polyphonic counterpoint (*perennis quidam concentus*) whose syncopations and cadences human music—as *Creatoris sui Simia*—imitates in miniature.
+- **Following Folio** (``0305.rst``): Page 213 (sig. ``Dd3r``) — opens cleanly at the top with ``CAPUT VIII.`` (*Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?*). No ``.. unit-break::`` is needed on ``0304``, as Caput VII finishes completely at the centered tapering tailpiece ``quadamtenus degustaret.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at line 1: ``CAP. VII``.
+- No substantive glosses in the outer margin.
+
+Graphics & Musical-Score Box
+----------------------------
+
+- **Unextracted Framed Musical-Score & Velocity Box** (center of page, between ``latitudine.`` and ``Nihil igitur``): Two-panel ruled woodcut musical-score diagram (*Ut ♮ concordet* on left with daily velocities ``Sc. Pr. Sec.``, and *Ut a concordet.* on right with staff notes only, both using double-cross sharp signs ``※`` on ``fe``) showing the four-planet chord for ``♄``, ``♃``, ``♂``, and ``☿``. Not extracted into ``0304.json``; transcribed structurally as a ``.. list-table::`` in ``0304.rst``.
+- **Centered Tailpiece Layout**: The concluding four lines of Caput VII (*plurium vocum ... tenus degustaret.*) are set in a classical inverted-pyramid tapering colophon.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Pagination Misprint**:
+  - Top-left page number is misprinted ``213`` instead of ``212`` (resulting in two consecutive pages numbered ``213`` on ``0304`` and ``0305``). Recorded in ``:page: 212 [impr. 213]``.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Lines 2–3 omit the syllable ``ten-`` across the line break, printing ``sed est sine / sionis latitudine.`` for ``sed est sine tensionis latitudine.``; preserved verbatim and annotated via ``[#f_0304_sionis]_``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``ijſque`` -> ``iisque``, and roman octave numerals ``iij``/``iiij``/``vj``/``vij`` -> ``iii``/``iiii``/``vi``/``vii``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``verò``, ``quàm``, ``Simiâ``, ``Muſicâ``).
+  - Blackletter ``h`` (B-natural) in *Ut ♮ concordet* and rows ``☿ ♮ vii.``, ``♂ ♮ iiii``, ``♄ ♮`` rendered as ``♮``.
+  - Planetary glyphs ``♄ ♃ ♂ ☿`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens cleanly ``Quatuor vero Planetarum`` and closes cleanly at the end of Caput VII ``quadamtenus degustaret.`` (catchword ``CAP.`` introducing ``CAPUT VIII.`` on ``0305.rst``).

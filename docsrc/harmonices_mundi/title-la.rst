@@ -19,22 +19,31 @@ Harmonices Mundi Libri V
 
 .. container:: title-page
 
-   | **Ioannes Keplerus**
-   | *Harmonices Mundi Libri V* (Lincii, 1619)
-   | Christian Frisch, *Opera Omnia* V (1864), pp. 75–334
+   .. folio:: harmonices_mundi:0011
+      :page: Title Page (Sig. \*1r)
+
+   | **Ioannis Keppleri HARMONICES MUNDI LIBRI V.**
+   | *Primus GEOMETRICUS · Secundus ARCHITECTONICUS · Tertius HARMONICUS · Quartus METAPHYSICUS, PSYCHOLOGICUS & ASTROLOGICUS · Quintus ASTRONOMICUS & METAPHYSICUS*
+   | *Cum Appendice de Ptolemaei Harmonica & Roberto Flud*
+   |
+   | *Lincii Austriae, Sumptibus Godofredi Tampachii, Excudebat Ioannes Plancus, ANNO M. DC. XIX.*
 
 ----
 
 Conspectus Totius Operis
 ------------------------
 
+Epistola Dedicatoria
+~~~~~~~~~~~~~~~~~~~~
+
+* Dedicatio ad Regem Iacobum I (1619): :doc:`Latin <dedicatio/la>` · :doc:`English <dedicatio/index>` · :doc:`Summary <dedicatio/summary>` · :doc:`Notes <dedicatio/notes>`
+
 Liber I: De Ortu Figurarum Regularium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * Prooemium: :doc:`Latin <liber_i/prooemium/la>` · :doc:`English <liber_i/prooemium/index>`
-* Definitiones I–XXV (atomic units): :doc:`Definitio I <liber_i/def_01/la>` · :doc:`Definitio VIII <liber_i/def_08/la>` · :doc:`Definitio XXV <liber_i/def_25/la>`
-* Propositio XXIX: :doc:`Latin <liber_i/prop_29/la>` · :doc:`English <liber_i/prop_29/index>`
-* Propositio XLV: :doc:`Latin <liber_i/prop_45/la>` · :doc:`English <liber_i/prop_45/index>`
+* Definitiones I–XXVI & Propositiones IV–XLIV: :doc:`Def. I <liber_i/def_01/la>` · :doc:`Def. VIII <liber_i/def_08/la>` · :doc:`Def. XXVI <liber_i/def_26/la>` · :doc:`Prop. XXIX <liber_i/prop_29/la>` · :doc:`Prop. XLII <liber_i/prop_42/la>`
+* Propositiones XLV–L (Finis Libri I): :doc:`Prop. XLV <liber_i/prop_45/la>` · :doc:`Prop. XLVI <liber_i/prop_46/la>` · :doc:`Prop. XLVII <liber_i/prop_47/la>` · :doc:`Prop. L <liber_i/comparatio_50/la>`
 
 Liber II: De Congruentia Figurarum
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -42,7 +51,7 @@ Liber II: De Congruentia Figurarum
 * Definitiones: :doc:`Latin <liber_ii/definitiones/la>` · :doc:`English <liber_ii/definitiones/index>`
 * Propositiones XIV–XXIV (atomic units): :doc:`Prop. XIV <liber_ii/prop_14/la>` · :doc:`Prop. XIX <liber_ii/prop_19/la>` · :doc:`Prop. XX <liber_ii/prop_20/la>` · :doc:`Prop. XXIV <liber_ii/prop_24/la>`
 * Figura Aa: :doc:`Latin <liber_ii/figura_aa/la>` · :doc:`English <liber_ii/figura_aa/index>`
-* Propositiones XXV–XXVIII: :doc:`Prop. XXV <liber_ii/prop_25/la>` · :doc:`Prop. XXVI <liber_ii/prop_26/la>` · :doc:`Prop. XXVII <liber_ii/prop_27/la>` · :doc:`Prop. XXVIII <liber_ii/prop_28/la>`
+* Propositiones XXV–XXVIII & Consectaria XXIX–XXX: :doc:`Prop. XXV <liber_ii/prop_25/la>` · :doc:`Prop. XXVI <liber_ii/prop_26/la>` · :doc:`Prop. XXVII <liber_ii/prop_27/la>` · :doc:`Prop. XXVIII <liber_ii/prop_28/la>` · :doc:`Cons. XXIX <liber_ii/consectarium_29/la>` · :doc:`Cons. XXX <liber_ii/consectarium_30/la>`
 
 Liber III: De Proportionibus Harmonicis
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -60,8 +69,8 @@ Liber IV: De Configurationibus Coelestibus
 Liber V: De Harmonia Motuum Coelestium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* Caput III, Propositio VIII: :doc:`Latin <liber_v/cap_03_prop_08/la>` · :doc:`English <liber_v/cap_03_prop_08/index>`
-* Capitula IV–IX: :doc:`Cap. IV <liber_v/cap_04/la>` · :doc:`Cap. V <liber_v/cap_05/la>` · :doc:`Cap. VI <liber_v/cap_06/la>` · :doc:`Cap. VII <liber_v/cap_07/la>` · :doc:`Cap. VIII <liber_v/cap_08/la>` · :doc:`Cap. IX <liber_v/cap_09/la>`
+* Prooemium & Capitula I–III: :doc:`Prooemium <liber_v/prooemium/la>` · :doc:`Cap. I <liber_v/cap_01/la>` · :doc:`Cap. II <liber_v/cap_02/la>` · :doc:`Cap. III (Prop. VIII) <liber_v/cap_03_prop_08/la>`
+* Capitula IV–X & Appendix: :doc:`Cap. IV <liber_v/cap_04/la>` · :doc:`Cap. V <liber_v/cap_05/la>` · :doc:`Cap. VI <liber_v/cap_06/la>` · :doc:`Cap. VII <liber_v/cap_07/la>` · :doc:`Cap. VIII <liber_v/cap_08/la>` · :doc:`Cap. IX <liber_v/cap_09/la>` · :doc:`Cap. X <liber_v/cap_10/la>` · :doc:`Appendix <liber_v/appendix/la>`
 
 ----
 

@@ -27,6 +27,10 @@ But if you wish to continue it by all means, certain monsters must be admitted: 
 
 places are occupied by single couples of two decagons joined together, which a single decagon mediates; in the fourth, whole decagons stand once more at the corners, and two decagons arranged at equal intervals mediate each pair of corners; in the fifth, stars stand with individual extreme rays at each corner, while two whole decagons fill the lines, and in the middle two joinings of decagons. And so consequently, every five-angled form brings something new. The structure is most laborious and most ingenious, to be viewed at the same letter *Aa* (around the central decagon :g:`DEC0`, :g:`D_0`).
 
+Refer hither also the ten-pointed star, into whose concave angle fits the angle of a pentagon; and conversely two *tridecile* rays (three tenths) together with two pentagons meet and fill the solid place. This form admits unequal pentagons; and although it is continuable, yet it admits empty gaping decagons in the middle. The form is to be viewed at letter *Bb*.
+
+A single pentagon cannot be taken into a junction of three planes, for its angle has six fifths of one right angle, by Proposition XXXIII of Book I; therefore to the two remaining angles there would be left fourteen fifths, seven fifths to each, such as no figure has. Nor can two hexagons be taken, for the remainder is also the angle of a hexagon, and the form becomes one of those reported above, whereas here we seek structures of two species, not of figures of a single species. Through the succeeding many-sided figures whose angle is greater than that of a hexagon, when two angles are subtracted from four right angles, there remains for the last angle less than a hexagon has; and when one is subtracted, there remains for the two remaining less than two hexagons have. Yet concerning those figures which have fewer and smaller angles than the hexagon, we have already dealt above as to which and how many there can be when three pave a plane.
+
 .. folio:: harmonices_mundi:0078
    :page: Plates Y, Z, Aa
 
@@ -39,7 +43,3 @@ places are occupied by single couples of two decagons joined together, which a s
    .. picture:: 0078.g1.svg
       :alt: Calibrated interactive vectorization: Archival 1619 copperplate Plates Y, Z, and Aa showing Kepler's fivefold pentagonal and decagonal star congruence
       :caption: Calibrated vectorization (0078.g1.svg): Archival scan (Linz 1619, Lib. II, fol. 0078): Plates Y, Z, and Aa pentagonal-decagonal congruence.
-
-   .. picture:: /_static/figures/fig08_kepler_pentagram_monster_aa.svg
-      :alt: Kepler's Figure Aa Pentagonal-Decagonal Star Congruence and Golden Rhombic Triacontahedron
-      :caption: Calibrated vectorization: Figure Aa central decagon, pentagonal flowers, and five-pointed stars.

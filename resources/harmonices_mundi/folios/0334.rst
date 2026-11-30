@@ -1,0 +1,20 @@
+:folio: 0334
+:page: 242
+:signature: Hh1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 242)
+:language: la
+:kind: body
+:status: ok
+
+*sunt inter se incommensurabiles. At Harmonicae proportiones omnes sunt effabiles omnium termini commensurabiles ; iique desumpti ex figurarum planarum certa & finita specie. Infinitas vero sectionis materiam; commensuratio vero seu Effabilitas terminorum formam repraesentat. Ut igitur materia Formam, ut rude saxum, justae quidem quantitatis, Ideam humani corporis: sic Geometricae Figurales proportiones, Harmonias appetunt; non ut fingant & forment illas: sed quia haec Materia ad hanc Formam, haec saxi quantitas ad hanc effigiem, haec etiam figuralis proportio, ad hanc Harmoniam quadrat aptius: ut igitur fingantur formenturque amplius, Materia quidem a sua Forma, saxum a Colapte in speciem animantis; proportio vero orbium figuralium, a sua, id est, propinqua & apta Harmonia.*
+
+*Quae huc usque sunt dicta, clariora fient ex historia mearum inventionum. Cum ante 24. annos in hanc contemplationem incidissem; primum inquisivi, num aequalibus intervallis ab invicem distarent orbes planetarum singuli (distant enim orbes in Copernico, nec sese mutuo attingunt ): nihil scilicet pulchrius agnoscebam aequalitatis ratione. Illi vero caput & cauda deest: nullum enim numerum certum corporum mobilium, nullam certam intervallis quantitatem praebebat haec materialis aequalitas. Cogitavi igitur de intervallorum similitudine ad orbes, id est de Proportione. At sequebatur querela eadem, nam etsi proveniebant quidem intervalla inter orbes inaequalia sane ; at nec inaequaliter inaequalia, ut vult Copernicus, nec quantitas proportionis, nec numerus orbium efficiebatur. Transivi ad figuras planas regulares; formabantur ab iis intervalla per adscriptionem circulorum: sed adhuc nullo certo numero. Ventum ad quinque solidas: hic & numerus corporum, & intervallorum magnitudo prope vera patebat: adeo ut super reliqua discrepantia ad Astronomiae perfectionem appellarem. Perfecta fuit his 20. annis Astronomia; & ecce adhuc intervalla discrepabant a figuris solidis ; necdum causae patebant Eccentricitatum inaequalissime distributarum inter Planetas. Scilicet in hac Mundi domo quaerebam nil nisi saxa, formae elegantioris, sed quae saxis conveniret; ignarus, Architectum illa finxisse in articulatissimam effigiem animati corporis. Ita paulatim, his praesertim ultimis 3. annis, ventum ad Harmonias, desertis circa minima Figuris solidis : cum quia illae stabant a partibus Formae, quam ultima manus imponeret; figurae a Materia, quae in Mundo est numerus corporum, & spaciorum rudis amplitudo: tum etiam quia illae dabant Eccentricitates, quas hae ne pollicebantur quidem: illae scilicet nasum oculos & reliqua membra conciliabant statuae; cui istae solam externam rudis massae quantitatem praescripserant.*
+
+*Quare sicut neque corpora Animantum sunt facta, neque saxi moles fieri solet, ad normam puram alicujus figurae geometricae ; sed derogatur externae figurae rotundae, quantumvis eleganti (manente tamen justa molis magnitudine), ut corpus organa vitae necessaria, saxum vero effigiem animantis nancisci possit : sic etiam proportio, quam Orbibus planetariis praescripturae erant figurae solidae, ut inferior, & tantum corpus materiamque spectans, cedere debuit Harmoniis; quantum ejus, erat necesse ad hoc, ut stare illae juxta, motusque globorum exornare possent.*
+
+*Alterum* [#f_0334_m1]_ *Epiphonematis membrum, de Harmoniis universalibus, cognatam priori probationem habet. Nam illi potius debetur suprema veluti perfectionis manus, quod magis perficit Mundum; illi vice versa derogandum, (si derogandum alterutri); quod posteriores hic partes tenet. At magis Mundum perficit universalis Harmonia omnium, quam singulares binorum & binorum vicino-*
+
+.. [#f_0334_m1] *Marginalis Kepleri (1619, p. 242)*: Supra nu: XVIII. inter Axiomata assumptum ex parte.

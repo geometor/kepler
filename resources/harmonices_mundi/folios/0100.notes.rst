@@ -1,0 +1,33 @@
+Folio 0100 (Liber III, Page 10, Sig. B1v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0099.rst``): Liber III, Page 9 (sig. ``B1r``, catchword ``CAPVT I.``) — closes the *Liber III Prooemium* with *CAPITA LIBRI III.*.
+- **Current Folio** (``0100.rst``): Liber III, Page 10 (running header ``10   DE PROPORTIONIBUS``, unsigned verso ``B1v``, catchword ``AXIO-``). Opens **CAPUT I.** (*De causis consonantiarum.*) with three foundational definitions: (1) musical terminology mapping ancient Greek harmonic categories (``Μονόφωνον``, ``Ἀντίφωνον``, ``Ὁμόφωνον``, ``Διάφωνον``, ``Σύμφωνον``, ``Ἀσύμφωνον``) onto Kepler's *Dissonum*, *Consonum*, *Identicum* (*unisonum* and *Identicum ex opposito*), and *non Identicum*; (2) *Pars* (any expressible portion <= semicircle) versus *Residuum* (complement >= semicircle); and (3) *Chorda* (generalized sound-producing or abstract motion length).
+- **Following Folio** (``0101.rst``): Liber III, Page 11 (sig. ``B2r``) — opens **AXIOMA I.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Display Initial ``C``**: Two-line plain Roman capital ``C`` opening ``CVm veteres`` (standard typographic initial, not a woodcut).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 19 prints ``ſit fuerit non major ſemicirculo.`` (compositor's slip ``sit`` for ``si``); preserved verbatim and annotated via ``[#f_sit]_``.
+- **Polytonic Greek**:
+  - Preserved verbatim: ``Μονόφωνον``, ``Ἀντίφωνον``, ``Ὁμόφωνον``, ``Διάφωνον``, ``Σύμφωνον``, ``Ἀσύμφωνον``, ``Ὁμοφώνῳ``, ``Διαφώνῳ`` (all iota subscripts and accents verified against 1619).
+  - Note: in the 1619 print, no comma separates ``Μονόφωνον`` and ``Ἀντίφωνον``, and the Greek capital ``Α`` in ``Ἀντίφωνον`` and ``Ἀσύμφωνον`` is cast without a smooth breathing; standard smooth breathings are supplied for clean polytonic Unicode.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``unicū`` -> ``unicum``, ``ejuſq;`` -> ``eiusque``, ``cujuſcunq;`` -> ``cuiuscunque``, ``quacunq;`` -> ``quacunque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CVm`` -> ``Cum``, ``vnisonum`` -> ``unisonum``, ``vt`` -> ``ut``; ``j`` -> ``i`` (``cujus`` -> ``cuius``, ``hujus`` -> ``huius``, ``major`` -> ``maior``, ``ejusque`` -> ``eiusque``).
+  - Long-s ``ſ`` and ligature ``æ`` normalized; grave/circumflex accents stripped (``ſecundùm``, ``verò``, ``quàm``, ``ablatâ``, ``à``, ``hîc``, ``ſubtenſâ``, ``conceptâ``).

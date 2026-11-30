@@ -1,0 +1,31 @@
+:folio: 0280
+:page: 188
+:signature: Aa2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Axioms V–VI (p. 188)
+:language: la
+:kind: body
+:status: ok
+
+Quod [#f_0280_m1]_ suppositis temporibus aequalibus, puta uno die naturali utrinque, respondentes iis, *diurni veri arcus eccentricae Orbitae unius, habeant inter se proportionem, eversam, proportionis intervallorum duorum a Sole.* Simul autem demonstratum est a me, [#f_0280_m2]_ *Orbitam Planetae esse ellipticam*, & *Solem*, [#f_0280_m3]_ *fontem motus, esse in altero focorum hujus Ellipsis*; itaque fieri, [#f_0280_m4]_ *ut Planeta, absoluto totius circuitus quadrante a suo Aphelio, praecise mediocre habeat intervallum a Sole*, inter maximum in Aphelio, & minimum in Perihelio. [#f_0280_m5]_ Ex his vero duobus axiomatibus conficitur, *ut diurnus Planetae medius motus in eccentrico, idem sit & verus ejus Eccentrici arcus diurnus*, illis momentis, quibus Planeta est *in fine quadrantis Eccentrici ab Aphelio computati*, licet ille quadrans verus adhuc minor appareat justo quadrante. [#f_0280_m6]_ Sequitur amplius, quod *duo quicunque arcus Eccentrici diurni verissimi, aequaliter vere distantes, alter ab Aphelio, alter a Perihelio, juncti aequent duos diurnos medios*: & per consequens, cum sit eadem circulorum proportio, quae diametrorum, quod [#f_0280_m7]_ *eadem sit proportio unius diurni medii ad junctos medios omnes* inter se aequales, quot sunt in toto circuitu, *quae est medii diurni ad junctos veros omnes* arcus Eccentricos, totidem numero, sed inter se inaequales. Et haec de veris Eccentrici arcubus diurnis, deque veris motibus sunt praecognoscenda, ut jam ex iis intelligamus motus apparentes, oculo in Sole supposito.
+
+Sexto, [#f_0280_m8]_ quantum vero attinet arcus apparentes velut ex Sole, notum est ex antiqua etiam astronomia, quod ex motibus veris, etiam aequalibus inter se, is qui longius a centro Mundi recessit (ut *qui est in Aphelio*) *appareat esse minor*; spectanti ex illo centro; *qui propior sit, ut qui est in Perihelio, idem & major*. Cum igitur insuper etiam majores sint veri arcus diurni in propinquo, propter motum celeriorem, minores in Aphelio remoto, propter motus tarditatem: hinc ego demonstravi in Martialibus, [#f_0280_m9]_ *proportionem apparentium arcuum diurnorum unius Eccentrici, satis praecise duplam eversam esse, proportionis suorum intervallorum a Sole.* Ut si planeta in una suarum dierum, quando est in Aphelio, distaret a Sole partibus, quacunque mensura, 10. in opposita die, quando est in Perihelio, partibus consimilibus 9: certum est, quod ex Sole apparens ejus promotio in Aphelio futura sit ad apparentem in Perihelio, sicut 81. ad 100.
+
+Hoc autem verum est cum his cautionibus; primo [#f_0280_m10]_ *ut arcus Eccentrici non sint magni*, ne communicent cum distantiis diversis, multum differentibus, hoc est ne causentur sensibilem varietatem distantiae terminorum suorum ab Apsidibus: deinde, [#f_0280_m11]_ *ut Eccentricitas non sit valde magna*: nam quo major Eccentricitas, sc. quo major fit arcus: hoc magis augetur ejus apparentiae angulus, ultra modulum appropinquationis suae ad Solem: [#f_0280_m12]_ *per Theorema 8. Opticorum* :person:`Euclidis <euclid>`: *quod tamen in arcubus parvis & magna distantia nullius est momenti*, ut in meis Opt: Capite XI. monui. [#f_0280_m13]_ Sed est alia causa, cur hoc moneam. Nam *arcus Eccentrici circa Medias Anomalias inspiciuntur oblique ex centro Solis*, quae obliquitas minuit apparentiae magnitudinem; cum ex adverso *arcus circa Apsidas aspectui, velut in Sole collocato, objiciantur recte*. [#f_0280_m14]_ Quando igitur Eccentricitas est valde magna, tunc sensibiliter nocetur proportioni mo-
+
+.. [#f_0280_m1] *Marginalis Kepleri (1619, p. 188)*: 2.
+.. [#f_0280_m2] *Marginalis Kepleri (1619, p. 188)*: 3.
+.. [#f_0280_m3] *Marginalis Kepleri (1619, p. 188)*: 4.
+.. [#f_0280_m4] *Marginalis Kepleri (1619, p. 188)*: 5.
+.. [#f_0280_m5] *Marginalis Kepleri (1619, p. 188)*: 6.
+.. [#f_0280_m6] *Marginalis Kepleri (1619, p. 188)*: 7.
+.. [#f_0280_m7] *Marginalis Kepleri (1619, p. 188)*: 8.
+.. [#f_0280_m8] *Marginalis Kepleri (1619, p. 188)*: VI. Axiomata Astronomica motuum ex Sole apparentium seu angulorum, quos lineae diurnos comprehendentes conformant in centro Solis.
+.. [#f_0280_m9] *Marginalis Kepleri (1619, p. 188)*: 2.
+.. [#f_0280_m10] *Marginalis Kepleri (1619, p. 188)*: 3.
+.. [#f_0280_m11] *Marginalis Kepleri (1619, p. 188)*: 4.
+.. [#f_0280_m12] *Marginalis Kepleri (1619, p. 188)*: 5.
+.. [#f_0280_m13] *Marginalis Kepleri (1619, p. 188)*: 6.
+.. [#f_0280_m14] *Marginalis Kepleri (1619, p. 188)*: 7.

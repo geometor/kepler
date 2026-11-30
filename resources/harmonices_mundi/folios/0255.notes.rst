@@ -1,0 +1,40 @@
+Folio 0255 (Page 165, Sig. X3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0254.rst``): Page 164 (sig. ``X2v``, catchword ``etiam``) — ends mid-sentence ``totaque adeo sphaera, fixarum, illud``.
+- **Current Folio** (``0255.rst``): Page 165 (running header ``HARMONICIS LIB. IV.   165``, printed signature ``X 3`` = ``X3r``, catchword ``piet``). Explains how rare planetary conjunctions, eclipses, comets, and new stars disturb sublunary nature (floods, droughts, earthquakes, pestilences); attributes an animal-like memory to the Earth-soul (analogized to solar afterimages in the eye and the alchemists' daylight-charged luminous stone reported by an eyewitness, ``αὐτόπτῃ``) explaining why planetary transits re-excite earlier conjunction/eclipse loci; and raises the optical difficulty of how an eyeless Earth perceives planetary rays and angles. Ends mid-word ``quomodo perci-``.
+- **Following Folio** (``0256.rst``): Page 166 (sig. ``X3v``) — opens mid-word ``piet aut excipiet angulos sine instrumento?``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``Cap. VII.`` (not anchored as footnote).
+- Right margin, beside lines 2–5 (anchored after ``cursum,`` via ``[#f_0255_m1]_``): ``Vnde Co-metis & E-clipſibus ſui effectus.`` -> ``Unde Cometis & Eclipsibus sui effectus.``
+- Right margin, beside line 16 (anchored after ``aversis oculis,`` via ``[#f_0255_m2]_``): ``Fol. 110. 111.``
+- Right margin, beside lines 18–19 (anchored after ``quod`` via ``[#f_0255_m3]_``): ``Lapis à die incenſilis.`` -> ``Lapis a die incensilis.``
+- Right margin, beside lines 26–29 (anchored after ``tempus;`` via ``[#f_0255_m4]_``): ``Vnde locis congreſſu-um effica-cia ſua.`` -> ``Unde locis congressuum efficacia sua.``
+- Right margin, beside lines 32–34 (anchored after ``ille aut`` via ``[#f_0255_m5]_``): ``Memoria Animæ Ter ræ.`` -> ``Memoria Animae Terrae.``
+- Right margin, beside lines 43–47 (anchored after ``Penicilli`` via ``[#f_0255_m6]_``): ``Quomodo anima Ter-ræ percipi-at aſpect-um.`` -> ``Quomodo anima Terrae percipiat aspectum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 18 prints ``imprimis`` (not ``inprimis``).
+  - Line 47 ends mid-word ``quomodo perci-`` (catchword ``piet``); the earlier draft shifted ``percipiet`` entirely onto p. 166. Preserved with trailing hyphen ``perci-`` so ``folio_assemble.py`` heals ``percipiet`` cleanly across ``0255`` -> ``0256``.
+  - Renaissance spellings ``negocium`` (line 30) and ``crystalinus`` (line 43, single ``l``) preserved verbatim.
+- **Polytonic Greek Preserved Verbatim**:
+  - Line 19: ``αὐτόπτῃ`` (dative singular of *αὐτόπτης*, "eyewitness", referring to the luminescent Bologna stone / phosphor).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Line 46: ``eorumq;`` -> ``eorumque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``viſorij`` -> ``visorii``, ``medijs`` -> ``mediis``), initial ``Vnde`` -> ``Unde`` (margin, twice), diaeresis ``aëris`` -> ``aeris``, and Latin grave/circumflex diacritics (``ſecundùm``, ``potiſſimùm``, ``eòque``, ``ſtellâ``, ``à``, ``cùm``, ``eâ``, ``præcipuè``, ``quòd``, ``Verùm``, ``ſuprà``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``etiam confirmat:`` (continuing ``illud`` from ``0254.rst``) and ends mid-word ``quomodo perci-`` (catchword ``piet``), continuing into ``piet aut excipiet angulos`` on ``0256.rst``.

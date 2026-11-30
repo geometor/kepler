@@ -1,0 +1,36 @@
+Folio 0152 (Page 62, Sig. H3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0151.rst``): Page 61 (sig. ``H3r``, catchword ``Πλο-``), ending mid-sentence ``Ἀγωγὴν, Τονὴν, Πεττείαν,``.
+- **Current Folio** (``0152.rst``): Page 62 (running header ``62   DE PROPORTIONIBUS``, left-margin running chapter mark ``CAP. XIII.``, unsigned verso ``H3v``, no separate catchword below the hyphenated line ending ``cir-``). Defines Euclid's four melodic motions (``Ἀγωγὴ``, ``Τονὴ``, ``Πεττεία``, ``Πλοκὴ``), illustrates them across *Victimae paschali laudes* and the Turkish chant, compares the octave skeleton to an anatomical skeleton fleshed out by melody, and opens observations ``II.`` (melodies beginning away from their tonal root, illustrated by *Christ ist erstanden*) and ``III.`` (temporary melodic digressions to dissonant degrees).
+- **Following Folio** (``0153.rst``): Page 63 [impr. 73] (sig. ``H4r``) — opens ``ca loca dissona a prima radice ;``, healing ``cir-`` from ``0152.rst`` into ``circa``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 1: ``CAP. XIII.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff (left of section II, lines 2–4)**: 5-line bass-clef musical staff with flat signature showing the opening melodic phrase of the German Easter hymn *Christ ist erstanden* (starting on *d*, ascending to *g*, stepping down to *G*). Not registered in ``0152.json``; documented via ``[#f_0152_germanico]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Slip**:
+  - Section III, line 1 prints ``regularis dieitur`` (misprint ``e`` for ``c``); emended to ``dicitur``.
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Paragraph 2 prints capitalized ``[*demit Oves Christus in ;*]`` and ``[*Pascali laudes*]`` (without ``h``, preserved verbatim).
+  - Paragraph 3 prints hyphenated single word ``per- / errantes`` -> ``pererrantes`` (not two words ``per errantes``).
+  - Section II prints ``ſepiſsimè`` -> ``sepissime`` (without ``a``), ``certũ`` (macron over ``u`` -> ``certum``), and ``etſi actu à d. fiat initium`` (subjunctive ``fiat``, NOT ``fit`` as misread in legacy ``la.rst``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``uſq;`` -> ``usque``, ``Itaq;`` -> ``Itaque``, ``eaſq;`` -> ``easque``, ``eaq;`` -> ``eaque``, ``undiq;`` -> ``undique``.
+  - ``quædā`` -> ``quaedam``, ``certũ`` -> ``certum``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, e-caudata ``ę`` -> ``ae`` (``melodię`` -> ``melodiae``); Latin grave/circumflex diacritics stripped (``à``, ``directè``, ``verò``, ``eâ``, ``productiùs``, ``Turcicò``, ``Cùm``, ``ſepiſsimè``, ``quòd``, ``ſuâ``).
+  - Polytonic Greek terms preserved verbatim (``Πλοκὴν``, ``Ἀγωγὴ``, ``Τονὴ``, ``Πλοκὴ``, ``ἀγωγῆς``, ``πεττεία``, ``τονῆς``, ``Τονὴν``, ``πλοκὴ``, ``πεττείαν``, ``ἀγωγὴ``, ``ἀγωγὴν``, ``τονὴ``, ``τονῇ``, ``πεττείᾳ``; 1619 uses Renaissance ligatures for ``ην`` and ``ττ`` and unbreathed uppercase ``Α``).
+- **Cross-Folio Boundary**: Opens mid-sentence ``Πλοκὴν,`` (from ``0151.rst``) and ends with the cross-page hyphenated word ``versantur cir-``, preserved so ``folio_assemble.py`` heals ``cir-`` + ``ca`` -> ``circa`` across the ``0152`` -> ``0153`` boundary.

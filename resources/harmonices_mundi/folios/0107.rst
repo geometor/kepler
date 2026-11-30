@@ -1,0 +1,20 @@
+:folio: 0107
+:page: 17
+:signature: C1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 17)
+:language: la
+:kind: body
+:status: ok
+
+**PROPOSITIO I.**
+
+Dimidii cum Toto Consonantia post unisonum, sola est in primo gradu simplex, perfecta & Identica, scilicet ex Opposito.
+
+*Nam quod figuratum est, id ex diversis est compositum, non igitur vel simplex vel Identicum: Figura enim habet aream, & partes secundum eam, & angulos situ differentes. Quod vero figuratum non est, quod scilicet areae latitudine caret, & secundum eam & partibus, & angulis, existens una mera linea recta, eaque aequalis Mensurae propositae: id ob haec ipsa & simplex est, & idem cum Mensura, hoc est identicum. Illius modi vero sunt Figurae Regulares, circulo inscriptae; huiusmodi Diameter circuli. 1. Figurarum enim omnia latera deflectunt aequaliter a centro; Diameter per ipsum centrum ducitur. 2. Mensor, circulum ab uno puncto cum latere figurae dividens, ubi perrexerit hoc facendo aliquoties, sic tandem cum altero lateris termino redit ad punctum primum; Diameter vero per centrum ipsum transiens, prima statim repetitione redit ad initiale punctum. 3. Figurae reliquae & longitudinem habent laterum, & superficiem area, quam circumdant; diameter nullam plani partem circumdans includens ve, repetitionibus iteratis, in seipsam secunda vice tota coincidit. 4. Figurae caeterae circulum dividentes, faciunt partes multas: Diameter facit partes minimo omnium numero, sc. tantum duas: nec enim partitura totum, pauciores duabus facere omnino potuit. 5. Cumque Diameter sit illa mensura, ad quam Latera figurarum comparanda sunt, Notionis & demonstrationis causa; Latera quidem figurarum reliquarum operosius describuntur, imperfectiorisque demonstrationis gradu in actum scientiae perducuntur: at diameter circuli simplicissima lege describitur, ductu per centrum, ab uno circuli puncto ad oppositum, aequatque ipsa seipsam, suique ipsius Mensura est. 6. Figurarum etiam Latera in divisione una circuli, seu in absectione Partis, faciunt portiones inaequales, & Partem minorem Residuo: diameter Partem absectam relinquit aequalem Residuo. Haec vero proportio aequalitatis pura est & simplex & perfecta; quia partes, quae sunt inter se aequales, illae causa Mensurationis Idem sunt. 7. Denique figurae caeterae circumferentiam quidem circuli dividunt in partes aequales aliquammultas, at aream circuli in partes inaequales, quia relinquitur in medio una, sc. area figurae, maior quolibet segmentorum: diameter non circumferentiam tantum, sed simul etiam aream in duo dividit aequalia.*
+
+*Sed per Axioma II. Lateris seu lineae, quae circulum dividit consonanter, ingenium transit in consonantiam ipsam. Ergo Partis, quam de circulo rescindit diameter, id est, semicirculi cum toto circulo Consonantia, est simplex perfecta & identica. Et per Axioma V. etiam omnes aliae longitudines, quae sunt inter se ut Totus circulus ad sui dimidium, faciunt eandem, id est Identicam perfectam & simplicem consonantiam. Et in Numeris (non plane quidem abstractis & numerantibus, sed longitudinibus numeratis) Proportio dupla, inter sc. 1. 2. ut & inter eorum aeque multiplices, gignit Consonantiam Identicam.*
+
+*Nota hic, quemadmodum diameter per omnes simplicitates & perfectiones suas, non tamen tam simplex est, ut punctum; sed manet linea, duobus circu-*

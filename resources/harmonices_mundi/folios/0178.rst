@@ -1,0 +1,20 @@
+:folio: 0178
+:page: 88
+:signature: L4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 88)
+:language: la
+:kind: body
+:status: ok
+
+Est tamen assertio vera quadamtenus de ea proportione, quam veteres falsa persuasione dixerunt Harmonicam. Dico, quadamtenus ; si nimirum pro *Rationibus aequalium*, intelligas Mediationes Arithmeticas, in alios numeros transformatas, in quibus non sit expressa aequalitas Excessuum actualis, quae erat in primis tribus. Nam Veterum Harmonica Medietas propriissime sic definitur, *quod sit excessuum inter tres numeros, eadem proportio, quae extremorum*, ut in 3. 4. 6. Quicunque tales tres numeri sunt, sive vere sint harmonici, sive non sint, semper in iis verum est, *rationes aequalium* (seu potius arithmeticas) *& similium,* (seu Geometricas) *esse confusas* uno certo modo. Modus autem est hic. Datis extremis, ut 2. 5. datur medium arithmeticum, quod ne fractionem habeat, sumantur hic extremorum dupli 4. 10. horum medium arithmeticum est 7. Iam in tali mediatione arithmetica, 4. 7. 10. excessuum 3. 3. aequalium, semper constituuntur duae proportiones, una maior, inter terminos minores 4. 7. altera minor, inter maiores 7. 10. Qui iam vult mediationem Harmonicam efficere ex hac Arithmetica mediatione, & ei aliquid admiscere Geometricae mediationis, is ponat minorem proportionem loco priori, & maiorem loco posteriori, sic [#f_ratio_7_10]_ & quaerat numerum, qui sic habeat ad 10. sicut 4. se habet ad 7. erunt tres numeri sic 7. 10. 17½. in integris inter se primis 14. 20. 35. Huic trigae est admixtum aliquid de Arithmetica progressione, non manente tamen eius aequalitate expressa. Nam utraque proportio mediationis Arithmeticae inter 4. 7. 10. collata huc est, tantum situ mutato : sicut enim ibi priores termini, scilicet 4. ad 7. sic hic posteriores 20. ad 35. Et sicut ibi posteriores 7. ad 10. sic hic priores 14. ad 20. Est eidem vicissim etiam admixtum aliquid de Geometrica mediatione. Nam minor proportio, 7. 10. posita est ad terminos minores 14. & 20. maior 4. 7. ad maiores, 20. & 35. & denique fit, ut sicut est minimus terminus 14. ad maximum 35. sic sit differentia minor 6. ad maiorem 15. Haec omnia vero sapiunt similitudinem aliquam Geometricae proportioni familiarem ; quia in ea ut minimus terminus ad medium, sic est medius ad maximum.
+
+Haec tenenda sunt ex Mathematica : quae Bodinus non satis videtur percepisse, dum Harmonicam proportionem proponit in quinque numeris 3. 4. 6. 8. 12. deque iis affirmat, *quod aequalia & similia spacia quodammodo temperata existant.* Nam cum videret excessus esse 1. 2. 2. 4. aequalitatem expressam agnovit in 2. 2. similitudinem in 1. 2. 4. Atqui in definitione veterum sufficiunt tres : nulla etiam in ea continetur temperatio aequalitatis expressae cum similitudine. Nam in 3. 4. 6. nulla est aequalitas expressa excessuum.
+
+Iam est operae precium, videre, quomodo Bodinus, qui hac in materia copiosissimus est, applicet ista ad Moralia & Politica varie : Cui plerumque hoc accidit, ut pro Harmonicis mediationibus tam veterum, quam veris, meras compositiones proportionum Arithmeticarum & Geometricarum arripiat, vitiosae suae definitioni innixus : quod sicut statim initio praefandum fuit, ita in sequentibus saepius erit iterandum.
+
+I. Cum tres sint Politiarum formae, Popularis Optimatum & Regia ;
+
+.. [#f_ratio_7_10] *Marginalis Kepleri (1619, p. 88)*: 7. 10. / 4. 7. (cued by an inline asterisk ``*`` after ``sic``).

@@ -1,0 +1,33 @@
+:folio: 0235
+:page: 145
+:signature: T1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 145)
+:language: la
+:kind: body
+:status: ok
+
+*primo patuit. Ergo per Axioma III. principium etiam Efficacitatis in his est Aspectibus.*
+
+**Propositio XI.**
+
+Secundus in Aspectuum Efficacitate gradus est Quadrati □.
+
+*In Quadrato enim concurrunt praerogativae multae, quarum prima, quod similis est centralis figura, circumferentiali: quare quoscunque illa gradus obtinet in Congruentia & Scibilitate, ii quodammodo duplicati intelliguntur, respectu caeterorum Aspectuum. Sicut enim Quadratus primus post Oppositum ab exilitate lineae explicatur in aliquam latitudinem seu amplitudinem superficialem areae Tetragonicae: sic caeteri Aspectus ab identitate figurarum Aspectus Quadrati, discedunt in aliquam figurarum alteritatem. Cum igitur alias in physicis unita virtus sit fortior, erit etiam in hac ideali & objectiva impressione, major gradus fortitudinis, ubi figurae locis distinctae, altera sc. centralis, altera circumferentialis, specie eaedem fuerint.* [#f_0235_m1]_
+
+*Deinde quantum ad Congruentiam, illa in Tetragono perfectissima est & omnivaria, nam secum ipsa congruit haec figura in solido ad cubum formandum, qui mensura est omnis soliditatis, & congruit simplicissime, ternis tantum angulis ascitis: congruit & in plano secum ipsa, quaternis angulis: congruit rursum in solido cum Trigono, Pentagono, Hexagono, Octogono, Decagono varie, ad formandas figuras solidas, congruit cum iisdem omnibus, insuperque & cum Dodecagono & Icosigono quadamtenus, ad planitiem sternendam: qua in proprietate illa a nulla alia superatur.*
+
+*Tertio area Tetragoni est effabilis, quod principium est singularis alicujus & eximiae Congruentiae in plano; ut certus arearum hujus figurae numerus absumat certum quadratorum diametri numerum, & sic figurae non tantum ipsae inter se angulis & lateribus congruant, sed quodammodo, certis sc. suis lineis, etiam cum quadrati diametri lateribus. In hac proprietate Quadratus aspectus solum Semisextum habet ex parte socium. Vide lib. II.*
+
+*Quarto, nec ignobilis est gradus scientiae lateris, quod est effabile potentia; quo gradu praecellit caeteris figuris omnibus, excepto Sexangulo: neque tamen illi propterea loco cedit; cum Scibilitas non sit comparanda Cngruentiae* [#f_0235_cngruentiae]_, *ut explicatum est supra; & vero valeat accumulatio praerogativarum, ad augendam Efficaciam, per Axioma III. hujus.*
+
+**Propositio XII.**
+
+Tertius Efficacitatis Gradus est Trini △, Sextilis ⚹, & Semisexti ✳.
+
+*Quod Trinum, Sextilem, & Semisextum, in eodem gradu colloco;*
+
+.. [#f_0235_m1] *Marginalis (1619, p. 145)*: □ (printed in the right margin beside the Quartile woodcut and the end of the first paragraph of Propositio XI).
+.. [#f_0235_cngruentiae] *Nota diplomatica (1619, p. 145)*: The 1619 Linz print omits the ``o`` in ``Cngruentiæ`` (misprint for ``Congruentiae``); preserved verbatim.

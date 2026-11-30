@@ -1,0 +1,35 @@
+Folio 0341 (Page 249, Sig. Ii1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0340.rst``): Page 248 (sig. ``Hh4v``, catchword ``APPEN-``) — closes **Caput X** with the closing hymn, ``F I N I S.``, and the 1618/1619 Linz colophon.
+- **Current Folio** (``0341.rst``): Page 249 (unnumbered recto, signature ``Ii``, catchword ``ros``). Opens ``APPENDIX AD L. V. HARMONICORUM.`` with Horace's *Amphora coepit / Institui, currente rota verum urceus exit* (*Ars Poetica* 21–22, with *verum* for *cur*). Kepler explains why he abandoned printing his full translation and restoration of :person:`Ptolemy's <ptolemy>` *Harmonics* Book III (with Porphyry's commentary breaking off at II.7) due to the outbreak of the Bohemian War disrupting travel, printers, and paper supply—promising instead a summary comparison of Ptolemy Book III chapter titles against his own Book V, and beginning with the contrast between Ptolemy's abstract-number harmonic principles and his own geometric method.
+- **Following Folio** (``0342.rst``): Page 250 (sig. ``Ii1v``) — opens mid-word ``ros`` (completing ``nume-`` / ``ros``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initial ``Q``**: Two-line tall Roman display capital ``Q`` opening ``Quam supra in Indice``; not extracted into ``0341.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Page number ``249`` is unprinted on this section-opening recto; running header omitted above the ``APPENDIX`` title.
+  - Line 15 prints ``opis`` (syncopated or misprinted for ``operis``) in ``intellectum opis mei Harmonici``; preserved verbatim and annotated via ``[#f_0341_n1]_``.
+  - Line 2 prints ``verùm`` in Horace's verse (standard editions read ``cur``); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``pceſſit`` -> ``processit``, ``pfundiſsimi`` -> ``profundissimi``, ``p̄ſertim`` -> ``praesertim``, ``imp̄fectio`` -> ``imperfectio``, ``iḡr`` -> ``igitur``.
+  - ``-que`` and ``-us`` contractions: ``eâq;`` -> ``eaque``, ``Itaq;`` -> ``Itaque``, ``deniq;`` -> ``denique``, ``pleriq;`` -> ``plerique``, ``meumq;`` -> ``meumque``, ``penitusq;`` -> ``penitusque``, ``cumq;`` -> ``cumque``, ``aliusq;`` -> ``aliusque``, ``min⁹`` -> ``minus``, ``capitib⁹`` -> ``capitibus``, ``trib⁹`` -> ``tribus``, ``lemmatib⁹`` -> ``lemmatibus``, ``defect⁹`` -> ``defectus``, ``huj⁹`` -> ``hujus``, ``poti⁹`` -> ``potius``, ``pollicit⁹`` -> ``pollicitus``, ``penit⁹`` -> ``penitus``, ``Ptolemæ⁹`` -> ``Ptolemaeus``.
+  - Nasal macrons: ``commētarijs`` -> ``commentariis``, ``ſermonē`` -> ``sermonem``, ``exirēt`` -> ``exirent``, ``publicū`` -> ``publicum``, ``impedimēto`` -> ``impedimento``, ``annū`` -> ``annum``, ``quātâ`` -> ``quanta``, ``illorū`` -> ``illorum``, ``integritatē`` -> ``integritatem``.
+  - Standard scholarly abbreviations retained: ``Harmon:``, ``lib.``, ``lib:``, ``libr.``, ``cap.``, ``pag:``, ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Porphyrij`` -> ``Porphyrii``, ``moleſtijs`` -> ``molestiis``, ``principijs`` -> ``principiis``, ``operarij`` -> ``operarii``, ``ijs`` -> ``iis``, ``tertij`` -> ``tertii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``ſuprà``, ``verùm``, ``commodè``, ``relictâ``, ``eâ``, ``causâ``, ``poſtquàm``, ``verò``, ``cùm``, ``à``, ``maximè``, ``quantâ``, ``intereà``, ``primum``, ``tantùm``, ``penè``, ``quâ``, ``poteſt``/``agè``, ``aliâ``, ``paulò``, ``diversâ``, ``contrà``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at ``APPENDIX AD L. V. HARMONICORUM.`` and breaks mid-word at ``nume-`` (catchword ``ros`` leads into ``0342.rst``).

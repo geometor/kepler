@@ -1,0 +1,36 @@
+Folio 0229 (Page 139, Sig. S2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0228.rst``): Page 138 (sig. ``S1v``, catchword ``opus``) — ends mid-sentence inside the italicized proof of **Propositio IV**: ``*...in aliquod*``.
+- **Current Folio** (``0229.rst``): Page 139 (running header ``HARMONICIS LIB. IV.   139``, printed signature ``S 2`` = ``S2r``, catchword ``vicissim``). Completes **Propositio IV**; inserts a Roman transition paragraph; states and proves **Propositio V** (*Congruentia est proprietas magis figurae Circumferentialis, quam Centralis.*); and states **Propositio VI** (*Ex duabus figuris, quas sibi vindicat Aspectus quisque, potior est Circumferentialis Centrali.*), beginning its italicized proof from both Congruence and the dual circle/center nature of the Soul, accompanied by the unextracted woodcuts **Figura IX** (Pentagon / 72° Quintile) and **Figura X** (Decagram ``{10/3}`` / 108° Tridecile).
+- **Following Folio** (``0230.rst``): Page 140 (sig. ``S2v``) — continues mid-sentence ``*vicissim punctum circa se habet regionem scribendo circulo:*`` (completing ``omne``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Right margin, beside line 18 (anchored at ``circumferentialem scilicet figuram.`` via ``[#f_0229_m1]_``): ``Figura IX.`` (referring to the upper woodcut on the left).
+- Right margin, beside line 35 (anchored at ``qualitativum dici potest:`` via ``[#f_0229_m2]_``): ``Figura X.`` (referring to the lower woodcut on the left).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut ``Figura IX.``** (upper left inset beside Prop. VI proof 1–2): Circle with inscribed regular pentagon (72° Quintile), central Earth dot, two exterior planetary star rays at 72°, and a small regular 10-pointed star / decagram ``{10/3}`` (vertex angle 72°) placed at the Earth center (reciprocal pair *Pentagonus* ↔ *Stella Decagonica*). Not extracted into a JSON manifest.
+- **Unextracted Woodcut ``Figura X.``** (lower left inset beside Prop. VI proof 3): Circle with inscribed regular 10-pointed star / decagram ``{10/3}`` (108° Tridecile / *Sesquintilis*), central Earth dot, two exterior planetary star rays at 108°, and a small regular pentagon (interior angle 108°) fitted at the Earth center (reciprocal pair *Stella Decagonica* ↔ *Pentagonus*). Not extracted into a JSON manifest.
+- **Unextracted Drop-Caps ``C`` and ``E``**: Large 2-line Roman display initials opening **Propositio V** (``COngruentia``) and **Propositio VI** (``EX``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 1 prints ``operum ſenſilium.`` -> ``operum sensilium.`` (Kepler's standard ``sensilis``, matching ``sensilibus`` on p. 138; secondary transcriptions printed ``sensibilium``).
+  - Transition paragraph ``Opponebantur Congruitas & Scientia,...`` is set in upright Roman type.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``quiſq;`` -> ``quisque`` (Prop. VI enunciation).
+  - Nasal macrons: ``circumferētiali`` -> ``circumferentiali`` (line 16), ``punctū`` -> ``punctum`` (line 25), ``tamē`` -> ``tamen`` (line 37).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Congruentiâ``, ``quàm``, ``primùm``, ``cauſâ``, ``poſteà``, ``figurâ``, ``à``, ``verò``, ``Cùm``, ``certè``, ``materiâ``, ``quodammodò``, ``eòque``, ``hîc``, ``ferè``, ``quòd``, ``potiùs``, ``Quemadmodùm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``*opus, quod habet Ideam operum sensilium.*`` (continuing ``in aliquod`` from ``0228.rst``) and ends mid-sentence ``*...cogitari nequit, omne*`` (catchword ``vicissim``), joining ``*vicissim punctum circa se...*`` on ``0230.rst``.

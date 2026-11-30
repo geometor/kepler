@@ -1,0 +1,32 @@
+Folio 0288 (Page 196, Sig. Bb2v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0287.rst``): Page 195 (sig. ``Bb2r``) — closes mid-sentence ``inter Convergentia est idem diatessaron`` with catchword ``abun-``.
+- **Current Folio** (``0288.rst``): Page 196 (running header ``196   DE MOTIBUS PLANETARUM``, left-margin running chapter mark ``CAP. IV``, unsigned verso ``Bb2v``, catchword ``Arcus``). Continues **Liber V, Caput IV**, recounting the methodical progression (*Quibus gradibus ad veras harmonias coelestes perventum*) by which Kepler moved from planetary extreme distances (governed by the five regular solids) to daily eccentric arcs and then rejected eccentric-center angles—since each eccentric center is empty and distinct across planets—resolving first to test true linear daily paths (*itinera diurna*) computed via Caput III Prop. IX.
+- **Following Folio** (``0289.rst``): Page 197 (sig. ``Bb3r``) — opens directly with the table of daily eccentric arcs, mean distances, and linear daily paths (*Arcus | Diurni | Intervalla mediocria | Itinera diurna*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at top left: ``CAP. IV``.
+- Left margin, beside lines 7–12 (anchored via ``[#f_0288_m1]_``): ``Quibus gra-dibns ad ve-ras harmo-nias cœle-ſtes perven-tum.`` -> ``Quibus gradibus ad veras harmonias coelestes perventum.`` (Note: line 2 prints ``gradibns`` with turned ``u`` as ``n``; emended to ``gradibus``.)
+- Left margin, beside lines 13–25 (anchored via ``[#f_0288_m2]_``): ``Analogia inter conve-xum orbem & circula-rem lineam eadem, quæ inter ſolidas figuras & harmonias: eadem etiā inter corp⁹ & motum corporis`` -> ``Analogia inter convexum orbem & circularem lineam eadem, quae inter solidas figuras & harmonias: eadem etiam inter corpus & motum corporis.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``obtinēt`` -> ``obtinent`` (line 39), ``debebāt`` -> ``debebant`` (line 40).
+  - Marginal ``etiā`` -> ``etiam``, ``corp⁹`` -> ``corpus``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``Harmonijs`` -> ``Harmoniis``, ``ijſdem`` -> ``iisdem``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``Harmonicâ``, ``quàm``, ``paulò``, ``compoſitâ``, ``tertiâ``, ``longiùs``, ``ulteriùs``, ``aptè``, ``cauſâ``, ``analogiâ``, ``ſucceſsivè``, ``Ergò``, ``potiùs``, ``Sanè``, ``verò``, ``cùm``, ``primùm``, ``priùs``, ``tantummodò``, ``meritò``, ``menſurâ``, ``tantùm``, ``imò``, ``cauſâ``, ``Quòd``).
+  - Kept Kepler's three-paragraph 1619 layout intact (contrary to modern secondary editions that split paragraph 2 at ``Sane intervalla`` and paragraph 3 at ``Id vero rursum`` and ``Quod si removerem``).
+- **Cross-Folio Boundary**: Opens mid-sentence ``abundans, at inter divergentia`` (continuing ``idem diatessaron`` from ``0287.rst``) and closes cleanly at the end of paragraph 3 ``prodierunt haec itinera.`` (catchword ``Arcus`` introducing the table on ``0289.rst``).

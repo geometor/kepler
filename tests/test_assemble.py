@@ -1,4 +1,4 @@
-"""Tests for ``geometor.kepler.assemble`` and *Strena* auditable folio pipeline."""
+"""Tests for ``geometor.kepler.assemble`` and the auditable Kepler folio pipeline."""
 
 from __future__ import annotations
 
@@ -146,3 +146,87 @@ def test_mysterium_compiled_tracks_purity_and_key_recoveries() -> None:
     assert not (mc_dir / "cap_16" / "0068.g1.png").exists()
     assert (mc_dir / "cap_17" / "0068.g1.png").is_file()
     assert (mc_dir / "cap_17" / "0068.g1.svg").is_file()
+
+
+def test_harmonices_structure_audit_and_dry_run_assembly() -> None:
+    report = assemble_edition("harmonices_mundi", repo_root=PROJECT_ROOT, write=False)
+    audit = report["audit"]
+
+    assert audit["has_structure_map"] is True
+    assert audit["total_scans"] == 358
+    assert audit["content_folios"] == 329
+    assert audit["non_content_folios"] == 29
+    assert audit["unmapped_scans"] == []
+    assert audit["missing_scans"] == []
+    assert audit["missing_rst"] == []
+    assert audit["missing_notes"] == []
+    assert audit["total_graphics"] == 26
+    assert audit["missing_crops"] == []
+    assert audit["missing_svgs"] == []
+    assert audit["ok"] is True
+
+    unit_ids = [u["unit_id"] for u in report["units"]]
+    assert len(unit_ids) == 108
+    assert unit_ids[0] == "harmonices_mundi/dedicatio"
+    assert unit_ids[-1] == "harmonices_mundi/liber_v/appendix"
+    for expected_uid in (
+        "harmonices_mundi/liber_i/def_26",
+        "harmonices_mundi/liber_i/prop_45",
+        "harmonices_mundi/liber_i/comparatio_50",
+        "harmonices_mundi/liber_ii/consectarium_29",
+        "harmonices_mundi/liber_ii/consectarium_30",
+        "harmonices_mundi/liber_iii/cap_01",
+        "harmonices_mundi/liber_iv/cap_01",
+        "harmonices_mundi/liber_v/prooemium",
+        "harmonices_mundi/liber_v/cap_01",
+        "harmonices_mundi/liber_v/cap_02",
+        "harmonices_mundi/liber_v/cap_03_prop_08",
+        "harmonices_mundi/liber_v/cap_06",
+        "harmonices_mundi/liber_v/cap_10",
+    ):
+        assert expected_uid in unit_ids
+
+
+def test_harmonices_compiled_tracks_purity_and_key_recoveries() -> None:
+    report = assemble_edition("harmonices_mundi", repo_root=PROJECT_ROOT, write=False)
+    docsrc_dir = PROJECT_ROOT / "docsrc"
+    split_word_re = re.compile(r"[A-Za-z]-\s*\n+\s*\.\.\s+folio::")
+
+    for unit in report["units"]:
+        unit_dir = docsrc_dir / unit["unit_id"]
+        for fname in ("index.rst", "la.rst"):
+            txt = (unit_dir / fname).read_text(encoding="utf-8")
+            assert not split_word_re.search(txt), f"Split word across folio break in {unit['unit_id']}/{fname}"
+            assert "/_static/figures/fig0" not in txt, (
+                f"Modern explanatory diagram should live in summary.rst, not {unit['unit_id']}/{fname}"
+            )
+
+        notes_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
+        assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
+        assert "Primary-Source Folio Traceability" in notes_txt
+
+    hm_dir = docsrc_dir / "harmonices_mundi"
+    # Key 1619 Linz editio princeps recoveries verified in compiled Latin tracks
+    ded_la = (hm_dir / "dedicatio" / "la.rst").read_text(encoding="utf-8")
+    assert "IACOBUM, Magnae Britanniae" in ded_la
+    assert "IOHANNES KEPPLERUS." in ded_la
+
+    comp50_la = (hm_dir / "liber_i" / "comparatio_50" / "la.rst").read_text(encoding="utf-8")
+    assert "*FINIS Libri I.*" in comp50_la
+
+    cons30_la = (hm_dir / "liber_ii" / "consectarium_30" / "la.rst").read_text(encoding="utf-8")
+    assert "**FINIS LIBRI II.**" in cons30_la
+
+    cap6_la = (hm_dir / "liber_v" / "cap_06" / "la.rst").read_text(encoding="utf-8")
+    assert "Notarum intermediarum." in cap6_la
+    assert "MIseriam & FAmem" in cap6_la
+    assert (hm_dir / "liber_v" / "cap_06" / "0299.g1.png").is_file()
+    assert (hm_dir / "liber_v" / "cap_06" / "0299.g1.svg").is_file()
+
+    cap10_la = (hm_dir / "liber_v" / "cap_10" / "la.rst").read_text(encoding="utf-8")
+    assert "IN SOLE POSUIT TABERNACULUM." in cap10_la
+    assert "Πυρὸς νοεροῦ βασιλέα" in cap10_la
+
+    app_la = (hm_dir / "liber_v" / "appendix" / "la.rst").read_text(encoding="utf-8")
+    assert "D. Roberti de Fluctibus Medici Oxoniensis" in app_la
+    assert "EMENDANDA" in app_la or "Emendanda" in app_la

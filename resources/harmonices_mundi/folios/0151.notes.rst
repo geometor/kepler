@@ -1,0 +1,39 @@
+Folio 0151 (Page 61, Sig. H3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0150.rst``): Page 60 (sig. ``H2v``, catchword ``CAP. XIII.``) — complete text of Caput XII (*De Consonantiis adulterinis*).
+- **Current Folio** (``0151.rst``): Page 61 (running header ``HARMONICIS LIB. III.   61``, printed signature ``H 3`` = ``H3r``, catchword ``Πλο-``). Opens **Liber III, Caput XIII** (*Quid sit Cantus naturaliter Concinnus & aptus.*), contrasting the Turkish priest's chant Kepler heard in Prague with naturally concinnous melody, illustrating the latter with the Easter sequence *Victimae paschali laudes* (``0151.g1``) and its four-note octave skeleton (*G, b, d, g*), and introducing :person:`Euclid's <euclid>` (pseudo-Euclid / Cleonides's) four parts of melody: ``Ἀγωγὴν, Τονὴν, Πεττείαν,`` (continuing ``Πλοκὴν`` on p. 62).
+- **Following Folio** (``0152.rst``): Page 62 (sig. ``H3v``) — opens ``Πλοκὴν, quae quid sint, voces ipsae indicant.``, defining the four melodic parts and illustrating them on *Victimae paschali laudes* and *Christ ist erstanden*.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff #1 (below paragraph 2)**: Full-width 5-line bass-clef musical staff filled with sharps, flats, and stemmed notes transcribing the chant of the Turkish ambassador's priest heard by Kepler in Prague. Not registered in ``0151.json``; documented via ``[#f_0151_turc]_``.
+- **``0151.g1``** (``0151.g1.png`` + ``0151.g1.svg``, registered in ``0151.json``, bbox ``[112, 1776, 1555, 335]``): Full-width 5-line alto-clef musical staff with flat signature notating the sequence *Victimae paschali laudes* with printed lyric underlay ``Victimae paschali laudes immolent Christiani Agnus redemit oves Crist⁹ innocens patri reconciliavit peccatores.``. Embedded via ``.. container:: kepler-plate-pair``.
+- **Unextracted Musical Staff #2 (right of paragraph 4)**: Small 5-line bass-clef musical staff with flat signature depicting the four-note octave skeleton (*G – b – d – g*). Not registered in ``0151.json``; documented via ``[#f_0151_sceleton]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Paragraph 1, line 2 prints ``animan-tum`` (classical poetic/archaic genitive plural ``animantum``, NOT ``animantium``).
+  - Paragraph 2, last line prints ``Conabor aliqd proximū illi`` -> ``Conabor aliquid proximum illi`` (neuter accusative ``proximum``, NOT adverbial ``proximè`` as misread in legacy ``la.rst``).
+  - ``Exemplum.`` at the end of paragraph 3 is printed in Roman (not italic) type.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``min⁹`` -> ``minus``, ``precib⁹`` -> ``precibus`` (``-us`` suspension ``⁹``).
+  - ``eamq;`` -> ``eamque``, ``totāq;`` -> ``totamque``, ``terramq;`` -> ``terramque``, ``exercitationemq;`` -> ``exercitationemque``, ``plerumq;`` -> ``plerumque``, ``Syllabarumq;`` -> ``Syllabarumque``, ``tandemq;`` -> ``tandemque``, ``ibiq;`` -> ``ibique``.
+  - ``aliqd`` (with crossbar contraction on ``q``) -> ``aliquid``, ``proximū`` -> ``proximum``, ``ſceletō`` -> ``sceleton``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Vocalic ``V`` -> ``U``: ``CAPVT`` -> ``CAPUT``, ``Vngari`` -> ``Ungari``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``; Latin grave/circumflex diacritics stripped (``quàm``, ``omninò``, ``aptè``, ``diuturnâ``, ``ipsâ``, ``facturâ``, ``crebrò``, ``ultrò``, ``à``, ``mutuò``, ``verò``, ``mensurâ``, ``Hîc``, ``quâ``, ``primùm``, ``planè``, ``potissimùm``, ``creberrimè``).
+  - Polytonic Greek ``Ἀγωγὴν, Τονὴν, Πεττείαν,`` preserved canonically (1619 prints unbreathed capital ``Α`` and Renaissance ligatures for ``ην`` and double-tau ``ττ``).
+  - Tagged :person:`Euclides <euclid>` against ``persons.json``.
+- **Cross-Folio Boundary**: Opens **Caput XIII** cleanly and ends mid-sentence at the third item of Euclid's four melodic parts ``Πεττείαν,`` (catchword ``Πλο-``), continuing ``Πλοκὴν,`` on ``0152.rst``.

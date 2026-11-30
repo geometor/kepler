@@ -1,0 +1,30 @@
+Folio 0035 (Page 17, Sig. C1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0034.rst``): Page 16 — ends mid-sentence in italic ``*...sed ipsius MP vel MG,*`` (catchword ``quæ``).
+- **Current Folio** (``0035.rst``): Page 17 (running header ``DEMONSTRATIONE. LIB: I.   17``, printed signature ``C`` = ``C1r``, catchword ``XXIX``). Completes **Prop. XXVII** (proving ``AP`` is a 4th-species Apotome and ``AX`` a 4th-species Binomial, and placing ``OA`` and ``OA + AG`` in the 5th degree of knowability via Euclid XIII.4), then presents the entire text of **XXVIII. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_28`` (the minor segment ``OG`` is a 1st-species Apotome via Euclid XIII.6, X.97, X.79, X.30).
+- **Following Folio** (``0036.rst``): Page 18 — opens **XXIX. Propositio.** (*Proportional division of a Mizon*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_28`` splits the folio cleanly between ``prop_27`` and ``prop_28``.
+  - Running header prints ``LIB: I.`` with a colon after ``LIB``.
+  - ``XXVIII. Propositio.`` opens with large Roman display ``V`` + small-cap ``I`` (``V`` + ``Icissim`` → ``Vicissim``); enunciation in Roman, demonstration in italic.
+- **1619 Print Readings Preserved & Noted**:
+  - Line 7 prints ``utrunque`` (standard early-modern spelling for ``utrumque``).
+  - Line 12 prints ``in definitionibus ante P. 74: & Apotomarum, ante pr. 85. decimi Euclidis.`` (in Euclid Book X, the 2nd Definitions of Binomials precede X.48, while X.74 is the 1st Apotome proposition; preserved verbatim as printed in 1619).
+  - Line 45 prints ``tunc quâ signa GP connectit`` (1619 slip for nominative ``quae``, i.e. *linea quae signa GP connectit*; preserved as ``qua`` in ``0035.rst`` and translated accurately as "the chord that connects points G, P" in English).
+- **Expanded Abbreviations & Regularizations**:
+  - ``suntq;`` → ``suntque`` (l. 3), ``utraq;`` → ``utraque`` (l. 6), ``a.`` → ``autem`` (l. 25, ``Rursum a. OG`` → ``Rursum autem OG``).
+  - ``alijs`` → ``aliis`` (l. 38), long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``quàm``, ``Quòd``, ``solâ``, ``potentiâ``, ``verò``, ``cùm``, ``qualitativè``, ``à``, ``unâ``, ``totâ``, ``paulò``, ``quâ``).
+- **Greek Technical Loanword**: Preserves Kepler's Latinized Greek ``Prosharmozusan`` / ``Prosharmozusa`` (προσαρμόζουσα, the annex / fitting-on straight line of an apotome, Euclid X.73–79).

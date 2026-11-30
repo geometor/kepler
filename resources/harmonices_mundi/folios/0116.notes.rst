@@ -1,0 +1,36 @@
+Folio 0116 (Liber III, Page 26, Sig. D1v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0115.rst``): Liber III, Page 25 (sig. ``D1r``, no catchword), closing **PROPOSITIO XVIII.**
+- **Current Folio** (``0116.rst``): Liber III, Page 26 (running header ``26   De Proportionibus``, unsigned verso ``D1v``, catchword ``pra pro``). Presents three counterexample musical staves and string divisions for non-harmonic sections (``1:7:8``, ``3:4:7``, and ``1:8:9``), notes that pitches marked with the special seventh/eighth-division signum cannot be written in standard musical notation, proves **PROPOSITIO XIX.** (no harmonic section exists beyond the octagonal division ``3:5:8``), and begins the **Corollaria.** (only seven harmonic sections of a single string exist; recursive fraction-tree generation).
+- **Following Folio** (``0117.rst``): Liber III, Page 27 (sig. ``D2r``) — opens mid-word ``pra pro numeratore...`` (completing ``su-`` as ``supra``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Inset Musical Counterexample Staves & Divided String Diagrams** (upper half of page, not extracted into ``0116.json``):
+  - **Left (``1:7:8``)**: Double staff (``d`` on top line, C-clef + bass F-clef) with notes ``1.``, ``7.``, ``8.`` (``7.`` marked with the indeterminate double-stroked signum); vertical divided string lines at far left (``8.`` vs. ``1.`` + ``7.``).
+  - **Middle (``3:4:7``)**: 5-line bass F-clef staff with notes ``3.``, ``4.``, ``7.`` (``7.`` marked with the indeterminate signum); horizontal divided string lines below (``7.`` above ``4.`` + ``3.``).
+  - **Right (``1:8:9``)**: Double staff (``d`` on top line, C-clef + bass F-clef) with notes ``1.``, ``8.``, ``9.``; horizontal divided string lines below (``9.`` above ``8.`` + ``1.``).
+- **Inline Musical Signum**: Between ``Loca ſic`` and ``notata``, 1619 prints a special double-stroked sharp/zigzag symbol matching the mark on the ``7.`` notes above; documented via ``[#f_0116_signum]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Readings & Page Boundaries Restored Against Secondary Transcripts**:
+  - ``Loca sic ... notata, Notis usitatae Musicae nequeunt exprimi.`` is set in upright Roman (not italic as in ``cap_02/la.rst``).
+  - Prop. XIX proof runs as a single undivided italic paragraph in 1619 (``cap_02/la.rst`` erroneously split it into three paragraphs).
+  - *Corollaria* II prints ``characteres ſectionum, fit`` (comma, not colon), and page 26 actually ends mid-word at ``unitas ſcilicet ſu-`` (catchword ``pra pro``), whereas ``cap_02/la.rst`` misattributed the entire remainder of Corollary II to p. 26.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``earumq;`` -> ``earumque``, ``diſſonantq;`` -> ``dissonantque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``major`` -> ``maior``, ``hujus`` -> ``huius``, ``majus`` -> ``maius``, ``majori`` -> ``maiori``, ``majores`` -> ``maiores``, ``proprij`` -> ``proprii``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Hyphenation**: Ends mid-word ``unitas scilicet su-`` (catchword ``pra pro``), joining ``pra pro numeratore...`` on ``0117.rst`` as ``supra``.

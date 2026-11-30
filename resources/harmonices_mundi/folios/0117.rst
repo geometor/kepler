@@ -1,0 +1,24 @@
+:folio: 0117
+:page: 27
+:signature: D2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_02
+:title: Liber III cap_02 (p. 27)
+:language: la
+:kind: body
+:status: ok
+
+pra pro numeratore, & unitas infra pro denominatore: deinde uterque numerus seorsim ponitur supra, & summa utriusque utrinque infra; ut ex una qualibet fractione duo oriantur rami, eousque dum ex summa fiat numerus index figurae indemonstrabilis. [#f_0117_arbor]_
+
+Has sectiones chordae septem primum auditu indice inveni, totidem nempe, quot sunt Harmoniae non maiores una Diapason: postea causas & sectionum singularum, & universarum Numeri, non sine labore ex penitissimis Geometriae fontibus erui. [#f_0117_m1]_ Legat curiosus lector, quae de his sectionibus ante annos 22. scripsi in Mysterio Cosmographico, Capite XII. & perpendat, quomodo fuerim illo loco hallucinatus super causis sectionum & Harmoniarum; perperam nisus earum numerum & rationes deducere ex numero quinque corporum Regularium solidorum:
+ cum verum sit hoc potius, tam quinque figuras solidas, quam Harmonias Musicas & chordae sectiones, communem habere originem ex figuris Regularibus planis: Et Ptolemaei quidem Musica cum expositione Porphyrii, [#f_0117_m2]_ quorum loco allegato mentionem feci, hactenus manuscripta nactus sum, ex liberalitate Io: Georgii Heervvardi Cancellarii Bavarici; ex quorum libro tertio partem potiorem in Appendicem ad libros IV. & V. huius operis transtuli: causas vero Harmoniarum genuinas in iis non inveni; adeoque ne sectionum quidem harum, Numerique earum septenarii, ulla fit mentio.
+
+Etsi vero mature satis animadverti, causas a figuris planis petendas; ut cuius rei semina iam in allegato capite XII. Mysterii sparsa vides: attamen diu admodum me torserunt, priusquam omnibus animi mei scrupulis satisfieret. Primum enim Figurae demonstrabiles a non demonstrabilibus erant separandae; postea causa invenienda, cur cum sectiones hae essent ex figuris, sectiones quidem intra septenarium consisterent, figurae in infinitum excurrerent. Tertio discrimen inter Pentekaedecagonum & demonstrabiles caeteras erat statuendum; quia vidi, figuram illam exclusam esse ab Harmoniarum procreatione, teste auditu.
+ Et habebant singula capita suas cautiones concisiores, quarum una quaelibet me diu tenuit occupatum. Exemplo sit propos: V. quam ultimo omnium, cum iam describerem opus, vidi addendam, quod hactenus ignoraveram. Nisi enim & illa inter principia esset, et, si verbi causa, septem vicesimae propterea essent aptae ad statuendam harmoniam, quia sunt per tres vicesimas (cum quibus semicirculum faciunt) demonstrabiles; tunc & septem decimae, & quinque septimae, eoque & duae, & una, septimae, harmonias facere convincerentur, quod omnibus modis repudiant & aures, & Axiomata nostra.
+
+Igitur vel solo allegato libri mei Mysterii cosmographici testimonio, satis est munitus auditus, contra Sophistarum obtrectationes,
+
+.. [#f_0117_arbor] *Diagramma marginale Kepleri (1619, Liber III p. 27, CAp. II.)*: Arbor propagationis septem sectionum harmonicarum ab ``1/1`` per ``1/2`` (et infra ``1/2 Idem.``) ad ``1/3``, ``2/3``, ``1/4``, ``3/4`` (``7``), ``1/5``, ``4/5`` (``9``), ``2/5`` (``7``), ``3/5``, ``1/6`` (``7``), ``5/6`` (``11``), ``3/8`` (``11``), ``5/8`` (``13``).
+.. [#f_0117_m1] *Marginalis Kepleri (1619, Liber III p. 27)*: Causae septenarii huius successive inventae.
+.. [#f_0117_m2] *Marginalis Kepleri (1619, Liber III p. 27)*: Ignoratae a Ptolemaeo & Porphyrio.

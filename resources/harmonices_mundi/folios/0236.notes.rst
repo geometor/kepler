@@ -1,0 +1,43 @@
+Folio 0236 (Page 146, Sig. T1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0235.rst``): Page 145 (sig. ``T1r``, catchword ``facit``) — states **Propositio XII** (third degree of efficacy: Trine ``△``, Sextile ``⚹``, Semisextile ``✳``) and opens its scholium ``*Quod Trinum, Sextilem, & Semisextum, in eodem gradu colloco;*``.
+- **Current Folio** (``0236.rst``): Page 146 (running header ``146   DE CONFIGURATIONIBUS``, unsigned verso ``T1v``, catchword ``Propo-``). Entirely set in italic type alongside three stacked aspect woodcuts; completes the proof of **Propositio XII**, balancing planar/solid congruence, expressible area of the dodecagon, and side knowability across the Triangle, Hexagon, and Dodecagon.
+- **Following Folio** (``0237.rst``): Page 147 (sig. ``T2r``) — opens with **Propositio XIII** (fourth degree: Quintilis, Biquintilis, & Quincunx).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Left margin, beside the upper woodcut (anchored at ``Primum eorum figurae`` via ``[#f_0236_m1]_``): the Trine glyph ``△``.
+- Left margin, beside the middle woodcut (anchored at ``Sic etiam Trigonus`` via ``[#f_0236_m2]_``): the Sextile glyph ``⚹``.
+- Left margin, beside the lower woodcut (anchored at ``Est tamen caeteris`` via ``[#f_0236_m3]_``): Kepler's horizontally bisected multi-rayed starburst punch for Semisextile, normalized to ``✳``.
+
+Graphics & Ornaments
+--------------------
+
+- **Three Unextracted Woodcut Diagrams (Propositio XII)**: Stacked vertically along the left column, none extracted into ``0236.json`` (documented here without embedding non-existent graphic files):
+  1. **Upper woodcut** (reusing Figura III): Circle with inscribed equilateral triangle (circumferential), small central hexagon (central), and two exterior 6-rayed stars at 120° (Trinus ``△``).
+  2. **Middle woodcut** (reusing Figura IV): Circle with inscribed regular hexagon (circumferential), small central equilateral triangle (central), and two exterior 6-rayed stars at 60° (Sextilis ``⚹``).
+  3. **Lower woodcut** (reusing Figura VII): Circle with inscribed regular dodecagon (circumferential), central 12-pointed star polygon / dodecagram (central), and two exterior 6-rayed stars at 30° (Semisextus ``✳``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 34 reads ``Quæ si quid potest`` (feminine nominative for ``scibilitas``, vs. ``Qua`` in secondary transcriptions); restored and annotated via ``[#f_0236_quae]_``.
+  - Lines 42–43 read ``sc. Binomi-nū`` (``Binominum``, genitive plural matching pp. 148–149, vs. ``Binomium`` in secondary editions); restored and annotated via ``[#f_0236_binominum]_``.
+  - Line 12 sets ``Dodecagon⁹`` flush against the right column edge without room for a period before ``At vicissim``; annotated via ``[#f_0236_dodec]_``.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, lines 9, 42) retained as ``sc.``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Conventional abbreviation ``n.`` -> ``enim`` (line 3: ``coëunt n.`` -> ``coeunt enim``).
+  - Enclitic ``-q;`` -> ``-que``: ``gignitq;`` -> ``gignitque`` (line 20), ``utrisq;`` -> ``utrisque`` (line 37), ``adeòq;`` -> ``adeoque`` (line 46).
+  - ``-us`` suspension ``⁹``: ``Dodecagon⁹`` -> ``Dodecagonus`` (lines 12, 13–14), ``Hexagon⁹`` -> ``Hexagonus`` (lines 20–21), ``ponderib⁹`` -> ``ponderibus`` (line 23), ``lat⁹`` -> ``latus`` (lines 28, 41), ``Trigon⁹`` -> ``Trigonus`` (line 28), ``min⁹`` -> ``minus`` (lines 34, 37), ``angul⁹`` -> ``angulus`` (lines 36, 38), ``sequentib⁹`` -> ``sequentibus`` (line 40), ``Ineffabilib⁹`` -> ``Ineffabilibus`` (lines 41–42).
+  - Nasal macrons and ``per`` abbreviation: ``nõ`` -> ``non`` (line 12), ``illorū`` -> ``illorum`` (line 14), ``arearū`` -> ``arearum`` (line 15), ``diversarū`` -> ``diversarum`` (line 22), ``proprietatū`` -> ``proprietatum`` (line 23), ``Semisextū`` -> ``Semisextum`` (line 38), ``tamē`` -> ``tamen`` (line 39), ``Binominū`` -> ``Binominum`` (line 43), ``earū`` -> ``earum`` (line 43), ``semp̄`` -> ``semper`` (line 43), ``tēet`` -> ``tenet`` (line 44), ``rectangulū`` -> ``rectangulum`` (line 45).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Diaeresis normalized: ``coëunt`` -> ``coeunt`` (line 3).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``Primùm``, ``variè``, ``cùm``, ``quòd``, ``tantùm``, ``potentiâ``, ``Verùm``, ``præcipuâ``, ``paulò``, ``adeò``, ``sociâ``, ``suâ``, ``penè``, ``adeòq;``) normalized.
+- **Cross-Folio Boundary**: Continues ``in eodem gradu colloco;`` from ``0235.rst`` with ``*facit proprietatum...*`` and ends cleanly with a full stop at the end of **Propositio XII** (catchword ``Propo-``).

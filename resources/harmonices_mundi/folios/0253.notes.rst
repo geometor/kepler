@@ -1,0 +1,48 @@
+Folio 0253 (Page 163, Sig. X2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0252.rst``): Page 162 (sig. ``X1v``, catchword ``Nam``) — concludes the respiratory/tidal argument for the Earth-soul.
+- **Current Folio** (``0253.rst``): Page 163 (running header ``HARMONICIS LIB IV   163``, printed signature ``X 2`` = ``X2r``, catchword ``cujus-``). Investigates the essence of the Earth-soul as a self-subsistent light and flame (evidenced by perpetual subterranean heat, citing Kepler's *Optica* fol. 25–27), stamped with the image of the divine countenance, the ideas of the Circle/Zodiac, and the archetypes of its works; defines the soul's essence not as mere ``δύναμις`` but as ``ἐνέργεια`` and flame-like ``ῥύσις`` (``ἐν τῷ ἐνεργεῖν`` as flame subsists ``ἐν τῷ ῥύειν``); and explains how it perceives planetary longitudes and judges harmonic vs. incongruous aspect angles. Ends mid-word ``(quorum unius-``.
+- **Following Folio** (``0254.rst``): Page 164 (sig. ``X2v``) — opens mid-word ``cujusque causa illa est veluti circulus quidam operativus);``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 2–4 (anchored at ``equidem`` via ``[#f_0253_m1]_``): ``Anima Tel-luris eſt ut flamma.`` -> ``Anima Telluris est ut flamma.``
+- Right margin, beside lines 6–8 (anchored at ``argumento`` via ``[#f_0253_m2]_``): ``Vnde calor ſubterra-neus.`` -> ``Unde calor subterraneus.``
+- Right margin, beside lines 12–13 (anchored at ``Hanc`` via ``[#f_0253_m3]_``): ``fol 115. 119. 121.`` (no period after ``fol`` in 1619).
+- Right margin, beside lines 13–15 (anchored at ``Circuli,`` via ``[#f_0253_m4]_``): ``Anima Ter-ræ eſt quidā Zodiacus.`` -> ``Anima Terrae est quidam Zodiacus.``
+- Right margin, beside lines 20–22 (anchored at ``vinculum`` via ``[#f_0253_m5]_``): ``F. 139. 141. Cauſa ſym-pathiæ cœ-li & Terræ.`` -> ``F. 139. 141. Causa sympathiae coeli & Terrae.``
+- Right margin, beside lines 23–25 (anchored after ``δύναμιν,`` via ``[#f_0253_m6]_``): ``f. 122. 123. Anima eſt energia.`` -> ``f. 122. 123. Anima est energia.``
+- Right margin, beside line 28 (anchored at ``Deus`` via ``[#f_0253_m7]_``): ``f. 123.``
+- Right margin, beside lines 32–35 (anchored at ``Quanquam`` via ``[#f_0253_m8]_``): ``Principium individua-tionis Ani-mæ.`` -> ``Principium individuationis Animae.``
+- Right margin, beside line 36 (anchored at ``Quatenus`` via ``[#f_0253_m9]_``): ``fol. 139.``
+- Right margin, beside lines 37–41 (anchored at ``quatenus`` via ``[#f_0253_m10]_``): ``fol. 134. 135. 142. Aſpectus co gnoſcit A-nima Terræ proprietate eſſentiæ.`` -> ``fol. 134. 135. 142. Aspectus cognoscit Anima Terrae proprietate essentiae.``
+- Right margin, beside lines 42–43 (anchored after ``inductas,`` via ``[#f_0253_m11]_``): ``f. 120. 124. fol. 143.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 43 prints ``menſuras etiam angulorum jam agnitas, has / Congruas ſeu Harmonicas, illas incongruas judicat:`` — the demonstrative ``has`` (correlative with ``illas``) was omitted in ``cap_07/la.rst`` and is restored here directly from the 1619 scan.
+  - Line 45 ends mid-word ``(quorum uniuf-`` (catchword ``cujus-``); the earlier draft shifted ``uniuscujusque`` entirely onto p. 164. Preserved with trailing hyphen ``unius-`` so ``folio_assemble.py`` heals ``uniuscujusque`` cleanly across ``0253`` -> ``0254``.
+  - Line 3 spelling ``cincindularum`` (Kepler's spelling of *cicindelarum*) preserved verbatim.
+- **Polytonic Greek Preserved Verbatim**:
+  - Line 23: ``δύναμιν``, ``ἐνέργειαν``.
+  - Line 25: ``ῥύσις``.
+  - Line 30: ``ἐν τῷ ἐνεργεῖν``, ``ἐν τῷ ῥύειν``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``rationumq;`` -> ``rationumque`` (line 14), ``quocunq;`` -> ``quocunque`` (line 23), ``q̄`` -> ``qui`` (line 37).
+  - Margin: ``quidā`` -> ``quidam``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``alij`` -> ``alii``), initial ``Vnde`` -> ``Unde`` (margin), diaeresis ``coëuntium`` -> ``coeuntium``, and Latin grave/circumflex diacritics (``certâ``, ``quòd``, ``tantùm``, ``à``, ``ipsâ``, ``quodammodò``, ``planè``, ``animâ``, ``materiâ``, ``nudâ``, ``potentiâ``, ``ſubſtantiâ``, ``quàm``, ``adeò``, ``multò``, ``maximè``, ``lubentiùs``, ``energiâ``, ``æternùm``, ``ſubitò``, ``Quanquàm``, ``potiùs``, ``Terrâ``, ``verò``, ``purè``, ``imò``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at paragraph start ``Nam ut jam`` and ends mid-word ``(quorum unius-`` (catchword ``cujus-``), continuing into ``cujusque causa`` on ``0254.rst``.

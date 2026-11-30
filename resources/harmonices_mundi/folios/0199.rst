@@ -1,0 +1,24 @@
+:folio: 0199
+:page: 109
+:signature: O3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 109)
+:language: la
+:kind: body
+:status: ok
+
+figurationum? Amplius quia Harmonia musica non est sonus, sed plurium sonorum Ordo, hinc sequitur illam esse in praedicamento Relationis. Ordo enim, de quo hic loquimur, relatio est, & ordinata, sunt ad invicem relata. Qua igitur re soni sunt harmonia, id accidens est, quippe quod in subjectis inest, nec seorsim consistit, potestque abesse citra subjectorum corruptionem. Deinde, [#f_harmonia_accidit]_ sicut quantitas in universum a corporibus nequit separari suis, sed potest bene augeri & minui cum ipsis corporibus, & tamen accidens est; sic etiam Ordo ipse sonorum, cui ut generi Harmoniam subjicimus, tolli non potest a sonis, pluribus uno, quantitate acuminis & gravitatis inter se distinctis: nam aut plures esse desinent; aut si plures, erit inter ipsos ordo secundum excessum & defectum; mutabilis ille quidem, si subjectorum relatorum alterum mutetur. Ordo igitur cum quantitatibus, & in specie cum numero pari passu ambulat. Tertio sicut Numerus definitur esse multitudo ex unitatibus conflata; in quo :person:`Aristoteles <aristotle>` agnoscit aliquid materiae analogon, unitates scilicet ejus, aliquid formale, mentis conceptum, quae unam, quocunque respectu separatam a caeteris, multitudinem illarum unitatum singularium agnoscit: itaque alibi philosophus idem sublata Anima numerante, [#f_requiri_animam]_ tolli ait omnem numerum, at non unitates singulas : ut ita numerus materialiter sit in rebus ipsis, nihil praeter illas; nisi accedat Mens numerans; tunc demum enim, numerus praeter res ipsas, & a rebus abstractus, est diversum aliquid ab ipsis, est sc. conceptus in mente pluralitatis rerum individuarum: sic etiam ordo ipse sonorum & aliorum sensilium, quo de hic agimus, non est quicquam aliud, quam ipsi soni plures; nisi accedat Mens, comparans sonos inter se, differentes acumine: & in genere relatio omnis, sine Mente nihil est, praeterquam sua relata; quia relata non sunt id quod dicuntur, nisi mens aliqua supponatur, quae referat unum ad alterum.
+
+Quod igitur in genere de ordine, deque relatione verum est; id multo maxime subsumendum de Harmonia, quae in proportione consistit, inque numeratione partium quantitatis aequalium: scilicet, ut subsistat, & ut ESSE possit aliqua sensilis harmonia, praeter duos sensiles terminos oportere & Animam esse comparantem: hac enim sublata, termini quidem erunt duo sensilia, sed non erunt una Harmonia, ens rationis.
+
+Videndum nunc etiam de tertio, sc: de receptione rerum sensilium in animum, ejusque necessitate & modo. [#f_requiri_receptionem]_
+
+Nimirum Harmonia est res una, termini sensiles foris extra Animam non sunt res una, nec uspiam nisi intus in anima possunt adunari. Non possunt vero intus esse, nisi introrsum recipiantur, quod multis verbis ab experientia probari non est opus. Potest quidem Musicus Symphoniarum artifex intus in animo suo meditari Harmoniam duarum pluriumve vocum, quas tamen introrsum non recipit: at illa harmonia non est illo actu sensilis, nos vero de sensilis essentia loquimur.
+
+Qualis vero est illa receptio? nonne soni, ut exemplo notiori utar loco omnium, perstant foris extra aures, in aere, & ante sonos motus corporum, ad quorum quantitatem soni sequuntur? nonne ii manent in suis corporibus? quomodo ergo ingrediuntur? Respondeo,
+
+.. [#f_harmonia_accidit] *Marginalis Kepleri (1619, p. 109)*: Harmonia sensilibus accidit.
+.. [#f_requiri_animam] *Marginalis Kepleri (1619, p. 109)*: Ad esse Harmoniae requiri Animam.
+.. [#f_requiri_receptionem] *Marginalis Kepleri (1619, p. 109)*: Ad esse Harmoniae sensilis requiri receptionem externorum in Animam.

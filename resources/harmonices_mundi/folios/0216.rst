@@ -1,0 +1,24 @@
+:folio: 0216
+:page: 126
+:signature: Q3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_03
+:title: Liber IV cap_03 (p. 126)
+:language: la
+:kind: body
+:status: ok
+
+Ionicos & compositos suos [#f_0216_m1]_, ut 1. ad 2. ad eosdem Spondaeus, Dactylus, & qui totidem cum iis tempora habent, ut 2. ad 3; & hi iidem, ad Paeonas, ut 4. ad 5. Paeones vero ad Choriambum & socios, ut 5. ad 6.
+
+Adeoque delectantur Poetae & Grammatici etiam nominibus proportionum, usu peculiari, pedes quadrisyllabos, una brevi, Epitritos, h. e. Sesquitertios appellantes [#f_0216_m2]_: quia ut in proportione 4. ad 3. lineis parallelis expressa, tres quidem primae unitates duplici linea repraesentantur, quarta tantum simplici excedente: sic in pede tres syllabae sunt duorum temporum, quarta unius tantum. Cumque vox ipsa Pedum ad Choros alludat, partem Comoediarum & Tragoediarum; videtur histriones etiam motu pedum [#f_0216_m3]_ proportiones istas omnes expressisse, non minus quam hodie dupla & tripla exprimitur. In Architectonica [#f_0216_m4]_ quaecunque proportiones longitudinis ad latitudinem vel crassitiem plurimum probantur, etiam a non Mathematicis spectatoribus, eae quam proximae harmonicis inveniuntur. Quod vero his omnibus exactiores sunt sonorum proportiones [#f_0216_m5]_, iisque Natura hominis delectatur impensius exprimendis, fit inde, quia sonos vel maxime in potestate habet animans omnis; quippe intra se formatos, ab ipsis praecordiis emissos, ad omnem mentis nutum, omnem cordis motum promptissimos: & quod prius dictum, quia instrumentum etiam nactus est aptissimum, Guttur in longum porrectum, instar chordae seu potius fistulae: qua in longitudine rectilinea vox sursum deorsum errat expeditissime.
+
+Generaliter autem in omnibus rebus, in quibus quantitas, & secundum eam Harmoniae quaeri possunt, insunt illae multo evidentiores per motum, quam sine motu [#f_0216_m6]_. Nam etsi inest in unaqualibet linea recta, ejus dimidium, tertia, quarta, quinta, sexta, earumque multiplices: latent tamen eae, inter partes alias, toti incommensurabiles, in una & eadem confusione cum tota, sic absconditae, ut si maxime secunda linea aequalis aliquotarum partium alicui, stet juxta totam, verbi causa, trabs superliminaris trium pedum, juxta postem quinum; ejus tamen proportio ad totam non ita facile innotescat, ac si motus aliquis comparabiles longitudines discernat, constituat & determinet. Causa haec est, quod ubi quantitas est sine motu secundum eam, ibi omnia quae insunt in quantitate, simul sunt eodem tempore, omnes sc. partium omnium proportiones ad totum: at si quantitas aliqua motu quodam pertransitur [#f_0216_m7]_; tunc (ut est motus essentia) quae pertransitae sunt proportiones, eae non sunt amplius, quae nondum sunt pertransitae, nondum etiam sunt; & una quaevis proportio sola est, cum motus in ejus vestigia pervenit. Ita fit successione motuum, ut enucleentur proportiones harmonicae ab inconcinnis, & secretae a mixtura illarum, veluti purae in luce constituantur, adque comprehendendum sensibus exporrigantur. Adeoque ne mens ipsa quidem in data quantitate, proportiones harmonicas, sine quadam motus imagine, discernit ab inconcinnis infinitis, ante & post stantibus: sed pertransitis (verbi causa in circulo) subtensis infinitis, in subtensa tertiae aut quartae partis circuli & similibus, operosa est, ejusque demonstrationem exquirit: praestatque cogitatu, quod praestat manus ducta linea, ut eam hoc actu secernat ab infinitis, non cogi-
+
+.. [#f_0216_m1] *Marginalis (1619, p. 126)*: −−˘˘ / ˘˘−− / −˘−˘ / ˘−−˘ / ˘−˘−
+.. [#f_0216_m2] *Marginalis (1619, p. 126)*: Unde pedibus −−−˘, −−˘−, −˘−−, ˘−−− nomen Epitriti.
+.. [#f_0216_m3] *Marginalis (1619, p. 126)*: Harmoniae histrionicae.
+.. [#f_0216_m4] *Marginalis (1619, p. 126)*: Architectonicae.
+.. [#f_0216_m5] *Marginalis (1619, p. 126)*: Harmoniae ex humanis solae cantus cur exactissimae?
+.. [#f_0216_m6] *Marginalis (1619, p. 126)*: Cur harmoniae in quantitatibus quiescentium non insint evidenter.
+.. [#f_0216_m7] *Marginalis (1619, p. 126)*: Cur motu potissimum enitescant proportiones.

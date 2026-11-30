@@ -1,0 +1,31 @@
+:folio: 0319
+:page: 227
+:signature: Ff2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 227)
+:language: la
+:kind: body
+:status: ok
+
+*superat 18. 25, facit plus quam 12. 25. hoc est, 60. 125. adde igitur Telluris propriam 15, 16.* [#f_0319_n1]_ *hoc est 56. 60, per praemissam, accumulatur plus quam 56. 125, quod est proxime 4. 9. plus scilicet quam Octava & Tonus major, paulo. At Harmonia proxime major, quam Octava & Tonus, est 5. 12. Diapason cum Tertia molli.*
+
+Nota quod non dico, non esse hanc proportionem nec majorem nec minorem, quam 5. 12. sed hoc dico, si necesse sit illam fieri Harmocam, [#f_0319_n2]_ Harmoniam illi aliam non competituram.
+
+**XXX. Propositio.**
+
+Mercurii propria motuum proportio debuit fieri major omnibus aliis propriis.
+
+*Nam per XVI. propriae Veneris & Mercurii junctae facere debuerunt circiter 5. 12. Sed Veneris propria seorsim, est tantum 243. 250. hoc est 1458. 1500: haec vero ablata a 5. 12. hoc est a 625: 1500. relinquit 625. 1458. majorem quam Diapason cum Tono majore, Mercurio soli : cum Martis propria, quae illi inter caeteros Planetas est omnium maxima, sit minor quam sesquialtera 2. 3. hoc est Diapente.*
+
+*Adeoque Veneris & Mercurii infimorum propriae junctae, aequant quatuor supremorum proprias junctas fere : quia ut jam statim apparebit, Saturni & Iovis propriae junctae excedunt 2. 3. Martis a 2. 3. nonnihil deficit : summae 4. 9. hoc est 60. 135, adde Telluris 14. 15. hoc est 56, 60. accumulatur 56. 135, quod paulo plus est quam 5. 12; quanta modo erat summa propriarum Veneris & Mercurii. Hoc vero non quaesitum est, nec ab aliquo pulchritudinis archetypo separato & singulari desumptum; sed provenit ultro, necessitate causarum ex Harmoniis hactenus stabilitis nexarum.*
+
+**XXXI. Propositio.**
+
+Motus Telluris aphelius cum aphelio Saturni per aliquot Diapason concordare debuit.
+
+*Nam Harmonias universales oportuit esse, per XVIII : quare etiam Saturni cum Tellure & Venere. At si motuum Saturni extremorum alter cum neutro horum concordasset ; hoc minus fuisset harmonicum, quam si uterque illius extremus concordet cum his planetis, per Ax. I. Ergo Saturnus utroque suo extremo, concordare debuit; aphelio cum uno ex duobus hisce Planetis ; perihelio cum reliquo cum nihil impediret, quippe in primo Planeta. Erunt igitur istae Harmoniae vel Identisonae, vel Diversisonae, hoc est proportionis vel duplae continue , vel alterius. At nequeunt ambae proportionis alterius esse : nam inter terminos 3. 5. (definientes Majorem Harmoniam inter Telluris & Veneris aphelios, per XXVII) non possunt consistere duo media Harmonica : Sexta enim nequit dividi in tria intervalla Harmonica. Vide lib. III. Non potuit igitur Saturnus utroque suo motu Diapason facere cum Mediis inter 3. & 5. Harmonicis : sed ut & cum 3 Terra, & cum 5. Veneris concordent ejus motus; necesse est, ut eorum alter cum altero terminorum, sc. cum uno dictorum planetarum ipsorum concordet identice, seu*
+
+.. [#f_0319_n1] *Nota diplomatica (1619, p. 227)*: The 1619 Linz print reads ``15, 16.`` (slip for ``14. 15.``, as shown immediately by ``hoc est 56. 60,`` and Prop. ``XXIIX``); preserved verbatim.
+.. [#f_0319_n2] *Nota diplomatica (1619, p. 227)*: The 1619 Linz print omits ``-ni-`` across the line break ``Harmo-cam,`` (for ``Harmonicam,``); preserved verbatim.

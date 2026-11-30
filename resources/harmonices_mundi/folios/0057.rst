@@ -1,0 +1,24 @@
+:folio: 0057
+:page: 39
+:signature: E4r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV cont. — Dürer's Heptagon, Mala Spina & Hendecagon (p. 39)
+:language: la
+:kind: body
+:status: ok
+
+plici aeterno : quia sua Natura ex inscibilibus est. Et tamen hujus non Entis scientialis sunt aliquae proprietates scientiales; tanquam Entia conditionalia. SI enim ESSET Septangulum descriptum in circulo; laterum ejus proportio tales haberet affectiones. Sufficiat monuisse.
+
+Sunt & aliae propositiones falsae Geometrarum, de lateribus hujusmodi figurarum, sed quas vel ipsa sollertior Mechanica refutet; cum tamen Mechanices causa obtrudantur juventuti : ut cum Septanguli latus AC ab :person:`Alberto Durero <duerer>` [#f_0057_durer]_ ponitur aequale semilateri Trigonico AB ejusdem circuli. Hoc vero nimium breve esse, etsi vel ipsa Mechanica docet : tamen ne cui imponat experimentatio manuaria nimium rudis; is vel hac sola ratiocinatione falsum ante manuum accommodationem deprehendere poterit. Trigonicum latus ex numero angulorum probatur esse Effabile potentia; quare sic etiam ejus dimidium. Heptagoni latus non est Effabile potentia, eo ipso, quia Heptagonus est; & quia septem neque sex sunt, neque quinque, neque tria. Numeri enim Primi gignunt species; at species sunt incommensurabiles inter se, nec una est alia.
+
+De Caroli Mariani Cremonensis & Francisci Flussatis Candallae [#f_0057_aliorum]_ paralogismis circa Heptagonum vide Chr. Clavium Geometriae Practicae lib. VIII. prop. 30, & in commentariis in :person:`Euclidis <euclid>` lib. IV. Pr. 16.
+
+Excitavit haec palaestra etiam Illustrissimum D. Marchionem de Mala Spina, Legatum anno 1614. Serenissimi Ducis Parmensis ad aulam Caesaream; qui diagrammate ingeniosissimo omnes omnium descriptiones superavit; existimans, subtensam tribus decimis quartis circuli, aequalem esse quinque quartis semidiametri, & sic effabilem longitudine : demonstrationis apparatus tantae fuit sollertiae, ut vel ipsum :person:`Euclidem <euclid>` lateret, assumtum aliquid fuisse indemonstratum.
+
+Pro latere Hendecagoni [#f_0057_undec]_ circumfertur talis descriptio : In circulo ab eodem puncto A, ducatur latus Tetragoni AC, ad unam partem circumferentiae, Trigonicum AD, ad contrariam, Hexagonicum AB, AF ad utramque : & duorum illorum Hexagonicorum angulus FAB subtendatur alio Trigonico latere BF, quod secabit prius Trigonicum AD in G : ducatur etiam a fine Tetragonici C diameter CE per I centrum, & a fine altero diametri E, per sectionem Trigonicorum G, ducatur recta EG, secans Tetragonicum AC in H : linea GH inter has duas sectiones, dicitur esse latus Undecanguli. Est vero nimis longa, vel Mechanica docente : At sollers Geo-
+
+.. [#f_0057_durer] *Marginalis (1619, p. 39)*: Alb. Dureri definitio lat. Septanguli.
+.. [#f_0057_aliorum] *Marginalis (1619, p. 39)*: Aliorum.
+.. [#f_0057_undec] *Marginalis (1619, p. 39)*: Undecangulum.

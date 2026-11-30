@@ -1,0 +1,36 @@
+Folio 0192 (Page 102, Sig. N3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0191.rst``): Page 101 (sig. ``N3r``, catchword ``ex Pla-``) — ends mid-sentence ``demonstrat hanc Reip. formam``.
+- **Current Folio** (``0192.rst``): Page 102 (running header ``102   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``N3v``, catchword ``pidati-``). Completes Section **XXIII.** on the fourfold :person:`Platonic <plato>` soul (*Anima*) and cardinal virtues (plus Bodin's justification of occasional unworthy magistrates as musical dissonances sharpening virtue), then launches Section **XXIV.** (*Mundus*), evaluating Bodin's cosmic analogy item-by-item (``1.`` soul faculties, ``2.`` world-body and matter, ``3.`` eternal archetype and world-form—which touches Kepler's *Mysterium Cosmographicum*—comparing it with Kepler's *Epitome Astronomiae Copernicanae* Book IV on the Sun, the mobile region, and the fixed-star sphere, and opening ``4.`` cosmic geometric means). Ends mid-word ``tertium Tre-``.
+- **Following Folio** (``0193.rst``): Page 103 (sig. ``N4r``) — opens ``pidationis motum,`` (healing ``Tre-`` + ``pidationis`` -> ``Trepidationis``) and closes Book III with ``Finis Libri III.`` and ``Lectori.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 2 (anchored at ``diffundens,`` via ``[#f_anima]_``): ``Anima.``
+- Left margin, beside line 17 (anchored at ``comparat,`` via ``[#f_mundus]_``): ``Mundus.``
+- Left margin, beside lines 30–34 (anchored at ``in Anima quantitates,`` via ``[#f_quavis_facultate]_``): ``In qnavis sc. ejus fa-cultate nu-merus ille ipse, quem ei Bodinus assignat.`` -> ``In quavis sc. eius facultate numerus ille ipse, quem ei Bodinus assignat.`` (note turned ``u`` printed as ``n`` in ``qnavis``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**:
+  - Line 47 breaks ``Trepidationis`` across the page boundary as ``tertium Tre-`` (catchword ``pidati-``); preserved as ``Tre-`` so ``folio_assemble.py`` heals ``Tre-`` + ``pidationis`` into ``Trepidationis``.
+- **Expanded Renaissance Contractions, Nasal Macrons & Suspensions (1619 Print)**:
+  - ``diffundẽs`` -> ``diffundens``, ``Cõcupiscibilis`` -> ``Concupiscibilis``, ``earumq;`` -> ``earumque``, ``ejusq;`` -> ``eiusque``, ``cuiq;`` -> ``cuique``, ``Adeòq;`` -> ``Adeoque``, ``cæteraq;`` -> ``caeteraque``, ``virtutũ`` -> ``virtutum``, ``quicunq;`` -> ``quicunque``, ``exsecranturq;`` -> ``exsecranturque``, ``atq;`` -> ``atque``, ``mũdo`` -> ``mundo``, ``quæq;`` -> ``quaeque``, ``demonstrationibusq;`` -> ``demonstrationibusque``, ``partib9`` -> ``partibus``.
+  - Standard abbreviations ``Rerump.``, ``Reip.``, ``Astro:``, marginal ``sc.`` retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``.
+  - ``ejusq;`` / ``ejus`` -> ``eiusque`` / ``eius``, ``cujus`` -> ``cuius``, ``hujusmodi`` -> ``huiusmodi``, ``ij`` -> ``ii``, ``junctis`` -> ``iunctis``, ``subjectum`` -> ``subiectum``, ``Mysterij`` -> ``Mysterii`` (note ``Iustitia`` on line 6 is already printed with ``I``).
+  - Preserved Kepler's orthographic alternation between ``sphera`` (line 39) and ``sphaerae`` (lines 42, 45), and ``spacio`` (line 42).
+  - Latin diacritics stripped (``verè``, ``potissimùm``, ``avidiùs``, ``à``, ``maximè``, ``tantùm``, ``cùm``, ``materiâ``, ``attactâ``, ``Quantò``, ``verò``, ``spherâ``, ``porrò``, ``quodammodò``).
+  - Tagged ``Platone`` and ``Plato`` with ``:person:`... <plato>```.

@@ -1,0 +1,35 @@
+Folio 0195 (Page 105, Sig. O1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0194.png``): Unnumbered blank verso (p. [104], sig. ``N4v``) following ``FINIS LIBRI III.`` on p. 103.
+- **Current Folio** (``0195.rst``): Unnumbered Title Page (counted as Page 105 in the continuous Book III–IV pagination, unsigned recto ``O1r``) of *Harmonices Mundi Liber IV* (*De Configurationibus Harmonicis Radiorum sideralium in Terra, earumque effectu in ciendis Meteoris, aliisque Naturalibus*). Features a Latin epigraph translated by Kepler from :person:`Proclus Diadochus <proclus>` (*Commentary on Euclid Book I*, Prologue I, Friedlein pp. 22–24, citing Plato's *Timaeus* on the role of mathematics in physiology and politics), the 15-year imperial privilege, an arabesque woodcut tailpiece ornament, and Johann Planck's 1619 Linz imprint.
+- **Following Folio** (``0196.rst``): Page 106 (unsigned verso ``O1v``) — opens the *Praeambulum & Ratio Ordinis* of Book IV (``Proportiones Harmonicas in abstracto consideratas``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut Tailpiece**: Centered triangular arabesque fleuron ornament composed of interlaced printer's scrollwork (inverted pyramid tapering to a single bottom flourish) placed between ``Cum S. C. M. Privilegio ad annos XV.`` and ``LINCII AUSTRIAE,``. Not extracted into ``0195.json``; no ``.. picture::`` block is embedded in ``0195.rst``.
+- **Typographic Rule**: Single horizontal printer's rule separates ``Excudebat Johannes Plancus.`` from ``ANNO M. DC. XIX.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Roman vs. Italic Contrast in the Proclus Epigraph**:
+  - The 1619 print sets the translated Proclus passages in upright Roman type and sets Kepler's editorial transitions and glosses in italics (``*Et post pauca*``, ``*Rursum*``, ``*(figuris)*``, and all three instances of ``*&c.*``). Preserved faithfully (correcting the inverted italicization in the earlier draft ``praeambulum/la.rst``).
+  - The italic caption prints the Greek-form genitive ``De Mathematices usu`` (not ``Mathematicae``), preserved verbatim.
+- **Title-Page Heading Preservation for Unit Assembly**:
+  - Because ``0195`` is the opening folio of ``harmonices_mundi/liber_iv/praeambulum`` and ``assemble_unit_folios`` strips leading document headings on the first folio of a unit, the main title ``IO: KEPLERI HARMONICES MUNDI LIBER IV.`` is set both as the folio's document heading and in bold before the full subtitle so it survives unit compilation cleanly.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``earumq;`` -> ``earumque``, ``alijſq;`` -> ``aliisque``, ``proportionumq;`` -> ``proportionumque``, ``quæq;`` -> ``quaeque``, ``ortumq;`` -> ``ortumque``, ``facultatesq;`` -> ``facultatesque``, ``etiamq;`` -> ``etiamque``, ``laterumq;`` -> ``laterumque``, ``variosq;`` -> ``variosque``, ``Numerosq;`` -> ``Numerosque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CONFIGVRATIONI-BUS`` -> ``CONFIGURATIONIBUS``, ``Vniverſum`` -> ``Universum``, ``AVSTRIÆ,`` -> ``AUSTRIAE,``, ``alijſq;`` -> ``aliisque``.
+  - Long-s ``ſ`` and ligatures ``æ`` normalized (``Naturæ``, ``præcipua``, ``Timæus``, ``lævia``, ``vitæ``, ``incongruentiæ``); grave/circumflex accents stripped (``potiſsimùm``, ``ſecundùm``, ``longiſsimè``, ``verò``, ``quî`` [ablative "how"]).
+  - Renaissance spelling ``authores`` and title-page colons ``IO: KEPLERI`` / ``comment: in I Euclidis`` preserved verbatim.

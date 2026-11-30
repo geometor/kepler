@@ -1,0 +1,20 @@
+:folio: 0065
+:page: 47
+:signature: F4r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/definitiones
+:title: Liber II Prooemium (p. 47)
+:language: la
+:kind: body
+:status: ok
+
+IO: KEPPLERI HARMONICES MUNDI LIBER II.
+=======================================
+
+*De Congruentia Figurarum Harmonicarum.*
+
+Prooemium.
+----------
+
+Essentiam singularium Figurarum Regularium Mentalem seu νοερόν hactenus explicavi: sequitur earum junctarum Proprietas, & veluti Effectus intra Geometriam, qui est :term:`Congruentia <congruentia>` vel Insociabilitas. Non sunt enim ejusdem latitudinis, Demonstrabilitas & Congruentia, cum illa singularum sit, & cum ipsa duplicatione continua laterum unius figurae in infinitum excurrat; ista certis coarctata legibus, quibus plures figurae in unam societatem vocantur, ob angulorum incrementa seipsam praepediens, cito desinat. Et quamvis delectus sit graduum scientiae demonstrationisque, & plurimum differant nobilitate, illae quas nos explicavimus, ab iis quas dimisimus sine nomine: non tamen ne cum hac quidem demonstrationis nobilitate, Congruentia plane pari passu ambulat: adeoque unum alterius causa non est, sed utrumque ex eadem communi causa (quae est angulorum figurae aptitudo), quodque tamen suis legibus, dependet. Quantopere vero necessaria sit nobis haec quoque speculationis pars, ex ipso totius operis instituto videre est. Cum enim originem Harmonices, ejusque Effectus in toto Mundo praestantissimos, explicandos sumpserimus; quomodo de congruentia figurarum, quae sunt proportionum Harmonicarum scaturigines, verba nulla faciamus? cum idem sonet Latinis Congruere & Congruentia, quod Graecis ἁρμόττειν & ἁρμονία? cum hic figurarum effectus intra Geometriam, intraque Architectonices partem illam, quae circa Archetypos versatur, sit quaedam velut imago & praeludium Effectuum extra Geometriam, extraque mentis conceptus, in ipsis rebus naturalibus & coelestibus? cum proprietas haec congruentiae, quae in structuram & corporationem aliquam exit, talis sit, ut vel ipsa Mentem speculatricem invitet ad aliquid etiam foris faciendum, creandum, corporandum: utque latens inde ab aeterno in superbenedicta mente divina, per Idearum ordines, tanquam bonum summum, sui communicativum, contineri in sua abstractione non potuerit

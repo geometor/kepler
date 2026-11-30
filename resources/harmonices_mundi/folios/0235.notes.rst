@@ -1,0 +1,38 @@
+Folio 0235 (Page 145, Sig. T1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0234.rst``): Page 144 (sig. ``S4v``, catchword ``primo``) — ends mid-sentence inside the scholium to **Propositio X**: ``*...ut libro*``.
+- **Current Folio** (``0235.rst``): Page 145 (running header ``HARMONICIS LIB. IV.   145``, printed signature ``T`` = ``T1r``, catchword ``facit``). Completes **Propositio X**, states and proves **Propositio XI** (second degree of efficacy: Quartile ``□``, citing self-reciprocity, cubic/planar congruence, expressible area, and power-expressible side), and opens **Propositio XII** (third degree: Trine ``△``, Sextile ``⚹``, and Semisextile ``✳``), breaking after the opening clause of its scholium.
+- **Following Folio** (``0236.rst``): Page 146 (sig. ``T1v``) — opens ``*facit proprietatum non identitas, sed aequipollentia.*``, completing the proof of **Propositio XII**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Right margin, beside line 17 (anchored at ``specie eaedem fuerint.`` via ``[#f_0235_m1]_``): the Quartile/Square aspect glyph ``□``.
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initials**: Two-line roman capital ``S`` + small capital ``E`` (``SEcundus``) opening **Propositio XI**, and ``T`` + ``E`` (``TErtius``) opening **Propositio XII**.
+- **Unextracted Woodcut Diagram (Propositio XI)**: Circular woodcut set on the left beside the middle of the **Propositio XI** scholium (reusing the Figura II block from p. 135, fol. 0225): circle with inscribed square, central Earth dot, two orthogonal radii extending to unequal-altitude exterior 6-rayed stars, and interior right-angle square marking the self-reciprocal 90° Quartile. Not extracted into ``0235.json``; documented here without embedding non-existent graphic files.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 39 prints ``Cngruentiæ`` (missing ``o`` for ``Congruentiae``); preserved verbatim and annotated via ``[#f_0235_cngruentiae]_``.
+- **1619 Readings Verified Against Scan**:
+  - Enunciation of **Propositio XII** prints all three aspect glyphs: ``Trini △, Sextilis ⚹, & Semisexti ✳.`` (with Kepler's custom bisected multi-rayed starburst punch for ``Semisexti``, normalized to ``✳`` consistently with fol. 0234).
+  - Final line prints ``in eodem gradu colloco ;`` with a semicolon (not colon as in secondary editions); preserved verbatim.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, lines 16, 33) retained as ``sc.``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Enclitic ``-que`` contraction: ``insuperq;`` -> ``insuperque`` (line 28).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-caps ``SEcundus`` -> ``Secundus``, ``TErtius`` -> ``Tertius``.
+  - Initial italic ``v`` -> ``u``: ``vt explicatum`` -> ``ut explicatum`` (line 39).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ij`` -> ``ii``, ``ijsdem`` -> ``iisdem``), and Latin grave/circumflex diacritics (``Ergò``, ``Cùm``, ``aliàs``, ``objectivâ``, ``ipsâ``, ``simplicissimè``, ``variè``, ``à``, ``nullâ``, ``aliâ``, ``Tertiò``, ``tantùm``, ``quodammodò``, ``Quartò``, ``potentiâ``, ``proptereà``, ``suprà``, ``verò``) normalized.
+- **Cross-Folio Boundary**: Continues ``ut libro`` from ``0234.rst`` with ``*primo patuit.*`` and ends mid-sentence ``*Quod Trinum, Sextilem, & Semisextum, in eodem gradu colloco;*`` (catchword ``facit``).

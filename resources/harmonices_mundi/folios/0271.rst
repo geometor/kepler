@@ -1,0 +1,24 @@
+:folio: 0271
+:page: 181
+:signature: Z3r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_01
+:title: Liber V Caput I — Polyhedral Nestings & Marriages (p. 181)
+:language: la
+:kind: body
+:status: ok
+
+ëdris irregularibus, quibus tegitur Cubus intus. [#f_0271_m1]_ [#f_0271_m2]_ Huic succedit Icosaëdron 4. ob similitudinem, ultima secundariarum, angulo solido plurilineari utentium. Intimum est Octoëdron 5. Cubi simile, & prima figura secundariarum, cui ideo primus locus interiorum debetur, quippe inscriptili; uti cubo circumscriptili primus exteriorum.
+
+Sunt autem notabilia duo veluti conjugia harum figurarum, ex diversis combinata classibus: Mares, [#f_0271_m3]_ Cubus & Dodecaëdron ex primariis; foeminae, Octoëdron & Icosiëdron ex secundariis; quibus accedit una veluti coelebs aut Androgynos, Tetraëdron; quia sibi ipsi inscribitur, ut illae foemellae maribus inscribuntur & veluti subjiciuntur, & signa sexus foeminina masculinis opposita habent, angulos scilicet planiciebus.
+
+Praeterea ut Tetraëdron est elementum, viscera & veluti costa Cubi Maris; sic Octaëdron foemina, est elementum & pars Tetraëdri, alia ratione: ita mediat Tetraëdron in hoc conjugio.
+
+Praecipua connubiorum seu familiarum differentia in hoc consistit: quod Cubicae quidem *Effabilis* est proportio; nam Tetraëdron est Triens de corpore Cubico, Octaëdron semissis de Tetraëdrico, sexta pars Cubi: Dodecaëdrici vero conjugii proportio est *Ineffabilis* quidem, sed *Divina*.
+
+Harum duarum vocum copulatio jubet cavere Lectori, de earum significatu. Vox enim *Ineffabilis* hic non denotat per se nobilitatem aliquam, ut alias in Theologia & rebus divinis; sed denotat conditio-
+
+.. [#f_0271_m1] *Marginalis Kepleri (1619, p. 181)*: In priori figura apparet Tetraedron ACDF latens in Cubo, sic ut quodlibet Tetraedri planum ut ACD, tegatur ab uno cubi angulo ACDB
+.. [#f_0271_m2] *Marginalis Kepleri (1619, p. 181)*: In secunda figura apparet Cubus AED latens intus in Dodecaedro, sic ut quodlibet Cubi planum, ut AED, tegatur a duobus Dodecaedri angulis seu Pentaedro, ABCDE quod est sectile in tria Tetraedra dissimilia per duo plana, DCA, & ABD.
+.. [#f_0271_m3] *Marginalis Kepleri (1619, p. 181)*: Hic vides Octaedron inscriptum Cubo; Icosiedron Dodecaedro, Tetraedron Tetraedro.

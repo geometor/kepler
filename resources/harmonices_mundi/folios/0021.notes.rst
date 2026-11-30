@@ -1,0 +1,36 @@
+Folio 0021 (Page 3, Sig. A2r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0020.rst``): Page 2 (sig. ``A1v``, catchword ``Verum``) — opens the *Liber I Prooemium* on Proclus's doctrine of intellectual geometric essence.
+- **Current Folio** (``0021.rst``): Page 3 (running header ``Demonstratione. Lib: I.   3``, printed signature ``A 2`` = ``A2r``, catchword ``dicen-``). Quotes and rebukes :person:`Petrus Ramus's <ramus>` condemnation of :person:`Euclid <euclid>` Book X (*Scholae Mathematicae*, Book 21) and recounts how Lazarus Schonerus, misled by Ramus, saw no cosmic purpose for the five regular solids until reading Kepler's *Mysterium Cosmographicum* (1596).
+- **Following Folio** (``0022.rst``): Page 4 (sig. ``A2v``) — opens ``dicendi acerbitate, magna temeritate``, continuing the sentence ending ``invehitur, magna``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 1–4 (anchored at ``Petro Ramo`` via ``[#f_rami_censura]_``): ``Petri Rami iniqua in Euclidem & imperita cenſura.`` -> ``Petri Rami iniqua in Euclidem & imperita censura.``
+- Right margin, beside lines 30–31 (anchored at ``Lazarus Schonerus`` via ``[#f_schonerus]_``): ``Lazarus Schonerus.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Italic Quotations**: Both the extended quotation from Ramus's *Scholae Mathematicae* Book 21 (*Materies inquit ... videatur &c.*) and the three briefer Ramist phrases (*prodigiosa sophismata*, *ocio fuerit Euclides intemperanter abusus*, *acumina ista locum in Geometria nullum habeant*) are set in italic type in 1619 and preserved in RST italics.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``quiq;`` -> ``quique``, ``intellectuſq;`` -> ``intellectusque``, ``atq́;`` -> ``atque``, ``quodq́;`` -> ``quodque``.
+  - ``cōtempt⁹`` -> ``contemptus``, ``com̄ētarium`` -> ``commentarium``, ``unq̄`` -> ``unquam``, ``obſcuritatē`` -> ``obscuritatem``, ``Mundū`` -> ``Mundum``, ``ducūt`` -> ``ducunt``.
+  - ``lect⁹`` -> ``lectus``, ``abject⁹`` -> ``abiectus``, ``artib⁹`` -> ``artibus``.
+  - ``n.`` -> ``enim`` (lines 12, 15), ``p̄cipuâ`` -> ``praecipua`` (line 19).
+  - Standard abbreviations retained: ``Math.`` (*Mathematicarum*), ``&c.``, ``sc.`` (*scilicet*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``abjectus`` -> ``abiectus``, ``jussus`` -> ``iussus``, ``subjectarum`` -> ``subiectarum``, ``majore`` -> ``maiore``, ``ejus`` -> ``eius``); ``ædificij`` -> ``aedificii``; ``ſæculo`` -> ``saeculo``.
+  - Long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``Verùm``, ``quòd``, ``verò``, ``nimiùm``, ``nunquàm``, ``p̄cipuâ``, ``illâ``, ``exactiſſimè``, ``vulgiquè``, ``divinâ``, ``humanâ``, ``quàm``, ``planè``, ``Primùm``, ``cùm``, ``omninò``, ``à``, ``formâ``, ``ſublatâ``).
+  - Renaissance spelling ``ocio`` (= *otio*) preserved verbatim.
+- **Cross-Folio Boundary**: Ends mid-sentence ``invehitur, magna`` (catchword ``dicen-``), continuing into ``dicendi acerbitate`` on ``0022.rst``.

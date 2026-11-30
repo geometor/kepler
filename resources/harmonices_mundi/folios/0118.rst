@@ -1,0 +1,30 @@
+:folio: 0118
+:page: 28
+:signature: D2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_02
+:title: Liber III cap_02 end & cap_03 start (p. 28)
+:language: la
+:kind: body
+:status: ok
+
+fidem auribus derogare ausuros circa divisiones adeo minutas, & dijudicationem concordantiarum subtilissimam: quippe cum videat lector me fidem aurium illo tempore secutum esse, in constituendo sectionum numero, [#f_0118_m1]_ cum adhuc de causis laborarem; nec idem hic fecisse, quod fecere Veteres; qui aurium judicio progressi aliquatenus, mox contemptis ducibus, reliquum itineris, Rationem erroneam secuti, perfecerunt; auribus vi quasi pertractis, & plane obsurdescere jussis. Ex abundanti vero infra cap. VIII. hujus libri operam dedi, ut cuilibet esset in promptu facultas suopte Marte consulendi auditum super his aliisque chordae divisionibus; earumque testimonium pensiculandi; ut certus sit, ea, de quorum causis laboramus, sensuum experientia certissima niti, nec sponte mea (cujus criminis Pythagorei in parte rei sunt) esse conficta, proque veris obtrusa.
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_03
+
+CAPUT III.
+==========
+
+De medietatibus Harmonicis, & Trinitate concordantium sonorum.
+--------------------------------------------------------------
+
+Vana est definitio proportionis Harmonicae, quod sit illa, ubi tribus Numeris ordine naturali locatis, binorum vicinorum Excessus sunt in proportione Extremorum: ut in numeris 3. 4. 6. maximus 6. est duplus minimi 3. & sic etiam differentia 2. inter binos vicinos majores 4. 6. est dupla differentiae 1. inter binos vicinos minores 4. 3.
+
+Inseram tamen modum inveniendi numeros continentes talem proportionem, Musicam ab authoribus dictam: quia crebro ex Harmonica doctrina transsumitur in Ethicam & Politicam. Modus est talis. [#f_0118_m2]_ *Propositis duobus numeris inter se Primis, qui continent proportionem & Extremorum (e tribus musice contemperandis ex sententia veterum) & differentiarum utriusque a Medio; Multiplica utrumque in seipsum & ambos in se mutuo: factorum trium duos minores adde pro Minimo inveniendorum, duos majores adde pro Maximo, Medium duplica pro Medio Musico veterum. Verbi causa, sint inveniendi tres numeri in proportione Musica veterum tali, ut Extremi habeant inter se proportionem eam, quae est inter 3. & 5. Ter 3. sunt 9. Ter 5. sunt 15. Quinquies 5. sunt 25. sunt igitur facti 9. 15. 25. Adde 9. & 15. fiunt 24. Adde 15. & 25. fiunt 40. duplica 15. fiunt 30. Sunt igitur hi tres quaesiti 24. 30. 40. quorum differentiae (Extremorum a medio) 6. 10. Nam ut 3. ad 5. sic 24. ad 40. sic etiam 6. ad 10. In minimis inter se Primis 12. 15. 20.*
+
+Haec quidem vere est harmonica proportio etiam mihi, quia non tantum proposita proportio inter 3. 5. est harmonica, per Prop: VIII. Coroll: sed etiam inventus Medius numerus 15. consonas facit proportiones cum Extremis 12. & 20. per idem Coroll: [#f_0118_m3]_ At hoc non semper fit. Quoties enim inter duos numeros hoc pacto propositos, medium Arithmeticum cum extremis dissonantes proportiones determinat,
+
+.. [#f_0118_m1] *Marginalis (1619, p. 28)*: Auditus sincero testimonio constat hic septenarius.
+.. [#f_0118_m2] *Marginalis (1619, p. 28)*: Modus constituendi quamcumque Medietatem Musicam ex sententia veterum.
+.. [#f_0118_m3] *Marginalis (1619, p. 28)*: Elenchus hujusmodi.

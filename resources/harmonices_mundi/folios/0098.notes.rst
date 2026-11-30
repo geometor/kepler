@@ -1,0 +1,31 @@
+Folio 0098 (Liber III, Page 8, Sig. A4v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0097.rst``): Liber III, Page 7 (sig. ``A4r``, catchword ``mam``), ending mid-word ``sesquiquindeci-``.
+- **Current Folio** (``0098.rst``): Liber III, Page 8 (running header ``8   DE PROPORTIONIBUS``, unsigned verso ``A4v``, catchword ``um``). Completes ``sesquiquindecimam pro semitonio``, critiques :person:`Ptolemy's <ptolemy>` reliance on abstract discrete numbers (failing to include thirds and sixths ``4:5``, ``5:6``, ``3:5``, ``5:8`` as consonances while admitting the harsh ``6:7`` and ``7:8`` ratios—satirized via the invented solmization syllable ``RI`` in ``UT. RI. FA.``—and leaving unexplained why ``5`` belongs while ``7, 11, 13`` are excluded), and introduces Kepler's twenty-year search for genuine geometric causes.
+- **Following Folio** (``0099.rst``): Liber III, Page 9 (sig. ``B1r``) — opens mid-word ``um satisfacerent``, completing ``auri-`` as ``aurium``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 5–10 (anchored at ``Ptolemaeus`` via ``[#f_error_ptol_num]_``): ``Error Pto-lemæj circa Numerum Harmonia-rum & Con-cinnorum.`` -> ``Error Ptolemaei circa Numerum Harmoniarum & Concinnorum.``
+- Left margin, beside lines 24–27 (anchored at ``Praeterea,`` via ``[#f_error_ptol_causa]_``): ``Error ejuſ-dem in non cauſa, ut cauſa.`` -> ``Error eiusdem in non causa, ut causa.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``quiq;`` -> ``quique``, ``ſingularumq;`` -> ``singularumque``, ``Sextaſq;`` -> ``Sextasque``, ``aliaſq;`` -> ``aliasque``, ``utcunq;`` -> ``utcunque``, ``poſſetq;`` -> ``possetque``, ``intervallorumq;;`` -> ``intervallorumque;`` (the 1619 print sets double semicolon: ``q;`` contraction plus punctuation ``;``), ``Phyſiceſq;`` -> ``Physicesque``.
+  - ``q̄dem`` -> ``quidem``, ``q̄ppe`` -> ``quippe``, ``abhorrētiſſimum`` -> ``abhorrentissimum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``judicium`` -> ``iudicium``, ``dignitatj`` -> ``dignitati``, ``effectuj`` -> ``effectui``, ``Conſonantijs`` -> ``Consonantiis``, ``alijs`` -> ``aliis``, ``majorem`` -> ``maiorem``, ``jam`` -> ``iam``, ``vigintj`` -> ``viginti``, marginal ``Ptolemæj`` -> ``Ptolemaei``); vocalic ``V`` -> ``U`` (``VT`` -> ``UT`` twice).
+  - Long-s ``ſ`` and ligature ``æ`` normalized; grave/circumflex accents stripped (``benè``, ``cùm``, ``Prætereà``, ``maximè``, ``abſurdè``, ``adeò``, ``familiâ``, ``deductâ``, ``quòd``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``& iudicio auri-`` (catchword ``um``), joining ``um satisfacerent`` on ``0099.rst`` as ``aurium``.

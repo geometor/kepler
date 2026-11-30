@@ -1,0 +1,37 @@
+Folio 0191 (Page 101, Sig. N3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0190.rst``): Page 100 (sig. ``N2v``, catchword ``non``) — ends mid-sentence ``quas Aristoteles Iudiciis & iustitiae dedit, derogat,``.
+- **Current Folio** (``0191.rst``): Page 101 (running header ``HARMONICIS LIB. III.   101``, right margin ``POLITICA``, printed signature ``N 3`` = ``N3r``, catchword ``ex Pla-``). Completes Kepler's synthesis of Section **XXII.** (contrasting the incommensurable continuum of geometric analogy with the always-effable numerical consonances of harmonic statecraft, and citing :person:`Ptolemy <ptolemy>` on soft/hard genera for peace and war, *Pax a Gen: Molli, Bellum a G. duro*), then launches Section **XXIII.** (*Regni idea in Numeris*) reviewing Bodin's Pythagorean tetrad ``1, 2, 3, 4`` (Point/Line/Surface/Body = King/Clergy/Nobility/People), correcting Bodin's unfounded fear of advancing to the number five (*quinarium*). Ends mid-sentence ``demonstrat hanc Reip. formam``.
+- **Following Folio** (``0192.rst``): Page 102 (sig. ``N3v``) — opens ``ex Platone, in qua 1. Mens, 2. Ratiocinativa facultas,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 28–30 (anchored at ``harmoniarum & cantus,`` via ``[#f_pax_bellum]_``): ``Pax à Gen: Molli, Bel-lũ a G. duro`` -> ``Pax a Gen: Molli, Bellum a G. duro.`` (the final period / letter ``o`` is tightly clipped near the outer right page edge).
+- Right margin, beside lines 36–37 (anchored at ``quam de`` via ``[#f_regni_idea]_``): ``Regni idea in Numeris`` -> ``Regni idea in Numeris.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Scan Corrections Against Secondary Draft**:
+  - Line 13 verified at high magnification: prints ``degenerẽt.`` -> ``degenerent.`` (plural subjunctive agreeing with ``termini``, correcting the earlier draft's singular ``degeneret``).
+  - Line 21 prints ``cõmercijs`` (with nasal macron over ``o``) -> ``commerciis`` (correcting the earlier draft's ``comercijs``).
+  - Line 45 verified at high magnification: prints ``ad qꝗnarium progrediendi`` (barred-tail ``q`` = ``qui``) -> ``ad quinarium progrediendi`` ("fear of advancing to the number five", matching the very next sentence ``causae subsistendi in Quaternario``—"reasons for stopping at four"—and correcting the earlier draft's contradictory misreading ``quaternarium``).
+- **Expanded Renaissance Contractions, Nasal Macrons & Suspensions (1619 Print)**:
+  - ``mẽbra`` -> ``membra``, ``suaderẽ`` -> ``suaderem``, ``concentuũ`` -> ``concentuum``, ``juberẽq;`` -> ``iuberemque``, ``rigidã`` -> ``rigidam``, ``utriusq;`` -> ``utriusque`` (lines 6, 8), ``administrationẽ`` -> ``administrationem``, ``sũmis`` -> ``summis``, ``disputationũ`` -> ``disputationum``, ``n.`` -> ``enim``, ``cõmunis`` -> ``communis``, ``nimirũ`` -> ``nimirum``, ``cõplexi`` -> ``complexi``, ``degenerẽt`` -> ``degenerent``, ``cõtrario`` -> ``contrario``, ``applicatũ`` -> ``applicatum``, ``judicũ`` -> ``iudicum``, ``legũ`` -> ``legum``, ``æquitatisq;`` -> ``aequitatisque``, ``normã`` -> ``normam``, ``Jurisp̄itorũ`` -> ``Iurisperitorum``, ``moderationẽ`` -> ``moderationem``, ``accõmo-dandam`` -> ``accommodandam``, ``cõmercijs`` -> ``commerciis``, ``observãs`` -> ``observans``, ``quicquã`` -> ``quicquam``, ``quorũ`` -> ``quorum``, ``harmoniarũ`` -> ``harmoniarum``, ``dissidiaq;`` -> ``dissidiaque``, ``utrorũque`` -> ``utrorumque``, ``temporũ`` -> ``temporum``, ``sequẽtes`` -> ``sequentes``, ``quoq;`` -> ``quoque``, ``accõmodans`` -> ``accommodans``, ``q̃`` -> ``quam``, ``qⁱ`` -> ``qui``, ``qⁱdem`` -> ``quidem``, ``numerorũ`` -> ``numerorum``, ``principiũ`` -> ``principium``, ``quantitatũ`` -> ``quantitatum``, ``indeq;`` -> ``indeque``, ``sup̄ficiei`` -> ``superficiei``, ``q°`` -> ``quo``, ``qꝗnarium`` -> ``quinarium``, marginal ``Bellũ`` -> ``Bellum``.
+  - ``-us`` suspension ``9``: ``quantitatib9`` -> ``quantitatibus`` (line 10), ``ventilationib9`` -> ``ventilationibus`` (line 16), ``cant9`` -> ``cantus`` (line 28), ``specieb9`` -> ``speciebus`` (lines 38–39), ``met9`` -> ``metus`` (line 45).
+  - Standard abbreviations ``Remp.``, ``Reip.``, ``Rep:``, ``lib. V.`` retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` and e-caudata ``ę`` (`geometricę`, `Arithmeticę`, `justitię`, `continuę`, `quę`, `hęc`, `meę`) -> ``ae``.
+  - ``jam`` / ``Jam`` -> ``iam`` / ``Iam``, ``judicat`` / ``judicũ`` / ``judicum`` -> ``iudicat`` / ``iudicum``, ``ejus`` -> ``eius``, ``juberẽq;`` -> ``iuberemque``, ``justitię`` / ``justissimas`` -> ``iustitiae`` / ``iustissimas``, ``imperijs`` / ``imperij`` -> ``imperiis`` / ``imperii``, ``Jurisp̄itorũ`` -> ``Iurisperitorum``, ``cõmercijs`` -> ``commerciis``, ``alijs`` -> ``aliis``, ``hujus`` -> ``huius``, ``tertij`` -> ``tertii``, ``Politijs`` -> ``Politiis``, ``jucundo`` -> ``iucundo``, ``ingenij`` -> ``ingenii``.
+  - Latin diacritics stripped (``sanè``, ``posteriùs``, ``cùm``, ``creberrimè``, ``Analogiâ``, ``Geometricâ``, ``longiùs``, ``quàm``, ``subtilissimè``, ``contrà``, ``à``, ``Hîc``, ``naturâ``, ``penè``, ``omninò``).
+  - Tagged ``Ptolemaeo`` with ``:person:`Ptolemaeo <ptolemy>```.

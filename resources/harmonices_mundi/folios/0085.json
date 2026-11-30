@@ -1,0 +1,20 @@
+{
+  "folio": "0085",
+  "section": "liber_ii_prop_27",
+  "title": "Harmonices Mundi — liber_ii/prop_27 (fol. 0085)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0085.g1.png",
+      "svg_file": "0085.g1.svg",
+      "bbox": [
+        112,
+        1040,
+        745,
+        390
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, p. 61, fol. 0085): Rhombic congruence construction diagram."
+    }
+  ]
+}

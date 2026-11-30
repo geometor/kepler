@@ -1,0 +1,30 @@
+Folio 0133 (Page 43, Sig. F2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0132.rst``): Page 42 (sig. ``F1v``) — concludes Caput V (catchword ``CAPVT VI.``).
+- **Current Folio** (``0133.rst``): Page 43 (running header ``HARMONICIS LIB. III.   43``, printed signature ``F 2`` [``F2r``], catchword ``Haec``). Opens **Liber III Caput VI** (*De cantus generibus, Duro & Molli.*), distinguishing the two harmonic genera (*Genus molle* on common denominator ``24``, string lengths ``12, 15, 16, 18, 20, 24``; and *Genus durum* on common denominator ``60``, string lengths ``30, 36, 40, 45, 48, 60``), and partitioning the six pairs of harmonic means (*bigae medietatum*) from Cap. III evenly—three to each genus—with accompanying musical notation (*Medietates in Notis.*).
+- **Following Folio** (``0134.rst``): Page 44 (sig. ``F2v``) — opens a fresh paragraph ``Haec sunt illa vulgo celebrata duo Cantus genera``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- No marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **``0133.g1``** (``0133.g1.png`` + ``0133.g1.svg``, registered in ``0133.json``, bbox ``[96, 1200, 1574, 1582]``): Full lower-page comparative diagram of *Genus molle* (12–24, left table, upper musical staff, three-bar ``Medietates in Notis.`` staff, and right text box) and *Genus durum* (30–60, right table, central musical staff, lower-left three-bar ``Medietates in Notis.`` staff, and lower-center text list). Embedded via ``.. container:: kepler-plate-pair`` alongside searchable structured tables and text.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Plate + Searchable Text Parity**: Embeds ``0133.g1.png`` and ``0133.g1.svg`` via ``.. container:: kepler-plate-pair`` while also transcribing both comparative tables (``Genus molle`` and ``Genus durum``) and both lists of harmonic-mean pairs (*bigae medietatum*) as searchable RST text.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``ejuſq;`` -> ``ejusque``, ``laterū`` -> ``laterum``, ``Medietatū`` -> ``Medietatum``, ``vl`` -> ``vel`` (in both ``Medietates`` lists).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT VI.`` -> ``CAPUT VI.``, ``ad miſcetur`` -> ``admiscetur``, long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``tertij`` -> ``tertii``), and Latin grave diacritics (``cùm``, ``continuè``, ``verò``, ``ſolùm``, ``ergò``) normalized.
+  - Preserved 1619 single-``m`` heading ``Comuni denominatore.`` in the *Genus molle* table.
+- **Cross-Folio Boundary**: Opens cleanly with ``CAPUT VI.`` and ends cleanly after the *Genus durum* list (catchword ``Haec``), introducing a fresh paragraph on ``0134.rst``.

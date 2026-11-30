@@ -1,0 +1,33 @@
+:folio: 0188
+:page: 98
+:signature: N1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 98)
+:language: la
+:kind: body
+:status: ok
+
+4. Evidentior est harmonica ratio in pensatione damnorum non dolo malo illatorum : [#f_damna]_ ubi plurimum situm in contrahentium utriusque factorum circumstantiis, quae aliquando, vel legibus vel Magistratu iubente, aequalem & arithmeticam compensationem, aliquando nullam, est ubi & ex aequo & bono moderatam requirunt.
+
+Huius generis videtur & illud, [#f_arbitri]_ quod superior magistratus non ex aequo omnibus inter se iure experiri concedit, nec in causis omnibus, sed prout circumstantiae fuerint, arbitros vel ipse dat, vel eorum electionem litigantibus permittit ; ut vel utriusque commodis vel Reip: consulatur.
+
+5 Etiam usurae ad commutativam iustitiae partem spectant ; [#f_usurae]_ neque tamen aequales omni hominum generi ab omnibus legislatoribus permittuntur ; sed geometrica mixtura, inaequales diversorum ordinum personis, aequales singulis ordinum : quae compositio Bodino harmonica est.
+
+6. Egregiam exceptionem ab arithmetica commutationis aequalitate verbis Bodini exscribam. [#f_remuneratio]_ *Medicus ad calculum diviti detrahendum aureos saepe D. accipit* (imo exigit) *ab egente vero X. aut V.* (imo nihil, ex formula iuramenti Hippocratis) : *ac siquidem arithmeticam aut geometricam undiquaque Analogiam consectarentur, alter quidem calculo, alter fame interiret : sed harmonica ratione huic quidem opes, salus illi* (non equidem eadem certitudine) *comparantur.*
+
+7. Quam quidem ad rationem & iudices suam operam & honorarium in causis disceptandis exigere consueverunt. [#f_merces_iudicis]_ Litium enim saepe levissimarum difficultas maior est, quam si de rebus gravissimis quaeratur, iudicibus tamen infructuosa. Aequum igitur est, ut ex rerum amplissimarum vindiciis adiudicatis plusculum exigatur mercedis : tunc scilicet, si iudices non sufficiens a Rep. salarium capiunt, sed consilio minuendarum litium, ex partium litigantium tributis operae locatae compensationem quaerere iubentur. Quanquam hunc ego concentum Harmonicum authori Bodino Gallo remitto : penes nos Germanos iudicia in praecipuis civitatibus & provinciis procul arcentur ab huiusmodi sordibus ; nec ultra legum praescriptum quicquam licet exigere.
+
+8. Haereditatem [#f_haereditatem]_ distributio aequabilis in capita sexus utriusque, [#f_haereditatum_divisio]_ arithmeticis legibus peragitur : ut origine aequales, proportionibus etiam substantiae ab eodem patre relictae aequentur. At dum Reip: consulitur, praedia ad masculos, qui militiae necessariae sint apti, pecuniae ad foeminas & ad personas deo consecratas devolvuntur, dumque primogeniti caeteris vel maiori portione, vel totius assis possessione praeferuntur, reliquis vel portionibus inter se aequalibus, vel legato vel usufructu solo providetur ut imago quaedam principatus, utilis reip; in familiis statuatur ; id fit rationibus harmonicis, quae interdum durae sunt admodum & dissonantes, quoad singulos, quippe turbata arithmetica aequalitate : ad conservationem tamen universae civitatis conspirant.
+
+XXII. In populari imperio, quod ex Arithmetica aequalitate conformatum est, [#f_formae_reip]_ & in optimatum, quod ex Geometrica similitudine ; saepe tamen aliqua contemperationis ratio habetur. Ut cum Populus ipse
+
+.. [#f_damna] *Marginalis Kepleri (1619, p. 98)*: Damna.
+.. [#f_arbitri] *Marginalis Kepleri (1619, p. 98)*: Arbitri.
+.. [#f_usurae] *Marginalis Kepleri (1619, p. 98)*: Usurae.
+.. [#f_remuneratio] *Marginalis Kepleri (1619, p. 98)*: Remuneratio.
+.. [#f_merces_iudicis] *Marginalis Kepleri (1619, p. 98)*: Merces iudicis.
+.. [#f_haereditatem] *Nota diplomatica (1619, p. 98)*: The 1619 Linz print has the case slip ``Haereditatem`` for genitive plural ``Haereditatum`` (compare the adjacent marginal note ``Haereditatum divisio.``).
+.. [#f_haereditatum_divisio] *Marginalis Kepleri (1619, p. 98)*: Haereditatum divisio.
+.. [#f_formae_reip] *Marginalis Kepleri (1619, p. 98)*: Formae Reip.

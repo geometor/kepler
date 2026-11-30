@@ -1,0 +1,33 @@
+Folio 0183 (Page 93, Sig. M3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0182.rst``): Page 92 (sig. ``M2v``, catchword ``pro-``) — ends mid-sentence ``continuitas quaedam``.
+- **Current Folio** (``0183.rst``): Page 93 (running header ``HARMONICIS LIB. III.   93``, right margin ``POLITICA.``, printed signature ``M 3`` = ``M3r``, catchword ``pœna-``). Completes Kepler's refutation of Bodin's permutation claim (explaining that binary consonance depends on simultaneous sounding rather than written order, while any multi-term analogy changes under permutation), then returns to Section **IX.** detailing the mutual necessity of written laws (*Legum necessitas*) and judicial equity (*Aequitatisque*, noting Greek ``Νόμοι``), arguing for few laws paired with magistrate discretion. Ends mid-sentence ``legum materiae, imprimis``.
+- **Following Folio** (``0184.rst``): Page 94 (sig. ``M3v``) — opens ``poenarum intensio & remissio,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 22–23 (anchored at ``sine legibus,`` via ``[#f_legum_necessitas]_``): ``Legum ne-ceſſitas.`` -> ``Legum necessitas.``
+- Right margin, beside lines 36–37 (anchored at ``arithmeticam aequalitatem.`` via ``[#f_aequitatisque]_``): ``Æquitatis-que.`` -> ``Aequitatisque.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Verified Against 1619 Scan**:
+  - Line 35 preserves ``Νόμοι`` verbatim.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``neq;`` -> ``neque`` (line 23, twice), ``Cùmq;`` -> ``Cumque`` (line 24).
+  - Standard abbreviations ``Reipub:`` (line 28, with colon) and ``Resp.`` (lines 34, 42) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``pœnarum`` -> ``poenarum``).
+  - ``Analogijs`` -> ``Analogiis``, ``justitiæ`` -> ``iustitiae`` (note ``iniuria`` on line 37 and ``circumstantiis`` on line 39 are already printed with ``i``/``ii``).
+  - Latin diacritics stripped (``causâ``, ``eversâ``, ``verò``, ``secundariò``, ``quâ``, ``infirmâ``, ``contrà``, ``quàm``, ``planè``, ``oppidò``, ``à``, ``nullâ``, ``cùm``, ``tantùm``).

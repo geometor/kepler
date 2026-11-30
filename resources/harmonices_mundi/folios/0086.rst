@@ -1,0 +1,42 @@
+:folio: 0086
+:page: 62
+:signature: H2v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_28
+:title: Liber II Prop. XXVIII — Archimedean Solids (p. 62)
+:language: la
+:kind: body
+:status: ok
+
+*Cum enim misceantur in hoc gradu figurae diversae, quare per propos. XXI. miscebuntur aut duarum aut trium specierum figurae. Quod si duarum; tunc inter eas vel sunt Trigoni vel non sunt.*
+
+*Igitur ex Trigonis & Tetragonis fiunt solida tria, quibus quidem def. IX. competat. Nam illa rejicit formas hasce tres, in quibus solidum angulum claudunt, cum uno Tetragonico plano angulo, tam duo, quam tres plani Trigonici; aut cum duobus Tetragonicis, unus Trigonicus; quia in primo casu unus solus Tetragonus est, fitque dimidium Octaëdri;* [#f_p62_oo]_ *& anguli solidi sunt diversiformes; in secundo duo soli Tetragoni, in tertio duo soli Trigoni: quae per X, sunt imperfectae congruentiae.*
+
+*Restant ergo modi hi, in quibus angulum solidum claudunt Plani, Primum, quatuor Trigonici & unus Tetragonicus. Sunt enim minores 4 rectis. Congruunt igitur sex Tetragoni & Triginta duo (id est 20 & 12.) Trigoni, & fit figura Triacontaoctohedrica, quod appello Cubum simum.* [#f_p62_i]_ *Hic in schemate sequenti pictus est Numero 12.*
+
+*Quinque enim Trigonici plani & unus Tetragonicus superant quatuor rectos, cum debeant ad solidum claudendum esse minores quatuor rectis, per XVI. Sic etiam quatuor Trigonici & duo Tetragonici. Tres vero Trigonici & duo Tetragonici faciunt quatuor rectos.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0086.g1.png
+      :alt: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Woodcuts of Archimedean solids numbered 8 through 13
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
+
+   .. picture:: 0086.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Archimedea 8–13 (Lincii 1619, p. 62, fol. 0086)
+      :caption: Vectorisatio calibrata (0086.g1.svg): Corpora Archimedea 8–13 (fol. 0086).
+
+*Secundo duo Trigonici & duo Tetragonici minus habent quatuor rectis; Hic igitur congruunt octo Trigoni & sex Tetragoni ad formandum unum Tessareskadecaëdron, quod cuboctaëdron appello.* [#f_p62_ii]_ *Pictum est hic num: octavo. Duo vero Trigonici cum tribus Tetragonicis superant 4 rectos.*
+
+*Tertio unus Trigonicus & tres Tetragonici minus habent 4. rectis. Hic ergo congruunt octo Triangula & octodecim (id est 12 & 6) quadrangula, ad unum Icosihexaëdron, quod appello sectum Rhombum Cuboctaëdricum: vel Rhombicuboctaëdron.* [#f_p62_iii]_ *Pictus est hic numero 10.*
+
+*In his igitur tribus sunt Tetragoni juxta Trigonos: sequitur ut & Pentagonicos iis seorsim associemus.*
+
+*Quinque plani Trigonici juxta unum Pentagonicum non stant, quia neque juxta minorem eo, Tetragonicum, stare poterant. Quatuor ergo Trigonici, cum uno Pentagonico, minus efficiunt 4 rectis, & congruunt octoginta (id est 20. & 60) Trigoni, cum duodecim Pentagonis, ad formandam Ennenecontakaedyhedron, quod appello Dodecaëdron simum:* [#f_p62_iv]_ *Pingitur hic numero 13. Et in hoc ordine simorum, Icosaëdron posset esse tertium, quod est quasi Tetraëdron simum.*
+
+.. [#f_p62_oo] *Marginalis (1619, p. 62)*: Oo.
+.. [#f_p62_i] *Marginalis (1619, p. 62)*: I. Cubus simus.
+.. [#f_p62_ii] *Marginalis (1619, p. 62)*: II. Rh. Cuboctaedron.
+.. [#f_p62_iii] *Marginalis (1619, p. 62)*: III. Rhombici Cuboctaedron.
+.. [#f_p62_iv] *Marginalis (1619, p. 62)*: IV. Dodecaedron simum.

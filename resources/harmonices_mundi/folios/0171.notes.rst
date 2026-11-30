@@ -1,0 +1,35 @@
+Folio 0171 (Page 81, Sig. L1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0170.rst``): Page 80 (sig. ``K4v``, catchword ``vocis``) — opens **Caput XVI** (*Quid sit Cantus per Harmoniam, seu figuratus*) and ends mid-sentence ``sic est Cantus Harmonicus ad simplicem unius``.
+- **Current Folio** (``0171.rst``): Page 81 (running header ``HARMONICIS LIB. III.   81``, right margin ``CAP: XVI.``, printed signature ``L`` = ``L1r``, catchword ``in an-``). Completes the opening definition of polyphonic harmony, then launches Section **I.** explaining why polyphony uses four voice names (*Discantus, Altus, Tenor, Bassus*) corresponding to the perfect harmonic mediation of an octave, connects their roles to the four Euclidean parts of melody from Cap. XIII (``Ἀγωγῇ``, ``Πλοκῇ``, ``Τονῇ``, ``Πεττεία``), and deduces from nature why *Altus* must stay confined to a narrow range while *Tenor* carries the central melodic idea. Ends mid-sentence ``atque sic Altum``.
+- **Following Folio** (``0172.rst``): Page 82 (sig. ``L1v``) — opens ``in angustum oportuit redigi, non Tenorem.``
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 5–8 (anchored at ``omnes tamen`` via ``[#f_voces_quatuor]_``): ``Diſcant9`` / ``Altus.`` / ``Tenor.`` / ``Baſſus.`` -> ``Discantus. Altus. Tenor. Bassus.`` (the ``-us`` suspension glyph ``9`` at the end of ``Discantus`` is slightly clipped at the right page edge).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Typeset Musical Staves (2 diagrams in right text inset)**:
+  1. **Upper staff (beside lines 9–12, ``Nam inter duas Diapason...``)**: 5-line musical staff with bass ``F``-clef on the fourth line and four descending hollow diamond semibreves illustrating the two interior harmonic means consonating simultaneously with the outer octave (*diapason*) extremes.
+  2. **Lower diagram (beside lines 14–21, ``Quamquam origo vocabulorum...``)**: 10-line stacked voice-range staff with stacked ``C``-clefs (upper voices) and ``F``-clef (lower voice) displaying four vertically aligned hollow diamond semibreves labeled on the right ``Disc:``, ``Alt:``, ``Ten:``, ``Bass.``.
+  - Neither staff is yet extracted into ``0171.json`` / ``0171.g<k>.png``; therefore no ``.. picture::`` directives are embedded in ``0171.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Verified Against 1619 Scan**:
+  - Lines 23–25 preserve the four Euclidean melodic terms from Cap. XIII verbatim: ``Ἀγωγῇ``, ``Πλοκῇ``, ``Τονῇ``, and ``Πεττεία`` (printed with ``ττ`` ligature and acute accent on ``ί``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``tamẽ`` -> ``tamen`` (line 22), ``atq;`` -> ``atque`` (line 46), marginal ``Diſcant9`` -> ``Discantus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``Vt`` -> ``Ut`` (line 45), ``majora`` -> ``maiora`` (line 44), ``medijs`` -> ``mediis`` (line 46).
+  - Latin grave/circumflex accents stripped (``à``, ``maximè``, ``benè``, ``solummodò``, ``è``, ``solùm``, ``harmonicè``, ``crebrò``, ``plagâ``, ``oppositâ``, ``potissimùm``, ``verò``, ``ipsâ``, ``perpetuò``, ``quàm``, ``intermediâ``).
+  - Preserved Keplerian spellings ``spacio`` / ``spacium`` (lines 29, 31), ``Quamquam`` (line 13), and ``caeteras`` (line 29).
+  - Tagged ``Euclide`` with ``:person:`Euclide <euclid>```.

@@ -1,0 +1,25 @@
+:folio: 0173
+:page: 83
+:signature: L2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 83)
+:language: la
+:kind: body
+:status: ok
+
+Artusium : oriuntur enim post Tonos, Maiorem & Minorem & Semitonium, sc. ex horum ut Elementorum compositione non naturali : semper autem quantum a Natura, tantum a suavitate disceditur.
+
+Tertio caeteras dissonantiarum leges alterum earum nomen insinuat, cum Syncopae [#f_syncopatio]_ appellantur : etsi hoc est commune accidens tam dissonantiarum, quam imperfectarum consonantiarum, sed nunc de dissonantiis agimus. Ordinarie enim hoc tenent, ut ea utantur ceu fermento aut sale aut aceto in Opsoniis ; scilicet, ut ex illis non fiunt integra fercula ; sic etiam hic non totae cantiones, nisi magnae emphaseos causa, scatent dissonantiis ; nec cum ipso tactus principio vox una aliqua incipiens incurrit in caeteras consonantes, ipsa dissona : sed furtim & veluti tergiversata, dissonantiam admittit ; dum in uno loco systematis, quem occupavit sublato tactu, & sic posteriori minusque principali parte tactus incipiens sonum certum, consentientibus reliquis, post illas finitas, ipsa diutius & ultra principium sequentis tactus moratur, sic ut voces aliae omnes, plaerumque graviores ipsa (ut illa sc: parvitate & imbecillitate & celeritate, quippe acuta existens, minus obstrepat) communi concentu ad principium tactus sequentis, locum occupent ab illius loco dissonum, priusquam ipsa illo suo loco excesserit, indeque illam veluti lentam expellant, inque inferiorem plerumque protrudant : qua occasione etiam concordantiis & clausulis, quae dissonantias absumunt, natum esse nomen Cadentiarum, [#f_cadentiae]_ videtur.
+
+Quin etiam hoc observant, ut pugna Dissonantium ordinarie committatur non tam crebro ex intervallo propinquo, & inter secundas, quam inter septimas ; ut ita vox superior, depulsa hoc pacto de illo suo loco, per Semitonium aut Tonum defluat ad sextam, aut evolet ad Octavam cum praevertentibus designandam.
+
+Sunt & aliae dissonantiae creberrimae, [#f_dissonantiae_vulgares]_ minus artificiosae, cum vox gravis continuat sonum suum, manens in unisono, at vox acuta ab illius soni gravis diapason, excurrit celeribus sonitibus, ad aliquam per diapente vel diatessaron illi consonam, per loca concinna intermedia omnia pervolitans, sic ut alternis consonet dissonetque : semper autem ordine prior consonat : dissonantia & brevis est, quippe in transcensu, & in sono, qui est ordine posterior : ut si Tactus proportionis duplae, quinque Discanti sonos cum uno Bassi copulet, prima, tertia, quinta Discanti consonabunt, secunda & quarta dissonabunt, aut imperfectius consonabunt. Ecce. [#f_alternatio]_
+
+III. Huius igitur rarioris mixturae, ratio est eadem naturalis, quae illius alterius frequentissimae & perpetuae ; dum variantur Consonantiae. Quemadmodum enim in simplici Melodia, deductio vocis unius singularis, a radice systematis, per intervalla dissona, sed Concinna tamen tendit ad loca harmonice contemperata Radici, inque iis moratur : sic concentus melodicus, ab unisono fere incipiens, per Concordantias minores, vulgo imperfectas dictas, aut etiam per dissonantias has, tendit ad ma-
+
+.. [#f_syncopatio] *Marginalis Kepleri (1619, p. 83)*: Syncopatio
+.. [#f_cadentiae] *Marginalis Kepleri (1619, p. 83)*: Cadentiae.
+.. [#f_dissonantiae_vulgares] *Marginalis Kepleri (1619, p. 83)*: Dissonantiae vulgares.
+.. [#f_alternatio] *Marginalis Kepleri (1619, p. 83)*: Alternatio consonantiarum.

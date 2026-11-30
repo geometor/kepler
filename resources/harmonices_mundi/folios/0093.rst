@@ -1,0 +1,20 @@
+:folio: 0093
+:page: 3
+:signature: A2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 3)
+:language: la
+:kind: body
+:status: ok
+
+decantatione Melodiarum, non tantum in Templis & choris Musicorum, sed passim sine exercitatione artis, etiam in compitis & agris.
+
+Apparet haec antiquitas Cantus ex libro primo Geneseos. Magnam enim oportuit esse delectationem ex Cantu vocis humanae (cum vero delectationem dico, intervalla dico Harmonica & Concinna) quae iam octavum ab Adamo Iubalem permovit, ut Cantus hominum brutis instrumentis imitari disceret, doceretque. Nisi fallor, Iubal hic Apollo est, levi mutatione literarum, qui fratrem Iabelem pecuariae authorem, fistulaque agresti gaudentem (Pana Deum a Graecis creditum) Cytharae repertae claro tinnitu superavit, materiam chordarum a Tubal-caino fratre, qui nobis ex nominis allusione Vulcanus esto, mutuatus.
+
+Utcunque tamen antiqua sit Cantus humani forma, ex intervallis consonis vel concinnis composita: causae tamen intervallorum latuerunt homines; adeo ut ante :person:`Pythagoram <pythagoras>` ne quaererentur quidem; & quaesitas per duo millia annorum, primus ego, nisi fallor, exactissime proferam.
+
+Primus quidem fertur :person:`Pythagoras <pythagoras>`, cum apud officinam ferrariam transiret, sonosque malleorum harmonice contemperatos animadvertisset, deprehendisse differentiam sonorum esse ex magnitudine malleorum, ut magni graves sonos ederent, parvi acutos. Cum autem inter magnitudines spectetur proprie proportio: mensus malleos, proportiones facile animadvertit, quibus harmonica vocum intervalla constituerentur, & quibus dissona; quibus Concinna, & quibus Inconcinna. Statim enim a malleis ad chordarum transivit longitudines; ubi aures exactius indicant, quae partes chordae cum tota consonent, quae ab illa dissonent.
+
+Proportionibus certis repertis, ut τῷ ὅτι, supererat, ut etiam causae, seu τὸ διότι, indagarentur, cur hae proportiones concinna, suavia, consonaque intervalla vocum definirent, aliae proportiones dissona, abhorrentia ab auribus, insueta. Et itum fuit per annos bis mille in hanc sententiam, causas petendas a proprietatibus ipsarum proportionum, ut illae continentur sub terminis quantitatis discretae, scilicet Numerorum. Viderunt enim Pythagorei, perfectas constitui harmonias, si chordae aeque tensae proportionem habeant inter se longitudinis duplam, & si triplam, & si quadruplam, inter numeros 1. 2. & 1. 3. & 1. 4. Quae proportiones dicuntur in Arithmetica, Multiplices. Rursum paulo imperfectiores esse consonantias chordarum, quae faciunt proportionem sesquialteram, Hemiholiam; & sesquitertiam, Epitriton; sc. inter numeros 2. 3. & 3. 4. quae duae proportiones coniunctae, faciunt proportionem duplam, inter numeros 2. 4. vel 1. 2. minor vero, inter 3. 4. ablata a maiori 2. 3. relinquebat sesquioctavam, inter 8. 9. Et tantum deprehenderunt esse in-

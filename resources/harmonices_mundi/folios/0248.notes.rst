@@ -1,0 +1,45 @@
+Folio 0248 (Page 158, Sig. V3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0247.rst``): Page 157 (sig. ``V3r``, catchword ``Quibus``) — opens **Caput VII** and summarizes the Platonic/Proclean distinction between Mind and World-Soul.
+- **Current Folio** (``0248.rst``): Page 158 (running header ``158   DE CONFIGURATIONIBUS``, unsigned verso ``V3v``, catchword ``neta-``). Defers discussion of the solar World-Soul to Book V's Epilogue, grounds Kepler's twenty-year conviction in *Natura sublunaris* (the Earth-soul) in direct meteorological observation of astrological aspects, rebukes both superstitious astrologers and Aristotelians who treat the Sun as acting mechanically on lifeless matter (contrasting them with Virgil's *gremio Conjugis laetae*, *Georgics* II.326), and rejects the rival claim that rain-matter descends directly from heaven. Ends mid-word ``si radii binorum Pla-``.
+- **Following Folio** (``0249.rst``): Page 159 (sig. ``V4r``) — opens mid-word ``netarum faciant angulum 60. graduum, quam si 59. aut 61.`` (healing ``Pla-`` + ``netarum`` as ``Planetarum``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside lines 6–7 (anchored at ``commercio radiorum lucis`` via ``[#f_0248_m1]_``): ``Vide Epilo-`` / ``gum lib. V.`` -> ``Vide Epilogum lib. V.``
+- Left margin, beside lines 12–15 (anchored at ``Vidi enim`` via ``[#f_0248_m2]_``): ``Vide supra`` / ``fol. 123. 125.`` / ``130. 131. 132.`` / ``140. 143.`` -> ``Vide supra fol. 123. 125. 130. 131. 132. 140. 143.``
+- Left margin, beside lines 16–18 (anchored at ``Hoc vero negocium`` via ``[#f_0248_m3]_``): ``Oscitantia`` / ``Astrologo-`` / ``rum.`` -> ``Oscitantia Astrologorum.``
+- Left margin, beside lines 27–28 (anchored at ``qui cum recipiant`` via ``[#f_0248_m4]_``): ``Et Philoso-`` / ``phorum.`` -> ``Et Philosophorum.``
+- Left margin, beside lines 37–41 (anchored at ``Nec enim facile fuerit Soli`` via ``[#f_0248_m5]_``): ``Principatus`` / ``influx⁹ cœ-`` / ``li est penes`` / ``Animam`` / ``sublunarē.`` -> ``Principatus influxus coeli est penes Animam sublunarem.``
+- Left margin, beside lines 44–46 (anchored at ``pluviarum materiam`` via ``[#f_0248_m6]_``): ``Pluviarum`` / ``materia ex`` / ``Terra.`` -> ``Pluviarum materia ex Terra.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page with italicized Virgilian quotation (*gremio Conjugis*, *laetae*).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 2 prints ``alijs reliquo excutiendum`` (missing ``n`` for ``relinquo``); preserved verbatim and annotated via ``[#f_0248_reliquo]_``.
+  - Line 28 prints ``quæ paritur Solem`` (``r`` for ``t`` in ``patitur``); preserved verbatim and annotated via ``[#f_0248_paritur]_``.
+  - Line 29 prints ``cùm sculpra Soli & cæla`` (for ``scalpra``); preserved verbatim and annotated via ``[#f_0248_sculpra]_``.
+- **1619 Readings Verified Against Scan**:
+  - Line 14 prints ``plerunque`` (with ``n``) while lines 23–24 print ``plerumque`` (with ``m``); both preserved faithfully as printed.
+  - Line 16 prints ``negocium`` (standard 1619 spelling).
+  - Line 26 prints ``vitam animantum`` (classical genitive plural, vs. ``animantium`` in secondary editions); preserved verbatim and annotated via ``[#f_0248_animantum]_``.
+  - Line 35 sets ``VITÆ`` in small capitals; preserved as uppercase ``VITAE``.
+  - Line 46 ends mid-word ``si radij binorum Pla-`` (catchword ``neta-``), preserved with trailing hyphen so ``folio_assemble.py`` heals ``Planetarum`` across ``0248`` -> ``0249``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Marginal ``-us`` suspension ``⁹`` and nasal macron: ``influx⁹`` -> ``influxus``, ``sublunarē.`` -> ``sublunarem.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Diaereses normalized: ``poëta`` -> ``poeta`` (line 31), ``coëant`` -> ``coeant`` (line 45).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``, ``Dij`` -> ``Dii``, ``pluvijs`` -> ``pluviis``, ``radij`` -> ``radii``), and Latin grave/circumflex diacritics (``potissimùm``, ``primùm``, ``verò``, ``à``, ``solâ``, ``unicâ``, ``magnâ``, ``constantiâ``, ``vulgò``, ``cùm``, ``valdè``, ``ergò``, ``omninò``, ``Quantò``, ``quantò``, ``facilè``, ``adeò``, ``suprà``) normalized.
+- **Entity Annotations**: Tagged ``:person:`Aristotele <aristotle>``` (registered in ``resources/persons.json``).

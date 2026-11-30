@@ -1,0 +1,40 @@
+Folio 0070 (Page 52, Sig. G2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0069.rst``): Page 51 (Sig. ``G2r``) — ends mid-word inside Prop. XIX at ``ut sc. sit fi-`` (catchword ``gura plu-``).
+- **Current Folio** (``0070.rst``): Page 52 (running header ``52   De Figurarum Harmon:``, unsigned verso ``G2v``, catchword ``loca``, foot binder's instruction ``Hic inserantur figurae ex`` continued on p. 55 by ``aere foliis 53. 54.``). Presents Cases 1–5 of **Proposition XIX** (two-species planar tilings: Plates L–Y including dodecagonal and octagonal stars), then transitions via ``.. unit-break:: harmonices_mundi/liber_ii/figura_aa`` into **Case 6** (pentagonal, decagonal, and pentagram star congruence: Plates Z and **Figure Aa**, Kepler's celebrated fivefold non-periodic tiling proto-construction).
+- **Following Folio** (``0071.rst``): Page 55 (Sig. ``G3r``) — continues the Case 6 description of Figure Aa (``loca occupant singulae copulae...``), covers the decagonal star (Plate Bb) and the closing exhaustion proof of Prop. XIX, then opens **Proposition XX**. (Printed pagination skips pp. 53–54 for the tipped-in copperplates, which in the scanned archival copy are bound after p. 58 as folios ``0076``, ``0078``, ``0079``, ``0081``.)
+
+Printed Marginalia & Binder's Note (1619)
+-----------------------------------------
+
+- Left-margin case numbers and diagram pointers: ``1. / L.``, ``2. / M.N. / O.``, ``3. / P. R.``, ``4. / S.``, ``T.``, ``5. / V.``, ``X.``, ``Y.``, ``6. / Z.``, ``Z.``, ``Aa.`` (case numbers ``1.``–``6.`` are integrated inline at each case opening with escaped periods ``1\.``–``6\.`` to avoid Docutils list renumbering across ``.. unit-break::``; diagram letters mirror the inline references verbatim).
+- Foot binder's placement instruction (bottom right, below catchword ``loca``): ``Hic inserantur figurae ex`` (completed at bottom left of p. 55 / ``0071.png`` by ``aere foliis 53. 54.``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/prop_19`` (Cases 1–5, Plates L–Y).
+  - ``.. unit-break:: harmonices_mundi/liber_ii/figura_aa`` before Case ``6\. Dimissis jam in ternis coaptandis...`` (Plates Z and Aa), matching ``structure_map.json`` where folio ``0071`` opens in ``harmonices_mundi/liber_ii/figura_aa`` so the mid-sentence transition ``In tertia singulorum angulorum`` → ``loca occupant...`` heals cleanly without duplicating prose between ``prop_19`` and ``figura_aa``.
+- **Major Scan Corrections Against Prior Draft**:
+  - **Recovered Deleted Line in Figure Aa (Homoioteleuton Restoration)**: The prior draft skipped an entire printed line near the bottom of p. 52 (jumping from ``mediant singula`` straight to ``loca occupant`` on p. 55, deleting the second and third concentric rings of Figure Aa). The 1619 scan explicitly reads: ``In secundâ laxiori, series lineares Decangulorum mediant singulae copulae ex binis Decagonis inter se commissis: In tertiâ singulorum angulorum`` → ``loca occupant singulae copulae...``; fully restored!
+  - Line 6 prints ``superabunt`` (future indicative, not imperfect ``superabant``) and ``accersantur`` (not ``accesserint``); restored both directly from the 1619 scan.
+  - Line 14 prints ``duo Radii`` (not ``duorum Radii``); restored ``duo Radii``.
+  - Line 27 prints ``quae paucis suorum adscitis`` (nominative feminine relative ``quae`` referring to ``sectae``, not adverb ``quà``); restored ``quae``.
+  - Line 30 prints ``extritis in utroque binis Lateribus`` (not ``exsectis``) and ``series structurae quinquangula etiam in infinita continuatione`` (genitive ``structurae`` and preposition ``in``, not ``structura ... etiam infinita``); restored verbatim.
+- **Emended 1619 Page-Turn Omission**:
+  - Line 1 prints ``plurilatera`` directly without ``gura``, dropping the second half of ``fi- / gura`` announced by the p. 51 catchword ``gura plu-``; restored ``gura`` at line 1 so ``assemble.py`` heals ``fi-`` + ``gura`` → ``figura``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Case 2: ``sc.`` (*scilicet*) retained; ``deniq;`` → ``denique``.
+  - After Case 3: ``utcunq;`` → ``utcunque``; ``eoq;`` → ``eoque``.
+  - Case 4 star: ``itaq;`` → ``itaque``.
+  - Case 5: ``estq;`` → ``estque``; star: ``itaq;`` → ``itaque``.
+  - Case 6 (Aa): ``utroq;`` → ``utroque``; ``fitq;`` → ``fitque``.
+- **1619 Orthography & Typography**:
+  - Preserved 1619 spelling ``planiciei`` (line 12) and ``duorum specierum`` (line 7, masculine ``duorum`` for feminine ``duarum`` as printed in 1619).
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßumpto`` → ``assumpto``), ``ij`` → ``ii`` (``ij`` → ``ii``, ``alij`` → ``alii``, ``Radij`` → ``Radii``, ``radij`` → ``radii``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, and stripped early-modern grave/circumflex diacritics (``verò``, ``literâ``, ``continuè``, ``multò``, ``quàm``, ``quòd``, ``Ergò``, ``mixtâ``, ``reliquùm``, ``purè``, ``interiùs``, ``cùm``, ``minùs``, ``eâdem``, ``exteriùs``, ``omninò``, ``infinitâ``, ``angustissimâ``, ``secundâ``, ``tertiâ``) and diaeresis (``coëunt`` → ``coeunt``).
+- **Cross-Folio Continuity**: Ends mid-sentence inside the Figure Aa description at ``In tertia singulorum angulorum`` (catchword ``loca``), continuing seamlessly on ``0071.rst`` (p. 55).

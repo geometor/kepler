@@ -1,0 +1,32 @@
+:folio: 0099
+:page: 9
+:signature: B1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 9)
+:language: la
+:kind: body
+:status: ok
+
+um satisfacerent, in constituendo Consonantiarum, caeterorumque Concinnorum Numero; nec ultra id quod aures ferunt excurrerent; ex altera vero parte clarum & apertum discrimen statuerent inter Numeros, qui formant intervalla Musica, interque alienos ab hoc negocio: quae denique respectu tam Archetypi, quam Mentis, quae archetypo utitur ad conformandas illi res, cognationem cum intervallis haberent, eoque verisimilitudine clarissima niterentur. Cum enim intervallorum Consonorum termini, sint quantitates continuae; causas quoque quae illa segregant a Dissonis, oportet ex familia peti continuarum quantitatum, non ex Numeris abstractis, ut quantitate discreta: & cum Mens sit, quae Animos humanos sic conformavit, ut hoc intervallo delectarentur (quae est genuina definitio consoni & dissoni) differentias quoque unius ab altero, & causas, quibus haec intervalla fiunt harmonica, mentalem & intellectualem essentiam habere oportet: nimirum hanc, quod termini consonorum intervallorum proprie scibiles sunt; dissonorum, aut improprie scibiles, aut inscibiles. Nam si scibiles illi; in Mentem igitur venire, & ad conformandum archetypum adscisci possunt: sin autem inscibiles (eo sensu, qui libro primo explicatus est.) manserunt igitur foris extra Mentem Opificis aeterni, nec ullatenus ad Archetypum concurrerunt. Sed de his iam plura, ubi doctrinam hanc ipsam per sua capita tradiderimus: quam incipiamus cum Deo; de Cantu quidem ubique sermonem habentes, id est de intervallis harmonicis non abstractis, sed cum sono concretis: mentis vero eruditis auribus ubique abstracta a sonis intervalla subaudiemus; utpote, quae non tantum in sonis inque Cantu humano, sed etiam in aliis rebus sono carentibus, suam pariunt gratiam: ut quarto & quinto libris audiemus.
+
+CAPITA LIBRI III.
+-----------------
+
+* Caput I. *Ortus Consonantiarum ex causis suis propriis.*
+* Caput II. *De septem Chordae sectionibus Harmonicis, totidemque formis consonantiarum Minorum.*
+* Caput III. *De medietatibus Harmonicis; & Trinitate consonantiae.*
+* Caput IV. *Ortus & denominatio intervallorum usualium seu concinnorum.*
+* Caput V. *Sectio & Denominatio Consonantiarum per sua intervalla usualia.*
+* Caput VI. *De Cantus Generibus, Duro & Molli.*
+* Caput VII. *Proportio omnium octo sonorum usualium unius diapason.*
+* Caput. VIII. *Abscissio Semitoniorum, & Ordo Minimorum interval: in Diapason.*
+* Caput IX. *De Diagrammate, Lineis, Notis, Literisque sonorum indicibus; de Systemate, Clavibus & Scala Musica.*
+* Caput X. *De Tetrachordis & Syllabis,* Ut, re, mi, fa, sol, la.
+* Caput XI. *De Compositione Systematum maiorum.*
+* Caput XII. *De Consonantiis adulterinis, ex compositione ortis.*
+* Cap. XIII. *De Cantu concinno simplici.*
+* Cap. XIV. *De Modis seu Tonis.*
+* Caput XV. *Qui modi, quibus serviant Affectibus.*
+* Caput XVI. *De Cantu figurato seu per Harmoniam.*

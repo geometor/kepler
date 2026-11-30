@@ -1,0 +1,37 @@
+Folio 0281 (Page 189, Sig. Aa3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0280.rst``): Page 188 (sig. ``Aa2v``, catchword ``tuum``) — ends mid-word ``proportioni mo-`` in Axiom VI.
+- **Current Folio** (``0281.rst``): Page 189 (running header ``HARMONICIS LIB. V.   189``, signed recto ``Aa 3``, catchword ``est Or-``). Completes **Axiom VI** (citing *Epitome Astronomiae Copernicanae* Book V and anticipating Mercury); sets forth **Axiom VII** (rejecting geocentric stations and retrogradations as optical artifacts of Earth's/the system's annual motion, citing *Epitome* Book VI); and launches **Proposition VIII** — defining *nearest apsides*, *extreme motions*, *converging* (*conversi*), and *diverging* (*diversi*) motions, quoting Virgil (*Eclogue* I.27, 29), recounting the conception of the law on **March 8, 1618** and its triumphant recovery on **May 15, 1618**, and announcing **Kepler's Harmonic Third Law** (*proportio quae est inter binorum quorumcunque Planetarum tempora periodica, sit praecise sesquialtera proportionis mediarum distantiarum*).
+- **Following Folio** (``0282.rst``): Page 190 (sig. ``Aa3v``) — completes Proposition VIII (elliptical arithmetic mean vs. longer diameter; Earth–Saturn 1-year/30-year cube-root example) and presents **Axioms IX–XI** (true daily journeys, heliocentric apparent angles from journeys, and recovering extreme distances from apparent velocities).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 7–11 (anchored after ``Septimo,`` via ``[#f_0281_m1]_``): ``VII. Reje-ctio motuū qui apparēt ex terra pro ſpicientib⁹.`` -> ``VII. Rejectio motuum qui apparent ex terra prospicientibus.``
+- Right margin, beside lines 20–28 (anchored after ``Octavo`` via ``[#f_0281_m2]_``): ``VIII. Quæ proportio periodicorum Temporum ad intervalla binorum quorumcunque a Sole?`` -> ``VIII. Quae proportio periodicorum Temporum ad intervalla binorum quorumcunque a Sole?``
+- Right margin, numbered item markers within Prop. VIII: ``2.`` (beside ``Motus extremos``, ``[#f_0281_m3]_``), ``3.`` (beside ``Convergentes extremos``, ``[#f_0281_m4]_``), ``4.`` (beside ``Divergentes vel Diversos``, ``[#f_0281_m5]_``), ``5.`` (beside the Third Law statement, ``[#f_0281_m6]_``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Notable Readings Preserved & Annotated**:
+  - Line 22 prints ``Apſidis proximas`` (for accusative plural ``Apsides proximas``); preserved verbatim and annotated via ``[#f_0281_n1]_``.
+  - Line 25 omits punctuation between ``contrarias`` and ``Motus extremos``; preserved verbatim.
+  - Line 29 prints ``Aphelio ſupioris`` (omitting ``er``, for ``superioris``); preserved verbatim and annotated via ``[#f_0281_n2]_``.
+  - Lines 43–44 italicize ``proportio quæ eſt inter binorum quorumcunque Planetarum tempora periodica, ſit præcisè ſeſquialtera proportionis`` while setting ``mediarum diſtantiarum, id`` in Roman type (resuming italic on ``est Orbium`` at the start of p. 190 / fol. ``0282``); exact 1619 font switching preserved.
+  - Preserves Renaissance spellings ``negocio`` (line 9), ``infoeliciter`` (line 37), and ``Maji`` (line 38), as well as abbreviations ``Ep. Astr.``, ``Ep. Ast. Cop:``, and ``8. Mart.``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``omnib⁹`` -> ``omnibus`` (line 13), ``añi`` -> ``anni`` (line 36).
+  - Marginalia: ``motuū`` -> ``motuum``, ``apparēt`` -> ``apparent``, ``p.o`` (worn ``pro``) -> ``pro``, ``ſpicientib⁹`` -> ``spicientibus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ij`` -> ``ii`` twice, ``ijs`` -> ``iis``, ``proprijs`` -> ``propriis``, ``adventitij`` -> ``adventitii``, ``proprij`` -> ``proprii``, ``neceſſarij`` -> ``necessarii``, ``Planetarij`` -> ``Planetarii``, ``Myſterij`` -> ``Mysterii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``diſtantiâ``, ``infrà``, ``prolixiùs``, ``hîc``, ``Septimò``, ``fortè``, ``Terrâ``, ``planè``, ``ſanè``, ``cùm``, ``tantùm``, ``quâ``, ``priùs``, ``ſecundùm``, ``Octavò``, ``quòd``, ``pòſt``, ``eòque``, ``falsâ``, ``tantâ``, ``primò``, ``quorumcúnque``, ``præcisè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``tuum`` (healing ``mo-`` from ``0280.rst`` as ``motuum``) and ends mid-sentence ``mediarum distantiarum, id`` (catchword ``est Or-``, continuing directly onto ``0282.rst``: ``*est Orbium* ipsorum;``).

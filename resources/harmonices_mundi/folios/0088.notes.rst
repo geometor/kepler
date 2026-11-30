@@ -1,0 +1,39 @@
+Folio 0088 (Page 64, Sig. H3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0087.rst``): Page 63 (Sig. ``H3r``) — ends hyphenated mid-word at ``cum duobus Heptagonicis aliis-`` (catchword ``que``).
+- **Current Folio** (``0088.rst``): Page 64 (running header ``64   De Figurarum Harmon:``, unsigned verso ``H3v``, catchword ``cus &``). Continues **Proposition XXVIII**, finishing the two-species solids with X. *Truncum Icosihedron* (No. 4), displaying the woodcut group of all seven truncated Archimedean solids numbered ``1.``–``7.`` (``0088.g1``), and opening the three-species solids with XI. *Rhombicosidodecaëdron* (No. 11).
+- **Following Folio** (``0089.rst``): Page 65 (Sig. ``H4r``) — completes Proposition XXVIII (solids XII and XIII) and opens **XXIX. Consectarium** (the twelve congruent figures and their six degrees of congruence).
+
+Printed Marginalia (1619)
+-------------------------
+
+Two left-margin labels, anchored cleanly as bottom RST footnotes (folio ``0088`` belongs wholly to ``prop_28``):
+
+- ``X. Trun- / cum Icosi- / edron.`` → ``[#f_p64_x]_``.
+- ``XI. Rhomb / icosidode- / caedron.`` → ``[#f_p64_xi]_``.
+
+Graphics & Calibration
+----------------------
+
+- **Woodcut Plate Manifest** (``0088.json``): Cropped woodcut group ``0088.g1.png`` (``bbox: [320, 848, 749, 1300]``) paired with calibrated ``.euclid-graphic`` vectorization ``0088.g1.svg``, embedded via ``.. container:: kepler-plate-pair``. Depicts seven shaded woodcuts of truncated Archimedean solids numbered ``1.`` (Truncated Cube), ``2.`` (Truncated Tetrahedron), ``3.`` (Truncated Dodecahedron), ``4.`` (Truncated Icosahedron), ``5.`` (Truncated Octahedron), ``6.`` (Truncated Cuboctahedron), and ``7.`` (Truncated Icosidodecahedron).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Paragraph 3 (Solid X) prints ``Triacontakæ- / dyhedron`` → ``Triacontakaedyhedron`` (not ``Triacontakaidyhedron`` as in the prior draft); restored ``Triacontakaedyhedron``.
+  - Paragraph 5 prints ``ne summa omniū superet 4 rectos.`` → ``ne summa omnium superet 4 rectos.`` (genitive plural ``omnium``, not nominative ``omnis`` as in the prior draft); restored ``omnium``.
+  - Paragraph 5 closes with ``&c.`` (not ``etc.``); preserved ``&c.``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 2: ``quocunq;`` → ``quocunque``.
+  - Paragraph 4: ``Itaq;`` → ``Itaque``.
+  - Paragraph 5: ``igr`` → ``igitur``; ``omniū`` → ``omnium``.
+  - Paragraph 8: ``multoq;`` → ``multoque``.
+- **1619 Orthography & Typography**:
+  - Preserved diaereses in ``Rhombicosidodecaëdron`` and ``Icosidodecaëdricum``, and Kepler's spelling ``Icosihedron`` (text) vs. ``Icosiedron`` (margin).
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßurgit`` → ``assurgit``, ``aßurgunt`` → ``assurgunt``, ``poßunt`` → ``possunt``), ``ij`` → ``ii`` (``alijs`` → ``aliis``), ligatures ``æ`` → ``ae``, and stripped early-modern grave/circumflex diacritics (``suprà``, ``ergò``, ``à``, ``multò``, ``verò``).
+- **Cross-Folio Continuity**: Opens mid-word ``*que imparilaterarum`` (healing ``aliis-`` from ``0087.rst``) and ends hyphenated mid-word at ``unus Tetragoni-*`` (catchword ``cus &`` anticipating ``cus & unus pentagonicus`` on ``0089.rst``).

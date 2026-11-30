@@ -1,0 +1,26 @@
+:folio: 0170
+:page: 80
+:signature: K4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_15
+:title: Liber III cap_15 (p. 80)
+:language: la
+:kind: body
+:status: ok
+
+Et jam tempus est, ut ad principium revertatur oratio. Nam illud admonendus est lector philosophus ; quod Musici nostri omnes promiscue affectus in omnibus Tonis exprimunt, id ipsos ita & facere, quia omnis promiscue cantus voluptatem parit auditori, alacritatem requirit in authore ; & posse facere quia instrumenta ciendis affectibus plura sunt, partim initio recensita, quae passim per omnes promiscue Tonos adhiberi possunt. Si tamen omnia praesidia studuerint adhibere, ad idem intentum facientia ; non facile negligent Tonorum delectus, ad affectuum hypothesin idoneos. Verum ii viderint de eo, quod est illorum praxi permissum ; mihi hactenus Theoretice processisse sufficiat.
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_16
+
+CAPUT XVI.
+==========
+
+Quid sit Cantus per Harmoniam, seu figuratus.
+---------------------------------------------
+
+Etsi vox, Harmonia, veteribus usurpatur pro Cantu ; non est tamen intelligenda sub hoc nomine, Modulatio per plures voces, harmonice consonantes. Novitium enim inventum esse, veteribusque plane incognitum, Concentus plurium vocum in perpetua harmoniarum vicissitudine, id probatione multa non indiget. Videatur hac de re Vincentius Galilaeus in opere Musices Italico. Solet quidem objici, relegatio cantus per Harmoniam, a Republica Platonica, quasi jam tunc ille fuisset in usu : at intelligitur locus de Organis, de Syringe, Utriculo, Testudine, cum una vox aut perpetuo intonat, aut intermittit, locum cedens appropinquanti dissonae. In illo more nullum erat apud veteres majus artificium, quam apud nostros utricularios.
+
+His ultimis saeculis, haec ratio canendi, Figurata ideo dici caepit quia primi authores diagrammata non ita simplicia fecerunt, ut sunt in Chorali cantu ; sed variis usi sunt figuris & coloribus, & punctis ; quorum signorum aliqua silentium, aliqua sonum imperant, quaedam longum, alia brevem ; aliqua ad Tonos, aliqua ad Modos mensurales discriminandos, ad Fugas, ad Repetitiones, & similia, adhibita.
+
+Nobis igitur Concentus harmonicus sic definiatur ; quod sint duae tres, quatuor vel plures voces seu Melodiae Concinnae & aptae, quales Capite XIII. descripsimus, omnes ejusdem Generis, ejusdemque aut cognatorum Modorum, sic simul incedentes ; ut concordantias aut meras, aut brevissimo Concinnarum dissonantiarum interpunctu fermentatas faciant ; non eas tamen perpetuo tenore identicas, nec easdem deinceps ; sed ipsa successionum alternatione ad delectationem variatas. Quemadmodum enim est in proportione, Consonantia duarum vocum ad Unisonum : sic est Cantus Harmonicus ad simplicem unius

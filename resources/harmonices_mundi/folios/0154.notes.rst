@@ -1,0 +1,40 @@
+Folio 0154 (Page 64, Sig. H4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0153.rst``): Page 63 [impr. 73] (sig. ``H4r``, catchword ``Sunt``) — distinguishes natural vs. melodic concinnity under Caput XIII section V.
+- **Current Folio** (``0154.rst``): Page 64 (running header ``64   DE PROPORTIONIBUS``, left-margin running chapter mark ``CAP. XIII.``, unsigned verso ``H4v``, catchword ``In``). Sets out Laws ``I.`` through ``IX.`` of melodically forbidden (*inconcinnous*) intervals and progressions — barring diesis adjacent to semitone, consecutive semitones, two semitones within a lower fourth/fifth, four successive tones, unmediated sevenths and dissonances beyond the octave, leaps of a sixth (except rare minor sixths as in Lassus's *In me transierunt*), mismatched tetrachords, three lower tones in succession, and conflation of two semitones into ``225:256``.
+- **Following Folio** (``0155.rst``): Page 65 (sig. ``I1r``) — opens ``X. In genere omne Octavae Systema est inconcinnum,``, completing the ten laws and turning to section ``VI.`` on rhythm, poetic meter, and syllable length.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 2: ``CAP. XIII.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **Nine Unextracted 5-Line Musical Staves (Laws I–IX)**: None are registered in a ``0154.json`` manifest; all are documented via ``[#f_0154_staves]_``, ``[#f_0154_law4]_``, and ``[#f_0154_law6]_`` without referencing non-existent ``.g*.png`` files:
+  1. Beside Law I (left): bass-clef staff showing forbidden diesis/semitone progressions.
+  2. Beside Law II (left): bass-clef staff showing two consecutive semitones across three pitches.
+  3. Beside Law III (left): 3-bar alto-clef staff showing two semitones within a lower fourth/fifth.
+  4. Beside Law IV (left): bass-clef staff with flat signature showing four ascending tones, captioned ``T. T. Tó. Tó.``.
+  5. Beside Law V (left): 2-bar bass-clef staff showing leaps of a seventh and ninth above the root.
+  6. Beside Law VI (left): alto-clef staff showing the ascending minor-sixth opening captioned ``In me transierunt.``.
+  7. Below Law VII (full width): 4-bar bass-clef staff illustrating mismatched tetrachords and syncopation.
+  8. Below Law VIII (full width): 3-bar bass-clef staff illustrating three successive tones.
+  9. Beside Law IX (left): 2-bar alto-clef staff illustrating the forbidden ``225:256`` conflation from *E* between *ce* and *de*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``neq;`` -> ``neque`` (Laws III and VII), ``itaq;`` -> ``itaque`` (Law III), ``utroq;`` -> ``utroque`` (Law VII).
+  - ``fieret n. in-tervallum`` (Law IX, line 3): standard Renaissance abbreviation ``n.`` -> ``enim``.
+- **Orthographic & Punctuation Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``, ``initij`` -> ``initii``, ``ſemitonij`` -> ``semitonii``); Latin grave/circumflex diacritics stripped (``ordinariè``, ``primâ``, ``perfectè``, ``imperfectè``, ``verè``, ``cauſâ``, ``Sextàs``, ``rariùs``, ``tantùm``, ``Syncopationùm``, ``Cantùs``).
+  - Law IX, final line prints ``Cap, IV.`` (comma for period); normalized to ``Cap. IV.``.
+  - Subscript-style ``cₑ. dₑ.`` normalized to ``*ce. de.*``.
+- **Cross-Folio Boundary**: Self-contained page opening after ``Ἀγωγῇ convenientia.`` on ``0153.rst`` and ending cleanly after Law IX (``vide Cap. IV.``, catchword ``In`` introducing Law ``X.`` on ``0155.rst``).

@@ -1,0 +1,34 @@
+Folio 0136 (Page 46, Sig. F3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0135.rst``): Page 45 (sig. ``F3r``) — proves the placement of major tones at both ends of the octave and presents *Systema Octavae — In cantu molli* (catchword ``In cantu``).
+- **Current Folio** (``0136.rst``): Page 46 (running header ``46   De Proportionibus``, shoulder heading ``CAP. VII.``, unsigned verso ``F3v``, catchword ``Prae-``). Concludes **Liber III Caput VII** (``harmonices_mundi/liber_iii/cap_07``) with the complete scale plate ``In cantu duro.`` (``0136.g1``, verified inside ``cap_07``), commentary explaining why the ten combined principal strings occupy eight *Loca* (supported by a vertical marginal diagram), then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_08`` and opens **Caput VIII** (*De numero & ordine minimorum intervallorum unius Diapason.*), subdividing the three major tones into semitones ``15:16`` and limmata ``128:135``.
+- **Following Folio** (``0137.rst``): Page 47 (sig. ``F4r``) — opens a fresh paragraph ``Praecipua vero est hujus abscissionis necessitas...``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. VII.``
+- Left margin, vertical comparative diagram anchored by printed ``**`` at ``Vide originem vocabuli Cap: IV.`` (converted to ``[#f_0136_m1]_``):
+  - Header: ``**Vide eti-am hunc ty-pum, qui eo-dem redit.``
+  - Vertical three-row alignment comparing ``Loca C. duri`` (VIII–I), shared ``Chordæ`` (``360, 405, 432, 450, 480, 540, 576, 600, 640, 920``), and ``Loca C. mollis`` (VIII–I). Note the 1619 misprint ``920.`` for ``720.`` at degree ``I.`` (preserved and annotated in ``[#f_0136_m1]_``).
+
+Graphics & Ornaments
+--------------------
+
+- **``0136.g1``** (``0136.g1.png`` + ``0136.g1.svg``, registered in ``0136.json``, bbox ``[320, 256, 1498, 983]``): Complete just-intonation scale table ``In cantu duro.`` (string lengths ``360..720``, vertical 5-line musical staff ``In Notis.`` with internal ratio annotations ``40–45–48`` and ``36–40–45``, and reduced *Quartae* columns). Verified on ``0136.png`` to belong to **Caput VII** (above the three closing paragraphs of Cap. VII and well above ``CAPVT. VIII.``); embedded via ``.. container:: kepler-plate-pair`` in the ``cap_07`` segment alongside a searchable RST table.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``cap_07`` -> ``cap_08``)**: Plate ``0136.g1`` and the three following paragraphs belong to ``harmonices_mundi/liber_iii/cap_07``; ``.. unit-break:: harmonices_mundi/liber_iii/cap_08`` precedes ``CAPUT VIII.``.
+- **1619 Marginal Misprint Preserved & Annotated**: Marginal vertical diagram prints ``920.`` instead of ``720.`` for chord ``I.``; documented in ``[#f_0136_m1]_``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``chordarū.`` -> ``chordarum.``, ``naturalr`` (table subheader ``Media natu-ralr diviſa.``) -> ``naturaliter``, ``tantū`` -> ``tantum``, ``lō-gitudinum`` -> ``longitudinum``, ``utroq;`` -> ``utroque``, ``utrinq;`` -> ``utrinque``, ``uniuſcujuſq;`` -> ``uniuscujusque``, ``utriuſq;`` -> ``utriusque``, ``etiā`` -> ``etiam``, ``idq;`` -> ``idque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT. VIII.`` -> ``CAPUT VIII.``, long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``medijs`` -> ``mediis``, ``acceſſorijs`` -> ``accessoriis``), initial vocalic ``v`` -> ``u`` (``vt`` -> ``ut``), and Latin grave/circumflex diacritics (``verò``, ``ergò``, ``pluſquàm``, ``naturâ``, ``à``, ``præcipuè``) normalized.
+  - Preserved 1619 ``inprimis``, ``pene supremae``, ``penesupremae``, ``penimae``, and ``plusquam``.
+- **Cross-Folio Boundary**: Opens with the ``In cantu duro.`` table announced by the catchword of ``0135.rst`` and ends cleanly at paragraph end ``uno commate superat.`` (catchword ``Prae-``).

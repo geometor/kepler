@@ -1,0 +1,31 @@
+Folio 0058 (Page 40, Sig. E4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0057.rst``): Page 39 (sig. ``E4r``) — ends mid-word ``At sollers Geo-`` (catchword ``metra``).
+- **Current Folio** (``0058.rst``): Page 40 (running header ``40   DE FIGURARUM HARMON.``, unsigned verso ``E4v``, catchword ``finitam``). Concludes **Proposition XLV** (refuting the approximate hendecagon because the prime ``11`` shares nothing with ``3`` and ``4``, and concluding that unknowable prime-sided figures cannot appear in the Archetype of the World), then introduces ``.. unit-break:: harmonices_mundi/liber_i/prop_46`` and opens **Proposition XLVI** on the geometric impossibility of general arc trisection, quinisection, and non-dyadic arc division—noting the special accidental cases where particular arcs (such as :math:`360^\circ, 180^\circ, 90^\circ, 72^\circ, 135^\circ, 108^\circ` for trisection and :math:`360^\circ, 180^\circ, 120^\circ, 150^\circ` for quinisection) can be divided, and contrasting chord bisection against trisection.
+- **Following Folio** (``0059.rst``): Page 41 [misprinted ``43``] (sig. ``F1r``) — opens mid-word ``finitam & centrum circuli,`` completing ``in-`` as ``infinitam``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- Ornamental 2-line Roman drop-cap ``S`` in ``SEctio`` at the opening of ``XLVI. Propositio.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_45`` → ``prop_46``)**: First two paragraphs close ``harmonices_mundi/liber_i/prop_45``; ``.. unit-break:: harmonices_mundi/liber_i/prop_46`` marks the boundary immediately before ``XLVI. Propositio.``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``cõmune`` → ``commune``, ``fuitq́;`` → ``fuitque``, ``quacunq́;`` → ``quacunque``, ``cujuſcunq́;`` → ``cujuscunque``, ``idq́;`` → ``idque``, ``neq́;`` → ``neque``.
+- **Emended 1619 Printer's Typo**:
+  - Line 36: ``ſin ex centro arcûs fierint egreſſæ ſectrices`` → ``sin ex centro arcus fuerint egressae sectrices`` (misprinted ``fierint`` directly beneath ``fuerint`` on the preceding line).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, compound line-break ``ante- / demonſtratarum`` joined as ``antedemonstratarum``, Latin diacritics (``neceſſariò``, ``cùm``, ``facilè``, ``Naturâ``, ``continuè``, ``Geometricâ``, ``ſanè``, ``verò``, ``aliâ``, ``propoſitâ``, ``eâ``, ``Geometricè``, ``quòd``, ``ideò``, ``à``, ``arcûs``, ``cauſâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``metra`` (completing ``Geo-`` from ``0057.rst`` as ``Geometra``) and ends mid-word ``inter distantiam in-`` (catchword ``finitam``), joining ``finitam & centrum circuli`` on ``0059.rst`` as ``infinitam``.

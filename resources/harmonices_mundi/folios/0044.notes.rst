@@ -1,0 +1,34 @@
+Folio 0044 (Page 26, Sig. D1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0043.rst``): Page 25 — opens **Prop. XXXIX** enunciation ending mid-word ``seu sub-`` (catchword ``tenſæ``).
+- **Current Folio** (``0044.rst``): Page 26 (running header ``26   DE FIGURARUM HARMON:``, unsigned verso ``D1v``, catchword ``creat``). Completes the enunciation of **Prop. XXXIX**, displays the 12-pointed dodecagram woodcut, proves that the star dodecagram chord ``HP`` is a Binomial (Euclid X.54) and the dodecagon side ``HL`` is an Apotome (Euclid X.91), proves their sum/difference return to expressibles in power (``sqrt(3/2) d`` and ``PR = sqrt(1/2) d``), and proves the dodecagon's area is rational (``3/4 d^2``).
+- **Following Folio** (``0045.rst``): Page 27 — opens ``creat triplum quadrati semidiametri...`` completing **Prop. XXXIX**, followed by **Prop. XL** (24-gon) and **Prop. XLI** (decagon & decagram).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Upper-left woodcut (beside Prop. XXXIX demonstration, ll. 7–19)**:
+  - **Geometry**: Circle centered at ``A``, inscribed regular dodecagon ``BMHLCKGQDPFN`` (solid perimeter), inscribed regular star dodecagram ``{12/5}`` ``BKFLDMGNCPHQB``, horizontal diameter ``LP`` perpendicular to hexagon side ``HC`` at ``O``, plus internal chords ``HP``, ``LH``, ``PR``, ``BP``, ``KP``, ``HB``, ``CD``, ``CG``.
+  - **Printed labels**: Exterior vertices counter-clockwise from top: ``B``, ``M``, ``H``, ``L``, ``C``, ``K``, ``G``, ``Q``, ``D``, ``P``, ``F``, ``N``. Interior labels: ``A`` (center on ``LP``), ``O`` (intersection of ``HC`` and ``LP``), ``R`` and ``S`` (upper left of ``A`` on chord ``HP``), ``E`` (lower right of ``A``), ``I`` (lower left near ``K``).
+  - **Status**: Unextracted 1619 woodcut (no ``0044.g1.png`` / ``0044.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography**:
+  - Enunciation continuation (ll. 1–4) and the four analytical/area paragraphs (ll. 29–47, ``Nomina hujus...`` through ``quantam scilicet``) are set in Roman type; the geometric construction and Book X proof (ll. 5–28) are in italic.
+- **1619 Print Readings**:
+  - Line 14–15 prints ``Effa-le`` (missing ``bi``, printer's drop for ``Effabile``); emended to ``Effabile`` here.
+- **Expanded Abbreviations & Regularizations**:
+  - ``ijsdem`` → ``iisdem`` (l. 7), ``ijs`` → ``iis`` (l. 37), ``qdm`` (with stroke) → ``quadratum`` (l. 18), ``utraq;`` → ``utraque`` (l. 23), ``Cùmq;`` → ``Cumque`` (ll. 30, 37, 45), ``lat'`` → ``latus`` (ll. 30, 44), ``Quadrāguli`` → ``Quadranguli`` (l. 30), ``q̃dem`` → ``quidem`` (l. 30), ``utrumq;`` → ``utrumque`` (l. 32), ``quodq;`` → ``quodque`` (l. 32), ``cuj'`` → ``cujus`` (l. 44), ``contineātur`` → ``contineantur`` (l. 46), ``scil.`` → ``scilicet`` (l. 47, expanded to preserve clean mid-sentence merging across the folio boundary into ``0045.rst``).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``Geometricè``, ``verò``, ``ideò``, ``ductâ``, ``Cùm``, ``à``, ``Ergò``, ``solâ``, ``potentiâ``, ``quàm``, ``primâ``, ``ablatâ``, ``ergò``).
+- **Cross-Folio Continuity**: Opening ``tensae`` joins ``sub-`` from ``0043.rst`` as ``subtensae``; closing ``quantam scilicet`` (printed ``quantam ſcil.``, catchword ``creat``) continues into ``creat triplum...`` on ``0045.rst``.

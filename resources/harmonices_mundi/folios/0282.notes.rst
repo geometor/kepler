@@ -1,0 +1,40 @@
+Folio 0282 (Page 190, Sig. Aa3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0281.rst``): Page 189 (sig. ``Aa3r``, catchword ``est Or-``) — announces Kepler's Harmonic Third Law in Proposition VIII, ending mid-sentence ``mediarum distantiarum, id``.
+- **Current Folio** (``0282.rst``): Page 190 (running header ``190   DE MOTIBUS PLANETARUM``, unsigned verso ``Aa3v``, catchword ``impe-``). Completes **Proposition VIII** (noting the slight difference between the arithmetic mean of an ellipse's axes and its major axis, citing *Astronomia Nova* Ch. 48, fol. 232, and working the numerical Earth/Saturn example ``1 : 30`` years yielding mean distance ratio slightly above ``1 : 9``), and states **Axioms IX–XI**: (IX) true linear daily journeys through the ether equal true eccentric daily arc times orbital semidiameter; (X) converting linear journeys back to heliocentric apparent angular speeds; and (XI) recovering extreme aphelion/perihelion distances from known periods and extreme apparent angular speeds via geometric means (worked example: periods ``27 : 8``, mean distances ``9 : 4``, apparent speeds ``2`` and ``33 1/3`` -> distances ``18`` and ``3 3/5``).
+- **Following Folio** (``0283.rst``): Page 191 (sig. ``Aa4r``) — opens with the compositor-truncated word fragment ``tis harmoniis`` (dropping ``impera-`` despite the catchword ``impe-`` on p. 190, for ``imperatis harmoniis``), then presents **Axioms XII–XIII**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Left margin, beside lines 2–13 (anchored after ``medium arithmeticum`` via ``[#f_0282_m1]_``): ``Nam in Cō-mentarijs Martis cap. XLVIII. fo: 232. proba-vi Medium hoc arithme ticum vel ip ſam eſſe dia metrum cir-culi q̄ longi-tudine æ-quat ellipti-cam orbitā vel eâ proxi-mè minus.`` -> ``Nam in Commentariis Martis cap. XLVIII. fo: 232. probavi *Medium hoc arithmeticum vel ipsam esse diametrum circuli quae longitudine aequat ellipticam orbitam vel ea proxime minus.*``
+- Left margin, beside lines 14–19 (anchored after ``Nono`` via ``[#f_0282_m2]_``): ``IX. Quan-tum ſpacij quilibet pla neta reſpe-ctu alterius trajiciat q̄-vis tempore`` -> ``IX. Quantum spacii quilibet planeta respectu alterius trajiciat quovis tempore`` (no terminal period in 1619).
+- Left margin, beside lines 20–29 (anchored after ``Decimo,`` via ``[#f_0282_m3]_``): ``X. Quomo-do ex veris itinerib⁹, & veris plane-tarum à So-le interval-lis, habea-tur motus ex Sole ap-parens, ſub-jectum Har moniæ cœ-leſtis.`` -> ``X. Quomodo ex veris itineribus, & veris planetarum a Sole intervallis, habeatur motus ex Sole apparens, subjectum Harmoniae coelestis.``
+- Left margin, beside lines 30–37 (anchored after ``Undecimo,`` via ``[#f_0282_m4]_``): ``XI. Quomo do ex appa-rentib⁹ (ve-lut ex Sole) diurnis mo-tibus, elici-antur inter valla Plane-tarum à So-le.`` -> ``XI. Quomodo ex apparentibus (velut ex Sole) diurnis motibus, eliciantur intervalla Planetarum a Sole.``
+
+Graphics & Ornaments (Unextracted Typographic Diagram)
+------------------------------------------------------
+
+- **Unextracted Bottom-Left Rule Diagram**: Set in the lower left margin and bottom edge beneath Axiom XI using brass typographic rules: four descending vertical bars scaled proportionally to the four distances ``18``, ``9``, ``4``, and ``3 3/5`` (labeled ``18. 9. 4. 3 3/5`` underneath), paired with two horizontal velocity rules — a short bar ``2`` at top of the ``18`` bar and a long bar ``33 1/3`` extending right beneath the bottom text line. Not extracted into ``0282.json`` / ``0282.g1.png``; therefore no ``.. picture::`` directive is embedded in ``0282.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Notable Readings Preserved & Annotated**:
+  - Line 7 & line 8 both print the contraction ``quadr̄m`` (with macron/tilde over ``r``) = ``quadratum`` (correcting an earlier draft reading ``quadrata`` at line 7).
+  - Line 14 prints Renaissance spelling ``aetheriam`` (``ætheriam``); preserved verbatim.
+  - Line 17 prints ``diornus`` (``o`` for ``u``, misprint for ``diurnus``); preserved verbatim and annotated via ``[#f_0282_n1]_``.
+  - Line 39 prints ``Perilielius`` (``li`` for ``h``, misprint for ``Perihelius``); preserved verbatim and annotated via ``[#f_0282_n2]_``.
+  - Cross-folio lacuna: the last text line ends ``Ex quo patet, quod`` with catchword ``impe-``, while p. 191 (``0283.png``) opens ``tis harmoniis`` (the 1619 compositor dropped ``impera-`` of ``imperatis`` between the catchword and the top of p. 191; documented also on ``0283.rst``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``utramq;`` -> ``utramque`` (line 2), ``quadr̄m`` -> ``quadratum`` (lines 7, 8), ``quib⁹`` -> ``quibus`` (line 30), ``q̄ntis`` (barred ``q``) -> ``quintis`` (line 45).
+  - Marginalia: ``Cō-mentarijs`` -> ``Commentariis``, ``q̄`` -> ``quae``, ``orbitā`` -> ``orbitam``, ``q̄-vis`` -> ``quovis``, ``itinerib⁹`` -> ``itineribus``, ``apparentib⁹`` -> ``apparentibus``.
+  - Standard abbreviations ``fo:``, ``sc:``, ``Num.``, ``Cap.`` retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``Vndecimò`` -> ``Undecimo``; long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Aphelij`` -> ``Aphelii``, ``medij`` -> ``medii``, marginal ``Cōmentarijs`` -> ``Commentariis``, ``ſpacij`` -> ``spacii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``quòd``, ``paulò``, ``causâ``, ``quadratè``, ``à``, ``quàm``, ``infrà``, ``Nonò``, ``eâdem``, ``decempedâ``, ``Decimò``, ``verò``, ``Aſtronomiâ``, ``immediatè``, ``Vndecimò``, ``ergò``, marginal ``eâ``, ``proximè``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence from ``0281.rst`` (``*est Orbium* ipsorum;``) and ends mid-sentence ``Ex quo patet, quod`` (catchword ``impe-``, followed by truncated ``tis harmoniis`` on ``0283.rst``).

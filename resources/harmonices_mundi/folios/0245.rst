@@ -1,0 +1,22 @@
+:folio: 0245
+:page: 155
+:signature: V2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_06
+:title: Liber IV cap_06 (p. 155)
+:language: la
+:kind: body
+:status: ok
+
+quartis) per generationem musicam (per additionem unius Diapason) nata est Pars, tres octavae; cui, salvo honore senatorio, licet jam ducere aliam plebeiam, cui nomen quinque octavae; cujus ortus eadem est conditio; nam mater illi quoque Residuum, scilicet quatuor quintarum; pater patricius, una quinta, cujus nobilitas Geometrica est ex Quinquangulo.
+
+Duodecima vero circuli pars, etsi jus civitatis habet in Musica, cum ejus subtensa sit in Geometria praecipuae nobilitatis, tam sua virtute partae (ob Congruentiam) quam a parentibus acceptae (sunt enim figurae nobiles Sexangulum & Triangulum, ex quarum laterum duplicatione est Dodecagonus, praestantior illis, ob aream effabilem) at quia haec pars duodecima uxorem habet, undecim duodecimarum Residuum, quae in Musica, adeoque & in Geometria peregrinae est originis, genus ad Undecangulum referens, figuram non demonstrabilem; eoque civitatis jus adipisci non potest: nullum igitur maritus in Musica jus habet septemviratus, ad constituendum numerum divisionum monochordi.
+
+Contra in Meteorologia mos est alius. Nam ut quisque ipse nobilis seu ortu seu meritis (Scibilitate sc. aut Congruentia) ita plurimum valet authoritate, reliqui volitant velut umbrae: foeminarum ratio habetur nulla.
+
+Hic igitur Octilis vel Sequadrus, & Sesquadrus, posthabito suo jure in Musica, quia subtensas habent ignobiles, sunt de populo, cujus potestas nulla, nisi per absentiam magistratuum, urgente mole negociorum. Hoc est, si diu nulli essent Aspectus primarii; facerent fortassis aliquid etiam hi Aspectus, praesertim si terra humore plena sit, quo casu se ipsam exonerat quandoque sine omni configurationum stimulo. At quia plerumque praesto sunt primarii, Natura sublunaris ab iis fatigata, non sentit stimulos hos minores.
+
+Decilis vero & Tridecilis, ex illustri quidem sunt familia, divisionis circuli denariae, quae utitur proportione divina; genus tamen suum factis non illustrarunt (quia in solido non omnimode congruunt); nec capita sunt familiae: et si quid etiam possunt (congruentes aliquatenus in plano, etiamque cum aliis in solido) id omne praeripitur ipsis ab optimatibus ex aliis familiis; aut offuscatur eorum gloria, splendore majori. Nam si natura per Aspectum 30. graduum satis fuit exercita, terra satis per illum exhausta; parum relinquitur aspectui vicino 36. graduum imbecilliori, quod operetur.
+
+Semisexto denique Gr. 30. nobilitas est praecellens ex Dodecagono, & Scibili & Congruo eximie: nec connubium peregrinum, quod in Musica praestruxerat illi aditum ad honores, in Meteorologia ullatenus obstat. Post hunc Dodecagonum quae sequuntur figurae, tam in tribus secretis familiis, Tetragonica, Trigonica, Pentagonica, quam in mixtura Quindenaria, praeterquam quod omnes jam sunt nobilitatis inferioris, nulla etiam plane habent merita propria (Congruentiae); itaque lege civitatis inviolabili, honoribus & potestate constituendi Aspectus arcentur.

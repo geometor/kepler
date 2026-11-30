@@ -1,0 +1,38 @@
+Folio 0126 (Page 36, Sig. E2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0125.rst``): Page 35 (sig. ``E2r``) — tabulates arithmetic consonance differences and introduces harmonic comparison on a single string, ending mid-word ``Har-`` (catchword ``monicis.``).
+- **Current Folio** (``0126.rst``): Page 36 (running header ``36   De Proportionibus``, unsigned verso ``E2v``, catchword ``His``). Computes the least common multiple ``120`` for the seven harmonic string sections (``60, 72, 75, 80, 90, 96, 100`` against whole string ``120``), presents the musical-staff and vertical-monochord demonstration (*Ecce in Notis ex anticipato.*), and derives the tertiary intervals (``80/81``, ``128/135``, ``24/25``) by subtracting melodic steps (*concinna*) from one another.
+- **Following Folio** (``0127.rst``): Page 37 (sig. ``E3r``) — opens a fresh paragraph ``His addi potest duplicatum intervallum 15. 16.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside paragraph 3 lines 1–4 (anchored at ``tertiorum intervallorum`` via ``[#f_0126_m1]_``): ``De geneſi tertiorum intervallo-rum.`` -> ``De genesi tertiorum intervallorum.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff & Seven-String Monochord Diagram** (middle-right block under ``Ecce in Notis ex anticipato.``):
+  - Upper 5-line bass F-clef staff showing eight descending diamond semibreves labeled ``60. 72. 75. 80. 90. 96. 100. 120.`` (with accidentals: sharp on ``72``, flat on ``75``, sharp on ``96``, flat on ``100``).
+  - Below the staff, seven vertical monochord string lines of total length ``120`` (labeled along the bottom ``2, 5, 8, 3, 4, 5, 6`` and ``120``), marked at their respective section points: ``1/60``, ``3/72``, ``5/75``, ``2/80``, ``3/90``, ``4/96``, ``5/100``.
+  - To the left, curly braces connect ``Nam De 120. pars est`` (``1/2`` to ``5/6``) to ``60..100`` and nested interval ratios (``24/25``, ``15/16``, ``8/9``, ``15/16``, ``24/25`` and outer brackets ``9/10``).
+  Not extracted into ``0126.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Typos**:
+  - Paragraph 1, line 5 prints ``omnium comſonorum`` (``m`` for ``n``); emended to ``consonorum``.
+  - Paragraph 3, line 1 prints ``ut etiam derotu tertiorum intervallorum`` (fused words with letter transposition for ``de ortu``); emended to ``de ortu``.
+- **Preserved 1619 Readings**:
+  - Retained single-``m`` ``accomodandi`` (paragraph 1, lines 5–6).
+  - Retained feminine ``duae`` in the right-hand table note (``quàm duæ 15. 16.``, referring to *proportiones* ``15:16``).
+- **Expanded Contractions & Suspension Glyphs (1619 Print)**:
+  - ``iḡr`` -> ``igitur``, ``dicam⁹`` -> ``dicamus``, ``min⁹`` -> ``minus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, and Latin grave diacritics (``arithmeticè``, ``paulò``, ``exquiſitè``, ``verò``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``monicis.`` (completing ``Har-`` from ``0125.rst`` as ``Harmonicis.``) and ends cleanly after the tertiary-interval table (catchword ``His``).

@@ -1,0 +1,20 @@
+{
+  "folio": "0151",
+  "section": "liber_iii_cap_13",
+  "title": "Harmonices Mundi — liber_iii/cap_13 (fol. 0151)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0151.g1.png",
+      "svg_file": "0151.g1.svg",
+      "bbox": [
+        112,
+        1776,
+        1555,
+        335
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'."
+    }
+  ]
+}

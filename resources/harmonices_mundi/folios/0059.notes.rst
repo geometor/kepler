@@ -1,0 +1,37 @@
+Folio 0059 (Page 41 [impr. 43], Sig. F1r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0058.rst``): Page 40 (sig. ``E4v``) — ends mid-word ``Igitur inter distantiam in-`` (catchword ``finitam``).
+- **Current Folio** (``0059.rst``): Page 41 (misprinted ``43`` in the 1619 edition; running header ``DEMONSTRATIONE LIB. I.   43``, printed lowercase signature ``f`` = ``F1r``, catchword ``At si``). Shows why the perspective center whose rays simultaneously trisect a chord and its arc recedes to infinity as the arc shrinks (and fails to exist at all for 5-, 7-, 9-, 11-fold divisions), then examines Jost Bürgi's analytic trisection law (:math:`3x - x^3 = c`, where :math:`c` is the chord of :math:`48^\circ` and :math:`x` the chord of :math:`16^\circ`), presenting Kepler's convergent fixed-point iteration :math:`x_{k+1} = (c + x_k^3)/3` approaching the chord of :math:`16^\circ` from below.
+- **Following Folio** (``0060.rst``): Page 42 (sig. ``F1v``) — opens ``At si non a subtensa``, demonstrating that the very same cubic equation yields two other chords (for :math:`104^\circ` and :math:`136^\circ`, i.e., trisections of :math:`312^\circ` and :math:`408^\circ`), before turning to Pappus and Clavius.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin beside ``Byrgiana Analytica`` (lines 15–20), anchored as ``[#f_0059_byrg]_``: ``Sectionis arcus in partes aliquotas Byrgianae quod sit ingenium.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Misprinted Page Number & Signature (1619 Print)**:
+  - Running header misprints page number ``43`` instead of ``41`` (the following pages run ``42``, ``43``, ``44``, ``45``, ``46``); folio metadata records ``41 [impr. 43]``.
+  - Signature printed at foot center in lowercase italic ``f`` (representing ``F1r``, opening quire F).
+- **Expanded Abbreviations (1619 Print)**:
+  - ``punctũ`` → ``punctum``, ``igŕ`` → ``igitur``, ``n.`` → ``enim``, ``uſq;`` → ``usque``.
+- **Emended 1619 Printer's Typos**:
+  - Line 10: ``eadem & arcum`` → ``eaedem & arcum`` (feminine nominative plural agreeing with ``eductae rectae``).
+  - Line 25: ``quantitates diſcresas`` → ``quantitates discretas`` (``s`` for ``t``).
+  - Line 28: ``ad figeram`` → ``ad figuram`` (``e`` for ``u``).
+  - Line 32: ``partis aliquota de minore`` → ``partis aliquotae de minore`` (dropped ``e``; compare ``partis aeque quotae de majori`` immediately following).
+  - Line 42: ``cabicè multiplicata`` → ``cubice multiplicata`` (``a`` for ``u``).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``alijs`` → ``aliis``, Latin diacritics (``verò``, ``tantò``, ``Multò``, ``cauſâ``, ``arcûs``, ``multùm``, ``à``, ``ſuâ``, ``ſubtenſâ``, ``quàm``, ``parùm``, ``ſcientificè``, ``præcipuè``, ``Byrgianâ``, ``Analyticâ``, ``quâ``, ``copiosè``, ``illìc``, ``quòd``, ``ſemimechanicâ``, ``Geometriâ``, ``ſcientificâ``, ``cùm``, ``eòque``, ``æquè``, ``proximè``, ``eâ``, ``datâ``, ``cubicè``, ``paulò``, ``quæſitâ``, ``continuè``, ``propè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``finitam & centrum`` (completing ``in-`` from ``0058.rst`` as ``infinitam``) and ends complete sentence ``Graduum 16.`` (catchword ``At si``).

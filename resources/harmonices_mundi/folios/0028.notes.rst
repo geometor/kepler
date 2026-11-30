@@ -1,0 +1,39 @@
+Folio 0028 (Page 10, Sig. b1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0027.rst``): Page 9 (sig. ``b1r``, catchword ``XIV``) — closes with Definitio XIII (*Effabilis longitudine*).
+- **Current Folio** (``0028.rst``): Page 10 (running header ``10   De Figurarum Harmon:``, unsigned verso ``b1v``, catchword ``nus ex-``). Presents **Definitio XIV** (Third Degree: *Effabilis potentia* / ``ῥητὴ δυνάμει``), **Definitio XV** (Fourth Degree / first of the *Ineffabiles* ``Ἄλογοι``: Kepler rejects Latin *Irrationales* and Arithmetic *Surdi Numeri*, defining the Medial line ``MESE`` and Medial area ``MESON``; ``.. unit-break:: harmonices_mundi/liber_i/def_15``), and opens **Definitio XVI** (coupling pairs of unequal lines to reach further degrees of knowability; ``.. unit-break:: harmonices_mundi/liber_i/def_16``).
+- **Following Folio** (``0029.rst``): Page 11 (sig. ``b2r``) — opens mid-word ``nus explicata``, completing ``hacte-`` as ``hactenus``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside Def. XV lines 1–4 (anchored at ``Irrationales,`` via ``[#f_irrationale]_``): ``Irrationale quid lati-nis Geome-tris.`` -> ``Irrationale quid latinis Geometris.``
+- Left margin, beside Def. XV lines 6–7 (anchored at ``Numeros surdos,`` via ``[#f_surdi_numeri]_``): ``Surdi Nu-meri.`` -> ``Surdi Numeri.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_15`` before ``XV. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_16`` before ``XVI. Definitio.``.
+  - Note: Both printed marginalia footnotes (``[#f_irrationale]_``, ``[#f_surdi_numeri]_``) belong to the ``def_15`` segment of this folio.
+- **Polytonic Greek**:
+  - Def. XIV: ``ῥητὴ δυνάμει`` (with ``ητ`` ligature) preserved verbatim.
+  - Def. XV: ``Ἄλογοι`` preserved verbatim.
+- **Display Initials & Small Capitals**:
+  - Two-line initials ``T`` + ``Ertius``, ``Q`` + ``Vi``, ``A`` + ``D`` normalized to ``Tertius``, ``Qui``, ``Ad``.
+  - Spaced capitals ``M E S E``, ``M E S E S``, ``M E S O N`` normalized to ``MESE``, ``MESES``, ``MESON``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``com̄en-ſurabiles`` -> ``commensurabiles``, ``incom̄enſurabiles`` -> ``incommensurabiles``, ``interponūt`` -> ``interponunt``, ``n.`` -> ``enim``, ``quæcunq;`` -> ``quaecunque``, ``cōpoſitæ`` -> ``compositae``, ``q̄dem`` -> ``quidem``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ejus`` -> ``eius``, ``cujus`` -> ``cuius``, ``junctæ`` -> ``iunctae``; long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``potentiâ``, ``verò``, ``ſolâ``, ``unà``, ``utràque``, ``à``, ``Hîc``, ``planè``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``plana hacte-`` (catchword ``nus ex-``), joining ``nus explicata`` on ``0029.rst`` as ``hactenus``.

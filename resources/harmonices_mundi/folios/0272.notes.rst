@@ -1,0 +1,34 @@
+Folio 0272 (Page 182, Sig. Z3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0271.rst``): Page 181 (sig. ``Z3r``, catchword ``nem``) — ends mid-word ``sed denotat conditio-``.
+- **Current Folio** (``0272.rst``): Page 182 (running header ``182   DE MOTIBUS PEANETARUM`` [misprint for ``PLANETARUM``], unsigned verso ``Z3v``, catchword ``minatis``). Completes **CAPUT I** (clarifying *ineffabilis* vs. the *divina proportio*, introducing the Small Stellated Dodecahedron / *stella solida* with a prominent woodcut, and tabulating the insphere-to-circumsphere radius ratios: Tetrahedron ``100000 : 33333``, Cubic marriage ``100000 : 57735``, Dodecahedral marriage ``100000 : 79465``, and Stellated Dodecahedron ``100000 : 52573``). Inserts ``.. unit-break:: harmonices_mundi/liber_v/cap_02`` before **CAP. II** (*De cognatione Proportionum Harmonicarum, cum quinque Figuris Regularibus*), outlining the four degrees of kinship between musical ratios and the five regular solids and opening the first degree (face polygon species: 3, 4, 5).
+- **Following Folio** (``0273.rst``): Page 183 (sig. ``Z4r``) — continues mid-word ``minatis ut 1. 3 & 2. 3`` (healing ``no-`` as ``nominatis``) and expounds the first three degrees of kinship.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments (Unextracted Woodcut)
+------------------------------------------
+
+- **Unextracted Woodcut of the Small Stellated Dodecahedron (*stella solida*)**: Large shaded geometric woodcut at left-center of the page depicting Kepler's 12-pointed star polyhedron (*stellated dodecahedron* / ``{5/2, 5}``), with engraved reference letters ``P`` (top apex), ``O`` (upper-left & central horizontal pentagon intersections), and ``P`` (lower interior apex/face), illustrating the *stella solida* formed by extending five adjacent dodecahedral planes to a single point (citing Book II). Not extracted into ``0272.json`` / ``0272.g1.png``; therefore no ``.. picture::`` directive is embedded in ``0272.rst``.
+- **Plain Large Initial ``V``**: Two-line-tall unornamented Roman capital ``V`` opening ``VAria`` at the start of Cap. II.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Running header prints ``DE MOTIBUS PEANETARUM`` (``E`` for ``L`` in ``PLANETARUM``).
+  - Line 14 prints ``Cumſcriptorū`` (missing ``ir``, misprint for ``Circumscriptorum``); expanded nasal macron to ``Cumscriptorum`` and annotated via ``[#f_0272_n1]_``.
+  - Line 15 prints ``qui eſt in Tetraëdro`` (masculine ``qui`` for feminine ``quae`` agreeing with ``proportio``); preserved verbatim and annotated via ``[#f_0272_n2]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 14: ``Cumſcriptorū`` -> ``Cumscriptorum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``VAria`` -> ``Varia``; phonetic diaereses ``Dodecaëdrico``, ``Dodecaëdri``, ``Tetraëdro``, ``Icosaëdri``, ``Tetraëdri``, ``Octaëdri`` preserved verbatim.
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Alijs`` -> ``Aliis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Geometriâ``, ``ideò``, ``divinâ``, ``præterquàm``, ``quòd``, ``Ultimò``, ``potentiâ``, ``tertiâ``, ``planè``, ``potiſſimùm``, ``externâ``, ``ſolùm``, ``cùm``, ``ipsâ``, ``verò``, ``continuè``, ``primò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``nem`` (healing ``conditio-`` from ``0271.rst`` as ``conditionem``) and ends mid-word ``primo no-`` (catchword ``minatis``, healing across ``0273.rst`` as ``nominatis``).

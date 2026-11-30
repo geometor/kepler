@@ -1,0 +1,33 @@
+Folio 0093 (Liber III, Page 3, Sig. A2r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0092.rst``): Liber III, Page 2 (sig. ``A1v``, catchword ``ducan-`` [for ``decan-``]), ending mid-sentence ``quibus utimur hodie vulgo, in``.
+- **Current Folio** (``0093.rst``): Liber III, Page 3 (running header ``HARMONICIS LIB. III.   3``, signed ``A 2``, catchword ``tervallum``). Traces the antiquity of human song back to Jubal in Genesis (identifying Jubal, Jabal, and Tubal-cain with Apollo, Pan, and Vulcan), recounts the legend of :person:`Pythagoras <pythagoras>` at the blacksmith's forge, and summarizes the two-thousand-year Pythagorean attempt to deduce the causes (``τὸ διότι``) of musical consonances from discrete arithmetic ratios (multiples ``1:2``, ``1:3``, ``1:4``; ``2:3`` *Hemiholia*, ``3:4`` *Epitriton*, and their difference ``8:9``).
+- **Following Folio** (``0094.rst``): Liber III, Page 4 (sig. ``A2v``) — opens mid-word ``tervallum Toni``, completing ``in-`` as ``intervallum``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek**: Preserved verbatim from the 1619 print: ``τῷ ὅτι`` (line 28, with circumflex and iota subscript) and ``τὸ διότι`` (line 29).
+- **Authentic 1619 Spelling Preserved**: Line 39–40 prints ``Hemiholi-am;`` (with medial ``h``); preserved verbatim as ``Hemiholiam;`` (earlier secondary transcripts silently normalized to ``Hemioliam``). Similarly ``Cytharae`` (line 10) and ``Tubal-caino`` (line 11) preserved verbatim.
+- **Paragraph Boundaries Corrected**: Lines 3–12 (``Apparet haec antiquitas ... mutuatus.``) form a single undivided paragraph in the 1619 print (no break before ``Nisi fallor``).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``fiſtulaq;`` -> ``fistulaque``, ``Vtcunq;`` -> ``Utcunque``, ``ſonōſq;`` -> ``sonosque``, ``conſonaq;`` -> ``consonaque`` (the semicolon belongs to the ``q;`` contraction, not punctuation).
+  - Standard abbreviation ``sc.`` (*scilicet*) preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``jam`` -> ``iam``, ``Pythagorej`` -> ``Pythagorei``, ``conjunctæ`` -> ``coniunctae``, ``majori`` -> ``maiori``); ``Vtcunq;`` -> ``Utcunque``.
+  - Long-s ``ſ`` and ligature ``æ`` normalized; grave/circumflex accents stripped (``cùm``, ``à``, ``adeò``, ``exactiſſimè``, ``harmonicè``, ``propriè``, ``facilè``, ``exactiùs``, ``totâ``, ``illâ``, ``æquè``, ``paulò``, ``verò``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``deprehenderunt esse in-`` (catchword ``tervallum``), joining ``tervallum Toni`` on ``0094.rst`` as ``intervallum``.

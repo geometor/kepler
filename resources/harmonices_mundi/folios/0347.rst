@@ -1,0 +1,40 @@
+:folio: 0347
+:page: 255
+:signature: Ii4r
+:book: Harmonices Mundi — Appendix
+:section: 06_appendix
+:unit: harmonices_mundi/liber_v/appendix
+:title: Emendanda in Opere (p. 255)
+:language: la
+:kind: body
+:status: ok
+
+EMENDANDA IN OPERE.
+===================
+
+INitio scias, duos libros primos ultimo impressos peculiarem habere seriem foliorum. Numeros igitur hosce corrige. Lib: I. 41. Et lib. III. 50. 63. 112. 156. 161. 206. 212. 228. 229. 236. 237. Reliqua errata sic corrige, Lib. I. f. 2. linea antepenult: undique. Pag. 17. lin. penult: tunc quae
+
+Inter folia 52 & 55, inserentur duo folia cum typis aeneis. Fol. 66. allegetur in margine ad consectar. 29 folium 150, & ad consect. 30. folium 82 libri III.
+
+Libro III. fol. 23. 24. Nota corrigenda sunt ex fol. 103 sequenti. Fol. 25. lin. 17. in partes. Fol. 29. in diagrammate priori Notam ad cyphram 6. ex spacio in subjectam lineam detrude; defectum vero supple ex folio 86.
+
+Fol. 33. 34. 35 Textus ex diversorum temporum schedis collectus, at non satis apte compositus, etsi vera omnia habet, obscuritatem tamen ex confusione distinguendorum, & repetitione propositionum contraxit. Quaestiones distinctae sunt istae. I. An Consonantiae habeant partes, quae ipsae quoque sint consonantiae vel saltem concinna intervalla? Responsio est haec, In consonantiis esse distincta ista; primo proportionem, rem geometricam; deinde proportionis qualitatem, consonantiam ipsam: in quantum igitur sunt ptoportiones [#f_0347_n1]_, excedi unam ab alia, minorem a majori, & sic unam alterius partem esse posse; in quantum vero quaelibet illatum [#f_0347_n2]_ qualitatem consonantiae accepit a figura sua demonstrabili, non accidere ipsis compositionem. Argumenta sunt ista. 1. Species ut species, indivisibilis & una est. 2. Speciem constituit causa sua: at causae inter se sunt distinctae singularum concordantiarum: igitur & ipsae concordantiae contra se sunt distinctae specie; nec potest dissolvi una, ut major, in alias suae speciei, ut partes, sed bene in minores speciei alterius. 3. Si, ut pars multiplicata, auget quantitatem, sic etiam pars consonantiae consona vel concinna, augeret Consonantiam vel concinnitatem totius, non efficeretur tandem ex accumulatione dissonatiae [#f_0347_n3]_ & Inconcinna.
+
+Quaestio II. An consonantiae habeant unam communem mensuram, puta, Tonum, Diesin, Comma &c. Negatur: neque enim ut sunt proportiones: quia sic sunt incommensurabiles, id est commensurabili mensura carentes: neque ut sunt species, quia causis, ex quibus ortae, quibusque definitae, etiam contra se mutuo distinctae sunt. Habet enim quodammodo naturam figurarum: jam vero Trigonus & pentagonus in eodem circulo, longitudines habent laterum incommensurabiles. Denique mensura quidem prior est mensuratis: concinna vero, ut Tonus vel Diesis, &c. posteriora sunt consonantiis. Et nota, consonantiis communes sunt partes istae Tonus Major, Minor, semitonium &c: sed nec omnes omnibus, nec una earum est, quae sola emetiatur consonantias.
+
+Fol. 35. in Diagrammate priori dele Notam post 8, & cyphram 3 juxta 9; pone vero Notam aliam supra 9 in spacio ipsius 8, sequente cyphra 3. In Diagram: secundo, cyphram 4 ex media linea in penimam transfer. Fol. 36. lin. ultim. dele voculam duae. Fol. 41. in tertio diagrammate pro 66 in linea media; scribe 96 in penima. Fol. 45. lin. 12. Tonum minorem pro duto [#f_0347_n4]_. Ibidem in Diagr. e regione VI. exprime 10 transversam. De fol. 47 & 57 vide fol. 103. Fol. 49 scribe h. 79562. Fol. 60. defectum supple ex fol. 233. ejusque Prop: XLIII. Ibid. l. 9. a fine lege Pro 3. 4. est 60. &c. Fol. 77. lin. 3. quadratum de 3. unit: Fol. 82 in margine allegetur consectaria 29 & 30 libri II & propositio 44 libri I. & proxime inferius, propositio 47 ejusdem.
+
+Fol. 111. lin: 21. enim opera jam, lin: 22. facultatis Harmonicae, & com. lin: antepenult: illos se moven: Fol. 113. lin. 31, praecipue. Fol. 118 lin. 32 munitissimum, Fol. 120 lin: 11. insit divin. Fol: 127. lin: 33, quippe species motuum. Fol. 134 lin: ult: Schematibus, quae hinc. Fol: 141. lin: antepenult: planetas) prius innotescit latus: rect. Fol: 143. lin. 6. 7. sunt ista: prius usurpavimus Prop: VI, centrum. Fol. 147 in margine desint signa [#f_0347_signa]_. Fol. 150 ad prop: XV in margine allegetur lib. I. Prop. XLIV, & lib. II. Consec. XXIX.
+
+Fol. 153. lin. 24. adde ista nisi non potest. Eodem ex fundamento etiam sic ratiocinabimur. Aspectus est angulus, quem metitur arcus semicirculo minor: Residuum est majus semicirculo; nullum igitur metitur angulum; nullum aspectum: quare Residuum non consideratur in constitutione aspectuum. At consideratur in constitutione sectionis harmonicae. Non igitur cohaerent inter se, sectio chordae harmonica, quae Residuo utitur, & sectio Zodiaci efficax, quae non utitur. Et sic profliga. Folio 186 inseratur etiam schema ex aere. Fol. 193 in tabella, Saturnus 10759. Fol: 195. in imo tabella pro Saturni lege Mercurii Aphel: 470.. Fol: 198. in tabella, dele diuturni iteratum. & apud literas initiales scribe has Cyphras ``c 1. / f 8.``, ``d 5. / e 24.`` [#f_0347_cyphras]_ deletis quas invenis: item, ♂ Perihelius 38. 1.
+
+Fol. 204. post primum Diagramma lin: 6. lege, nec multo est gravior aphelius Martis. Fol: 211 in tabella ad sinistram e regione d h g d supremorum deest signum ☿. Fol: 212 lin: 3. tensionis. Fol: 217 lin; 19. lege 7100. 7950. Fol: 223, linea 31 potestate: Fol: 226 lege XXIX Prop. Fol: 233 Propos: XLII. lege 54. 125. Fol: 234 lege Prop. XLIV. & in custode, XLV. Prop: Fol: 238. in margine politia.
+
+Reliqua menda quae in nonnullis exemplaribus occurrent, lector seipso facile corriget.
+
+.. [#f_0347_n1] *Nota diplomatica (1619, p. 255)*: The 1619 Linz print has the compositor typo ``ptoportiones`` (for ``proportiones``); preserved verbatim.
+.. [#f_0347_n2] *Nota diplomatica (1619, p. 255)*: The 1619 Linz print reads ``illatum`` (for ``illarum``); preserved verbatim.
+.. [#f_0347_n3] *Nota diplomatica (1619, p. 255)*: The 1619 Linz print reads ``dissonatiae`` (omitting ``n``, for ``dissonantiae``); preserved verbatim.
+.. [#f_0347_n4] *Nota diplomatica (1619, p. 255)*: The 1619 Linz print prints ``pro duto`` (for ``pro duro``); preserved verbatim.
+.. [#f_0347_signa] *Nota diplomatica (1619, p. 255)*: Following ``desint signa``, the 1619 Linz print inserts Kepler's custom aspect glyphs for Quintilis (72°, five-terminal hooked cross) and Biquintilis (144°, five-pointed pentagram).
+.. [#f_0347_cyphras] *Nota diplomatica (1619, p. 255)*: Printed as two stacked horizontal-rule fractions side by side: ``c 1.`` over ``f 8.`` and ``d 5.`` over ``e 24.``.

@@ -1,0 +1,45 @@
+Folio 0265 (Page 175, Sig. Y4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0264.rst``): Page 174 (sig. ``Y3v``, catchword ``pore``) — ends mid-word ``motuum tem-``.
+- **Current Folio** (``0265.rst``): Page 175 (running header ``HARMONICIS LIB. IV.   175``, unsigned recto ``Y4r``, catchword ``Satis``). Completes the explanation of astrological *Directiones*; rejects astrological predictions of death or lifespan (assigning death solely to bodily matter and sin, while promising a possible future commentary on Giovanni Pico della Mirandola's *Disputationes*, citing *De Stella Nova* fol. 43 and *Tertius Interveniens* Num. 65 ff.); compares the continuous, unmarked Zodiacal circle of the Earth-soul with the horizon-punctuated natal circle (*Horoscopus*) of the human vital faculty; and grounds the medical doctrine of critical days (*doctrina Crisium*, citing *Tertius Interveniens* Num. 70 ff.) in lunar squares and oppositions to the Moon's longitude at the onset of illness.
+- **Following Folio** (``0266.rst``): Page 176 (sig. ``Y4v``) — opens ``Satis in praesentia dictum esto,`` and concludes Liber IV (*Finis Libri IV.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 6–10 (anchored at ``Quicquid`` via ``[#f_0265_m1]_``): ``An vitæ lon gitudo aut mortis an-nus ex aſtris prædici poſ ſit.`` -> ``An vitae longitudo aut mortis annus ex astris praedici possit.``
+- Right margin, beside lines 11–13 (anchored at ``stimulus`` via ``[#f_0265_m2]_``): ``Quid dire-ctio phyſi-cè.`` -> ``Quid directio physice.``
+- Right margin, beside lines 14–15 (anchored after ``Mortis formae:`` via ``[#f_0265_m3]_``): ``Mortis cau ſæ genuinæ`` -> ``Mortis causae genuinae`` (no terminal period in 1619).
+- Right margin, beside lines 24–28 (anchored at ``Nunc`` via ``[#f_0265_m4]_``): ``Ratio & vis Horoſcopi ſeu gradus aſcendentis in Geneſi.`` -> ``Ratio & vis Horoscopi seu gradus ascendentis in Genesi.``
+- Right margin, beside lines 33–34 (anchored after ``Telluri quidem,`` via ``[#f_0265_m5]_``): ``Mundi Ge-neſis.`` -> ``Mundi Genesis.``
+- Right margin, beside lines 38–40 (anchored at ``Adeoque`` via ``[#f_0265_m6]_``): ``Criſium fundamen-tum.`` -> ``Crisium fundamentum.``
+- Right margin, beside lines 41–42 (anchored after ``seu actio`` via ``[#f_0265_m7]_``): ``Quid mor-bus.`` -> ``Quid morbus.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 1 begins mid-word ``pore`` (healing ``tem-`` from p. 174 / fol. ``0264`` as ``tempore``).
+  - Line 2 prints ``ſenſili`` (``sensili``, not ``sensibili`` as in ``cap_07/la.rst``).
+  - Line 15 prints ``adque perniciem detorquet:`` (preposition ``ad`` + enclitic ``-que``, governing accusative ``perniciem``; the earlier draft corrupted this to ``atque``).
+  - Line 20 prints ``& ſeq: ;`` (abbreviation colon followed by clause semicolon) and line 21 prints ``Joh: Pici`` (with colon).
+  - Line 34 prints Renaissance spelling ``ſpacium`` (``spacium``, not ``spatium``); preserved verbatim.
+  - Line 47 prints ``Num 70.`` (no period after ``Num``); preserved verbatim.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 20 prints ``in Tertio inveniente`` (omitting ``-ter-`` from Kepler's treatise title *Tertio interveniente*, printed correctly on line 47); preserved verbatim and annotated via ``[#f_0265_n1]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 29: ``Characterē`` -> ``Characterem``.
+  - Standard scholarly abbreviations retained: ``fol.``, ``Num.`` / ``Num``, ``seq:``, ``Joh:``, ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``præludijs`` -> ``praeludiis``, ``medijs`` -> ``mediis``, ``neceſſarijs`` -> ``necessariis``, ``initij`` -> ``initii``, ``principij`` -> ``principii``), and Latin grave/circumflex diacritics (``obſervatâ``, ``mundanâ``, ``à``, ``potiſſimùm``, ``tutelâ``, ``Aſtrologiâ``, ``conciſè``, ``nimiùm``, ``ſtellâ``, ``fortè``, ``causâ``, ``quòd``, ``cùm``, ``nunquàm``, ``verò``, ``Adeòque``, ``è``, ``accuratè``, marginal ``phyſicè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``pore`` (healing ``tem-`` from ``0264.rst`` as ``tempore``) and ends cleanly at paragraph end ``& sequentibus.`` (catchword ``Satis``).

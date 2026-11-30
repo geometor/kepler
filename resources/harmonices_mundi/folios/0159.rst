@@ -1,0 +1,45 @@
+:folio: 0159
+:page: 69
+:signature: I3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 69)
+:language: la
+:kind: body
+:status: ok
+
+In Octava *♮* quia non licet conflare duo semitonia loco secundo, per legem *9.* nec deinceps ordinare, per *2.* distribuenda igitur sunt in tonos sic, ut solitarium stet vel primo, vel secundo loco.
+
+Quod si primo loco : sequetur, ut alterum solitarium stet vel quarto loco, quod rejicitur lege tertia, vel sexto, & quatuor toni inferiori loco octavae deinceps sequentur contra legem quartam. Quare semitonium ordinandum est loco secundo, ut hinc existat species
+
+VI\. Sexta. *SL. S. SD. SL. SL. S. SD.* [#f_0159_staves1]_
+
+VI\. In Octava *C.* pro duplici situ possibili semitonii dantur duae distributiones : prima coincidit cum 6. *LS. S. DS. LS. LS. S. DS.*
+
+VII\. altera est numero Septima *LS. SD. S. LS. LS. SD. S.*
+
+De octavae *ce* forma una dictum est paulo antea, altera coincidit cum sequenti.
+
+VIII\. *S. SD. SL. SL. S. SD. SL.*
+
+In Octava *d.* pro triplici situ semitonii in imo Tetrachordo, dantur tres species, Octava *S. DS. LS. LS. S. DS. LS.*
+
+IX\. Nona. *SD. S. LS. LS. SD. S. LS.*
+
+X\. Decima. *SD. SL. S. LS. SD. SL. S.*
+
+In Octava *de* nulla concinna distributio fieri potest : exularet enim primis tribus locis semitonium, quod est contra legem octavam prioris C.
+
+In Octava *e.* rursum triplex situs semitonii possibilis in tribus imis locis, tres dat species, quarum
+
+XI\. Undecima. *S. LS. LS. SD. S. LS. SD.* [#f_0159_staves2]_
+
+XII\. Duodecima. *SL. S. LS. SD. SL. S. SD.*
+
+XIII\. Tredecima. *SL. SL. S. SD. SL. S. SD.* est eadem, cum sequentis forma priori.
+
+XIII\. In Octava *f.* semitonium habet unicum situm loco tertio, quare una existit species, sc: eadem tredecima biformis *LS. LS. S. DS. LS. S. DS.* vel *SD. S.*
+
+.. [#f_0159_staves1] *Nota diplomatica (1619, p. 69)*: To the left of Species ``VI.`` (*♮* and *C*), ``VII.``, ``VIII.``, ``IX.``, and ``X.`` stand six unextracted 5-line bass-clef musical staves illustrating each ascending octave species.
+.. [#f_0159_staves2] *Nota diplomatica (1619, p. 69)*: To the left of Species ``XI.``, ``XII.``, and both ``XIII.`` staves (*e* and *f*, the latter showing a ``vel`` upper-tetrachord variant after a barline) stand four unextracted 5-line bass-clef musical staves.

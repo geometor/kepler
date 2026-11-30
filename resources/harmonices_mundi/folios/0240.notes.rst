@@ -1,0 +1,42 @@
+Folio 0240 (Page 149bis [p. 150], Sig. T3v) — Transcription & Diplomatic Notes
+==============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0239.rst``): Page 149 (sig. ``T3r``, catchword ``quæ-``) — ends mid-sentence inside **Propositio XIV**: ``*...circuli arcus,*``.
+- **Current Folio** (``0240.rst``): Page ``149bis`` (actual page 150, erroneously paginated ``149`` in the running header ``149   DE CONFIGURATIONIBUS`` before resuming ``151`` on fol. 0241; unsigned verso ``T3v``, catchword ``com-``). Completes **Propositio XIV**, presents **Propositio XV** (borderline configurations of 24° from the 15-gon and 18° from the 20-gon, ending **Caput V**), inserts ``.. unit-break:: harmonices_mundi/liber_iv/cap_06``, and opens **CAPUT VI** (*Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero & causis ejus*), ending mid-sentence ``inter Aspectus & inter caetera``.
+- **Following Folio** (``0241.rst``): Page 151 (sig. ``T4r``) — opens ``commenta, vere vanitates Astrologicas:``, continuing **Caput VI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- No body marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initials**: Two-line roman capital ``S`` + small capital ``U`` (``SUnt``) opening **Propositio XV**, and ``Q`` + ``V`` (``QVibus``) opening **CAPUT VI**. No woodcuts or diagrams on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Pagination Misprint**:
+  - The 1619 Linz running header repeats page number ``149`` from fol. 0239 (omitting ``150``; fol. 0241 resumes with ``151``); recorded as ``:page: 149bis`` per ``structure_map.json``.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 19 prints ``Ccongruentiæ`` (doubled ``Cc`` for ``Congruentiae``); preserved verbatim and annotated via ``[#f_0240_ccongruentiae]_``.
+  - Lines 26–28 open ``(sic ut in cavos angulos...`` without printing a closing parenthesis after ``angulus Trigoni ;``; preserved verbatim and annotated via ``[#f_0240_paren]_``.
+  - Line 30 omits the terminal full stop after ``primigenijs`` at the close of Caput V; annotated via ``[#f_0240_noperiod]_``.
+- **1619 Readings Verified Against Scan**:
+  - Lines 17 and 19 both clearly print ``hæc`` (feminine nominative, vs. erroneous ``hac`` in secondary editions); restored and annotated via ``[#f_0240_haec]_``.
+  - Lines 22–30 (``Multas habent hæ figuræ stellas... ipsis suis primigenijs``) are set in **roman** (not italic) type in the 1619 print; restored as roman text here.
+  - Line 23 prints ``Gr. 48. Gr. 96. Gr. 112. Gr. 156. Gr. 168.`` verbatim as set in 1619.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Enclitic ``-q;`` -> ``-que``: ``inq;`` -> ``inque`` (line 3), ``cuiq;`` -> ``cuique`` (line 10).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-caps and capitals: ``SUnt`` -> ``Sunt``, ``CAPVT VI.`` -> ``CAPUT VI.``, ``QVibus`` -> ``Quibus``.
+  - Initial italic ``v`` -> ``u``: ``vt`` -> ``ut`` (lines 5, 12, 17).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``primigenijs`` -> ``primigeniis``, ``ijs`` -> ``iis``, ``alij`` -> ``alii``), and Latin grave/circumflex diacritics (``verò``, ``impropriè``, ``eâdem``, ``formâ``, ``Congruentiâ``, ``planè``, ``cùm``, ``stellâ``, ``novâ``) normalized.
+- **Unit Boundary**: Inserts ``.. unit-break:: harmonices_mundi/liber_iv/cap_06`` directly before ``CAPUT VI.``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``*quaeque suos, intercipiant...*`` continuing ``0239.rst``; ends mid-sentence ``inter Aspectus & inter caetera`` (catchword ``com-``).

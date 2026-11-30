@@ -1,0 +1,40 @@
+Folio 0250 (Page 160, Sig. V4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0249.rst``): Page 159 (sig. ``V4r``, catchword ``inter-``) — ends mid-sentence ``At inter configurationes,``.
+- **Current Folio** (``0250.rst``): Page 160 (running header ``160   DE CONFIGURATIONIBUS``, unsigned verso ``V4v``, catchword ``querer,``). Contrasts continuous corporeal alterations with the discrete, momentary stimuli of harmonic aspects (likened to line vs. Number), deduces that the aspect-perceiving soul must reside inside the Earth itself (against :person:`Aristotle <aristotle>` and with Rodolphus Agricola on terrestrial exhalations), compares the Earth's temperamental responsiveness to an ox or elephant rather than a dog, and opens the biological analogy between animal bodies and the globe of the Earth. Ends mid-word ``ut eandem ulterius prose-``.
+- **Following Folio** (``0251.rst``): Page 161 (sig. ``X1r``) — opens mid-word ``querer, comparans etiam corpora Animantum cum corpore Terrae:``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside lines 2–3 (anchored after ``Aspectuum;`` via ``[#f_0250_m1]_``): ``Non ſunt naturales.`` -> ``Non sunt naturales.``
+- Left margin, beside lines 13–14 (anchored at ``Quae`` via ``[#f_0250_m2]_``): ``Sed Anima-les.`` -> ``Sed Animales.``
+- Left margin, beside lines 18–19 (anchored at ``Quae`` via ``[#f_0250_m3]_``): ``Anima in terra.``
+- Left margin, beside lines 21–22 (anchored after ``Planetarum;`` via ``[#f_0250_m4]_``): ``Vide fol. 134. 143.``
+- Left margin, beside line 23 (anchored at ``planetae ipsi`` via ``[#f_0250_m5]_``): ``Fol. 133.``
+- Left margin, beside line 25 (anchored at ``praescriptum`` via ``[#f_0250_m6]_``): ``Fol. 131.``
+- Left margin, beside lines 28–30 (anchored at ``sit vapor`` via ``[#f_0250_m7]_``): ``Materia tempeſta-tum ex Ter-ra ſurgit.`` -> ``Materia tempestatum ex Terra surgit.``
+- Left margin, beside line 34 (anchored at ``superficie`` via ``[#f_0250_m8]_``): ``Fol. 133.``
+- Left margin, beside lines 36–37 (anchored at ``alicujus`` via ``[#f_0250_m9]_``): ``Terra ani-mal.`` -> ``Terra animal.``
+- Left margin, beside lines 39–41 (anchored at ``Hic`` via ``[#f_0250_m10]_``): ``fol. 155. Aſpectus ſæ-pè irriti.`` -> ``fol. 155. Aspectus saepe irriti.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 47 ends mid-word ``ut eandem ulterius proſe-`` (catchword ``querer,``); the earlier draft shifted ``prosequerer,`` entirely onto p. 161. Preserved with trailing hyphen ``prose-`` so ``folio_assemble.py`` heals ``prosequerer,`` cleanly across ``0250`` -> ``0251``.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 31 prints ``prorijs`` (omitting the second ``p`` of ``propriis``); preserved verbatim as ``proriis`` and annotated via ``[#f_0250_n1]_``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``perijt`` -> ``periit``, ``ij`` -> ``ii``, ``radij`` -> ``radii``, ``prorijs`` -> ``proriis``, ``pluvijs`` -> ``pluviis``), diaeresis ``aërem`` -> ``aerem``, and Latin grave/circumflex diacritics (``parùm``, ``primùm``, ``causâ``, ``eòusque``, ``diminutâ``, ``illâ``, ``vulgò``, ``nullâ``, ``verò``, ``potiſſimùm``, ``Cùm``, ``mutuò``, ``longiſſimè``, ``hîc``, ``terrâ``, ``Cùmque``, ``æquè``, ``latè``, ``imò``, ``adeò``, ``tantummodò``, ``valdè``, ``quòd``, ``tantòque``, ``cùm``, ``ulteriùs``, marginal ``ſæpè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``interque sonorum intervalla`` (continuing ``At inter configurationes,`` from ``0249.rst``) and ends mid-word ``ut eandem ulterius prose-`` (catchword ``querer,``), continuing into ``querer, comparans etiam`` on ``0251.rst``.

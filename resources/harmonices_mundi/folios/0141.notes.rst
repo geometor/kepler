@@ -1,0 +1,42 @@
+Folio 0141 (Page 51, Sig. G2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0140.rst``): Page 50 [impr. 47] (sig. ``G1v``) — concludes Caput VIII and opens Caput IX on modern staff notation, ending mid-sentence ``octo sonorum`` (catchword ``in``).
+- **Current Folio** (``0141.rst``): Page 51 (running header ``HARMONICIS LIB. III.   51``, shoulder heading ``CAP. IX.``, printed signature ``G 2`` [``G2r``], catchword ``Scalae``). Explains why clef letters (*Claves*) are needed to distinguish hard/soft genera and major/minor tones (where solmization syllables *Ut, Re, Mi* fall short), connects *Claves* to keyboard keys (*Claviarium*, German *das Clavier*, *Clavichordium*) and organ tablature (*Tabulatura*), notes that only *F, G, C* (on lines) and *B* (also in spaces) are written on the staff, and traces the paleographic evolution of the ladder-shaped C-clef from a broad-nibbed pen stroke.
+- **Following Folio** (``0142.rst``): Page 52 (sig. ``G2v``) — continues mid-sentence ``Scalae Musicae notaverit, ubi ponebatur.`` (completing ``quasi principium``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. IX.``
+- Right margin, beside paragraph 3 lines 1–3 (anchored at ``scribi solita,`` via ``[#f_0141_m1]_``): ``Tabulatu-ra, ſeu dia-grammata.`` -> ``Tabulatura, seu diagrammata.``
+- Right margin, beside paragraph 5 lines 2–4 (anchored at ``pictum :`` via ``[#f_0141_m2]_``): ``Unde ſig-num`` followed by a printed hollow double-bar woodcut **C-clef glyph** (resembling a miniature ladder).
+
+Graphics & Ornaments
+--------------------
+
+- **Six Unextracted Woodcut C-Clef Paleographic Glyphs** (1 in the right margin beside paragraph 5 lines 2–4, and 5 inline within paragraph 5 lines 6–11):
+  1. Right margin beside ``Unde signum``: finished hollow C-clef glyph.
+  2. Inline after ``calamo sic``: square C made of one thin vertical spine and two thick horizontal bars.
+  3. Inline after ``ultra cornua, sic``: square C with the vertical spine extending above and below the bars.
+  4. Inline after ``duxerunt sic``: extended spine closed at the right with short parallel strokes.
+  5. Inline after ``totumque signum tale``: twin parallel vertical rails connected by solid crossbars.
+  6. Inline after ``fit cavum, sic``: hollow twin-rail C-clef shaped like a ladder (*scala*).
+  Not extracted into ``0141.json``; represented inline by bracketed editorial placeholders ``*[figura ...]*``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored 1619 Verb ``scribi solita``**: Paragraph 3, line 1 clearly prints ``pro Organiſtis ſcribi ſolita`` ("accustomed to be written for organists"); restored verbatim (secondary text previously substituted ``fieri solita``).
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Paragraph 5, line 10 prints ``hiatu claami fit cavum`` (transposition for ``calami``); preserved verbatim and annotated via ``[#f_0141_claami]_``.
+- **German Fraktur Typeface**: Paragraph 2, line 4 prints ``das Clavier`` in German Fraktur/blackletter type; rendered in italic ``*das Clavier*`` here.
+- **Expanded Contractions, Nasal Macrons & Suspension Glyphs (1619 Print)**:
+  - ``utroq;`` -> ``utroque``, ``conſtaretq;`` -> ``constaretque``, ``Tonorū`` -> ``Tonorum``, ``diagrammatib⁹`` -> ``diagrammatibus``, ``utcunq;`` -> ``utcunque``, ``plectriſq;`` -> ``plectrisque``, ``pictū`` -> ``pictum``, ``pleræq;`` -> ``pleraeque``, ``itaq;`` -> ``itaque``, ``utrinq;`` -> ``utrinque``, ``duxerūt`` -> ``duxerunt``, ``tandē`` -> ``tandem``, ``totumq;`` -> ``totumque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` and e-caudata ``ę`` -> ``ae`` (``certę`` -> ``certae``), ``ij`` -> ``ii`` (``ſemitonij`` -> ``semitonii``, ``ordinarij`` -> ``ordinarii``, ``ij`` -> ``ii``, ``ijs`` -> ``iis``, ``manubrijs`` / ``Manubrijs`` -> ``manubriis`` / ``Manubriis``), and Latin grave/circumflex diacritics (``verò``, ``fuêre``, ``à``, ``minimè``, ``quòd``, ``jucundè``, ``Primùm``, ``cùm``, ``compendioſâ``, ``ſcripturâ``) normalized.
+  - Preserved ``Iam`` (paragraph 5, line 7) and 1619 italics on ``*Ut, Re, Mi,*``, ``*F. G. C.*``, ``*B.*``, ``*C.*``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``indices;`` (continuing ``0140.rst``) and ends mid-sentence ``quasi principium`` (catchword ``Scalae``), joining ``Scalae Musicae`` on ``0142.rst``.

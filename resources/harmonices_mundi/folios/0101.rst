@@ -1,0 +1,30 @@
+:folio: 0101
+:page: 11
+:signature: B2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III Caput I (p. 11)
+:language: la
+:kind: body
+:status: ok
+
+**AXIOMA I.**
+
+Diameter circuli, & latera figurarum Radicalium lib. I. explicatarum, quae propriam habent demonstrationem, determinant partem circuli, consonantem cum toto circulo.
+
+*Quomodo circulus tendi possit, ut sonitum edat, & quomodo affigendus cavo corpori, ut resonantia existat, vel ab uno signo, ut totus sonet, vel a duobus, ut partes; id longum hic erit explicare; sic tamen exordiendum fuit, quia non tantum de cantu agitur, qui est harmonia cum sonis concreta, sed etiam subintelligi debet intervallum abstractum a sonis. Quod cantum attinet, sufficit chordam in rectum extensam sic dividi posse, ut dividitur, cum est in circulum contorta, a latere figurae inscriptilis.*
+
+**Corollarium.**
+
+Consonantiae infinitae sunt, quia figurae demonstrabiles infinitae. *Nondum autem est tempus dicendi de concordantiarum delectu, qui sese non profert valde porro. Pythagorei hic in numeris suis, ut causis, quaesiverunt metas magnitudinis intervallorum consonorum, quas solus humanus auditus illis figit, qui non est infinitae potentiae. Est igitur illa coarctatio numeri concordantiarum Harmonicis intervallis abstractis tantum accidentaria, non vero causalis. Ipsi etiam hodierni Musici metas Pythagoricas egrediuntur; ut de Harmoniis coelestibus iam taceam.*
+
+**AXIOMA II.**
+
+Quo gradu lateris demonstratio distat a primo; eodem gradu & partis circuli, per latus rescissae, consonantia cum toto circulo, recedit ab unisoni consonantia perfectissima: seu quae sors est figurae, cuius est latus, inter figuras caeteras; eadem sors est consonantiae illius, inter caeteras.
+
+*Hoc axioma inferius usurpabitur ad delectum concordantiarum habendum, causa suavitatis.*
+
+**AXIOMA III.**
+
+Latera Figurarum Regularium Stellarumque indemonstrabilia, determinant partem circuli, dissonantem a toto circulo; sic etiam latus figurae demonstrabile quidem, sed non per se, nec demonstratione propria. Vel pro defectu demonstrationis propriae, accerse ex Lib. II. defectum congruentiae: utroque modo excluditur Quindecangulum,

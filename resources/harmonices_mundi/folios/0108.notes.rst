@@ -1,0 +1,31 @@
+Folio 0108 (Liber III, Page 18, Sig. C1v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0107.rst``): Liber III, Page 17 (sig. ``C1r``, catchword ``li pun-``), ending mid-word ``duobus circu-*``.
+- **Current Folio** (``0108.rst``): Liber III, Page 18 (running header ``18   De Proportionibus``, unsigned verso ``C1v``, catchword ``erit``). Completes **PROPOSITIO I.** (explaining why the octave/half-string sounds "identical by opposition," rejecting the claim that octave identity derives from the seven-step diatonic scale, and deferring nomenclature to Caput V), presents **PROPOSITIO II.** (continuous proportions other than the double — such as triple ``9``, quintuple ``25``, sextuple ``36``, decuple ``100`` — yield dissonances), and opens **PROPOSITIO III.** (strings in continuous double proportion all sound identical consonances, though at remoter degrees).
+- **Following Folio** (``0109.rst``): Liber III, Page 19 (sig. ``C2r``) — opens ``*erit tertiae, quartae...*`` (continuing ``eadem``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Word Join (Start)**: Opens mid-word ``*li punctis terminata``, completing ``duobus circu-*`` from ``0107.rst`` as ``circuli``.
+- **1619 Print Reading Preserved**:
+  - Proof of Prop. III, line 1 prints ``ut toti⁹ circulus`` (``totius circulus``, using the ``-us`` ligature ``⁹``, likely a compositor's slip for ``totus circulus``); preserved verbatim as ``totius``.
+- **Expanded Renaissance Contractions & Typography (1619 Print)**:
+  - ``neq;`` -> ``neque``, ``toti⁹`` -> ``totius``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u`` (``vt`` -> ``ut``); ``j`` -> ``i`` (``major`` -> ``maior``, ``majorem`` -> ``maiorem``, ``majore`` -> ``maiore``, ``alij`` -> ``alii``, ``hujus`` -> ``huius``, ``ejus`` -> ``eius``, ``Jam`` -> ``Iam``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary (End)**: Ends mid-sentence ``eadem*`` (catchword ``erit``), continuing the italicized proof of Prop. III on ``0109.rst``.

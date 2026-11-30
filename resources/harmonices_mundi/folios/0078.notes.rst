@@ -1,0 +1,26 @@
+Folio 0078 (Tab. Y–Aa, Copperplate II) — Transcription & Diplomatic Notes
+=========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0077.png``): Blank verso of preceding copperplate leaf (classified ``blank`` in ``structure_map.json``).
+- **Current Folio** (``0078.rst``): Unnumbered, unsigned engraved copperplate leaf (*Tabula aenea II*, designated for ``fol. 53v`` / pp. 53–54, bound in the scanned copy after ``0076``). Contains three celebrated star-congruence engravings bearing engraved labels ``Y`` (top left: mixed octagonal star + squares + octagons rosette), ``Z`` (top right: decagon crowned by ten pentagons and outer ring of ten pentagrams), and ``Aa`` (lower two-thirds: Kepler's monumental fivefold non-periodic tiling of pentagons, decagons, pentagrams, and joined double-decagon *monstra*, directly anticipating Roger Penrose's 1974 aperiodic tilings).
+- **Following Folio** (``0079.rst``): Copperplate III (``Bb``–``Ll``), printed on the facing/next leaf.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (engraved copperplate sheet bearing only the engraved figure letters ``Y``, ``Z``, and ``Aa``).
+
+Graphics & Calibration
+----------------------
+
+- **Plate Manifest** (``0078.json``): Extracted plate ``0078.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0078.g1.svg``, embedded via ``.. container:: kepler-plate-pair``.
+- **Assigned Unit**: Routed to ``harmonices_mundi/liber_ii/figura_aa`` in ``structure_map.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Engraved Labels Verified**: ``Y`` (centered inside the octagonal star), ``Z`` (script-swash uppercase ``Z`` centered inside the decagon), and ``Aa`` (upright Roman ``Aa`` centered inside the topmost full decagon of the large fivefold tessellation) visually verified directly on ``0078.png``. Note the slight engraved tick/correction line inside the upper double-decagon *monstrum* immediately beneath ``Aa`` on the 1619 copperplate.
+- **Editorial Key**: Summarizes the three engraved figures in concise Latin tied to Prop. XIX Cases 5–6 (pp. 52, 55).

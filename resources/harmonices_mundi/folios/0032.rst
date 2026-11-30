@@ -1,0 +1,25 @@
+:folio: 0032
+:page: 14
+:signature: b3v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_24
+:title: Liber I Prop. XXIV & Def. XXV (p. 14)
+:language: la
+:kind: body
+:status: ok
+
+*Binominis & Apotome ; demonstratur ad eundem modum, ad quem 33. decimi est demonstrata, tantum ut pro duabus ῥηταῖς δυνάμει μόνον, adhibeantur ῥηταὶ μήκει, & ubi vox μέσον occurrit, ῥητὸν ponatur : & ultimo comparetur Definitio Binominis & Apotomes.*
+
+*Quod autem ex compositione & abstractione Binominis & Apotomes, duos requisitos Effectus praestantium, fiat rursum Effabilis ; sic patet. Cum enim summa quadratorum sit Effabilis, & rectangulum Effabile; compositarum igitur in unum, quadratum constabit ex utriusque quadrato, & duobus rectangulis communibus, ex duabus sc. partibus Effabilibus : quare & totum quadratum Effabile erit : igitur & linea composita, potens illud quadratum. Sit Binominis λμ eius quandum κο, sit & apotome λθ, eius quadrum θκ, & sint θκ, κο, iuncta simul Effabilia, sit & Rectangulum ex θλ, λμ, effabile, talium autem duo κμ, κξ complent quadratum totius θμ compositae, quod quadratum est θο.*
+
+*De abstractione probatur in hunc modum. Si enim composita ex θλ, μλ, id est θμ, est effabilis, erit & dimidia θπ Effabilis, tanquam maius Nomen, & πλ Minus nomen, & altera dimidia πμ; aufer ab ea μσ aequalem ipsi θλ, erit & residua πσ Effabilis, & tota λσ, sc. dupla ipsius πσ. At πσ est residua post ablationem Apotomes μσ, a Binomine λμ. Residuum ergo fit Effabile.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_25
+
+XXV. Definitio.
+---------------
+
+Igitur ex secunda biga sexti gradus Num. XVIII. praemisso, linearum inter se plane incommensurabilium, quibus summa quadratorum est Effabilis, Rectangulum Meson ; compositione nascitur MIZON, seu MAIOR dicta ; abstractione ELASSON, seu MINOR, Ex tertia, ubi summa quadratorum est Meson, Rectangulum Effabile, quae componendo nascitur, nomen habet POTENS EFFABILE ET MESON, quae abstrahendo, FACIENS CUM EFFABILI MESON TOTUM. Denique ex quarta biga septimi gradus, Num: XIX. praemissa, ubi uterque Effectus sit Meson ; componendo fit POTENS BINA MEDIA, abstrahendo FACIENS CUM MESO MESON TOTUM,
+
+Et ecce Originem duodecim specierum Euclidearum, earumque Numeri causas. Nam ad remotiores, quae vel summam quadratorum, vel Rectangulum commune, vel utrumque, proferunt ultra Effabilia & Mesa, in ignobiliores species, non censuit :person:`Euclides <euclid>` sibi progrediendum esse.

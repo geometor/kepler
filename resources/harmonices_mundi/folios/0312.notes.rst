@@ -1,0 +1,34 @@
+Folio 0312 (Page 220, Sig. Ee2v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0311.rst``): Page 219 (sig. ``Ee2r``, catchword ``XIV. Pro-``) — ends *XIII. Propositio.*
+- **Current Folio** (``0312.rst``): Page 220 (running header ``220   DE MOTIBUS PLANETARUM``, unsigned verso ``Ee2v``, catchword ``majo`` [for ``major``]). Proves **XIV. Propositio.** (Mars's proper motion-ratio must exceed ``3:4`` and equal roughly ``18:25``, since subtracting Jupiter's ``5:6`` from the ``3:5`` combined range of ``5:24`` and ``1:8`` leaves ``18:25``) and begins the proof of **XV. Propositio.** (assigning the converging harmonies ``2:3``, ``5:8``, and ``3:5`` to Mars–Earth, Earth–Venus, and Venus–Mercury respectively, demonstrating first why the Octahedron between Venus and Mercury must take ``3:5`` rather than ``1:2``).
+- **Following Folio** (``0313.rst``): Page 221 (sig. ``Ee3r``) — opens ``*major ex tribus,`` completing *XV. Propositio.* and proving *XVI–XVII. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside *XIV. Propositio.* heading: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``M`` and ``I`` open *XIV. Propositio.* and *XV. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Last line of p. 220 ends ``minor 3. 5. quae ut`` (catchword ``majo``); the earlier draft placed ``quae ut`` onto p. 221 / ``0313``.
+  - Line 4 prints ``Auffer`` (double ``f``, alongside ``aufer`` on lines 6 and 7), ``3. 24.`` (period), and line 31 prints ``per. XII.`` (period after ``per``); preserved verbatim.
+  - Line 22 prints ``per VII.`` (authorial/printer reference slip for Prop. ``VIII``); preserved verbatim.
+  - Proof prints ``Iovi`` / ``Iovis`` with capital ``I`` in *XIV* and *XV*.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - *XV. Propositio.* proof, line 15: ``proportionem nter ſuos orbes`` (dropped initial ``i`` for ``inter``); preserved verbatim and annotated via ``[#f_0312_n1]_``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``MOtuum`` -> ``Motuum``, ``INter`` -> ``Inter``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii`` 4x, ``Harmonijs`` -> ``Harmoniis``), and Latin grave/circumflex diacritics (``quàm``, ``præcisè``, ``à``, ``ſuprà``, ``ſummâ``, ``ergò``, ``proximè``, ``quòd``, ``verò``, ``facilè``, ``adeòque``, ``planè``, ``Ablatâ``, ``Harmoniâ``, ``abſumptâ``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **XIV. Propositio.** and ends mid-clause ``3. 5. quae ut`` (catchword ``majo``, continuing ``major ex tribus,`` on p. 221 / ``0313.rst``).

@@ -1,0 +1,22 @@
+:folio: 0244
+:page: 154
+:signature: V1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_06
+:title: Liber IV cap_06 (p. 154)
+:language: la
+:kind: body
+:status: ok
+
+pe quod non tantum est insufficiens, sed etiam veritati e diametro contrarium. Nullus enim aspectus proprie respondet ulli concordantiae minori, praeterquam Oppositus Concordantiae Diapason, sed respondent singuli concordantiis majoribus, minorum sociis, ex triga sectionis uniuscujusque. Nimirum Aspectus quidem definiuntur Segmentis circuli iisdem quibus & majores concordantiae: minores vero concordantiae, circuli Residuis. Verbi causa, Trigonus aspectus non respondet concordantiae Diapente: sed Diapason Epidiapente: Quadratus non respondet Diatessaron, sed Disdiapason; Quintilis non Tertiae durae, sed compositae ex hac & ex Disdiapason; Sextilis non Tertiae molli, sed Disdiapason epidiapente: Biquintilis non Sextae durae, ut supra opinabamur, sed compositae ex Tertia dura & ex Diapason: Sesquadrus non Sextae molli, sed compositae ex Diatessaron & ex Diapason: ut patet ex eadem utrinque proportione partis ad Totum:
+
+[#f_0244_m1]_ In hac igitur correspondentia nullus occurreret finis aspectuum; cum majores concordantiae infinitae sint: & qui hac sola causa nituntur, ex qua stabiliant Semiquadrum Aspectum, quia nimirum ille respondet concordantiae Trisdiapason; excusationem nullam habent, quin & Decilem recipiant & Tridecilem, & Vigintilem, & plurimos alios, quos tamen rejiciunt; respondent enim & hi suis concordantiis majoribus, quae toties accumulant unam Octavam ulterius, quoties divisio circuli duplicat numerum portionum.
+
+[#f_0244_m2]_ Quid igitur est illud, quod metam ponit numero Aspectuum? & cur nullus Semiquadratus vel Octilis, nullus Decilis vel Tridecilis, nisi tantum post principia, introducitur? cur Sesquadrus Musica cognatione nobilitatus vel omittitur vel vilis habetur, Semisextus in Musica peregrinus non inseritur tantum, sed & inter primos ostentatur? Quia non Musica format Aspectus, sed Geometria utrumque genus; aliis tamen legibus illam, aliis hos. Est enim & Harmonicum in Musica, & efficax in Meteoris, quicquid est a figura nobili, quae singularia aliqua habet in Geometria privilegia. Sed sunt diversae veluti gentes, Meteorologia & Musica, ex eadem patria Geometria oriundae, quarum altera, hoc est, proportiones Harmonicae lib. III. patriam quidem circulum fatebantur, eique suam originem ferebant acceptam, non minus quam hic Aspectus; sed tamen illae egressae velut ex circulo, coloniam propriam deduxerunt, suisque legibus degentes sese propagarunt: [#f_0244_m3]_ Aspectus intra circulum patriam suam manentes, legibus non aliis utuntur, quam quas circuli rotunditas ipsis praescribit, desumptas ex figuris planis Regularibus Congruis & circulo inscriptis.
+
+Nam in Musica septemviratus ille sectionum constituitur ex Matrimoniis certis, accensitis etiam foeminis. Verbi causa; subtensa tribus Octavis, seu stella Octangularis, ex civibus quidem est in Geometria & classe figurarum regularium; at praecipuae nobilitatis non est: In Musica vero, arcus ejus, (tres Octavae circuli) locum est nactus, quia natus est ex connubio, quo plebeia foemina, cui nomen est Residuum (sc. tres Quartae circuli) juncta erat Patricio (parti sc. Quartae circuli): cujus nobilitas in Geometria est ex Tetragono. Nam ex hac matre (tribus
+
+.. [#f_0244_m1] *Marginalis (1619, p. 154)*: 3. Verus responsus majorum concordantiarum cum Aspectibus, non format numerum eorum.
+.. [#f_0244_m2] *Marginalis (1619, p. 154)*: Hinc corrige Libro de stella nova, cap. IX. fol. 38 & 40. quippe ex hoc libro, quem ibi fol. 41. vides promissum. Hinc etiam supple in meo Tertio interveniente numerum LIX. sub finem.
+.. [#f_0244_m3] *Marginalis (1619, p. 154)*: 4. Praecipua causa ad formandos aspectus, est Congruentia Figurarum.

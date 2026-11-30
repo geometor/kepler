@@ -1,0 +1,41 @@
+Folio 0145 (Page 55, Sig. G4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0144.rst``): Page 54 (sig. ``G3v``, catchword ``CAPUT X.``) — closes Liber III Chapter IX with three musical staves comparing *Systema naturale* against rejected transpositions.
+- **Current Folio** (``0145.rst``): Page 55 (running header ``HARMONICIS LIB. III.   55``, unsigned recto ``G4r``, catchword ``quodam-``). Opens **Liber III, Caput X** (*De Tetrachordis & usu syllabarum, Ut, re, mi, fa, sol, la.*), contrasting ancient conjunct (*Synemmena*) and disjunct (*Diezeugmena*) tetrachords, explaining the classical threefold placement of the semitone in a perfect fourth, and introducing Kepler's sixfold classification arising from the distinction between major and minor tones.
+- **Following Folio** (``0146.rst``): Page 56 (sig. ``G4v``) — opens ``quodammodo simile in dispositione intervallorum elementarium.``, completing the sentence from the bottom of p. 55 and presenting the six-row tetrachord table.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside the wrapped bottom column (anchored at ``sex fiunt`` via ``[#f_0145_lineola]_``): ``Brevi lineo-la ſemitoni um ſigna-tur medio-cri Ton⁹ mi nor, Longi-uſcula ma-jor.`` -> ``Brevi lineola semitonium signatur, mediocri Tonus minor, Longiuscula major.`` (explaining the three-bar interval symbols printed beside forms ``I.``–``VI.``).
+
+Graphics & Ornaments
+--------------------
+
+- **``0145.g1``** (``0145.g1.png`` + ``0145.g1.svg``, registered in ``0145.json``, bbox ``[144, 1424, 1441, 225]``): 5-line bass-clef musical staff divided into two sections headed ``Tetrachorda Synemmena.`` (4 ascending notes | 4 ascending notes sharing the middle pitch) and ``Tetrachorda Diezeugmena.`` (4 ascending notes | 4 ascending notes separated by a tone). Embedded via ``.. container:: kepler-plate-pair``.
+- **Unextracted Musical Staff #2 (middle of page, below paragraph 2)**: Single 5-line bass-clef staff divided by two barlines into three 4-note ascending tetrachords captioned beneath: ``Ton. Ton. Sem.`` | ``Ton. Sem. Ton.`` | ``Sem. Ton. Ton.``. Not registered in ``0145.json``; documented via ``[#f_0145_staff2]_`` without referencing a non-existent graphic file.
+- **Unextracted Musical Staff #3 (bottom-left, wrapped by prose on the right)**: Two-system 5-line bass-clef staff displaying the six Keplerian tetrachord forms labeled ``I.``, ``II.``, ``III.`` (upper system) and ``IV.``, ``V.``, ``VI.`` (lower system), each paired with three stacked horizontal length bars signifying major tone, minor tone, and semitone as glossed in the right margin. Not registered in ``0145.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Paragraph 1, line 4 prints ``cum graviſſimo intrà`` (misprint for ``infrà``); preserved as ``intra [#f_0145_intra]_``.
+  - Paragraph 2, line 4 prints ``nam 4. 5. & 5. 5.`` (misprint for ``5. 6.``, minor third); preserved as ``4. 5. & 5. 5. [#f_0145_55]_``.
+- **Restored Omission Relative to Legacy ``la.rst``**:
+  - Bottom wrapped column clearly prints ``habemus etiam Na-turæ quoddam ſuf-fragiū``; ``quoddam`` is faithfully restored.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``idq;`` -> ``idque``, ``itaq;`` -> ``itaque``, ``pleræq;`` -> ``pleraeque``.
+  - ``Syneṁena`` -> ``Synemmena``, ``intervallū`` -> ``intervallum``, ``unū`` -> ``unum``, ``Diapaſō`` -> ``Diapason``, ``ſuffragiū`` -> ``suffragium``, ``diſtinguēda`` -> ``distinguenda``, ``nā`` -> ``nam``.
+  - ``-us`` suspension ``⁹``: ``ſuperi⁹`` -> ``superius``, marginal ``Ton⁹`` -> ``Tonus``.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*) preserved as ``sc.``.
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V`` -> ``U``: ``CAPVT`` -> ``CAPUT``, ``Vt`` -> ``Ut``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``concordantijs`` -> ``concordantiis``); Latin grave/circumflex diacritics stripped (``diverſimodè``, ``intrà``, ``ſuprà``, ``Diheptà``, ``verè``, ``verò``, ``à``, ``conſonantiâ``).
+  - Blackletter/Fraktur ``h`` representing *b durum* (B-natural) in ``G. A. ♮. c.`` normalized to ``♮`` consistent with Book III musical notation.
+  - Polytonic Greek ``ἀντίφωνον`` (printed with Renaissance ``τι`` ligature) preserved verbatim.
+- **Cross-Folio Boundary**: Ends mid-sentence ``nam superius est inferiori`` (catchword ``quodam-`` below the column, not part of the main line), joining ``quodammodo simile`` on ``0146.rst``.

@@ -1,0 +1,20 @@
+{
+  "folio": "0086",
+  "section": "liber_ii_prop_28",
+  "title": "Harmonices Mundi — liber_ii/prop_28 (fol. 0086)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0086.g1.png",
+      "svg_file": "0086.g1.svg",
+      "bbox": [
+        304,
+        1120,
+        768,
+        1300
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, p. 62, fol. 0086): Archimedean solids Nos. 8–13."
+    }
+  ]
+}

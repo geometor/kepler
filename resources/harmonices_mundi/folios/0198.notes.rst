@@ -1,0 +1,36 @@
+Folio 0198 (Page 108, Sig. O2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0197.rst``): Page 107 (sig. ``O2r``, catchword ``Caput I.``) — closes the Liber IV *Praeambulum* and table of chapters.
+- **Current Folio** (``0198.rst``): Page 108 (running header ``108   De Configurationibus``, unsigned verso ``O2v``, catchword ``figu-``). Opens **Liber IV, Caput I** (*De essentia Proportionum harmonicarum tam sensilium, quam Intellectualium*) with a two-line Roman initial ``D``, dividing Harmony into *Harmonia sensilis* (manifold in its subjects) and *Harmonia secreta & pura* (one and the same in each species), and enumerating the four requisites for sensible Harmony: (1) two quantified sensible terms of the same genus, (2) a comparing Soul, (3) inward reception, and (4) a fitting proportion. Ends mid-word ``con-``.
+- **Following Folio** (``0199.rst``): Page 109 (sig. ``O3r``) — opens mid-word ``figurationum?`` (healing ``con-`` -> ``configurationum?``) and demonstrates that Harmony belongs to the category of Relation and requires a comparing Soul.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 14–15 (anchored at ``a divisione incipiendum erit.`` via ``[#f_divisio_harmoniarum]_``): ``Divisio Har-moniarum.`` -> ``Divisio Harmoniarum.``
+- Left margin, beside lines 28–29 (anchored at ``sensiles harmonias`` via ``[#f_harmoniae_sensiles]_``): ``Harmoniæ ſenſiles.`` -> ``Harmoniae sensiles.``
+- Left margin, beside lines 34–37 (anchored at ``Aliud enim est sonus, aliud ordo certus`` via ``[#f_requiri_ordinem]_``): ``Ad Eſſe Har-moniarum requiri Or-dinem.`` -> ``Ad Esse Harmoniarum requiri Ordinem.``
+
+Graphics & Ornaments
+--------------------
+
+- **Two-Line Roman Display Initial ``D``**: Plain two-line serif capital ``D`` opening ``DE Harmoniarum essentia``; no woodcut ornament.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Correction Over Earlier Draft ``cap_01/la.rst``**:
+  - Line 38 prints ``non cauſa ſit⁹ in aliquo loco phyſico, nec cauſâ temporis, ſed cauſa acuminis & gravitatis.`` (``causa situs``, "by reason of position", parallel to ``causa temporis`` and ``causa acuminis & gravitatis``); the earlier draft had misread ``cauſa ſit⁹`` as ``causatum``.
+  - Recovered all three printed left-margin notes omitted from the earlier draft.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``clari⁹`` -> ``clarius``, ``omnib⁹`` -> ``omnibus``, ``reb⁹`` -> ``rebus``, ``ſenſilib⁹`` -> ``sensilibus``, ``ſon⁹`` -> ``sonus``, ``ſit⁹`` -> ``situs``.
+  - ``exq̄rere`` -> ``exquirere``, ``incip̄e`` -> ``incipere``, ``com̄ēdatur`` -> ``commendatur``, ``p̄ſenti`` -> ``praesenti``, ``n.`` -> ``enim`` (lines 6, 36), ``ſpecierū`` -> ``specierum``, ``eòq;`` -> ``eoque``, ``ſpecioſiſſimorū dogmatū`` -> ``speciosissimorum dogmatum``, ``ortumq;`` -> ``ortumque``, ``utroq;`` -> ``utroque``, ``quodq;`` -> ``quodque``, ``concurrūt`` -> ``concurrunt``, ``q̄`` -> ``quae`` (line 32), ``q̄nam`` -> ``quaenam`` (line 43).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT I.`` -> ``CAPUT I.``, ``DE`` -> ``De``, ``Harmonijs`` -> ``Harmoniis``, ``alijs`` -> ``aliis``, ``radijs`` -> ``radiis``.
+  - Small-caps ``Eꜱꜱᴇ`` -> ``ESSE``.
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized; grave/circumflex accents stripped (``primùm``, ``crebrò``, ``ſubſiſtentiâ``, ``philoſophiâ``, ``eòq;``, ``Moſaicâ``, ``firmâ``, ``clariùs``, ``à``, ``purâ``, ``quàm``, ``cauſâ``, ``duplâ``, ``mathematicâ``).
+- **Cross-Folio Boundary**: Ends mid-word ``con-`` (catchword ``figu-``) for automatic healing with ``figurationum?`` on ``0199.rst``.

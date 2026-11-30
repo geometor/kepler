@@ -1,0 +1,39 @@
+Folio 0180 (Page 90, Sig. M1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0179.rst``): Page 89 (sig. ``M1r``, catchword ``cerum``) — ends mid-word ``hominem pro-``.
+- **Current Folio** (``0180.rst``): Page 90 (running header ``90   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``M1v``, catchword ``dent``). Completes Section **II.** analyzing young Cyrus's judgment of the two tunics (geometric fit vs. arithmetic ownership vs. harmonic compensated exchange), presents Section **III.** on the three species of justice (:person:`Aristotle's <aristotle>` commutative and distributive justice plus Bodin's harmonic third species, compared by Kepler to ``2:3:5`` and to Themis's three daughters ``Εὐνομίαν, ἐπιείκειαν, εἰρήνην``), and launches Section **IV.** on marriage laws (*Leges connubiales*) mixing patricians and wealthy plebeians. Ends mid-sentence ``ad honores aditu, virtuti``.
+- **Following Folio** (``0181.rst``): Page 91 (sig. ``M2r``) — opens ``dent operam ; denique Reip. ipsi,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 2–3 (anchored at ``conspicatus esset,`` via ``[#f_iudicium_cyri]_``): ``Judicium Cyri pueri.`` -> ``Iudicium Cyri pueri.``
+- Left margin, beside lines 20–21 (anchored at ``iustitia,`` via ``[#f_iustitiae_species]_``): ``Juſtitiæ ſpe-cies.`` -> ``Iustitiae species.``
+- Left margin, beside lines 35–36 (anchored at ``Leges connubiorum,`` via ``[#f_leges_connubiales]_``): ``Leges con-nubiales.`` -> ``Leges connubiales.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 30 prints ``nec Geometria progressio`` (missing ``c`` for ``Geometrica``); preserved verbatim and annotated via ``[#f_geometria]_``.
+- **Polytonic Greek Verified Against 1619 Scan**:
+  - Line 32 preserves the three daughters of Themis verbatim: ``Εὐνομίαν, ἐπιείκειαν, εἰρήνην`` (noting the 17th-century Greek ``ει`` and ``ην`` ligatures).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``cuiq;`` -> ``cuique`` (lines 2, 3, 9), ``utriq;`` -> ``utrique`` (lines 7, 12, 44), ``utrùmq;`` / ``utrumq;`` -> ``utrumque`` (lines 8, 25, 41–42), ``itaq;`` -> ``itaque`` (line 9), ``utraq;`` -> ``utraque`` (lines 10, 23), ``utriusq;`` -> ``utriusque`` (line 13), ``utramq;`` -> ``utramque`` (line 28).
+  - Line 24 prints a period in place of a line-end hyphen in ``ſem.`` / ``per`` (``semper``); joined silently within the paragraph.
+  - Standard abbreviation ``Reipub.`` (printed with raised dot ``Reipub·``, line 42) retained as ``Reipub.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``fœminæ`` -> ``foeminae``), ``Vt`` -> ``Ut`` (line 29).
+  - ``juxtà`` -> ``iuxta``, ``injunctum`` -> ``iniunctum``, ``justitia`` / ``justitiæ`` / ``justi`` -> ``iustitia`` / ``iustitiae`` / ``iusti``, ``ejus`` -> ``eius``, ``alijs`` -> ``aliis``, ``Patricij`` / ``Patricijs`` -> ``Patricii`` / ``Patriciis``, ``jubeantur`` -> ``iubeantur``, ``plebeij`` / ``plebejas`` / ``Plebejis`` -> ``plebeii`` / ``plebeias`` / ``Plebeiis``, ``jus`` -> ``ius``, ``hujus`` -> ``huius``.
+  - Preserved Keplerian spellings ``precio`` (line 24), ``quadamtenus`` (lines 25–26).
+  - Latin diacritics stripped (``curtâ``, ``tunicâ``, ``laxâ``, ``optimè``, ``Hîc``, ``hîc``, ``quàm``, ``verò``, ``Cùm``, ``benè``, ``promiscuè``, ``formâ``, ``Verùm``).
+  - Tagged ``Aristotele`` with ``:person:`Aristotele <aristotle>```.

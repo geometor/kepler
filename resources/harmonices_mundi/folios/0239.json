@@ -1,0 +1,20 @@
+{
+  "folio": "0239",
+  "section": "liber_iv_cap_05",
+  "title": "Harmonices Mundi — liber_iv/cap_05 (fol. 0239)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0239.g1.png",
+      "svg_file": "0239.g1.svg",
+      "bbox": [
+        80,
+        384,
+        867,
+        2464
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. IV, p. 149, fol. 0239): Decagon/Pentagram and Octagon/Octagram aspect congruences."
+    }
+  ]
+}

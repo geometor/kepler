@@ -1,0 +1,30 @@
+Folio 0064 (Page 46, Sig. F3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0063.rst``): Page 45 (sig. ``F3r``) — ends mid-sentence ``at illae figurationibus contra se`` (catchword ``distin-``).
+- **Current Folio** (``0064.rst``): Page 46 (running header ``46   DE FIGURARUM HARMON.``, unsigned verso ``F3v``, catchword ``Joann``). Concludes **Proposition XLIX** (proving why only two genera of proper demonstrations arise—characteristic numbers ``12`` [Trigon + Tetragon] and ``20`` or ``10`` [Pentagon + Tetragon]—and explicitly linking them forward to Book III's distinction of musical genera), then introduces ``.. unit-break:: harmonices_mundi/liber_i/comparatio_50`` and presents the entire closing ranking **L. Comparatio Figurarum seu divisionum circuli**, ordering the knowable regular polygons first by side rationality (diameter → hexagon → square & triangle → dodecagon & decagon → pentagon & octagon, with the Divine Proportion elevating the pentagon family), and second by area rationality (square :math:`\frac{1}{2} d^2` and dodecagon :math:`\frac{3}{4} d^2` expressible; triangle, hexagon, and octagon medial *Mesôn*; pentagon and decagon areas still unnamed), concluding with ``FINIS Libri I.``.
+- **Following Folio** (``0065.rst``): Page 47 (sig. ``F4r``) — opens *Harmonices Mundi Liber II* (matching catchword ``Joann`` for *Joannis Keppleri...*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- Ornamental 2-line Roman drop-cap ``P`` in ``PRimas`` at the opening of ``L. Comparatio Figurarum``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_49`` → ``comparatio_50``)**: First two paragraphs complete ``harmonices_mundi/liber_i/prop_49``; ``.. unit-break:: harmonices_mundi/liber_i/comparatio_50`` marks the boundary immediately before ``L. Comparatio Figurarum`` and its subtitle ``*seu divisionum circuli.*``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``quadamten9`` → ``quadamtenus``, ``eorumq́;`` → ``eorumque``, ``n.`` → ``enim`` (lines 21 and 25), ``ineffabilib9`` → ``ineffabilibus``, ``potẽtiâ`` → ``potentia``, ``ſc.`` → ``scilicet``, ``q̃dem`` → ``quidem``, ``ſuccedũt`` → ``succedunt``, ``ej9`` → ``ejus``, ``Octãgularis`` → ``Octangularis``, ``Quinquãgulo`` → ``Quinquangulo``, ``cõmunicantem`` → ``communicantem``, ``undiq́;`` → ``undique``, ``ejuſq́;`` → ``ejusque``, ``inſup̄`` → ``insuper``, ``q̃`` → ``quam`` (lines 34 and 36), ``circumferẽtiam`` → ``circumferentiam``, ``obtinẽt`` → ``obtinent``, ``Dodecagon9`` → ``Dodecagonus`` (lines 37 and 40), ``qⁱ`` → ``qui`` (line 37), ``habẽt`` → ``habent`` (lines 37 and 43), ``qⁱppe`` → ``quippe``, ``itaq́;`` → ``itaque``, ``Pẽtagoni`` → ``Pentagoni``.
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, Latin diacritics (``adeò``, ``continuè``, ``verò``, ``infrà``, ``ſolâ``, ``potentiâ``, ``quartâ``, ``Mîzon`` → ``Mizon``, ``quòd``, ``immediatè``, ``ſuâ``, ``ſtellâ``, ``planè``, ``eximiâ``, ``prærogativâ``) normalized.
+  - Preserved Greek genitive plural ``Mesôn`` (μέσων, line 43), Renaissance spelling ``quadamtenus`` (line 6), ``quasi totas`` (line 4), ``libr. III`` (line 15), and ``nulla dum`` (line 43).
+- **Cross-Folio Boundary**: Opens mid-sentence ``distinguantur, adeo,`` (completing ``contra se`` from ``0063.rst``) and closes Book I with ``*FINIS Libri I.*`` (catchword ``Joann`` anticipating Liber II on ``0065.rst``).

@@ -1,0 +1,27 @@
+Folio 0033 (Page 15, Sig. B4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0032.rst``): Page 14 — closes **Def. XXV** (*Origin of the twelve Euclidean species*, catchword ``XXVI.``).
+- **Current Folio** (``0033.rst``): Page 15 (running header ``DEMONSTRATIONE. LIB. I.   15``, unsigned fourth leaf ``B4r``, catchword ``nitunt``). Opens **XXVI. Definitio & Comparatio.** introducing the proportional (extreme and mean) section, comparing its epistemological nobility with the *Mese* (4th degree, Def. XV) and Euclid VI.30 / II.11.
+- **Following Folio** (``0034.rst``): Page 16 — opens ``nituntur proportione sua`` (continuing ``hujus vero partes`` mid-sentence), names the *sectio secundum Extrema & Medium* / *Divina Proportio*, and begins **XXVII. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography & Drop-Cap**:
+  - Heading ``XXVI. Definitio & Comparatio.`` in large Roman display type; body opens with large display ``S`` + small-cap ``V`` (``S`` + ``VFficere`` → ``Sufficere``).
+- **1619 Print Reading Preserved**:
+  - Line 36–37 prints ``sc. sesquintu- / plum ejus`` (a 1619 typographic slip conflating *sesquiquartum* [5/4] and *quintuplum*; cf. p. 16 l. 27 ``sesquiquartum propositae``, since $\sqrt{\frac{5}{4}a^2} - \frac{1}{2}a$ yields the major segment). Preserved diplomatically as ``sesquintuplum`` in ``0033.rst`` and rendered mathematically as "five-fourths" in the English translation.
+  - Line 41 closes paragraph 4 with a colon (``gradui quarto:``), preserved diplomatically.
+- **Orthographic Regularizations & Expansions**:
+  - Long ``ſ`` → ``s``, ligatures ``æ``/``œ`` → ``ae``/``oe``, ``ij`` → ``ii`` (``alijs`` → ``aliis``, ``ijs`` → ``iis``), Latin grave/circumflex diacritics stripped (``imò``, ``laxè``, ``nullâ``, ``impositâ``, ``Quòd``, ``certâ``, ``factâ``, ``operâ``, ``solâ``, ``potentiâ``, ``missâ``, ``verò``, ``è``, ``hîc``, ``propositâ``, ``quâ``, ``ablatâ``, ``additâ``, ``ipsâ``, ``compositâ``).
+  - Contractions expanded: ``minorē`` → ``minorem`` (l. 25), ``interq;`` → ``interque`` (l. 26), ``quamcunq;`` → ``quamcunque`` (l. 42).
+- **Cross-Folio Continuity**: Ends mid-sentence ``hujus vero partes`` (catchword ``nitunt``), joining ``nituntur proportione sua`` on ``0034.rst``.

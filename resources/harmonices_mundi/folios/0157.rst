@@ -1,0 +1,193 @@
+:folio: 0157
+:page: 67
+:signature: I2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 67)
+:language: la
+:kind: body
+:status: ok
+
+ralis diversa, seu hodierno vocabulo Claves aliae atque aliae, quas consequitur necessario diversa altitudo, respectu systematis naturalis, quod a *G* incipit ; & per illam diversus etiam situs semitonii, quod est vel tertio vel penimo vel imo loco Octavae. Nam quod attinet altitudinem ipsam, absolute consideratam, illa per se nihil mutat speciem cantus, cum eadem species vel alte possit intonari vel humiliter. Neque astringimur ad hoc, ut Tonorum reliquorum dimidiam partem sumamus cum :person:`Ptolemaeo <ptolemy>` profundiorem Systemate *G* principali & Naturali, dimidiam altiorem. Possumus enim vel omnes altiores, vel omnes humiliores sumere, cum idem utrinque sequatur Ordo Concinnorum, tunc nimirum, si Systema duplicis octavae naturaliter compositum, incipiat a clavi *G*. At si partem humiliores, partem altiores faciamus cum :person:`Ptolemaeo <ptolemy>` ; Systema naturale sic erit componendum, ut infra Diapente addamus, supra Diatessaron ; & sic Systema compositum duplicis Octavae incipiet a *C*. [#f_0157_staff]_
+
+Tertio denique datur in Systematibus sic constitutis, electio duarum Medietatum Harmonicarum, in quas colliment τονὴ & πεττεία, partes cantus ; seu quod eodem redit, datur situs Tetrachordi vel summo vel imo loco Octavae, vel in medio duarum Tertiarum.
+
+Hujus igitur diversitatis causa, subjungendum hic ante omnia ex Capite XI. concinnatum Rete quadratum ex duodecim Ordinibus intervallorum duodecim minimorum Naturalium : non quidem ideo, ut cum Aristroxeno [#f_0157_aristoxeno]_ secundum numerum illorum totidem Tonos faciamus, incipientes unumquemque uno tali minimo intervallo altius : sed ut his minimis in usualia concinna contractis, appareat, utrum nova aliqua species Octavae ab unoquolibet minimorum incipere possit.
+
+*Rete intervallorum in Systematibus, pro indagandis Tonorum diversis speciebus.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0157.g1.png
+      :alt: Archival 1619 12x12 modal rotation matrix Rete intervallorum in Systematibus (Harmonices Mundi Book III, p. 67, fol. 0157)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
+
+   .. picture:: 0157.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Rete intervallorum in Systematibus 12x12 matrix (Harmonices Mundi Book III, p. 67, fol. 0157)
+      :caption: Vectorisatio calibrata (0157.g1.svg): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
+
+.. list-table:: Rete intervallorum (Supra -> Infra; Ordines I–XII)
+   :header-rows: 1
+
+   * - I\. (*G*)
+     - II\. (*Ge*)
+     - III\. (*A*)
+     - IV\. (*b*)
+     - V\. (*♮*)
+     - VI\. (*c*)
+     - VII\. (*ce*)
+     - VIII\. (*d*)
+     - IX\. (*de*)
+     - X\. (*e*)
+     - XI\. (*f*)
+     - XII\. (*fe*)
+   * - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+   * - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+   * - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+   * - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+   * - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+   * - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+   * - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+   * - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+   * - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+   * - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+     - *S*
+   * - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *L*
+   * - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+     - *S*
+     - *D*
+     - *S*
+     - *L*
+     - *S*
+
+Nota *S* esse Semitonium. *D.* Diesin *L.* Limma.
+
+.. [#f_0157_staff] *Nota diplomatica (1619, p. 67)*: Wrapped to the right of lines 10–16 stands an unextracted 10-line double musical staff comparing the double-octave span starting from *G* versus the Ptolemaic span starting from *C* (adding a fifth below and a fourth above).
+.. [#f_0157_aristoxeno] *Nota diplomatica (1619, p. 67)*: The 1619 Linz print reads ``Ariſtroxeno`` (printer's slip for ``Aristoxeno``).

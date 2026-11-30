@@ -1,0 +1,19 @@
+:folio: 0344
+:page: 252
+:signature: Ii2v
+:book: Harmonices Mundi — Appendix
+:section: 06_appendix
+:unit: harmonices_mundi/liber_v/appendix
+:title: Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 252)
+:language: la
+:kind: body
+:status: ok
+
+Medici Oxoniensis, qui librum ab hinc anno de Microcosmo & Macrocosmo editum Harmonicis contemplationibus implevit, mentionem in meo opere Harmonico ne omitterem: sed ostenderem lectori paucis, quibus in rebus inter me & illum conveniret, quibus vicissim dissideremus.
+
+Igitur [#f_0344_m1]_ author ille duos tomos est pollicitus, quorum unus de Macrocosmo inscriptus jam lucem videt, alter de Microcosmo adhuc expectatur. Prior tomus tractatus duos complexus, distinctis etiam temporibus prodiit; nam primum tractatum de Mundo triplici, post nundinas Francofurtenses autumnales anni 1617, alterum de Artibus, quas naturae Mundanae Simias appellat, Paschalibus nundinis anni sequentis 1618 vidi. In altero igitur tractatu inter artes collocavit & Musicam, complexus materiam libri mei tertii quadamtenus: in priore vero tractatu, qui septem libris absolvitur, tertium librum destinavit Musicae Mundanae, titulum eundem usurpans, quem ego toti meo operi praefixi: materiam vero libri mei IV & V attigit. Igitur ab ejus Musica artificiali faciamus initium. Tradit illam libris VII: in quorum primo recenset authores, & nomenclaturas, & vim in Animos hominum. De authoribus seu historia inventionis ego nihil, vel certe pauca, quippe meum intentum est, rerum naturalium causas aperire: Nomenclaturas necessarias complexus sum in definitionibus meis passim; superfluas omisi. De vi Musices in Animis ago lib. III cap: XV, & libro IV passim. In secundo author res ipsas aggreditur, quas dicit Intervalla & Tempora. Rursum ego de Temporibus seu longitudine vel brevitate sonorum nihil admodum dixi; sunt enim arbitrariae, nec indigent inquisitione causarum. Intervalla quaedam appellat simplicia, quae mihi sunt Concinna minima dissona, Tonus major, minor, semitonium; diesis: alia vult esse ex his composita, quae ego Consonantias appello. Atqui sententiam hanc veterum, quod consonantiae componantur ex intervallis minoribus tanquam natura prioribus, ego refutavi expresse capite IV mei libri III, ostenso, quod minora e contrario oriantur ex consonis sese majoribus. Tertio libro explicat systema seu scalam Musicam, quae praecipua pars est mei libri III, a cap: IV usque ad IX.
+Reliqui quatuor authoris libri praxin habent, quam ego ne attingo quidem. Nam in IV de mensura tactus, ejusque modis variis, & valore Notarum per eos, praecipit, de quo ego paucula lib. III cap: XV & lib: IV cap. III. In V habet praecepta compositoria cantus figurati, quam artem ego non profiteor. In VI excurrit etiam ad varia instrumenta Musica, de quibus ego ne cogitavi quidem. In VII denique novum instrumentum ipse aperit. In his igitur 4 postremis ille sic a me differt, ut Practicus a Theoretico: nam pro eo quod ipse instrumenta tradit, ego rerum seu consonantiarum causas inquiro; & pro eo quod ipse docet componere melos plurium vocum: ego demonstrationes mathematicas concinno plerorumque, quae naturaliter insunt in cantu tam Chorali quam Figurato. Propterea etiam in ipsius opere plurimae sunt picturae; in meo, diagrammata mathematica literis instructa. Videas etiam, ipsum plurimum delectari rerum aenigmatibus tenebrosis, cum ego res ipsas obscuritate involutas in lucem intellectus proferre nitar. Illud quidem familiare est Chymicis, Hermeticis, Paracelsistis; hoc proprium habent Mathematici.
+
+Adeoque etiam libris II & III, ubi eandem mecum tractat materiam, hoc discriminis est inter nos; quod quae ipse transsumit a veteribus; ego e rerum Natura eruo & ab ipsis fundamentis constituo: ipse, quae accepit, ea confusa (propter
+
+.. [#f_0344_m1] *Marginalis Kepleri (1619, p. 252)*: De Musica Mundana D. Roberti Flud. Medici Oxoniensis.

@@ -1,0 +1,34 @@
+:folio: 0154
+:page: 64
+:signature: H4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_13
+:title: Liber III cap_13 (p. 64)
+:language: la
+:kind: body
+:status: ok
+
+Sunt igitur hoc secundo sensu inconcinna & vetita intervalla, his ut praecipuis legibus comprehensa.
+
+I\. Diesis ante vel post semitonium regulariter non canitur. [#f_0154_staves]_
+
+II\. Duo semitonia licet deinceps ordinentur in ordine minimorum intervallorum Capitis VII. non possunt tamen tribus sonis deinceps cani, sed debent cum duobus aliis elementis in duos tonos coalescere.
+
+III\. Duo semitonia intra complexum unius quartae vel quintae, quae sit imo loco sceleti octavae, ordinarie non canuntur. Nam efficeretur, ut vox ordine quarta vel quinta, non consonaret cum prima, neque perfecte neque imperfecte, itaque non esset quarta vel quinta vere.
+
+IV\. Quatuor toni deinceps non canuntur, nisi in suprema Octavae parte, quando coloris & varietatis causa, mutatur sceleton ; non igitur ordinarie. [#f_0154_law4]_
+
+V\. Septima & omnia dissona supra octavam, sonis post radicem deinceps ordinatis non canuntur ordinarie ; nisi praecedens habeat quodammodo rationem finis, sequens rationem novi initii.
+
+VI\. Sextas, etsi consonae, rarius admittimus, & tantum minores. [#f_0154_law6]_
+
+VII\. Tetrachorda duo unius octavae, non existente eodem loco semitonii in eorum utroque, rarius canuntur ; scilicet coloris causa, aut Syncopationum (de quibus capite XVI.) neque tamen libertas est mera locandi semitonii, restringitur enim ad eum locum quem admittit Genus Cantus.
+
+VIII\. Affine est hoc, quod tres Toni deinceps imo loco octavae non canuntur ; at superius admittuntur legibus jam dictis.
+
+IX\. Duo semitonia in unum tonum naturaliter non conflantur, licet sit parvum in auditu discrimen ; ut si octava incipiat ab *E.* inter *ce. de.* fieret enim intervallum 225. 256. ex compositione quod naturaliter est inconcinnum, vide Cap. IV.
+
+.. [#f_0154_staves] *Nota diplomatica (1619, p. 64)*: All nine melodic laws on p. 64 are illustrated in the 1619 print by unextracted 5-line musical staves (wrapped beside Laws I–VI and IX, and full-width beneath Laws VII and VIII).
+.. [#f_0154_law4] *Nota diplomatica (1619, p. 64)*: The unextracted musical staff beside Law IV is captioned beneath ``T. T. Tó. Tó.``.
+.. [#f_0154_law6] *Nota diplomatica (1619, p. 64)*: The unextracted musical staff beside Law VI is captioned beneath ``In me transierunt.`` (Orlande de Lassus's minor-sixth motet opening).

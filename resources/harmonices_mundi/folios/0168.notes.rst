@@ -1,0 +1,37 @@
+Folio 0168 (Page 78, Sig. K3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0167.rst``): Page 77 (sig. ``K3r``, catchword ``Nunc``) — closes the Fibonacci and semitone analysis of the *Durum* and *Molle* genera on *G*.
+- **Current Folio** (``0168.rst``): Page 78 (running header ``78   DE PROPORTIONIBUS``, left-margin running chapter mark ``CAP. XV.``, unsigned verso ``K3v``, catchword ``E contra-``). Extends the analysis of semitone placement across all eight Ecclesiastical Modes (arguing that Modes VII & VIII correspond to the ancients' martial *Lydian*, Modes III & IV to the lamenting *Phrygian*, and Modes I & II to the balanced *Dorian* described by Vincenzo Galilei, while distinguishing plagal descent from Dorian nature), then opens observation ``IX.`` on the affective power of pure vs. adulterine consonances, noting that Modes I, VII, and VIII on *G* enjoy perfect consonances.
+- **Following Folio** (``0169.rst``): Page 79 (sig. ``K4r``) — opens ``E contrario, Quintus & Sextus,``, contrasting the adulterine consonances of Modes III–VI and classifying all eight modes by pitch-height and affect in section ``X.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 1: ``CAP. XV.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Paragraph 5, line 7 prints ``ſervata cuiq; ſex⁹ ſeu generis proprietate`` -> ``servata cuique sexus seu generis proprietate`` (dative ``cuique``; legacy ``la.rst`` altered to genitive ``cujusque``).
+  - Paragraph 5, line 8 prints ``Septim⁹ & Octav⁹ cæteris p̄ſtāt`` -> plural ``praestant`` (with macron over ``a`` agreeing with both subjects; legacy ``la.rst`` misread as singular ``praestat``).
+- **Supplied Terminal Period**:
+  - Final line packs ``ob p̄fectionē`` flush to the right margin without a period before the indented paragraph ``E contrario,`` on p. 79; terminal period supplied and annotated via ``[#f_0168_perfectionem]_``.
+- **Person Tagging Note**:
+  - ``Vincentius Galilaeus`` / ``Galilaeus`` (paragraphs 3 and 5) refers to Vincenzo Galilei, deliberately left untagged rather than mis-linked to ``galileo`` (Galileo Galilei).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``tranql-litatis`` (crossbar on ``q``) -> ``tranquillitatis``, ``ſemp`` (crossbar on ``p``) -> ``semper``, ``qppe`` (crossbar on ``q``) -> ``quippe``, ``Itaq;`` -> ``Itaque``, ``.n.`` -> ``enim``, ``q̄bus`` -> ``quibus``, ``cōpetit`` -> ``competit``, ``tamē`` -> ``tamen``, ``cuiq;`` -> ``cuique``, ``ſex⁹`` -> ``sexus``, ``Septim⁹`` -> ``Septimus``, ``Octav⁹`` -> ``Octavus``, ``p̄ſtāt`` -> ``praestant``, ``ſitū`` -> ``situm``, ``q̄`` -> ``quam``, ``p̄fectionē`` -> ``perfectionem``.
+  - Standard abbreviation ``ſc.`` preserved as ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u`` and consonantal ``u`` -> ``v``: ``diuiſum`` -> ``divisum``, ``Octauus`` -> ``Octavus``, ``vt`` -> ``ut`` (twice), ``diuino`` -> ``divino``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ſemitonij`` -> ``semitonii``, ``principijs`` -> ``principiis``, ``Phrygij`` -> ``Phrygii``, ``colloquijs`` -> ``colloquiis``, ``conſonantijs`` -> ``consonantiis``, ``ijs`` -> ``iis``); Latin grave/circumflex diacritics stripped (``promiſcuè``, ``cauſâ``, ``infrà``, ``cùm``, ``ſecundùm``, ``mirâ``, ``inconstantiâ``, ``à``, ``quanquàm``, ``ſanè``, ``quòd``, ``Naturâ``, ``imâ``, ``chordâ``, ``perfectè``, ``tàm``).
+- **Cross-Folio Boundary**: Opens cleanly with ``Nunc eundem`` and closes paragraph 5 at ``ob perfectionem.`` (catchword ``E contra-`` introducing ``E contrario,`` on ``0169.rst``).

@@ -1,0 +1,37 @@
+Folio 0315 (Page 223, Sig. Ee4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0314.rst``): Page 222 (sig. ``Ee3v``, catchword ``Nam``) — ends the statement of *XXII Propositio.* at ``Musicae,``.
+- **Current Folio** (``0315.rst``): Page 223 (running header ``HARMONICIS LIB. V.   223``, unsigned recto ``Ee4r``, catchword ``rentes,``). Proves **XXII Propositio.**, proves **XXIII. Propositio.** (one adjacent planetary pair must be restricted exclusively to the major and minor sixths ``3:5`` and ``5:8`` so that the diesis ``24:25`` distinguishing *Durum* and *Molle* is explicitly marked by extreme motions), and states **XXIV. Propositio** (the two genus-changing planets must differ in their proper motion-ratios by a diesis, forming one sixth at aphelia and the other at perihelia), opening its proof on the final line.
+- **Following Folio** (``0316.rst``): Page 224 (sig. ``Ee4v``) — opens mid-word ``*rentes, id potest fieri tripliciter :``, completing *XXIV. Propositio* and proving *XXV. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside lines 2–3: chapter rubric ``CAP. IX.`` (lightly smudged at ``IX``; not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``O`` opens *XXIII. Propositio.*; *XXIV. Propositio* opens with regular indented Roman text.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - *XXIII. Propositio.* statement prints ``cuius`` (with ``i``) and italicizes ``*Sextas*`` inside the Roman text.
+  - *XXIII. Propositio.* proof, line 14 prints ``quin extremis binorum motuum`` (without the preposition ``in`` inserted by the earlier draft).
+  - Heading ``XXIV. Propositio`` carries no terminal period.
+  - Last line of p. 223 ends mid-word ``unica Diesi diffe-`` (catchword ``rentes,``; the earlier draft kept ``differentes,`` intact on p. 223).
+- **1619 Slips Preserved & Annotated**:
+  - Line 1 prints ``inceptarũ ah uno`` (compositor slip ``ah`` for ``ab``); preserved verbatim and annotated via ``[#f_0315_n1]_``.
+  - *XXIII. Propositio.* statement prints ``duas Sextas, Majorem 4. 5. & minorem 5. 6.`` (slip giving Thirds instead of Sixths ``3. 5. & 5. 8.``, which appear correctly in the proof); preserved verbatim and annotated via ``[#f_0315_n2]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 1: ``inceptarũ`` -> ``inceptarum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``OPortuit`` -> ``Oportuit``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijdem`` -> ``iidem``, ``intermedijs`` -> ``intermediis``, ``aphelijs`` -> ``apheliis``, ``perihelijs`` -> ``periheliis``), and Latin grave/circumflex diacritics (``Cùm``, ``ultrò``, ``à``, ``curâ``, ``eò``, ``quòd``, ``verò``, ``præterquàm``, ``ſociâ``, ``juxtà``, ``Ergò``, ``proximè``, ``verùm``, ``continuâ``, ``hîc``, ``unicâ``) normalized.
+- **Cross-Folio Boundary**: Opens with the proof of *XXII Propositio.* (``*Nam ortus...*``) and ends mid-word ``unica Diesi diffe-`` (catchword ``rentes,``, completing as ``differentes,`` on p. 224 / ``0316.rst``).

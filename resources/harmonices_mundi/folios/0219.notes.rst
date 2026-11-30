@@ -1,0 +1,34 @@
+Folio 0219 (Page 129, Sig. R1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0218.rst``): Page 128 (sig. ``Q4v``, catchword ``sus cir-``) — ends mid-word ``unum punctum concur-``.
+- **Current Folio** (``0219.rst``): Page 129 (running header ``HARMONICIS LIB. IV.   129``, printed signature ``R`` = ``R1r``, catchword ``sui sub-``). Continues **Liber IV Caput IV**, finishing **Difference II** with a critical philosophical warning: although astrological angles are measured by arcs of the starry Zodiac, Book IV's harmonies do not reside in heaven or in the planets themselves, but formally on Earth (and within the sublunary Soul's inner *Icon* of the Zodiac); summarizes the three-book hierarchy of harmonic terms (Book III = work of Man/Art, Book IV = work of Nature, Book V = work of God the Creator); and opens **Difference III** (the rational cause conferring intellectual *ESSE* upon harmonies).
+- **Following Folio** (``0220.rst``): Page 130 (sig. ``R1v``) — continues mid-sentence ``sui subjecti materialis (sonorum) in sensus,`` (completing ``harmoniae ratione``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. IV.`` (not anchored as footnote).
+- Right margin, beside lines 3–5 (anchored at ``explicare clarius ad percipiendum`` via ``[#f_0219_m1]_``): ``Quomodo / arcuum Zo / diaci.`` -> ``Quomodo arcuum Zodiaci.``
+- Right margin, beside lines 23–24 (anchored at ``diligentissime tamen cavere debet`` via ``[#f_0219_m2]_``): ``Non verò / coelestes.`` -> ``Non vero coelestes.``
+- Right margin, beside lines 35–36 (anchored at ``(formaliter`` via ``[#f_0219_m3]_``): ``Sed Terre / stres.`` -> ``Sed Terrestres.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Pure prose folio with 3 right-margin notes.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``-us`` glyph ``⁹``: ``ſenſib⁹`` -> ``sensibus``.
+  - Nasal macron: ``quidē`` -> ``quidem``.
+  - Standard scholarly abbreviation ``ſcil.`` (*scilicet*, line 39) retained as ``scil.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radijs`` -> ``radiis``, ``ij`` -> ``ii``, ``radij`` -> ``radii``, ``proprij`` -> ``proprii``, ``harmonijs`` -> ``harmoniis``, ``Tertij`` -> ``Tertii``), and Latin grave/circumflex diacritics (``hîc``, ``clariùs``, ``benè``, ``Cùm`` / ``cùm``, ``verò``, ``à``, ``terrâ``, ``locumqúe``, ``quàm``, ``optimè``, ``diligentiſſimè``, ``Minimè`` / ``minimè``, ``proptereâ`` / ``proptereà``, ``quòd``, ``imò``, ``Animâ``, ``verè``) normalized.
+  - Preserved Keplerian ``spacio``, small-caps/all-caps ``ESSE`` (lines 37, 45), and ``scil.``.
+- **Cross-Folio Boundary**: Opens mid-word ``sus circumstantibus,`` (completing ``concur-`` from ``0218.rst`` as ``concursus``) and ends mid-sentence ``harmoniae ratione`` (catchword ``sui sub-``), joining ``sui subjecti materialis`` on ``0220.rst``.

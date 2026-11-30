@@ -1,0 +1,27 @@
+:folio: 0270
+:page: 180
+:signature: Z2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/prooemium
+:title: Liber V Prooemium end & Caput I — Five Solid Figures (p. 180)
+:language: la
+:kind: body
+:status: ok
+
+πη μέλλοντας, εἰ μὴ παντάπασι παραλλάττομεν, ἀνάγκη θεούς τε καὶ θεὰς ἐπικαλουμένους εὔχεσθαι πάντας, κατὰ νοῦν ἐκείνοις μὲν μάλιστα, ἑπομένως δὲ ὑμῖν εἰπεῖν. Enimvero Socrates, cum omnes qui vel minimum Mentis habent, quoties negocium aliquod seu leve seu arduum aggrediuntur, Deum semper invocent: Nos utique, quibus de Rerum universitate disserere animus est, nisi plane ab omni sana ratione aberramus, necesse est, Deos Deasque votis conceptis precari unanimes, ut talia dicamus, quae primum ipsis maxime, tum deinde & vobis sint grata & accepta.
+
+.. unit-break:: harmonices_mundi/liber_v/cap_01
+
+CAPUT I.
+========
+
+De quinque Figuris solidis regularibus.
+---------------------------------------
+
+Quomodo figurae planae regulares congruerent ad formandas solidas, dictum est libro secundo: de quinque nimirum [#f_0270_m1]_ solidis (inter caeteras) propter planas ibi locuti sumus. Numerus tamen illarum quinarius ibi demonstratus fuit; additumque, cur illae Mundanae a Platonicis denominatae, & cui quaelibet Elemento, quamque ob proprietatem, comparata sit. Jam in hujus libri vestibulo rursum de his figuris, ob seipsas, non ob planas, agendum erit; quantum quidem sufficit ad Harmoniam Coelorum: caetera reperiet lector in Epitomes Astronomiae parte altera, libro quarto.
+
+Igitur ex Mysterio Cosmographico hic breviter inculco Ordinem [#f_0270_m2]_ quinque figurarum in Mundo, quarum tres primariae, duae secundariae. Cubus enim 1. extimus & amplissimus, quia primigenius, & rationem habens *Totius*, ipsa generationis suae forma. Sequitur Tetraëdron 2. tanquam *Pars* sectione Cubi constituta, primaria tamen & ipsa, angulo solido trilineari, ut Cubus. Intra Tetraëdron est Dodecaëdron 3. Ultima primariarum, similis scilicet *Compositae* ex Cubi partibus, Tetraëdri similibus, id est, ex Tetra-
+
+.. [#f_0270_m1] *Marginalis Kepleri (1619, p. 180)*: Circuli angulis circumscripti adumbrant Sphaerica, sed illa paulo majora his circulis, sunt concipienda, praeterquam, in 5. ut scilicet vere omnes figurae angulos stringant.
+.. [#f_0270_m2] *Marginalis Kepleri (1619, p. 180)*: Magnitudinis ratio in hoc schemate haec fuit observata, ut Sphaericum ipsius 5. possit inscribi in 4. hujus iterum Sphaericum in figura 3. & hujus in 2. & hujus denique sphaericum in 1. *Cubum* tangens omnia ejus sex plana in centris suis.

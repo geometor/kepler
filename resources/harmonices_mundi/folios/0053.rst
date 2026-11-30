@@ -1,0 +1,39 @@
+:folio: 0053
+:page: 35
+:signature: E2r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV cont. — Bürgi's Cossic Derivation of the Heptagon (p. 35)
+:language: la
+:kind: body
+:status: ok
+
+latera. Verbi causa in Septangulo sic procedit :person:`Justus Byrgius <buergi>` [#f_0053_cossa]_, Mechanicus Caesaris & Landgravii Hassiae; qui in hoc genere ingeniosissima & inopinabilia multa est commentus. Primo ille diametro circuli BP numerum 2. assignat, ut AB sit unitas totalis, qua in partes infinita sectione divisa, per illas longitudo lateris BC enumeretur. Deinde ponit, notam esse proportionem ipsius AB ad BC, quae tamen proportio demum quaeritur. In hac proportione continuitatem fingit, ut sicut est AB 1. ad BC 1ℛ, sic sit 1ℛ ad ʒ, & 1ʒ ad 1ℭ, & 1ℭ ad 1ʒʒ, & 1ʒʒ ad 1ß & sic perpetuo, quod nos commodius signabimus per apices sic, 1. 1j. 1ij. 1iij. 1iiij. 1v. 1vj. 1vij. &c.
+
+Hisce sic positis consideratur primo quadrangulum BEDC. Cum igitur demonstratum sit a :person:`Ptolemaeo <ptolemy>`, :person:`Copernico <copernicus>`, Regiomontano, Pitisco, & caeteris qui de doctrina sinuum scripserunt; quod in quadrangulo circuli quocunque, rectangulum unum Diagoniorum CE, DB, aequet juncta duo rectangula oppositorum laterum, scilicet, quod sub DC & EB, & quod sub CB & DE : Rursumque cum sit certum ex Geometria, CO dimidiam subtensae CH, & OB sagittam [#f_0053_o]_, junctis potentiis, aequare potentiam lateris CB.
+
+Sit igitur BP 2. CB 1j, quadratum 1ij, quod divide per BP, prodibit BO. 1ij divisum per 2, quadratum 1iiij divisum per 4, quod aufer a quadrato CB 1ij, restat 4ij − 1iiij divisum per 4, quadratum CO. Cum autem CH sit ipsius CO dupla, erit quadratum ipsius CH 16ij − 4iiij divisum per 4. id est 4ij − 1iiij.
+
+Cum ergo habeatur quadratum CH vel BD, id est, rectangulum sub BD & CE, multiplica CB in DE, ut sit rectangulum sub iis 1ij, quod aufer a rectangulo sub BD, CE 4ij − 1iiij, restat rectangulum sub CD, BE 3ij − 1iiij; id in 1j divide, scilicet in CD, prodibit BE 3j − 1iij.
+
+Pergimus ulterius ad Quadrangulum DBHE. Et quia BE est 3j − 1iij, erit rectangulum sub BE, DH, id est, quadratum a BE, 9ij − 6iiij + 1vj : aufer rectangulum sub BH, DE 1ij, restabit rectangulum sub BD, EH 8ij − 6iiij + 1vj. quod divide per EH, 3j − 1iij, prodibit BD 8ij − 6iiij + 1vj, divisum per 3j − 1iij : ejus quadratum 64iiij − 96vj + 52viij − 12x + 1xij, divisum per 9ij − 6iiij + 1vj, quod prius erat 4ij − 1iiij : in hoc duc illius denominatorem, & aequabuntur
+
+   36iiij − 33vj + 10viij − 1x, cum 64iiij − 96vj + 52viij − 12x + 1xij.
+
+   Ergo etiam 63vj + 11x cum 28iiij + 42viij + 1xij.
+
+   Ergo etiam 63ij + 11vj cum 28 + 42iiij + 1viij.
+
+Hic aequatio prodit quantitatem lateris Heptagonici.
+
+Vel pergimus ulterius ad DB, EG. Est enim quadratum DG, EB 9ij − 6iiij + 1vj. At quadratum DB, EG est 4ij − 1iiij, aufer hoc ab illo, erit rectangulum sub DE, BG 5ij − 5iiij + 1vj, quod divide in DE 1j, erit BG 5j − 5iij + 1v, cujus quadratum 25ij − 50iiij + 35vj − 10viij + 1x, quod prius erat 4ij − 1iiij.
+
+   Aequantur igitur 49iiij + 10viij cum 21ij + 35vj + 1x.
+
+   Ergo etiam 49ij + 10vj cum 21 + 35iiij + 1viij.
+
+Hic iterum aequatio prodit quantitatem lateris Heptagonici : sed :person:`Byrgius <buergi>` oculos avertit ab integritate circuli, eumque considerat tantummodo ut arcum dividendum in 7. Cum igitur subtensa partibus 2. habeatur hoc processu cossice, quaerit jam subtensam partibus 4, eamque invenit (eadem methodo qua supra) quod sit Radix de 16ij − 20iiij + 8vj − 1viij. Jamque hac
+
+.. [#f_0053_cossa] *Marginalis (1619, p. 35)*: Cossa Byrgii. In schemate fol. 32. praemisso.
+.. [#f_0053_o] *Marginalis (1619, p. 35)*: Pone O ad sectionem mutuam CH & BP.

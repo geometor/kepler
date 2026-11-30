@@ -1,0 +1,33 @@
+Folio 0294 (Page 202, Sig. Cc1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0293.rst``): Page 201 (sig. ``Cc1r``) — closes mid-sentence ``& quae sola Veteribus fuit`` with catchword ``cognita,``.
+- **Current Folio** (``0294.rst``): Page 202 (running header ``202   DE MOTIBUS PLANETARUM``, unsigned verso ``Cc1v``, catchword ``Age ve-``). Concludes **Liber V, Caput IV** in seven lines (announcing that Chapters V–VI treat single-planet choral monody while subsequent chapters treat modern polyphony), then introduces ``.. unit-break:: harmonices_mundi/liber_v/cap_05`` and opens **Liber V, Caput V** (*In Proportionibus motuum Planetariorum apparentium... expressa esse Loca Systematis, seu Claves Scalae Musicae, & genera cantus, Duri & Mollis.*) with a display roman drop-cap ``Q`` (``QVod``), asking whether the twelve extreme planetary motions cohere into a single unified musical scale rather than generating compound dissonances such as ``12:25`` (a major sixth plus a major third).
+- **Following Folio** (``0295.rst``): Page 203 (sig. ``Cc2r``) — opens ``Age vero videamus``, reducing all twelve planetary extreme motions by repeated halving into a single octave and assigning them to scale pitches ``G`` through ``g``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- No verbal marginal glosses; see the unextracted marginal musical staff below.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Marginal Musical Staff** (left margin, beside lines 24–27 of Caput V, illustrating ``intervallum inconcinnum 12. 25.``): Small 5-line bass F-clef (F on 4th line) woodcut staff showing three stacked diamond semibreves — ``G`` (line 1), ``e`` (space 3, a major sixth ``3:5`` above ``G``), and ``g♯`` (``ge``, space 4 with sharp sign, a major third ``4:5`` above ``e``) — demonstrating visually how stacking a major sixth and major third produces the dissonant augmented octave ``12:25``. Not extracted into ``0294.json``.
+- **Display Drop-Cap ``Q``**: Plain 2-line roman initial ``Q`` followed by small-cap ``V`` in ``QVod igitur``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - ``.. unit-break:: harmonices_mundi/liber_v/cap_05`` inserted directly before ``CAPUT V.`` (matching ``structure_map.json`` where folio ``0294`` closes ``cap_04`` and ``0295`` opens in ``cap_05``).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``quòq;`` -> ``quoque`` (line 13 of Caput V).
+- **Orthographic & Typographic Regularizations**:
+  - Display ``CAPVT V.`` -> ``CAPUT V.``, ``QVod`` -> ``Quod``.
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``porrò``, ``figuratâ``, ``modernâ``, ``Muſicâ``, ``quaquaverſùm``, ``Harmonicâ``, ``verò``, ``primùm``, ``imò``, ``potiùs``, ``eâque``, ``Quanquàm``, ``mutuò``, ``cùm``, ``facilè``).
+  - Preserved Kepler's 1619 lexical form ``insensilem`` (line 4 of Caput V) and punctuation ``eaque, re ut Scala esset`` verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``cognita, ad cantum plurium vocum`` (continuing ``Veteribus fuit`` from ``0293.rst``) and closes cleanly at the end of the opening paragraph of Caput V ``intervallum inconcinnum 12. 25.`` (catchword ``Age ve-`` introducing ``Age vero`` on ``0295.rst``).

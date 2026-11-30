@@ -1,0 +1,20 @@
+:folio: 0219
+:page: 129
+:signature: R1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_04
+:title: Liber IV cap_04 (p. 129)
+:language: la
+:kind: body
+:status: ok
+
+sus circumstantibus, comparari potest. Atque hic opus habet lector aliqua luculenta admonitione. Possum enim hos quidem terminos explicare clarius ad percipiendum [#f_0219_m1]_, sed non possum sine periculo confusionis in bene philosophando, nisi diligenter lectorem philosophum praemuniam. Cum enim termini proportionis debeant differre quantitate; angulorum vero quantitas, hoc est mensura, sit arcus circuli, ex concursus angularis puncto descripti, ut in Geometria docemur; in toto quidem mundi spacio, quod est hinc a terra usque ad fines rerum, non possumus uspiam describere aut descriptum sensibus percipere circulum, radiorum angulis dimetiendis idoneum magis, nisi illum ipsum sensibilem circulum in summo aethere, creberrimis fixis stellis expressum, a quibus in certas animalium formas redactis, ille nomen adeptus est Zodiaci; quippe & sub quo ipso Planetae semper versantur, locumque ejus unum singuli nobis corporum suorum objectu tegere videntur, & in cujus centrum, Tellus domicilium nostrum, non suo tantum centro, quod punctum est, sed totius mole corporis, per cujus superficiem dispositi sumus homines, abditum esse videtur. Nihil igitur est perceptu facilius, quam si dicamus, ut cap. praecedenti, proportiones harmonicas, de quibus hoc libro sumus acturi, esse inter totum circulum Zodiacum, & inter ejus arcum, quem duo planetae visibili illo corporum objectu designare, terminare vel resecare videntur.
+
+Hoc etsi sic est comparatum, exque Geometricis & Astronomicis Rationibus optime pronunciatum: diligentissime tamen cavere debet [#f_0219_m2]_ lector Philosophus, ne animo praesumat, harmoniam hanc (libri quidem quarti materiam) in coelo ipso, inque Zodiaco circulo, aut etiam in planetis inesse. Minime gentium; inest enim haec harmonia Zodiaci partibus, non propter seipsas, cum planetae radiantes immenso intervallo consistant infra hunc circulum, sed propterea, quod illae mensurant angulos radiorum in Terra concurrentium; imo propterea, quod non ipsae actu mensurant, sed illarum loco, Icon exactus Zodiaci coelestis in Anima sublunari, hoc mensurandi officium subit: inest radiis planetarum non quatenus, ii singuli vel a planeta descendunt suo, vel lucis sunt soboles (etsi non sine hoc): sed quatenus binorum planetarum bini juncti hic in Terris certum aliquem harmonicum formant angulum. Utroque nomine Terrestre est hoc harmoniae subjectum (formaliter [#f_0219_m3]_, & in quantum radii fiunt Termini Proportionis harmonicae) minime vero coeleste, nisi tantum materialiter, & respectu sui ESSE proprii, sine consideratione Harmoniarum; scilicet quatenus angulos in terra factos, proprium scil. hujus harmoniae subjectum, conformant radii lucidi, res coelo oriunda, sed in terram jam delapsa. De vere coelestibus vero harmoniis libro V. ex professo agemus. Breviter Termini harmoniarum libro tertio, fuerunt Hominis seu Artis opus; hoc libro IV. erunt Naturae opus: Libro denique V. erunt opus Dei Creatoris.
+
+III\. Quantum jam ad Rationalem causam, quae harmoniis suum ESSE conciliat: discrimen librorum Tertii & Quarti in genere nullum est, sed saltem in specie. Influebant enim libro III. harmoniae ratione
+
+.. [#f_0219_m1] *Marginalis (1619, p. 129)*: Quomodo arcuum Zodiaci.
+.. [#f_0219_m2] *Marginalis (1619, p. 129)*: Non vero coelestes.
+.. [#f_0219_m3] *Marginalis (1619, p. 129)*: Sed Terrestres.

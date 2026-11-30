@@ -1,0 +1,28 @@
+:folio: 0114
+:page: 24
+:signature: C4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_02
+:title: Liber III cap_02 (p. 24)
+:language: la
+:kind: body
+:status: ok
+
+**PROPOSITIO XIII.**
+
+Sectio chordae in duas partes proportionis inter se quintuplae, est Harmonica.
+
+*Nam quia pars est 1. residuum 5. habent igitur proportionem, quam circulus totus ad partem consonantem, per Ax. I. & Corollarium dictum. Quare & ipsae inter se consonae sunt, per Ax. V. Et quia pars 1. cum Residuo 5. facit 6. totum: igitur (per Ax. I. & Corollarium) pars 1. consonat cum toto 6. Et quia Residuum 5. est ad quartam partem de toto Circulo 6. (scilicet ad 1 1/2. huius divisionis) ut Circulus totus 10. ad partem consonam 3. per Corollarium: quare & Residuum 5. cum toto 6. consonabit, per Prop. VII. Vel quod eodem redit, quia Residuum 5. est ad totius Circuli 6. duplum 12. ut pars consona ad totum, per Corollarium: quare & hoc Residuum 5. consonabit cum 12. duplo totius, per Ax V. Ergo etiam cum simplo, sc. cum ipsa tota 6. consonabit, per Prop: IV. Ita tres fiunt consonantiae. Ergo &c.*
+
+**PROPOSITIO XIV.**
+
+Sectio chordae in duas partes, proportionis inter se sesquialterae, est Harmonica.
+
+*Nam quia pars 2. cum Residuo 3. constituit proportionem sesquialteram, habet igitur se Pars ad Residuum, ut aliquod consonum Residuum 2. se habet ad circulum 3. per Corollarium; quare & pars haec 2. cum suo Residuo 3. consonabit, per Ax. V. Et quia pars 2. cum residuo 3. facit totum 5. pars vero 1. eiusque residuum 4. cum suo toto 5. consonat per Corollarium: consonabit igitur etiam tota 5. cum consonae Partis 1. dupla 2. quae hoc loco nostra Pars est, vel cum consoni Residui 4. dimidio 2. Per Prop: IV. Idem sequitur etiam simpliciter ex Propositionis V. parte prima axiomatica; quia subtensa duabus quintis demonstrabilis est, quare & Consona. Denique quia partis 2. Residuum 3. est ad totius 5. partem quartam, ut totus circulus 12. ad partem consonam 5. per Corollarium: consonabit igitur & Residuum nostrum 3. cum toto 5. Per Prop. VII. Tres igitur consonantiae existunt. Ergo.*
+
+**PROPOSITIO XV.**
+
+Sectio chordae in partes duas, proportionis inter se, super-bipartientis tertias, seu 5. ad 3. est Harmonica.
+
+*Nam quia proportio partis 3. ad Residuum 5. est eadem, quae alicuius Residui 3. consoni ad totam 5. per Corollarium: quare per Axioma V. etiam nostra pars 3. cum nostro residuo 5. consonabit. Et quia pars 3. cum residuo 5. facit totam 8. quare per Corollarium, pars 3. consonabit cum tota 8. Denique quia Residuum*

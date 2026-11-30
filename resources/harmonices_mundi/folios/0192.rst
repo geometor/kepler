@@ -1,0 +1,20 @@
+:folio: 0192
+:page: 102
+:signature: N3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 102)
+:language: la
+:kind: body
+:status: ok
+
+ex :person:`Platone <plato>`, in qua 1. Mens, 2. Ratiocinativa facultas, in syllogismos sese diffundens, [#f_anima]_ 3. Irascibilis, 4. Concupiscibilis facultates ; quarum etiam sedes in cerebro, in pectore, in ventre, :person:`Plato <plato>` harmonicis etiam intervallis dislocatas demonstrat : earumque primae Imperium, secundae Consilium, tertiae Militaris ordo, quartae Plebs assimilantur, eiusque plurimum possident. Hinc quatuor Rerump. columnae, Iustitia, Prudentia, Fortitudo, Temperantia, vere cardines dicti, cuique Ordini sua potissimum commendata. Adeoque musicus est factus Bodinus, dimissa Geometria & Arithmetica ; ut ne dissonantiarum quidem fuerit oblitus ; cuius rei sub imagine, suadet interdum etiam immerito alicui magistratus, honores, caeteraque virtutum praemia non iniquo animo permittere : quia ut ex oppositione unius dissonantiae, concentus reliquus tanto melius dignoscitur, tantoque avidius hauritur ; sic quicunque fucum huiusmodi commodorum Reip. intuentur exsecranturque, universi ii vitia consimilia fugere, virtutes sectari, magis atque magis consuescant.
+
+XXIV. Tandem Bodinus Regnum a se conscriptum mundo ipsi comparat, [#f_mundus]_ ostendens, quomodo deus creator iunctis aequalium & similium rationibus in unum concentum Harmonicum, opus illud suum exornaverit. In proposito illi assentior, ut qui maxime ; quaeque ipse aut praecedentes philosophi ne attigerunt quidem, de harmonica contemperatione accuratissima motuum certorum ; ea libris sequentibus ego suppleo, demonstrationibusque clarissimis in lucem profero. Non desino tamen, ne in calce quidem, obloqui Bodino hallucinanti : non existunt enim verae Harmoniae ex mixtis aequalium & similium rationibus, ut saepius dictum. Ergo Bodinus, Harmonias in mundo se demonstrare putans, medietates potius geometricas demonstrat & aequalitates, & similitudines : 1. Harmonicas quidem in facultatibus Animae ; at illas Symbolicas tantum, nulla demonstrationum evidentia in solidam aliquam effigiem, ut Mathematica amant, expressas ; quippe cum intelligi non possit, quomodo insint in Anima quantitates, [#f_quavis_facultate]_ proximum & immediatum harmoniarum subiectum. 2. Aequalitatem inter Mundi corpus, & universam vim materiae. 3. Similitudinem (qualitativam potius ex figuris, quam Relativam quantorum terminorum) inter Archetypum aeternum & Mundi formam ; quo loco Bodinus praecordia mihi tangit, materia Mysterii mei Cosmographici, quanquam per ignorantiam, attacta.
+
+Quanto vero plausibilius in meae Epitomes Astro: Copernicanae libro IV. haec aequalium & similium commixtio de Mundi partibus praecipuis est demonstrata, de Motore sole, Locante sphera fixarum & Intermedio, quod mobilibus concessum. Aequalitas enim est in partibus materiae statuta ; ut tantundem sit eius in Sole, quantum vel in extimae sphaerae orbe, vel in spacio intermedio. Materiae vero, ut populo, debetur arithmetica aequalitas. Vicissim Geometrica proportionis similitudo in densitate trium horum corporum ; & rursum alia inter diametros Solis motoris, regionis Mobilium, & sphaerae ultimae Locantis immobilis. 4. Medietates porro Geometricas quodammodo : ut inter duo genera motuum, alterum in ortum, alterum in occasum, tertium Tre-
+
+.. [#f_anima] *Marginalis Kepleri (1619, p. 102)*: Anima.
+.. [#f_mundus] *Marginalis Kepleri (1619, p. 102)*: Mundus.
+.. [#f_quavis_facultate] *Marginalis Kepleri (1619, p. 102)*: In quavis sc. eius facultate numerus ille ipse, quem ei Bodinus assignat.

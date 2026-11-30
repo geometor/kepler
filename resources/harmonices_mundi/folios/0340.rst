@@ -1,0 +1,32 @@
+:folio: 0340
+:page: 248
+:signature: Hh4v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_10
+:title: Liber V Caput X — Epilogus de Sole (p. 248)
+:language: la
+:kind: body
+:status: ok
+
+Nam si vel de nuda globorum illorum vastitate sic visum est :person:`Tychoni Brahe <brahe>`, non esse frustraneam illam in mundo, sed incolis refertam: quanto verisimilius nos ab illa varietate, quam in hoc Telluris globo cernimus, operum consiliorumque Dei, conjecturam etiam de caeteris globis capiemus? Qui enim species creavit, quae aquas incolerent, sub quibus tamen nullus aeri locus, quem attrahant viventia: qui in aeris vastitatem, pennis suffultas immisit volucres; qui nivosis septentrionis plagis ursos albos, albas vulpes dedit, pabulumque illis, marina Cete, his avium ova; qui solitudinibus aestuantis Libyae, leones, qui diffusissimis Syriae planiciebus camelos; famisque illis, hisce sitis tolerantiam: hiccine omnem in globo Telluris consumpserit artem, ut non posset; omnem bonitatem, ut non vellet, caeteros etiam globos convenientibus exornare creaturis; quas vel revolutionum prolixitates brevitatesque, vel Solis propinquitas & remotio, vel Eccentricitatum varietas, vel corporum nitor aut obscuritas, vel figurarum, quibus quaelibet regio fulcitur, proprietates suadebant.
+Ecce enim ut animantium saecla in hoc Telluris globo masculi effigiem in Dodecaedro, foeminae in Icosiedro, (quorum illud exterius Telluris orbem fulcit, hoc interius) generationis denique effigiem, in illius conjugii divina proportione ejusque ineffabilitate habeant: quid caeteros globos habere putabimus a figuris caeteris?
+Cui bono Jovem quatuor Lunae, Saturnum duae, cursibus cingunt; ut nostrum domicilium haec nostra Luna unica? Ad eundem vero modum etiam de globo Solis ratiocinabimur, conjecturasque ab Harmoniis, caeterisque, desumptas, per se quidem ponderosissimas, conjecturis aliis, magis ad corpora vergentibus, magis ad vulgi captum accommodatis, velut incorporabimus.
+
+Illene globus vacuus, caeteri pleni sunt, si omnia alia respondent propius? si ut Terra nubes, sic Sol atras fuligines expirat? si ut illa imbribus humectatur & virescit, sic Sol maculis illis suis exustis lucescit, emicantibus in ipso corpore, toto igneo, flammulis clarioribus. Cui usui hic apparatus, si globus vacuus? An non vel sensus ipsi exclamant, ignea hic habitare corpora, Mentium simplicium capacia, vereque Solem esse πυρὸς νοεροῦ si non Regem, at saltem Regiam ?
+
+Abrumpo consulto & somnum & speculationem vastissimam; tantum illud exclamans cum Psalte Rege :
+
+Magnus Dominus noster, & magna virtus ejus & Sapientiae ejus non est numerus; laudate eum coeli, laudate eum Sol, Luna & Planetae, quocunque sensu ad percipiendum, quacunque lingua ad eloquendum Creatorem vestrum utamini :
+Laudate eum Harmoniae coelestes, laudate eum vos Harmoniarum detectarum arbitri [#f_0340_maestlin]_ :
+lauda & tu anima mea Dominum Creatorem tuum, quamdiu fuero: namque ex ipso & per ipsum & in ipso sunt omnia, καὶ τὰ αἰσθητὰ, καὶ τὰ νοερὰ;
+tam ea quae ignoramus penitus, quam ea quae scimus, minima illorum pars; quia adhuc plus ultra est.
+Ipsi laus, honor & gloria in saecula saeculorum AMEN.
+
+F I N I S.
+
+Absolutum est hoc opus die 17. 27. Maji, anno MDCXVIII; revisus vero liber V, (interim dum in eo typi progrediuntur) 9. 19. Februarii anno MDCXIX.
+
+LincI Metropoli Austriae Supr-Anisanae.
+
+.. [#f_0340_maestlin] *Marginalis Kepleri (1619, p. 248)*: Tuque ante omnes Maestline foelici senecta, namque tu solebas Has dictis animare speque curas

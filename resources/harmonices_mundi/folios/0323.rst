@@ -1,0 +1,29 @@
+:folio: 0323
+:page: 231
+:signature: Ff4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 231)
+:language: la
+:kind: body
+:status: ok
+
+tio 243. 250. vel 35. 36. proxime, At vero cap. IV. inter *Saturni* aphelium, & Jovis perihelium, inventus est excessus supra 1. 3. paulo major, scilicet inter 26. 27. & 27. 28. At unico minuto *Secundo*, quod haud scio an discernat *Astronomia*, ad Saturni aphelium motum addito, aequatur plane quantitas hic praescripta.
+
+**XXXVIII. Propositio.**
+
+Additamentum 243. 250. ad summam propriarum Saturni & Jovis, quae hactenus primis rationibus constituebatur 2. 3. distribuendum sic fuit inter Planetas ; ut de eo Saturno accederet Comma 80. 81, Jovi Residuum 19683. 20000, seu 62. 63. fere.
+
+*Distribuendum illud fuisse inter utrumque Planetam, sequitur ex XIX. ut uterque aliqua latitudine concurrere posset ad Harmonias universales generis sibi familiaris. Atqui 243. 250, intervallum est minus omnibus Concinnis : Nullae igitur supersunt leges Harmonicae, quibus illud dividatur in partes duas Concinnas ; nisi solum illae, quibus supra prop. XXVI, ad sectionem Diesios 24. 25. opus fuit ; ut sc. abeat in Comma 80. 81. (quod est unum & quidem primarium ex iis quae Concinnis inserviunt) & in Residuum 19682.* [#f_0323_n1]_ *20000. quod est paulo majus Commate, sc. 62. 63. fere. Non autem duo sed unum Comma fuerat abscindendum ; ne nimium inaequales partes fierent ; cum propriae Saturni & Iovis sint proxime aequales : secundum axioma X, etiam ad Concinna & iis minutiores partes extensum : simul etiam ideo, quia Comma definitur intervallis Tono majore & Tono minore, non ita duo Commata. Porro Saturno, altiori & valentiori Planetae, debebatur harum partium non illa potius, quae major, licet is haberet propriam 4. 5. majorem : sed illa, quae prior & pulchrior, hoc est, magis Harmonica. Nam in Ax. X, praecedit respectus prioritatis & perfectionis Harmonicae ; ultimus tenet respectus quantitatis, quia nulla pulchritudo est in quantitate per se. Ita motus Saturni fiunt 64 ; 81 , Tertia major adulterina , ut lib, III. Cap: XII. appellavimus ; Jovis vero 6561. 8000.*
+
+Nescio an inter causas additi *Saturno* Commatis sit commemorandum ; ut scilicet Extrema *Saturni* iutervalla [#f_0323_n2]_ possent constituere proportionem 8. 9, Tonum majorem : an potius id ultro resultaverit ex causis antecedentibus Motuum. Habes igitur hic potius, loco Corollarii, causam, cur supra cap. IV. fol. 195. Intervalla *Saturni* deprehensa sint Toni majoris proportionem complecti proxime,
+
+**XXXIX. Propositio.**
+
+In Harmoniis Planetarum universalibus , generis Duri, Saturnus motu exacte perihelio concordare non potuit ; nec Jupiter motu exacte aphelio.
+
+*Cum enim Saturni aphelius, cum Telluris & Veneris apheliis, exacte concordare debuerit, per XXXI. concordabit cum iisdem etiam is Saturni motus, qui est intensior quam aphelius ejus, per unam Tertiam duram 4. 5: aphelii enim*
+
+.. [#f_0323_n1] *Nota diplomatica (1619, p. 231)*: The 1619 Linz print reads ``19682. 20000.`` in the proof (compositor's digit slip ``2`` for ``3`` in ``19683. 20000``, printed correctly in the proposition statement above); preserved verbatim.
+.. [#f_0323_n2] *Nota diplomatica (1619, p. 231)*: The 1619 Linz print reads ``iutervalla`` (turned ``n`` for ``intervalla``); preserved verbatim.

@@ -1,0 +1,33 @@
+Folio 0109 (Liber III, Page 19, Sig. C2r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0108.rst``): Liber III, Page 18 (sig. ``C1v``, catchword ``erit``), ending mid-sentence ``eadem*`` in **PROPOSITIO III.**
+- **Current Folio** (``0109.rst``): Liber III, Page 19 (running header ``HARMONICIS LIB. III.   19``, signed ``C 2``, catchword ``PRO-``). Concludes **PROPOSITIO III.** (distinguishing generic consonance from propagated octave-identity in the tetragonal family, explaining how octaves sharpen by repeated oppositions while their remainders degrade harmonically, and noting that other polygon families also generate octave-identities through bisection), then presents **PROPOSITIO IV.** (any string consonant or dissonant with one term of a continuous double progression is likewise consonant or dissonant with every other term, warning sciolists not to abridge these axioms and propositions as redundant).
+- **Following Folio** (``0110.rst``): Liber III, Page 20 (sig. ``C2v``) — opens with **PROPOSITIO V.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Print Slips Preserved & Annotated**:
+  - Proof of Prop. III, paragraph 3 prints ``quodommodo`` (foul-case ``o`` for ``quodammodo``); preserved verbatim and annotated via ``[#f_0109_quodommodo]_``.
+  - Proof of Prop. IV, paragraph 2 prints ``nullan. Tautologia eſt,`` (compositor's slip ``nullan.`` for ``nulla``); preserved verbatim and annotated via ``[#f_0109_nullan]_``.
+- **1619 Print Spelling Preserved**:
+  - Proof of Prop. III, paragraph 5 prints ``ceteræ`` (without ``a``); normalized to ``ceterae`` rather than ``caeterae``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``ppter`` (with macron) -> ``propter``, ``itaq;`` -> ``itaque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u`` (``Vſus`` -> ``Usus``); ``j`` -> ``i`` (``hujus`` -> ``huius``, ``majore`` -> ``maiore``, ``ſequentj`` -> ``sequenti``, ``jam`` -> ``iam``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens ``*erit & secundae...*`` (continuing ``eadem*`` from ``0108.rst``) and closes **PROPOSITIO IV.** cleanly; catchword ``PRO-`` introduces **PROPOSITIO V.** on ``0110.rst``.

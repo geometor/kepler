@@ -1,0 +1,33 @@
+Folio 0011 (Page [i], Sig. \*1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0010.png``): Front blank flyleaf.
+- **Current Folio** (``0011.rst``): Unnumbered General Title Page (p. [i], unsigned ``*1r``) of the *editio princeps* of *Ioannis Keppleri Harmonices Mundi Libri V* (Linz: Johann Planck for Gottfried Tampach, Frankfurt bookseller, 1619). Enumerates the five books (Geometricus, Architectonicus, Harmonicus, Metaphysicus/Psychologicus/Astrologicus, Astronomico-Metaphysicus) and the Appendix comparing Kepler's harmonies with Claudius Ptolemy's *Harmonics* Book III and Robert Fludd's *Utriusque Cosmi Historia*. Notably represents the bibliographic state bearing the italic *ACCESSIT NUNC...* announcement for the 1596 Tübingen *Prodromus / Mysterium Cosmographicum* (23 years earlier, 1596 -> 1619) while retaining the five-page dedication to King James I (folios ``0013``–``0017``).
+- **Following Folio** (``0012.png``): Blank verso (``*1v``) of the 1619 General Title Page.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Ornament Band**: Centered rectangular arabesque fleuron ornament composed of printer's type flowers between the italic *ACCESSIT NUNC...* notice and the imperial privilege line (*Cum S. C. Mtis. Privilegio ad annos XV.*), followed by a horizontal printer's rule above ``ANNO M. DC. XIX.`` (standard typographic ornament, not a separate geometric woodcut).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Display Typography**: Set in graded Roman display capitals (``HARMONICES / MVNDI / LIBRI V. QVORVM``), Roman small-caps for book titles, Roman body type for the six synoptic descriptions, and italic for the *ACCESSIT NUNC* notice, privilege line, and date.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic/consonantal ``U``/``V`` and ``u``/``v``: ``MVNDI`` -> ``MUNDI``, ``QVORVM`` -> ``QUORUM``, ``GEOMETRICVS`` -> ``GEOMETRICUS``, ``ARCHITECTONICVS`` -> ``ARCHITECTONICUS``, ``FIGVRATA`` -> ``FIGURATA``, ``HARMONICVS`` -> ``HARMONICUS``, ``METAPHYSICVS`` -> ``METAPHYSICUS``, ``PSYCHOLOGICVS`` -> ``PSYCHOLOGICUS``, ``ASTROLOGICVS`` -> ``ASTROLOGICUS``, ``ASTRONOMICVS`` -> ``ASTRONOMICUS``, ``NVNC`` -> ``NUNC``, ``Priuilegio`` -> ``Privilegio``, ``PLANCVS`` -> ``PLANCUS``.
+  - Long-s ``ſ`` and ligatures ``æ``/``œ``: ``conſtituunt`` -> ``constituunt``, ``demonſtrationibus`` -> ``demonstrationibus``, ``ſeu`` -> ``seu``, ``ſolido`` -> ``solido``, ``Eſſentiâ`` -> ``Essentia``, ``præſertim`` -> ``praesertim``, ``cœleſtibus`` -> ``coelestibus``, ``deſcendentibus`` -> ``descendentibus``, ``eiuſque`` -> ``eiusque``, ``ſublunari`` -> ``sublunari``, ``abſolutiſſimis`` -> ``absolutissimis``, ``Oxonienſis`` -> ``Oxoniensis``, ``ſpeculationibus`` -> ``speculationibus``, ``Macrocoſmo`` -> ``Macrocosmo``, ``Microcoſmo`` -> ``Microcosmo``, ``inſertis`` -> ``insertis``, ``Auſtriæ`` -> ``Austriae``, ``Cœlorum`` -> ``Coelorum``, ``Tubingæ`` -> ``Tubingae``.
+  - Diacritics stripped: ``Congruentiâ`` -> ``Congruentia``, ``propriè`` -> ``proprie``, ``Naturâ`` -> ``Natura``, ``Eſſentiâ`` -> ``Essentia``.
+- **Abbreviations & Kerning**:
+  - ``libro II I.`` shows a minor type-spacing gap before the third ``I``; normalized to ``libro III.``.
+  - ``Cum S. C. Mᵗⁱˢ.`` (*Sacrae Caesareae Maiestatis*) normalized in plain text to ``Cum S. C. Mtis.``.
+  - ``Cl.`` (*Claudii*), ``Flud.`` (Robert Fludd), ``Bibl. Francof.`` (*Bibliopolae Francofurtensis*) preserved verbatim.
+  - Note the authentic 1619 orthography ``Keppleri`` (double ``p``), preserved on the title page.

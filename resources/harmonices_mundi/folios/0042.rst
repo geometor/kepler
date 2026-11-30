@@ -1,0 +1,36 @@
+:folio: 0042
+:page: 24
+:signature: C4v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_36
+:title: Liber I Prop. XXXVI end, Prop. XXXVII & Prop. XXXVIII (p. 24)
+:language: la
+:kind: body
+:status: ok
+
+*alterius bigae, & Elasson, ablata a Mizone sua, relinquat Elassona alterius.*
+
+*Quod aream Octogoni attinet, illa constat ex octo talibus trigonis, qualis est LQT. Sed constat Rectangulum QTRS ex talibus quatuor; est ergo semissis Areae: & est Meson, ut paulo antea probatum; ergo etiam duplum ejus, scilicet Area Octogoni, Meson est, per porisma Prop. 24. decimi Euclidis. Hinc Clavius Geom: Pract. libro VIII. Prop. 31. demonstrat, aream ejus esse medium proportionale inter aream Tetragoni inscripti & aream circumscripti Tetragoni, quae sunt ad invicem, ut 1. ad 2. quae determinatio quantitatis certae, infert eandem qualitatem Mesi.*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_37
+
+XXXVII. Propositio.
+-------------------
+
+Hekkaedecagoni latus habet Geometricam descriptionem ex angulis, sed lateris scientia longius evagatur, in gradus ignobiliores omnibus praemissis: multoque magis ejus stellarum latera, seu subtensae tribus, quinque, septem, sedecimis.
+
+*Quia bis octo sunt sedecim, ideo per latus Octogoni, figura haec ex iisdem fundamentis describitur, quibus antea Octogonus per latus Tetragoni.*
+
+*Esto QO latus non jam Tetragoni, sed Octogoni & QT, TO latera jam sedecanguli, & QP latus stellae Octangulae esto: id fuit prius Mizon: ergo & LM ejus dimidia erat Mizon. Quare rectangulum sub ST Effabili & LM Mizone, est speciei plane novae, cujus inter gradus superius explicatos, ut nobiliores, nulla fit mentio. Tale vero novum, ablatum ab eo, quod sub LT, TS, Effabilibus longitudine continetur, relinquit iterum remotiorem aliquam speciem, rectangulum scilicet sub MT, TS aequale quadrato TQ, lateris Hekkaedecagoni. Multo magis id verum de pluriangulis hujus Classis: ut 32. 64. 128. angulorum etc:*
+
+Cum sic habeat cum latere uno, seu subtensa uni sedecimae, jam illius potentia ablata a potentia diametri, relinquit subtensam, septem sedecimis, est igitur illa gradus remotioris.
+
+Tres vero sedecimae subtensam habent derivatam a subtensa tribus octavis per bisectionem: sunt igitur in remotiori gradu, quam illa; Et potentia subtensae tribus sedecimis, ablata a potentia diametri, relinquit potentiam subtensae quinque sedecimis. Est igitur haec rursum remotiori gradu.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_38
+
+XXXVIII. Propositio.
+--------------------
+
+Trigoni & Hexagoni latera geometricam habent descriptionem, ex angulis figurarum; & in circulum inscripta, sunt scibilia, illud tertio, hoc secundo gradu; plana vero, seu areae figurarum sunt Mesa, proportionis inter se duplae.

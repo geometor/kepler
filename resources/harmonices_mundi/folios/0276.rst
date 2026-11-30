@@ -1,0 +1,24 @@
+:folio: 0276
+:page: 186
+:signature: Aa1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Axioms I–IV (p. 186)
+:language: la
+:kind: body
+:status: ok
+
+Primum [#f_0276_m1]_ igitur hoc teneant lectores, rem hodie penes astronomos omnes esse certissimam, quod omnes Planetae Solem circumeant, excepta Luna, quae sola Terram habet pro centro: cujus quidem orbis seu curriculi quantitas non est tanta, ut in hac charta delineari possit in justa proportione ad caeteros. Accedit igitur quinque reliquis sexta Terra, quae seu suo proprio motu, quiescente Sole, seu immota ipsa, & converso toto Planetarum systemate, sextum & ipsa circulum circa Solem designat.
+
+Secundo, [#f_0276_m2]_ certum & hoc est, Planetas omnes fieri eccentricos, id est, mutare intervalla sua a Sole, sic ut in una parte circuli fiant a Sole remotissimi, in opposita proxime Solem veniant. In adjecto schemate pro singulis planetis facti sunt circuli terni; quorum nullus indicat viam ipsam Planetae eccentricam, sed medius quidem, ut in Marte BE, est aequalis Orbitae eccentricae, quoad longiorem ejus diametrum; Orbita vero ipsa, ut AD, tangit AF superiorem ex tribus, ab una plaga A, inferiorem CD ex opposita D: Circulus GH [#f_0276_m3]_ punctis adumbratus, & per centrum Solis descriptus, indicat viam Solis apud :person:`Tychonem Brahe <brahe>`; qui si hanc viam movetur, omnia omnino puncta totius Systematis planetarii, hic depicti, viam incedunt aequalem, quilibet suam propriam. Et uno ejus puncto, scilicet centro Solis, in una sui circuli parte stante, ut hic in infima; omnia omnino puncta Systematis stabunt in imis partibus suorum quodque circulorum. Veneris etiam tres circuli propter angustiam spacii coierunt in unum, praeter voluntatem.
+
+Tertio [#f_0276_m4]_ repetat lector ex Mysterio meo Cosmographico, quod edidi ante 22. annos: Numerum Planetarum seu curriculorum circa Solem, desumptum esse a sapientissimo Conditore ex quinque figuris regularibus solidis, de quibus :person:`Euclides <euclid>` jam ante tot saecula, librum scripsit, qui Elementorum dicitur, eo quod ex Propositionum serie sit constructus. Quod autem plura corpora regularia nequeant esse, hoc est, quod figurae planae regulares nequeant saepius, quam quinquies, in solidum congruere; id libro secundo hujus operis patuit.
+
+Quarto, [#f_0276_m5]_ quod attinet proportionem Orbitarum Planetariarum, illa quidem inter binas Orbitas vicinas semper est tanta, ut facile appareat, unamquamque illarum appropinquare proportioni unicae Orbium unius ex quinque solidis figuris, scilicet Orbis Circumscripti ad Orbem Inscriptum figurae: at non tamen plane aequalis est, ut olim ausus fui de perfecta denique astronomia polliceri. Nam post absolutam demonstrationem intervallorum, ex observationibus :person:`Brahei <brahe>`, deprehendi hoc, Cubi quidem angulis, intimo Saturni circulo applicatis, centra planorum fere tangere medium circulum Jovis; & Tetraëdri angulis intimo Jovis circulo insistentibus, centra planorum Tetraëdri, tangere fere Martis circulum extimum; sic Octaëdri angulis, ex Veneris quocunque circulo surgentibus (sunt etenim omnes tres in angustissimum intervallum redacti) Centra planorum Octaëdricorum penetrare & profundius descendere infra Mercurii cir-
+
+.. [#f_0276_m1] *Marginalis Kepleri (1619, p. 186)*: I. Quorum corporum circumitiones constituant Harmonias.
+.. [#f_0276_m2] *Marginalis Kepleri (1619, p. 186)*: II. Quae diversitas sit in illorum corporum intervallis.
+.. [#f_0276_m3] *Marginalis Kepleri (1619, p. 186)*: Huc refer schema ♄ ♃ ♂ ☉ ♀ ☿.
+.. [#f_0276_m4] *Marginalis Kepleri (1619, p. 186)*: III. Numerus corporum Harmonias facientium quam causam habeat
+.. [#f_0276_m5] *Marginalis Kepleri (1619, p. 186)*: IV. Magnitudo Sphaerarum, quas permeant illa corpora, quam causam habeat?

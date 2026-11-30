@@ -1,0 +1,34 @@
+Folio 0170 (Page 80, Sig. K4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0169.rst``): Page 79 (sig. ``K4r``, catchword ``Et``) — closes section ``X.`` of Caput XV on the affects of the eight Ecclesiastical Modes.
+- **Current Folio** (``0170.rst``): Page 80 (running header ``80   DE PROPORTIONIBUS``, unsigned verso ``K4v``, catchword ``vocis``). Concludes **Liber III, Caput XV** with a philosophical caveat on composers mixing affects across modes, then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_16`` and opens **Liber III, Caput XVI** (*Quid sit Cantus per Harmoniam, seu figuratus.*), arguing (with Vincenzo Galilei) that polyphonic harmony was unknown to antiquity and explaining the rise of mensural/figured notation and Kepler's formal definition of *Concentus harmonicus*.
+- **Following Folio** (``0171.rst``): Page 81 (sig. ``L1r``) — opens ``vocis Melodiam ;``, completing the sentence from the bottom of p. 80 and analyzing the four vocal parts (*Discantus, Altus, Tenor, Bassus*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Display Opening Line**: The first line of Caput XVI (``Etsi vox, Harmonia, veteribus usurpatur pro Can-``) is set in larger Roman display type beneath the centered chapter title.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Break**:
+  - ``.. unit-break:: harmonices_mundi/liber_iii/cap_16`` inserted directly before ``CAPUT XVI.`` and ``Quid sit Cantus per Harmoniam, seu figuratus.``.
+- **Person Tagging Note**:
+  - ``Vincentius Galilaeus`` refers to Vincenzo Galilei (*Dialogo della musica antica e della moderna*, 1581), left untagged rather than mis-linked to ``galileo`` (Galileo Galilei).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``veteribuſq;`` -> ``veteribusque``, ``ejuſdemq;`` -> ``ejusdemque``, ``eaſdē`` -> ``easdem``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V`` -> ``U``: ``CAPVT`` -> ``CAPUT``, ``Vtriculo`` -> ``Utriculo``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae`` (including Keplerian ``cæpit`` -> ``caepit``), ``ij`` -> ``ii`` (``ij`` -> ``ii``, ``varijs`` -> ``variis``); Latin grave/circumflex diacritics stripped (``quòd``, ``promiſcuè``, ``facilè``, ``Verùm``, ``Theoreticè``, ``harmonicè``, ``planè``, ``perpetuâ``, ``multâ``, ``à``, ``cùm``, ``perpetuò``, ``quàm``, ``ideò``, ``ipſâ``).
+  - Normalized tight kerning ``adFugas`` -> ``ad Fugas``; preserved ``duae tres`` (no comma at line break in 1619) verbatim.
+- **Cross-Folio Boundary**: Opens cleanly with ``Et jam tempus est,`` closing Caput XV, and ends mid-sentence ``ad simplicem unius`` (catchword ``vocis``), joining ``vocis Melodiam ;`` on ``0171.rst``.

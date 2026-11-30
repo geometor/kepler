@@ -1,0 +1,20 @@
+:folio: 0293
+:page: 201
+:signature: Cc1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 201)
+:language: la
+:kind: body
+:status: ok
+
+137. 138. inter perihelias. Et ad quartam intermediarum 5. 8. minus 30. 31. vel 2. 3. plus 31. 32, si Telluris 15. 16. cum 137. 138. addideris, colliges quam proxime 3. 5. inter aphelios motus Telluris & Veneris. Nam pars quinta de 94 *prim.* 50 *secund.* est 18 *prim.* 58 *secund.* cujus triplum est 56 *prim.* 54 *secund.* cum Tellus habeat 57 *pr.* 3 *sec.* Ad eandem si Veneris 34. 35. addideris, accumulas 5. 8. inter perihelios. Nam pars octava de 97 *pr.* 37 *sec.* est 12 *pr.* 12 *sec.* + quae sumpta quinquies foenerat 61 *pr.* 1 *sec.* cum Tellus habeat 61 *pr.* 18 *sec.*
+
+Denique ad ultimam intermediarum 3. 5. cum 126. 127, si addideris Veneriam 34. 35, componetur 24. 25. ultra 3. 5. & fit dissonum intervallum ex utroque compositum inter aphelios. Sin autem addideris Mercurialem proportionem 5. 12. minus 38. 39 ; jam de 1. 4. seu Disdiapason decedet quam proxime Diesis integra, pro proportione inter motus perihelios.
+
+Perfectae igitur inveniuntur Harmoniae, inter Saturni & Jovis convergentes, Diapason ; inter Jovis & Martis convergentes, Diapason cum Tertia molli fere ; inter Martis & Telluris convergentes, Diapente ; inter eorum perihelios Sexta mollis ; inter Telluris & Veneris aphelios Sexta dura, inter perihelios Sexta mollis ; inter conversos extremos Veneris & Mercurii Sexta dura : inter divergentes vel etiam inter perihelios, Disdiapason : adeo ut sine damno Astronomiae omnium subtilissime ex observationibus Braheanis extructae, reliqua exilissima discrepantia consumi posse videatur ; praesertim in motibus Veneris & Mercurii.
+
+Notabis autem, ubi non est Harmonia Major perfecta, ut inter Jovem & Martem ; ibi solum proxime perfectam deprehendi interlocationem figurae solidae, cum perihelia Jovis distantia sit proxime tripla apheliae Martis : ut ita haec biga perfectam Harmoniam, quam non habet in motibus, affectet in intervallis. Notabis amplius, Planetariam Saturni & Jovis majorem, excedere Harmonicam, scilicet Triplam, quantitate fere tanta quanta est Veneris propria ; & tantundem fere deesse communi majori Martis & Telluris, tantundem & duabus communibus, extremorum Telluris & Veneris, convergentium & divergentium. Notabis tertio, fere in superioribus esse Harmonias stabilitas inter convergentes : at in inferioribus, inter motus ejusdem plagae. Nota & quarto, inter Saturni & Telluris aphelios, esse proxime quinque Diapason ; nam pars tricesima secunda de 57 *prim.* 3 *secund.* est 1 *prim.* 47 *sec.* cum aphelius Saturni habeat 1 *pr.* 46 *sec.*
+
+Porro magnum discrimen interest inter explicatas singulorum Planetarum Harmonias, & inter junctorum. Nam illae quidem eodem temporis momento existere non possunt, hae vero omnino possunt : quia idem Planeta, versans in suo Aphelio, non simul potest esse & in opposito Perihelio : at duorum Planetarum alter in suo Aphelio, alter in suo Perihelio possunt esse eodem temporis momento. Adeoque quae proportio est Cantus simplicis seu Monodiae, quam Choralem Musicam dicimus, & quae sola Veteribus fuit

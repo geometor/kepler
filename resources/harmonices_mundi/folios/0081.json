@@ -1,0 +1,46 @@
+{
+  "folio": "0081",
+  "section": "liber_ii_prop_25",
+  "title": "Harmonices Mundi — liber_ii/prop_25, liber_ii/prop_26, liber_ii/prop_27 (fol. 0081)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0081.g1.png",
+      "svg_file": "0081.g1.svg",
+      "bbox": [
+        560,
+        0,
+        885,
+        689
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0081): The Five Platonic Solids with elemental motifs (Plates Oo–Rr)."
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "file": "0081.g2.png",
+      "svg_file": "0081.g2.svg",
+      "bbox": [
+        32,
+        1360,
+        1020,
+        1190
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0081): Kepler's Small (Ss) and Great (Tt) Stellated Dodecahedra."
+    },
+    {
+      "id": "g3",
+      "type": "diagram",
+      "file": "0081.g3.png",
+      "svg_file": "0081.g3.svg",
+      "bbox": [
+        544,
+        0,
+        851,
+        665
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0081): Rhombic Dodecahedron (Vv) and Rhombic Triacontahedron (Xx)."
+    }
+  ]
+}

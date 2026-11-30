@@ -1,0 +1,26 @@
+Folio 0076 (Tab. A–X, Copperplate I) — Transcription & Diplomatic Notes
+=======================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0075.png``): Blank verso of tipped-in copperplate leaf (classified ``blank`` in ``structure_map.json``).
+- **Current Folio** (``0076.rst``): Unnumbered, unsigned engraved copperplate leaf (*Tabula aenea I*, designated by the binder's note on pp. 52/55 for ``fol. 53``, bound in the scanned copy after p. 58). Carries two stacked rectangular copperplate engravings bearing engraved uppercase index letters ``A``–``K`` (upper plate: heptagonal antiprism/prism ``A``–``B``, odd-sided pentagon obstruction ``C``, the three regular planar tilings ``D``–``F``, rhombic tiling ``G``, gapping pentagons ``H``, overlapping heptagons ``I``, and six-pointed star tiling ``K``) and ``L``–``X`` (lower plate, omitting ``Q`` and ``U``, with a small plate numeral ``2`` at lower left: two-species uniform/mixed tilings ``L``, ``M``, ``N``, ``O``, ``P``, ``R``, ``S``, ``T``, ``V``, ``X``).
+- **Following Folio** (``0077.png``): Blank verso separating Copperplate I from Copperplate II (``0078.rst``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (engraved copperplate sheet containing only engraved figure letters ``A``–``K`` and ``L``–``X``, plus faint plate numeral ``2`` at bottom left of the lower plate).
+
+Graphics & Calibration
+----------------------
+
+- **Plate Manifest** (``0076.json``): Extracted plate ``0076.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0076.g1.svg``, embedded via ``.. container:: kepler-plate-pair``.
+- **Assigned Unit**: Routed to ``harmonices_mundi/liber_ii/prop_19`` in ``structure_map.json`` (matching the existing ``prop_19`` plate assignment).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Engraved Labels Verified**: All twenty engraved Latin letters ``A, B, C, D, E, F, G, H, I, K`` (upper plate) and ``L, M, N, O, P, R, S, T, V, X`` (lower plate; classical Latin alphabet skipping ``J``, ``Q``, ``U``, ``W``) visually verified directly on ``0076.png``.
+- **Editorial Key**: The concise Latin index lines beneath ``.. container:: kepler-plate-pair`` summarize the engraved letters and cross-reference Kepler's exact propositions on pp. 49–52.

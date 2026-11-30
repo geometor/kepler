@@ -1,0 +1,34 @@
+Folio 0178 (Page 88, Sig. L4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0177.rst``): Page 87 (sig. ``L4r``, catchword ``Est ta``) — concludes the three counterarguments against Bodin's definition of harmonic proportion.
+- **Current Folio** (``0178.rst``): Page 88 (running header ``88   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``L4v``, catchword ``popula-``). Explains in what limited sense Bodin's formula holds for the ancients' harmonic mean (deriving ``14 : 20 : 35`` from the arithmetic triple ``4 : 7 : 10`` by inverting the two ratios ``7:10`` and ``4:7``), critiques Bodin's 5-term illustration ``3. 4. 6. 8. 12.``, and then launches Section **I.** of the political survey comparing the three forms of commonwealth (*Popularis*, *Optimatum*, *Regia*).
+- **Following Folio** (``0179.rst``): Page 89 (sig. ``M1r``) — opens with the 1619 printer's slip ``pularem ille comparat`` (missing the initial syllable ``po-`` despite the catchword ``popula-`` on p. 88).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 18–19 (cued by an inline asterisk ``*`` after ``sic`` and anchored via ``[#f_ratio_7_10]_``): ``* 7. 10.`` / ``  4. 7.`` -> ``7. 10. / 4. 7.`` (showing the transposed ratio order ``7:10`` before ``4:7``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Corrections Against Secondary Draft**:
+  - Restored two italic spans present in the 1619 print that were dropped in the earlier draft: ``*Rationibus aequalium*`` (line 3) and ``*quod sit excessuum inter tres numeros, eadem proportio, quae extremorum*`` (lines 6–7).
+  - Line 20 prints ``17ſ.`` using the traditional *semis* (half) long-s notation for ``17½``; rendered as ``17½`` for mathematical clarity.
+  - Confirmed catchword ``popula-`` at the bottom right of p. 88 against the truncated top line ``pularem`` on p. 89 (see ``0179.notes.rst``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Quicunq;`` -> ``Quicunque`` (line 7), ``cõtinetur`` -> ``continetur`` (line 38).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``vtraque`` -> ``utraque`` (line 22), ``vt`` -> ``ut`` (lines 28, 43).
+  - ``ijs`` -> ``iis``, ``jam`` -> ``iam``, ``majores`` / ``majorem`` / ``major`` -> ``maiores`` / ``maiorem`` / ``maior``, ``ejus`` -> ``eius``.
+  - Preserved Keplerian spellings ``quadamtenus``, ``spacia`` (line 35), ``precium`` (line 41).
+  - Latin diacritics stripped (``propriissimè``, ``quòd``, ``verè``, ``potiùs``, ``Arithmeticâ``, ``expressâ``, ``tantùm``, ``verò``, ``cùm``, ``eâ``, ``variè``, ``tàm``, ``quàm``).

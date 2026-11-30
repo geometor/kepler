@@ -1,0 +1,28 @@
+:folio: 0333
+:page: 241
+:signature: Hh1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 241)
+:language: la
+:kind: body
+:status: ok
+
+praesentantur ab Astronomia. At primo diminutionem illam non possum defendere rationibus Harmonicis ; non enim quadrabit aphelius Mercurii in ullam scalam Musicam; nec tenetur in Planetis, oppositis in Mundo, plenaria ratio oppositionis omnium conditionum. Deinde motus Mercurii medius diurnus fit nimis magnus; eoque periodicum ☿ tempus, quod est totius astronomiae certissimum, nimium abbreviatur. Itaque maneo in politia Harmonica motuum, hic usurpata & toto cap. IX. confirmata. Veruntamen [#f_0333_m1]_ hoc exemplo vos, quotquot in hujus libri lectionem incidetis, Mathematicis disciplinis, & summae philosophiae cognitione imbuti, omnes provoco : agite strenui, vel unam ex Harmoniis passim applicatis convellite, cum alia aliqua permutate; & experimini, num tam prope astronomiam, cap. IV. praescriptam accessuri sitis: vel contendite rationibus, num melius & convenientius aliquid motibus coelestibus astruere, dispositionem vero a me adhibitam in parte vel toto destruere possitis. Quicquid ad gloriam pertinuerit Conditoris & Domini nostri; id aeque vobis per meum hunc librum licitum esto, ac ipse licentiam mihi sumpsi ad hanc horam usque, mutandi passim illa, quae prioribus diebus oscitanti cura, vel properanti ardore praepostere concepta deprehendere potui.
+
+IL. Epiphonema.
+---------------
+
+Bonum erat, solidas figuras in genesi intervallorum cedere rationibus Harmonicis, Harmoniasque binorum Majores, Harmoniis universalibus omnium; quantum hujus erat necesse.
+
+*Pulchro casu ad septenarii Quadratum IL devenimus; ut hoc veluti Sabbatum quoddam succedat, praemissis sex solidis Octonariis Effatorum, de opere Coelorum. Merito etiam Epiphonema feci, quod inter Axiomata praemitti potuit : quia etiam Deus jam defunctus opera Creationis, vidit omnia, quae fecerat, & ecce erant valde bona.*
+
+*Duo sunt Epiphonematis membra: primum de Harmoniis in genere, sic demonstratur. Nam ubi delectus est inter diversa se mutuo non ex asse ferentia: ibi praeferenda esse praestantiora, derogandumque vilioribus, quantum necesse est, ipsa vox τοῦ κόσμου, quae ornatum significat, arguere videtur. Atqui quanto vita corpore, forma materia, tanto praestat ornatus Harmonicus Geometrico simplici.*
+
+*Nam ut Animantum corpora perficit vita, quia ad hanc agendam sunt natae;* [#f_0333_n1]_ [#f_0333_m2]_ *quod ex Archetypo Mundi, qui est ipsa essentia divina, sequitur: sic regiones Planetis attributas, motus, sideris quamque sui, metatur; quia ut sidus moveri posset, regio illi sua fuit assignata. Atqui figurae quinque solidae, vi vocis ipsius, ad spacia regionum pertinent, & ad illarum, corporumque numerum; Harmoniae* [#f_0333_m3]_ *vero ad motus. Rursum ut Materia diffusa est & indefinita ex seipsa; Forma definita, unita, & terminans ipsam materiam : sic etiam proportionum Geometricarum infinitae sunt ; Harmoniae paucae. Etsi enim inter Geometricas etiam certi sunt gradus definitionum formationumque & restrictionum ; nec plures tribus existere possunt ex adscriptione orbium ad figuras regulares : attamen has etiam commune cum reliquis omnibus accidens sequitur; quod praesupponitur infinita quantitatum sectio possibilis ; quam etiam actu quodammodo involvunt illae, quarum termini*
+
+.. [#f_0333_m1] *Marginalis Kepleri (1619, p. 241)*: Provocatio
+.. [#f_0333_n1] *Nota diplomatica (1619, p. 241)*: The 1619 Linz print reads ``quia ad hanc agendam sunt natæ;`` (feminine ``natae`` instead of neuter ``nata`` agreeing with ``corpora``); preserved verbatim.
+.. [#f_0333_m2] *Marginalis Kepleri (1619, p. 241)*: Vide lib. IV. fol. 163.
+.. [#f_0333_m3] *Marginalis Kepleri (1619, p. 241)*: vide lib. IV.

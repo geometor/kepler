@@ -1,0 +1,20 @@
+{
+  "folio": "0225",
+  "section": "liber_iv_cap_05",
+  "title": "Harmonices Mundi — liber_iv/cap_05 (fol. 0225)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0225.g1.png",
+      "svg_file": "0225.g1.svg",
+      "bbox": [
+        64,
+        384,
+        776,
+        1512
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. IV, p. 135, fol. 0225): Figura I (Diameter / Opposition 180°) & Figura II (Square 90° reciprocally inscribed)."
+    }
+  ]
+}

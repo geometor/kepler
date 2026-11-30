@@ -1,0 +1,39 @@
+Folio 0190 (Page 100, Sig. N2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0189.rst``): Page 99 (sig. ``N2r``, catchword ``non``) — introduces Bodin's disjunct proportion ``3 : 6 : 5 : 10``.
+- **Current Folio** (``0190.rst``): Page 100 (running header ``100   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``N2v``, catchword ``non``). Corrects Bodin's musical errors on ``3 : 6 : 5 : 10`` (which is consonant) and ``2 : 4 : 9 : 18`` (whose dissonance comes from the unconstructible nonagon not being among the ``Ἐπιστητά``, not from geometric disjunction), as well as ``4 : 6 : 8 : 12`` (which is not a continuous geometric proportion since ``4:6 != 6:8``, yet forms a common consonance ``2:3:4:6``). Then formulates Kepler's own political synthesis reconciling :person:`Aristotle <aristotle>` and Bodin: assigning arithmetic and geometric proportions to courts of law (*iudicia*) while reserving harmonic proportions to the supreme ruler's *ratio status*. Ends mid-sentence ``Iudiciis & iustitiae dedit, derogat,``.
+- **Following Folio** (``0191.rst``): Page 101 (sig. ``N3r``) — opens ``non iam iudicat, sed officio superiori fungitur,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 9–12 (anchored at ``in statu Regio ;`` via ``[#f_regiae_temperamentum]_``): ``Regiæ Gu-bernationis Tempera-mentum.`` -> ``Regiae Gubernationis Temperamentum.``
+- Left margin, beside lines 32–35 (anchored at ``Politicum agerem ;`` via ``[#f_harmonicae_idea]_``): ``Harmoni-cę vera, idea Optimæ Reip.`` -> ``Harmonicae vera idea Optimae Reip.``
+- Left margin, beside lines 41–46 (anchored at ``soluto legibus.`` via ``[#f_proportiones_iudicia]_``): ``Proportio-nes Geome-tr: & Arith: non ad Ra-tionem ſta-tus pertine-re, ut Har-mõicas, ſed ad judicia tantum.`` -> ``Proportiones Geometr: & Arith: non ad Rationem status pertinere, ut Harmonicas, sed ad iudicia tantum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction Against Secondary Draft**:
+  - Line 22 verified at high magnification: prints ``cõtinuæ proportionis ſpecimẽ edere`` -> ``continuae proportionis specimen edere`` (correcting the earlier draft's misreading ``speciem``).
+- **Polytonic Greek Verified Against 1619 Scan**:
+  - Line 9 verified at high magnification: prints ``Ἐπιστητά`` (using the 17th-century ``στ`` stigma ligature ``ϛ`` and ``τα`` ligature with acute accent).
+- **Expanded Renaissance Contractions, Nasal Macrons & Suspensions (1619 Print)**:
+  - ``n.`` -> ``enim`` (line 2), ``Deniq;`` / ``deniq;`` -> ``Denique`` / ``denique`` (lines 9, 25), ``utq;`` -> ``utque`` (line 12), ``utriq;`` -> ``utrique`` (line 15), ``cuiq;`` -> ``cuique`` (line 19), ``q̃`` -> ``quae`` (line 19), ``utrarumq;`` -> ``utrarumque`` (line 28), ``Atq;`` -> ``Atque`` (line 31), ``ejusq;`` -> ``eiusque`` (line 35), ``Arithmeticæq;`` -> ``Arithmeticaeque`` (line 37), ``Itaq;`` -> ``Itaque`` (line 42), ``Arithmeticamq;`` -> ``Arithmeticamque`` (lines 42–43).
+  - ``disjunctionẽ`` -> ``disiunctionem``, ``reã`` -> ``ream``, ``cõmunem`` -> ``communem`` (lines 2, 24), ``harmoniã`` -> ``harmoniam``, ``affectionẽ`` -> ``affectionem``, ``disjũctio`` -> ``disiunctio``, ``numerorũ`` -> ``numerorum`` (lines 5, 37), ``exemplũ`` -> ``exemplum``, ``destinatũ`` -> ``destinatum``, ``nõ`` -> ``non`` (lines 9, 17, 43), ``temperamentũ`` -> ``temperamentum`` (lines 9, 20), ``interdũ`` -> ``interdum``, ``tenuiorũ`` -> ``tenuiorum``, ``posterũ`` -> ``posterum``, ``cõmendabile`` -> ``commendabile``, ``Duũviratus`` -> ``Duumviratus``, ``constituãtur`` -> ``constituantur``, ``omniũ`` -> ``omnium`` (lines 15, 23), ``ordinũ`` -> ``ordinum``, ``plurimũ`` -> ``plurimum``, ``cõtinuæ`` -> ``continuae``, ``specimẽ`` -> ``specimen``, ``rerũ`` -> ``rerum`` (lines 32, 39), ``locũ`` -> ``locum``, ``incõcussa`` -> ``inconcussa``, ``formã`` -> ``formam``, ``administrationẽ`` -> ``administrationem``, ``totũ`` -> ``totum``, ``mandãtur`` -> ``mandantur``, ``tenẽtur`` -> ``tenentur``, ``Geometricã`` -> ``Geometricam``, ``relegarẽ`` -> ``relegarem``, ``concentuũ`` -> ``concentuum``, ``harmonicorũ`` -> ``harmonicorum``, ``Nã`` -> ``Nam``, marginal ``Harmõicas`` -> ``Harmonicas``.
+  - ``-us`` suspension ``9``: ``deliberationib9`` -> ``deliberationibus`` (line 16), ``cõcent9`` -> ``concentus`` (line 38), ``un9`` -> ``unus`` (line 39), ``legib9`` -> ``legibus`` (line 41), ``Bodin9`` -> ``Bodinus`` (line 44).
+  - Standard abbreviations ``scil.``, ``sc.``, ``Rep:``, ``Reip.`` retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` and e-caudata ``ę`` (`discordantię`, `sępe`, `Geometricę`, `pręscriptę`, marginal `Harmonicę`) -> ``ae``.
+  - ``disjunctionẽ`` / ``disjũctio`` / ``disjunctæ`` / ``disjunctione`` -> ``disiunctionem`` / ``disiunctio`` / ``disiunctae`` / ``disiunctione``, ``subjiciat`` -> ``subiiciat``, ``proprijs`` -> ``propriis``, ``munijs`` -> ``muniis``, ``plebeji`` -> ``plebeii``, ``copijs`` -> ``copiis``, ``circumjiciat`` -> ``circumiiciat``, ``præsidij`` -> ``praesidii``, ``Politijs`` -> ``Politiis``, ``ejusq;`` -> ``eiusque``, ``justitiæ`` -> ``iustitiae``, ``Judicia`` / ``judicia`` / ``Judicibus`` / ``judicijs`` -> ``Iudicia`` / ``iudicia`` / ``Iudicibus`` / ``iudiciis`` (note ``Iudiciis`` on line 47 is already printed with ``I``), ``ijdem`` -> ``iidem``, ``ijs`` -> ``iis``.
+  - Latin diacritics stripped (``ineptè``, ``eâdem``, ``verè``, ``à``, ``experientiâ``, ``verò``, ``mixturâ``, ``sanè``, ``tutelâ``, ``rarò``, ``cùm``, ``Contrà``, ``potiùs``).
+  - Tagged ``Aristoteli``, ``Aristotele``, and ``Aristoteles`` with ``:person:`... <aristotle>```.

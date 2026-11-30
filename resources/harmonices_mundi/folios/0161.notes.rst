@@ -1,0 +1,39 @@
+Folio 0161 (Page 71, Sig. I4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0160.rst``): Page 70 (sig. ``I3v``, catchword ``Ut``) — presents Orders ``I.`` and ``II.`` of the three vulgar octave orders.
+- **Current Folio** (``0161.rst``): Page 71 (running header ``HARMONICIS LIB. III.   71``, right-margin running chapter mark ``CAP. XIV.``, unsigned recto ``I4r``, catchword ``Hoc``). Completes the three vulgar orders with Order ``III.`` (Lydian, semitone in the third place, grouping Species ``II, VII, V, X, XIII``), notes how organists transpose freely via ``♭`` and ``♯``, and analyzes the fivefold articulation of contiguous tones (two or three consecutive tones) across the 14 octave species.
+- **Following Folio** (``0162.rst``): Page 72 (sig. ``I4v``) — opens ``Hoc pacto in nostris XIV. speciebus``, raising the count from 14 to 24 and 72 modes and beginning the reconciliation with the eight Ecclesiastical Modes.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 1: ``CAP. XIV.`` (running chapter marker, logged here rather than as a body footnote).
+- The right-hand equivalence notes (*Aequipollentia in imo diapente vera.*, *Aequipollentia minor.*, *Aequipollentia minima.*) are placed in the third column of the Order III ``.. list-table::``.
+
+Graphics & Ornaments
+--------------------
+
+- **Five Unextracted 5-Line Bass-Clef Musical Staves (right of closing paragraph)**: Stacked vertically and divided by double barlines into interval spans captioned beneath:
+  1. ``Tertia minor.`` | ``Tres Toni.`` | ``Tertia minor.``
+  2. ``Semiton:`` | ``Tres Tonj.`` | ``Sem:`` | ``Tertia ma.``
+  3. ``Semiton:`` | ``Tres Toni.`` | ``Sem:`` | ``Tertia ma.``
+  4. ``Duo Toni.`` | ``Semito:`` | ``Duo Toni.`` | ``Tert. mi.``
+  5. ``Tert: mi.`` | ``Duo T.`` | ``Semit.`` | ``Tert. ma.``
+  Not registered in ``0161.json``; documented via ``[#f_0161_staves]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored 1619 Reading Relative to Legacy ``la.rst``**:
+  - Final paragraph, line 1 prints ``quęnam`` (with e-caudata ``ę``) -> ``quaenam`` (legacy ``la.rst`` omitted ``a`` as ``quenam``).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``utrinq;`` -> ``utrinque``, ``eaq;`` -> ``eaque``.
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, e-caudata ``ę`` -> ``ae``, ``ij`` -> ``ii`` (``ſemitonijs`` -> ``semitoniis``); Latin grave/acute/circumflex diacritics stripped (``vulgò``, ``ergò``, ``ſecundùm``, ``à``, ``tantùm``, ``neceſſariò``, ``extremó``, ``ſuprà``, ``infrà``, ``inferiùs``, ``ſuperiùs``).
+  - Musical accidental glyphs ``b & ※`` normalized to ``♭ & ♯``.
+  - Tightly kerned right-column ``Æquipollentiami / nima.`` normalized to ``Aequipollentia minima.``; ``Tres Tonj.`` under staff 2 normalized to ``Tres Toni.`` in the footnote summary.
+- **Cross-Folio Boundary**: Opens cleanly with Order ``III.`` and closes cleanly at ``Semitonium infra habens.`` (catchword ``Hoc`` leading into ``Hoc pacto`` on ``0162.rst``).

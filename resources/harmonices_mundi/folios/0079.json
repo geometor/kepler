@@ -1,0 +1,20 @@
+{
+  "folio": "0079",
+  "section": "liber_ii_prop_20",
+  "title": "Harmonices Mundi — liber_ii/prop_20 (fol. 0079)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0079.g1.png",
+      "svg_file": "0079.g1.svg",
+      "bbox": [
+        736,
+        1440,
+        1128,
+        1600
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. II, fol. 0079): Extended semi-regular planar congruences and vertex obstructions (Cc–Pp)."
+    }
+  ]
+}

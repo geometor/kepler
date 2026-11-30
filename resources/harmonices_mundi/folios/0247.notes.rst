@@ -1,0 +1,36 @@
+Folio 0247 (Page 157, Sig. V3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0246.rst``): Page 156 (sig. ``V2v``, catchword ``CAP.``) — concludes **Caput VI**.
+- **Current Folio** (``0247.rst``): Page 157 (running header ``HARMONICIS LIB. IV.   157``, printed signature ``V 3`` = ``V3r``, catchword ``Quibus``). Opens **CAPUT VII** (*Epilogus, de Natura sublunari, facultatibusque Animae inferioribus, praesertim iis, quibus Astrologia nititur*), lists Kepler's prior treatises on the Earth-soul and astrological foundations (1604–1618), announces a comprehensive synthesis (*Syllogus*) of the soul for its own sake, and reviews the Platonic/Proclean distinction between Mind (*PARADIGMATA*) and World-Soul (*ICONES*).
+- **Following Folio** (``0248.rst``): Page 158 (sig. ``V3v``) — opens ``Quibus illi potissimum ventis contemplationis agitati...``, turning to Kepler's own twenty-year meteorological observations and the Earth-soul (*Natura sublunaris*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- No ``CAP. VII.`` rubric in the top margin (chapter title centered at top of page).
+- Right margin, beside lines 34–35 (anchored at ``Proclus`` via ``[#f_0247_m1]_``): ``Fol. 115.`` / ``117.`` -> ``Fol. 115. 117.``
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initial ``M``**: Two-line roman capital ``M`` + small capital ``V`` (``MVlta``) opening **CAPUT VII**. No woodcuts or diagrams on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 10 prints ``& 113. &c:`` (colon after ``&c:``); line 11 preserves the German umlaut ``Röslini;``.
+  - Line 32 prints ``conservationi animantum`` (classical genitive plural, vs. ``animantium`` in secondary editions); preserved verbatim and annotated via ``[#f_0247_animantum]_``.
+  - Lines 37–38 print ``Ideæ omnium sensi-lium`` (Kepler's standard form ``sensilis``, vs. ``sensibilium`` in secondary editions); preserved verbatim and annotated via ``[#f_0247_sensilium]_``.
+  - Lines 41–42 set ``PARADIGMATA`` and ``ICONES`` in small capitals; preserved as uppercase ``PARADIGMATA`` and ``ICONES``.
+  - Line 42 prints ``facilimè`` (single ``l`` -> ``facilime``).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``-us`` suspension ``⁹``: ``frigorib⁹`` -> ``frigoribus`` (line 21).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Capitals and drop-cap: ``CAPVT VII.`` -> ``CAPUT VII.``, ``MVlta`` -> ``Multa``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``Harmonijs`` -> ``Harmoniis``), and Latin grave/circumflex diacritics (``à``, ``stellâ``, ``novâ``, ``Opticâ``, ``consultò``, ``latè``, ``Cùm``, ``curâ``, ``Animâ``, ``paulò``, ``generaliùs``, ``verò``, ``cùm``, ``aliâs``, ``quòd``, ``primò``, ``secundariò``, ``eâ``, ``facilimè``) normalized.
+- **Entity Annotations**: Tagged ``:person:`Platonem <plato>``` and ``:person:`Proclus <proclus>``` (registered in ``resources/persons.json``).

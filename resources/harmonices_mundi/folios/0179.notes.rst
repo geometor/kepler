@@ -1,0 +1,36 @@
+Folio 0179 (Page 89, Sig. M1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0178.rst``): Page 88 (sig. ``L4v``, catchword ``popula-``) — opens Section **I.** (``Cum tres sint Politiarum formae, Popularis Optimatum & Regia ;``).
+- **Current Folio** (``0179.rst``): Page 89 (running header ``HARMONICIS. LIB. III.   89``, right margin ``POLITICA.``, printed signature ``M`` = ``M1r``, catchword ``cerum``). Completes Section **I.** expounding Bodin's comparison of Democracy (*Popularis*) to arithmetic proportion (lot and equality), Aristocracy (*Optimatum*) to geometric proportion (merit and rank), and Monarchy (*Regius status*) to harmonic proportion (tempered rule oriented toward the common harmony of the commonwealth), then opens Section **II.** citing Xenophon's *Cyropaedia* (young Cyrus judging the two tunics). Ends mid-word ``hominem pro-``.
+- **Following Folio** (``0180.rst``): Page 90 (sig. ``M1v``) — opens ``cerum curta tunica`` (healing ``pro-`` + ``cerum`` -> ``procerum``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (right margin carries only the section running label ``POLITICA.``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 1 begins ``pularem ille comparat`` (missing the initial syllable ``po-`` of ``popularem``, even though p. 88 prints the catchword ``popula-``); preserved verbatim and annotated via ``[#f_pularem]_``.
+- **Cross-Folio Hyphenation**:
+  - Line 47 breaks ``procerum`` across the page boundary as ``hominem pro-`` (catchword ``cerum``); preserved as ``pro-`` so ``folio_assemble.py`` heals ``pro-`` + ``cerum`` into ``procerum``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``distinguũ-tur`` -> ``distinguuntur`` (lines 22–23), ``relinquũtur`` -> ``relinquuntur`` (line 24), ``proportionẽ`` -> ``proportionem`` (line 25).
+  - ``utroq;`` -> ``utroque`` (lines 34–35), ``graduumq;`` -> ``graduumque`` (line 36), ``populumq;`` -> ``populumque`` (line 37), ``mutuamq;`` -> ``mutuamque`` (line 42).
+  - Standard abbreviations ``Rep.``, ``Reip.``, ``Resp.`` retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (preserving ``cœco`` -> ``coeco`` on lines 35–36 alongside ``cæca`` -> ``caeca`` on line 9), ``Vbi`` -> ``Ubi`` (lines 12, 24).
+  - ``jus`` -> ``ius``, ``ijs`` -> ``iis``, ``jam`` -> ``iam``, ``cujus`` -> ``cuius``, ``judicium`` -> ``iudicium``, ``jura`` -> ``iura``, ``Majestatis`` -> ``Maiestatis``, ``justitiae`` -> ``iustitiae``, ``conjunctio`` -> ``coniunctio``, ``juxtà`` -> ``iuxta``, ``ejusque`` -> ``eiusque``.
+  - Preserved Kepler's two-word spelling ``Cyri paedia`` (line 46).
+  - Latin diacritics stripped (``quàm``, ``gratiâ``, ``à``, ``benè``, ``demùm``, ``eâ``, ``contrariò``, ``verò``, ``maximè``, ``rectissimè``, ``juxtà``, ``cùm``).

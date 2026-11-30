@@ -1,0 +1,34 @@
+Folio 0222 (Page 132, Sig. R2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0221.rst``): Page 131 (sig. ``R2r``, catchword ``binae``) — ends mid-sentence ``ut interdum``.
+- **Current Folio** (``0222.rst``): Page 132 (running header ``132   DE CONFIGURATIONIBUS``, unsigned verso ``R2v``, catchword ``CAP. V.``). Completes **Liber IV Caput IV**: finishes **Difference IV** (distinguishing the indivisible moment of an exact aspect from the lasting material commotion it triggers—like a fired bronze cannon remaining hot or a fevered body cooling slowly—and noting how the Earth-Soul ignores continuous dissonance to dance to geometric aspects like ``30°, 60°, 90°, 120°``), then states **Difference V** (Book III prioritizes *Scibilitas* / constructibility, whereas Book IV prioritizes *Congruentia* / planar and solid congruence), referring ahead to Caput V.
+- **Following Folio** (``0223.rst``): Page 133 (sig. ``R3r``) — opens **Liber IV Caput V** cleanly at the top of the page (confirmed by catchword ``CAP. V.``; no ``.. unit-break::`` needed on ``0222``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. IV.`` (not anchored as footnote).
+- Left margin, beside lines 6–9 (anchored at ``quatenus sunt in fieri,`` via ``[#f_0222_m1]_``): ``Non tamen / momenta- / neus earum / effectus.`` -> ``Non tamen momentaneus earum effectus.``
+- Left margin, beside lines 18–22 (anchored at ``quas supra Cap. II. diximus`` via ``[#f_0222_m2]_``): ``Fol. 124. / Sunt mixtæ / incongruis / inefficaci- / bus`` -> ``Fol. 124. Sunt mixtae incongruis inefficacibus``
+- Left margin, beside lines 31–33 (anchored at ``arbitrio constitui consilioque canentis`` via ``[#f_0222_m3]_``): ``Sunt neceſ- / ſariæ non / procuratæ.`` -> ``Sunt necessariae non procuratae.``
+- Left margin, beside lines 41–43 (anchored at ``annectendum primo`` via ``[#f_0222_m4]_``): ``Diſſimilitu- / do in cauſa- / rum ordine.`` -> ``Dissimilitudo in causarum ordine.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Pure prose folio closing Caput IV cleanly at bottom of page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Paragraph 1, line 3 prints ``in momentis indivisibilibus`` (restoring the full word ``indivisibilibus``, corrupted to ``indivisibus`` in secondary transcriptions).
+  - Paragraph 2, line 18 prints ``quas supra Cap. II. diximus`` (with marginal cross-reference ``Fol. 124.``, which is actually Caput III p. 124; Kepler's printed ``Cap. II.`` preserved verbatim).
+  - Preserved Keplerian spellings ``foelicior``, ``author``, ``scil.``, ``&c.``, and small-caps/all-caps ``ESSE`` (line 38).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``pyrij`` -> ``pyrii``), and Latin grave/circumflex diacritics (``verè``, ``propriè``, ``verò``, ``à``, ``longè``, ``ultrà``, ``conſumptâ``, ``materiâ``, ``colliquatâ``, ``ejectâ``, ``quàm``, ``Harmoniâ``, ``cùm``, ``geometricâ``, ``neceſſariò``, ``Naturâ``, ``quodammodò``, ``tantùm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``binae vel trinae consonarent`` (continuing ``ut interdum`` from ``0221.rst``) and closes **Caput IV** cleanly with ``in explicatione Axiomatum.`` (catchword ``CAP. V.`` leading into ``0223.rst``).

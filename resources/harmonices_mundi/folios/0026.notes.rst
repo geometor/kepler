@@ -1,0 +1,36 @@
+Folio 0026 (Page 8, Sig. A4v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0025.rst``): Page 7 (sig. ``A4r``, catchword ``VI. De-``) — closes with Definitio V (*Describere Figuram*).
+- **Current Folio** (``0026.rst``): Page 8 (running header ``8   De Figurarum Harmon.``, unsigned verso ``A4v``, catchword ``X. De-``). Presents four foundational epistemological definitions of Book I: **Definitio VI** (*Inscribere Figuram circulo*), **Definitio VII** (*Scire in geometricis*; ``.. unit-break:: harmonices_mundi/liber_i/def_07``), **Definitio VIII** (*Scibile* / ``γνώριμον``; ``.. unit-break:: harmonices_mundi/liber_i/def_08``), and **Definitio IX** (*Demonstratio* / ``Πόριμα`` and the distinction between mere geometric determination ``τακτὴ`` and true intellectual knowability; ``.. unit-break:: harmonices_mundi/liber_i/def_09``).
+- **Following Folio** (``0027.rst``): Page 9 (sig. ``b1r``) — opens **Definitio X** (*Propria demonstratio*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut Diagram (Left side, under Def. VI)**: Regular pentagon ``ABCDE`` inscribed in a circle (top ``A``, right ``B``, lower-right ``C``, lower-left ``D``, left ``E``, center ``L``) with a dotted diameter extending from vertex ``D`` through center ``L`` to the circle opposite side ``AB``. Not yet extracted into ``0026.json`` / ``0026.g1.png``; therefore no ``.. picture::`` block is embedded in ``0026.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_07`` before ``VII. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_08`` before ``VIII. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_09`` before ``IX. Definitio.``.
+- **Polytonic Greek Terms**:
+  - Def. VIII: ``γνώριμον.`` preserved verbatim.
+  - Def. IX: ``Πόριμα.`` (1619 prints ``Πόριμα.`` without ``σ``, rather than classical ``Πόρισμα``) preserved verbatim; ``τακτὴ`` (printed with ``κτ`` ligature and grave accent) preserved verbatim.
+- **Display Initials & Authentic 1619 Spellings**:
+  - Two-line initials ``I`` + ``Nſcribere``, ``S`` + ``Cire``, ``S`` + ``Cibile``, ``D`` + ``Emonſtratio`` normalized to ``Inscribere``, ``Scire``, ``Scibile``, ``Demonstratio``.
+  - Renaissance/1619 spellings preserved verbatim: ``negocio`` (Def. VII), ``difficilima`` (single ``l``, Def. IX italic commentary).
+- **Expanded Abbreviations & Orthographic Regularizations**:
+  - ``Deniq;`` -> ``Denique``, ``qualicunq;`` -> ``qualicunque``.
+  - ``uel`` -> ``vel``, ``ejus`` -> ``eius``, ``justam`` -> ``iustam``, ``alicujus`` -> ``alicuius``, ``alijs`` -> ``aliis``; long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``quâ conſtitutâ``, ``facilè``, ``eâ``, ``poſteà``, ``certâ & geometricâ``, ``longâ``, ``à``, ``verò``, ``geometricè``, ``naturâ ſuâ``, ``ſuprà``).

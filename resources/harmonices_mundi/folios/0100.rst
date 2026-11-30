@@ -1,0 +1,33 @@
+:folio: 0100
+:page: 10
+:signature: B1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III Caput I (p. 10)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT I. De causis consonantiarum.
+===================================
+
+**DEFINITIO.**
+
+Cum veteres usi sint his vocibus, Μονόφωνον Ἀντίφωνον, Ὁμόφωνον, Διάφωνον, Σύμφωνον, Ἀσύμφωνον, Nobis Dissonum idem sonabit, quod Ἀσύμφωνον, Consonum idem quod Σύμφωνον, cuius sunt differentiae, Identicum, quod pro Ὁμοφώνῳ usurpabimus; & non Identicum, quod pro Διαφώνῳ. Et Identici erunt duae species, unisonum, & Identicum ex opposito.
+
+**DEFINITIO.**
+
+In Geometria differunt vocabula Pars & Partes, Pars enim dicitur, cuius est Totum secundum certam proportionem Multiplex, puta duplum, triplum, quadruplum; Partes vero, quando non solum & unicum Totum, sed aliqua Totorum multitudo fuerit illarum Multiplex. Ut, una septima, dicitur Pars, quia totus circulus, est septuplum huius partis: at tres septimae dicuntur non Pars sed Partes, quia summa trium circulorum, est septuplum huius arcus.
+
+Hic vero nos hac distinctione non utemur; sed Partem dicemus tam unam quam alteram dictarum portionum; hoc est, omnis portio longitudine effabilis, dicetur nobis Pars; cum hac tamen restrictione, sit [#f_sit]_ fuerit non maior semicirculo.
+
+Residuum vero illud dicetur, quod ablata portione effabili a Toto, remanet, non minus existens semicirculo.
+
+*Valde necessaria est distinctio Residui a Parte, quia potest esse Pars consona, eiusque Residuum dissonum, ut videbimus.*
+
+**DEFINITIO.**
+
+Chorda hic sumitur non pro subtensa arcui circuli, ut in Geometria, sed pro omni longitudine, quae apta est ad sonum edendum; & quia sonus per motum elicitur; in abstracto chorda intelligenda est de longitudine motus cuiuscunque, vel de quacunque alia longitudine, etiam mente concepta.
+
+.. [#f_sit] *Nota diplomatica (1619, Liber III p. 10)*: The 1619 Linz print contains the compositor's slip ``sit`` for ``si`` (*cum hac tamen restrictione, si fuerit non maior semicirculo*).

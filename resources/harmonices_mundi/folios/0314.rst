@@ -1,0 +1,38 @@
+:folio: 0314
+:page: 222
+:signature: Ee3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 222)
+:language: la
+:kind: body
+:status: ok
+
+*proportione motuum, per Axiomat. I. illa non poterit esse minor, quam 60. 144. vel 5. 12.*
+
+Hactenus igitur omnibus reliquis Planetarum bigis obvenerunt suae binae Harmoniae, rationibus necessariis ; sola biga Telluris & Veneris adhucdum unam solam Harmoniam 5. 8. per Axiomata huc usque usurpata, sortita fuit. Reliquam igitur ejus Harmoniam, Majorem sc., seu motuum Divergentium, jam porro, novo initio facto, perquiremus.
+
+*Posteriores Rationes.*
+
+**XVIII. Axioma.**
+
+Harmoniae motuum universales, contemperatione motuum sex, constituendae fuerunt, praecipue per extremos motus. *Probatur per Axioma I.*
+
+**XIX. Axioma.**
+
+Harmoniae universales per aliquam motuum latitudinem eaedem contingere debuerunt ; scilicet ut tanto crebrius acciderent.
+
+*Nam si ad individua puncta motuum fuissent determinatae ; fieri potuisset, ut nunquam contingerent, aut certe rarissime.*
+
+**XX. Axioma.**
+
+Ut est naturalissima distinctio Generum Harmoniarum, in Durum & Molle, ut libro III. probatum ; sic utriusque generis Harmoniae universales procurandae fuerunt inter Planetarum extremos motus.
+
+**XXI. Axioma.**
+
+Harmoniarum utriusque Generis, diversae species instituendae fuerunt, ut pulchritudo Mundi ex omnibus possibilibus varietatis membris concinnaretur ; idque per extremos motus, saltem aliquos. *Per Axiom. I.*
+
+**XXII Propositio.**
+
+Extremi Planetarum motus signare debuerunt loca seu chordas systematis Diapason, vel claves scalae Musicae,

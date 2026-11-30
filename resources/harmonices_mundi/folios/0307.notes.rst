@@ -1,0 +1,35 @@
+Folio 0307 (Page 215, Sig. Dd4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0306.rst``): Page 214 (sig. ``Dd3v``, catchword ``Christi``) — opens **Caput IX** (*Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus*) and ends mid-sentence ``quod mecum omnes, qui spiritum``.
+- **Current Folio** (``0307.rst``): Page 215 (running header ``HARMONICIS LIB. V.   215``, unsigned recto ``Dd4r``, catchword ``IV. Ax.``). Concludes Kepler's opening invocation for ecclesiastical concord modeled on celestial harmony, opens the first deductive division (*Rationes priores*), and states **Axioma I** (maximizing variety of harmonies), **Axioma II** (order-preserving correspondence of the five planetary intervals to the five Platonic solids, citing *Cap. I*, *Mysterium Cosmographicum*, and *Epitome Astronomiae* Lib. IV), and **Propositio III** (relative sizes of the five inter-orbital intervals: smallest for Mars–Earth and Earth–Venus via dodecahedron/icosahedron; intermediate for Saturn–Jupiter and Venus–Mercury via cube/octahedron; largest for Jupiter–Mars via tetrahedron).
+- **Following Folio** (``0308.rst``): Page 216 (sig. ``Dd4v``) — opens with **IV. Axioma**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``C`` opens *I. Axioma*.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Page opens ``Christi habent,`` (the catchword ``Chriſti`` on p. 214 anticipates the first word of p. 215; the earlier draft placed ``Christi`` on p. 214).
+  - Headings ``I. Axioma`` and ``II. Axioma`` carry no terminal period in the 1619 print, whereas ``III. Propositio.`` carries a period; preserved verbatim.
+  - In the proof of *III. Propositio.*, the 1619 print uses planetary glyphs ``eodem biga ♄ ♃ & biga ♀ ☿ ;`` (earlier draft expanded these to full Latin words).
+  - Proof of *III. Propositio.* prints a comma after ``Martis,`` before ``vide Cap. III.`` (not a semicolon), and prints ``Iovis`` twice in italics alongside ``Jovisque``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Line 27: ``ea-q;`` -> ``eaque``.
+  - Standard scholarly abbreviations retained: ``Cap.``, ``Astron.``, ``Lib.``. (A faint dot/speck sits above the period of ``Aſtron.`` on line 22.)
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``COnſentaneum`` -> ``Consentaneum``; consonantal ``u`` in ``Interualla`` -> ``Intervalla``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``ijſdem`` -> ``iisdem``, ``ij`` -> ``ii``, ``Mercurijque`` -> ``Mercuriique``), and Latin grave/circumflex diacritics (``tantùm``, ``modeſtiævè``, ``concordiâ``, ``quàm``, ``proximè``, ``ferè``, ``verò``, ``Ergò``, ``primò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``Christi habent,`` (continuing ``qui spiritum`` from p. 214 / ``0306.rst``) and ends cleanly at the end of *III. Propositio.* (catchword ``IV. Ax.``).

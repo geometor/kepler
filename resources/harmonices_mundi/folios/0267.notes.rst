@@ -1,0 +1,36 @@
+Folio 0267 (Page 177, Sig. Z1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0266.rst``): Page 176 (sig. ``Y4v``) — concludes Liber IV (*Finis Libri IV.*).
+- **Current Folio** (``0267.rst``): Unnumbered Title Page (page 177, unsigned recto ``Z1r``) opening **Harmonices Mundi Liber V** (*De Harmonia Perfectissima Motuum Coelestium, ortuque ex iisdem Eccentricitatum, Semidiametrorumque & Temporum periodicorum*). Explicitly anchors Book V to the reformed astronomical hypotheses of :person:`Nicolaus Copernicus <copernicus>` and :person:`Tycho Brahe <brahe>` (noting that :person:`Ptolemaic <ptolemy>` hypotheses are now antiquated), followed by the celebrated Greek hymn to the Creator from Galen (*De usu partium*, Book III, ch. 10) with Kepler's Latin translation (*Id est: Sacrum sermonem...*), imperial privilege, and the Linz 1619 imprint of Johann Planck.
+- **Following Folio** (``0268.rst``): Page 178 (sig. ``Z1v``) — opens the *Prooemium* of Book V (``Quod ante duos & viginti annos``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Tailpiece Ornament**: Small centered printer's fleuron ornament enclosing ``( ? )`` beneath ``Potentiae insuperabilis.``.
+- **Typographic Rule**: Single horizontal printer's rule separating ``Excudebat Johannes Plancus,`` from ``ANNO M. DC. XIX.``.
+- No illustrations or extracted graphics on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Latin translation line 2 prints ``pietatem hane`` (for ``hanc``); preserved verbatim and annotated via ``[#f_0267_n1]_``.
+  - Latin translation line 2 prints ``he catombas`` with an internal word space (for ``hecatombas``); preserved verbatim and annotated via ``[#f_0267_n2]_``.
+  - Latin translation line 6 prints ``celebro:`` with heavy ink fill inside the initial ``c`` (partially resembling ``e`` or ``œ`` under recto/verso ink bleed); transcribed as ``celebro:``.
+- **Polytonic Greek Epigraph (Galen, *De usu partium* III.10)**:
+  - Transcribed directly from ``0267.png`` with 17th-century Greek ligatures expanded (``ου`` in ``τοῦ``, ``δημιουργήσαντος``, ``τοῦτ’``, ``ἀηττήτου``; ``ος`` in ``δημιουργήσαντος``; ``συν`` in ``συντίθημι``; ``ην`` in ``τὴν``, ``γνοίην``, ``ἐξηγησαίμην``; ``στ`` in ``ἐστι``, ``χρηστότητα``, ``χρηστότητος``, ``μάλιστα``; ``μεν`` in ``ἐνδεχόμενον``; ``σθ`` in ``ὑμνείσθω``; ``ττ`` in ``ἀηττήτου``).
+  - Punctuation preserved from 1619 (including middle dot ``·`` after ``κασίας`` and colon ``:`` after ``τίθεμαι``).
+  - Two minor 1619 Greek diacritic quirks normalized to standard polytonic Greek: 1619 omits the iota subscript in ``ταύτη`` (normalized to ``ταύτῃ``) and sets a circumflex in ``προεῖλετο`` (normalized to ``προείλετο``); 1619 prints ``οἷος τε`` without enclitic accent on the second syllable, preserved as ``οἷος τε``.
+- **Expanded Renaissance Contractions & Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``PERFE-`` / ``CTISSIMA`` joined to ``PERFECTISSIMA``; ``CŒLESTIUM`` -> ``COELESTIUM``; ``ijſdem`` -> ``iisdem``; ``Hypotheſesq́;`` -> ``Hypothesesque``; ``hactenuſq;`` -> ``hactenusque``; ``deniq;`` -> ``denique``.
+  - Long-s ``ſ``, ligatures ``æ``/``œ`` (``doctrinæ``, ``aſtronomicæ``, ``hodiernæ``, ``emendatiſſimæ``, ``alterutræ``, ``veriſsimæ``, ``cæteros``, ``conſummatiſſimæ``, ``eminentiſſimæ``, ``Sapientiæ``, ``quæ``, ``Potentiæ``, ``AUSTRIÆ``), diaeresis ``Ptolemäicis`` -> ``Ptolemaicis``, and Latin grave/circumflex accents (``hodiè``, ``publicè``, ``primùm``, ``pòst``, ``ſapientiâ``, ``potentiâ``, ``verò``, ``quàm``, ``maximè``) normalized.

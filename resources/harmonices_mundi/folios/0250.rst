@@ -1,0 +1,30 @@
+:folio: 0250
+:page: 160
+:signature: V4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 160)
+:language: la
+:kind: body
+:status: ok
+
+interque sonorum intervalla, plures sunt metae, & in solis his metis est ratio hinc Consonantiarum, inde Aspectuum; [#f_0250_m1]_ ab iis metis si vel parum digrediaris, jam statim periit ratio in solidum. Ut primum enim Sol, verbi causa, Saturni quadratum superavit; jam omnis Naturae extimulatio deferbuit, cessatque per triginta dies totos (quoad Saturni quidem & Solis radios) eousque dum Sol ad Trinum Saturni venerit; tunc iterum incitantur tempestates unico die, cessantque iterum, illo transmisso. Tales non sunt alterationes corporum: ut quae tempus omne ab initio ad finem occupant, nunquam intermittentes, sed cum augmento causae, cumque tempore crescentes, iterumque diminuta illa, remittentes. Uno verbo, sicut se habet linea ad Numerum, sic vulgo notae corporeae commotiones, se habent ad hos configurationum stimulos. Quae [#f_0250_m2]_ si quis diligenter perpendit, nulla is difficultate secum concludere poterit, ut Numerum, sic has quoque commotiones momentaneas, ab Aspectu, Rationis Ente, profectas, non corporis esse sed Animalium facultatum: Animam itaque esse oportere, quae ab Aspectu admonita & velut excitata, cieat meteora & tempestates.
+
+Quae [#f_0250_m3]_ vero aut cujusmodi haec esset Anima, potissimum ab ejus sede in mundo colligere potui. Cum enim aspectus, ad quos moventur tempestates, sint anguli duorum radiorum, non ii qui in uno vel altero se mutuo aspicientium Planetarum; [#f_0250_m4]_ non qui in Sole, quantitatis longissime diversae; sed qui hic in Terra formantur: neque planetae ipsi [#f_0250_m5]_ habeant notitiam angulorum, quos illorum radii hic in terra formant, nisi illos Astronomos faciamus: sequitur igitur, ut Anima, quae ad praescriptum [#f_0250_m6]_ Aspectuum ciet aerem, hic in Terris sit. Cumque vis illa, comitans Aspectus, per totum orbem Terrarum sentiatur; anima illa aeque late fusa erit; Et cum materia pluviarum, ventorum, nebularum, tonitruum, chasmatum, quae tempore Aspectuum eliciuntur, sit vapor [#f_0250_m7]_ humidus, vel spiritus; alius siccus & igneus, ex terra ebulliens & exhalans (Nam cur hic solum :person:`Aristotelem <aristotle>` audiat Philosophus; spreto Rodolpho Agricola, imo agricolis omnibus, suisque adeo proriis [#f_0250_n1]_ sensibus? cum quotidie videat, ingruentibus pluviis, montium cacumina nebularum vim magnam evomere): erit igitur anima ista, non in superficie [#f_0250_m8]_ tantummodo telluris, sed intus etiam in cavernis subterraneis, in meatibus montium; denique Terrae globus tale corpus erit, quale est alicujus [#f_0250_m9]_ animalis: quodque animali est sua Anima, hoc erit Telluri haec, quam quaerimus, Natura sublunaris, quae ad praesentiam aspectuum movet tempestates.
+
+Hic [#f_0250_m10]_ valde me confirmavit id ipsum, quod alium aliquem absterrere potuit; scilicet, quod non semper ad amussim respondent commotiones Tempestatum Aspectibus; sed terra subinde segnis videtur & contumax: alio tempore (scilicet post graves & diuturnas configurationes) exacerbata, indulget evaporationibus, etiam sine aspectuum continuatione. Non est quippe Terra, animal tale, quale Canis, ad omnem nutum promptum; sed tale, quale Bos aut Elephas, tardum ad iram, tantoque violentius, cum excanduit.
+
+Quae analogia cum succederet; effecit, ut eandem ulterius prose-
+
+.. [#f_0250_m1] *Marginalis Kepleri (1619, p. 160)*: Non sunt naturales.
+.. [#f_0250_m2] *Marginalis Kepleri (1619, p. 160)*: Sed Animales.
+.. [#f_0250_m3] *Marginalis Kepleri (1619, p. 160)*: Anima in terra.
+.. [#f_0250_m4] *Marginalis Kepleri (1619, p. 160)*: Vide fol. 134. 143.
+.. [#f_0250_m5] *Marginalis Kepleri (1619, p. 160)*: Fol. 133.
+.. [#f_0250_m6] *Marginalis Kepleri (1619, p. 160)*: Fol. 131.
+.. [#f_0250_m7] *Marginalis Kepleri (1619, p. 160)*: Materia tempestatum ex Terra surgit.
+.. [#f_0250_n1] *Nota diplomatica (1619, p. 160)*: The 1619 Linz print reads ``prorijs`` (missing second ``p``, for ``propriis``); preserved verbatim as ``proriis``.
+.. [#f_0250_m8] *Marginalis Kepleri (1619, p. 160)*: Fol. 133.
+.. [#f_0250_m9] *Marginalis Kepleri (1619, p. 160)*: Terra animal.
+.. [#f_0250_m10] *Marginalis Kepleri (1619, p. 160)*: fol. 155. Aspectus saepe irriti.

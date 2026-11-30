@@ -1,0 +1,27 @@
+:folio: 0210
+:page: 120
+:signature: P4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 120)
+:language: la
+:kind: body
+:status: ok
+
+ad divinam, linea scilicet ad superficiem, utraque tamen circularis: ad planum vero in quo & inest, se habet ut curvum ad rectum, quae sunt incommunicabilia & incommensurabilia: inestque pulchre circulus tam in plano secante, circumscribens illud, quam in Sphaerico secto, mutuo utriusque concursu: sicut animus, [#f_0210_animi_definitio]_ & in corpore inest, informans illud, connexusque formae corporeae, & in Deo sustentatur, veluti quaedam ex vultu divino in corpus derivata irradiatio, trahens inde nobiliorem naturam. Quae causa sicut stabilit proportionibus harmonicis Circulum pro subjecto & terminorum fonte, sic vel maxime abstractionem commendat: cum neque in certae quantitatis circulo, neque in imperfecto, ut sunt materiales & sensiles, insit divinitatis animi adumbratio; & quod caput est, tantum a corporeis & sensilibus deceat esse abstractum, circulum; quantum curvi rationes, Animi symbolum, a recto, corporum umbra, secretae & velut abstractae sunt. Satis igitur muniti sumus ad hoc, ut Harmonicis proportionibus, animi solius obectis, [#f_0210_obectis]_ terminos ex abstractis potissimum quantitatibus petamus.
+
+Ut igitur hunc locum concludamus: praecipua fasciculo colligemus. Commune enim habent Harmoniae sensiles cum Archetypalibus, quod terminos requirant, eorumque comparationem, ipsius Animae energiam: in hac comparatione, utrarumque essentia consistit. Sed sensilium termini sensiles sunt, extraque Animam praesentes adesse debent: Archetypalium termini sunt antea intus in Anima praesentes. Sensilibus igitur opus insuper est receptione per speciem ex se emissam, quae receptio fiat a sensibus, Animae ministris; opus est & alia comparatione, singulorum terminorum sensilium, cum singulis Archetypalibus, puta circulo, ejusque parte scibili; at Harmoniae Archetypali neutra re est opus, cum termini antea sint in anima praesentes, ei congenitae, ipsaque adeo Anima; nec imago sint veri sui Paradigmatis, sed ipsum suum veluti Paradigma. Ita simplex tantum comparatio, quam instituit anima, suarum ipsius veluti partium inter se, absolvit Archetypicae Harmoniae essentiam omnem. Denique Anima ipsa, versans in hac energia, est proposita nobis Harmonia, sicut, sine respectu hujus energiae, est circulus eiusque pars, termini sc. Harmoniae: tandemque Harmonia penitus animificatur, adeoque deificatur.
+
+.. unit-break:: harmonices_mundi/liber_iv/cap_02
+
+CAPUT II.
+=========
+
+Quot qualesque sint Animae facultates secundum Harmonias.
+---------------------------------------------------------
+
+Diximus hactenus de proportionibus harmonicis, quid illae sint, & ubi consistant: neque dum nobis videmur attigisse quaestionem instituto nostro convenientem; quod non tam in ipsis proportionibus harmonicis, quam in facultate Animae harmonica, scilicet agendi secundum proportiones, versatur. Hactenus igitur de
+
+.. [#f_0210_animi_definitio] *Marginalis Kepleri (1619, p. 120)*: Animi quaedam definitio.
+.. [#f_0210_obectis] *Nota diplomatica (1619, p. 120)*: The 1619 Linz print omits the ``j`` in ``obectis`` (for ``objectis``).

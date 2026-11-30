@@ -1,0 +1,30 @@
+:folio: 0307
+:page: 215
+:signature: Dd4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 215)
+:language: la
+:kind: body
+:status: ok
+
+Christi habent, non optabunt tantum, sed & factis exprimere ; vocationemque suam certam facere studebunt, spretis omnibus omnium partium pravis moribus, obtentu Zeli, aut amoris veritatis, aut singularis eruditionis, modestiaeve erga contentiosos praeceptores, aliove quocunque specioso praetextu velatis & fucatis. Pater sancte, serva nos in consonantia dilectionis mutuae, ut simus unum, sicut & tu cum filio tuo, Domino nostro, & Spiritu sancto unum es, & sicut omnia opera tua, per suavissima consonantiarum vincula, unum fecisti: & ut ex reducta gentis tuae concordia, sic aedificetur corpus Ecclesiae tuae in his terris, sicuti tu ex Harmoniis coelum ipsum extruxisti.
+
+*Rationes priores.*
+
+**I. Axioma**
+
+Consentaneum est, ubicunque omnino fieri potuit, Harmonias inter Extrema motuum tam singulorum quam binorum Planetarum constitui debuisse omnivarias ; ut varietas ista mundum exornaret.
+
+**II. Axioma**
+
+Intervalla quinque, Orbium sex, oportuit magnitudine quadamtenus respondere proportioni orbium geometricorum, qui figuris quinque regularibus solidis inscripti sunt & circumscripti : idque ordine eodem, qui figuris ipsis naturalis est.
+
+*De hoc vide Cap. I. & Mysterium Cosmographicum, & Epitomes Astron. Lib. IV.*
+
+**III. Propositio.**
+
+Inter Tellurem & Martem, eandemque & Venerem intervalla, debuerunt esse proportione ad orbes suos minima, eaque proxime aequalia ; mediocria & rursum fere aequalia inter Saturnum & Jovem, interque Venerem & Mercurium ; maximum inter Jovem & Martem.
+
+*Nam per II. quae figurae minimam faciunt orbium geometricorum proportionem, iisdem Planetae respondentes in situ, debent itidem minimam facere ; mediocrem vero ii, qui figuris mediocris proportionis respondent, & maximam ii, qui figurae maximae proportionis. Sed quo ordine est inter figuras Dodecaedron & Icosaedron; eodem est inter planetarum bigas, una Martis & Telluris, altera Telluris & Veneris : & quo ordine Cubus & Octaedron ; eodem biga ♄ ♃ & biga ♀ ☿ ; quo denique ordine Tetraedron, eodem & biga Iovis & Martis, vide Cap. III. Ergo minima erit inter orbes Planetarios primo dictos proportio : inter vero Saturni Jovisque, fere aequalis ei, quae inter Veneris Mercuriique ; denique maxima inter Iovis & Martis orbes.*

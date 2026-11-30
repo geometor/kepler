@@ -1,0 +1,26 @@
+:folio: 0215
+:page: 125
+:signature: Q3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_03
+:title: Liber IV cap_03 (p. 125)
+:language: la
+:kind: body
+:status: ok
+
+toto circulo, vel recta inque omnibus ejus punctis sunt termini seu metae rationum Harmonicarum, sed saltem in certis aliquibus [#f_0215_m1]_: sic etiam hic non toto tempore motus, existere possunt Harmoniae, neque in intervallis, neque in motuum celeritate, neque in spaciis Zodiaci inter planetas interceptis: possunt tamen omnino in certis temporis momentis, & possunt hoc citra ulteriorem Dei operam, semel initio motus dato. Nam qui extrema praescripsit motibus, & mutationem indulsit ab uno extremo in alterum; idem etiam intermedia largitus est omnia, tam incongrua, quae sunt infinita, quam etiam congrua & Harmonica, certo numero incongruis interjecta. Neque enim haec mutabilia Deus reliquit sine omni cura ornatus Harmonici: quin potius eorum aliqua (ut motus [#f_0215_m2]_ Planetarum proprios) extremorum ipsorum praescriptione in ordinem Harmonicum redegit: quae materia libri V. erit: in aliis, ubi non dantur extrema, sed quantitas motionis circulo connexa est secum ipsa, satis [#f_0215_m3]_ habuit Creator, sic conformare animas, creaturis mundanis praefectas; ut & expectarent & observarent & animadverterent harmonias, per totum circulum, suis temporum momentis provenientes; & operationes suas ad illarum praescriptum accommodarent. Sic fit cum motibus planetarum ex Terra apparentibus sub Zodiaco; materia hujus IV. libri propria.
+
+Igitur cum operibus Dei nobis notis, res sic habet: ad quae si jam [#f_0215_m4]_ comparemus ea, quae Homines ad harmonicas leges ordinant, partim eadem nobis dicenda erunt, partim diversa. Primum in Cantibus etsi non minus quam in coelo datur continua quantitatis augmentatio & diminutio: haec tamen in coeli motibus, certis naturae legibus est necessaria; in voce humana neque necessaria est, neque etiam facilis. Guttur enim distinctione circulorum ad voces articulatas factum est: faciliusque ab acuto in grave, & vicissim, per saltuum veluti intervalla, sonitusque discretos [#f_0215_m5]_ pervenimus, quam si juberemur uti intensione continua. Nihil igitur mirum, in motibus coelestibus, cum ipsa augmentatione & diminutione continua, quae vitari non potuit, mansisse etiam intervalla inconcinna, mixta concinnis & consonis: in cantu humano, eliminatis omnibus inconcinnis, sola concinna & consona observari. Neque habet ideo, quo [#f_0215_m6]_ glorietur Cantus, prae motionibus coelestibus: illis enim aliud officium quod peragant, est demandatum; harmonica contemperatio ipsis est accessoria tantum: cantus praeter Harmonias, nihil quod spectet habet, nihil extra requirit, in unum solum finem delectationis intentus est.
+
+Sunt & alia opera humana, in quae mens proportiones harmonicas, obscurius tamen & vilius, introducit: ut cum Cantus non qualitate tantum acuminis & gravitatis, sed insuper etiam mensura tactus, proportionis duplae & triplae participe, informatur: & rursum in motu corporum; [#f_0215_m7]_ cum saltatur in Choreis, primum in aequalitatis, posterius in dupla proportione. Quod idem & poetae imitantur, concinnatione pedum ex syllabis, longa & brevi; quarum illa ponitur esse dupla hujus: ubi Iambus ˘−, [#f_0215_m8]_ Trochaeus −˘ vel Tribrachys ˘˘˘, ad Spondaeum −−, dactylum −˘˘, Anapaestum ˘˘−, vel Amphibrachyn ˘−˘, vel Proceleusmaticum ˘˘˘˘, est, [#f_0215_m9]_ ut 3. ad 4; ad Bacchios ˘−−, −−˘, Creticum −˘− & Paeonas, −˘˘˘, ˘−˘˘, ˘˘−˘, ˘˘˘−, ut 3. ad 5. ad Molossum −−−, Choriambum −˘˘−,
+
+.. [#f_0215_m1] *Marginalis (1619, p. 125)*: Vide fol. 23. 24.
+.. [#f_0215_m2] *Marginalis (1619, p. 125)*: 8. In itinerum celeritatibus.
+.. [#f_0215_m3] *Marginalis (1619, p. 125)*: 7. Itinerum longitudinibus per Zodiacum.
+.. [#f_0215_m4] *Marginalis (1619, p. 125)*: 10. in Cantu. Differentia Harmoniarum coelestium & cantus humani.
+.. [#f_0215_m5] *Marginalis (1619, p. 125)*: Cur vox hominis non continuis augmentis intendi possit: ut instrumentum vel chorda?
+.. [#f_0215_m6] *Marginalis (1619, p. 125)*: Cur non merae harmonicae configurationes, ut in cantu mera concinnae?
+.. [#f_0215_m7] *Marginalis (1619, p. 125)*: 11. In tactus mensura. Vide lib. III. fol. 14.
+.. [#f_0215_m8] *Marginalis (1619, p. 125)*: 12. In Saltatione.
+.. [#f_0215_m9] *Marginalis (1619, p. 125)*: 13. Harmoniae pedum poeticorum.

@@ -1,7 +1,7 @@
 :type: notes
 :layout: book
 :canonical_id: V.Cap. VI
-:order: 5
+:order: 6
 :folio: harmonices_mundi:0298
 
 .. _hm-cap_06-notes:
@@ -26,3 +26,31 @@ Transcription & Provenance
 * **Latin Witness**: *Verbatim Neo-Latin transcription from Ioannis Keppleri Harmonices Mundi* (:cite:`Linz: Tampach/Plancus, 1619, pp. 206–207 <kepler:1619:hm>`; cf. :cite:`ed. Ch. Frisch, Vol. V, pp. 285–329 <frisch:1864:v5>`). Long *ſ* normalized to *s*, ligatures *æ*/*œ* expanded to *ae*/*oe*.
 * **English Track**: *Direct first-person GEOMETOR English translation of the 1619 Linz text* (:cite:`Linz, 1619, pp. 206–207 <kepler:1619:hm>`).
 * **Folio Scans**: Verified 300-DPI primary scans ``harmonices_mundi:0298`` (p. 206) and ``harmonices_mundi:0299`` (p. 207), with extracted woodcut music plate ``0299.g1.png``.
+
+.. BEGIN FOLIO PROVENANCE
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0298``
+     - 206
+     - Cc3v
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0298.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0298.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0298.notes.rst>`_
+   * - ``0299``
+     - 207
+     - Cc4r
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0299.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0299.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0299.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0299.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `harmonices_mundi/liber_v/cap_06 <https://github.com/geometor/kepler/blob/main/docsrc/harmonices_mundi/liber_v/cap_06>`_.
+
+.. END FOLIO PROVENANCE

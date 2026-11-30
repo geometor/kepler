@@ -1,0 +1,34 @@
+Folio 0091 (Liber III, Page 1, Sig. A1r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0090.png``): Liber II, Page 66 — closes *Consectarium XXIX* and *XXX — Finis Libri II*.
+- **Current Folio** (``0091.rst``): Unnumbered half-title page opening the fresh pagination (Page 1, unsigned ``A1r``) of *Harmonices Mundi Liber III* (*De Ortu Proportionum Harmonicarum, deque Natura & differentiis rerum ad Cantum pertinentium*). Features a two-paragraph Latin epigraph from :person:`Proclus Diadochus <proclus>` (*Commentary on Euclid Book I*, Prologue I, ch. 7–8, in Francesco Barocius's 1560 Latin translation), praising mathematics and harmonics as preparation for theology (citing :person:`Plato <plato>`, the *Sacred Discourse*, Philolaus in the *Bacchae*, and :person:`Pythagoras <pythagoras>`) and moral philosophy (citing the Athenian Stranger of Plato's *Laws*).
+- **Following Folio** (``0092.rst``): Liber III, Page 2 (sig. ``A1v``) — opens the *Liber III Prooemium* (``Hactenus Naturam rerum secuti``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None. (Unlike the Liber I title page on ``0019.png``, this section title page has no woodcut coat of arms or printer's device; the closing lines of the Proclus epigraph taper visually to an inverted triangle.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Compositor Foul-Case & Spacing Slips (Regularized & Annotated via ``[#f_proclus_foulcase]_``)**:
+  - Systematic foul-case ``t`` for ``r`` in Johann Planck's small roman type: ``Elementotum`` -> ``Elementorum``, ``divinatum`` -> ``divinarum``, ``videntut`` -> ``videntur``, ``demonſtrantut`` -> ``demonstrantur``, ``Numetis`` -> ``Numeris``, ``Hatmonicam`` -> ``Harmonicam``, ``docttina`` -> ``doctrina``, ``datuti`` -> ``daturi``.
+  - Broken ``e`` / foul-case ``c`` sorts: ``Dcorum`` -> ``Deorum``, ``tradit ctiam`` -> ``tradit etiam``, ``Quin ctiam`` -> ``Quin etiam``, ``arithmcticas`` -> ``arithmeticas``, ``Gcometricas`` -> ``Geometricas``, ``Defcctusq;`` -> ``Defectusque``.
+  - Word-spacing slips: ``inRatiocinativis`` -> ``in Ratiocinativis``, ``Math ematicarum`` -> ``Mathematicarum``.
+  - Trailing comma after ``decentiam,`` at the end of the tapered epigraph is preserved verbatim from the 1619 print.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``deq;`` -> ``deque``, ``Itaq;`` -> ``Itaque``, ``Defcctusq;`` -> ``Defectusque``, ``rerū`` -> ``rerum``.
+  - Standard title abbreviations ``IO.``, ``Lib:``, ``Com:`` preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``PROCLVS DIADOCHVS`` -> ``PROCLUS DIADOCHUS``, ``vna`` -> ``una``, ``differentijs`` -> ``differentiis``, ``hujus`` -> ``huius``, ``Hujus`` -> ``Huius``, ``principijs`` -> ``principiis``.
+  - Long-s ``ſ``, ligatures ``æ``/``œ`` normalized (``hæc`` -> ``haec``, ``præparat`` -> ``praeparat``, ``quæ`` -> ``quae``, ``Pythagoræ`` -> ``Pythagorae``, ``Athenæus`` -> ``Athenaeus``); grave accent stripped (``Cùm`` -> ``Cum``).

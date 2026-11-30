@@ -1,0 +1,25 @@
+:folio: 0182
+:page: 92
+:signature: M2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 92)
+:language: la
+:kind: body
+:status: ok
+
+qualia rependens nunc proportionalia, est ubi neutra, semper talia, quae pro re nata facere videntur ad conservationem Amoris : qui etiam ut Harmonia dissonantiis, & ut ignis ferri stylo, foditur iniuriis nonnullis, earumque condonatione gratuita vires renovat.
+
+VIII. Aequalitatem Arithmeticam Bodinus pulchre comparat Regulae Polycleti ferreae, quae frangi prius quam flecti posset ; similitudinem Geometricam, Regulae Lesbiae plumbeae, [#f_regula_lesbia]_ quae omnibus angulis accommodabatur. Ipse Harmonicam proportionem, suae definitionis, adumbrat Regula lignea, quae flectitur quidem, at e vestigio redit.
+
+IX. In gubernatione omnis generis Politiarum, rigor legum & Iudicis officium comparantur aequalitati Arithmeticae, [#f_leges_aequitas]_ qua non tantum suum cuique ad amussim tribuitur, sed etiam poenae irrogantur delinquentibus aequaliter, sine personarum respectu, & qua astringuntur Iudices ad leges, adque allegata & probata, ut secundum eas iudicent, etiamsi iniquae leges videantur. Vicissim Aequitas, & arbitrium Magistratus merum, qui tamen bonus sit, & ex conscientia agat, Geometricae Analogiae naturam induit. At Bodinus Harmonicae contemperationis exemplo, medium interponit officium vel superiorum Curiarum, vel omnium, vel summi Magistratus, quibus neque licet ex arbitrio agere mero ; & tamen permittitur, ut leges pro ratione circumstantiarum flectant non frangant, & eas in iudiciis secundum aequitatem interpretentur ; ut tamen per singulares curiarum sententias nihil legi derogetur. Vult leges haberi similes suae Normae, ut cedant quidem in flexum, at statim redeant. Quamquam hoc loco Bodinus exemplo suo verum demonstravit, quod de Iuris consultis affirmaverat antea ; ipsos Mathematica ista propter sui obscuritatem minus percipere. Nam non quadrat eius de Numeris disputatio ad normam nostrae disciplinae ; cum ait, fieri non posse, ut Proportio Geometrica, quae est inter quatuor terminos, ulla terminorum transpositione pereat ; eandemque asserit analogiam esse in 6. 3. 4. 2. quae est in 3. 2. 4. 6. Minime 3. est ad 2. ut 4. ad 6. E conrario [#f_conrario]_ Proportionem Harmonicam putat turbari transpositione. Sane, si proportionem inter duos terminos solos, agnoscit nullam, vincit.
+
+Haec est enim nonnullorum subtilitas loquendi, [#f_quid_mihi_proportio]_ coniuncta cum summa obscuritate, ut id quod Graeci λόγον appellant, Latine Rationem velint dicere, Proportionem vero, quod Graeci Ἀναλογίαν. Vellem equidem id imitari posse, ut fecisse me memini ante hac : at λόγος Graecis nunquam in communi usu loquendi sumitur pro voce αἴτιον, Latinis vero Ratio creberrime sonat causam, vel Modum. Oportet igitur tenere morem a Barbaris Graecorum Elementorum interpretibus introductum, & proportionis vocem tam pro λόγῳ quam pro Ἀναλογίᾳ sumere ; quod toto hoc libro crebro facio.
+
+Iam igitur distincta sunt, Proportio & Concordantia, & haec illius veluti qualitas quaedam, illaque huius subiectum. Concordantia vero inest Proportionibus primo & per se, quatenus illae sunt inter duos terminos ; non quatenus est inter plures terminos continuitas quaedam
+
+.. [#f_regula_lesbia] *Marginalis Kepleri (1619, p. 92)*: Regula Lesbia.
+.. [#f_leges_aequitas] *Marginalis Kepleri (1619, p. 92)*: Leges Aequitas.
+.. [#f_conrario] *Nota diplomatica (1619, p. 92)*: The 1619 Linz print omits ``t`` in ``E conrario`` for ``E contrario``.
+.. [#f_quid_mihi_proportio] *Marginalis Kepleri (1619, p. 92)*: Quid mihi proportio.

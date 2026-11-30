@@ -1,0 +1,36 @@
+Folio 0209 (Page 119, Sig. P4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0208.rst``): Page 118 (sig. ``P3v``, catchword ``Quaeras``), ending ``Circulum, ejusque Partem.``.
+- **Current Folio** (``0209.rst``): Page 119 (running header ``HARMONICIS LIB. IV.   119``, marginal section label ``CAPVT I.`` at top right, unsigned recto ``P4r``, catchword ``ad di-``). Opens ``Quaeras qui possit inesse scientia rei``, presenting Kepler's doctrine of innate mathematical *Instinctus* (whereby the mind grasps line, equal interval, and circle prior to sensation and even dictates the laws of the eye's formation), argues that the circle is considered purely as figure (*quartae qualitatis species*) without regard to magnitude (explaining :person:`Proclus's <proclus>` *incorporeo & indistanti modo*), and concludes **Caput I** with Kepler's theological symbolism of quantities (the Sphere as Trinity, straight line as first rudiment of corporeal form, and Circle cut by plane as created Mind governing body). Ends mid-sentence ``ut est mens humana`` (catchword ``ad di-``).
+- **Following Folio** (``0210.rst``): Page 120 (sig. ``P4v``) — opens ``ad divinam: ...`` completing **Caput I**, followed by ``.. unit-break:: harmonices_mundi/liber_iv/cap_02`` and **CAPUT II**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: ``CAPVT I.`` (section locator header; not footnoted).
+- Right margin, beside lines 2–7 (anchored after ``Instinctus`` via ``[#f_0209_anima_habet]_``): ``Anima habet scientiam Mathematum ex instinctu.``
+- Right margin, beside lines 17–32 (anchored after ``suppeditavit;`` via ``[#f_0209_eadem_pene]_``): ``Eadem pene Proclus paulo post locum, prius adductum: Essentiis Mathematicis assimilari veritatem circa deos, & Opificem totius universi usum archetypis mathematicis, sibi coaeternis, in conformatione Mundi.`` (1619 prints ``archetypismathematicis`` without word space; separated cleanly as ``archetypis mathematicis``).
+- Right margin, beside lines 34–38 (anchored after ``symbolisatio.`` via ``[#f_0209_symbolismus]_``): ``Symbolismus rerum divinarum humanarumque in quantitatibus.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Spacing Preserved & Annotated**:
+  - Line 29 prints ``negocio``; preserved verbatim.
+  - Line 38 prints ``iu`` (inverted ``n`` for ``in``) before ``doctrina sphaerica``; preserved and annotated via ``[#f_0209_iu_doctrina]_``.
+  - Lines 39–40 print ``ſu- | perciei,`` (omitting ``fi`` in ``superficiei``); preserved as ``superciei,`` and annotated via ``[#f_0209_superciei]_``.
+  - Line 41 prints an unmatched closing parenthesis ``depictae)``; preserved verbatim and noted in ``[#f_0209_superciei]_``.
+  - Lines 41–42 print ``quærecta`` and ``latumducta`` with omitted word spaces; separated cleanly as ``quae recta`` and ``latum ducta``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``cæterisq;`` -> ``caeterisque``, ``legesq;`` -> ``legesque``, ``poſsitq;`` -> ``possitque``, ``deniq;`` -> ``denique``, ``rerũque`` -> ``rerumque``; marginal ``pri⁹``/``pri'`` -> ``prius``, ``Eſſẽtijs`` -> ``Essentiis``, ``veritatẽ`` -> ``veritatem``, ``Opificẽ`` -> ``Opificem``, ``toti⁹`` -> ``tius``, ``Symboliſ-m⁹`` -> ``Symbolismus``, ``humanarũ-que`` -> ``humanarumque``, ``quã-titatibus`` -> ``quantitatibus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``Commentarijs`` -> ``Commentariis``, ``filij`` -> ``filii``), grave/circumflex accents stripped (``quî`` -> ``qui``, ``suprà``, ``nî``, ``rectiſſimè``, ``seipsâ``, ``multò``, ``extrà``, ``ideò``, ``quàm``, ``purè``, ``adeò``, ``quodammodò``, ``planè``, ``perfectiſſimâ``, ``verò``).

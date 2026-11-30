@@ -1,0 +1,23 @@
+:folio: 0105
+:page: 15
+:signature: B4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 15)
+:language: la
+:kind: body
+:status: ok
+
+cussae alterius chordae cessiunculas perpetuo incidant; ita fit ut omnium maxime moveatur illa chorda, quae ad unisonum est tensa cum prima: movetur vero & illa chorda, quae duplae est aut subduplae celeritatis, quia duo vibrationis ictus in una chordae cessiuncula absolvuntur, & sic semper ictus a priori tertius quisque, congruit in unius cessiunculae extremum; movetur denique & illa chorda non nihil, quae est sesquialterae celeritatis, quia tres ictiunculae fiunt in duabus huius cessiunculis: sed iam incipiunt invicem obviare crebrius illi ictus & hae cessiunculae, seque mutuo impedire; dum duo illius ictus a fine cessiunculae huius aberrant, unus solus incidit congrue: quo occursu motus chordarum caeterarum sistitur, non secus ac si quis digitum vibratae admovisset. Haec mihi videtur causa mirabilis huius experimenti: qui me foelicior est indagine mentis, ei palmam dabo.
+
+Quid igitur? si celeritas chordae unius valet ad motum chordae alterius proportionatae, quae, quoad visum, manet intacta: an non eaedem celeritates duarum chordarum inter se, valebunt ad titillationem auditus suavem, [#f_0105_m1]_ propterea, quod is quodammodo uniformiter ab utraque chorda movetur, duoque ictus a duobus sonis seu vibrationibus in idem momentum competunt? Nequaquam vero, inquam ego, ita facile transigitur cum hac re; mirorque Porphyrio commentatori super Harmonica Ptolemaei, tale quid circa huius rei causam satis facere potuisse; cum profundissimae indaginis philosophus sit.
+ Nisi quod verisimile, difficultate perquirendae causae cohibitum fuisse, quo minus quantum vellet, penetraret; satiusque putavisse, aliquid prodere, quam penitus tacere, quod turpe Philosopho esse dictitant. Nam quae quaeso proportio titillationis auditus, rei corporeae, ad incredibilem illam voluptatem, quam ex harmonicis Consonantiis intus in animo penitissime percipimus.
+ Nonne si qua voluptas est ex titillatione, de ea voluptate primas tenet membrum, quod titillationem sustinet? Sic enim definiendus mihi visus est sensus omnis, [#f_0105_m2]_ in Dioptricis, quod ea demum sit absoluta sensio, voluptatem aut dolorem pariens, cum species Membri sensioni destinati, ut id est affectum ab externa re, venit introrsum ad sensus communis tribunal, commeatu spirituum.
+ Iam vero in auditione consonantium vocum vel sonorum, quae quaeso partes voluptatis in auribus haerent? Nonne dolemus interdum ab auribus, dum inhiamus huic auditioni, & manum opponimus clangoribus nimiis, nihilo tamen minus pergimus ad percipiendas consonantias, & cor nobis subsultat?
+ Adde quod haec ratio a motu deducta, potissima est in unisono: suavitas vero non praecipua in unisono, sed in aliis Consonantiis, earumque compositione. Multa possent afferri ad destruendam hanc allatam rationem suavitatis ex Consonantiis; quae mitto in praesens curiosius conscribere:
+ Illud unicum inculco, quod iam supra tactum a me, possit esse loco omnium, quod Opera Motusque corporum, aemuli proportionum harmonicarum, ab Animae, Mentisque partibus stent, [#f_0105_m3]_ iis causam assignantes, cur Consonantiae delectent. Nec abhorret authoritas
+
+.. [#f_0105_m1] *Marginalis Kepleri (1619, Liber III p. 15)*: Qualis causa voluptatis ex concentibus?
+.. [#f_0105_m2] *Marginalis Kepleri (1619, Liber III p. 15)*: Quid sensus?
+.. [#f_0105_m3] *Marginalis Kepleri (1619, Liber III p. 15)*: Causam suavitatis Harmoniarum ex Mentis approbatione petendam.

@@ -1,0 +1,37 @@
+Folio 0218 (Page 128, Sig. Q4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0217.rst``): Page 127 (sig. ``Q4r``, catchword ``poris``) — ends ``feruntur a membris`` (suppressing the 1619 dittographic ``cor-`` because p. 128 prints ``corporis,`` in full).
+- **Current Folio** (``0218.rst``): Page 128 (running header ``128   DE CONFIGURATIONIBUS``, unsigned verso ``Q4v``, catchword ``sus cir-``). Concludes **Liber IV Caput III** (``harmonices_mundi/liber_iv/cap_03``) on how sensation of the vibrating trachea trains the human mind to judge external sounding bodies, then introduces ``.. unit-break:: harmonices_mundi/liber_iv/cap_04`` and opens **Caput IV** (*Quid discriminis sit inter Harmonias Quarto, & inter illas tertio libro consideratas.*), announcing five differences between Book III (music) and Book IV (planetary aspects) and expounding **Difference I** (confinement within circle sections rather than rectilinear string ratios) and opening **Difference II** (sensible terms are angles formed by planetary light rays meeting at Earth rather than musical sounds).
+- **Following Folio** (``0219.rst``): Page 129 (sig. ``R1r``) — opens mid-word ``sus circumstantibus, comparari potest.`` (completing ``punctum concur-`` as ``punctum concursus``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Left margin, beside lines 2–7 (anchored at ``combibit`` via ``[#f_0218_m1]_``): ``Quomodo / mens homi / nis ex sono / quantita- / tem sonan- / tium diju- / dicet.`` -> ``Quomodo mens hominis ex sono quantitatem sonantium dijudicet.``
+- Left margin, beside lines 24–26 (anchored at ``illae`` via ``[#f_0218_m2]_``): ``Harmoniæ / anguſtioret / hoc libro.`` -> ``Harmoniae angustiores hoc libro.`` (1619 printer's slip ``anguſtioret`` for ``anguſtiores`` emended).
+- Left margin, beside lines 37–39 (anchored at ``sensile`` via ``[#f_0218_m3]_``): ``Harmoniæ / iſtæ ſunt an / gulorum.`` -> ``Harmoniae istae sunt angulorum.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Drop-Cap ``Q``**: Large 2-line Roman display initial ``Q`` opening ``Quanti res momenti sit ad bene philosophandum,`` in Caput IV (with the first line set in larger display Roman type). Not extracted into a JSON manifest.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``cap_03`` -> ``cap_04``)**: Top 7 lines conclude ``harmonices_mundi/liber_iv/cap_03``; ``.. unit-break:: harmonices_mundi/liber_iv/cap_04`` precedes ``CAPUT IV.``.
+- **1619 Readings Verified Against Scan**:
+  - Caput IV paragraph 1, line 15 prints ``operæ precium`` -> ``operae precium`` (Renaissance ``-cium`` spelling preserved, not modernized to ``pretium``).
+  - Caput IV paragraph 1, line 17 prints ``adque præſcriptum capitis lemma ex profeſſo accommodare.`` -> ``adque`` (= ``et ad``, governing ``lemma`` with ``accommodare``; secondary editions misprinted ``atque``).
+  - Caput IV paragraph 1, line 19 prints ``huius`` (with ``i``, compare ``hujus`` on line 35); both preserved as printed.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``itaq;`` -> ``itaque``.
+  - Nasal macrons: ``Sectiōes`` -> ``Sectiones``, ``harmoniarū`` -> ``harmoniarum``, ``earū`` -> ``earum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijſdem`` -> ``iisdem``, ``radijs`` -> ``radiis``), display ``V`` -> ``U`` (``CAPVT`` -> ``CAPUT``, ``QVanti`` -> ``Quanti``), and Latin grave/circumflex diacritics (``crebrâ``, ``obſcuriùs``, ``ampliùs``, ``cauſâ``, ``primùm``, ``à``, ``penè``, ``quodammodò``, ``verò``, ``terrâ``) normalized.
+- **Cross-Folio Boundary**: Opens with full word ``corporis,`` (healing the 1619 cross-folio dittography ``cor-`` from ``0217.png``) and ends mid-word ``unum punctum concur-`` (catchword ``sus cir-``), preserved with trailing hyphen so ``folio_assemble.py`` heals ``concursus`` across ``0218`` -> ``0219``.

@@ -1,0 +1,37 @@
+Folio 0182 (Page 92, Sig. M2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0181.rst``): Page 91 (sig. ``M2r``, catchword ``qua-``) — ends mid-word ``nunc ae-``.
+- **Current Folio** (``0182.rst``): Page 92 (running header ``92   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``M2v``, catchword ``pro-``). Concludes Section **VII.** on friendship, presents Section **VIII.** comparing the three proportions to the iron rule of Polycletus, the leaden Lesbian rule (*Regula Lesbia*), and a flexible wooden rule, and launches Section **IX.** on strict law (*Leges*) vs. equity (*Aequitas*). Refutes Bodin's claim that geometric proportions survive any permutation of terms (noting ``3:2 != 4:6``), explains Kepler's deliberate terminological decision (*Quid mihi proportio*) to use Latin *proportio* for both Greek ``λόγος`` and ``Ἀναλογία`` (since Latin *ratio* ambiguously means ``αἴτιον`` / cause), and distinguishes *Proportio* from *Concordantia*. Ends mid-sentence ``continuitas quaedam``.
+- **Following Folio** (``0183.rst``): Page 93 (sig. ``M3r``) — opens ``proportionis. Et consonant duo proportionis termini``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 5–6 (anchored at ``Regulae Lesbiae plumbeae,`` via ``[#f_regula_lesbia]_``): ``Regula Leſ-bia.`` -> ``Regula Lesbia.``
+- Left margin, beside lines 10–11 (anchored at ``aequalitati Arithmeticae,`` via ``[#f_leges_aequitas]_``): ``Leges Æquitas.`` -> ``Leges Aequitas.``
+- Left margin, beside lines 34–35 (anchored at ``subtilitas loquendi,`` via ``[#f_quid_mihi_proportio]_``): ``Quid mihi proportio.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 30 prints ``E conrario`` (omitted ``t`` for ``E contrario``); preserved verbatim and annotated via ``[#f_conrario]_``.
+- **Polytonic Greek Verified Against 1619 Scan**:
+  - Preserved all five Greek terms verbatim: ``λόγον`` (line 34), ``Ἀναλογίαν`` (line 35), ``λόγος`` (line 36), ``αἴτιον`` (line 37, printed with ``τι`` ligature), ``λόγῳ`` and ``Ἀναλογίᾳ`` (line 40).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``adq;`` -> ``adque`` (line 14), ``eandemq;`` -> ``eandemque`` (line 29), ``illaq;`` -> ``illaque`` (line 43).
+  - ``judicẽt`` -> ``iudicent`` (line 14), ``sũmi`` -> ``summi`` (line 19), ``tamẽ`` -> ``tamen`` (line 20), ``n.`` -> ``enim`` (line 33), ``nunq̃`` -> ``nunquam`` (line 37), ``cõmuni`` -> ``communi`` (line 37).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``pœnæ`` -> ``poenae``).
+  - ``diſſonantijs`` -> ``dissonantiis``, ``injurijs`` -> ``iniuriis``, ``Judicis`` / ``Judices`` / ``judicẽt`` / ``judicijs`` -> ``Iudicis`` / ``Iudices`` / ``iudicent`` / ``iudiciis``, ``Juris`` -> ``Iuris``, ``ejus`` -> ``eius``, ``conjuncta`` -> ``coniuncta``, ``Jam`` -> ``Iam``, ``hujus`` -> ``huius``, ``ſubjectum`` -> ``subiectum``.
+  - Preserved Kepler's two-word spacing ``Iuris consultis`` (line 25) and ``ante hac`` (line 36).
+  - Latin diacritics stripped (``natâ``, ``pulchrè``, ``priùs``, ``quàm``, ``Regulâ``, ``ligneâ``, ``è``, ``cùm``, ``ullâ``, ``Minimè``, ``Sanè``, ``Latinè``, ``verò``, ``creberrimè``, ``à``, ``crebrò``, ``primò``).

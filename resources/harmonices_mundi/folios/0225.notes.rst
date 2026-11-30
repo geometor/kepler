@@ -1,0 +1,37 @@
+Folio 0225 (Page 135, Sig. R4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0224.rst``): Page 134 (sig. ``R3v``, catchword ``conse-``) — ends mid-sentence inside the italicized scholium to Axiomata I–II: ``*...ex hisce Schematibus hinc ordine se mutuo*``.
+- **Current Folio** (``0225.rst``): Page 135 (running header ``HARMONICIS LIB. IV.   135``, unsigned recto ``R4r``, catchword ``tos``). Continues the italicized scholium to **Axiomata I–II**, introducing Kepler's reciprocal pairs of aspect figures (``ἀντιπεπονθότα``): **Figura I** (Diameter / 180° Opposition, self-reciprocal, plus 0° Conjunction as an infinite-angled circle) and **Figura II** (Square / 90° Quartile, self-reciprocal), listing the five dual polygon/star pairs (Triangle–Hexagon, Pentagon–Pentagram, Octagon–Octagram, Decagon–Decagram, Dodecagon–Dodecagram), explaining how each circle's center denotes Earth and the two exterior stars at unequal altitudes illustrate altitude independence, and introducing the nuanced weighting of *Congruentia* vs. *Scibilitas* to rank the aspects.
+- **Following Folio** (``0226.rst``): Page 136 (sig. ``R4v``) — opens mid-word ``*tos distingui possit.*`` (completing ``in gradus cer-`` as ``in gradus certos``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Right margin, beside line 5 (anchored at ``de Conjunctione ☌. vel ☌.`` via ``[#f_0225_m1]_``): ``Figura I.`` (referring to the upper woodcut on the left).
+- Right margin, beside line 17 (anchored at ``Ex eo Trigonus`` via ``[#f_0225_m2]_``): ``Figura II.`` (printed ``Figura II,`` with comma-like speck; referring to the lower woodcut on the left).
+
+Graphics & Ornaments
+--------------------
+
+- **``0225.g1``** (``0225.g1.png`` + ``0225.g1.svg``, registered in ``0225.json``, bbox ``[64, 384, 776, 1512]``): Two stacked circular aspect woodcuts along the left column — **Figura I** (circle with central Earth dot and full diameter extending to two unequal-altitude exterior 6-rayed planetary stars for 180° Opposition) and **Figura II** (circle with inscribed square, central Earth dot, two orthogonal radii extending to unequal-altitude exterior stars, and interior central right-angle square marking the self-reciprocal 90° Quartile). Embedded via ``.. container:: kepler-plate-pair``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 1–2 preserves polytonic Greek ``ἀντιπεπονθότα``, line 13 ``ἀντιπέπονθε``, and lines 20–21 ``ἀντιπεπόνθασιν``.
+  - Line 5 prints ``de Conjunctione ☌. vel [turned ☌]. Planetarum`` — the second glyph is a single circle with a downward-left tail (the 180°-rotated variant of the Conjunction glyph ``☌``), NOT Opposition ``☍`` (which has two circles and was already treated in the preceding sentence). Secondary transcriptions erroneously printed ``☌ vel ☍.``. Transcribed as ``☌. vel ☌.`` and annotated via ``[#f_0225_conj]_``.
+  - Line 38 prints ``stellas duas radiantes, extra hunc circulum, alium aliâ altiorem`` (masculine ``alium`` alongside feminine ``aliâ``); preserved verbatim and annotated via ``[#f_0225_alium]_``.
+  - The entire page is set in italic type; ``.. container:: kepler-plate-pair`` is placed cleanly after ``*consequuntur, ad oculum patet.*`` so cross-folio continuation from ``0224.rst`` joins smoothly above the paired diagrams.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``namq;`` -> ``namque`` (line 1).
+  - Nasal macron: ``Duodecāgulae`` -> ``Duodecangulae`` (line 20).
+  - Standard scholarly abbreviation ``ſcil.`` (*scilicet*, line 35) retained as ``scil.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radij`` -> ``radii``), and Latin grave/circumflex diacritics (``primùm``, ``cùm``, ``impropriè``, ``circumferentiâ``, ``causâ``, ``ipsâ``, ``aliâ``, ``terrâ``, ``eâdem``, ``Porrò``, ``quòd``, ``fortuitò``, ``quàm``, ``paulò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``*consequuntur, ad oculum patet.*`` (continuing ``0224.rst``) and ends mid-word ``*...in gradus cer-*`` (catchword ``tos``), preserved with trailing hyphen inside italics so ``folio_assemble.py`` heals ``certos`` across ``0225`` -> ``0226``.

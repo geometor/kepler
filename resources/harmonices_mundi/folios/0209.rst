@@ -1,0 +1,27 @@
+:folio: 0209
+:page: 119
+:signature: P4r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 119)
+:language: la
+:kind: body
+:status: ok
+
+Quaeras qui possit inesse scientia rei, quam nunquam mens didicit, nec fortasse discere potest, si sensu rerum externarum destituatur? Ad hoc respondit supra :person:`Proclus <proclus>`, verbis in sua philosophia tritis: nos hodie, ni fallor, vocabulo Instinctus [#f_0209_anima_habet]_ rectissime utemur. Menti quippe humanae caeterisque Animis ex instinctu nota est quantitas, etiamsi ad hoc omni sensu destituatur: illa seipsa lineam rectam, ipsa intervallum aequale ab uno Puncto intelligit, ipsa per haec sibi circulum imaginatur.
+Si hoc, potest multo magis in eo demonstrationem invenire, itaque oculi officium in aspiciendo diagrammate (si tamen opus eo habet) supplere. Quippe mens ipsa si nullius unquam oculi compos fuisset, posceret sibi ad comprehensionem rerum extra se positarum, Oculum, legesque ejus formandi ex seipsa petitas praescriberet (siquidem pura & sana & sine impedimentis, hoc est, si id solum esset, quod est) ipsa enim quantitatum agnitio, congenita menti, qualis oculus esse debeat, dictat: & ideo talis est factus Oculus, quia talis Mens est, non vicissim.
+Et quid multis? Geometria ante rerum ortum Menti divinae coaeterna, Deus ipse (quid enim in Deo, quod non sit Ipse Deus) exempla Deo creandi mundi suppeditavit; [#f_0209_eadem_pene]_ & cum imagine Dei transivit in hominem: non demum per oculos introrsum est recepta.
+
+Cum igitur demonstrabilitas quantitatibus insit, non quatenus figurae subjiciuntur oculis, sed quatenus mentis oculis patent, id est, quatenus non tam abstractae a sensilibus, quam nunquam iis concretae fuerunt: abstractam igitur quantitatem, jure terminos statuimus proportionibus harmonicis Archetypicis, quippe quae sunt ex circuli divisionibus demonstrabilibus.
+
+Est alia causa cur abstractas quantitates eligam, quia circulus, qui figura est, quartae nempe qualitatis species, quamvis sit quantitas, tamen in hoc negocio, pure ut figura consideratur, sine magni vel parvi discrimine, adeo ut etiam ab ipsa quantitate, veluti a suo subjecto abstrahatur quodammodo, possitque vel in puncti angustia ejus agnosci natura. Hoc opinor :person:`Proclus <proclus>` voluit, dum Mathematicas res in Anima dixit inesse incorporeo & indistanti modo.
+
+Est denique & haec summa & decumana ratio, quod quantitatum est mirabilis quaedam, & plane divina politia, rerumque divinarum & humanarum communis in iis symbolisatio. [#f_0209_symbolismus]_ De sacrosanctae Trinitatis adumbratione in sphaerico scripsi passim, in Opticis, in Commentariis Martis, iu [#f_0209_iu_doctrina]_ doctrina sphaerica, quae hic repetita volo. Sequitur igitur recta linea, quae ex fluxu puncti in centro, in punctum unicum superciei, [#f_0209_superciei]_ lineis infinitis, sub aequalitate omnibus perfectissima, figuratae & depictae) quae recta linea elementum scilicet est formae corporeae.
+Haec in latum ducta, jam ipsam Formam corpoream adumbrat, Planum creans: plano vero sectum sphaericum, Circulum sectione repraesentat, mentis creatae, quae corpori regendo sit praefecta, genuinam imaginem: quae in ea proportione sit ad sphaericum, ut est mens humana
+
+.. [#f_0209_anima_habet] *Marginalis Kepleri (1619, p. 119)*: Anima habet scientiam Mathematum ex instinctu.
+.. [#f_0209_eadem_pene] *Marginalis Kepleri (1619, p. 119)*: Eadem pene Proclus paulo post locum, prius adductum: Essentiis Mathematicis assimilari veritatem circa deos, & Opificem totius universi usum archetypis mathematicis, sibi coaeternis, in conformatione Mundi.
+.. [#f_0209_symbolismus] *Marginalis Kepleri (1619, p. 119)*: Symbolismus rerum divinarum humanarumque in quantitatibus.
+.. [#f_0209_iu_doctrina] *Nota diplomatica (1619, p. 119)*: The 1619 Linz print has an inverted ``n`` in ``iu`` (for ``in``) before ``doctrina sphaerica``.
+.. [#f_0209_superciei] *Nota diplomatica (1619, p. 119)*: The 1619 Linz print omits ``fi`` in ``superciei`` (for ``superficiei``) and prints an unmatched closing parenthesis after ``depictae)``.

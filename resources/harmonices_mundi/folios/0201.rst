@@ -1,0 +1,19 @@
+:folio: 0201
+:page: 111
+:signature: O4r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 111)
+:language: la
+:kind: body
+:status: ok
+
+seu orificiis, recipiuntur introrsum per vim repraesentativam seu phantasticam, cognoscuntur per sensum communem, conduntur per memorativam, promuntur per reminiscentiam, dijudicantur per superiorem facultatem: quae omnia pati intelligitur aqua non in se, sed in suis speciebus sensilibus & mentalibus. Tunc igitur etiam suprema facultas animae, quae numero comparationibusque praeest, ex pluribus rerum speciebus mentalibus, unam sibi fabricat formatque, relationis, ordinis, comparationisque speciem, resque foris existentes inter se comparat: quae comparatio, ut supra dicebamus, cum fiat super rebus ipsis, sine ipsarum opera, passio quaedam illarum esse intelligitur : eodem fere sensu, ut cum de fama absentis & ignari in judicio agitur, aut cum is capitis damnatur, aut proscribitur. Omnino quidem apta similitudo ; sicut enim talis aliquis, etsi secum ipse tunc mali nihil sentit, adeoque nihil patitur, tamen paulo post vim ejus, quod passus est, re ipsa experitur: sic etiam voces, & quicquid omnino congruentiae particeps est, prout menti placuerint in hac comparatione, pro eo vel continuantur, vel respuuntur, fugiuntur, prohibentur, impediuntur, opprimuntur, finiuntur. Etsi jam non hoc eventus consequentis respectu sonos pati dico; sed illo ipso actu, cum eos inter se mens comparat; sufficitque per longum explicasse, quo significationis aequivocae gradu hanc comparationem mentalem, passionem dicam. Sed non frustra prolixus fui in recensendis his significatibus: hac enim opera jam porro mirifice adjuvabimur in agnoscenda Natura Facultatis : [#f_colon_facultatis]_ Harmonicae & complenda hac parte Metaphysicae, quam :person:`Aristoteles <aristotle>` ne per transennam quidem aspexit.
+
+Ex hisce quoque clarum est id quod antea contendebam, sc. quod Harmoniae sensilis ipsum formale, qua harmonia, accidat sensilibus ; nimirum sicut eisdem accidit, videri & audiri & caetera. Patet secundo Harmonias etiam sensiles, esse res, ab ipsis quodammodo rebus abstractas, [#f_concretae_an_abstractae]_ quatenus nimirum non res ipsae foris, sed species rerum per sensus ingressae, adque tribunal animae perductae, fiunt termini proportionis harmonicae sensilis. At vicissim duplici nomine harmoniae istae sunt adhuc concretae ; primum quia species hae rerum sensilium, non sunt earum nudae quantitatis species, sed etiam qualitatis sensilis, puta soni vel lucis &c: deinde quia species hae sensiles, ut sensiles, intus in animo nequeunt relucere, nisi res ipsae, quarum illae sunt species, foris etiam praesto sint & maneant. Nam iis ablatis, desinunt etiam earum species intus, lucis quidem, quoad suam radiationem, in ipso instanti, soni vero intra brevissimum temporis momentum. Relinquitur quidem in sensoriis instrumentis aliqua impressio, ut in oculo lucis, sed illa non est rei forinsecae, sed potius speciei species altera, in corpus impressa, jam corporis momentanea qualitas facta; quemadmodum in opticis, colores luce solis pura minimeque colorata, vim concipiunt radiandi quaquaversum colorate. Et hoc est quod initio quoque contendebamus ; oportere terminos sensiles & Animam praesentes esse, mutuasque tradere operas, agendo, patiendo, illam sc. movendo sensus, hanc comparando ; ut constituatur essentia Harmoniae sensilis.
+
+Objiciat hic aliquis, Animam comparando non facere, sed in-
+
+.. [#f_colon_facultatis] *Nota diplomatica (1619, p. 111)*: The 1619 Linz print inserts a stray colon between ``Facultatis`` and ``Harmonicae`` (``Natura Facultatis : Harmonicae``); the preceding ``opera`` is set with a turned (inverted) ``p̄`` abbreviation sort.
+.. [#f_concretae_an_abstractae] *Marginalis Kepleri (1619, p. 111)*: Harmoniae sensiles Concretae sint an abstractae?

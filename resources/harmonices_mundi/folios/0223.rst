@@ -1,0 +1,26 @@
+:folio: 0223
+:page: 133
+:signature: R3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 133)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT V.
+========
+
+De causis efficacium Configurationum; earumque Numero & ordine graduum.
+-----------------------------------------------------------------------
+
+**DEFINITIO I.**
+
+Configurationis vox sumitur pro binorum radiorum, cujusque a Planeta suo descendentis, angulo illo, quo angulo radii hic in Terra (quae puncti rationem habet) coeunt: vel quod eodem redit, sumitur pro arcu circuli magni, in Zodiaco descripti, qui arcus mensura sit dicti anguli, seu quem arcum bini Planetae corporum suorum objectu terminare & quasi praecidere nobis terricolis videntur.
+
+*Notandum primo de nomine,* :person:`Ptolemaeus <ptolemy>` *in quadripartito, in Opere magno, inque Harmonicis Σχηματισμοὺς appellat, quod Arabes, Aspectus, verterunt; quasi Schema sit idem quod vultus, facies; quod etiam noster Teutonismus habet, qui faciem solet nominare* das Angesicht / *Aspectum, & personatorum Schemata, faciei obtenta,* Gesichter / *quae Itali Mascaras. Invenitur tamen & vox προσβλέψεις, quas non tantum ex Arabicis Aspectus vertimus, sed etiam boni Autores Latine Intuitus, & signa Intuentia dicere solent. Sed hoc sensu vox non tam planetis competit, quam signis seu Dodecatemoriis Zodiaci; quae cum longitudines habeant, iis cavis sibi mutuo obverti secundum magis & minus possunt. Nam contigua signa se mutuo nequeunt intueri, quippe vultibus non in se mutuo, sed juxta invicem in eandem plagam versis.*
+
+*Deinde nota, quod quo tempore duo Planetae Angulum in terra faciunt, eodem & in aliis locis mundi faciant alios angulos; at nuspiam tantos, quam in arcu circuli per ipsorum & terrae corpora traducto, aut circa lineam, quae ipsorum corpora connectit, veluti circa axem circumacto. Extra haec loca radiationes eorum coeunt angulis longe aliis, sive ii sint etiam Harmonici, sive incongrui, ut fere per totum reliquum mundum. Inprimis nota, quod in alterutro corporum planetariorum nullus constituatur angulus. Ad angulum enim requiruntur duo radii: at radius omnis extra corpus est, nullus in ipso corpore. Quod ideo notandum, quia angulationem in terra, sequitur effectus in terra etiam; ex qua sub tempus Aspectuum, expirat materia pluviarum & caeterorum meteororum: ut de sede causae, moventis meteora, disputare possimus; quod illa non sit in Planeta vel uno, vel altero, nec in loco alio mundi vacuo, sed in ipsa terra.*
+
+*Tertio non frustra addita est mentio, quod Terra puncti rationem habeat: ex eo enim sequitur, etsi animantes in terra innumeri, radiique ex quolibet Planeta in illos & reliqua terrae puncta infiniti: eundem tamen, ad sensum, esse angulum radiorum a binis Planetis venientium eodem tempore, per omnia terrae puncta, sive in centro, sive in superficie, sive in cavernis montium: omnes illi aspectus licet numero infiniti, pro uno aspectu habentur: Omnes quippe ad sensum inter se aequales sunt.*

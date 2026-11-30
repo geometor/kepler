@@ -1,0 +1,32 @@
+Folio 0164 (Page 74, Sig. K1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0163.rst``): Page 73 (sig. ``K1r``, catchword ``magis``), ending mid-sentence ``ab his positis, alii``.
+- **Current Folio** (``0164.rst``): Page 74 (running header ``74   DE PROPORTIONIBUS``, left-margin running chapter mark ``CAP. XIV.``, unsigned verso ``K1v``, catchword ``loco``). Concludes **Liber III, Caput XIV** by answering the objection that the ear cannot judge a single syntonic comma ``80:81`` between non-adjacent intervals (*G–a* vs. *a–♮*), arguing that the ear perceives the comma implicitly across the whole seven-interval gestalt of an octave; then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_15`` and opens **Liber III, Caput XV** (*Qui Modi vel Toni, quibus serviant Affectibus.*), setting aside the general joyful impulse that prompts singing as the common substrate for specific modal affects.
+- **Following Folio** (``0165.rst``): Page 75 (sig. ``K2r``) — opens ``loco materiae subjicienda illi affectuum diversitati,``, completing the sentence from the bottom of p. 74 and launching Kepler's ten-point analysis of musical affects.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 1: ``CAP. XIV.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Break**:
+  - ``.. unit-break:: harmonices_mundi/liber_iii/cap_15`` inserted directly before ``CAPUT XV.`` and ``Qui Modi vel Toni, quibus serviant Affectibus.``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``rogenturq;`` -> ``rogenturque``, ``adeòq`` (missing trailing semicolon at the tight right margin on line 29) -> ``adeoque``, ``neq;`` -> ``neque``, ``eiq;`` -> ``eique``.
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V`` -> ``U``: ``CAPVT`` -> ``CAPUT``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alij`` -> ``alii``, ``principijs`` -> ``principiis``, ``ijs`` -> ``iis``); Latin grave/circumflex diacritics stripped (``ſanè``, ``à``, ``ultimò``, ``cùm``, ``quàm``, ``optimè``, ``facilè``, ``adeòq``, ``Primùm``, ``planâ``, ``ſedatâ``, ``omninò``).
+  - Blackletter ``h`` in ``a ♮.`` rendered as ``♮``; preserved Keplerian spellings ``pro ut`` (two words) and ``spacio`` verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``magis alii minus ;`` (continuing ``alii`` from ``0163.rst``) and ends mid-sentence ``dispositio Animi, seu potius,`` (catchword ``loco``), joining ``loco materiae subjicienda`` on ``0165.rst``.

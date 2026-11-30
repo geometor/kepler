@@ -1,0 +1,30 @@
+:folio: 0144
+:page: 54
+:signature: G3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_09
+:title: Liber III cap_09 (p. 54)
+:language: la
+:kind: body
+:status: ok
+
+*b.* & paramese *de.* ut fierent *h. e.* vel verticillis intenderentur in duro, aut remitterentur in molli cantu. Et hac occasione nata est distinctio phthongorum in stabiles & mobiles, [#f_0144_m1]_ ipsaque appellatio διέσεως, a remissione chordarum mobilium.
+
+In compositione plurium Systematum Diapason, ratio veterum fuit intricatior ; illud tamen observandum, quod assumpserunt unam graviorem ipsa Hypate, quae ab hoc ipso Proslambanomenos [#f_0144_m2]_ est dicta. Hujus rei vestigium superest in Scala Musica, quam ediscunt nostri pueri, quae assumit infra literam latinam *A.* aliquam quae significat sonum graviorem, eum enim extra ordinem signat graeca litera Γ: sic enim incipit scala, *Gammut, Are,* &c.
+
+Haec de nominibus chordarum veteribus sufficiat tetigisse hoc loco. Nam infra Capite XI. omnes chordae quindecim Systematis compositi explicabuntur vocibus antiquis, sed posteriorum Musicorum.
+
+Iam tandem ad nostrum Systema naturale unius Octavae accedamus, eique literas applicemus ex Musica usitata.
+
+Statuo igitur Systematis hujus naturalis & demonstrativi vocem gravissimam eam esse, quam veteres Proslambanomenon, scala Musicalis *Gammut,* solet appellare, ei nimirum tribuendam literam *G.* [#f_0144_m3]_ Causae hae sunt, quia voces constitutae per sectiones harmonicas, infra quidem octavam talia determinant intervalla, cum voce chordae totius, qualia Musici ordinarie constituunt inter *G.* & *b. h. c. d. de. e.*
+
+Dixerit aliquis, eadem intervalla intelligi posse inter *D.* & *F. Fe. G. A. b. h.* sic etiam inter *c.* & *de. e. f. g. ge. a.* Nec diffiteor ego, Musicos organicos, literas has usurpare generaliter, nec distinguere in iis tonos, majorem & minorem. Nam quid illos impediat a *G.* in *d.* Transponere cantum; qui in organis suis, Tonos duos, Majorem 8. 9. & minorem 9. 10. conflatos in unum intervallum 4. 5. postea praecise bisecant in duos tonos usuales, inter sese aequales ? Etsi accuratior est in hac contemperatione Galilaeus. Nos vero spectamus hic non ἀτεχνίαν Empiricorum, sed Naturae ἀκρίβειαν; quare imitari illos non possumus. Et literam quidem *c.* quominus, ab illa Systema octavae naturale consurgat, vel ipsi abjecerint, hoc argumento: Nam inter ipsorum *ge. a.* est Semitonium ; & hoc intervallum est loco quinto ; quia *a.* est sexta a *c.* At in Systemate naturali, ante sextam nobis Diesi opus est. Diesin autem Musici ipsi ponunt tantum inter *b. h.* & inter *de. e.* Igitur vel ipsis organicis assentientibus, vel a *D.* vel a *G* Systema nostrum consurgere debet, ut exprimatur merum Systema naturale.
+
+At neque a *D.* Systema naturale incipere potest. Est enim ipsis in more positum, Semitonium ponere inter *d. de.* in meo vero naturali Systemate, est imo loco Limma, quod minus est Semitonio.
+
+*Systema naturale.* | *Transpositio rejecta.* | *Transpositio alia rejecta:*
+
+.. [#f_0144_m1] *Marginalis (1619, p. 54)*: Qui veteribus stabiles phthongi, & qui mobiles?
+.. [#f_0144_m2] *Marginalis (1619, p. 54)*: Proslambanomenos.
+.. [#f_0144_m3] *Marginalis (1619, p. 54)*: Systema naturale a *G.* incipere.

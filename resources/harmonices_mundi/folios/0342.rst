@@ -1,0 +1,20 @@
+:folio: 0342
+:page: 250
+:signature: Ii1v
+:book: Harmonices Mundi — Appendix
+:section: 06_appendix
+:unit: harmonices_mundi/liber_v/appendix
+:title: Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 250)
+:language: la
+:kind: body
+:status: ok
+
+ros numeratos, id est, res ipsas numeris iis subjectas, figuras sc. planas regulares, & circuli divisiones iis administrandas, principia statuens Harmoniarum, necessario Libros I. & II. de figuris Harmonicis, meo libro III praemisi.
+
+Iam :person:`Ptolemaeus <ptolemy>` libro tertio cap. 3. operis sui praescripsit hunc titulum: Sub quod genus rerum referenda sit natura seu vis Harmonica, ejusque scientia: ostendens, quod sit aliquod principium causale, formale, mentale, adeoque divinum, quod rebus conciliet Harmonias. Cap. IV. Quod vis Harmonicae contemperationis omnibus rebus insit, quarum Naturae altiori perfectionis gradu consistunt: & quod id maxime appareat in humanis Animis, inque coelestibus revolutionibus. Ubi partitionem vides eorum, quae restabant Ptolemaeo dicenda; primum sc. de Harmoniis in Animis existentibus; secundum de Harmoniis in coeli motibus. Et de primo quidem sequuntur capita tria; de secundo residua capita novem. Cap. V. Consonantias singulas cum facultatibus Animae rationalis singulis, idque concise, per subdivisiones utriusque rerum comparatarum. Cap. VI. Genera Harmoniarum singula cum singulis generibus seu classibus virtutum comparat. Cap. VII. Mutationes Tonorum cum mutationibus studiorum publicorum per temporum dissimilitudinem: adeoque etiam cum mutationibus affectuum in Animis subitaneorum comparat.
+
+In hac parte multa contra Ptolemaeum disputo, symbolismos sc. illos potissima parte non esse necessarios, nec causales, nec naturales, sed poeticos potius & oratorios: nam illas, quae in animis insunt, facultates & virtutes speciales, non sortiri nec Ideam nec numeros constitutionis suae ex Harmoniis, tanquam ex Archetypo, sed habere causas alias confessas aut evidentes: quin ne quidem respondere ad numerum, sed longe quaesita aut male affectata opera speciem iis conciliari divisionis aequemultiplicis; multas abundantes, aut vicissim defectus, dissimulari; quaedam quae minus succedunt, crinibus trahi: denique, quae maxime & dexterrime invicem respondent, non tamen secundum aliquam proportionem quantitatum ejusdem generis sumi: cum tamen nisi in quantitatum comparisonibus, Harmoniae inesse non possint.
+
+Quod vero Toni Musicales comparantur affectibus & moribus publicis, id ostendi maxime naturale esse, & habere modum causae: ubi occasione textus Ptolemaici adduxi Philosophorum variorum placita de cognatione Animorum, Numerorum, & harmoniarum inter se, quibus & Epilogum mei libri V adjunxi. Et quod nominatim attinet effectus tonorum in movendis animis diversimode: illam materiam ego complexus sum peculiari cap: XV libri mei III. Sic quod attinet Justitiam Commutativam Distributivamque, & Amicitiam, & Oeconomica atque Politica: de hac materia, quatenus in iis valeant proportiones Musicae, feci Digressionem in fine mei lib. III. Denique materiam ipsam praemisi jam capitis III & IV, & quae de V. VI. VII in genere vera dici potuerunt; complexus ego sum tribus primis & rursum septimo capite mei libri IV: ubi explicata Animorum natura ostendi; quandoquidem circulus geometrice sectus per inscriptionem figurarum planarum, comparatione partium cum toto, definiat vere & proprie proportiones Harmonicas: in animis igitur essentiali quadam ratione inesse circulum, formaliter & abstracte non a materia tantum, sed etiam ab ipsa quodammodo quantitate, materialiter considerata: quare cum circulo inesse in animis & Harmonias, & hanc causam esse cur Animi moveantur Harmoniis: sed haec omnia in genere tantum; nulla consequente causatione distributionis Animi in facultates speciales. Sic igitur habet res cum Animis humanis.
+
+Quod motiones coelestes attinet, Ptolemaeus libri sui III. cap. VIII comparat Zodiacum cum systemate seu scala Musica: capite IX consonantias ipsas cum Aspectibus

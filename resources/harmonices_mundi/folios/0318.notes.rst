@@ -1,0 +1,35 @@
+Folio 0318 (Page 226, Sig. Ff1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0317.rst``): Page 225 (sig. ``Ff1r``, catchword ``quippe``) — ends mid-sentence ``Natura Harmonices non tulit,`` in the scholium to *XXVI. Propositio.*
+- **Current Folio** (``0318.rst``): Page 226 (running header ``226   DE MOTIBUS PLANETARUM``, unsigned verso ``Ff1v``, catchword ``superat``). Concludes the philosophical scholium (nothing in geometrical choice pleased God without geometrical reason, as in leaf margins, fish scales, and animal coats), proves **XXVII. Propositio.** (Earth and Venus form the major sixth ``3:5`` at aphelia and minor sixth ``5:8`` at perihelia), proves **XXIIX. Propositio.** (assigning Earth ``2916:3125 ≈ 14:15`` and Venus ``243:250 ≈ 35:36``, confirmed by empirical astronomy in Cap. IV: Earth ``14:15``, Venus ``34:35``), and begins **XXIX. Propositio.** (Mars–Earth's pure diverging harmony cannot exceed ``5:12``).
+- **Following Folio** (``0319.rst``): Page 227 (sig. ``Ff2r``) — opens ``*superat 18. 25,``, completing *XXIX. Propositio.* and proving *XXX–XXXI. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``T``, ``T``, ``M`` open *XXVII*, *XXIIX*, and *XXIX. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Draft ``cap_09/la.rst``)**:
+  - Line 3 prints ``Abſurdi⁹ n. longè eſſet`` -> ``Absurdius enim longe esset`` (the earlier draft dropped ``enim``).
+  - Proof of *XXVII. Propositio.* prints planetary glyph ``♀``, Kepler's spelling ``Icosiedrici`` / ``Icosiedro`` (earlier draft normalized to ``Icosaedrici`` / ``Icosaedro``), ``sectae utrumque Pentagonicae.`` (earlier draft misread ``secta utraque``), and ``Vid. ca. II`` (no period after ``II``).
+  - *XXIIX. Propositio.* uses Kepler's subtractive Roman numeral ``XXIIX.``, prints ``35. 36 circiter.`` (no period after ``36``), ``2916 : 3125.`` (colon), and planetary glyph ``☿`` in the scholium.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``quãtitatem`` -> ``quantitatem``, ``abſurdũ`` -> ``absurdum``, ``appareãt`` -> ``appareant``, ``terminũ`` -> ``terminum``, ``placuerũt`` -> ``placuerunt``, ``ejuſdẽ`` -> ``ejusdem``, ``alterã`` -> ``alteram``, ``utrũq;`` -> ``utrumque``, ``debuerũt`` -> ``debuerunt``, ``horũ`` -> ``horum``.
+  - ``n.`` -> ``enim`` (2x), ``iḡr`` -> ``igitur``, ``p̄`` -> ``per`` (6x), ``p̄ximi`` / ``p̄ximè`` -> ``proximi`` / ``proxime``, ``p̄ter-ea`` -> ``praeterea``, ``p̄priâ`` -> ``propria``, ``utcũq;`` -> ``utcunque``, ``qualicunq;`` -> ``qualicunque``, ``neq;`` -> ``neque``.
+  - ``-us`` suspension ``⁹``: ``deſcendentib⁹`` -> ``descendentibus``, ``Abſurdi⁹`` -> ``Absurdius``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``TElluri`` -> ``Telluri``, ``MArtis`` -> ``Martis``; consonantal ``u`` in ``diuer-gentium`` -> ``divergentium``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis`` 2x), and Latin grave/circumflex diacritics (``cùm``, ``causâ``, ``longè``, ``fortuitò``, ``geometricâ``, ``quàm``, ``verò``, ``Eccè``, ``potiùs``, ``ergò``, ``ferè``, ``ſecundùm``, ``proximè``, ``illâ``, ``planè``, ``à``, ``Suprà``, ``propriâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``quippe in proportionibus,`` (continuing ``non tulit,`` from ``0317.rst``) and ends mid-sentence ``quae per XIV.`` (catchword ``superat``, continuing ``*superat 18. 25,`` on p. 227 / ``0319.rst``).

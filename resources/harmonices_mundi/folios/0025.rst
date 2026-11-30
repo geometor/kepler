@@ -1,0 +1,39 @@
+:folio: 0025
+:page: 7
+:signature: A4r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/def_02
+:title: Liber I Def. II–V & Prop. IV (p. 7)
+:language: la
+:kind: body
+:status: ok
+
+*Ut hic ABCDE est perfectum quinquangulum, estque figura prima, non desiderans aliam perfectam, ex qua, continuatione laterum; producatur.*
+
+*At FGHIK est stella quinquangula, & figura aucta, continuatis lateribus binis, non contiguis, verbi causa AB, & DC, ad concursum I.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_03
+
+III. Definitio.
+---------------
+
+Semiregulares sunt, quae angulos variantes, latera quatuor habent aequalia ; ut Rhombi *NMPO* ; *GEKD*.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_04
+
+IV. Propositio.
+---------------
+
+Omnes figurae Regulares angulis suis omnibus simul eidem circulo possunt insistere.
+
+*Nam per 21. Tertii Euclidis, Omnes anguli aequales, eidem, & sic etiam eiusdem circuli aequalibus segmentis inscribi possunt, sunt autem omnes anguli Regularis figurae aequales, omnes igitur unius figurae anguli aequalibus unius circuli segmentis possunt inscribi. Sed &, actu omnes inscribi necesse est, uno inscripto. Nam latera omnia sunt aequalia, quare etiam sunt aequalia segmenta circuli, quae a binis unius anguli lateribus absecantur, per 24. Tertii Euclidis: Ergo tam angulus, quam laterum fines, simul in eundem circulum competunt. Fines vero laterum sunt & ipsi anguli. Secus esset si, quamvis aequalibus angulis, latera non essent aequalia : tunc enim dissolveretur necessitas inscriptionis omnium.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_05
+
+V. Definitio.
+-------------
+
+Describere Figuram, est proportionem linearum angulis subtensarum, ad anguli crura geometrico actu determinare ; ex determinatis, triangula figurae Elementaria construere, ex triangulis coassatis, figuram ipsam perficere.
+
+*Data enim proportione DA ad AE, ED, fiunt triangula DAE, DAC, CAB : ex quibus constat figura.*

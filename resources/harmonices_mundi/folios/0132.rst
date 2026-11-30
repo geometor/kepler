@@ -1,0 +1,46 @@
+:folio: 0132
+:page: 42
+:signature: F1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_05
+:title: Liber III cap_05 (p. 42)
+:language: la
+:kind: body
+:status: ok
+
+.. list-table:: Compositio Octavae ex Quinta et Quarta
+   :widths: 12 13 12 13 13 12 12 13
+
+   * - Prima.
+     - Secunda.
+     - Tertia.
+     - Quarta.
+     - Quinta.
+     - 6\.
+     - 7\.
+     - 8\.
+   * -
+     -
+     -
+     -
+     - Prima.
+     - Secunda
+     - Tertia.
+     - Quarta.
+
+Sequitur igitur, ut ultima posterioris in numeratione, sit numero octava. Atque inde hoc intervallum Octavae nomen obtinuit. [#f_0132_m1]_ Graeci ad identicam consonantiam respicientes, appellant Διὰ πασῶν, ut & Latinis literis Diapason scribitur; quasi consumptis omnibus diversum sonantibus, vox canentis octavo sono in seipsam redeat : indeque novum initium, nova series Concinnorum oriatur, priori per omnia similis : vide Prop. I.
+
+Frustra hic philosophantur de Numero, cur sc. octava vox consumat omnes, inque idem redeat? vere enim respondendum est per petitionem principii, quia sc. natura fiat, ut intervallum proportionis duplae, quod per Cap. I. est Identisonum, dividatur in intervalla concinna septem, quae determinantur sonis octo : ut hoc capite probatum est. Ipsi putant fieri hoc, quod Numerus 8. sit primus Cubus & prima Tessera. At quid sectioni chordae cum solidis ? Et cur non etiam vox vicesima septima (secundus is cubus est,) redit eodem ?
+
+Hinc adeo etiam Systematis nomen [#f_0132_m2]_ proprie & primo convenit intervallo proportionis duplae, diviso per sua septem Concinna, & suis octo vocibus seu chordis descripto, inque instrumentis expresso : de quo infra Cap IX.
+
+In iis intervallis quae octavam seu Diapason superant, in multiplicibus quidem Octavae, duplex Octava, Graece Δὶς διὰ πασῶν, [#f_0132_m3]_ dici solet, Triplex Trisdiapason, & sic consequenter: In caeteris vero exprimitur Diapason, ejusve multiplex, & additur excessus, hoc pacto, Quinta supra octavam, aut, Octava supra Quintam, Diapasonepidiapente, vel Διὰ πέντε ἐπὶ διὰ πασῶν. Interdum & numero pergimus, appellantes Nonam, Decimam, Duodecimam, &c.
+
+Haec igitur sectio intervallorum consonorum in concinna, naturalis est, quantitasque haec, & numerus elementorum concinnorum, ternario non major non sola aurium assuefactione nititur ; sed auditus hoc habet ex instinctu naturali : nec possunt, praeter ista, vel alia intervalla, vel alio numero pro concinnis sumi, in quae dividatur quodlibet ex consonis. Nam si velles exempli gratia Diesin adjungere, primum illa est etiam dissonorum Concinnorum soboles ; deinde si maxime illam tantum ideo velles adjungere, quia est Consonorum soboles ; at solam non posses : traheret enim secum Limma seu Semitonium minus, quod tantum a dissonis oritur. At consentaneum est, auditum illud a sobole consonorum distinguere, iisque admissis inter canendum, interque secunda intervalla, hoc ceu spurium repudiare.
+
+Quare etiam Diesis inter principalia Octavae intervalla non erit.
+
+.. [#f_0132_m1] *Marginalis (1619, p. 42)*: Quid octava seu Diapason.
+.. [#f_0132_m2] *Marginalis (1619, p. 42)*: Quid Systema?
+.. [#f_0132_m3] *Marginalis (1619, p. 42)*: Disdiapason.

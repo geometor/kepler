@@ -1,0 +1,33 @@
+:folio: 0140
+:page: 50 [impr. 47]
+:signature: G1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_08
+:title: Liber III cap_08 end & cap_09 start (p. 50 [impr. 47])
+:language: la
+:kind: body
+:status: ok
+
+itemque 1. ad 3. sequitur ut similiter etiam de 2. & 3. cum 5. judicemus, deque 1. & 3. cum 4. Nam si 59785. consonaret cum 100000. atque sic etiam residuum 40215. certe hoc non est bes de illo ; cum tamen Bessis Consonantia perfecta justificata jam sit, sc. 60000. cum 40000. Hoc pacto transfertur auditus, si ratione acuetur ; ab una sectione ad aliam, incipiens ab unisono, cujus agnitio & dijudicatio est facilima, usque dum omnes pervadat, probans partes, quas mei numeri signant, repudians Mechanicas primi ordinis.
+
+Vide argutissimam aliam hujus generis contemperationem apud Vincentium Galilaeum, non ignorantia demonstrativae sonorum quantitatis, sed studio singulari factam, Atque Ego quidem usum ejus Mechanicum agnosco, ut organis eadem pene libertate intensionis, quae est in humana voce, possimus uti: ad speculationem vero, imo ad Naturam cantus dignoscendam perniciosam existimo : quaeque hoc efficiat, ut Organum ingenuitatem humani cantus vere nunquam assequatur.
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_09
+
+CAPUT IX.
+=========
+
+De Diagrammate, hoc est chordarum seu vocum denotatione moderna, per lineas & literas Alphabeti & Notas : deque Systemate.
+--------------------------------------------------------------------------------------------------------------------------
+
+Non sine lite res est ; sed sequor ego rationes necessarias. Musici nostrae aetatis pingunt chordas, aliter in diagrammatibus Testudinariis, aliter in cantoriis. Illic enim singulae lineae diagrammatis, [#f_0140_m1]_ singulas chordas notant, quarum quaelibet pro diversis tactibus, diversos praestant sonitus, si pulsentur: in Cantoriis typis, non lineae tantum singulae singulas voces seu chordas, sed ipsa etiam intervalla duarum linearum significant unam chordam intermediam. [#f_0140_m2]_
+
+Hoc pacto 4. lineae transversae cum tribus intervallis, denotant 7. chordas, & 5. lineae cum 4. intervallis, chordas novem. Deinde exprimunt voces canori Systematis vel Notis peculiaribus, [#f_0140_m3]_ suo quamlibet loco diagrammatis ; quae Notae simul temporis mensuram innuunt, vel literis alphabeti primis septem, vel denique sex syllabis, *ut, re, mi, fa, sol, la,* vel ut hodie Belgae, septem istis, *Bo, ce, di, ga, lo, ma, ni.*
+
+Nam quia cantus genera duo sunt, durum & molle, quorum ab una communi voce ima inceptorum, haec est differentia, quod tertia & sexta in duro cantu, sunt una diesi altiores quam in molli ; chordae itaque, tertia & sexta, non possunt manere stabiles in utroque cantu, [#f_0140_m4]_ sed oportet illas vel geminas facere in instrumentis & organis, ut factum in numeris, fine Cap. VII. vel tactu variare, ut credo factum olim in lyra & syringibus. Eadem de Diagrammate & voce humana sunt dicenda. Cum enim pro utriusque generis octavis ab eadem radice surgentibus unum solum diagramma fiat, inque eo tantum octo loca, octo sonorum
+
+.. [#f_0140_m1] *Marginalis (1619, p. 50 [impr. 47])*: Lineae.
+.. [#f_0140_m2] *Marginalis (1619, p. 50 [impr. 47])*: Chordae.
+.. [#f_0140_m3] *Marginalis (1619, p. 50 [impr. 47])*: Notae.
+.. [#f_0140_m4] *Marginalis (1619, p. 50 [impr. 47])*: Literarum necessitas.

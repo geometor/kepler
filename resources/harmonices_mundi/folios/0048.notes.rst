@@ -1,0 +1,36 @@
+Folio 0048 (Page 30 [impr. 50], Sig. D3v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0047.rst``): Page 29 — ends mid-sentence in italic ``*Junctae igitur potentiae DR, RB*`` (catchword ``minores``).
+- **Current Folio** (``0048.rst``): Page 30 (running header prints misprinted page numeral ``50`` for ``30``: ``50   DE FIGURARUM HARMON.``, unsigned verso ``D3v``, catchword ``5. ad``). Completes **Prop. XLII** (finishing Kepler's proof of Euclid XIII.10, establishing that the pentagon side ``GP`` is *Elasson* and the pentagram side ``GX`` is *Mizon*, simultaneously 8th-degree individually, 6th-degree as a *Mizon*/*Elasson* pair, and 4th-degree via the divine section per Prop. XXIX), then opens **XLIII. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_43`` (the areas of the decagon and pentagon, as well as the 20-gon side, fall into remoter degrees), accompanied by the decagon/decagram woodcut.
+- **Following Folio** (``0049.rst``): Page 31 — opens italic ``*quinque ad duas...*`` (spelling out the catchword ``5. ad``) completing **Prop. XLIII**, followed by **XLIV. Propositio.** (*Quindecagon / 15-gon*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Lower-left woodcut (beside Prop. XLIII demonstration, ll. 34–43)**:
+  - **Geometry**: Identical woodblock reprint of the regular decagon/decagram ``{10/3}`` woodcut from folio ``0046`` (p. 28), with exterior vertices ``B, C, D, E, F, G, H, I, K, L`` and interior labels ``A, S, R, Q, O, N`` (both ``O`` and ``N`` are crisp and clearly legible on this impression), here illustrating pentagon side ``FH`` bisected perpendicularly at ``N`` by ``AN`` from center ``A``.
+  - **Status**: Unextracted 1619 woodcut (no ``0048.g1.png`` / ``0048.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_43`` splits the folio cleanly between ``prop_42`` and ``prop_43``.
+  - Printed running-head pagination prints ``50`` (printer's misprint for ``30``; folio ``0047`` is p. ``29`` and ``0049`` is p. ``31``).
+  - ``XLIII. Propositio.`` opens with drop-cap ``P`` + small-cap ``L`` (``P`` + ``Lana`` → ``Plana``); enunciation in Roman, demonstration in italic.
+- **1619 Print Readings Preserved & Noted**:
+  - Lines 15–16 print ``sic sit PG ... sit vero ut PA ad AG`` (``sit`` for ``fit``/``est``); preserved diplomatically as ``sit``.
+  - Line 22 prints ``quod est ipsius GA Effabilis quadrati quintuplum:`` (note mathematically ``PX² = 5 AM² = (5/4) GA²``, i.e. quintuple of the half-radius square ``AM²`` or five-fourths of ``GA²``, as stated on p. 18; preserved diplomatically as ``quintuplum`` in ``0048.rst`` and clarified in ``prop_42/notes.rst``).
+- **Expanded Abbreviations & Regularizations**:
+  - ``potentijs`` → ``potentiis`` (l. 1), ``junctaq;`` → ``junctaque`` (l. 4), ``eademq;`` → ``eademque`` (l. 22), ``Deniq;`` → ``Denique`` (ll. 23–24), ``utroq;`` → ``utroque`` (l. 27), ``utrumq;`` → ``utrumque`` (l. 29).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``ergò``, ``verò``, ``Ergò``, ``ideò``, ``potentiâ``, ``novâ``).
+- **Cross-Folio Continuity**: Ends mid-sentence in italic ``*...scilicet ut*`` (catchword ``5. ad``, realized as spelled-out ``quinque ad duas`` at the top of ``0049.rst``).

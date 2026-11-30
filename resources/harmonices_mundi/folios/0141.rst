@@ -1,0 +1,26 @@
+:folio: 0141
+:page: 51
+:signature: G2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_09
+:title: Liber III cap_09 (p. 51)
+:language: la
+:kind: body
+:status: ok
+
+indices; ab utroque vero genere cantus in unam octavam coacerventur principales chordae decem, per cap. VII. omnivariae vero tredecim, per Cap. VIII : fit ut duo soni, Diesi vel Limmate distantes, pingantur eodem diagrammatis loco, seu is linea sit, seu interlineare intervallum : quia dieses & limmata non canuntur deinceps, ut Toni & semitonia ; qua de causa etiam nolui illas, cum aliquibus, semitonia minora dicere. Hac igitur de causa praefigendae fuere lineis & intervallis, chordarum imaginibus, certae Notae, ex quibus cantus durus a molli internosceretur, constaretque locus semitonii, sive ordinarii, seu etiam caeterorum, ex tonis majoribus abscissorum. Est & alia necessitas occultior, non ex diversitate Generum, sed in quolibet cantu, ex inaequalitate Tonorum majoris & minoris ; ut ii in diagrammatibus sint contra se distincti. Nam syllabas *Ut, Re, Mi,* necesse est esse generales & applicabiles tam majori quam minori Tono; quare utcunque satisfaciant hae denominationes, canere discentibus, & Organicis practicis : at Theoricis minime satisfaciunt. Ex hoc igitur officio hae literae, quando praefiguntur Diagrammatis, Claves appellari solent, quod sine iis, cantori non pateat ingressus in diagramma.
+
+Eaedem vero literae etiam adhibentur in organis Musicis: inscribuntur enim manubriis plectorum in Tensis, aut Epistomiorum in inflatis, a qua inscriptione Manubria illa, privato jure Claves dicuntur, & ordo ipse, seu Systema ex Manubriis omnibus, Claviarium, *das Clavier*, & instrumenti genus Clavichordium ; quod chordae clavibus, hoc est manubriis foris depressis, plectrisque intus exsilientibus, pulsentur.
+
+Quin etiam sunt diagrammata, pro Organistis scribi solita, [#f_0141_m1]_ in quibus pro lineis nigris, sunt series literarum, indicantium, quaenam Claves tangi debeant: ubi literae sunt pro Notis, quas adhibebant diagrammata cantoria, in lineas aut intervalla positas.
+
+Circa literas has, aliqua nobis veniunt observanda jucunde. Primum non omnes literae suis imponuntur lineis & intervallis, sed solum istae, *F. G. C.* quoties locus uni earum est super linea, *B.* vero etiam tunc, cum locum habet in intervallo.
+
+Deinde litera *C.* habet signum longe diversum quale sc: hic ad latus pictum : [#f_0141_m2]_ puto signum hoc natum ex detorsione scripturae veteris literae *C.* Nam quia latis calamorum mucronibus utebantur scriptores ; Notae pleraeque compendiosa scriptura fiebant quadratae ; nec poterat iis calamis rotundum *C.* pingi : itaque *C.* fecerunt, ex tribus lineolis, una tenui, vice cavitatis, & duabus crassis, vice cornuum, ducto in latitudinem calamo sic *[figura C quadratum]*. Iam lineola tenuis, properante calamo, ut plurimum facta fuit longior, & extans utrinque ultra cornua, sic *[figura C cornibus extantibus]*. Ut autem cornua terminarentur, lineolas primae parallelas duxerunt sic *[figura clavis C]*. Et sic tandem ex duabus talibus lineolis una facta est, primae similis & parallela ; totumque signum tale *[figura clavis C duplicis]*, quod, ut Notae ipsae in lineis, hiatu claami [#f_0141_claami]_ fit cavum, sic *[figura clavis C cavae]*.
+
+Occurrit tamen & hoc, an non signum hoc ex usu vocis, Scala Musica, fuerit natum, cum figuram prae se ferat scalae : quasi principium
+
+.. [#f_0141_m1] *Marginalis (1619, p. 51)*: Tabulatura, seu diagrammata.
+.. [#f_0141_m2] *Marginalis (1619, p. 51)*: Unde signum *[clavis C]*.
+.. [#f_0141_claami] *Nota diplomatica (1619, p. 51)*: The 1619 Linz print contains the letter transposition ``claami`` for ``calami`` (*hiatu calami fit cavum*).

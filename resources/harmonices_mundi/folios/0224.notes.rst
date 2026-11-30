@@ -1,0 +1,35 @@
+Folio 0224 (Page 134, Sig. R3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0223.rst``): Page 133 (sig. ``R3r``, catchword ``DEFI-``) — closes **Definitio I** and its scholia cleanly.
+- **Current Folio** (``0224.rst``): Page 134 (running header ``134   DE CONFIGURATIONIBUS``, unsigned verso ``R3v``, catchword ``conse-``). Presents **Definitio II** (*Efficax configuratio dicitur;...*) with its italicized philosophical commentary refuting vulgar astrology (planetary rays do not materially drop rain from heaven or impregnate vapor; rather, the configuration acts objectively upon the sublunary Soul, which rouses itself to draw storm vapors from Earth), followed by **Axioma I** (circumferential arc cut by the side of a congruent and knowable figure) and **Axioma II** (central angle as the angle of a knowable and congruent figure), opening the two-paragraph italicized commentary pointing to the twelve reciprocal aspect diagrams starting on p. 135.
+- **Following Folio** (``0225.rst``): Page 135 (sig. ``R4r``) — continues mid-sentence ``*consequuntur, ad oculum patet.*`` (completing ``ex hisce Schematibus hinc ordine se mutuo``), followed by Figures I & II (``0225.g1``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside header: chapter rubric ``CAP. V.`` (not anchored as footnote). No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Drop-Caps ``E``, ``A``, ``A``**: Three 2-line Roman display initials opening **Definitio II** (``E Fficax``), **Axioma I** (``A Rcus``), and **Axioma II** (``A Ngulus``). Not extracted into a JSON manifest.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Definitio II, line 3 prints ``facultatesque inferiores Animantum,`` (classical genitive plural ``Animantum``, not secondary ``Animantium``).
+  - Scholium to Definitio II, line 6 prints ``scilic.`` (preserved verbatim).
+  - Scholium to Definitio II, line 14 prints ``exsuscitat`` (with ``xs``; contrast ``exuscitantis`` on p. 123).
+  - Scholium to Axioma I–II is visibly divided into two indented italic paragraphs in the 1619 Linz print (``Duobus Axiomatibus...`` and ``Aut enim figuram...``), preserved here.
+  - Preserved Keplerian spelling ``negocium`` (line 29).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``neq;`` -> ``neque`` (twice on line 16), ``luſuſq;`` -> ``lususque`` (line 17).
+  - Nasal macron: ``ſtimulandā`` -> ``stimulandam`` (line 2).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, diaeresis ``poëtici`` -> ``poetici``, and Latin grave/circumflex diacritics (``cùm``, ``à``, ``hîc``, ``propriâ``, ``reverâ``, ``Poſteà``, ``Terrâ`` / ``terrâ``, ``quòd``, ``verò``, ``adeò``, ``mutuò``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly with **DEFINITIO II.** and ends mid-sentence inside the italicized scholium ``*...ex hisce Schematibus hinc ordine se mutuo*`` (catchword ``conse-``), joining ``*consequuntur, ad oculum patet.*`` on ``0225.rst``.

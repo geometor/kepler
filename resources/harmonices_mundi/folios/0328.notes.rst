@@ -1,0 +1,41 @@
+Folio 0328 (Page 236 [impr. 225], Sig. Gg2v) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0327.rst``): Page 235 (sig. ``Gg2r``, catchword ``Venus``) — ends mid-sentence at the colon ``quia genus Harmoniae mutare debuerunt:`` in **XLV. Propositio.**
+- **Current Folio** (``0328.rst``): Page 236 (misprinted ``225`` in running header ``225   DE MOTIBUS PLANETARUM``, unsigned verso ``Gg2v``, catchword ``edron``). Concludes **XLV. Propositio.** with a paraphrased scriptural doxology from Sirach/Ecclesiasticus 42:21–25 (*Sic enim magnalia sapientiae suae decoravit...*); states **XLVI. Axioma.**; and states **XLVII. Propositio.** on the ideal free inscription of the five Platonic solids plus the dodecahedral *Echinus* (small stellated dodecahedron), beginning its proof.
+- **Following Folio** (``0329.rst``): Page 237 [impr. 231] (sig. ``Gg3r``) — opens mid-word ``edron est Cubo cognatum,`` completing ``Octa-`` / ``edron``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initials ``S`` (×2)**: Two-line tall Roman display capitals ``S`` opening ``SOlidarum figurarum`` (Axioma XLVI) and ``SI Figurarum`` (Propositio XLVII); not extracted into ``0328.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Pagination Error**:
+  - Running header prints ``225`` instead of ``236`` (continuing the signature ``Gg2v`` immediately after p. 235 / ``Gg2r``); recorded in ``:page: 236 [impr. 225]``.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 37 prints ``Dodecaedro deorsū`` (missing final ``n`` or nasal macron for nominative ``Dodecaedron``); preserved verbatim and annotated via ``[#f_0328_n1]_``.
+- **1619 Readings Verified Against Scan**:
+  - Line 36 prints ``ſumovere`` (``sumovere`` for classical ``summovere`` / ``submovere``); preserved verbatim.
+  - Diaereses in ``Octaëdrō``, ``Dodecaëdron``, ``Dodecaëdricus``, ``Tetraëdron`` normalized to plain ``e`` (``Octaedron``, ``Dodecaedron``, ``Dodecaedricus``, ``Tetraedron``).
+  - Planetary glyphs ``☿``, ``♃``, ``♂`` preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``utramq;`` -> ``utramque``, ``undiq;`` -> ``undique``, ``usq;`` -> ``usque``, ``uniuscujusq;`` -> ``uniuscujusque``, ``quæq;`` -> ``quaeque``, ``utramq;`` -> ``utramque``.
+  - ``p̄pria`` -> ``propria``, ``p̄priarum`` -> ``propriarum``, ``p̄fectissima`` -> ``perfectissima``, ``iḡr`` -> ``igitur``.
+  - Nasal macrons: ``Octaëdrō`` -> ``Octaedron``, ``insistētes`` -> ``insistentes``, ``planorū`` -> ``planorum``, ``debuerūt`` -> ``debuerunt``, ``Primariarū`` -> ``Primariarum``, ``deorsū`` -> ``deorsum``, ``illorū`` -> ``illorum``, ``orbē`` -> ``orbem``.
+  - ``-us`` suspension ``⁹``: ``sortit⁹`` -> ``sortitus``, ``ej⁹`` -> ``ejus``, ``cuj⁹`` -> ``cujus``, ``quadamten⁹`` -> ``quadamtenus``.
+  - Standard scholarly abbreviations retained: ``&c.``, ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``SOlidarum`` -> ``Solidarum``, ``SI`` -> ``Si``, long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``medijs`` -> ``mediis``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``verò``, ``quàm``, ``Harmoniâ``, ``perfectâ``, ``Quàm``, ``adeòque``, ``exactè``, ``suprà``, ``infrà``, ``contrà``, ``extrà``, ``planè``, ``proximè``, ``exteriùs``, ``interiùs``, ``ergò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence with ``Venus vero & Mercurius,`` and breaks mid-word at ``Et quia Octa-`` (catchword ``edron`` leads into ``0329.rst``).

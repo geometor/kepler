@@ -1,0 +1,22 @@
+:folio: 0055
+:page: 37
+:signature: E3r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV cont. — Cossic Analysis of the Pentagon & Four Objections (p. 37)
+:language: la
+:kind: body
+:status: ok
+
+cilius, quam rectum angulum GAM facere, & in ejus cruribus signare ut lubet AM, ejusque duplam AG, & posito pede circini uno in M, altero in G extenso, scribere circulum GP, continuata MA in P, denique GP circino comprehendere, & in alium circulum, cujus GA semidiameter, inferre?
+
+At vide nunc, quid nobis de latere Pentagonico dicat Cossa Byrgiana. Illa methodo prius deducta, prodit numerum 5j − 5iij + 1v aequalem subtensae nullae; id est; si quinque fiant ordine continuo proportionales, quarum prima sit latus Pentagoni; proportio vero sit illa, quae est lateris Pentagonici ad semidiametrum; tunc quinque primas cum una quinta, fore aequales quinque tertiis.
+
+Rursum, ut in septangulo, non docet constituere continuam proportionem, in qua hoc fiat, nec exprimit longitudinem proportionalium per ante nota, sed docet, ea constituta, quae sequatur affectio. Jubeor igitur repraesentare affectionem, fore enim, ut habeam & proportionem. At quomodo repraesentabo affectionem, quo actu Geometrico? Nullo alio id doceor facere, quam usurpando proportionem, quam quaero; principium petitur : & miser Calculator, destitutus omnibus Geometriae praesidiis, haerens inter spineta Numerorum, frustra cossam suam respectat. Hoc unum est discrimen inter Cossicas & inter Geometricas determinationes.
+
+Alterum est, quod tota haec ratio Byrgiana innititur essentiae quantitatis discretae seu numerorum; & dividit diametrum in particulas certas, quoties & quam diu vult, generaliter in partes duas; cui numero totus processus innititur, mutareturque, si nomen Diametro aliud, seu numerus alius daretur. At non sic Geometria figurarum, superius tradita, quae latera, Effabilia longitudine, signat sane Numeris; at ineffabilia, nequaquam numeris consectatur, sed per suas certas species distributa sic enunciat, ut appareat, non de discretis, sed de continuis quantitatibus agi, de lineis & superficiebus.
+
+Tertio hactenus & lateri Figurae, & lateri stellae cognominis, cuique sua certa erat descriptio; in hac Algebraica Analysi, illud maxime mirum est, (quamvis Geometram praecipue absterreat); quod non una via praestari potest, quod imperatur. Quanquam id non omni lege solutum est, sed, ut supra dici coeptum, tot sunt numeri facientes imperatum, quot sunt in figura subtensae seu Diagonii, longitudine differentes, ut in quinquangulo duo, in septangulo tres, unus pro latere, reliqui pro subtensis angulo. Itaque quicquid enunciatur tandem de proportione figurae propria, id commune est omnium ejus linearum proportionibus ad diametrum.
+
+Quarto, posito, quod una sola proportio faciat imperatum; illam tamen non doceor absolvere, sed saltem venari eminus. Cum enim species linearum causa scientiae versentur in genere Ineffabilium (id est non numerabilium, seu numeros respuentium) eoque nulla unquam multitudine consummetur ratio, quin semper aliquid in incerto re-

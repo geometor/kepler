@@ -1,0 +1,18 @@
+:folio: 0316
+:page: 224
+:signature: Ee4v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 224)
+:language: la
+:kind: body
+:status: ok
+
+*rentes, id potest fieri tripliciter : aut enim, ut unius Planetae motus maneat constans, alterius varietur per Diesin ; aut ut uterque varietur per semissem Diesios faciantque 3. 5. Sextam majorem, quando superior est in Aphelio, inferior in Perihelio : ex iis spaciis excursu facto, sibi mutuo obviantes, superior usque in Perihelium, inferior in Aphelium, faciant 5. 8. Sextam minorem : aut denique ut unus altero plus variet motum suum ab Aphelio in Perihelium, sitque excessus unius Diesios ; & sic Sexta major sit inter utrumque aphelium, Sexta minor inter utrumque perihelium. Primus vero modus non est legitimus ; esset enim alter horum Planetarum sine Eccentricitate, contra Axioma IIII. Alter modus minus pulcher fuit & minus commodus ; minus pulcher, quia minus Harmonicus. Duorum enim Planetarum propriae motuum proportiones fuissent inconcinnae ; nam inconcinnum est, quicquid est Diesi minus : praestat vero unum solum Planetam hac inconcinna parvitate laborare. Quin ne fieri quidem potuit ; quia extremi motus hoc pacto aberrassent a Locis systematis, seu clavibus scalae Musicae, contra XXII. Minus etiam commodus fuisset, quia Sextae illis tantummodo momentis contigissent, quibus planetae fuissent in contrariis apsidibus : nulla fuisset latitudo, per quam hae Sextae, & sic universales Harmoniae secundum eas, contingere potuissent : rarissimae igitur fuissent universales Harmoniae, locis Planetarum omnibus ad certorum in Orbitis suis, & unicorum punctorum angustias redactis ; contra Axioma XIX. Restat igitur modus tertius : ut uterque quidem Planetarum suum proprium variet motum ; sed alter altero plus per unam perfectam Diesin ad minimum.*
+
+**XXV. Propositio.**
+
+Planetarum, genus Harmoniae mutantium, superior debet habere proportionem motuum propriorum, minorem Tono parvo 9 10. inferior vero minorem Semitonio 15. 16.
+
+*Nam aut apheliis motibus facient 3. 5. aut periheliis, per praemissam. Non periheliis esset enim tunc apheliorum motuum 5. 8. inferior igitur una Diesi plus haberet in proportione propria, quam superior, per eandem praemissam. Id vero est contra Axioma X. Faciunt igitur apheliis 3. 5, periheliis 5. 8, minus quam illic per 24. 25: Quid si aphelii motus faciunt Sextam duram 3. 5. ergo superioris aphelius cum inferioris perihelio faciet plus quam Sextam duram, adjiciet enim inferior totam propriam proportionem. Eodem modo, si perihelii motus faciunt Sextam mollem 5. 8. superioris perihelius, & inferioris aphelius facient minus quam sextam mollem : aufert enim inferior totam suam propriam proportionem. Quid si inferioris proportio propria aequaret semitonium 15. 16? jam posset praeter Sextas etiam Diapente contingere, quia Sexta mollis, diminuta semitonio, fit Diapente, hoc vero est contra Prop. XXIII. Minus igitur semitonio habet planeta inferior in intervallo sibi proprio. Et quia superioris propria proportio major est propria inferioris, per unam Diesin, Diesis vero addita Semitonio facit Tonum minorem 9. 10. superioris igitur propria proportio, est minor quam Tonus minor 9. 10.*

@@ -1,0 +1,40 @@
+Folio 0327 (Page 235, Sig. Gg2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0326.rst``): Page 234 (sig. ``Gg1v``, catchword ``XLVII. Pro-``) — closes *XLVI. [XLIV.] Corollarium.* cleanly at ``omnibus quidem concinnis minora.`` Note that the 1619 printer misnumbered Corollary XLIV as ``XLVI.`` on p. 234 and consequently printed the catchword ``XLVII. Pro-``, before correcting the sequence back to ``XLV. Propositio.`` on p. 235.
+- **Current Folio** (``0327.rst``): Page 235 (running header ``HARMONICIS LIBER V.   235``, signature ``Gg 2``, catchword ``Venus``). Opens **XLV. Propositio.** and delivers four proofs showing why Venus's proper ratio (243:250) must be added to Mercury's ratio so that Mercury's own interval becomes the exact harmonic 5:12 and both of Mercury's extremes concord with Venus's perihelion.
+- **Following Folio** (``0328.rst``): Page 236 [impr. 225] (sig. ``Gg2v``) — continues the proof of Prop. XLV mid-sentence with ``Venus vero & Mercurius,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside heading ``XLV. Propositio.``: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initial ``A``**: Two-line tall Roman display capital ``A`` opening ``AD communem maiorem``; not extracted into ``0327.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 29 prints ``Cubi & Tetradri`` (missing ``e`` for ``Tetraedri``, which appears as ``Tetraëdri`` on line 27); preserved verbatim and annotated via ``[#f_0327_n1]_``.
+- **1619 Readings Verified Against Scan**:
+  - Line 1 prints ``maiorem`` (with ``i``) and ``Mercurii`` (with ``ii``), whereas lines 2, 4, 8, 14, 15, 18, 27, 39 use ``Mercurij`` (regularized to ``Mercurii``).
+  - Lines 22, 25, 31 print ``Iovem`` / ``Iovis`` with italic capital ``I``; preserved as ``Iovem`` / ``Iovis``.
+  - Line 27 prints ``Tetraëdri`` with diaeresis; normalized to ``Tetraedri``.
+  - Planetary glyphs ``☿``, ``♄``, ``♃``, ``♂``, ``♀`` preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Soliq;`` -> ``Solique``, ``utrinq;`` -> ``utrinque``, ``sibiq;`` -> ``sibique`` (lines 34, 37), ``Deniq;`` -> ``Denique``.
+  - ``iḡr`` -> ``igitur`` (lines 17, 25, 39, 43), ``n.`` -> ``enim`` (line 24), ``p̄`` -> ``per`` (line 35), ``p̄priâ`` -> ``propria`` (line 21), ``p̄pria`` -> ``propria`` (line 42), ``p̄pioris`` -> ``propioris`` (line 34), ``p̄ihelio`` -> ``perihelio`` (line 36), ``p̄ihelios`` -> ``perihelios`` (line 47), ``p̄fctā`` -> ``perfectam`` (line 46).
+  - Nasal macrons: ``contingūt`` -> ``contingunt``, ``Tellurē`` -> ``Tellurem``, ``motuū`` -> ``motuum``, ``debuerūt`` -> ``debuerunt``, ``debebātur`` -> ``debebantur``.
+  - ``-us`` suspension ``⁹``: ``mot⁹`` -> ``motus`` (line 42), ``gen⁹`` -> ``genus`` (line 47).
+  - Standard scholarly abbreviations retained: ``prop.``, ``Cap.``, ``h. e.``, ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``AD`` -> ``Ad``, long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``solitarij`` -> ``solitarii``, ``medij`` -> ``medii``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``suprà``, ``cùm``, ``Ergò``, ``verò``, ``à``, ``Eâ``, ``subtractâ``, ``propriâ``, ``exteriùs``, ``interiùs``, ``extrà``, ``sociâ``, ``figurâ``, ``Tertiò``, ``continuè``, ``duplâ``, ``versâ``, ``Quartò``, ``tantùm``, ``potissimùm``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at ``XLV. Propositio.`` and ends mid-sentence at the colon ``mutare debuerunt:`` (catchword ``Venus`` leads into ``0328.rst``).

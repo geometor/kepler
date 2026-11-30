@@ -1,0 +1,23 @@
+:folio: 0138
+:page: 48
+:signature: F4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_08
+:title: Liber III cap_08 (p. 48)
+:language: la
+:kind: body
+:status: ok
+
+Vides duobus locis concurrere bina semitonia infra diesin, quod supra dicebamus futurum. Atque id arripiunt artifices in organis, [#f_0138_m1]_ & duobus semitoniis pro tono utuntur, quoties insolentiorem aliquam mutationem instituunt. Etsi ex artis instituto contemperant omnia intervalla, sic ut nullum sincerum relinquatur, sed ut intervalla, quae debebant esse perfecta, minimo perfectionis damno, sublevent & leniant caeterorum imperfectionem ; qua ratione fit, ut toni omnes organicis sint aequales, limma etiam aequale semitonio, adeoque duo semitonia faciant illis tonum, perfecta bisectione; quod ut tanto facilius succedat, ne diesis quidem perfectionem suam demonstrativam apud illos retinet.
+
+Sectio Monochordi expedita pro chely ejusque reprobatio per Auditus sensum.
+---------------------------------------------------------------------------
+
+Hic locus postulat, ut quae supra sub finem capitis secundi promisi, praestem : nimirum ut cum meis inventis comparem sectionem Monochordi Testudinariam, a Vincentio Galilaeo, ni fallor, ex Aristoxeno prolatam ; & super ea quoque aures interrogem ; sic tamen, ut Ratio eloquatur, quod ipsas dicturas esse consentaneum fuerit.
+
+Cum enim Diapason constet ex concinnis intervallis septem ; unde nomen habet OCTAVAE, ut dictum capite priori : inter quae intervalla sunt quinque toni, duo semitonia ; & tonorum quilibet bisecari possit in partes semitonio proximas, ut ita fiant intervalla duodecim hoc cap: definita, literis *G. Ge. A. b. h. c. ce. d. de. e. f. fe. g:* hinc occasione capta Musici instrumentarii duodecim & ipsi intervalla in uno Diapason statuerunt ; id vero via minime laboriosa, sed omnino facili & expedita, ut mechanica pleraque par est esse ; quae talis est. Totam colli testudinarii longitudinem, inter duo quidem Ephippia seu magadia, quibus incumbens chorda, liberam tota longitudine intercepta vibrationem obtinet, dividunt in partes aequales 18. & primam a Verticillis ligaturam seu Tactum sic ponunt, ut supra sit pars 1. infra 17. Deinde has residuas 17. deletis divisionis punctis, de novo in alias 18. dividunt, & secunda ligatura absecant unam ut prius, idque repetunt duodecies : cum duodecima absectione dicunt relinqui tantam Partem Chordae, ut sit inter illam & Totam Consonantia diapason. Sit ergo longitudo chordae 100000. *Si 18.* partes fiunt 100000. quid *17.* ? prodit 94444. Rursum si 18. valent 94444 quid *17* ? prodit 89198. Et si 18. valent 89198. quid 17? prodit 84242. &c. Hoc pacto prodeunt numeri duodecim pro totidem intervallis, quibus ad latus positi sunt Numeri, quantos postulat vera ratio hactenus demonstrata, in quantitate chordae totius.
+
+Haec ratio si exacta esset ; tunc sane proportio repetita duodecies aequalis esset proportioni duplae inter 1. 2. quod sciunt boni Arithmetici falsum esse ; cum 1. 2. & 17. 18. sint incommensurabiles. Haec
+
+.. [#f_0138_m1] *Marginalis (1619, p. 48)*: Organistarum Atechnia.

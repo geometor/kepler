@@ -1,0 +1,66 @@
+:folio: 0146
+:page: 56
+:signature: G4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_10
+:title: Liber III cap_10 (p. 56)
+:language: la
+:kind: body
+:status: ok
+
+quodammodo simile in dispositione intervallorum elementarium.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Forma
+     - Chordae
+     - Infra — Medio — Supra.
+   * - Prima forma in
+     - | *c d e f*
+       | *G A ♮ c*
+     - T\. major, minor, semiton:
+   * - Secunda forma in
+     - | *b c d de*
+       | *d e fe g*
+     - T\. Minor, major, semit:
+   * - Tertia forma in
+     - | *c d de f*
+       | *G A b c*
+     - T\. Major, semit: minor
+   * - Quarta forma in
+     - *♮ c d e*
+     - Semiton T. major, minor.
+   * - Quinta forma in
+     - | *A ♮ c d*
+       | *d e f g*
+     - T\. Minor, *Semito:* Major.
+   * - Sexta forma in
+     - | *A b c d*
+       | *d de f g*
+     - Semito: T. minor, major.
+
+Et hae sunt tantum perfecti diatessaron formae : de imperfectis Cap. XII. agemus.
+
+Sin autem dissimulemus differentiam toni majoris & minoris, ut faciunt Organici, tunc omnino similia sunt Tetrachorda disjuncta deinceps ista.
+
+.. list-table::
+
+   * - *G A ♮ c*
+     - & *d e fe g*
+   * - *G A b c*
+     - & *d e f g*
+   * - Haec ima
+     - & haec summa.
+
+Utrinque semitonium est loco eodem, vel summo vel medio, differentia solum illa, quod uno commate altius est semitonium in inferiori Tetrachordo, quam in superiori ; quae differentia inter canendum non valde sentitur.
+
+Huic igitur Tetrachordorum similitudini est innixa Transpositio [#f_0146_transpositio]_ cantus de clave in clavem, usitata Musicis ; tanto expeditior, quod organici discrimen Tonorum majoris & minoris, & caetera, sustulerunt.
+
+Rursum haec Tetrachordorum similitudo & triplex varietas, peperit in Musica recentiori, sex illas syllabas [#f_0146_syllabarum]_ *ut, re, mi, fa, sol, la* : quibus sublevatur memoria discentium. Quod si una sola Octava caneretur, composita ex duobus Tetrachordis similibus, poteramus esse contenti quatuor solis syllabis, *ut, re, mi, fa, ut, re, mi, fa*, dissimulato discrimine inter Tonos, majorem & minorem.
+
+Sed quia sunt tria loca semitonii in Tetrachordo ; ne igitur nimium generales essent hae syllabae, quin potius ut semper denotaretur semitonium per *Mi Fa*, vel *Fa Mi* : oportuit duas alias accedere syllabas ; ut in his [*Ut, re, mi, fa*,] esset semitonium loco supremo; in his vero [*Re, mi, fa, sol*] semitonium esset loco medio ; denique in his [*Mi, fa, sol, la*,] semitonium esset imo loco. Atque haec causa est, cur sex syllabis usi sint
+
+.. [#f_0146_transpositio] *Marginalis Kepleri (1619, p. 56)*: Transposiito. [*sic*, pro *Transpositio.*]
+.. [#f_0146_syllabarum] *Marginalis Kepleri (1619, p. 56)*: Usus syllabarum Ut, Re, Mi, fa, Sol, La.

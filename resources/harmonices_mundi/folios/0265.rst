@@ -1,0 +1,27 @@
+:folio: 0265
+:page: 175
+:signature: Y4r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 175)
+:language: la
+:kind: body
+:status: ok
+
+pore decursorum multiplicatur in operationes, observata proportione sensili mundana, revolutionis diurnae ad translationem sub Zodiaco annuam; sic ut operationes jam distent ratione temporis, a suis stimulis. Dixeris cum ipso corpore Nati, crescere & tempus characteris Genethliaci motuum.
+
+Quicquid [#f_0265_m1]_ igitur Astrologi, De Vitae Longitudine, praedicere ex themate praesumunt, totum illud in hoc caput contrahitur: Directionum praeludiis ex Thematis genethliaci veluti pulpito vitalem facultatem informantibus, quo potissimum anno vitae, humorum unus vel alter redundans, ex corpore exturbari, aut sollicitari debeat; stimulus [#f_0265_m2]_ is est Naturae, ad peragendum opus suum extraordinarium, quod vitae prorogandae cedat: mors in astris, in Themate, in Directione nulla; nedum variae Mortis formae: [#f_0265_m3]_ materia corporis est, quae flammam vitae vel inundans opprimit, vel deficiens deserit, quae naturae conatus impedit, adque perniciem detorquet: peccatum est, quod genus humanum concesso olim immortalitatis remedio privavit: quod etiamnum Angelum custodem a tutela vitae, contra daemonum, hominum, elementorumque insultus, abigit, impedit, repellit. Sed de hac re pluribus agendum esset in Astrologia, egique non concise nimium in libro de stella fol. 43: & in Tertio inveniente [#f_0265_n1]_ Num. 65. & seq:; & forte erit, ut libros Joh: Pici Mirandulani cum commentario edam; si me rem studiosis Philosophiae gratam facturum intelligam, nec mediis necessariis fuero destitutus.
+
+Nunc [#f_0265_m4]_ quia ad finem propero, comparationem subjungam, vitalis in homine facultatis, cum Anima Telluris, causa influxus coelestium: videturque haec esse, quod Anima Terrae circulus talis sit, qui nuspiam habeat initium vel finem, nec ab aliqua sui parte sit nexus; at hominis facultas vitalis circulo comparatur, a pluribus punctis veluti nexo: causa est, quia Characterem geneseos Anima Terrae nullum habet, cum semper eadem maneat, nunquam nascatur aut incendatur; hominis vero nativitas recens, mortique propinqua, characterem ortus sui recepit, qui Zodiacum certis initii finisque punctis interpungit. Et Telluri quidem, [#f_0265_m5]_ quamvis characterem Genethliacum ex prima die Creationis tribuas; totum tamen coeli spacium semper illi est obvium, nihil in illo rationem habet principii finisve, ortus occasusve; Homini superficies Telluris dimidium coeli occultat, ortus & occasus signa distinguit. Patet igitur comparationis ratio.
+
+Adeoque [#f_0265_m6]_ vera est haec comparatio, vitalis in actu constitutae facultatis, cum circulo nexo ex certis punctis; ut etiam sub principium morbi (qui nova quasi vita est, nova sc. energia vitalis facultatis, seu actio [#f_0265_m7]_ ejus extraordinaria, naturalis, praeter naturam tamen constitutionis usitatae, humorem noxium e corpore exturbare nitens) locus quem luna possedit, influat in Animam, vimque concipiat veluti verae alicujus Lunae, in hoc suo gradu immobilis: ad cujus quadrata & opposita loca si Luna vera in coelo pervenerit, Natura hominis extimulatur, ad agonisandum cum morbo: Hac re nititur doctrina Crisium, de qua satis accurate egi in Tertio interveniente, Num 70. & sequentibus.
+
+.. [#f_0265_m1] *Marginalis Kepleri (1619, p. 175)*: An vitae longitudo aut mortis annus ex astris praedici possit.
+.. [#f_0265_m2] *Marginalis Kepleri (1619, p. 175)*: Quid directio physice.
+.. [#f_0265_m3] *Marginalis Kepleri (1619, p. 175)*: Mortis causae genuinae
+.. [#f_0265_n1] *Nota diplomatica (1619, p. 175)*: The 1619 Linz print reads ``in Tertio inveniente`` (missing ``-ter-``, for Kepler's treatise ``Tertio interveniente``, printed correctly at line 47 on the same page); preserved verbatim.
+.. [#f_0265_m4] *Marginalis Kepleri (1619, p. 175)*: Ratio & vis Horoscopi seu gradus ascendentis in Genesi.
+.. [#f_0265_m5] *Marginalis Kepleri (1619, p. 175)*: Mundi Genesis.
+.. [#f_0265_m6] *Marginalis Kepleri (1619, p. 175)*: Crisium fundamentum.
+.. [#f_0265_m7] *Marginalis Kepleri (1619, p. 175)*: Quid morbus.

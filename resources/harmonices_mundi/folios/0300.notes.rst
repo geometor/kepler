@@ -1,0 +1,40 @@
+Folio 0300 (Page 208, Sig. Cc4v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0299.rst``): Page 207 (unsigned recto ``Cc4r``) — opens **Liber V, Caput VII** and closes mid-word ``qua ge-`` with catchword ``nuinus``.
+- **Current Folio** (``0300.rst``): Page 208 (running header ``208   DE MOTIBUS PLANETARUM``, left-margin running chapter mark ``CAP. VII.``, unsigned verso ``Cc4v``, catchword ``inter``). Continues **Liber V, Caput VII**, addressing modern polyphonic composers (*Musici moderni*) with a famous full-height marginal challenge inviting them to compose a six-voice motet (observing that the Moon sings her monody separately, sitting by the Earth as by a cradle, and promising that Clio pledges a garland and Urania pledges Venus as bride), then analyzing the rarity of simultaneous planetary harmonies across two, three, four, five, and all six planets—concluding that a sixfold universal chord may mark the unique *Character principii Mundi*.
+- **Following Folio** (``0301.rst``): Page 209 (sig. ``Dd1r``) — opens mid-sentence ``inter plures unica insignis ;``, setting up the first harmonic skeleton (*Genus Durum*, 3:5 between Earth and Venus) with plate ``0301.g1``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at top left: ``CAP. VII.``
+- Left margin, beside lines 4–41 (anchored at ``censete :`` via ``[#f_0300_m1]_``): ``Anne fla-gitium fe-cero, ſi à ſingulis hu-jns ætaris Componi-ſtis artifi-cioſam ali-quam Mo-tetam pro hoc Elo-gio exigam Textum huc aptū Pſaltes Re-gius, cæte-riq; Sacri libri ſuppe-ditare po-terunt. Ve-rum heus vos, in cœ-lo plures quam ſex non con-cordant ; Nam Lu-na ſeorſim ſuam Mo-nodiam cantillat, Tetris ut cunis aſſi-dens Con-ferte ſym-bolas, ego ut liber fi-at, ſex par-tibus, Cura-torem me ſedulum polliceor. Qui pro-pius Muſi-cam cœ[l]e-ſtem expri-met hoc o-pere deſcri-ptam ; huic Clio ſer-tum, Vr-anie Vene-rem ſpon-ſam ſpon-dent.`` -> ``Anne flagitium fecero, si a singulis hujus aetatis Componistis artificiosam aliquam Motetam pro hoc Elogio exigam Textum huc aptum Psaltes Regius, caeterique Sacri libri suppeditare poterunt. Verum heus vos, in coelo plures quam sex non concordant ; Nam Luna seorsim suam Monodiam cantillat, Terris ut cunis assidens Conferte symbolas, ego ut liber fiat, sex partibus, Curatorem me sedulum polliceor. Qui propius Musicam coelestem exprimet hoc opere descriptam ; huic Clio sertum, Uranie Venerem sponsam spondent.``
+  - Note tiny marginal print imperfections normalized here: ``hujns`` (turned ``u`` as ``n``), ``ætaris`` (``r`` for ``t``), ``Tetris`` (broken ``r`` for ``Terris``), ``cœ e-stem`` (dropped/faint ``l`` in ``coelestem``).
+  - Crucially, the 1619 print clearly reads ``Venerem sponsam spondent.`` (corrupted to ``Venerem suam spondent.`` in secondary editions).
+- Left margin, beside lines 42–44 (anchored at ``principium quoddam Temporis demonstret,`` via ``[#f_0300_m2]_``): ``Character principij Mundi.`` -> ``Character principii Mundi.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Primary Witness Restorations (1619 Print vs. Secondary Editions)**:
+  - Line 13 prints Greek-declension accusative ``apsidas`` (regularized to ``apsides`` in secondary editions); preserved verbatim.
+  - Line 21 prints blackletter ``h`` (``♮``) for Jupiter's aphelion (``Jupiter ex ♮ in d & amplius`` — identical sort to ``Saturnus ex G in ♮`` on line 20; misread as ``b`` in secondary editions).
+  - Lines 34–35 clearly print ``Quod si tres in unam Harmoniam conspirare debeant :`` (paraphrased/compressed to ``conspirent:`` in secondary editions); restored verbatim.
+  - Marginal note concludes ``Uranie Venerem sponsam spondent.`` (corrupted to ``suam`` in secondary editions); restored verbatim.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 32 prints ``intetvallorum`` (wrong sort ``t`` for ``r``); preserved verbatim and annotated via ``[#f_0300_intetvallorum]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄sertim`` -> ``praesertim``, ``incidāt`` -> ``incidant``, ``eæq;`` -> ``eaeque``, ``utraq;`` -> ``utraque``, ``q̄dem`` -> ``quidem``, ``p̄`` -> ``per``, ``q̄`` -> ``quae``; marginal ``aptū`` -> ``aptum``, ``cæteriq;`` -> ``caeterique``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``alij`` -> ``alii``, ``ſpacijs`` -> ``spaciis``, marginal ``principij`` -> ``principii``), ``æ``/``œ`` -> ``ae``/``oe`` (including ``fœlicior`` -> ``foelicior``); Latin grave/acute/circumflex accents stripped (``ſuprà``, ``rariſſimè``, ``intereâ``, ``præcisè``, ``paulò``, ``longiùs``, ``quanquàm``, ``verò``, ``ulteriùs``, ``à``, ``è``, ``contrà``, ``multò``, ``anguſtiâ``, ``tantùm``, ``maximè``, ``Quòd``, ``tantò``, ``faciliùs``, ``ſæpiuſculè``, ``ſæculâ``).
+  - Planetary glyphs ``♄`` and ``♃`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-word ``nuinus Archetypus`` (healing ``ge-`` from ``0299.rst``) and closes mid-sentence ``Harmonia sextuplex, aut`` (catchword ``inter``, introducing ``inter plures unica insignis ;`` on ``0301.rst``).

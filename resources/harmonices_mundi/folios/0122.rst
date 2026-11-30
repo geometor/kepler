@@ -1,0 +1,26 @@
+:folio: 0122
+:page: 32
+:signature: D4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 32)
+:language: la
+:kind: body
+:status: ok
+
+Nam quod in Testudine Hypate, id est Summa, edebat gravem sonum, id est tantum ob ejus situm in instrumento, ut adhuc hodie, non ob aliquam vocis similitudinem cum levibus & supervolitantibus. Situs autem ejus in instrumento rationem habet mechanicam, ex eo quod Nete, id est Ultima & Infima, quia sonat acutissime, fuit pulsanda creberrime; cum parvis conveniat motus velox: & vero deorsum pulsamus expeditius ob conformationem pollicis, quam sursum. Accedit inter causas, experientia gutturis humani. Nam & viri communiter proceriores foeminis, adulti pueris, graviorem etiam vocem emittunt, quasi profundius petitam; & singuli homines, ipso sensu tactus docente, graviorem vocem profundius eliciunt, altiorem superius; & qui gravissime cantant, corpus extendunt, ut quam profundissime vox exeat. Tendunt quidem collum etiam qui acute canunt, sed non ut longum collum faciant, sed ut rectius constringant supremos circulos gutturis.
+
+His igitur de causis natus est in Harmonicis conceptus Alti & Profundi, pro quo crebro usurpamus Acutum & Grave. Cum igitur Altum & Profundum sint alias vocabula loci; consuetudo sermonis, haec sua principia secuta, vocibus etiam id accommodat, quod locorum est proprium, scilicet Intervalla, Graece διαστήματα. [#f_0122_m1]_ Nam loca διϊστάναι distare dicuntur. Denique disciplina Harmonica hanc vocem etiam in picturas seu Diagrammata sua (de quibus inferius) transtulit; quae altis & profundis lineis constant, quo pacto restitutus est illi sensus Geometricus.
+
+Quae igitur hactenus dicebantur Proportiones chordarum, in posterum fere dicentur Intervalla vocum, quas emittunt chordae longitudinis inaequalis. Nam voces idem sonantes, quibus respondent chordae ex aequaliter tensis aeque longae, Intervallum non faciunt, cum sint altitudinis ejusdem.
+
+Etsi libro V. abstinendum erit ab hoc sensu vocis Intervallum; propterea quod ibi crebro usu repetenda erit vox ista in sensu astronomico, de linea recta inter Corpus Planetae & Solem, item, de eo spacio quod inter diversos orbes interest.
+
+Porro sicut praecedenti capite proportiones bifariam considerabantur, [#f_0122_m2]_ sc. vel singulae per se ipsas, vel invicem comparatae causa ordinis, qui extendebatur a compositae alicujus proportionis termino seu chorda minori ad majorem vel longiorem, & vicissim: sic nunc etiam Intervalla vel singula per se, vel invicem comparata, considerantur causa loci harmonici; ut in continua ordinatione aliquot intervallorum, (sic ut bina semper contigua, habeant eundem terminum communem, qui sit unius major terminus, alterius vergentis ad graviores voces minor) semper illud intervallum dicatur inferius, quod est inter voces graviores, illud superius, quod est inter acutiores.
+
+Et in Geometria quidem proportiones agnoscuntur aequales, [#f_0122_m3]_ licet sint inaequales termini unius, terminis alterius, & excessus terminorum unius, inaequalis excessui terminorum alterius: Ut si sint tres chordae in proportione numerorum 4. 6. 9; eadem censetur proportio
+
+.. [#f_0122_m1] *Marginalis (1619, p. 32)*: Quid Diastema Intervallum.
+.. [#f_0122_m2] *Marginalis (1619, p. 32)*: Quid superius quid inferius intervallum.
+.. [#f_0122_m3] *Marginalis (1619, p. 32)*: Quae Intervalla aequalia.

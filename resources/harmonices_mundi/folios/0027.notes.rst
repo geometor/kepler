@@ -1,0 +1,34 @@
+Folio 0027 (Page 9, Sig. b1r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0026.rst``): Page 8 (sig. ``A4v``, catchword ``X. De-``) — closes with Definitio IX (*Demonstratio*).
+- **Current Folio** (``0027.rst``): Page 9 (running header ``Demonstratione. Lib: I.   9``, printed signature ``b`` = ``b1r``, catchword ``XIV``). Presents **Definitio X** (*Propria demonstratio*), **Definitio XI** (*Impropria demonstratio*; ``.. unit-break:: harmonices_mundi/liber_i/def_11``), **Definitio XII** (*Gradus scientiae* — First Degree: equality to diameter or its square; ``.. unit-break:: harmonices_mundi/liber_i/def_12``), and **Definitio XIII** (Second Degree: commensurable in length ``ῥητὴ μήκει`` / *Effabilis longitudine*, and commensurable plane ``ῥητὸν`` / *Effabile*; ``.. unit-break:: harmonices_mundi/liber_i/def_13``).
+- **Following Folio** (``0028.rst``): Page 10 (sig. ``b1v``) — opens **Definitio XIV** (Third Degree: *Effabilis potentia* / ``ῥητὴ δυνάμει``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_11`` before ``XI. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_12`` before ``XII. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_13`` before ``XIII. Definitio.``.
+- **Polytonic Greek**: Def. XIII prints ``ῥητὴ μήκει`` and ``ῥητὸν`` (using the 17th-century ``ητ`` ligature); preserved verbatim in standard Unicode polytonic Greek.
+- **Display Initials & Italics**:
+  - Two-line Roman initials ``P`` + ``Ropria``, ``I`` + ``Mpropria``, ``G`` + ``Radus``, ``S`` + ``Ecundus`` normalized to ``Propria``, ``Impropria``, ``Gradus``, ``Secundus``.
+  - Italic scholia under Defs. X, XII, and XIII preserved in italics.
+- **Expanded Abbreviations & Orthographic Regularizations**:
+  - ``cujusq́;`` -> ``cuiusque``; ``&c:`` retained verbatim.
+  - ``alij`` -> ``alii``, ``ejus`` -> ``eius``, ``vt`` -> ``ut``; long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``Cùm``, ``immediatè``, ``cùm``, ``perfectè``, ``ſeipſâ``, ``divisâ``, ``verò``).

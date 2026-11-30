@@ -1,0 +1,24 @@
+:folio: 0054
+:page: 36
+:signature: E2v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV cont. — Bürgi's Sextic & Geometric Critique (p. 36)
+:language: la
+:kind: body
+:status: ok
+
+utitur Diagonali in novo quadrilatero, cujus latera sint, subtensae tribus partibus, eoque earum Rectangulum 9ij − 6iiij + 1vj, quod ablatum a Rectangulo 16ij − 20iiij + 8vj − 1viij, relinquit reliquorum laterum rectangulum 7ij − 14iiij + 7vj − 1viij. Hac ille subtensa utitur, comparans eam, vel cum numero, quo certi arcus septisecandi subtensa enunciatur, vel cum figura nihili, si totus circulus, ut hic, est septisecandus : & tunc illi vel numero, vel figurae nihili aeque valent quantitates hae :
+
+   7j − 14iij + 7v − 1vij vel 7 − 14ij + 7iiij − 1vj.
+
+Prodit autem illi ex aequatione, quam juvat mechanice, valor radicis non unus, sed in Quinquangulo duo, in Septangulo tres, in Nonangulo quatuor, & sic consequenter : unus enim valor est BC, alter BD, tertius BE.
+
+Ut igitur appareat, hoc genus investigandi latera figurae, plane nihil commune habere cum Definitionibus nostris, Numero I, II, III. praemissis : notabis primo, quid profiteatur haec cossica subtensa :person:`Byrgii <buergi>`? Nimirum hoc illa profitetur, si constituantur septem inter se continue proportionales in ea proportione, quam habet latus septanguli ad semidiametrum circuli, quarum proportionalium prima sit ipsum septanguli latus : tunc septem primas cum septem quintis, tantundem efficere, quantum quatuordecim tertias cum una septima.
+
+Hoc enunciatum quidem est Geometricum & demonstrabile, non minus quam in superioribus, quando demonstratum fuit, planum Octanguli esse Meson, aut latus Dodecagoni esse alicujus lineae Apotomen. Illic enim de plano aut de linea aliquid enunciabatur, hic de proportione linearum aliquid enunciatur.
+
+At sicut non sufficit mihi ad scientiam & ad mensurationem plani, scire illud esse Meson, non ad lineae mensurationem, scire quod illa sit alicujus Apotome : cum & multae sint hujusmodi, & descriptio ex hac notitia generali nulla, quantitas plani vel lineae nulla certa & determinata eruatur, sed consequantur tantummodo hae affectiones, antea constitutas & descriptas quantitates : sic etiam hic, non sufficit ut sciam, quid sit futurum, factis septem continue proportionalibus in proportione, quam desidero : sed cum eam proportionem nondum habeam ullo geometrico actu descriptam : illud igitur expectabam, ut quis me doceret prius illam proportionem constituere. Sic enim in omnibus praemissis figuris praecedebat descriptio, inscriptio, determinatio certae quantitatis, certusque actus Geometricus, quo perficeretur haec determinatio; sequebatur demum scientia proprietatum illarum, quae faciebant ad comparationem inter se figurarum.
+
+Ut clarius appareat discrimen utriusque rei; videamus Pentagonicum latus, cujus describendi modus in superioribus hic erat, ut conjunctis quadratis duobus, uno semidiametri, altero ejus dimidiae partis, in formam quadratam, ab hujus quadrati latere auferremus dimidiam partem semidiametri; Relictae lineae quadratum rursum cum quadrato semidiametri compositum in formam redigeremus quadratum, hujus enim quadrati latus fore latus Pentagoni. Haec omnia erant factu & possibilia, & faciliora quam dictu, ut norunt qui circinos tractant. Quid enim fa-

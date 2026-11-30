@@ -1,0 +1,34 @@
+Folio 0226 (Page 136, Sig. R4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0225.rst``): Page 135 (sig. ``R4r``, catchword ``tos``) — ends mid-word ``*in gradus cer-*``.
+- **Current Folio** (``0226.rst``): Page 136 (running header ``136   DE CONFIGURATIONIBUS``, unsigned verso ``R4v``, catchword ``laribus,``). Concludes the italicized scholium to Axiomata I–II, states and proves **Propositio I** (*Maior est Radiationum cognatio cum Circulo eiusque arcubus: quam erat Consonantiarum.*) via two italicized arguments accompanied by the unextracted woodcuts **Figura III** (Trine 120° / Hexagon) and **Figura IV** (Sextile 60° / Triangle), and opens **Propositio II** at the bottom of the page.
+- **Following Folio** (``0227.rst``): Page 137 (sig. ``S1r``) — opens mid-word ``laribus, quam erat Consonantiarum.`` (completing ``cum figuris Regu-`` as ``cum figuris Regularibus,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Left margin, beside upper woodcut (anchored at ``si rectilinea.`` via ``[#f_0226_m1]_``): ``Figura III.``
+- Left margin, beside lower woodcut (anchored at the opening of paragraph ``2.`` via ``[#f_0226_m2]_``): ``Figura IV.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut ``Figura III.``** (left inset beside Prop. I proof part 1): Circle representing the Zodiac with inscribed equilateral triangle (120° Trine), central Earth dot, two exterior 6-rayed planetary stars at unequal distances sending rays at 120° to Earth, and a small regular hexagon centered at the vertex angle (illustrating the reciprocal pair *Trigonus* ↔ *Hexagonus*). Not extracted into a JSON manifest.
+- **Unextracted Woodcut ``Figura IV.``** (left inset beside Prop. I proof part 2): Circle representing the Zodiac with inscribed regular hexagon (60° Sextile), central Earth dot, two exterior 6-rayed planetary stars sending rays at 60° to Earth, and a small equilateral triangle formed at the central 60° angle (reciprocal pair *Hexagonus* ↔ *Trigonus*). Not extracted into a JSON manifest.
+- **Unextracted Drop-Caps ``M``** (two 2-line Roman display initials opening **Propositio I** and **Propositio II**: ``MAior``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Both **Propositio I** and **Propositio II** print ``MAior`` (normalized to ``Maior``) and Prop. I prints ``eiuſ-que`` (with ``i``, whereas the italicized proof prints ``ejusque`` with ``j``); preserved as printed.
+  - Bottom line of **Propositio II** breaks mid-word ``cum figuris Regu-`` (catchword ``laribus,``); secondary transcriptions shifted ``Regularibus,`` entirely onto p. 137. Preserved with trailing hyphen ``Regu-`` so ``folio_assemble.py`` heals ``Regularibus,`` cleanly across ``0226`` -> ``0227``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``quàm``, ``meritò``, ``à``, ``multò``, ``immediatè``, ``causâ``, ``contrà``, ``Contrà``, ``tantùm``) normalized.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*) retained as ``sc.``.
+- **Cross-Folio Boundary**: Opens mid-word ``*tos distingui possit.*`` (completing ``cer-`` from ``0225.rst`` as ``certos``) and ends mid-word ``cum figuris Regu-`` (catchword ``laribus,``), joining ``laribus, quam erat Consonantiarum.`` on ``0227.rst``.

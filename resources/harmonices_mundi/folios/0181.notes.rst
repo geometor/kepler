@@ -1,0 +1,36 @@
+Folio 0181 (Page 91, Sig. M2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0180.rst``): Page 90 (sig. ``M1v``, catchword ``dent``) — ends mid-sentence ``ad honores aditu, virtuti``.
+- **Current Folio** (``0181.rst``): Page 91 (running header ``HARMONICIS LIB. III.   91``, right margin ``POLITICA``, printed signature ``M 2`` = ``M2r``, catchword ``qua-``). Completes Section **IV.** on patrician-plebeian intermarriage (illustrating how modifying the geometric progression ``1:3:9`` to ``1:3:8`` creates harmony, foreshadowing Book V's celestial commutation of ``1:9`` into ``1:8``), then presents Section **V.** (*Lex Symposiorum* — seating at banquets), Section **VI.** (*Consessus in ludis* — seating of senators and plebs at public games), and Section **VII.** (*Amicitia* — friendship governed neither by arithmetic bookkeeping nor rigid geometric patron-client symmetry). Ends mid-word ``refert, nunc ae-``.
+- **Following Folio** (``0182.rst``): Page 92 (sig. ``M2v``) — opens ``qualia rependens nunc proportionalia,`` (healing ``ae-`` + ``qualia`` -> ``aequalia``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 13–14 (anchored at ``Symposiis,`` via ``[#f_lex_symposiorum]_``): ``Lex Sym-posiorum.`` -> ``Lex Symposiorum.``
+- Right margin, beside lines 25–26 (anchored at ``spectare soliti ;`` via ``[#f_consessus_ludis]_``): ``Conseſſus in ludis.`` -> ``Consessus in ludis.``
+- Right margin, beside line 38 (anchored at ``contemperatio.`` via ``[#f_amicitia]_``): ``Amicitia.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**:
+  - Line 47 breaks ``æqualia`` across the page boundary as ``nunc æ-`` (catchword ``qua-``); preserved as ``nunc ae-`` so ``folio_assemble.py`` heals ``ae-`` + ``qualia`` into ``aequalia``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``deniq;`` -> ``denique``, ``neq;`` -> ``neque`` (lines 4, 17, 18, 34), ``fiatq;`` -> ``fiatque``, ``utram-q;`` -> ``utramque``, ``vicissimq;`` -> ``vicissimque``, ``utriusq;`` -> ``utriusque``, ``adq;`` -> ``adque``, ``neutrobiq;`` -> ``neutrobique``, ``nundinati-oq;`` -> ``nundinatioque``, ``omniaq;`` -> ``omniaque``.
+  - ``quã-tum`` -> ``quantum`` (lines 6–7), ``exqⁱsita`` -> ``exquisita`` (line 42), ``cõmodi`` -> ``commodi`` (line 44).
+  - Standard abbreviations ``Reip.``, ``Rep.``, ``Reip:`` (line 28, with colon) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``cœlo`` -> ``coelo``, ``fœminæ`` / ``fœminis`` / ``fœminarum`` -> ``foeminae`` / ``foeminis`` / ``foeminarum``).
+  - ``patricijs`` -> ``patriciis``, ``Sympoſijs`` -> ``Symposiis``, ``jungantur`` -> ``iungantur``, ``ijs`` -> ``iis``, ``judicio`` -> ``iudicio``, ``juvenum`` / ``juvenes`` -> ``iuvenum`` / ``iuvenes``, ``ſejuncti`` -> ``seiuncti``, ``præmijs`` -> ``praemiis``, ``injurijs`` -> ``iniuriis``.
+  - Preserved Kepler's orthographic alternation between ``patriciis`` (line 6) and ``Patritios`` (line 10), spelling ``negociatio`` (line 43), and sentence-medial period in ``integrarum specierum. sed violatio`` (lines 23–24).
+  - Latin diacritics stripped (``verò``, ``promiscuè``, ``tantùm``, ``modicè``, ``prudentiâ``, ``quòd``, ``à``, ``cùm``, ``geometricâ``, ``Priùs``, ``Quòd``, ``arithmeticâ``, ``causâ``, ``hîc``).

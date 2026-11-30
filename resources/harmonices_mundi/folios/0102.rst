@@ -1,0 +1,50 @@
+:folio: 0102
+:page: 12
+:signature: B2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III Caput I (p. 12)
+:language: la
+:kind: body
+:status: ok
+
+*Hoc axioma absolvet integritatem causae concordantiarum, quam ego substituo, repudiatis Pythagoreorum numeris abstractis.*
+
+**Corollarium.**
+
+Dissonant igitur hae partes a Toto:
+
+=== === === === === === === === === === ===================
+1.  2.  3.  --  --  --  --  --  --  --  7
+1.  2.  --  4.  --  --  --  --  --  --  9
+1.  2.  3.  4.  5.  --  --  --  --  --  11
+1.  2.  3.  4.  5.  6.  --  --  --  --  13
+1.  --  3.  --  5.  --  --  --  --  --  14
+1.  2.  --  4.  --  --  7.  --  --  --  15
+1.  2.  3.  4.  5.  6.  7.  8.  --  --  17
+1.  --  --  --  5.  --  7.  --  --  --  18
+1.  2.  3.  4.  5.  6.  7.  8.  9.  --  19 *Et sic in infinitum.*
+=== === === === === === === === === === ===================
+
+**AXIOMA IV.**
+
+Figurae, quae cognatas habent demonstrationes laterum, pariunt etiam cognatas Harmonias.
+
+*Per hoc axioma probabitur origo & causa Proportionum Harmonicarum ex superfluo.*
+
+**AXIOMA V.**
+
+Chordae vel arcus circuli, tensionis aequalis, habentes inter se, causa longitudinis, eandem proportionem, quae est inter Partem vel Residuum circuli & Totum circulum; Consonantiam etiam vel dissonantiam habent eandem, licet inter alios terminos vel sonos illa contineatur.
+
+*In abstracto sic intelligatur, quod circulus cum parte sua, constituat proportiones certas Harmonicas: quae in quibuscunque inveniantur terminis aliis, seu sonis, seu motibus mutis, semper sint Harmonica,* [#f_harmonica]_
+
+*Additur autem hoc Axioma ideo, quia non omnes Proportiones Harmonicae immediate ex ipso circulo oriuntur, prima statim eius sectione per figuram Regularem, sed accedunt aliquae ex se prioribus propagatae, usque ad certam Metam: ut in propositionibus videbimus.*
+
+*Usus Axiomatis est in Propos: VII. VIII.*
+
+**AXIOMA VI.**
+
+Cum duae Chordae sonos ediderint Identicos, vox
+
+.. [#f_harmonica] *Nota diplomatica (1619, Liber III p. 12)*: The 1619 Linz print reads ``ſemper ſint Harmonica,`` (neuter plural / compositor's truncation for feminine plural ``harmonicae`` agreeing with ``proportiones``) with a trailing comma.

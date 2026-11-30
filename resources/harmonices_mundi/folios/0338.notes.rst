@@ -1,0 +1,39 @@
+Folio 0338 (Page 246, Sig. Hh3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0337.rst``): Page 245 (sig. ``Hh3r``, catchword ``Secun-``) — closes with Proclus's Greek verse on the stilling of the tumult of the elements.
+- **Current Folio** (``0338.rst``): Page 246 (running header ``246   DE MOTIBUS PLANETARUM``, unsigned verso ``Hh3v``, catchword ``aut``). Completes Kepler's theological reading of Proclus's *Hymn to the Sun* (comparing it with Genesis 1, John 1, and the *Benedictus* of Zechariah); then quotes Proclus's verses on solar harmony (*Ὕψοθεν ἁρμονίης ῥύμα πλούσιον ἐξοχετεύει...*, *Πυρὸς νοεροῦ βασιλέα*) alongside an Orphic marginal parallel; distinguishes the uncreated eternal *Logos* (``πρὸς τὸν θεόν``) from any created planetary mind; and rejects both Aristotelian astral deities and magical armies of planetary spirits.
+- **Following Folio** (``0339.rst``): Page 247 (sig. ``Hh4r``) — continues ``aut Theurgicis superstitionibus ad mutuum commercium exciendos proponimus:``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. X.`` (not anchored as footnote).
+- Left margin, beside lines 4–8 (anchored at ``Quis`` via ``[#f_0338_m1]_``): ``An igi-tur Hym-nus iſte, pars erat Μητρω-ακῆς ;`` -> ``An igitur Hymnus iste, pars erat Μητρωακῆς ;``
+- Left margin, beside lines 16–24 (anchored at ``Eundem`` via ``[#f_0338_m2]_``): ``Sic etiam Orpheus. κόσμου τὸν ἐν-αρμό-νιον δρόμον ἕλκων.`` -> ``Sic etiam Orpheus. κόσμου τὸν ἐναρμόνιον δρόμον ἕλκων.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Greek Print Readings Preserved & Annotated**:
+  - Line 4 prints ``ψυχῶν ἀνὰγωγεὺς`` (with an extra grave accent over the second ``α``); transcribed as ``ψυχῶν ἀναγωγεὺς``.
+  - Line 7 prints ``πρηυνῶν`` (circumflex on ``ω``, for Proclus's ``πρηΰνων``); preserved verbatim and annotated via ``[#f_0338_n1]_``.
+  - Line 11 prints ``ἄγνον`` (smooth breathing and paroxytone acute, for ``ἁγνὸν``) and ``ἀσυφέλικτον`` (omitting ``τ`` from ``ἀστυφέλικτον``); preserved verbatim and annotated via ``[#f_0338_n2]_``.
+  - Remaining polytonic Greek verified verbatim: ``ἱκεσίη πολυδάκρυος``, ``τῆς γενέθλης``, ``θοὸν ὄμμα δίκης``, ``Ἀχλὺν ἀποσκεδάσας ὀλεσίμβροτον ἰολόχευτον``, ``φάος``, ``ὄλβον``, ``ἀπ’ εὐσεβίης ἐρατεινῆς``, ``Ὕψοθεν ἁρμονίης ῥύμα πλούσιον ἐξοχετεύει``, ``κιθάρῃ ὑπο θέσκελα μέλπων / Εὐνάζει μέγα κῦμα βαρυφλοίσβοιο γενέθλης``, ``Πλήσας ἁρμονίης παναπήμονος εὐρέα κόσμον``, ``Πυρὸς νοεροῦ βασιλέα``, ``Πυρὶ νοερῷ``, ``Αὐτόνῳ``, and ``πρὸς τὸν θεόν``.
+- **1619 Readings Verified Against Scan**:
+  - Line 1 prints ``secundum`` in lowercase (following the unpunctuated Greek verse on p. 245, despite the capitalized catchword ``Secun-`` on p. 245).
+  - Line 28 prints Latinized Greek ``Lógon`` with an acute accent over the first ``o``; normalized to ``Logon``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``q̄`` -> ``qui`` (line 15), ``ejusq;`` -> ``ejusque`` (line 24), ``sensilib⁹`` -> ``sensilibus`` (line 24), ``Stoicorū`` -> ``Stoicorum`` (line 25).
+  - Standard scholarly abbreviation retained: ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex/acute diacritics (``secundùm``, ``à``, ``aridâ``, ``umbrâ``, ``verò``, ``causâ``, ``potissimùm``, ``prosapiâ``, ``primò``, ``Pythagorêi``, ``â``, ``fortè``, ``Lógon``, ``extrà``, ``gloriosissimæ``, ``illâ``, ``curiosiùs``, ``meritò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``secundum illud ;`` and ends mid-clause ``adorandosve`` (catchword ``aut`` leads into ``0339.rst``).

@@ -1,0 +1,38 @@
+Folio 0269 (Page 179, Sig. Z2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0268.rst``): Page 178 (sig. ``Z1v``, catchword ``vasa``) — ends mid-sentence ``confessione ingenua, me``.
+- **Current Folio** (``0269.rst``): Page 179 (running header ``HARMONICIS LIB V.   179``, signed recto ``Z 2``, catchword ``πη μέλ-``). Completes the famous *Prooemium* peroration (*vasa aurea Aegyptiorum furari... jacio en aleam... expectet ille suum lectorem per annos centum; si Deus ipse per annorum sena millia contemplatorem praestolatus est*), lists the ten *Capita* of Book V plus the three parts of the *Appendix* on :person:`Ptolemy's <ptolemy>` *Harmonics* Book III, and introduces the polytonic Greek prayer from :person:`Plato's <plato>` *Timaeus* (27c), continuing across the page break onto p. 180.
+- **Following Folio** (``0270.rst``): Page 180 (sig. ``Z2v``) — completes the *Timaeus* Greek quote (``πη μέλλοντας...``) and Kepler's Latin translation (``Enimvero Socrates...``), then opens **CAPUT I** (*De quinque Figuris solidis regularibus*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None (italic swash final ``m`` glyphs appear in ``Harmonicarum``, ``vocum``, ``harmonicam``, ``materiam``; decorative italic swash ``A`` opens ``Appendix``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Capita item VII prints ``Contrapancta`` (``a`` for ``u``, misprint for ``Contrapuncta``); preserved verbatim and annotated via ``[#f_0269_n1]_``.
+  - Appendix item III prints ``Harmonitorum`` (``t`` for ``c``, misprint for ``Harmonicorum``); preserved verbatim and annotated via ``[#f_0269_n2]_``.
+  - Line 5 prints ``remper`` without a word space across the line break ``lecto-`` / ``remper`` (for ``lectorem per``); normalized to ``lectorem per``.
+  - Capita item V uses a colon ``V:`` and item X ends with a colon ``praegnantissimis:``; both preserved verbatim.
+  - Appendix item II prints ``quarum lemmata`` (feminine relative referring to ``capitibus`` / Greek *kephalaia*); preserved verbatim.
+- **Polytonic Greek Quotation (Plato, *Timaeus* 27c)**:
+  - Preserved verbatim from ``0269.png`` with 17th-century Greek ligatures expanded (``ντ`` in ``πάντες``; ``ου`` in ``μετέχουσιν``, ``σμικροῦ``, ``μεγάλου``, ``που``, ``καλοῦσιν``, ``τοὺς``, ``λόγους``; ``επ`` in ``ἐπὶ``; ``πρ``/``ος`` in ``πράγματος``; ``περ`` in ``περὶ``; ``σθ`` in ``ποιεῖσθαί``).
+  - ``ΠΑΝΤΟΣ`` set in unaccented Roman/Greek capitals as in 1619.
+  - 1619 prints circumflex ``ἀεῖ`` before enclitic ``που``; normalized to standard polytonic ``ἀεί που``.
+  - Note enclitic acute on ``ποιεῖσθαί`` anticipating ``πη`` on p. 180 (fol. ``0270``).
+- **Expanded Renaissance Contractions & Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Appendix III: ``ejuſq́;`` -> ``ejusque``.
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``tertij`` -> ``tertii``, ``ijſdem`` -> ``iisdem``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, diaeresis ``Ptolemäici`` -> ``Ptolemaici``, and Latin accents (``à``, ``quòd``, ``quodammodò``, ``aliâ``, ``ſummâ``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence from ``0268.rst`` (``vasa aurea``) and ends mid-sentence in Greek (``ποιεῖσθαί``, catchword ``πη μέλ-``, continuing on ``0270.rst``).

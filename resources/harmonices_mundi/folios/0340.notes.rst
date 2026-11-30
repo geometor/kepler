@@ -1,0 +1,36 @@
+Folio 0340 (Page 248, Sig. Hh4v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0339.rst``): Page 247 (sig. ``Hh4r``, catchword ``Nam``) — argues by analogy from the planets' motion around the Sun to discursive intellect versus simple intuition in the Sun.
+- **Current Folio** (``0340.rst``): Page 248 (running header ``248   DE MOTIBUS PLANETARUM``, unsigned verso ``Hh4v``, catchword ``APPEN-``). Concludes **Caput X** (*Epilogus de Sole*): invokes :person:`Tycho Brahe <brahe>` on inhabited globes, argues from terrestrial biodiversity and from the Dodecahedron/Icosahedron archetypes to solar intellect (``πυρὸς νοεροῦ`` Regia), breaks off with the Psalm-inspired closing hymn (*Magnus Dominus noster...*, ``καὶ τὰ αἰσθητὰ, καὶ τὰ νοερὰ``), prints the left-marginal poetic tribute to :person:`Michael Mästlin <maestlin>` (*Tuque ante omnes Maestline...*), closes with ``F I N I S.``, and gives the Linz completion/revision colophon (17/27 May 1618; Book V revised 9/19 February 1619).
+- **Following Folio** (``0341.rst``): Page 249 (sig. ``Ii1r``) — opens ``APPENDIX AD L. V. HARMONICORUM.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. X.`` (not anchored as footnote).
+- Left margin, beside lines 35–40 (anchored at ``Harmoniarum detectarum arbitri`` via ``[#f_0340_maestlin]_``): four-line hendecasyllabic verse to :person:`Michael Mästlin <maestlin>`: ``Tuq; ante omnes Mæ-ſtline fœli-ci ſenecta, namq; tu ſolebas Has dictis animare ſpeq; curas`` -> ``Tuque ante omnes Maestline foelici senecta, namque tu solebas Has dictis animare speque curas``.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Verified Against Scan**:
+  - ``πυρὸς νοεροῦ`` (line 29, with 17th-century ``-ου`` ligature), ``καὶ τὰ αἰσθητὰ, καὶ τὰ νοερὰ`` (line 37, with ``στ``/``σθ`` ligature in ``αἰσθητὰ``).
+- **1619 Readings Verified Against Scan**:
+  - Line 15 prints ``Icoſiedro`` (normalized diaeresis/acute to ``Icosiedro``); preserved ``-ie-`` spelling verbatim.
+  - Line 24 prints ``expirat?`` (without ``s`` after ``x``); preserved verbatim.
+  - Line 43 prints ``LincI Metropoli Auſtriæ Supr-Aniſanæ.`` with capital ``I`` in ``LincI``; preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``mūdo`` -> ``mundo``, ``q̄`` -> ``quam``, ``consiliorumq;`` -> ``consiliorumque``, ``pēnis`` -> ``pennis``, ``pabulumq;`` -> ``pabulumque``, ``quib⁹`` -> ``quibus``, ``q̄libet`` -> ``quaelibet``, ``Ecce n.`` -> ``Ecce enim``, ``deniq;`` -> ``denique``, ``ejuſq;`` -> ``ejusque``, ``domiciliū`` -> ``domicilium``, ``conjecturaſq;`` -> ``conjecturasque``, ``cæterisq;`` -> ``caeterisque``, ``imbrib⁹`` -> ``imbribus``, ``flāmuliſ`` -> ``flammulis``, ``verèq;`` -> ``vereque``, ``tātum`` -> ``tantum``, ``quacunq;`` -> ``quacunque``, ``namq;`` -> ``namque``, ``scim⁹`` -> ``scimus``.
+  - Marginal: ``Tuq;`` -> ``Tuque``, ``namq;`` -> ``namque``, ``speq;`` -> ``speque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``alijs`` -> ``aliis``, ``conjugij`` -> ``conjugii``, ``Februarij`` -> ``Februarii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, diaereses in ``aëri``, ``aëris``, ``Dodecaëdro`` normalized, and Latin grave/circumflex diacritics (``quantò``, ``verisimiliùs``, ``illâ``, ``à``, ``verò``, ``propinquiùs``, ``propiùs``, ``verè``, ``consultò``, ``quâcunque``, ``linguâ``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Opens ``Nam`` (matching catchword on ``0339.rst``) and closes Book V proper with ``F I N I S.`` and the Linz colophon (catchword ``APPEN-`` leads into ``0341.rst``).

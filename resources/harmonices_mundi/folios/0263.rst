@@ -1,0 +1,20 @@
+:folio: 0263
+:page: 173
+:signature: Y3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 173)
+:language: la
+:kind: body
+:status: ok
+
+esset, saltu per praecipitia ferri, medioque volatu funem arripere, a quo si aberrasset, jam actum de ejus vita fuisset: perniciem tamen sibi temeritate sua non accersivisse sunt visi: nam alter eorum fulmine, alter globo plumbeo a venatore ictus est, cum is feris insidiatus, visu & auribus aberrasset. Nec video qui coelum ista possit in hominem, citra genios, quod [#f_0263_m1]_ caetera quae potest, omnia per hominis Animum corpusve (quibus ad ista nulla vis inest) posse deprehenditur. Illud mihi non semel accidit, quod cum diu multumque me excruciassem commiseratione quorundam fortuito pereuntium, qui mihi visi sunt innocentissimi; tandem ex fide dignis rescivi, vitam illorum prae caeteris talem fuisse, qua facile bonus angelus, ut apes fumo, abigatur, & homo caecis casibus, ut sine rectore currus, permitti soleat, velut emancipatus a patria Dei creatoris sui potestate, suoque permissus arbitrio, imo tyrannidi Satanae. Cujusmodi aliquid num etiam de prius positis exemplis sit statuendum, illique casus Nemesi divinae tribuendi; solus is novit, qui corda scrutatur: qui visitat iniquitatem patrum in filios, in tertiam & quartam generationem: Verum de omnibus fortuito pereuntibus, absit ut eandem feram sententiam. Sed [#f_0263_m2]_ vitae talem impietatem, conjectores ex astris videre non possunt: nec enim in coeli figura descripta sunt divina auxilia, contra pravas animorum inclinationes, in quas coeli influxus post lapsum degenerat, non corrumpens, sed corruptum incitans animum: multo minus in Saturni livore, Martis rubore, sunt inscripta, velut in Pandectis, poenarum genera, peccatis singulis debita. Itaque [#f_0263_m3]_ cum connexio naturalis harum rerum cum coelo immediata nulla sit: jam semel atque iterum per hos 20 annos dedi publice considerandum; An sicut spirituales illi Provinciarum populorumque praesides a spiritibus insidiatoribus impediri se cap. IX. Danielis queruntur, sic etiam singulorum hominum genii ab astris naturaliter quidem impediantur: quo minus commode resistere possint potestatibus aeris, πανδημεὶ nobis insidiantibus, illaque impedimenta praevideantur ex themate Nati: quod fortasse etiam in Genium influxit, non minus quam in nascentis animum; atque ad ea consequatur aliqua generalis nati infoelicitas; ut hinc natum sit proverbium *Nulla calamitas sola*; Deus vero hunc naturae invisibilium cursum non frequenter impediat, quia plerumque etiam ex illo impedimento tutelae, boni aliquid procurare novit, quod periclitanti, si is placet, bono cedat, sin displicet, justae [#f_0263_m4]_ vindictae modum impleat. Sane si malum imminens non potest impedire Angelus custos, monet saltem, occultis modis, ut imparatum perire non sinat clientem. Qualia praesagia monitionesque etiam ruinam illam montis nuperam in Rhetis praecesserunt.
+
+Sit igitur hoc tertium fortunae hominis fundamentum saltem conjecturale, nihil enim affirmo. Redeundum nunc nobis est ad considerationem Essentiae facultatis Animae Vitalis. Quaeri [#f_0263_m5]_ enim potest, si character coeli in puncto demum Nativitatis influit; an igitur foetus in partu demum concipiat animae vitalem facultatem, & utrum eum ante partum inanimem dicam? Omnino propriam vitalem energeticam facultatem tunc demum actu concipit, cum a matre separatur; antea maternae flammulae vitalis radiis illustrabatur per venam & arteriam umbilicales, quae arte-
+
+.. [#f_0263_m1] *Marginalis Kepleri (1619, p. 173)*: Saepe peccata causae fortuitorum.
+.. [#f_0263_m2] *Marginalis Kepleri (1619, p. 173)*: Facta hominum non ex coelo.
+.. [#f_0263_m3] *Marginalis Kepleri (1619, p. 173)*: An genio negocii quid cum genesi clientis?
+.. [#f_0263_m4] *Marginalis Kepleri (1619, p. 173)*: Geniorum monitiones
+.. [#f_0263_m5] *Marginalis Kepleri (1619, p. 173)*: Quod sit vitae hominis in utero principium & quale?

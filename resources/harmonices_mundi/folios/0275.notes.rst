@@ -1,0 +1,36 @@
+Folio 0275 (Page 185, Sig. Aa1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0274.rst``): Page 184 (sig. ``Z4v``, catchword ``moven-``) — opens **CAP. III**, ending mid-word ``penitus esse re-``.
+- **Current Folio** (``0275.rst``): Page 185 (running header ``HARMONICIS LIB. V.   185``, signed recto ``Aa``, catchword ``Primum``). Demonstrates the kinematic equivalence of the :person:`Copernican <copernicus>` and :person:`Tychonic <brahe>` systems for heliocentric celestial harmonics via the vivid analogy of drawing a circle either by moving a compass leg over stationary paper or by spinning paper on a lathe against a fixed stylus — assuring readers hesitant to accept Earth's motion that the harmonic contemplation holds equally in Tycho Brahe's system, while noting the fuller joy reserved for true adherents of the Samian (Pythagorean/Aristarchan-Copernican) philosophy.
+- **Following Folio** (``0276.rst``): Page 186 (sig. ``Aa1v``) — opens ``Primum igitur hoc teneant lectores`` with Axioms I–IV of Chapter III (and the marginal pointer to the folding copperplate ``0278``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. III:`` (with colon; not anchored as footnote).
+- Right margin, beside lines 4–5 (anchored after ``In earum locum,`` via ``[#f_0275_m1]_``): ``Hypotheſes Copernici.`` -> ``Hypotheses Copernici.``
+- Right margin, beside lines 10–12 (anchored after ``Hypothesibus`` via ``[#f_0275_m2]_``): ``Hypotheſes Tychonis Brahei.`` -> ``Hypotheses Tychonis Brahei.``
+- Right margin, beside lines 16–17 (anchored after ``Nam`` via ``[#f_0275_m3]_``): ``Cōparatio utriuſque.`` -> ``Comparatio utriusque.``
+- Right margin, beside lines 31–35 (anchored after ``Cum`` via ``[#f_0275_m4]_``): ``Valet Har-monica cō-templatio in Hypothe ſib⁹ Brahei.`` -> ``Valet Harmonica contemplatio in Hypothesibus Brahei.``
+- Right margin, beside lines 44–47 (anchored after ``Neque tamen`` via ``[#f_0275_m5]_``): ``Valet mul-tò magis in Copernica nis.`` -> ``Valet multo magis in Copernicanis.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Orthographic Variants Preserved**:
+  - Renaissance spellings ``spacio`` (lines 18, 36) and ``delitiosissimae`` (line 45) preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``circulū`` -> ``circulum`` (line 35), ``huj⁹`` -> ``hujus`` (line 38).
+  - Marginalia: ``Cōparatio`` -> ``Comparatio``, ``cō-templatio`` -> ``contemplatio``, ``Hypotheſib⁹`` -> ``Hypothesibus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``planetarij`` -> ``planetarii``, ``Martij`` -> ``Martii``, ``Venerij`` -> ``Venerii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``unicè``, ``inſolentiâ``, ``proptereà``, ``nihilominùs``, ``adeòque``, ``verò``, ``tabulâ``, ``Cùm``, ``facilè``, ``præſtantiſſimâ``, ``Terrâ``, ``conſummatâ``, marginal ``multò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``movendas`` (healing ``re-`` from ``0274.rst`` as ``removendas``) and ends cleanly at paragraph end ``acceptaverint.`` (catchword ``Primùm``).

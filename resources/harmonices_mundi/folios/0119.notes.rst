@@ -1,0 +1,31 @@
+Folio 0119 (Page 29, Sig. D3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0118.rst``): Page 28 (sig. ``D2v``) — introduces Caput III, states the ancients' musical mean rule, and ends mid-sentence ``determinat,`` (catchword ``toties``).
+- **Current Folio** (``0119.rst``): Page 29 (running header ``HARMONICIS LIB. III.   29``, shoulder heading ``CAP. III.``, printed signature ``D 3`` [``D3r``], catchword ``Ordo``). Refutes the universal validity of the ancients' musical mean (showing that ``2:5`` produces ``14, 20, 35``, which contains dissonant ratios ``4:7`` and ``7:10``), lists the six strict harmonic means from Cap. II, defines general harmonic means resolving intervals larger than an octave (e.g., ``1:24`` via ``2, 4, 8, 16`` or ``12, 6, 3, 2``) and resolving the octave into its three minimal consonant elements (``3:4``, ``4:5``, ``5:6``), and proves there are exactly six orderings of two simultaneous harmonic means within an octave.
+- **Following Folio** (``0120.rst``): Page 30 (sig. ``D3v``) — opens with the table ``Ordo Proportionum...`` tabulating the six quadruples (*Numerorum Quadrigis*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. III.``
+- Right margin, beside paragraph 7 lines 1–3 (anchored at ``medietates,`` via ``[#f_0119_m1]_``): ``Bina Medi-`` / ``Harmoni-`` / ``ca.`` -> ``Bina Medi[a] Harmonica.`` (1619 compositor omitted the final ``a`` of ``Media`` across the line hyphenation).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Diagram 1** (right inset beside paragraphs 4–5): Multi-staff grand-system diagram (four stacked 5-line staves labeled with ``g``, ``f``, C-clef, and bass F-clef) split into three vertical columns showing the resolution of ``1:24``: Column 1 shows the extremes ``1`` and ``24``; Column 2 shows intermediate powers ``1, 2, 4, [8], 16, 24`` (with the ``8`` omitted/unprinted between ``4`` and ``16``); Column 3 shows ``1, 2, 3, 6, 12, 24``. Not extracted into ``0119.json``.
+- **Unextracted Musical Diagram 2** (full-width horizontal 5-line staff between paragraphs 5 and 6, bass F-clef): Six bar-separated musical examples illustrating the consonant decompositions of the octave (``1, 2``; ``3, 4, 5, 6`` with flat on ``5``), fifth (``2, 3``), extended octave (``5, 6, 8, 10``), and smaller consonances (``3, 4, 5``; ``4, 5, 6, 8`` with flat; and ``3, 4``). Not extracted into ``0119.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``neq;`` -> ``neque``, ``ſecundū`` -> ``secundum``, ``Mediū`` -> ``Medium``, ``interq;`` -> ``interque``, ``Deniq;`` -> ``Denique``, ``iḡr`` -> ``igitur``, ``quoq;`` -> ``quoque``, ``idq;`` -> ``idque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ſolitarij`` -> ``solitarii``), initial vocalic ``V`` -> ``U`` (``Vnâ`` -> ``Una``), and Latin grave/acute/circumflex diacritics (``reverá``, ``Harmonicâ``, ``cauſâ``, ``ſecundùm``, ``omninò``, ``unâ``, ``harmonicè``, ``quòd``, ``verò``, ``Primùm``, ``duplâ``, ``ſeſquialterâ``, ``ſuperiùs``, ``collocatâ``, ``ſedecuplâ``, ``inferiùs``, ``variè``, ``â``, ``verſùs``) normalized.
+  - Preserved Keplerian ``cap II.`` (without period after ``cap``) and ``uno quoque`` (two words) as printed in 1619.
+- **Cross-Folio Boundary**: Opens mid-sentence ``toties proveniunt`` (continuing ``0118.rst``) and ends with semicolon ``ut in tabella sequitur;`` (catchword ``Ordo``), introducing the table at the top of ``0120.rst``.

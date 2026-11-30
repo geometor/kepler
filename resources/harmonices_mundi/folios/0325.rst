@@ -1,0 +1,37 @@
+:folio: 0325
+:page: 233
+:signature: Gg1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 233)
+:language: la
+:kind: body
+:status: ok
+
+*aphelio Martis ad ad* [#f_0325_n1]_ *aphelium Telluris relinquitur 1728. 3840. minus additamento illo Saturni & Jovis divergentium proportionis. At ab eodem aphelio Telluris ad perihelium Martis est 3. 2. hoc est 3840. 2560. Inter ergo Martis aphelium & perihelium motus, relinquetur proportio 1728. 2560, id est 27 : 40. seu 81. 120. minus dicto additamento. Sed 81. 120. Commate minus est quam 80. 120. seu 2. 3. Ergo si de 2. 3. detrahatur Comma , detrahatur & additamentum dictum (quod per XXXVIII. est aequale propriae Veneris) : relinquitur propria ♂. Sed propria Veneris, est Diesis diminuta commate per XXVI. Comma vero, & Diesis diminuta Commate, faciunt Diesin integram 24 25. Si ergo a 2. 3. hoc est a 24. 36, auferas diesin 24. 25. relinquetur Marti propria 25. 36. ut prius : cujus dimidia 5. 6. cedit intervallis, per cap. III.*
+
+En iterum causam, cur supra Capite IV, fol. 195. Martis intervalla extrema, proportionem Harmonicam 5. 6. complecti deprehensa sint.
+
+**XLII. Propositio.**
+
+Martis & Telluris Maior, seu divergentium communis proportio, necessario facta est 24. 125. [#f_0325_n2]_ minor quam Harmonia 5. 12, prioribus rationibus stabilita.
+
+*Propria enim Martis debuit fieri Diapente, cui sit adempta diesis, per praecedentem Communis vero convergentium Martis & Telluris, seu Minor, debuit esse Diapente 2. 3. per XV. Propria denique Telluris, est duplicata Diesis, cui sit ademptum Comma, per XXVI. & XXVIII. Ex his vero elementis conflatur Major, seu divergentium ♂ & Telluris, fitque duo Diapente (seu 4. 9, hoc est 108. 243.) cum una Diesi, quae sit multata Commate, hoc est cum 243. 250: fit sc. 108. 250 seu 54. 125. hoc est 608. 1500. Atqui hoc est minus, quam 625. 1500, hoc est, quam 5. 12, quantitate 608. 625. quae est fere 36. 37. minor Concinno minimo.*
+
+**XLIII. Propositio.**
+
+Ad Harmoniam aliquam universalem, Martis aphelius conspirare non potuit: in scalam tamen generis Mollis illum quadamtenus consentire necessarium fuit.
+
+*Nam quia perihelius Iovis obtinet locum* d *tensionis acutae in genere Molli, & vero inter illum & Martis aphelium esse debuit Harmonia 5. 24. ergo Martis aphelius obtinet locum* f *adulterinum tensionis ejusdem acutae. Dico adulterinum: nam libro III. cap. XII. cum recenserentur Consonantiae adulterinae ; exque compositione systematum deducerentur ; omissae sunt aliquae, quae in ipso systemate simplici naturali existunt. Itaque lector post lineam quae definit sic 81. 120. adscribat ista.*
+
+a qua si auferas 4, 5. seu 32. 40. restat 27. 32. diminuta Sexta mollis : quae est inter *d f.* vel *c e* vel *a c.* Octavae etiam simplicis.
+
+*Et in subjecta Tabella primam lineam occupent ista.*
+
+Pro 5. 6. est 27. 32. deficiens.
+
+*Ex quibus patet, in Systemate naturali, clavem* f *genuinam, ut illa est ex meis principiis ordinata, cum* d *clave constituere Sextam Mollem deficientem seu adulterinam. Cum igitur inter perihelium Jovis in clavi genuina* d, *constitutum,*
+
+.. [#f_0325_n1] *Nota diplomatica (1619, p. 233)*: The 1619 Linz print contains the dittography ``ad ad aphelium``; preserved verbatim.
+.. [#f_0325_n2] *Nota diplomatica (1619, p. 233)*: The 1619 Linz print states ``24. 125.`` (digit slip ``2`` for ``5`` in ``54. 125.``, which is computed accurately in the proof immediately below as ``108. 250 seu 54. 125.``); preserved verbatim.

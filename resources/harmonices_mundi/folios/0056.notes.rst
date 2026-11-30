@@ -1,0 +1,36 @@
+Folio 0056 (Page 38, Sig. E3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0055.rst``): Page 37 (sig. ``E3r``) — ends mid-word ``quin semper aliquid in incerto re-`` (catchword ``lin-``).
+- **Current Folio** (``0056.rst``): Page 38 (running header ``38   DE FIGURARUM HARMON.``, unsigned verso ``E3v``, catchword ``plici``). Completes Kepler's fourth objection (numerical approximation never reaches exact knowledge), delivers his fifth objection (only :math:`2^k - 1` mean proportionals—1, 3, 7, 15, …—can be constructed in the plane, never 2, 4, 5, 6, 8, 9), excludes Cossic analyses from genuine geometric knowability, and opens the celebrated metaphysical-theological passage on the scholastic axiom *Non Entis nullae sunt conditiones, nullae proprietates* ("A non-entity has no conditions, no properties"), classifying the regular heptagon side among *Non Entia scientialia*.
+- **Following Folio** (``0057.rst``): Page 39 (sig. ``E4r``) — opens mid-word ``plici aeterno :`` (completing ``sim-`` as ``simplici``) and carries the continuation of the marginal scholium ``Haec ne blaspheme...`` across its top-right margin and four full-width small-type lines.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Bottom-left margin beside the *Non Entis* paragraph (continuing onto the top-right margin and four full-width lines of p. 39, fol. ``0057``), anchored cleanly as a unified footnote ``[#f_0056_blaspheme]_`` on ``0056.rst``:
+  - Physical text on p. 38 (``0056.png``): ``Hæc ne blaſphemè dicta putẽtur, omitti poſſe cenſuit amicorum unus, Mathematicum peritiſsimus. Atq́; nihil eſt vul-``
+  - Physical continuation on p. 39 (``0057.png``): ``gatius apud Theologos quàm impoſſibilia eſſe, quæ contradictionem involvunt : & Dei ſcientiam ad talia impoſſibilia ſe non extendere, præſertim cum hæ formales rerum Geometricarum rationes nihil ſint aliud, quam ipſa Eſſentia Dei; quia quicquid in Deo eſt ab æterno, id una individua eſt eſſentia divina : eſſet igitur ſeipſum quodammodo alium ſcire, quàm eſt; ſi quæ ſunt incommunicabilia, ſciret ut communicabilia. Et quæ hæc adulatio, propter imperitos librum non lecturos, defraudare cæteros.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - ``quandoq;`` → ``quandoque``, ``quinq́;`` → ``quinque``; marginal ``putẽtur`` → ``putentur``, ``Atq́;`` → ``Atque``.
+- **Emended 1619 Printer's Typo**:
+  - Line 38: ``nulla proprie- / tates.`` → ``nullae proprietates.`` (omitted feminine plural ``-e`` in italicized scholastic axiom).
+- **Preserved Cossic Notation & Archaic Usage**:
+  - Retained Bürgi's Cossic exponent terms ``1v``, ``1vj``, ``1vij``, ``1ij``, ``1iiij`` verbatim.
+  - Preserved archaic/syncopated genitive plural ``Mathematicum`` (in marginalia ``Mathematicum peritissimus``) and line-end pairing ``quatuor quinque`` verbatim from the 1619 print.
+  - Preserved italic emphasis on the scholastic axiom ``*Non Entis nullae dicuntur esse conditiones, nullae proprietates*`` and ``*Non Entibus*``.
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ijs`` → ``iis``, Latin diacritics (``contrà``, ``variè``, ``proximè``, ``poteſtquè``, ``ſolâ``, ``quâ``, ``Quintò``, ``ergò``, ``maximè``, ``Geometricè``, ``continuè``, ``ſolùm``, ``verò``, ``æquè``, ``primò``, ``à``, ``rectè``, ``blaſphemè``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``linquatur :`` (completing ``re-`` from ``0055.rst`` as ``relinquatur``) and ends mid-word ``actu sim-`` (catchword ``plici``), joining ``plici aeterno :`` on ``0057.rst`` as ``simplici``.

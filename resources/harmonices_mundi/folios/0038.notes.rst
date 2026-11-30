@@ -1,0 +1,26 @@
+Folio 0038 (Page 20, Sig. C2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0037.rst``): Page 19 — ends mid-word ``sc. PGX, ad-`` (catchword ``ditâ``).
+- **Current Folio** (``0038.rst``): Page 20 (running header ``20   DE FIGURARUM HARMON:``, unsigned verso ``C2v``, catchword ``XXXII``). Closes **Prop. XXIX** (completing ``addita PG...``), then presents **XXX. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_30`` (each prime number of sides generates a distinct class of regular polygons closed under repeated arc bisection: ``2, 4, 8, ...``; ``3, 6, 12, ...``; ``5, 10, 20, ...``) and **XXXI. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_31`` (products of two odd primes generate new composite classes: ``15, 30, 60, ...``; ``21, 42, 84, ...``; ``35, 70, 140, ...``).
+- **Following Folio** (``0039.rst``): Page 21 — opens **XXXII. Propositio.** (the square/tetragon and its class).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundaries & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_30`` and ``.. unit-break:: harmonices_mundi/liber_i/prop_31`` split the folio cleanly across ``prop_29``, ``prop_30``, and ``prop_31``.
+  - Both ``XXX. Propositio.`` and ``XXXI. Propositio.`` open with large Roman display ``C`` + small-cap ``L`` (``C`` + ``Lasses`` → ``Classes``); enunciations in Roman, demonstrations in italic.
+  - Line 11 prints a trailing comma ``Primi,`` at the close of Prop. XXX enunciation; normalized to a period ``Primi.``
+- **Expanded Abbreviations & Regularizations**:
+  - ``q̃`` → ``quae`` (l. 1), ``huj'`` → ``hujus`` (l. 2), ``aliq̃`` → ``aliquam`` (l. 2), ``easq;`` → ``easque`` (l. 17), ``p`` (crossed-p, l. 23) → ``per``, ``&c.`` preserved diplomatically (ll. 39–41).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``ditâ``, ``è``, ``seipsâ``, ``verò``, ``continuè``, ``causâ``, ``tantùm``, ``à``, ``aliquâ``, ``Ergò``, ``cùm``, ``quòd``).
+- **Cross-Folio Healing**: Opening ``dita PG`` joins ``ad-`` from ``0037.rst`` to form ``addita PG``.

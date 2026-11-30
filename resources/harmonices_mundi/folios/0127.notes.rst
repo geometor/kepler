@@ -1,0 +1,31 @@
+Folio 0127 (Page 37, Sig. E3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0126.rst``): Page 36 (sig. ``E2v``) — derives melodic steps via ``120`` and lists the three tertiary subtractions, ending cleanly after the table (catchword ``His``).
+- **Current Folio** (``0127.rst``): Page 37 (running header ``HARMONICIS LIB. III.   37``, printed signature ``E 3`` [``E3r``], catchword ``propter``). Adds the doubled semitone ``225:256``, presents the **Corollarium arithmeticum** showing that for every integer ``n < 10`` except ``7`` (and its products ``35`` and ``63``), ``(n-1)(n+1) : n^2`` yields a consonant, melodic, or tertiary interval (``3:4``, ``8:9``, ``15:16``, ``24:25``, ``80:81``), warns against Pythagorean numerological superstition (citing ``9 * 11 = 99`` vs. ``100`` to contrast *doxastic* with *epistemonic* axioms), and opens the subsection **Ordo concinnorum in perfectione, & appellationes.**
+- **Following Folio** (``0128.rst``): Page 38 (sig. ``E3v``) — continues mid-sentence ``propter figurarum Nobilitatem...`` (following ``2. 3. & 3. 4.``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- No marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographical Bracket Diagram (``Corollarium arithmeticum``)**: Horizontal sequence ``1. 2. 3. 4. 5. 6. 7. 8. 9. 10.`` with upper brackets linking ``(1,3)`` over ``2`` (``3.`` above, ``4.`` below), ``(3,5)`` over ``4`` (``15.`` / ``16.``), ``(5,7)`` over ``6`` (``35.`` / ``36.``), ``(7,9)`` over ``8`` (``63.`` / ``64.``), and lower brackets linking ``(2,4)`` under ``3`` (``9`` / ``8.``), ``(4,6)`` under ``5`` (``25.`` / ``24.``), ``(6,8)`` under ``7`` (``49.`` / ``48.``), ``(8,10)`` under ``9`` (``81.`` / ``80.``). Rendered as a structured 10-column table in ``0127.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Typos**:
+  - Paragraph 1, line 5 prints ``ſedminus`` (missing space); separated as ``sed minus``.
+  - Paragraph 3, line 7 prints ``indemonſtrabiilium`` (doubled ``i`` before ``l``); emended to ``indemonstrabilium``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``q̄d`` -> ``quod`` (paragraph 1, line 1; paragraph 3, line 7), ``Atq;`` -> ``Atque``, ``intervallū`` -> ``intervallum``, ``pleraq;`` -> ``pleraque``, ``Vſq;`` -> ``Usque``, ``deq;`` -> ``deque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` and e-caudata ``ę`` -> ``ae`` (``pręſertim`` -> ``praesertim``), ``ij`` -> ``ii`` (``ſeptenarij`` -> ``septenarii``, ``alij`` -> ``alii``, ``Denarij`` -> ``Denarii``, ``differentijs`` -> ``differentiis``), ``typj.`` -> ``typi.``, initial vocalic ``V`` -> ``U`` (``Vſq;`` -> ``Usque``), and Latin grave diacritics (``uſitatè``, ``proximè``, ``altiùs``, ``à``, ``planè``, ``cùm``) normalized.
+- **Cross-Folio Boundary**: Opens a new paragraph ``His addi potest`` and ends mid-sentence at the numeral period ``2. 3. & 3. 4.`` (catchword ``propter``), continuing directly with ``propter figurarum Nobilitatem`` on ``0128.rst``.

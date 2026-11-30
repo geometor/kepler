@@ -1,7 +1,7 @@
 :type: summary
 :layout: book
 :canonical_id: V.Cap. VI
-:order: 5
+:order: 6
 :folio: harmonices_mundi:0298
 
 .. _hm-cap_06-summary:

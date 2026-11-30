@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. VIII
-:order: 7
+:order: 8
 :folio: harmonices_mundi:0305
 
 .. _hm-cap_08-en:

@@ -1,0 +1,28 @@
+:folio: 0084
+:page: 60
+:signature: H1v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_25
+:title: Liber II Prop. XXV end & Prop. XXVI — Stellated Solids (p. 60)
+:language: la
+:kind: body
+:status: ok
+
+*intervalla quinque, ex quinque figuris esse desumpta a Creatore; hoc ordine, ut cubus mente concipiatur inter Orbes Saturni & Jovis, Tetraëdron inter Jovis & Martis, Dodecaëdron inter Martis & Terrae, Icosaëdron inter Telluris & Veneris, Octaëdron inter Veneris & Mercurii.*
+
+*Haec distributio numeris explorari potest, necessitatem infert, corporum numerum non conquirit anxie, sed inventum occupat; denique sic est instructa, ut ab his annis viginti duobus non tantum nullum invenerit oppugnatorem, sed etiam ipsos* :person:`Rami <ramus>` *inconsiderati Magistri & Euclideomastigis discipulos pertraxerit; hodieque tam multos pertrahat, ut jam dudum secundam editionem flagitaverint Mathematici. Sed de hac re pluribus agere, non est hujus secundi libri; inveniet lector infra libro quinto plura, aliqua etiam in Epitomes Astronomiae libro IV. ubi ortus harum quinque solidarum figurarum genuinus explicatur metaphysice: nam ille per angulationes, non vere ortus est, sed ortas consequitur, ut natura posterius quid.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_26
+
+**XXVI. PROPOSITIO.**
+
+Addi possunt congruentiis perfectissimis regularibus, duae etiam aliae congruentiae, stellarum duodecim planarum Pentagonicarum: & duae semisolidae, stellarum Octangulae, & Decangulae.
+
+*Claudunt enim pentagonicae solidas figuras aculeatas undique:* [#f_p60_sstt]_ *quarum una fit duodecim angulorum quinquelinearium; altera viginti angulorum trilinearium: illa trinis angulis insistit, haec quinis simul; illa pulchrius super angulum erigitur; haec rectius sedet, incumbens in quinos. In his etsi forinsecus non apparet regulare planum, sed ejus loco Triangulum aequicrurum Pentagonicum; quina tamen hujusmodi semper in unum idemque planum competentia, occultum sub soliditate quinquangulum, veluti cor suum circumstant; faciuntque cum eo dictam* :term:`stellam pentagonicam <stella-quinquangula>`, *seu Germanico Idiomate, pedem Truttae, Theophrasto Paracelso signum sanitatis. Idea corporis quodammodo eadem est, quae sui Plani; Nam ut in hoc, sc. in stella quinquangula, binorum semper triangulorum latera in unam rectam competunt, quae parte sui interiore fit basis uni exteriori triangulo, latus vero intimo quinquangulo: sic in solido, semper quinorum solidorum angulorum Triangula singula aequicrura, competunt in unam planitiem, quorum quinque triangulorum seu stellae intima medulla & cor, quinquangulum, fit basis in una superstantis anguli solidi: vel in altera, substantium quinque solidorum. Est autem tanta cognatio figurarum harum, unius cum Dodecaëdro, alterius cum Icosaëdro: ut videantur hae, praesertim Dodecaëdron, trunca quodammodo & mutila, si cum illis aculeatis comparentur.*
+
+*Octangulae vero & Decangulae stellae, lateribus suorum radiorum, quae semper in primo & quarto, duobus transitis, congruunt in unam rectam, binae semper & binae congruunt, faciuntque cubum illae quendam, hae Dodecaëdron quoddam, non angulatas sed auriculatas figuras: quia duobus planis angulis coaptatis, hiatum fieri necesse est, qui claudi non potest. Ergo per XI, semisolida tantum est congruentia.*
+
+*Perfectissimae dicuntur congruentiae, illae solidae, hae semisolidae, quia ipsis competit VI, definitio hujus lib. quoad soliditatem: planitiebus vero ipsis competit definitio figurae perfectae, quae est libro I. secunda, sunt sc. secundario perfectae. Nec absurde dicimus, semisolidam perfectissimam, quia innuimus inchoari aliquid, cui non IX vel X sed cui VI Def. competeret si perfici posset.*
+
+.. [#f_p60_sstt] *Marginalis (1619, p. 60)*: Ss. & infra lib. V. cap. I Tt. in typis aeneis praemissis.

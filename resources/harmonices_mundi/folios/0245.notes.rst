@@ -1,0 +1,32 @@
+Folio 0245 (Page 155, Sig. V2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0244.rst``): Page 154 (sig. ``V1v``, catchword ``quartis``) — ends mid-parenthesis ``Nam ex hac matre (tribus``.
+- **Current Folio** (``0245.rst``): Page 155 (running header ``HARMONICIS LIB IV   155``, printed signature ``V 2`` = ``V2r``, catchword ``Ex his``). Completes the Roman civic/matrimonial allegory contrasting musical *septemviratus* (which excludes 1/12 because its remainder 11/12 is a non-constructible "foreign bride" from the hendecagon, while admitting 3/8 via its consonant remainder 5/8) with meteorological nobility (which crowns Semisextus 30° from the Dodecagon and demotes Octilis/Sesquadrus and Decilis/Tridecilis).
+- **Following Folio** (``0246.rst``): Page 156 (sig. ``V2v``) — opens ``Ex his apparet id, quod in Prolegomenis Ephemer: dixi...``, concluding **Caput VI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. VI.`` (not anchored as footnote).
+- No body marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Running header omits periods after ``LIB`` and ``IV`` (``HARMONICIS LIB IV   155``).
+  - Line 24 prints ``negociorum`` (standard 1619 spelling).
+  - Line 45 prints a semicolon ``(Congruentiæ); itaque`` (vs. comma in secondary editions); preserved verbatim.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, line 19) retained as ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``primarij`` -> ``primarii``, ``ijs`` -> ``iis``, ``alijs`` -> ``aliis``, ``familijs`` -> ``familiis``), and Latin grave/acute/circumflex diacritics (``verò``, ``cùm``, ``Geometriâ``, ``suâ``, ``quàm``, ``à``, ``Musicâ``, ``adeòque``, ``eòque``, ``Contrà``, ``plurimùm``, ``Hîc``, ``præstò``, ``familiâ``, ``divinâ``, ``omnimodè``, ``aliquátenus``, ``eximiè``, ``ullátenus``, ``Tetragonicâ``, ``Trigonicâ``, ``Pentagonicâ``, ``mixturâ``, ``præterquàm``, ``planè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-parenthesis ``quartis) per generationem musicam...`` continuing ``(tribus`` from ``0244.rst``; ends cleanly at a full stop (catchword ``Ex his``).

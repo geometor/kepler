@@ -1,0 +1,28 @@
+:folio: 0284
+:page: 192
+:signature: Aa4v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III end & Caput IV start (p. 192)
+:language: la
+:kind: body
+:status: ok
+
+est minus dimidio ipsius AE ad DH, defectu simplo. Ergo BF ad CG est plus dimidio ipsius AE ad DH, excessu simplo. Sed proportio GK ad FL erat etiam plus quam dimidia ejusdem AE ad DH, verum excessu duplicato. Duplicatus vero excessus est major simplo. Ergo proportio motuum GK ad FL est major, proportione intervallorum respondentium, BF ad CG.
+
+Eodem plane modo demonstratur etiam e contrario, si planetae appropinquent invicem in G. F, ultra distantias medias in H. E. sic ut proportio mediarum distantiarum DH. AE, amittat plus dimidio; tunc motuum GK ad FL proportionem, fieri minorem proportione suorum intervallorum BF ad CG. Nihil enim ultra faciendum, quam ut mutes voces, *Major* in *Minor*, *Plus* in *Minus*, *Excessus* in *defectus*; & vicissim.
+
+In appositis numeris, quia dimidia de 4. 9. est 2. 3: & 5. 8. est adhuc major quam 2. 3. quantitate excessus 15. 16; & vero proportionis 8. ad 9 dupla facta est proportio 1600. ad 2025. id est 64. ad 81; et proportionis 4. ad 5. dupla est facta proportio 3456 ad 5400, id est 16 ad 25. denique proportionis 4 ad 9. sesquipla est facta proportio 1600 ad 5400, id est 8. ad 27: ideo etiam proportio 2025 ad 3456, hoc est 75. ad 128, adhuc major est, quam 5 ad 8, hoc est 75. ad 120. quantitate excessus itidem (120 ad 128. id est) 15 ad 16. Ut ita *proportio motuum Convergentium 2025 ad 3456, tanto superet proportionem eversam intervallorum respondentium 5. ad 8. quanto haec superat dimidium proportionis Orbium 4 ad 9.* Vel quod eodem redit, *Proportio duorum intervallorum convergentium, est media inter dimidiam Proportionis Orbium, & inter eversam Motuum respondentium*.
+
+Ex hoc autem datur intelligi, *Motuum divergentium proportionem, esse multo majorem sesquialtera proportionis orbium*: cum ad sesquialteram accedant duplae proportionum, intervalli Aphelii ad intervallum medium, & medii ad perihelium.
+
+.. unit-break:: harmonices_mundi/liber_v/cap_04
+
+CAPUT IV.
+=========
+
+Quibus in rebus ad motus Planetarum pertinentibus, expressae sint a Creatore proportiones Harmonicae, & quomodo?
+-----------------------------------------------------------------------------------------------------------------
+
+Igitur ablata phantasia retrogradationum & stationum, & enucleatis planetarum propriis motibus, in suis genuinis Orbitis eccentricis, restant adhuc haec in planetis distincta, 1. Intervalla a Sole. 2. Tempora periodica. 3. Arcus eccentrici diurni. 4. Morae in iis arcubus diurnae. 5. Anguli ad Solem seu arcus diurni apparentes veluti spectantibus ex Sole. Rursumque, omnia haec (exceptis Temporibus periodicis) sunt variabilia toto circuitu, plurimum quidem in longitudinibus mediis, minimum vero in extremitatibus,

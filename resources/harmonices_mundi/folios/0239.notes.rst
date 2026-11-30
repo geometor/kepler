@@ -1,0 +1,36 @@
+Folio 0239 (Page 149, Sig. T3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0238.rst``): Page 148 (sig. ``T2v``, catchword ``tiæ alie-``) — ends mid-word inside **Propositio XIV**: ``*...in societatem veniunt, congruen-*``.
+- **Current Folio** (``0239.rst``): Page 149 (running header ``HARMONICIS LIB. IV.   149``, printed signature ``T 3`` = ``T3r``, catchword ``quæ-``). Entirely set in italic type alongside three stacked circular aspect woodcuts (embedded via ``.. container:: kepler-plate-pair`` as ``0239.g1``); opens mid-word ``*tiae alienae...*`` (healing ``congruentiae``), completes the planar-congruence and side-knowability comparison of the pentagonal/decagonal vs. octagonal families (ranking Decilis & Tridecilis ahead of Octilis & Trioctilis), and begins explaining the special angular prerogative of Biquintilis.
+- **Following Folio** (``0240.rst``): Page 149bis [impr. 149] (sig. ``T3v``) — opens ``*quaeque suos, intercipiant...*``, concluding **Propositio XIV**, stating **Propositio XV**, and opening **Caput VI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Right margin, beside line 27 (anchored at ``lineas Octogonicas.`` via ``[#f_0239_m1]_``): Kepler's custom cast Trioctilis/Sesquadrus aspect glyph (double-looped hourglass/star-cross punch matching p. 144, fol. 0234), normalized to ``⚼``.
+
+Graphics & Ornaments
+--------------------
+
+- **``0239.g1``** (``0239.g1.png`` + ``0239.g1.svg``, registered in ``0239.json``, bbox ``[80, 384, 867, 2464]``): Three stacked circular aspect woodcuts along the left column — **Figura X** (inscribed decagram with central pentagon and two stars at 108°, Tridecilis/Sesquintilis), **Figura V** (inscribed octagon with central octagram and two stars at 45°, Octilis/Sequadrus), and **Figura VI** (inscribed octagram with central octagon and two stars at 135°, Trioctilis/Sesquadrus). Embedded via ``.. container:: kepler-plate-pair`` cleanly between Paragraph 1 and Paragraph 2 so that cross-folio hyphen healing (``congruen-`` + ``tiae``) at the top of the folio remains uninterrupted.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 2 prints ``Stella ejus esiam hiulcam`` (``eſiam`` for ``etiam``); preserved verbatim and annotated via ``[#f_0239_esiam]_``.
+  - Lines 24–25 print ``omnia latera Pen-tagonica sectæ`` (plain ``a`` rather than ``æ`` on ``Pentagonica``); preserved verbatim and annotated via ``[#f_0239_pentagonica]_``.
+- **1619 Readings Verified Against Scan**:
+  - Lines 1–35 form one continuous unindented paragraph in the 1619 print (``At in scibilitate`` on line 10 sits flush left with no indent).
+  - Lines 17 and 23 print ``Elaßon`` / ``Elaßonum`` with eszett ``ß`` -> ``Elasson`` / ``Elassonum``.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, line 40) retained as ``sc.``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Nasal macron: ``eā-dem`` -> ``eandem`` (lines 14–15).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, eszett ``ß`` -> ``ss``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``medijs`` -> ``mediis``, ``spacijs`` -> ``spaciis``), and Latin grave/circumflex diacritics (``verò``, ``penè``, ``congruentiâ``, ``planâ``, ``cùm``, ``multùm``, ``Primùm``, ``secundùm``, ``planè``, ``Quòd``, ``Congruentiâ``, ``multò``, ``fortiùs``, ``à``, ``Pentagonicâ``, ``Rectè``, ``præmissâ``, ``quòd``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``*tiae alienae...*`` continuing ``congruen-`` from ``0238.rst``; ends mid-sentence ``*...circuli arcus,*`` (catchword ``quæ-``), continuing cleanly onto ``0240.rst``.

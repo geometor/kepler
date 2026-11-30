@@ -1,0 +1,22 @@
+:folio: 0275
+:page: 185
+:signature: Aa1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Copernicus & Tycho Brahe (p. 185)
+:language: la
+:kind: body
+:status: ok
+
+movendas ab hac consideratione, exque animo ejiciendas: non tradunt namque veram & Corporum mundi dispositionem, & Motuum politiam.
+
+In earum locum, [#f_0275_m1]_ etsi facere aliter non possum, quin :person:`Copernici <copernicus>` de mundo sententiam unice & substituam, & si possibile esset, omnibus persuadeam: at quia res apud vulgus studiosorum, etiamnum nova est, & dogma auditu plerisque absurdissimum, Terram ex Planetis unum esse, interque sidera ferri, circa Solem immobilem: sciant igitur, qui hujus sententiae insolentia offenduntur: speculationes has harmonicas etiam in Hypothesibus [#f_0275_m2]_ :person:`Tychonis Brahei <brahe>` locum obtinere; propterea quod Author ille, caetera omnia, quae dispositionem corporum & contemperationem motuum attinent, cum :person:`Copernico <copernicus>` habet communia; solum Terrae motum annuum Copernicanum transfert ipse in totum systema Orbium Planetariorum, inque Solem, qui ejus medium obtinet, consensu authoris utriusque. Nam [#f_0275_m3]_ ex hac translatione motus, fit nihilominus, ut terra, si non in vastissimo illo & immenso spacio sphaerae fixarum, at saltem in systemate Mundi planetarii, locum obtineat quovis tempore eundem apud :person:`Braheum <brahe>`, quem ei dat :person:`Copernicus <copernicus>`: adeoque sicut, qui super papyro circulum scribit; is pedem circini scriptorium circumfert, qui vero papyrum seu tabulam affigit torno volubili, is immoto pede circini seu stilo, circulum describit eundem, super decurrente tabula: sic etiam hic, :person:`Copernico <copernicus>` quidem Tellus circulum metatur, motu sui corporis reali, medium incedentem inter circulos, Martis exteriorem, & Veneris interiorem: at :person:`Tychoni Brahe <brahe>`, totum systema planetarium (in quo inter caeteros, sunt etiam Martis & Veneris circuli) convertitur, velut tabula in torno, applicans ad Terram immobilem, ceu ad stilum tornatoris, interstitium inter Martis & Veneris circulos: fitque hoc systematis motu, ut Tellus in eo signet eundem circulum circa Solem, Martii & Venerii intermedium, ipsa perstans immobilis: quem signat apud :person:`Copernicum <copernicus>`, motu vero sui corporis, quiescente systemate. Cum [#f_0275_m4]_ igitur Harmonica contemplatio consideret motus planetarum eccentricos, velut ex Sole visos: facile datur intelligi, si quis contemplator in Sole esset, quantumvis mobili; Terram illi, quamvis quiescentem (ut hoc jam concedatur :person:`Braheo <brahe>`), nihilominus visum iri decurrere circulum annuum, medium inter Planetas, temporis etiam intermedio spacio. Quare etsi quis est imbecillis fidei homo, qui motum Terrae inter sidera capere non potest: is nihilominus gaudere poterit divinissimi hujus machinamenti contemplatione praestantissima; si, quicquid de motibus diurnis Telluris in suo Eccentrico audit, id ad apparentiam eorum in Sole applicet, qualem apparentiam etiam :person:`Tycho Brahe <brahe>` exhibet, Terra quiescente.
+
+Neque tamen [#f_0275_m5]_ causam habent justam veri Samiae philosophiae cultores, invidendi talibus, communicationem hanc delitiosissimae speculationis: ut quorum gaudium multis partibus erit perfectius, quippe ex speculationis consummata perfectione; si etiam Solis immobilitatem, Terrae vero motum acceptaverint.
+
+.. [#f_0275_m1] *Marginalis Kepleri (1619, p. 185)*: Hypotheses Copernici.
+.. [#f_0275_m2] *Marginalis Kepleri (1619, p. 185)*: Hypotheses Tychonis Brahei.
+.. [#f_0275_m3] *Marginalis Kepleri (1619, p. 185)*: Comparatio utriusque.
+.. [#f_0275_m4] *Marginalis Kepleri (1619, p. 185)*: Valet Harmonica contemplatio in Hypothesibus Brahei.
+.. [#f_0275_m5] *Marginalis Kepleri (1619, p. 185)*: Valet multo magis in Copernicanis.

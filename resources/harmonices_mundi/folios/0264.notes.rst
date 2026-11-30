@@ -1,0 +1,40 @@
+Folio 0264 (Page 174, Sig. Y3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0263.rst``): Page 173 (sig. ``Y3r``, catchword ``ria in``) — ends mid-word ``quae arte-``.
+- **Current Folio** (``0264.rst``): Page 174 (running header ``174   DE CONFIGURATIONIBUS``, unsigned verso ``Y3v``, catchword ``pore``). Cites the Prague anatomical demonstration of a newborn piglet's *ductus arteriosus* by Gregor/Georg Horst (physician to the Landgrave of Hesse) to show that the fetus's own cardiac flame ignites only at birth; explains planetary transits across natal loci as a lifelong memory-like impress in the vital faculty; adduces the kinship of parents' and children's natal charts (*De Stella Nova* fol. 43); and grounds astrological *Directiones* in the Copernican ratio of diurnal rotation to annual revolution (one day to one year), concluding that the vital faculty embodies ideal circular motion and ideal Time (citing :person:`Proclus <proclus>`, fol. 117). Ends mid-word ``motuum tem-``.
+- **Following Folio** (``0265.rst``): Page 175 (sig. ``Y4r``) — opens mid-word ``pore decursorum multiplicatur in operationes,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside lines 5–7 (anchored after ``recens edita`` via ``[#f_0264_m1]_``): ``Qualiter vi vat fœtus antepartū ?`` -> ``Qualiter vivat foetus ante partum?``
+- Left margin, beside lines 14–18 (anchored at ``In`` via ``[#f_0264_m2]_``): ``Vnde vis Tranſitui Planetarū per loca Geneſeos?`` -> ``Unde vis Transitui Planetarum per loca Geneseos?``
+- Left margin, beside lines 24–27 (anchored at ``Testimonium`` via ``[#f_0264_m3]_``): ``Quare ge-neſes paren tum & libe rorum co-gnatæ?`` -> ``Quare geneses parentum & liberorum cognatae?``
+- Left margin, beside lines 32–36 (anchored at ``Quid`` via ``[#f_0264_m4]_``): ``Nota fun-damentum naturale. Directio-num.`` -> ``Nota fundamentum naturale. Directionum.`` (printed period after ``naturale.`` preserved).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 47 ends mid-word ``motuum tem-`` (catchword ``pore``); the earlier draft shifted ``tempore`` entirely onto p. 175. Preserved with trailing hyphen ``tem-`` so ``folio_assemble.py`` heals ``tempore`` cleanly across ``0264`` -> ``0265``.
+  - Renaissance spelling ``negocio`` (line 47) preserved verbatim.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 1 opens ``teria in cor fœtus`` following ``quæ arte-`` (catchword ``ria in``) at the bottom of p. 173 / fol. ``0263`` — a cross-page dittography duplicating ``-te-`` (for ``arteria``); preserved verbatim and annotated via ``[#f_0264_n1]_``.
+  - Line 31 prints ``ttanſitus`` (misprinted double ``t`` for ``tranſitus``); preserved verbatim as ``ttansitus`` and annotated via ``[#f_0264_n2]_``.
+  - Line 39 prints ``quiſecens`` (transposed letters for ``quieſcens``); preserved verbatim as ``quisecens`` and annotated via ``[#f_0264_n3]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``facultatē,`` -> ``facultatem,`` (line 11), ``omniumq;`` -> ``omniumque`` (line 15), ``accendendā`` -> ``accendendam`` (line 27), ``Signū`` -> ``Signum`` (line 38).
+  - Margin: ``antepartū`` -> ``ante partum``, ``Planetarū`` -> ``Planetarum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``Landgravij`` -> ``Landgravii``), initial ``Vnde`` -> ``Unde`` (margin), diaeresis ``aërem`` -> ``aerem``, and Latin grave/circumflex diacritics (``poſteà``, ``cùm``, ``editâ``, ``quàm``, ``eòque``, ``firmiùs``, ``ſubitò``, ``paulò``, ``anteà``, ``incensâ``, ``præcipuè``, ``animâ``, ``Cùm``, ``potiſſimùm``, ``eâque``, ``paternævè``, ``quòd``, ``à``, ``tardiùs``, ``tantùm``, ``Memoriâ``, ``tabulâ``, ``memoriâ``, ``verò``) normalized.
+- **Cross-Folio Boundary**: Opens ``teria in cor foetus`` (1619 dittography following ``quae arte-`` on ``0263.rst``) and ends mid-word ``motuum tem-`` (catchword ``pore``), continuing into ``pore decursorum`` on ``0265.rst``.

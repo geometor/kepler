@@ -1,0 +1,38 @@
+Folio 0165 (Page 75, Sig. K2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0164.rst``): Page 74 (sig. ``K1v``, catchword ``loco``), opening Caput XV and ending mid-sentence ``dispositio Animi, seu potius,``.
+- **Current Folio** (``0165.rst``): Page 75 (running header ``HARMONICIS. LIB. III.   75``, right-margin running chapter mark ``CAP: XV.``, printed signature ``K 2`` = ``K2r``, catchword ``demis-``). Frames Kepler's inquiry into the causes of musical affects (invoking :person:`Aristotle's <aristotle>` *Problemata* and comparing musical composition to poetry) and presents observations ``I.``–``IV.``: affective correspondence of the four parts of melody (``ἀγωγὴ, τονὴ, πεττεία, πλοκὴ``), Vincenzo Galilei on ascending vs. descending *Agôge*, melodic leaps (*saltus*, contrasting the martial fifth/triangle with the lamenting ascending minor sixth of Orlande de Lassus's *In Me transierunt*), and modal compass (*ambitus*).
+- **Following Folio** (``0166.rst``): Page 76 (sig. ``K2v``) — opens ``demissionem & pusillanimitatem.``, completing observation ``IV.`` and advancing through ``V.``–``VIII.`` (including the famous Fibonacci / Divine Proportion generation analogy).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 1: ``CAP: XV.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Line 1 prints ``quęrimus`` (with e-caudata ``ę``) -> ``quaerimus`` (legacy ``la.rst`` omitted ``a`` as ``querimus``).
+  - Paragraph 4, line 6 prints ``adq; generalia capita revocanda`` -> ``adque generalia capita revocanda`` (enclitic ``-que`` attached to preposition ``ad`` governing ``revocanda``; legacy ``la.rst`` altered to ``atque``).
+  - Paragraph 4, line 5 prints ``coercen-da`` without diaeresis (whereas ``Poëtice`` in paragraph 3 does carry the printed diaeresis).
+- **Person Tagging Note**:
+  - Tagged :person:`Aristoteles <aristotle>` against ``persons.json``.
+  - ``Galilaeus`` (section II) refers to Vincenzo Galilei, deliberately left untagged rather than mis-linked to ``galileo`` (Galileo Galilei).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``adeóq;`` -> ``adeoque``, ``proferendiq;`` -> ``proferendique``, ``adq;`` -> ``adque``, ``affectuumq;`` -> ``affectuumque``, ``utrinq;`` -> ``utrinque``, ``plerumq;`` -> ``plerumque``, ``omnesq;`` -> ``omnesque``, ``totumq;`` -> ``totumque``.
+  - ``Animā-tum`` -> ``Animantum``, ``minimā`` -> ``minimam``, ``quarū`` -> ``quarum``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, e-caudata ``ę`` -> ``ae``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``); Latin grave/circumflex diacritics stripped (``Cùm``, ``rectiùs``, ``longè``, ``quàm``, ``longâ``, ``diſertâ``, ``certè``, ``Naturâ``, ``adeò``, ``hîc``, ``poſtmodùm``, ``ferè``, ``infrà``, ``ſuprà``, ``ergò``, ``cùm``, ``illîc``, ``ſaltûs``, ``Contrà``, ``Multùm``, ``imâ``).
+  - Preserved ``Poëtice`` (diaeresis), ``Agôge`` (circumflex marking Greek ω), ``Pettia`` (printed without ``e``), and ``inter est`` (two words).
+  - Polytonic Greek ``ἀγωγὴ, τονὴ, πεττεία, πλοκὴ`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``loco materiae`` (continuing ``seu potius,`` from ``0164.rst``) and ends mid-sentence ``Tertia mollis`` (catchword ``demis-``), joining ``demissionem & pusillanimitatem.`` on ``0166.rst``.

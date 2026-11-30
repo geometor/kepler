@@ -1,0 +1,33 @@
+Folio 0104 (Liber III, Page 14, Sig. B3v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0103.rst``): Liber III, Page 13 (sig. ``B3r``, catchword ``dei``), ending mid-sentence ``Nec tantum gaudent Mentes,``.
+- **Current Folio** (``0104.rst``): Liber III, Page 14 (running header ``14   DE PROPORTIONIBUS``, unsigned verso ``B3v``, catchword ``cuſſæ``). Completes the threefold cosmic example of mind-governed harmony (the Creator in planetary motions, the sublunary Soul in meteorological aspects, and human/animal souls in melody and rhythm), then turns to the philosophical debate over material vs. mental causes of consonance, analyzing the physical acoustics of sympathetic string vibration (*Experimentum mirabile in chordis*) via vibration frequency and tension.
+- **Following Folio** (``0105.rst``): Liber III, Page 15 (sig. ``B4r``) — opens mid-word ``cussae alterius chordae``, completing ``per-`` as ``percussae``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 24–27 (anchored at ``Chorda pulsata`` via ``[#f_exper_chordis]_``): ``Experimen-tum mirabi-le in chor-dis.`` -> ``Experimentum mirabile in chordis.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Readings Restored Against Earlier Transcripts**:
+  - Lines 37–38 print ``ſic ut uni-ſonum reddere poſſint`` (``unisonum``), NOT ``unum sonum`` as earlier secondary transcripts misread.
+  - Lines 1–16 form a single undivided paragraph in 1619 (no break before ``Tertium igitur``); likewise lines 17–36 form a single undivided paragraph (no break before ``Hoc cum non possit``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``proportioneſq,`` -> ``proportionesque``, ``adeòq;`` -> ``adeoque``, ``ſonorumq;`` -> ``sonorumque``, ``Materiæq;`` -> ``Materiaeque``, ``facitq;`` -> ``facitque``.
+  - ``lōgorum`` -> ``longorum``, ``accom̄odant`` -> ``accommodant``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``ijs`` -> ``iis``, ``ijſdem`` -> ``iisdem``, ``hujus`` -> ``huius``, ``Harmonijs`` -> ``Harmoniis``, ``Conſilij`` -> ``Consilii``, ``ejus`` -> ``eius``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized (``cœlorum`` -> ``coelorum``); Renaissance spelling ``spacium`` preserved verbatim; grave/circumflex accents stripped (``quâ``, ``à``, ``causâ``, ``variè``, ``ſanè``, ``quàm``, ``quòd``, ``conſonè``, ``diſſonè``, ``cùm``, ``primò``, ``immediatè``, ``ſecundariò``, ``diminutâ``, ``eâdem``, ``liberâ``, ``æquè``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``in singulas per-`` (catchword ``cuſſæ``), joining ``cussae alterius chordae`` on ``0105.rst`` as ``percussae``.

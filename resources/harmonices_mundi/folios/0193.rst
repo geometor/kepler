@@ -1,0 +1,33 @@
+:folio: 0193
+:page: 103
+:signature: N4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 103)
+:language: la
+:kind: body
+:status: ok
+
+pidationis motum, sed ex quibus duo posteriores sola visus imaginatione, secundum :person:`Copernici <copernicus>` placita constant : 5. Inter terram & tophum, argillam. 6. inter metalla & lapides, aerosas glebas, 7. Inter stirpes & lapides, Corallia. 8. Inter animalia & stirpes Zoophyta. 9. Inter Quadrupedes & pisces, Amphibia. 10. Inter aves & pisces, volantes pisces. 11. Inter Homines & Bruta, Simias, aut Mulieres ex :person:`Platone <plato>`. 12. Inter bestias & Angelos, Hominem, mortalem corpore ut illos, immortalem animo ut hos. 13. Inter coelestia beatorum habitacula & Elementarem regionem, coelum stellatum. 14. Quibus adde ex principio libri huius, bina media ; scilicet Aërem & Aquam inter Ignem & Terram ; & caetera.
+
+At non paulo melior admonitio de iis, quae in mundi gubernatione, rationem habent dissonantiarum : in Anima vitia ; in animalibus monstra ; in Coelo deliquia ; in Geometria ineffabilia (quae tamen necessitate materiae quantitativae cum existant ; sequentibus libris longe rectius coelestium motuum varietati comparabuntur) in providentiae operibus Exempla irae & ultionis divinae ; inter Rationalia Diabolus : Quae omnia a Deo supremo moderatore ad bonum finem, rerumque omnium Concentum absolutissimum diriguntur : cui omnis spirabilis creatura meritissima laudum sacrificia indefinenti pietatis exercitio deferat ; ipseque adeo si visum illi fuerit, non moriar sed vivam, librisque sequentibus narrabo Opera Domini.
+
+**Finis Libri III.**
+
+Lectori.
+--------
+
+Tirocinium Operarum cum aliquo damno libri huius III. in quibusdam exemplaribus coniunctum fuit ; id ne longius a calce totius operis petendum esset, hoc ipso libro finito, quomodo sarcires, monendum censui. Nempe
+
+Fol. 23 [#f_errata_musica]_ & fol. 24. Et fol. 29. in 1. diagrammate 6 in 6 Noram [#f_noram]_ muta. Et fol. 35. primum diagramma tale fiat.
+
+Passim abertant [#f_abertant]_ nonnihil Numeri a Noris [#f_noris]_ suis praesertim superpositi & suppositi, ut fol. 41. ubi pto [#f_pto]_ 66. scribe 96. fol. 45 lin. 12. Lege minorem fol. 47. lini: [#f_lini]_ 5. pro 40. lege 405. Et pro ... scribe ... Fol. 57 Er [#f_er]_ permuta voces *superius, inferius* in non nullis Exemplaribus. Fol. 60. lin. 9. a fine, Pro 3. 4. est &c. Caeteri leviculi in paucis exemplaribus occurrent.
+
+.. [#f_errata_musica] *Nota diplomatica (1619, p. 103)*: Columns 1–4 of the ``Lectori.`` errata table contain nine inline typeset musical-staff corrections (for fols. 23, 24, 29, 35, 47, and 57) not yet extracted into ``0193.json``; see ``0193.notes.rst`` for a full column-by-column inventory.
+.. [#f_noram] *Nota diplomatica (1619, p. 103)*: The 1619 Linz print has the ``r``/``t`` slip ``Noram`` for ``Notam`` (*Notam muta*).
+.. [#f_abertant] *Nota diplomatica (1619, p. 103)*: The 1619 Linz print has the ``t``/``r`` slip ``abertant`` for ``aberrant``.
+.. [#f_noris] *Nota diplomatica (1619, p. 103)*: The 1619 Linz print has the ``r``/``t`` slip ``Noris`` for ``Notis`` (*a Notis suis*).
+.. [#f_pto] *Nota diplomatica (1619, p. 103)*: The 1619 Linz print has the ``t``/``r`` slip ``pto`` for ``pro`` (*ubi pro 66. scribe 96.*).
+.. [#f_lini] *Nota diplomatica (1619, p. 103)*: The 1619 Linz print has ``lini:`` for ``lin:`` (*linea*).
+.. [#f_er] *Nota diplomatica (1619, p. 103)*: The 1619 Linz print has the ``r``/``t`` slip ``Er`` for ``Et`` (*Et permuta voces*).

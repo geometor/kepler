@@ -1,0 +1,26 @@
+:folio: 0204
+:page: 114
+:signature: P1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 114)
+:language: la
+:kind: body
+:status: ok
+
+aliam esse illorum subsistentiam, ne quidem in Mente, nisi ea ratione, qua caetera universalia sunt in Mente, cum essentiae ipsius, rerum sensilium singularium, species per definitionem formatur in Mente : itaque priora quidem esse sensilibus, & abstrahi a sensilibus, at non re, sed conceptu mentis. Ubi notandum, [#f_quid_nocuerit]_ quod :person:`Aristoteles <aristotle>`, quoties fere usu venit ut nominet generum Mathematicorum unum aliquod exempli gratia, semper aut Punctum nominet, aut Lineam, aut Superficiem, aut Corpus, aut Numerum; quae sunt in praedicamento Quantitatis summa genera: quantitatum vero, in quantum sunt figurae, & in quarta specie qualitatis (ubi aliud est ipsarum materiale, quantitas, aliud formale, figura) per has quidem disputationes, fit mentio rarissima ; in quantum Relationes, plane nulla. Adeo quidem etiam Harmonicam scientiam ponit speculari de nulla re, nisi de vocibus; deque iis non aliter, nisi in quantum illae sunt lineae, plane ut Optica. De intervallis vero linearum, quae sunt proportio (relatio nimirum, & ea quidem qualitativa & figurata) ne somniat quidem unquam :person:`Aristoteles <aristotle>`. Nullum itaque dubium est, quin ulterius progressurus fuisset in hac speculatione, si Mathematicis profundioribus (de intellectuali figurarum possibilium & impossibilium differentia, qua de nos egimus libro I.) fuisset imbutus. In quantum igitur de summis quantitatis generibus disputat, facile vincit, nemine repugnante; quod vero in universum [#f_speciebus_individuis]_ concludit, & :person:`Platonem <plato>` stultitiae hujus, quam ipse sibi est imaginatus, reum peragit; denique quod picturae Platonicae, de puero αὐτοδιδάκτῳ, ipse opponit picturam contrariam, Mentem asserens seipsa vacuam, non tantum cognitionis caeterae, & Mathematicorum generum sed etiam specierum, & plane Tabulam rasam, [#f_tabula_rasa]_ ut in qua inscriptum sit nihil, ne mathematicorum quidem, inscribi vero possint omnia : hac inquam in parte nec in Christina [#f_christina]_ religione tolerandus est, & invenit post aliquot saecula cum alias multas εὐθύνας, ut loquitur :person:`Proclus <proclus>`; tum :person:`Proclum <proclus>` ipsum adversarium; quanquam hic :person:`Aristotelem <aristotle>` ipsum nomine non citat: :person:`Platonem <plato>` vero, quem defendit, nominatum, aperte ducem suum profitetur.
+
+Hujus igitur :person:`Procli <proclus>` philosophiam [#f_procli_philosophia]_ de speciebus rerum mathematicarum, quas ego terminos profiteor proportionis Harmonicae purae & secretae a sensilibus, operae precium est ex ejus libro 1. in Eucl: huc transcribere de verbo ad verbum.
+
+
+Sic ille: *Reliquum est, ut videamus, quaenam Subsistentia, seu Essentia debeat assignari Mathematicis Generibus & speciebus? Concedendumne sit, illa a sensilibus subsistentiam accipere, sive per abstractionem, ut mos est loquendi, sive per collectionem eorum, quae sunt per partes dispersa, in unam communem Rationem (seu definitionem) anne etiam ante haec, ipsis danda subsistentia, ut* :person:`Plato <plato>` *usurpat, & universitatis rerum progressio demonstrat?*
+
+*Primum itaque, si affirmamus, species Mathematicas* [#f_species_mathematica]_ *a sensilibus constitui, dum Anima a Trigonis aut Circulis materialibus, speciem circularem aut Trigonicam, secundaria quadam genitura, in seipsa format, : quaero un-*
+
+.. [#f_quid_nocuerit] *Marginalis (1619, p. 114)*: Quid nocuerit Aristoteli.
+.. [#f_speciebus_individuis] *Marginalis (1619, p. 114)*: \* etiam de speciebus individuis (formaliter), ut circulo, Trigono &c.
+.. [#f_tabula_rasa] *Marginalis (1619, p. 114)*: Aristotelis tabula rasa, mentis idea
+.. [#f_christina] *Nota diplomatica*: 1619 prints ``Chriſti- / nâ`` (omitting ``a`` for ``Christianâ``).
+.. [#f_procli_philosophia] *Marginalis (1619, p. 114)*: Procli Philosophia de Essentia rerum Mathematicarum
+.. [#f_species_mathematica] *Marginalis (1619, p. 114)*: Species mathematica [recte *mathematicas*] constitutas non esse a singuaribus [recte *singularibus*] sensilibus quantis.

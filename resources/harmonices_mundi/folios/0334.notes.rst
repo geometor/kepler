@@ -1,0 +1,38 @@
+Folio 0334 (Page 242, Sig. Hh1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0333.rst``): Page 241 (sig. ``Hh1r``, catchword ``sunt``) — ends mid-clause ``illæ, quarum termini`` in the first proof of **IL. Epiphonema.**
+- **Current Folio** (``0334.rst``): Page 242 (running header ``242   DE MOTIBUS PLANETARUM``, unsigned verso ``Hh1v``, catchword ``rum ge-``). Continues **IL. Epiphonema.** (set entirely in italic type): compares geometric polyhedral ratios to rough stone (Matter) sculpted by harmonic ratios (Form); recounts Kepler's famous autobiographical *historia mearum inventionum* tracing 24 years of research from equal intervals through regular plane figures and the five Platonic solids (*Mysterium Cosmographicum*) to the last three years' harmonic synthesis; and opens the second member of the *Epiphonema* showing why universal harmonies of all six planets take precedence over pairwise diverging harmonies.
+- **Following Folio** (``0335.rst``): Page 243 (sig. ``Hh2r``) — opens mid-word ``rum geminae.``, completing ``vicino-`` / ``rum``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- Left margin, beside lines 43–46 (anchored at ``Alterum`` via ``[#f_0334_m1]_``): ``Supra nu: / XVIII. in- / ter Axioma / ta aſſum- / ptum ex / parte.`` -> ``Supra nu: XVIII. inter Axiomata assumptum ex parte.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_09/la.rst``)**:
+  - Line 11 prints ``huc usq;`` as two words (``huc usque``, not ``hucusque``); preserved verbatim.
+  - Line 30 prints ``desertis circa minima Figuris solidis :`` (restoring the adjective ``solidis`` omitted in ``cap_09/la.rst``).
+  - Line 42 prints ``quantum ejus, erat necesse`` (comma after ``ejus``; printed tightly as ``tumejus,``); preserved verbatim.
+  - Entire page is set in italic type in 1619.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``ijq;`` -> ``iique``, ``formenturq;`` -> ``formenturque``, ``usq;`` -> ``usque``, ``quinq;`` -> ``quinque``, ``neq;`` -> ``neque``, ``materiamq;`` -> ``materiamque``, ``mot⁹q;`` -> ``motusque``.
+  - ``n.`` -> ``enim`` (line 13), ``p̄portiones`` -> ``proportiones`` (line 5).
+  - Nasal macrons: ``figurarū`` -> ``figurarum``, ``planarū`` -> ``planarum``, ``formā`` -> ``formam``, ``Formā`` -> ``Formam``, ``quātitatis`` -> ``quantitatis``, ``appetūt`` -> ``appetunt``, ``fingāt`` -> ``fingant``, ``distributarū`` -> ``distributarum``, ``vētum`` -> ``ventum``, ``manēte`` -> ``manente``, ``globorū`` -> ``globorum``.
+  - ``-us`` suspension ``⁹``: ``partib⁹`` -> ``partibus`` (line 31), ``mot⁹q;`` -> ``motusque`` (line 42).
+  - Standard scholarly abbreviation retained in marginal note: ``nu:`` (*numero*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijq;`` -> ``iique``, ``ijs`` -> ``iis``, ``planetarijs`` -> ``planetariis``, ``Harmonijs`` -> ``Harmoniis``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``certâ``, ``finitâ``, ``verò``, ``à``, ``suâ``, ``Formâ``, ``propinquâ``, ``aptâ``, ``Harmoniâ``, ``Cùm``, ``primùm``, ``mutuò``, ``sanè``, ``hîc``, ``propè``, ``adeò``, ``reliquâ``, ``discrepantiâ``, ``inæqualissimè``, ``cùm``, ``Materiâ``, ``justâ``, ``tantùm``, ``juxtà``, ``potiùs``, ``versâ``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-clause ``sunt inter se incommensurabiles.`` and breaks mid-word at ``vicino-`` (catchword ``rum ge-`` leads into ``0335.rst``).

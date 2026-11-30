@@ -1,0 +1,23 @@
+:folio: 0327
+:page: 235
+:signature: Gg2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 235)
+:language: la
+:kind: body
+:status: ok
+
+XLV. Propositio.
+----------------
+
+Ad communem maiorem Veneris & Mercurii Disdiapason, nec non ad Mercurii etiam propriam, supra prioribus rationibus prop. XII. & XVI. stabilitas, accedere oportuit intervallum aequale intervallo Veneris, sic ut propria Mercurii fieret perfecta 5. 12, & sic ☿ utroque motu cum unico perihelio Veneris concordaret.
+
+*Nam quia Saturni aphelius cum aphelio Telluris concordare debuit, Planetae extimi, figurae suae circumscripti & altissimi, cum Telluris, quae figurarum classes distinguit, altissimo: sequitur legibus oppositorum, ut Mercurii perihelius cum Telluris perihelio conspiret, quippe Planetae intimi, figurae suae inscripti, & humilimi, Solique vicinissimi, cum Telluris, sepis illius communis, motu humilimo: illi quidem ad Durum, hi ad Molle Harmoniarum genus designandum, per prop. XXXIII. & XXXIV. Sed Veneris perihelius cum Telluris perihelio concordare debuit in Harmonia 5. 8. per XXVII. Ergo etiam perihelius Mercurii, cum perihelio Veneris in unam Scalam debuit contemperari. Erat vero prop. XII. ex prioribus illis rationibus definita Veneris & Mercurii Divergentium Harmonia 1. 4. Illa ergo jam per has posteriores rationes fuit fermentanda accessione totius intervalli Veneris. Non igitur amplius ab aphelio, sed a perihelio Veneris ad perihelium Mercurii est perfecta Disdiapason. Atqui etiam convergentium Harmonia 3. 5. perfecta est, per prop. XV. Ea igitur subtracta ab 1. 4, restat soli Mercurio propria 5. 12. etiam perfecta, non vero amplius (ut prop. XVI. per priores rationes) diminuta proportione Veneris propria.*
+
+*Alia ratio. Sicut Saturnum & Iovem solos exterius nullatenus contingunt Dodecaedron & Icosiedron, conjugatae: sic eadem Mercurium solum interius non tangunt: tangunt enim Martem, Tellurem & Venerem, illum intus, hanc extra, mediam utrinque. Sicut igitur in proprias proportiones motuum Saturni & Iovis, qui Cubo & Tetraedro fulti sunt, distributim additum est aliquid aequale propriae Veneris: sic jam propriae Mercurii solitarii, qui Octaedro, Cubi & Tetraedri socia figura continetur, accedere debuit tantundem: quippe sicut Octaedron, figura unica inter Secundarias, vicem sustinet duarum, Cubi & Tetradri* [#f_0327_n1]_ *inter Primarias, de quo vide Cap. I. sic etiam inter Planetas inferiores, unus Mercurius est loco duorum ex superioribus, Saturni scilicet & Iovis.*
+
+*Tertio, sicut Saturnus altissimus per aliquot Diapason, hoc est, in proportione 1. 32. continue dupla, concordare debuit aphelio suo motu, cum duorum qui genus Harmoniae mutant, altioris sibique propioris motu etiam aphelio: per XXXI: sic vice versa, ☿ humilimus, rursum per aliquot diapason, h. e. in proportione 1. 4. etiam continue dupla, concordare debuit perihelio suo motu cum duorum, qui genus Harmoniae mutant, inferioris sibique similiter propioris motu perihelio. Quarto superiorum trium ♄, ♃, ♂, singuli tantum extremi conspirant ad Harmonias universales; inferioris igitur & unici, Mercurii sc. ambo extremi conspirare debuerunt ad easdem: nam medii, Tellus & ♀, genus Harmoniarum mutare debuerunt, per XXXIII. XXXIV. Denique in bigis tribus superiorum inventae sunt Harmoniae perfectae inter convergentes motus; fermentatae vero inter divergentes, & propria singulorum: in bigis igitur duabus inferiorum vice versa non inter convergentes potissimum, nec inter divergentes, sed inter ejusdem plagae motus, perfectae Harmoniae reperiri debuerunt. Et quia Telluri & ♀, duae perfectae debebantur: quare etiam ♀ & ☿ duae debebantur perfectae. Et illi quidem duo, tam inter aphelios perfectam sortiri debuerunt, quam inter perihelios, quia genus Harmoniae mutare debuerunt:*
+
+.. [#f_0327_n1] *Nota diplomatica (1619, p. 235)*: The 1619 Linz print drops the ``e`` in ``Tetradri`` (for ``Tetraedri``, printed correctly two lines earlier as ``Tetraëdri``); preserved verbatim.

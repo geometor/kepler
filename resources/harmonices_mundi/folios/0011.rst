@@ -1,0 +1,35 @@
+:folio: 0011
+:page: [i]
+:signature: \*1r
+:book: Harmonices Mundi
+:section: 00_frontmatter
+:title: General Title Page — Harmonices Mundi Libri V (Linz, 1619)
+:language: la
+:kind: frontmatter
+:status: ok
+
+Ioannis Keppleri HARMONICES MUNDI LIBRI V.
+==========================================
+
+QUORUM
+
+Primus GEOMETRICUS, De Figurarum Regularium, quae Proportiones Harmonicas constituunt, ortu & demonstrationibus.
+
+Secundus ARCHITECTONICUS, seu ex GEOMETRIA FIGURATA, De Figurarum Regularium Congruentia in plano vel solido:
+
+Tertius proprie HARMONICUS, De Proportionum Harmonicarum ortu ex Figuris; deque Natura & Differentiis rerum ad cantum pertinentium, contra Veteres:
+
+Quartus METAPHYSICUS, PSYCHOLOGICUS & ASTROLOGICUS, De Harmoniarum mentali Essentia earumque generibus in Mundo; praesertim de Harmonia radiorum, ex corporibus coelestibus in Terram descendentibus, eiusque effectu in Natura seu Anima sublunari & Humana:
+
+Quintus ASTRONOMICUS & METAPHYSICUS, De Harmoniis absolutissimis motuum coelestium, ortuque Eccentricitatum ex proportionibus Harmonicis.
+
+Appendix habet comparationem huius Operis cum Harmonices Cl. :person:`Ptolemaei <ptolemy>` libro III. cumque Roberti de Fluctibus, dicti Flud. Medici Oxoniensis speculationibus Harmonicis, operi de Macrocosmo & Microcosmo insertis.
+
+*ACCESSIT NUNC PROPTER COGNATIONEM MATERIAE eiusdem Authoris liber ante 23. annos editus Tubingae, cui titulus Prodromus, seu Mysterium Cosmographicum, de causis Coelorum Numeri, Proportionis motuumque Periodicorum, ex quinque Corporibus Regularibus.*
+
+*Cum S. C. Mtis. Privilegio ad annos XV.*
+
+| Lincii Austriae,
+| Sumptibus GODOFREDI TAMPACHII Bibl. Francof.
+| Excudebat IOANNES PLANCUS.
+| *ANNO M. DC. XIX.*

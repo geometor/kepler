@@ -1,0 +1,23 @@
+:folio: 0196
+:page: 106
+:signature: O1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/praeambulum
+:title: Liber IV praeambulum (p. 106)
+:language: la
+:kind: body
+:status: ok
+
+Praeambulum & Ratio Ordinis.
+----------------------------
+
+Proportiones Harmonicas in abstracto consideratas tribus primis libris formavimus, quorum primus figurarum singularium proprietates Geometricas, secundus junctarum Congruentias exhibuit, tertius ex figuris harmonicas proportiones propagavit.
+
+Restabat ut Harmonicas rationes hactenus descriptas in Mundum introduceremus tribus libris aliis, quorum primus Deo coelorum Conditori, secundus Naturae motuum variorum administrae, tertius Homini, vocis, quae ex motu gignitur, compoti, tribueret Harmonias: verum persuasit nobis conditio rerum dicendarum, ut non tantum ordinem verteremus, initio ab humano cantu facto, transituri inde ad Naturae opera, & sic demum ad opus Creationis, quod omnium primum & perfectissimum fuit ; sed etiam finem speculationis abstractae cum principio concretarum Harmoniarum in Cantu, conjungeremus eodem libro tertio. Initio igitur facto hujus in Mundum introductionis libro antecedenti; & transcriptis Harmoniis humano cantui, quem Artis generali vocabulo complecti solent alii; sequitur nunc quartus liber, qui in hoc ordine inverso secundas Harmonices concretae partes Naturae tribuit.
+
+Etsi vero sparsim libro III. disputationem de harmoniarum Essentia tetigi; plenam tamen hujus metaphysicae disputationis tractationem in principium hujus libri quarti eodem consilio reservandam censui. Cum enim vulgo philosophorum Harmonias non alibi quaerant nisi in cantu; [#f_socrates_musicus]_ sitque inopinabile plerisque Acroama, cum docetur aliud quid esse sonos, aliud Harmonias, quae inesse putantur in sonis: dandum aliquid fuit imbecillitati captus, & Harmoniarum ortus explicandus terminis potius Musicis vulgo notis; nec turbanda fuit aviditas lectoris importuna subtilitate metaphysicarum quaestionum.
+
+At jam porro, cum Harmonias in Natura inque Coelorum motibus patefacere sit animus; vulgus vero philosophorum statim ad primam Harmoniae mentionem concipiat siderum Musicam vocalem, auditu percipiendam; & cum Scipione Ciceroniano arrectis auribus adstet, excepturus *tantum & tam dulcem sonum*: Cum proclive sit, rerum imperitos cum illo ipso somniatore Cicerone argumentari, *Non posse silentio tantos incitari motus*, & cum Pythagoraeis ex :person:`Aristotele <aristotle>` rationem reddere, cur coelestis sonus non exaudiatur in Terris: quae praeconceptae opiniones plurimum obstant lectoribus, ad Naturae penetralia contendentibus; adeoque & absterrere possent multos judicio pollentes, veritatisque sectatores, ut nugamenta ista Pythagorica, vix eminus agnita, aspernantes, librum non lectum abjicerent: his de causis idoneus mihi visus est hic ipse locus, in quem disputationem hanc summe necessariam referrem.
+
+.. [#f_socrates_musicus] *Marginalis Kepleri (1619, p. 106)*: Atqui Socrates apud Platonem, citante Proclo lib. 1. in Eucl. Musicum illum definit; qui ab iis Harmoniis quae insunt in sensu, progreditur ad insensiles harmonias, proportionesque earum investigandas. Qui tandem evadit ipsi in Philosophum, expergefactus harmonia uttaque [recte utraque], ad contemplandum Primum verum Ens, veritatemque ipsam.

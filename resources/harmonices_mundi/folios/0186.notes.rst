@@ -1,0 +1,36 @@
+Folio 0186 (Page 96, Sig. M4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0185.rst``): Page 95 (sig. ``M4r``, catchword ``mes,``) — ends mid-word ``quos occasio, fa-``.
+- **Current Folio** (``0186.rst``): Page 96 (running header ``96   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``M4v``, catchword ``rem``). Completes Section **XV.** on theft penalties (divine quadruple restitution vs. the harmonic balance of public security), then presents Section **XVI.** (*Poena excusati* — leniency by age and sex), Section **XVII.** (*Relapsi* — escalating penalties for repeat offenders), Section **XVIII.** (*Talionis* — *lex talionis* tempered by monetary valuation and the one-eyed assailant case), and opens Section **XIX.** (*propositi* — distinguishing criminal intent from execution). Ends with the 1619 cross-page dittography ``ad rem tamen, cuius imagine conscelerata ad``.
+- **Following Folio** (``0187.rst``): Page 97 (sig. ``N1r``) — opens ``rem tamen, cuius imagine conscelerata poterat absterreri, non venit :``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 14–15 (anchored at ``aequitatem,`` via ``[#f_poena_excusati]_``): ``Pœna excu-sati.`` -> ``Poena excusati.``
+- Left margin, beside line 18 (anchored at ``demonstrat,`` via ``[#f_relapsi]_``): ``Relapſi.`` -> ``Relapsi.``
+- Left margin, beside line 26 (anchored at ``ius Talionis`` via ``[#f_talionis]_``): ``Talionis.``
+- Left margin, beside line 41 (anchored at ``consequatur effectus,`` via ``[#f_propositi]_``): ``propoſiti.`` -> ``propositi.`` (lowercase initial ``p``, continuing the genitive series under ``Poena``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Cross-Page Dittography Preserved & Annotated**:
+  - Line 47 prints ``ad rem tamen, cuius imagine consceleratâ ad`` (with catchword ``rem``), while p. 97 line 1 begins ``rem tamen, cujus imagine consceleratâ poterat absterreri, non venit :``—accidentally duplicating the five words ``rem tamen, cuius imagine conscelerata`` across the sheet boundary ``M4v`` -> ``N1r``. Preserved verbatim on both folios and annotated via ``[#f_dittographia_0186]_``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``universumq;`` -> ``universumque`` (line 27).
+  - Standard abbreviation ``Reip.`` retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``pœnis`` / ``pœna`` / ``pœnæ`` / ``pœnarum`` / ``pœnam`` -> ``poenis`` / ``poena`` / ``poenae`` / ``poenarum`` / ``poenam``, ``fœminæ`` -> ``foeminae``).
+  - ``judicio`` / ``judicis`` -> ``iudicio`` / ``iudicis``, ``juvenis`` -> ``iuvenis``, ``ijs`` -> ``iis``, ``jus`` / ``jure`` -> ``ius`` / ``iure``, ``cujus`` -> ``cuius`` (line 30; note ``cuius`` on line 47 is already printed with ``i``).
+  - Preserved Keplerian spelling ``precium`` (line 34).
+  - Latin diacritics stripped (``cùm``, ``tantùm``, ``certè``, ``sæpè``, ``harmonicâ``, ``temerè``, ``quòd``, ``quàm``, ``perpetuâ``, ``natâ``, ``mulctâ``, ``posteà``, ``tertiò``, ``adeò``, ``causâ``, ``arithmeticè``, ``à``, ``hîc``, ``consceleratâ``).

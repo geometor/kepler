@@ -1,0 +1,33 @@
+Folio 0092 (Liber III, Page 2, Sig. A1v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0091.rst``): Liber III, Page 1 (sig. ``A1r``) — Liber III Title Page with Proclus epigraph.
+- **Current Folio** (``0092.rst``): Liber III, Page 2 (running header ``2   LIBER III.``, unsigned verso ``A1v``, catchword ``ducan-`` [misprint for ``decan-``]). Opens the **Liber III Prooemium** with a foliate woodcut drop-cap ``H``, explaining why Kepler adjusts the natural order of exposition—combining abstract harmonic proportions (third in the order of nature) with human song (fifth) before turning to celestial harmonies in Book V—and introducing his historical survey of ancient harmonic theories.
+- **Following Folio** (``0093.rst``): Liber III, Page 3 (sig. ``A2r``) — opens ``decantatione Melodiarum``, continuing ``quibus utimur hodie vulgo, in`` seamlessly across the page break.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 29–32 (anchored at ``commenti.`` via ``[#f_pythag_num]_``): ``Pythagori-ca philoſo-phia de vi numerorū.`` -> ``Pythagorica philosophia de vi numerorum.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Drop-Cap ``H``**: Square ornamental foliate-bordered woodcut initial ``H`` (5 lines tall) opening ``Hactenus Naturam rerum secuti``; not extracted into ``0092.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 26 prints ``proper ſublimitatem`` (compositor's omission of ``t`` for ``propter``); preserved verbatim and annotated via ``[#f_proper]_``.
+  - Bottom catchword prints ``ducan-`` (misprint for ``decan-``; folio ``0093`` opens ``decantatione``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``derogandū`` -> ``derogandum``, ``Modosq;`` -> ``Modosque`` (the semicolon belongs to the ``q;`` abbreviation, not punctuation), ``dicendumq;`` -> ``dicendumque``, marginal ``numerorū`` -> ``numerorum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``DE ORTV PROPORTIONVM HARMONICARVM, DEQVE`` -> ``DE ORTU PROPORTIONUM HARMONICARUM, DEQUE``, ``HActenus`` -> ``Hactenus``.
+  - ``j`` -> ``i`` (``Naturalj`` -> ``Naturali``, ``adjuvetur`` -> ``adiuvetur``, ``jam`` -> ``iam``, ``hujusmodj`` -> ``huiusmodi``, ``ſubjungeremus`` -> ``subiungeremus``, ``judicium`` -> ``iudicium``, ``conjungendus`` -> ``coniungendus``, ``Jam`` -> ``Iam``, ``auſpicarj`` -> ``auspicari``, ``commentj`` -> ``commenti``, ``ijs`` -> ``iis``, ``ijsdem`` -> ``iisdem``, ``differentijs`` -> ``differentiis``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized (``cœleſtium`` -> ``coelestium``, ``cœlorum`` -> ``coelorum``, ``præſcriptum`` -> ``praescriptum``); grave/circumflex accents stripped (``primùm``, ``rarò``, ``viâ``, ``diversâ``, ``à``, ``quotidiè``, ``ultimò``, ``verò``, ``cùm``, ``quàm``, ``ideò``, ``Naturâ``, ``vulgò``).
+- **Cross-Folio Continuity**: Ends mid-sentence ``quibus utimur hodie vulgo, in``; joins directly with ``decantatione Melodiarum`` on ``0093.rst``.

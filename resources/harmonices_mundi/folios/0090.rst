@@ -1,0 +1,28 @@
+:folio: 0090
+:page: 66
+:signature: H4v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/consectarium_29
+:title: Liber II Consectarium XXIX end & XXX — Finis Libri II (p. 66)
+:language: la
+:kind: body
+:status: ok
+
+*Quod si solam consideremus Planitiem, Ordo figurarum erit iste: 1. Hexagonus. 2. Tetragonus. 3. Trigonus. 4. Dodecagonus. 5. Stella ejus. 6. Octogonus. 7. Stella ejus. 8. Pentagonus. 9. Stella ejus. 10. Decagonus. 11. Stella ejus. 12. Icosigonus.*
+
+*Omnes aliae figurae sunt incongruae, proximus tamen congruentiae est Pentekaedecagonus, quia incipit congruere cum aliis in plano: at excluditur per XXIII. quo minus ut Icosigonus, cingi undique aequaliter possit. Post illum est figura 16 laterum & similes, quae plane non congruunt cum regularibus aliis: impediente magnitudine angulorum. At Heptagonus & similes longe alia ratione sunt incongruae figurae, quia nec toti anguli, nec partes angulorum aliquotae, propriae figurarum, cum aliis regularibus congruunt.*
+
+*Ita in tribus per se demonstrabilium classibus desinit congruentia, in Octogono, Dodecagono, Icosigono, in quarto spurio ne incepit quidem. Haec libro IV. in delectu Aspectuum suum usum habent.*
+
+.. unit-break:: harmonices_mundi/liber_ii/consectarium_30
+
+**XXX. CONSECTARIUM.**
+
+Ex his genuinum discrimen apparet inter demonstrationem & congruentiam figurarum causa latitudinis.
+
+*Nam 1. Demonstrationis propriae gradus ultra Octogonum, Decagonum Dodecagonum, in figuras duplorum laterum in infinitum excurrunt: Congruentia in Octogono, Icosigono, Dodecagono subsistit. 2. Pentagonus cum stella sua, causa demonstrationis & scientiae, est ignobilior Dodecagono: causa congruentiae in solido, est multo nobilior. 3. Octogonus ibi sequitur Pentagonum, hic antecedit. 4. Hekkaedecagonus ibi erat potiore loco, quam Icosigonus: & tamen illa est figura incongrua, haec congrua quadamtenus. 5. At in Pentekaedecagono pulchra est rei utriusque convenientia, analogiam servans eandem: quia inter demonstrationes nulla illi obvenit propria, sed accidentaria saltem; inter vero congruentias nulla consummata, sed aliqua saltem inchoata, nec totam figuram occupans. Haec infra libro III, in ortu & usu semitonii sunt notanda.*
+
+**FINIS LIBRI II.**
+
+*Sequitur liber III. novo & Alphabeti & Numeri foliorum initio: quia ab eo principium impressionis fuit factum.*

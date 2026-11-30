@@ -1,0 +1,28 @@
+:folio: 0123
+:page: 33
+:signature: E1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 33)
+:language: la
+:kind: body
+:status: ok
+
+4\. 6. quae 6. 9. non obstante quod cum ipsi termini, tum etiam excessus 2. & 3. inaequales sunt.
+
+In Harmonice similiter omnia intervalla vocum a chordis, quae sunt ejusdem proportionis, venientium, & censentur aequalia & scribuntur etiam nota numerica eadem ; quin etiam linearum intervallis aequalibus pinguntur in diagrammate: sic ut penitus obliviscamur ejus inaequalitatis, quae est inter excessus diversarum chordarum.
+
+Sequitur igitur, ut proportionis minoris, Intervalla minora dicamus, majoris Majora, sine respectu magnitudinis aut parvitatis respondentium utrinque terminorum.
+
+His igitur definitionum loco praemissis; nunc porro dispiciendum est de differentiis intervallorum. Hactenus quidem proportiones omnes, quas consonas esse demonstravimus, una aequalitatis excepta, pro totidem Intervallis itidem consonis sunt habendae : [#f_0123_m1]_ proportiones vero quas dissonas diximus, pro intervallis itidem dissonis. Cum vero inter dissona intervalla magna sit differentia: sic ut non tantum consona a Natura doceantur, & illius instinctu ab auditu probentur ; sed etiam alia minora Intervalla ab eodem sensu stabiliantur ; quae licet dissona sint, apta tamen sunt, per quae Cantus traducatur ; Harmonice Naturam secuta, nomen iis imponit Concinnorum, [#f_0123_m2]_ eaque distinguit ab Inconcinnis, quae nullius cantus ordinati tractum ingrediuntur ; Graece dicuntur ἐμμελῆ & ἐκμελῆ.
+
+Quod naturae ingenium in discrimine Concinnorum & Inconcinnorum cum viderent Veteres : quaerendum igitur existimarunt, quodnam esset commune omnibus Concinnis & Consonis minimum Elementum, ex quo secundum aliquem numerum sumpto ; quodlibet ex Consonis & Concinnis componeretur. Necesse enim videbatur existere aliquod tale minimum Intervallum, ut simplex ; & ortu prius ipsis Consonantiis, quae videbantur compositae ex tali minimo, utpote cum essent intervalla alia aliis majora.
+
+Atqui res longe aliter habet, quod multis exemplis doceri potest. Nam si specierum omnium Individua, quae magnitudine differunt, ex uno communi Minimo constant ; erit igitur una aliqua minima quantitas humanae speciei, ex cujusmodi pusionum certo aliquo numero, velut ex elementis, quilibet homo componatur, procerus ex multis, pumilus ex paucis. Non minus enim in harmonicis qualitas ista, Consonantia, informat chordarum proportionem, seu vocum intervallum, quam forma hominis molem illam materiae informat, quae hominis cute ambitur. Et cur obliti sunt Geometriae, in qua plurima sunt exempla omnis generis quantitatum incommensurabilium ; quarum definitio est, nulla penitus communi mensura, quae sit ex eodem genere quantitatum, tanquam aliquo compositionis Elemento quantitatis certae, communicare?
+
+Sic igitur tenendum est, Intervalla consona [#f_0123_m3]_ (praeterquam quorum unum est alterius Multiplex) esse, ut proportiones illas ipsas, incommensu-
+
+.. [#f_0123_m1] *Marginalis (1619, p. 33)*: Quid intervalla consona quid dissona?
+.. [#f_0123_m2] *Marginalis (1619, p. 33)*: Quid Intervalla concinna, quid Inconcinna, causa Nominis?
+.. [#f_0123_m3] *Marginalis (1619, p. 33)*: Intervalla Musica pleraque incommensurabilia.

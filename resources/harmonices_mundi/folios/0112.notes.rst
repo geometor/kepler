@@ -1,0 +1,33 @@
+Folio 0112 (Liber III, Page 22, Sig. C3v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0111.rst``): Liber III, Page 21 (sig. ``C3r``, catchword ``CAPVT``) — closes *Caput I* with the *Corollarium* table.
+- **Current Folio** (``0112.rst``): Liber III, Page 22 (running header ``22   De Proportionibus``, unsigned verso ``C3v``, catchword ``Nam``). Opens **CAPUT II.** (*De sectione Harmonica Chordae.*) explaining the necessity of organizing the infinite harmonic proportions into a musical scale via harmonic sections of a string, defines *sectio Harmonica*, *Medium* (``2. Pars Maior.``), and *Extrema* (``3. Tota`` and ``1. Pars Minor.``), compares the musical mean-and-extremes analogy with Euclid's divine proportion, and states the enunciation of **PROPOSITIO IX.** (bisection of a string into two equal parts is harmonic).
+- **Following Folio** (``0113.rst``): Liber III, Page 23 (sig. ``C4r``) — opens with the italicized proof of **PROPOSITIO IX.** (``*Nam quia partes aequales...*``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside *Definitio* lines 4–5 (anchored at ``extrema`` via ``[#f_0112_m1]_``): small rotated typographic schema with three vertical columns ``3. Tota``, ``2. Pars Major.``, ``1. Pars Minor.``; ``Med:`` placed beneath ``2. Pars Major.``, and a horizontal brace uniting ``3. Tota`` and ``1. Pars Minor.`` labeled ``Extrema`` beneath. (Omitted from secondary ``cap_02/la.rst``.)
+
+Graphics & Ornaments
+--------------------
+
+- None (only the marginal typographic brace schema noted above).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Paragraphing Restored Against Secondary Transcripts**:
+  - Paragraph 1 runs continuously from ``Hactenus Originem`` through ``perquirendum erit.`` (no paragraph break before ``Coagmentantur`` as introduced in ``cap_02/la.rst``).
+  - *Definitio* paragraph 1 runs continuously from ``Cum tota chorda`` through ``& Chorda tota.`` (no paragraph break before ``Medium vero`` as introduced in ``cap_02/la.rst``).
+- **Punctuation Normalization**:
+  - Paragraph 1, line 8 prints ``ex ijs extruendum.:`` (period before colon); normalized to ``extruendum:``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``eamq;`` -> ``eamque``, ``ijſdemq;`` -> ``iisdemque``, ``eæq;`` -> ``eaeque``, ``noſtrā`` -> ``nostram``, ``lignorumq;`` -> ``lignorumque``, ``deniq;`` -> ``denique``, ``Naturaliſſimaq;`` -> ``Naturalissimaque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``diſjectæ`` -> ``disiectae``, ``ijs`` -> ``iis``, ``cujus`` -> ``cuius``, ``hujus`` -> ``huius``, ``Major`` -> ``Maior``, ``Majorem`` -> ``Maiorem``), ``ſ`` -> ``s``, ``æ``/``œ`` -> ``ae``/``oe``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens **CAPUT II.** cleanly and closes with the enunciation of **PROPOSITIO IX.**; catchword ``Nam`` introduces its italicized proof on ``0113.rst``.

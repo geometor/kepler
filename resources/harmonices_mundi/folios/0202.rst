@@ -1,0 +1,25 @@
+:folio: 0202
+:page: 112 [impr. 108]
+:signature: O4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 112 [impr. 108])
+:language: la
+:kind: body
+:status: ok
+
+venire idoneam proportionem: quod quartum supra & formale principium erat harmoniae sensilis : ergo videri animam abesse posse, salva Essentia Harmoniae.
+
+Respondeo per inversionem; Idoneam invenire in sensilibus proportionem, [#f_faciat_inveniat]_ est detegere & agnoscere & in lucem proferre similitudinem illius proportionis in sensilibus, cum certo aliquo verissimae Harmoniae Archetypo, qui intus est in Anima. Quemadmodum igitur Athenienses virtutem aliquam invenerunt in Zenone, Prytanei sui jus in eo non invenerunt, sed illi contulerunt, quod Zeno sine Atheniensibus consequi non poterat: sic Anima ordinem & proportionem in sonis inque radiis invenit (etsi ne hanc quidem foris invenit, sed saltem terminos, ut dictum) at ut haec proportio sit harmonica, ipsa sui Archetypi collatione facit: quae harmonica dici non posset, nec vim ullam sortiretur in movendis animis, si hic Archetypus non esset. Satis igitur de Sensilibus Harmoniis.
+
+Jam enim transeundum nobis est ad puras & secretas Harmonias, [#f_harmonia_insensilis]_ alterum sc. divisionis nostrae membrum : illas nempe, quas jam modo statuimus Archetypos seu Paradigmata sensilium harmoniarum. Nam si Archetypi suam haberent subsistentiam extra Animam; fateor equidem, magno nos argumento privari, pro asserenda necessitate Animae, ad essentiam Harmoniae constituendam. Atqui extra Animam illos constituere, est oppositum in adjecto, ut audiemus.
+
+Verae enim & archetypicae Harmoniae, quae nulli speciei sensili confusa existit, principia sunt nihilominus divisa & numero plura. Cum enim & illa sit proportio, requirit igitur & ipsa suos terminos binos. Hi vero termini, [#f_ejus_termini]_ ut libris prioribus usurpavimus, sunt Circulus totus & Pars ejus vel partes, aliquota vel aliquotae, demonstrative rescisso arcu. Haec est specifica proportionis harmonicae differentia, qua non tantum harmonica proportio distinguitur a proportionibus aliis, sub eodem genere locatis, sed etiam pura & archetypica a sensilibus : nisi quatenus usu vulgi tritissimo, sola sonorum Congruitas, Harmonia dicitur. Nam in hoc ipso clarissimum apparet discrimen inter puram Harmoniam, & Harmoniam sensilem seu concretam ; quod in pura termini sunt ex mathematicis generibus, Circulo & Arcu, certo modo formatis: habet enim circulus suam formationem seu figurationem ex seipso, habet arcus ex Subtensa terminos, ex circulo figuram; in sensilibus vero Harmoniis non est opus hac speciali formatione, possunt enim esse vel rectae lineae, vel aliter figuratae quantitates sensiles ; dummodo sint hujus archetypicae suae Harmoniae fida exemplaria, in quantitate quaelibet sua : quantum quidem potest esse fidae imitationis in rebus sensilibus; quia quod in iis vero propinquum est, secundum magis & minus, id pro ipso vero recipitur. Hi sunt igitur termini Harmoniae archetypicae.
+
+Deinde, praeter terminos, rursum ut prius dictum in sensilibus, requiritur etiam Mens, [#f_mentem_requiri]_ comparans terminos, & dijudicans, num ii, nimirum arcus circuli, tales sint, quos de toto circulo rescindat latus aliquod figurae demonstrabilis. Itaque tria quodammodo sunt principia Harmo-
+
+.. [#f_faciat_inveniat] *Marginalis Kepleri (1619, p. 112 [impr. 108])*: Quatenus Anima faciat Harmonias & quatenus inveniat.
+.. [#f_harmonia_insensilis] *Marginalis Kepleri (1619, p. 112 [impr. 108])*: Quid sit Harmonia insensilis?
+.. [#f_ejus_termini] *Marginalis Kepleri (1619, p. 112 [impr. 108])*: Ejus termini.
+.. [#f_mentem_requiri] *Marginalis Kepleri (1619, p. 112 [impr. 108])*: Ad ESSE Harmoniae abstractae, Mentem requiri.

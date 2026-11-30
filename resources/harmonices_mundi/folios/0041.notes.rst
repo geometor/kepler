@@ -1,0 +1,34 @@
+Folio 0041 (Page 23, Sig. C4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0040.rst``): Page 22 — opens **Prop. XXXVI** enunciation ending ``in gradu scientiae octavo,`` (catchword ``singula``).
+- **Current Folio** (``0041.rst``): Page 23 (running header ``DEMONSTRATIONE. LIB. I.   23``, unsigned fourth leaf ``C4r``, catchword ``alte-``). Completes the enunciation of **Prop. XXXVI** and presents its full proof and right-column octagon/octagram woodcut: proving that the octagon side ``TQ`` is an *Elasson* (Euclid X.94), the octagram ``{8/3}`` side ``QS`` is a *Mizon* (Euclid X.57), and that ``TQS`` and ``ZS`` form a second *Mizon* / *Elasson* pair (Euclid X.39, X.76).
+- **Following Folio** (``0042.rst``): Page 24 — opens italic ``*alterius bigae...*`` completing **Prop. XXXVI** (and proving the octagon area is *Meson*, citing Clavius), followed by **Prop. XXXVII** and **Prop. XXXVIII**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Upper-right woodcut (beside Prop. XXXVI demonstration, ll. 4–13; reused on folio 0042 for Prop. XXXVII)**:
+  - **Geometry**: Circle centered at ``L`` containing the regular octagon ``VQTOXRSP`` (solid perimeter), the inscribed square ``OQPR`` (dashed perimeter), the horizontal diameter ``TS`` (dashed), the star octagram ``{8/3}`` ``VOSQXPTRV`` (solid internal star chords), and chord ``QS``.
+  - **Printed labels**: Exterior vertices clockwise from top: ``u`` (for ``V``), ``P``, ``S``, ``R``, ``X``, ``O``, ``T``, ``Q``. Interior labels: ``L`` (center on ``TS``), ``A`` (above ``TS`` on ``OQ``), ``M`` (below ``TS`` on ``OQ``, midpoint of ``OQ``), ``N`` (on ``PR`` above ``TS``), ``Z`` (on ``QS`` left of center), ``Y`` (on ``PT`` right of center).
+  - **Status**: Unextracted 1619 woodcut (no ``0041.g1.png`` / ``0041.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Print Readings & Emendations**:
+  - Line 8 prints ``Octo`` with a faintly inked/broken ``c`` (visually resembling ``O.to``); transcribed ``Octo``.
+  - Lines 19–20 print a line-break dittography ``potentiâ ip- / ipsius MQ``; cleaned to ``potentia ipsius MQ`` here.
+  - Line 38 prints ``hae latera SQ, QT`` (feminine ``hæ`` with neuter ``latera``, by attraction to *lineae*); preserved diplomatically as ``hae latera``.
+- **Expanded Abbreviations & Regularizations**:
+  - ``deniq;`` → ``denique`` (l. 2), ``Tertij`` → ``Tertii`` (l. 13), ``utraq;`` → ``utraque`` (l. 18), ``Itaq;`` → ``Itaque`` (l. 46).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``verò``, ``cùm``, ``Ergò``, ``solâ``, ``potentiâ``, ``quàm``, ``ergò``, ``à``, ``tantùm``, ``Primùm``, ``secundò``, ``Tertiò``).
+- **Cross-Folio Continuity**: Ends mid-sentence in italic ``*...fiant Elementa*`` (catchword ``alte-``), joining ``*alterius bigae...*`` on ``0042.rst``.

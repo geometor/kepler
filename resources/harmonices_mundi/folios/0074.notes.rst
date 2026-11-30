@@ -1,0 +1,42 @@
+Folio 0074 (Page 58, Sig. G4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0073.rst``): Page 57 (Sig. ``G4r``) — ends mid-word inside the Icosahedron proof of Prop. XXV at ``in medio Zona vel co-`` (catchword ``lumna``).
+- **Current Folio** (``0074.rst``): Page 58 (running header ``58   De Figurarum Harmon:``, unsigned verso ``G4v``, catchword ``drilate-``). Completes the geometric construction of the five Platonic solids (Icosahedron, Cube/Hexahedron, and Dodecahedron), displays the five woodcut diagrams of the solids inscribed in spheres (``0074.g1``, numbered ``1.``–``5.``), and opens Kepler's historical-philosophical exposition of the Pythagorean and Platonic "mundane figures" (*Figurae Mundanae*).
+- **Following Folios**: In the scanned archival copy, four tipped-in engraved copperplates with blank versos (``0075``–``0082``; content plates ``0076``, ``0078``, ``0079``, ``0081``) are bound immediately after p. 58 (although the binder's instruction on pp. 52/55 designated them for pp. 53–54). Continuous *Prop. XXV* prose resumes on **Page 59** (``0083.rst``, Sig. ``H1r``) with ``drilaterum dividens...`` (matching catchword ``drilate-`` on p. 58).
+
+Printed Marginalia (1619)
+-------------------------
+
+Four left-margin notes, all anchored as bottom RST footnotes (folio ``0074`` belongs wholly to ``prop_25``):
+
+- ``Pp. & hic / num. 4.`` (beside Icosahedron conclusion) → ``[#f_p58_pp]_``.
+- ``Q q & hic / num. 1.`` (beside Cube conclusion) → ``[#f_p58_qq]_``.
+- ``R r. & hic / num. 3.`` (beside Dodecahedron conclusion) → ``[#f_p58_rr]_``.
+- ``Figurae Mū- / danae.`` (beside ``Haec sunt illa corpora quinque``; expanded ``Mundanae.``) → ``[#f_p58_mundanae]_``.
+
+Graphics & Calibration
+----------------------
+
+- **Woodcut Plate Manifest** (``0074.json``): Cropped woodcut group ``0074.g1.png`` (``bbox: [272, 1424, 781, 1248]``) paired with calibrated ``.euclid-graphic`` vectorization ``0074.g1.svg``, embedded via ``.. container:: kepler-plate-pair``. Shows all five regular solids inscribed in circles: ``1.`` Cube, ``2.`` Tetrahedron, ``3.`` Dodecahedron, ``4.`` Icosahedron, ``5.`` Octahedron.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Dodecahedron paragraph prints ``quini alterutrius anguli plani extantes congruent in quinos reliquae hiatus`` (including ``plani`` and future indicative ``congruent``, whereas the prior draft dropped ``plani`` and printed ``congruunt``); restored verbatim from the 1619 scan.
+  - Line 18 (``quia tres Hexagonici per XVI``) shows a lightly inked/damaged ``p`` in ``per`` resembling ``ſer``; verified contextually as ``per XVI``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Line 2: ``undiq;`` → ``undique``.
+  - Line 5: ``hiantq;`` → ``hiantque``; line 8: ``suisq;`` → ``suisque``.
+  - Line 14: ``quinq;`` → ``quinque``; line 15: ``habetq;`` → ``habetque``, ``quinq;`` → ``quinque``.
+  - Line 24: ``quinq;`` → ``quinque``; line 28: ``affectionib⁹.`` → ``affectionibus.``; line 29: ``adumbrationē`` → ``adumbrationem``; margin ``Mūdanae`` → ``Mundanae``.
+- **1619 Orthography & Typography**:
+  - Line 20 (``Haec sunt illa corpora quinque, quae figuras mundanas appellare``) is set across the full measure in upright Roman as a visual bridge above the woodcuts before continuing immediately in italic beside the woodcuts; transcribed as a single continuous italic paragraph.
+  - Preserved diaereses in ``Icosaëdron``, ``Hexaëdron``, and ``Aërem``.
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßurgunt`` → ``assurgunt``), ``ij`` → ``ii`` (``alij`` → ``alii``, ``alijs`` → ``aliis``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ``/``œ`` → ``ae``/``oe``, and stripped early-modern grave/circumflex diacritics (``infrà``, ``suprà``, ``figurâ``, ``quàm``, ``ergò``, ``quòd``, ``quadratâ``, ``cùm``, ``vulgò``, ``à``, ``praecisè``).
+- **Cross-Folio Continuity & Assembly Ordering Note**:
+  - Opens mid-word ``*lumna fit`` (healing ``co-`` from ``0073.rst``) and ends mid-word ``est latens qua-*`` (catchword ``drilate-`` anticipating ``drilaterum`` on p. 59 / ``0083.rst``). Because tipped-in Copperplate IV (``0081.rst``) falls numerically between ``0074`` and ``0083``, ``assemble.py`` should emit text folios ``0073`` → ``0074`` → ``0083`` → ``0084`` before appending plate ``0081`` so ``qua-`` + ``drilaterum`` merges seamlessly.

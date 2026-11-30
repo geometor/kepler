@@ -1,0 +1,41 @@
+:folio: 0151
+:page: 61
+:signature: H3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_13
+:title: Liber III cap_13 (p. 61)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT XIII.
+===========
+
+Quid sit Cantus naturaliter Concinnus & aptus.
+----------------------------------------------
+
+Nihil dicemus de stridulo illo more canendi, quo solent uti Turcae & Ungari pro classico suo : brutorum potius animantum voces inconditas, quam humanam Naturam imitati.
+
+Videtur omnino primus author hausisse melodiam hujusmodi inconditam ab instrumento minus apte conformato, eamque consuetudine diuturna, cum ipsa instrumenti factura, transmisisse ad posteros, totamque gentem. Interfui Pragae precibus, quas Legati Turcici sacerdos horis statis ingeniculatus, terramque fronte crebro feriens, decantare solebat : apparuit facile, ipsum ex disciplina canere, exercitationemque & promptitudinem labore comparasse, nihil enim haesitavit ; at intervallis usus est miris, insolitis, concisis, abhorrentibus, ut nemo proprio naturae ductu & ex seipso ultro simile quid constanter unquam meditari posse videatur. Conabor aliquid proximum illi per nostras notas Musicas exprimere. [#f_0151_turc]_
+
+Concinnus igitur & humanarum aurium judicio aptus cantus est, qui exorsus a certo quodam sono : ab eo per intervalla concinna tendit ad sonos consonos & primo illi, & plerumque etiam inter se mutuo ; dissona cursim pervolitans intervalla, in consonis vero immorans, seu mensura temporis, Syllabarumque longitudine, seu crebro ad illos reditu, veluti duarum vocum inter se consonantiam affectans, unicae vocis traductione a loco uno Systematis ad alium. Exemplum.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0151.g1.png
+      :alt: Archival 1619 musical notation of Victimae paschali laudes (Harmonices Mundi Book III, p. 61, fol. 0151)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
+
+   .. picture:: 0151.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Victimae paschali laudes musical notation (Harmonices Mundi Book III, p. 61, fol. 0151)
+      :caption: Vectorisatio calibrata (0151.g1.svg): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
+
+Hic sonus initialis est in clavi *G*, cum qua in cantu molli concordant *b. c. d. g.* Excurrit igitur Cantus (primum flexu deorsum facto) ad clavem *c.* consonam, & transilit plane dissonum locum *A* ; fuisset autem idem, si attigisset ipsum, sed brevi mora ; tota vero series reliqua potissimum in locis *b. d. g.* intonat, sceleton octavae tale exprimens [#f_0151_sceleton]_, in *d.* creberrime rediens, post in *b.* in superius vero *g.* se interdum efferens, in haec omnia loca signanter : non sic in *a.*, vel in *f*, loca primo dissona : tandemque redit ad *G.* ibique finit.
+
+Circa traditam cantus definitionem multa veniunt nobis annotanda.
+
+I\. Partes Cantus, ex quibus vel omnibus vel aliquibus constat omnis Cantus, :person:`Euclides <euclid>` nominat has quatuor, Ἀγωγὴν, Τονὴν, Πεττείαν,
+
+.. [#f_0151_turc] *Nota diplomatica (1619, p. 61)*: Here the 1619 edition prints an unextracted full-width 5-line bass-clef musical staff with chromatic accidentals notating the Turkish chant Kepler heard in Prague.
+.. [#f_0151_sceleton] *Nota diplomatica (1619, p. 61)*: Wrapped to the right of these lines stands an unextracted 5-line bass-clef musical staff with flat signature displaying the four-note octave skeleton (*G – b – d – g*).

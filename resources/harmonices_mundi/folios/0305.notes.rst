@@ -1,0 +1,33 @@
+Folio 0305 (Page 213, Sig. Dd3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0304.rst``): Page 212 [impr. ``213``] (unsigned verso ``Dd2v``) — concludes **Liber V, Caput VII** cleanly at ``quadamtenus degustaret.`` with catchword ``CAP.``.
+- **Current Folio** (``0305.rst``): Page 213 (running header ``HARMONICIS LIB. V.   213``, unsigned recto ``Dd3r``, catchword ``CAP.``). Contains the entirety of **Liber V, Caput VIII** (*Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat ?*) on a single self-contained page: acknowledging that there are no literal voices or audible sounds in the heavens, Kepler nonetheless maps the four Renaissance vocal parts (as analyzed in Lib. III Cap. XVI) onto the six planets by five structural parallels—Saturn and Jupiter as Bass (*Bassus*), Mars as Tenor, Earth and Venus as Alto (*Altus*), and Mercury as Soprano (*Discantus*)—before turning to the causes of planetary eccentricities.
+- **Following Folio** (``0306.rst``): Page 214 (unsigned verso ``Dd3v``) — opens cleanly at the top with ``CAPUT IX.`` (*Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Display Drop-Cap ``E``**: Plain 2-line roman initial ``E`` opening ``Etsi haec sunt vocabula``.
+- **Centered Tailpiece & Fleuron**: The closing three lines (*plusquam Diapason ... nunc Eccentricitatum causas.*) taper to a centered inverted pyramid above a small parenthesized typographic fleuron ornament ``( ❦ )`` (not extracted into ``0305.json``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Primary Witness Restoration (1619 Print vs. Secondary Editions)**:
+  - Line 21 clearly prints ``nec scio an non juxta procuratum`` (contrasting with ``nescio tamen`` on line 10; merged to ``nescio`` in secondary editions); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``cōgruentia`` -> ``congruentia`` (line 10).
+- **Orthographic & Typographic Regularizations**:
+  - Display ``CAPVT VIII.`` -> ``CAPUT VIII.``.
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``concordantijs`` -> ``concordantiis``, ``proprijs`` -> ``propriis``, ``anguſtijs`` -> ``angustiis``, ``neceſſarijs`` -> ``necessariis``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``cùm``, ``ſolùm``, ``priùs``, ``à``, ``poſteà``, ``quodammodò``, ``certè``, ``juxtà``, ``merè``, ``quòd``, ``quòdque``, ``penè``, ``multò``, ``modeſtè``, ``plùs``, ``quàm``, ``pluſquàm``, ``ſanè``).
+  - Preserved Kepler's single-paragraph layout and distinction between spaced ``plus quam`` (line 36) and solid ``plusquam`` (line 37) verbatim.
+- **Cross-Folio Boundary**: Completely self-contained chapter folio — opens cleanly with ``CAPUT VIII.`` and closes cleanly with ``nunc Eccentricitatum causas.`` (catchword ``CAP.`` introducing ``CAPUT IX.`` on ``0306.rst``).

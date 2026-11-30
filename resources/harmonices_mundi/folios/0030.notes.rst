@@ -1,0 +1,35 @@
+Folio 0030 (Page 12, Sig. b2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0029.rst``): Page 11 (sig. ``b2r``, catchword ``Hic``) — opens Definitio XVIII (Sixth Degree).
+- **Current Folio** (``0030.rst``): Page 12 (running header ``12   De Figurarum Harmon:``, unsigned verso ``b2v``, catchword ``per de-``). Closes **Definitio XVIII** (measuring the common rectangle by the diameter's square), then presents **Definitio XIX** (Seventh Degree: both sum of squares and common rectangle are *Meson*, citing Euclid X.29; ``.. unit-break:: harmonices_mundi/liber_i/def_19``), **Definitio XX** (Eighth Degree: singular lines formed by composition or subtraction of two terms from the preceding pairs, introducing the term *Epharmozusa*; ``.. unit-break:: harmonices_mundi/liber_i/def_20``), and opens **Propositio XXI** (composition of length-commensurable lines produces no new species; ``.. unit-break:: harmonices_mundi/liber_i/prop_21``).
+- **Following Folio** (``0031.rst``): Page 13 (sig. ``b3r``) — opens ``per definitiones ante 20. decimi Eucl.``, completing the italic proof of Propositio XXI.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_19`` before ``XIX. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_20`` before ``XX. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_21`` before ``XXI. Propositio.``.
+- **1619 Printer's Slips Preserved & Noted**:
+  - Def. XX line 8 prints ``unuſcujuſque`` (missing ``i`` for ``uniuscuiusque``); preserved diplomatically as ``unuscuiusque``.
+  - Prop. XXI final line prints ``Atqui qua Effabili commensuratur`` (missing ``e`` in ``quae``); preserved diplomatically as ``qua``.
+- **Display Initials, Abbreviations & Orthography**:
+  - Two-line Roman initials ``S`` + ``Eptimus``, ``E`` + ``Rgo``, ``S`` + ``Ciendum`` normalized to ``Septimus``, ``Ergo``, ``Sciendum``.
+  - Standard abbreviations ``sc:`` / ``sc.`` (*scilicet*) and ``Eucl.`` preserved verbatim.
+  - ``juncta`` -> ``iuncta``, ``ejus`` -> ``eius``, ``ijs`` -> ``iis``; long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``ſolùm``, ``cùm``, ``potentiâ ſolâ``, ``verè``, ``potiſſimùm``, ``ſociâ``, ``hîc``).
+- **Cross-Folio Boundary**: Ends Prop. XXI's italic proof mid-sentence at the colon ``Effabilis est:`` (catchword ``per de-``), continuing into ``per definitiones ante 20. decimi Eucl.`` on ``0031.rst``.

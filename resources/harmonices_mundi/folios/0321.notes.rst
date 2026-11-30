@@ -1,0 +1,33 @@
+Folio 0321 (Page 229 [impr. 226], Sig. Ff3r) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0320.rst``): Page 228 [impr. 225] (sig. ``Ff2v``, catchword ``XXXIII. Pro-``) — ends *XXXII. Propositio.*
+- **Current Folio** (``0321.rst``): Page 229 (misprinted ``226`` in the 1619 edition; running header ``HARMONICIS LIB. V.   226``, signed ``Ff 3`` = ``Ff3r``, catchword ``XXXVI. Pro-``). Proves **XXXIII. Propositio.** (the *Durum* genus belongs properly to aphelion motions and *Molle* to perihelion motions), **XXXIV. Propositio.** (*Durum* belongs more naturally to the higher of two compared planets, *Molle* to the lower), and **XXXV. Propositio.** (Saturn and Earth naturally embrace *Durum*, while Jupiter and Venus embrace *Molle*).
+- **Following Folio** (``0322.rst``): Page 230 (sig. ``Ff3v``) — opens with **XXXVI Propositio**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside *XXXIII. Propositio.* heading: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``D``, ``D``, ``S`` open *XXXIII–XXXV*.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Misprinted Page Number (1619 Print)**:
+  - Running header misprints page number ``226`` instead of ``229`` (following p. 228 misprinted ``225``; pagination resumes properly at ``230`` on the verso ``0322.rst``); folio metadata records ``229 [impr. 226]``.
+- **1619 Readings Verified Against Scan**:
+  - Preserved ``per XX & XXIV.`` (no period after ``XX``), diaeresis in ``coëunt.`` (distinguishing disyllabic ``o-e`` from ligature ``oe``), Roman ``Jupiter`` in *XXXV* statement alongside italic ``Iam``, ``Iovem``, ``Iovi`` in the proof.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``uſq;`` -> ``usque``, ``prolixioremq;`` -> ``prolixioremque``, ``utrumq;`` -> ``utrumque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``DVrum`` -> ``Durum`` (2x), ``SAturnus`` -> ``Saturnus``; consonantal ``U`` in ``Ue-nus`` -> ``Venus``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``aphelijs`` -> ``apheliis`` 2x, ``perihelijs`` -> ``periheliis`` 3x, ``aphelij`` -> ``aphelii``, ``proprij`` -> ``proprii``), and Latin grave/circumflex diacritics (``tantùm``, ``cùm``, ``verò``, ``familiariùs``, ``Ergò``, ``primò``, ``eâdem``, ``quàm``, ``propriè``, ``ergò``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **XXXIII. Propositio.** and ends cleanly at the end of **XXXV. Propositio.** (catchword ``XXXVI. Pro-``).

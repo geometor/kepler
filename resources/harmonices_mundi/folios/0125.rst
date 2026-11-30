@@ -1,0 +1,49 @@
+:folio: 0125
+:page: 35
+:signature: E2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 35)
+:language: la
+:kind: body
+:status: ok
+
+bet igitur Intervallum causas aut Elementa consonantiae suae a partibus veluti principiis ; sicut quantitates commensurabiles accrescunt multiplicatione communis mensurae, & cum hac mensura sub uno & eodem genere consistunt : sed e contrario, quae veteres pro principiis habuere consonantiarum (Tonos puta & semitonia & dieses) ea ex Consonantiis ut principiis suis genuinis oriuntur.
+
+Etsi enim Consona haec constant ex illis Concinnis non Consonis, (si non ex uno aliquo communi, saltem ex pluribus inter se diversimode compositis) id tamen non referendum est ad ipsam Intervalli consonantiam. [#f_0125_m1]_ Si enim Concinna conciliarent intervallo majori, ex se composito, suam consonantiam ; semper hoc fieret in quacunque concinnorum multiplicatione, & tanto melior esset consonantia, quanto plura in intervallo concinna ; Id vero falsum est, nam ut infra audiemus, duo toni compositi consonantiam faciunt, tres compositi dissonans intervallum constituunt.
+
+Quod autem consonum in Concinna dissona solvi potest, ut sequetur; id illi consono per se considerato plane est accidentarium: fitque tantummodo, quatenus inter se comparantur plura consona, quodlibet ex suis ortum principiis.
+
+Concinna igitur intervalla definiuntur esse, [#f_0125_m2]_ omnes consonorum duplo intervallo minorum, differentiae : nec alia Concinna recipit naturalis facultas auditus, quam quae ex hac subtractione oriuntur : ut ita consona intervalla habeant ortum ex Geometria & figuris demonstrabilibus: Concinna vero ex ipsis consonis, sintque concinna in ordine ad consona, quemadmodum in Geometria Apotomae (lineae ineffabiles) sunt ad effabiles potentia; quia etiam illae definiuntur subtractione lineae Effabilis ab Effabili linea.
+
+Porro comparationis seu abstractionis Methodus alia est generalis seu arithmetica, alia specialis, Harmonices propria. Arithmetice quidem [#f_0125_m3]_ eliguntur Consona minora duplo, quorum unum non sit alterius pars talis, quam designaverit aliqua Medietas harmonica cap: superioris.
+
+Intersunt ergo
+
+.. list-table:: In notis, ex anticipato
+   :header-rows: 1
+   :widths: 55 45
+
+   * - Inter consona ista.
+     - Concinna haec.
+   * - 2/3 & 3/4
+     - 8/9
+   * - 2/3 & 3/5
+     - 9/10
+   * - 2/3 & 5/8
+     - 15/16
+   * - 3/4 & 4/5
+     - 15/16
+   * - 3/4 & 5/6
+     - 9/10
+   * - 4/5 & 5/6
+     - 24/25
+   * - 3/5 & 5/8
+     - 24/25
+
+Harmonica comparatio Consonorum intervallorum respicit ortum eorum, & quam quodlibet ex ortu suo sortiatur altitudinem. Nam per omnes proportionum comparandarum terminos majores unus & idem circulus Totus repraesentatur, eique analoga chorda integra ; communis omnibus sectionibus Har-
+
+.. [#f_0125_m1] *Marginalis (1619, p. 35)*: Speciem Consoni ut tale non oriri ex numero concinnorum ut partium.
+.. [#f_0125_m2] *Marginalis (1619, p. 35)*: Definitio Intervalli Concinni.
+.. [#f_0125_m3] *Marginalis (1619, p. 35)*: Ortus Concinnorum ex consonis.

@@ -1,0 +1,22 @@
+:folio: 0168
+:page: 78
+:signature: K3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_15
+:title: Liber III cap_15 (p. 78)
+:language: la
+:kind: body
+:status: ok
+
+Nunc eundem semitonii situm contemplemur etiam respectu Tonorum promiscue omnium : ubi attemperabo orationem, ut hactenus etiam, ad Tonos vulgares, uti eos ex meis principiis distinxi. Nam de reliquis X. speciebus Octavae, quas addidi comparationis causa, an Toni dici mereantur, Musicorum erit judicium.
+
+Saepe dictum, naturaliter quidem, ex concinnis intervallis majora, sibi postulare locum imum dari, ut magna magnis associentur. Nam & soni graves, qui sunt itidem infra, magnitudine aliqua, id est, longis chordis determinantur, acuti brevibus : seu quod idem est, sonus gravis magno & tardo motu editur, acutus parvo & celeri. Naturalis igitur series est, cum in Tetrachordo perfecto, primo loco est Tonus major, secundo Minor, tertio & supremo Semitonium. Atqui cum omnia secundum naturam habent, laeti sumus : Laeti ergo Toni sunt, qui Tetrachordum inferius sic divisum habent : habent autem Septimus & Octavus ; quos mira inconstantia nunc, Phrygios, nunc, Mixolydios a veteribus appellatos, putant : quanquam ego magis inclino, ut Lydios potius Veteribus dictos credam ; quia testantur de suo Lydio, quod impleat animos furore divino, id est alacritate & spiritibus militaribus ; quales sunt nostri, Septimus & Octavus.
+
+Cum igitur eversa est ratio, ut imo loco sit Semitonium ; quod fit in Tertio & Quarto Ecclesiasticis, qui Phrygii veteribus : verso naturae ordine, querulum, fractum, & lamentabile quippiam sonari consentaneum est. At cum Semitonium est loco medio, medius est affectus tranquillitatis, humanitatis, jucunditatis ex colloquiis & narrationibus : quibus apti Primus & Secundus, generis sc. mollis & foeminini ; quos Dorios olim dictos putant. Dorium sane sic describit Vincentius Galilaeus, quod sit Natura stabilis, quietus, sine violentia, aptus ad gravitatem & severitatem : quod de duobus hisce secundum magis & minus verum est. Nam semper molliores oportet esse Tonos pari numero dictos ; quippe plagales suis authentis, ab impari denominatis, ex causa quae paulo antea No. IV. allata fuit. Itaque etiam Galilaeus Plagium Primi facit languidum flebilem meticulosum ; motum enim versus gravia languoris, versus acuta vigoris esse. Etsi malim ego & temperare ista Epitheta, & causam distinguere. Non est enim Doriorum proprietas languor, fletus, & metus sed in genere excursuum ad gravia & descensus crebri infra radicem.
+
+IX\. Hactenus de situ semitonii ; nec dum tamen omnibus Tonis suas assignavimus proprietates. Sequitur igitur ut etiam de consonantiis imperfectis & adulterinis dicamus, quibus articulantur sceleta octavarum. Et primum quidem illarum veluti essentia erit inspicienda, postea locatio in Systemate.
+
+Cum igitur naturalis & primaeva est systematis Octavae dispositio, in qua cum ima chorda perfecte consonat tertia, quarta, quinta & sexta : Tonus talis omnia illa in animo ciet, quae habent secundum naturam, mollis quidem passiones, durus actiones, vel affectus iis aptos. Haec proprietas competit Primo & Octavo ex *G* surgentibus : quo nomine non injuria Galilaeus affirmaverit Octavum cum primo coincidere : intellige tamen, servata cuique sexus seu generis proprietate. Ita duplici nomine Septimus & Octavus caeteris praestant, tam ob situm semitonii, quam etiam ob perfectionem. [#f_0168_perfectionem]_
+
+.. [#f_0168_perfectionem] *Nota diplomatica (1619, p. 78)*: The final line runs flush to the right margin as ``ob p̄fectionē`` without a printed period before the indented new paragraph ``E contrario,`` on p. 79 (fol. ``0169``); terminal period supplied here to preserve the paragraph boundary.

@@ -1,0 +1,37 @@
+Folio 0156 (Page 66, Sig. I1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0155.rst``): Page 65 (sig. ``I1r``, catchword ``cavent-``) — closes Caput XIII section VI up to ``dissonis potissimum reservant :``.
+- **Current Folio** (``0156.rst``): Page 66 (running header ``66   DE PROPORTIONIBUS``, unsigned verso ``I1v``, catchword ``ralis``). Concludes **Liber III, Caput XIII** in three lines, then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_14`` and opens **Liber III, Caput XIV** (*De Modis Melodiarum, quas Tonos vocant.*), clarifying that *Modi* here denote musical modes/tones (*Τρόπους & ἤθη*) rather than mensural proportions, aligning with :person:`Ptolemy <ptolemy>` (over against Vincenzo Galilei's summary of pitch-only theorists) in identifying modes with legitimate species of the octave differentiated by three principles: *Genus*, *Sequela Concinnorum*, and *Articulatio sceleti*.
+- **Following Folio** (``0157.rst``): Page 67 (sig. ``I2r``) — opens ``ralis diversa,``, healing ``natu-`` from ``0156.rst`` into ``naturalis`` and presenting the ``12 x 12`` *Rete intervallorum* matrix (``0157.g1``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (the faint reverse bleed-through visible in the upper-left margin is ``CAP. XIII.`` from p. 65).
+
+Graphics & Ornaments
+--------------------
+
+- **Display Opening Line**: The first line of Caput XIV (``De modis dicturus primum hodiernos admoneo``) is set in larger Roman display type below the centered chapter title.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Break**:
+  - ``.. unit-break:: harmonices_mundi/liber_iii/cap_14`` inserted directly before ``CAPUT XIV.`` and ``De Modis Melodiarum, quas Tonos vocant.``.
+- **Person Tagging Note**:
+  - Tagged :person:`Ptolemaeum <ptolemy>` and :person:`Ptolemaeo <ptolemy>` against ``persons.json``.
+  - ``Vincentium Galilaeum`` / ``Vincentius Galilaeus`` (Vincenzo Galilei, 1520–1591) is left untagged rather than mis-linked to ``galileo`` (Galileo Galilei, 1564–1642).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``caventq;`` -> ``caventque``, ``pleriq;`` -> ``plerique``, ``pleraſq;`` -> ``plerasque``, ``quorumcunq;`` -> ``quorumcunque``, ``neq;`` -> ``neque``, ``itaq;`` -> ``itaque``, ``dicoq;`` -> ``dicoque``, ``interq;`` -> ``interque``, ``utroq;`` -> ``utroque``.
+  - ``q̄c-quàm`` -> ``quicquam``, ``ſpecierū`` -> ``specierum``, ``Diapaſō`` -> ``Diapason``.
+  - Standard abbreviation ``ſc:`` preserved as ``sc:``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Vocalic ``V`` -> ``U``: ``CAPVT`` -> ``CAPUT``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``tibijs`` -> ``tibiis``, ``comœdijs`` -> ``comoediis``, ``ijs`` -> ``iis``, ``differentijs`` -> ``differentiis``, ``Semitonij`` -> ``Semitonii``, ``Conſonantijs`` -> ``Consonantiis``); Latin grave/circumflex diacritics stripped (``quàm``, ``acutè``, ``fortè``, ``præterquàm``, ``cùm``, ``dixêre``, ``à``, ``verò``, ``quòd``, ``altiùs``, ``profundiùs``, ``ipſâ``, ``Primùm``, ``Naturâ``).
+  - Polytonic Greek ``Τρόπους & ἤθη`` preserved verbatim (1619 prints ``Τρόπȣς`` with the standard Renaissance ``ου`` ligature).
+- **Cross-Folio Boundary**: Opens with ``caventque`` (continuing ``reservant :`` from ``0155.rst``) and ends with the cross-page hyphenated word ``Loca Systematis natu-`` (catchword ``ralis``), preserved so ``folio_assemble.py`` heals ``natu-`` + ``ralis`` -> ``naturalis`` across ``0156`` -> ``0157``.

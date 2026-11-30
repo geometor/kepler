@@ -1,0 +1,40 @@
+Folio 0254 (Page 164, Sig. X2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0253.rst``): Page 163 (sig. ``X2r``, catchword ``cujus-``) — ends mid-word ``(quorum unius-``.
+- **Current Folio** (``0254.rst``): Page 164 (running header ``164   DE CONFIGURATIONIBUS``, unsigned verso ``X2v``, catchword ``etiam``). Completes the account of the Earth-soul's perpetual internal concoction (producing minerals like arsenic from subterranean fumes, river springs from condensed warm vapor, and daily breathable air from exhaled mist, augmented periodically by aspectual rains); answers the objection of continuous equatorial summer rains in Africa and Peru by showing that solar heat (a natural cause) and planetary aspects (a rational cause) concur alongside regional sublunary moisture; and begins the evidence for the Earth-soul's Zodiacal characterization. Ends mid-sentence ``totaque adeo sphaera, fixarum, illud``.
+- **Following Folio** (``0255.rst``): Page 165 (sig. ``X3r``) — opens ``etiam confirmat: quod magno temporum omnium consensu constat``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside line 2 (anchored at ``tres hi circuli`` via ``[#f_0254_m1]_``): ``Fol 141. 143`` (no period after ``Fol`` or ``143`` in 1619).
+- Left margin, beside lines 4–6 (anchored at ``per Aspectus sui`` via ``[#f_0254_m2]_``): ``Animæ Ter ræ munia perpetua.`` -> ``Animae Terrae munia perpetua.``
+- Left margin, beside lines 7–8 (anchored at ``metallicarum`` via ``[#f_0254_m3]_``): ``Fol 130. 131. 132.`` (no period after ``Fol`` in 1619).
+- Left margin, beside lines 13–15 (anchored before ``sed ad certos dies`` via ``[#f_0254_m4]_``): ``Cur exce-dentia per Aſpectus.`` -> ``Cur excedentia per Aspectus.``
+- Left margin, beside lines 19–22 (anchored at ``aestatem`` via ``[#f_0254_m5]_``): ``Solem etiā citra Aſpe-ctus ciere vapores.`` -> ``Solem etiam citra Aspectus ciere vapores.``
+- Left margin, beside lines 30–31 (anchored at ``imbribus`` via ``[#f_0254_m6]_``): ``Vt augean-tur flumina`` -> ``Ut augeantur flumina`` (no terminal period in 1619).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 1 begins mid-word ``cujuſque`` (healing ``unius-`` from p. 163 / fol. ``0253`` as ``uniuscujusque``).
+  - Line 27 prints ``plerunque`` (with ``n``), whereas line 38 prints ``plerumq;`` (expanded to ``plerumque``, with ``m``; the earlier draft leveled line 38 to ``plerunque``); both 1619 spellings preserved verbatim.
+  - Line 47 prints a comma inside ``ſphærâ, fixarum,``; preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``p̄`` -> ``per`` (line 10, ``per noctem``), ``imbrib⁹`` -> ``imbribus`` (line 35), ``plerumq;`` -> ``plerumque`` (line 38).
+  - Margin: ``etiā`` -> ``etiam``.
+  - Standard scholarly abbreviation retained: ``sc.`` (*scilicet*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ſolitarij`` -> ``solitarii``, ``alijs`` -> ``aliis``, ``ijs`` -> ``iis``), initial ``Vt`` -> ``Ut`` (margin), diaeresis ``aër`` -> ``aer``, and Latin grave/circumflex diacritics (``causâ``, ``inſigniùs``, ``à``, ``verò``, ``forâs``, ``quotidiè``, ``emiſsâ``, ``quàm``, ``adeò``, ``certè``, ``cùm``, ``potiſſimâ``, ``totâque``, ``ſphærâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``cujusque`` (healing ``unius-`` from ``0253.rst`` as ``uniuscujusque``) and ends mid-sentence ``totaque adeo sphaera, fixarum, illud`` (catchword ``etiam``), continuing into ``etiam confirmat:`` on ``0255.rst``.

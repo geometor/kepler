@@ -1,0 +1,36 @@
+Folio 0317 (Page 225, Sig. Ff1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0316.rst``): Page 224 (sig. ``Ee4v``, catchword ``XXVI. Pro-``) — ends *XXV. Propositio.*
+- **Current Folio** (``0317.rst``): Page 225 (running header ``HARMONICIS LIBER V.   225``, signed ``Ff`` = ``Ff1r``, catchword ``quippe``). Proves **XXVI. Propositio.** (deriving the exact proper motion-ratios of the two genus-changing planets by reducing the double diesis ``576:625`` and single diesis ``24:25`` equally by one syntonic comma ``80:81``, yielding ``2916:3125 ≈ 14:15`` for the upper planet and ``243:250 ≈ 35:36`` for the lower) and opens Kepler's philosophical defense of why the Creator attended even to such fine sub-concinnous proportions.
+- **Following Folio** (``0318.rst``): Page 226 (sig. ``Ff1v``) — opens ``quippe in proportionibus,`` concluding the scholium and presenting *XXVII*, *XXIIX*, and *XXIX. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside *XXVI. Propositio.* heading: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``P`` opens *XXVI. Propositio.*)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - All ratios verified against the 1619 scan: ``576. 625.``, ``12. 13.``, ``15. 16.``, ``80. 81.``, ``24. 25.``, ``125. 128.``, ``42. 43.``, ``9. 10.``, ``15. 16,``, ``12, 13.`` (comma between ``12`` and ``13``), ``2916. 3125.``, ``14. 15.``, ``243. 250,``, ``35. 36.``.
+  - Preserved abbreviations ``sc.`` (lines 7 and 36) and ``h. e.`` (line 17); preserved transliterated Greek genitive plural ``Diesion,`` (line 39); preserved omitted punctuation after ``intervalla`` (line 31).
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 13 prints ``nequeunt esse Harmonica,`` (for ``Harmonicae,`` agreeing with ``propriae``); preserved verbatim and annotated via ``[#f_0317_n1]_``.
+  - Line 27 prints ``nullum aliud intervallam`` (foul-case ``a`` for ``u`` in ``intervallum``); preserved verbatim and annotated via ``[#f_0317_n2]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``extremorũ`` -> ``extremorum``, ``Semitoniũ`` -> ``Semitonium``, ``intervallorũ`` -> ``intervallorum``, ``põderoſiores`` -> ``ponderosiores``.
+  - ``utrumq;`` -> ``utrumque``, ``utriuſq;`` -> ``utriusque``, ``utroq;`` -> ``utroque`` (2x), ``p̄`` -> ``pro`` (line 33).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``PLanetarum`` -> ``Planetarum``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``proprijs`` -> ``propriis``, ``Semitonij`` -> ``Semitonii`` 2x), and Latin grave/circumflex diacritics (``ferè``, ``verò``, ``quàm``, ``unâ``, ``tantùm``, ``Cùm``, ``à``, ``tantò``, ``Porrò``, ``planetâ``, ``potiùs``, ``variè``, ``Contrà``, ``quodammodò``, ``proximè``, ``quòd``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **XXVI. Propositio.** and ends mid-sentence ``Natura Harmonices non tulit,`` (catchword ``quippe``, continuing ``quippe in proportionibus,`` on p. 226 / ``0318.rst``).

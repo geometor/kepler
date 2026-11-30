@@ -1,0 +1,141 @@
+:folio: 0332
+:page: 240
+:signature: Gg4v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 240)
+:language: la
+:kind: body
+:status: ok
+
+*ris; sic 1000 000 000 ad novam dimensionem. Ita quinque solis radicibus cubicis transigi poterit negocium, singulis illis cum unico Telluris numero comparatis.*
+
+.. list-table::
+   :header-rows: 1
+
+   * - Planeta
+     - Numeri ex motibus mediis in dimensione Pristina,
+     - Numeri ex motibus mediis in dimensione Nova eversa inter cubos quaerenda.
+     - Numeri proportionis orbium inter quadratos inventi.
+     - Semidiametri ut Supra.
+     - Eccentricitas In dimensione Propria ut supra.
+     - Eccentricitas In dimensione Communi
+     - Intervalla extrema emergentia. Aphelia.
+     - Intervalla extrema emergentia. Perihelia.
+   * - ♄.
+     - 156917.
+     - 29539960.
+     - 9556.
+     - 85.
+     - 5.
+     - 562
+     - 10118.
+     - 8994
+   * - ♃.
+     - 390263.
+     - 11877400.
+     - 5206.
+     - 85222.
+     - 4222.
+     - 258
+     - 5464.
+     - 4948
+   * - T. [#f_0332_n1]_
+     - 2467584.
+     - 1878483.
+     - 1523.
+     - 55.
+     - 5.
+     - 138
+     - 1661.
+     - 1384
+   * - ♂. [#f_0332_n1]_
+     - 4635322.
+     - 1000000.
+     - 1000.
+     - 95178.
+     - 1647.
+     - 17
+     - 1017.
+     - 983
+   * - ♀.
+     - 7571328.
+     - 612220.
+     - 721.
+     - 99295.
+     - 705.
+     - 5
+     - 726.
+     - 716
+   * - ☿.
+     - 18864680.
+     - 245714.
+     - 392.
+     - 80625.
+     - 17375.
+     - 85
+     - 476.
+     - 308
+
+*Apparet igitur in ultima serie, quales prodeant Numeri, quibus convergentia binorum exprimuntur intervalla: qui omnes valde prope accedunt ad illa intervalla, quae inveni ex observationibus Braheanis. In solo Mercurio parvula est differentia. Nam Astronomia videtur ei dare intervalla haec 470. 388. 306. omnia breviora. Causa dissidii vel in Observationum paucitatem conjicienda videtur, vel in Eccentricitatis magnitudinem. Vide cap. III. Sed ad finem calculi propero.*
+
+*Iam enim facile est, comparare proportionem orbium figuralium cum proportione intervallorum convergentium.*
+
+.. list-table::
+   :header-rows: 1
+
+   * - Nam si Semidiameter orbis figurae circumscripti quae est communiter 100000,
+     - fiat
+     - Tunc Semidr inscripti ex
+     - pro / fiet
+     - Cum sit intervallum ex Harmoniis.
+   * - In Cubo
+     - 8994. ♄
+     - 57735
+     - 5194.
+     - Medium ♃. 5206.
+   * - In Tetraedro
+     - 4948. ♃
+     - 33333
+     - 1649.
+     - aphelium ♂. 1661.
+   * - In Dodecaedro
+     - 1384. ♂
+     - 79465
+     - 1100.
+     - aphelium T. 1018.
+   * - In Icosiedro
+     - 983. T.
+     - 79465
+     - 781.
+     - aphelium ♀. 726.
+   * - In Echino
+     - 1384 ♂
+     - 52573
+     - 728.
+     - aphelium ☿. [#f_0332_n2]_ 726.
+   * - In Octaedro
+     - 716. ♀
+     - 57735
+     - 413.
+     - medium ☿. 392.
+   * - In Quadraro [#f_0332_n3]_ Octaedri
+     - 716. ♀
+     - 70711
+     - 506.
+     - aphelium ☿. 476.
+   * - vel
+     - 476. ☿
+     - 70711
+     - 336.
+     - perihelium ☿. 308.
+
+*Paulo sc. infra medium Iovis descendunt plana Cubica; non plane ad ipsum Medium Mercurii, plana Octaedrica; paulo infra summum Martis, Tetraedrica; non plane ad ipsum summum Veneris, latera Echini: longe vero ab aphelio Telluris deficiunt plana Dodecaedri; longe etiam, & fere proportionaliter ab aphelio Veneris, plana Icosiedri: Octaedri denique quadratum plane ineptum est; nec injuria; nam quid plana figura inter solidas? Vides igitur si planetarum intervalla deducantur ex proportionibus Harmonicis motuum, hactenus demonstratis; necesse esse ut illa tanta evadant, quanta hae patiuntur, non vero, quanta requirerent leges inscriptionis liberae, prop. XLV. praescriptae: quia hic κόσμος γεωμετρικὸς inscriptionis perfectae, non erat amplius juxta illum alterum κόσμον ἁρμονικὸν ἐνδεχόμενος,* [#f_0332_n4]_ *ut Galeni verbis utar, ex hujus libri V. frontispicio desumptis. Tantum ad dilucidationem propositionis praescriptae, ipso numerorum calculo demonstrandum fuit.*
+
+Non dissimulo, si Harmoniam convergentium Veneris & Mercurii augeam propria proportione motuum Veneris, eademque, ut consequitur, minuam propriam Mercurii; tunc prodire mihi per hanc methodum, intervalla Mercurii & Solis ista, 469. 388. 307. quae valde praecise re-
+
+.. [#f_0332_n1] *Nota diplomatica (1619, p. 240)*: In Table 1, the 1619 Linz printer inadvertently transposed the planetary symbols of rows 3 and 4, printing ``T.`` beside Mars's data (``2467584. ... 1661. 1384``) and ``♂.`` beside Earth's data (``4635322. ... 1017. 983``); preserved verbatim.
+.. [#f_0332_n2] *Nota diplomatica (1619, p. 240)*: In Table 2 (``In Echino`` row), the 1619 Linz printer set ``☿. 726.`` instead of ``♀. 726.`` (Venus's aphelion, confirmed by the immediately following prose ``non plane ad ipsum summum Veneris, latera Echini``); preserved verbatim.
+.. [#f_0332_n3] *Nota diplomatica (1619, p. 240)*: In Table 2 row 7, the 1619 Linz print reads ``In Quadraro Octaedri`` (``r`` for ``t`` in ``Quadrato``); preserved verbatim.
+.. [#f_0332_n4] *Nota diplomatica (1619, p. 240)*: The 1619 Linz print sets the Greek nominative ending ligature ``-ος`` in ``ἐνδεχόμενος`` (instead of accusative ``ἐνδεχόμενον`` agreeing with ``κόσμον ἁρμονικὸν``, carried over from the nominative Galen quotation on the Liber V title page); preserved verbatim.

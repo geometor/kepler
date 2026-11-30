@@ -1,0 +1,19 @@
+:folio: 0172
+:page: 82
+:signature: L1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 82)
+:language: la
+:kind: body
+:status: ok
+
+in angustum oportuit redigi, non Tenorem. Restant igitur pro Discanto & Basso evagationes, sed cum hoc discrimine, quod Bassus qui grave sonat, magnoque motu & longis chordis exprimitur, tardis etiam mensuris, & magnis, eoque harmonicis intervallis vagetur, Discantus qui acutum sonat, supervolitatque, & brevibus chordis, celerique & angusti spacii motu elicitur, brevibus etiam, eoque crebrioribus mensuris, minimisque concinnis intervallis omnia pervagetur. Haec igitur vocum proprietas est. Nunc & reliquas definitionis particulas declarabo.
+
+II. Nam quod attinet primarium illud & praecipuum Cantus Melodici condimentum, Dissonantiam ; [#f_dissonantiae]_ Primum illas oportet desumptas esse non ex intervallo quocunque ἀναρμόστῳ, sed ex intervallis concinnis. Nam quia voces singulares, ad communem concentum concurrentes, nulla admittunt intervalla nisi concinna, inter sonos deinceps succedentes ; sunt vero eiusdem generis & Toni, ut in definitione praemissum : facile patet, si una aliqua inter tales constituatur harmonia (cum harmonia omnis in concinna dissolvatur elementa) nulla singularum divagatione ab Octavae suae radice fieri unquam posse, ut binae inter se aliud quam concinnum faciant intervallum ; licet id non semper sit consonum. Secundo [#f_artusius]_ etsi praestantes artifices utuntur interdum dissonantiis maioribus, sic ut dissonans vox tono integro distet ab illa, quae consonantiam faceret ; id tamen non fit aliter nisi ad gravissimos animi motus exprimendos & eliciendos. Ordinaria vero, & cum iucunditate coniuncta eoque naturalis quodammodo dissonantia, semitonio conficitur. Huius rei causa rursum, ut respondeant ultima primis, repetenda est ex penitissimis Geometriae fundamendis [#f_fundamendis]_, ex cap: I. Axiomatibus II. & III. exque libro primo & contemplatione Quindecanguli. Cum enim [#f_pentekaedecagoni]_ semitonium contineatur numeris 15. 16. & vero non tantum Sedecangula figura demonstrationem habeat, sed etiam Quindecangula : parum equidem abfuit, quin 15. 16. nobis definiret proportionem harmonicam, nec minus & derivatae ab ea 15. 8. & 15. 4. & 15. 2. & 15. 32. & 15. 64. ante omnes 15. 1. illae sc. quas creberrime componistae admittunt, ad dissonantias legitimas conformandas : nec erat nobis exceptio alia, quam haec, quod demonstratio Pentekaedecagoni non esset conformata numero angulorum figurae immediate, ut caeterae, eoque non propria, sed ex differentibus figuris, Trigono & Pentagono transsumpta, & sic mutuatitia & remotissimi gradus : item, quod angulus quidem Pentekaedecagoni congrueret aliis ad implendum locum planum, at tota figura cum omnibus angulis congruentiam non admitteret. Cum igitur 15. 16. & sociae, ratione causae conformantis tam prope Consonantias accedant ; quid mirum illas etiam usu crebro inter consonantias admisceri : Contra vero Toni 8. 9. & 9. 10. alteris terminis Nonangulo participant, figura penitus indemonstrabili. Quare non suaves sed omnino horridae sunt dissonantiae, per illos, eorumque socias proportiones (4. 9. & 2. 9. & 1. 9. & 9. 16. & 9. 32. sic 9. 5. & 18. 5. & 36. 5. & 9. 20. & 9. 40. &c.) admissae ; multoque horridiores, quae ex Tritono, & mutilo Diapente, similibusque intervallis conflantur : de quibus vide
+
+.. [#f_dissonantiae] *Marginalis Kepleri (1619, p. 82)*: Dissonantiae.
+.. [#f_artusius] *Marginalis Kepleri (1619, p. 82)*: Vide Ioannis Mariae Artusii Bononiensis lib. II. de arte componendi, qui totus est de dissonantiis.
+.. [#f_fundamendis] *Nota diplomatica (1619, p. 82)*: The 1619 Linz print has the voicing misprint ``fundamendis`` for ``fundamentis``.
+.. [#f_pentekaedecagoni] *Marginalis Kepleri (1619, p. 82)*: Vis Pentekaedecagoni in delectu dissonantiarum.

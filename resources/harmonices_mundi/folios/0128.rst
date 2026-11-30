@@ -1,0 +1,25 @@
+:folio: 0128
+:page: 38
+:signature: E3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 38)
+:language: la
+:kind: body
+:status: ok
+
+propter figurarum Nobilitatem a quibus originem ducunt : etiam soboles earum communis inter concinna, sc. 8. 9. caeteris erit praeferenda. Hoc igitur intervallum communi cum veteribus nomine TONUM dicamus, [#f_0128_m1]_ & propter hanc praecellentiam, Tonum perfectum, propter vero magnitudinem proportionis, Tonum Majorem.
+
+Vicissim si compares perfectum 2. 3. majus cum majori imperfecto 3. 5. superius, vel si perfectorum minus 3. 4. cum imperfectorum minori 5. 6. inferius, nascetur ex hoc connubio intervallum concinnum imperfectius 9. 10. quod est minus quam 8. 9. quod intervallum cum in veteri Musica ante :person:`Ptolemaeum <ptolemy>` fere non esset animadversum, quippe Theorici omnia per tonos plenos prius definitos demonstrabant ; ei nos Toni minoris [#f_0128_m2]_ vel parvi nomen dabimus, ut sit haec imperfectionis nota. Ubi uno verbo monitus sit lector, nonnullos alii cuidam intervallo id nominis dedisse ; ne si forte in illorum lectionem inciderit, oscitantia perturbetur.
+
+Sin autem perfectum majus 2. 3. cum imperfecto minori 5. 8. superius, vel si perfectum minus 3. 4. cum imperfecto majori 4. 5. inferius associasti ; Concinnum ex comparatione ortum sc. 15. 16. rursum trahit aliquid imperfectionis ex origine hac sua, diceturque semitonium, [#f_0128_m3]_ vocabulo eodem, quod habet ipsum hoc intervallum in usitata hodierna musica, quia paulo majus est semisse Toni majoris. Hoc aliqui Tonum Minorem dictitarunt, a quibus lector sibi caveat, ne perturbetur.
+
+Haec igitur tria orta a perfectis, comparatis vel inter se vel cum imperfectis, hoc obtinuerint, ut concinna per se & semper essent.
+
+Contra si comparasti inter se imperfecta, ex Pentagono vel Decagono orta, vel superius 3. 5. cum 5. 8. vel inferius 4. 5. cum 5. 6.; intervallum hinc ortum, scil. 24. 25. tantae est imperfectionis, ut pene inter concinna esse desinat. Hoc intervallum appellabimus Diesin, [#f_0128_m4]_ voce veteri ; quasi dicas, remissionem chordae. Nec laboro, ut sub hac voce eandem cum veteribus quantitatem intervalli proponam ; quod iterum monuisse sufficiat. Imperfectionis causae sunt tres ; origo, parvitas (cum non aequet partem toni perfecti tertiam) & quia est etiam inter Tertia connumeratum superius, inter illa sc. quae concinnandis generibus cantus inserviunt: oritur enim etiam ex tono minori & semitonio comparatis. Nam hoc intervallum non per se, nec semper concinnum est : non solet enim vox humana cantum una & eadem ἀγωγῇ per hoc intervallum traducere, ut per intervalla caetera ; sed negligit & transsilit illud, nisi tantum in variatione cantus, condimenti causa : tunc fit extraordinarie concinnum, sed sic ut quasi novum genus cantus incipat ; & artis est laborisque non modici, voce humana sine organo id assequi. Itaque hoc intervallum tantum discriminat genera concinnorum, eoque pacto iis inservit.
+
+.. [#f_0128_m1] *Marginalis (1619, p. 38)*: Tonus Major quid?
+.. [#f_0128_m2] *Marginalis (1619, p. 38)*: Tonus minor.
+.. [#f_0128_m3] *Marginalis (1619, p. 38)*: Semitonium.
+.. [#f_0128_m4] *Marginalis (1619, p. 38)*: Diesis.

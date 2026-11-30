@@ -1,0 +1,42 @@
+Folio 0259 (Page 169, Sig. Y1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0258.rst``): Page 168 (sig. ``X4v``, catchword ``cum``) — ends mid-sentence ``philosophos nonnullos, ut``.
+- **Current Folio** (``0259.rst``): Page 169 (running header ``HARMONICIS LIB IV   169``, printed signature ``Y`` = ``Y1r``, catchword ``averat``). Refutes the materialist chain of stellar influence (*Astra -> aer -> temperamentum -> Anima*), likens the vital faculty kindled in the heart to an enclosed oil lamp (*Optica* fol. 26), explains why the sensible Zodiac stamps the vital faculty precisely at birth rather than conception (when the heart's flame first requires respiration), argues that births under dense planetary aspects yield industrious spirits, and begins presenting his own natal chart (*genesis*, citing *De Stella Nova* fol. 43). Ends mid-word ``quatuor gradibus super-``.
+- **Following Folio** (``0260.rst``): Page 170 (sig. ``Y1v``) — opens mid-word ``averat trinum Saturni, Sol & Venus juncti defluebant``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 7–9 (anchored at ``Flammam`` via ``[#f_0259_m1]_``): ``Vitalis fa-cultas eſt flamma.`` -> ``Vitalis facultas est flamma.``
+- Right margin, beside lines 12–16 (anchored at ``Hac`` via ``[#f_0259_m2]_``): ``Quomodo geneſis quæq; ſua guber net, quo fundamen-to.`` -> ``Quomodo genesis quaeque sua gubernet, quo fundamento.``
+- Right margin, beside line 23 (anchored at ``Diximus`` via ``[#f_0259_m3]_``): ``fol. 120. 124`` (no terminal period in 1619).
+- Right margin, beside lines 25–29 (anchored after ``circulum suum cum`` via ``[#f_0259_m4]_``): ``Cur ſit po-tius thema nativitatis, themate conceptio-nis.`` -> ``Cur sit potius thema nativitatis, themate conceptionis.``
+- Right margin, beside lines 33–35 (anchored after ``Aspectuum`` via ``[#f_0259_m5]_``): ``Quod poſ-ſint Aſpect⁹ in Geneſi.`` -> ``Quod possint Aspectus in Genesi.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 4 prints a semicolon in ``ad Aſpectum; ens rationis?`` (not comma).
+  - Line 8 prints a semicolon in ``pabulo; cum Mens`` (not comma); line 9 prints ``Opt:`` (with colon).
+  - Lines 16 and 31 print ``ſenſilis`` (``sensilis``, not ``sensibilis`` as in the earlier draft).
+  - Line 36 prints ``ei geneſis meæ`` (``genesis``, not ``geneseos``); line 37 prints colons ``fol: 43:``.
+  - Line 45 ends mid-word ``quatuor gradibus ſuper-`` (catchword ``averat``); preserved with trailing hyphen so ``folio_assemble.py`` heals ``superaverat`` cleanly across ``0259`` -> ``0260``.
+  - Renaissance spellings ``cathena`` (line 2), ``negocium`` (line 13), and ``plebeji`` (line 42) preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``circul⁹`` -> ``circulus`` (line 14), ``multorū`` -> ``multorum`` (line 32), ``Aſpectuū`` -> ``Aspectuum`` (line 32), ``plerumq;`` -> ``plerumque`` (line 33), ``publicarū`` -> ``publicarum`` (line 34), ``deniq;`` -> ``denique`` (line 35).
+  - Margin: ``quæq;`` -> ``quaeque``, ``Aſpect⁹`` -> ``Aspectus``.
+  - Standard scholarly abbreviations retained: ``Opt:``, ``fol.`` / ``fol:``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``ij`` -> ``ii``, ``induſtrij`` -> ``industrii``), diaeresis ``aërem`` / ``aëris`` -> ``aerem`` / ``aeris``, and Latin grave/circumflex diacritics (``quàm``, ``ſanè``, ``ſuâ``, ``animâ``, ``primò``, ``à``, ``luculentâ``, ``clausâ``, ``quâ``, ``Cùm``, ``energiâ``, ``ideâ``, ``verò``, ``multò``, ``cùm``, ``porrò``, ``maximè``, ``adeò``, ``facilè``, ``æquè``, ``certò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``cum ineptiente vulgo`` (continuing ``ut`` from ``0258.rst``) and ends mid-word ``quatuor gradibus super-`` (catchword ``averat``), continuing into ``averat trinum Saturni`` on ``0260.rst``.

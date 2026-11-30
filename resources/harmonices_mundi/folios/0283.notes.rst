@@ -1,0 +1,37 @@
+Folio 0283 (Page 191, Sig. Aa4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0282.rst``): Page 190 (sig. ``Aa3v``, catchword ``impe-``) — ends mid-sentence ``Ex quo patet, quod`` (Axiom XI).
+- **Current Folio** (``0283.rst``): Page 191 (running header ``HARMONICIS LIB. V.   191``, unsigned recto ``Aa4r``, catchword ``est mi-``). Concludes **Axiom XI** (noting that prescribed extreme-motion harmonies and orbital periods necessitate the eccentricities); presents **Axiom XII** (determining mean motion from aphelion and perihelion apparent speeds as falling below the geometric mean by half the difference between the arithmetic and geometric means, worked for ``8, 10`` and ``20, 24``); and states and begins the proportion-theoretic proof of **Proposition XIII** (comparing the ratio of converging extreme apparent velocities ``GK : FL`` against the ratio of their corresponding distances ``CG : BF`` and its sesquialterate power, using an unextracted right-margin rule diagram for the worked numerical instance ``4, 5, 8, 9`` -> ``5400, 3456, 2025, 1600``).
+- **Following Folio** (``0284.rst``): Page 192 (sig. ``Aa4v``) — **continues and concludes Caput III, Proposition XIII** over its first four paragraphs (``est minus dimidio ipsius AE ad DH...`` through ``& medii ad perihelium.``), before inserting ``.. unit-break:: harmonices_mundi/liber_v/cap_04`` at **CAPUT IV**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Right margin, beside lines 4–7 (anchored after ``Duodecimo,`` via ``[#f_0283_m1]_``): ``XII. Quæ proportio Motus medij ad extremos.`` -> ``XII. Quae proportio Motus medii ad extremos.``
+- Right margin, beside lines 15–24 (anchored after ``quemadmodum`` via ``[#f_0283_m2]_``): ``XIII. Quæ cognatio proportionis intervallorum inter binos Planetas & Solem cum proportione motuū apparentiū utriuſque,`` -> ``XIII. Quae cognatio proportionis intervallorum inter binos Planetas & Solem cum proportione motuum apparentium utriusque,`` (trailing comma in 1619).
+
+Graphics & Ornaments (Unextracted Typographic Diagram)
+------------------------------------------------------
+
+- **Unextracted Right-Margin Rule Diagram (Proposition XIII Numerical Model)**: Positioned in the lower right margin beside lines 31–44, composed of typographic rules representing the numerical proof completed on p. 192 (fol. ``0284``): vertical distance bars labeled at top ``4, 5, 8`` / ``a, b, c`` (with the outermost fourth bar ``9`` / ``d`` clipped at the trimmed fore-edge of this copy), paired below with four horizontal velocity bars labeled ``m  5400  e``, ``l  3456  f``, ``k  2025  g``, and ``i  1600  [h]`` (final ``0`` and ``h`` clipped at the right page edge). Not extracted into ``0283.json`` / ``0283.g1.png``; therefore no ``.. picture::`` directive is embedded in ``0283.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Notable Readings Preserved & Annotated**:
+  - Line 1 opens with the truncated fragment ``tis harmoniis`` (omitting ``impera-`` of ``imperatis`` after the catchword ``impe-`` on p. 190 / fol. ``0282``); preserved verbatim and annotated via ``[#f_0283_n1]_``.
+  - Line 37 prints ``defecto`` (``o`` for ``u``, misprint for ablative ``defectu``); preserved verbatim and annotated via ``[#f_0283_n2]_``.
+  - Lines 40 and 41 preserve the 17th-century form ``reliquunt`` (for ``relinquunt``) verbatim.
+  - Line 36 prints ``iunctae`` (with ``i``, contrasting with ``junctae`` on lines 27, 32, 34); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``reſpondentiū`` -> ``respondentium`` (line 22), ``mot⁹`` -> ``motus`` (line 29), ``periheli⁹`` -> ``perihelius`` (line 29), ``convergētes`` -> ``convergentes`` (line 30).
+  - Marginalia: ``motuū`` -> ``motuum``, ``apparentiū`` -> ``apparentium``.
+  - Standard abbreviations ``Rad.`` (*Radix*) and ``sc.`` (*scilicet*) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``harmonijs`` -> ``harmoniis``, marginal ``medij`` -> ``medii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Duodecimò``, ``præcisè``, ``quantò``, ``quàm``, ``Decimotertiò``, ``quòd``, ``quemadmodùm``, ``à``, ``ſeſquialterâ``, ``verò``, ``primò``, ``dimidiâ``, ``eversâ``, ``Ergò``, ``reliqùunt``) normalized.
+- **Cross-Folio Boundary**: Opens with truncated ``tis`` (continuing ``Ex quo patet, quod`` + catchword ``impe-`` from ``0282.rst``) and ends mid-sentence ``Et CG ad DH, cum AE ad BF`` (catchword ``est mi-``, continuing directly onto ``0284.rst`` to complete Caput III, Proposition XIII).

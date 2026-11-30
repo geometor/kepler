@@ -1,0 +1,32 @@
+Folio 0137 (Page 47, Sig. F4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0136.rst``): Page 46 (sig. ``F3v``) — concludes Caput VII with plate ``0136.g1`` and opens Caput VIII on subdividing the three major tones (catchword ``Prae-``).
+- **Current Folio** (``0137.rst``): Page 47 (running header ``HARMONICIS LIB. III.   47``, faint right shoulder heading ``CAP. VIII.``, unsigned recto ``F4r``, catchword ``Vides``). Explains the melodic necessity of the raised leading-tone seventh (``384``, forming a perfect fifth ``2:3`` with ``576`` and a semitone ``15:16`` below ``360``) illustrated by two short musical cadences, and presents the complete thirteen-pitch just-intonation chromatic octave (``1080``–``2160``, plate ``0137.g1``) alternating *Semitonium*, *Limma*, and *Diesis*.
+- **Following Folio** (``0138.rst``): Page 48 (sig. ``F4v``) — opens a fresh paragraph ``Vides duobus locis concurrere bina semitonia...``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): lightly inked ``CAP. VIII.``
+- No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Example Block** (between paragraphs 1 and 2, beneath ``Cape hoc Exemplum in Notis ex anticipato.`` and ``Etsi haud contenderim si quis affirmaverit, hujus melodiae proprietatem sic rectius exprimi.``): Two side-by-side 5-line C-clef/G-clef musical staves demonstrating the raised leading-tone cadence (*musica ficta* sharp before the seventh degree) in *cantus durus*, closed by ``Sed de hac re infra ex professo.``. Not extracted into ``0137.json``.
+- **``0137.g1``** (``0137.g1.png`` + ``0137.g1.svg``, registered in ``0137.json``, bbox ``[240, 1312, 1176, 1551]``): Full thirteen-pitch just-intonation octave table (``Supra. 1080`` to ``Infra. 2160``) with italic column headers ``Longitudines chordarum.``, ``Intervalla concinna vel quasi.``, and vertical 5-line musical staff ``In notis usitatis.`` displaying all 13 notes with flats and sharps. Embedded via ``.. container:: kepler-plate-pair`` alongside a searchable RST table.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Numerical Misprint Preserved & Annotated**:
+  - Paragraph 1, line 5 prints ``(ſc. 40. cum 540.`` (dropped final ``5`` for ``405.``); preserved verbatim and annotated via ``[#f_0137_40]_``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``ſoleñiter`` -> ``solenniter``, ``q̄d`` -> ``quod``, ``Itaq;`` -> ``Itaque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, and Latin grave diacritics (``verò``, ``promiſcuè``, ``penè``, ``eò``, ``rectiùs``) normalized.
+- **Cross-Folio Boundary**: Opens a fresh paragraph ``Praecipua vero est`` and ends cleanly after the 13-pitch scale plate ``0137.g1`` (catchword ``Vides``).

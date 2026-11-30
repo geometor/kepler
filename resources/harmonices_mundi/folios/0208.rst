@@ -1,0 +1,29 @@
+:folio: 0208
+:page: 118
+:signature: P3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 118)
+:language: la
+:kind: body
+:status: ok
+
+rint; itaque nec Platonicis Numeris, conversioni Rerump. tributis, quos
+Bodinus in Methodo Historiarum usurpat; nec Climactericis [#f_0208_climactericis]_ dictis,
+propter quidem seipsos, quicquam tribuo: nisi in quantum ii Revolutiones Astrorum Configurationumque numerant: ut nuper in Prolegomenis Ephemeridum non obscure significavi.
+
+At quod attinet quantitates continuas, omnino adsentior :person:`Proclo <proclus>`; etsi oratio fluit ipsi torrentis instar, ripas inundans, & coeca dubitationum vada gurgitesque occultans, dum mens plena majestatis tantarum rerum, luctatur in angustiis linguae, & conclusio nunquam sibipsi verborum copia satisfaciens, propositionum simplicitatem excedit.
+Opinor igitur, si meas ego rationes, cur Harmoniis insensilibus, Circulum intellectualem, ejusque partes, terminos constituam, jam subjunxero (conceptas prius quam :person:`Proclum <proclus>` legissem) me non tantum consentanea :person:`Proclo <proclus>` dicturum, sed etiam compendium quoddam loci descripti facturum, quantum quidem ille meo servit instituto.
+
+Non dicam inter rationes, quod cum primum foris, deinde in sensu fuissent illa, quae comparantur; ultimo & a rebus, & a sensilibus rerum speciebus abstracta fuerint, quem sensum proprie vox abstrahendi gignit: nam ut supra dictum, haec abstrahendi ratio pertinet ad sensiles Harmonias Sonorum & Radiorum, [#f_0208_termini_harmoniarum]_ habetque locum tunc tantum, cum, uti civium bene vel malefacta ex legibus antiquitus latis, ita Soni & Radii ex Archetypica Harmonia jam antea intus praesente, dijudicantur.
+
+Sed haec est causa, cur quantitas intellectualis esse dicatur, quae terminos praebet Harmonicis proportionibus, quia oportet illam quantitatem demonstrationis longe subtilissimae capacem esse: demonstratio vero illa ex sensilibus diagrammatis nunquam habetur, etsi iis adjuvetur: nec ex collectionibus oritur multorum singularium sensilium in unum Axioma, sed a priori comparatur. Quod cum supra :person:`Proclus <proclus>` vere objecerit :person:`Aristoteli <aristotle>`, sic in genere intellectum, possum ego in specie luculentissimis argumentis ex libro primo petitis reddere munissimum. [#f_0208_munissimum]_
+Figurarum enim quae Harmonicum arcum circuli rescindunt, differentia specifica, qua ut parte definitionis, explicatur earum essentia, est ista, quod oportet illas esse scibiles. Iam vero quae scibilitas sine Mente, scientiae capace? Neque dixeris, rem esse posse, ut scientia ipsa rei non sit: Nam scientia consistit in comparatione, ut cum latus figurae est aequale Semidiametro. Jam aequalitas quae sit sine mente, praesertim in iis, quae loco seclusa sunt, id intelligi non potest: revolvimurque ad argumentum jam supra pro Harmoniis etiam sensibilibus allatum.
+
+Neque tantum scibiles sed etiam scitas oportes [#f_0208_oportes]_ esse; ut Archetypalis Harmonia luceat actu intus in animo. Nam possibilitas ad sciendum nobis ad Criterium harmoniarum sensilium non sufficit. Cujus igitur pars essentiae est intus in animo, adeoque in ejus Operatione seu Energia, illam ipsam rem intus oportet statui, terminos scilicet Harmoniarum, Circulum, ejusque Partem.
+
+.. [#f_0208_climactericis] *Marginalis Kepleri (1619, p. 118)*: Climactericis.
+.. [#f_0208_termini_harmoniarum] *Marginalis Kepleri (1619, p. 118)*: Termini Harmoniarum insensilium, quantitates abstractae.
+.. [#f_0208_munissimum] *Nota diplomatica (1619, p. 118)*: The 1619 Linz print reads ``munissimum.`` (for ``munitissimum.``).
+.. [#f_0208_oportes] *Nota diplomatica (1619, p. 118)*: The 1619 Linz print reads ``oportes`` (for ``oportet``).

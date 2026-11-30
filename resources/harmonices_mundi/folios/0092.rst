@@ -1,0 +1,24 @@
+:folio: 0092
+:page: 2
+:signature: A1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 2)
+:language: la
+:kind: body
+:status: ok
+
+DE ORTU PROPORTIONUM HARMONICARUM, DEQUE Natura & differentiis rerum ad Cantum pertinentium.
+=============================================================================================
+
+Hactenus Naturam rerum secuti, primum de Figuris Planis Regularibus diximus; deinde ad earum Congruentias transivimus.
+
+In sequentibus derogandum erit nonnihil Methodo Naturali; ut cognitio mentis humanae, quae non raro via diversa utitur, tanto magis adiuvetur. Hoc enim natura rei requirebat, ut iam tertio loco explicaremus proportiones in abstracto illas, quae inter circulum & partem a latere quolibet rescissam constituuntur; & quae aliae rerum species oriantur ex compositione & divisione talium proportionum: tum quarto loco transiremus ad opera mundana, quae vel Deus ipse Creator ad huiusmodi proportiones attemperavit, vel Natura sublunaris ad praescriptum proportionum talium, in Angulis radiorum sideralium quotidie exercet: ultimo vero subiungeremus Musicam humanam, ostendentes, quomodo Mens humana, iudicium auditus informans, instinctu naturali Creatorem imitetur, delectu & approbatione proportionum in vocibus earundem, quae Deo placuerunt in attemperatione motuum coelestium. Quia vero difficile est, Proportionum Harmonicarum differentias, Genera, Modosque abstrahere mente a vocibus & sonis Musicalibus; cum non alia nobis suppetant vocabula, rebus explicandis necessaria, quam Musica: ideo coniungendus nobis erit in hoc libro locus tertius cum quinto & ultimo, dicendumque non tantum de Proportionibus Harmonicis abstractis, sed etiam praeoccupandum hoc humanum creationis imitamentum in cantu; Creationis vero coelorum opus, proper [#f_proper]_ sublimitatem & incredibilitatem differendum in locum ultimum, ordine illo, qui in titulo libri praescriptus est. Et haec de ordine dicendorum.
+
+Iam ut contraria inter se opposita magis elucescant, lubet disputationem de cantu humano auspicari a commemoratione eorum, quae veteres super ortu consonantiarum sunt commenti. [#f_pythag_num]_
+
+Nimirum sicut est comparatum in rebus omnibus humanis; ut quae Natura nobis sunt tributa; in iis usus cognitionem causarum antevertat: sic etiam circa Cantum generi humano usu venit, ut inde ab ortu suo, modulis & intervallis vocum sine speculatione aut cognitione causarum uteretur iisdem, quibus utimur hodie vulgo, in
+
+.. [#f_proper] *Nota diplomatica (1619, Liber III p. 2)*: The 1619 Linz print contains the compositor's slip ``proper`` for ``propter`` (*proper sublimitatem & incredibilitatem*).
+.. [#f_pythag_num] *Marginalis Kepleri (1619, Liber III p. 2)*: Pythagorica philosophia de vi numerorum.

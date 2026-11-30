@@ -1,0 +1,34 @@
+Folio 0102 (Liber III, Page 12, Sig. B2v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0101.rst``): Liber III, Page 11 (sig. ``B2r``, catchword ``Hoc``) — ends *Axioma III* at ``Quindecangulum,``.
+- **Current Folio** (``0102.rst``): Liber III, Page 12 (running header ``12   DE PROPORTIONIBUS``, unsigned verso ``B2v``, no printed catchword). Gives the scholium and tabular **Corollarium** to Axioma III (listing all dissonant coprime parts of the circle for ``7, 9, 11, 13, 14, 15, 17, 18, 19``), **Axioma IV** (kindred side demonstrations yield kindred harmonies), **Axioma V** (ratio invariance across strings/arcs/motions, with three scholia), and the opening line of **Axioma VI**.
+- **Following Folio** (``0103.rst``): Liber III, Page 13 (sig. ``B3r``) — opens ``tertia, consonans earum uni``, continuing ``Identicos, vox`` seamlessly across the page break.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None. (The *Corollarium* matrix of dissonant parts ``7`` through ``19`` is typeset in aligned columns with horizontal dashes.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Earlier Transcripts**:
+  - Line 25 prints ``ſemper ſint Harmonica,`` (small-caps ``H``, neuter plural or compositor truncation for ``harmonicae``, with trailing comma); preserved verbatim and annotated via ``[#f_harmonica]_``.
+  - Line 28 prints feminine plural ``aliquæ ex ſe prioribus propagatæ`` (agreeing with ``Proportiones``); earlier secondary transcripts misread ``aliqua ... propagata``.
+  - The *Corollarium* table preserves the exact 10-column matrix layout of the 1619 print (with dashes marking skipped composite/reducible numerators).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``quibuſcunq;`` -> ``quibuscunque``, ``uſq;`` -> ``usque``.
+  - Standard abbreviation ``Propos:`` preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``alijs`` -> ``aliis``, ``ejus`` -> ``eius``); vocalic ``v`` -> ``u`` (``vt`` -> ``ut``, ``Vſus`` -> ``Usus``) and consonantal ``u`` -> ``v`` (``uox`` -> ``vox``).
+  - Long-s ``ſ`` and ligature ``æ`` normalized; grave/circumflex accents stripped (``à``, ``causâ``, ``quòd``, ``ideò``, ``immediatè``, ``primâ``, ``Cùm``).
+- **Cross-Folio Continuity**: Ends mid-sentence ``Identicos, vox`` (no catchword on p. 12), continuing with ``tertia, consonans earum uni`` on ``0103.rst``.

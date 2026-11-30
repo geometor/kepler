@@ -1,0 +1,34 @@
+:folio: 0108
+:page: 18
+:signature: C1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 18)
+:language: la
+:kind: body
+:status: ok
+
+*li punctis terminata, circulum secans in locis oppositis, & partes duas constituens; & quemadmodum istae partes, licet inter se sint aequales, singulae tamen suo toto sunt minores: sic etiam Consonantia identica, non est tamen unisonus, & vocum licet identice Consonantium altera tamen minor est, altera maior; illa scilicet acuta, haec gravis, illi ex opposito veluti respondens: unde Consonantia haec ex Opposito Identica dicitur.*
+
+*Habes igitur causam genuinam ex diametro circuli, cur sonus chordae totius cum sono Chordae dimidiae, quamvis inter se diversi sint, ab auditu tamen respectu concordantiarum caeterarum quodammodo pro eodem habeatur.*
+
+*Frustra alii causam huius Identisonantiae petunt ex numero vocum octo, cum Identisonantia sit natura prior divisione intervalli huius in Concinna septem, quibus soni octo designantur.*
+
+*Nondum autem tempus est, huic consonantiae Nomen dandi, uti neque caeteris: differendum enim hoc est in Caput V.*
+
+*Nota tamen & hoc, quod identice consonent etiam aliae Partes, quae non constituuntur per diametrum: sed non in primo gradu, nec ut per figuras, sed ut per propagationem, de qua sequentes sunt propositiones.*
+
+**PROPOSITIO II.**
+
+Si duarum circuli partium minor ad maiorem sic habuerit, ut maior se habet ad totum circulum, proportione alia quam dupla continue: tunc maiore consonante cum circulo toto, minor pars a toto dissonabit.
+
+*Nam post duplam est tripla: tripla vero continua, constituit loco tertio partem totius circuli Nonam, Quintupla Vicesimam quintam; Sextupla implicat Nonam, Decupla vicesimam quintam, quia 6 sexies sunt 36, quod est quater novem, & 10. decies sunt 100. quod est quater 25. Et sic etiam de caeteris. Atqui Nona, & 25ta, & similes dissonant a toto, per Axioma III. Vide libro primo prop: XLVII.*
+
+**PROPOSITIO III.**
+
+Chordae in proportione continue dupla, consonant inter se omnes identice; distantiores tamen, gradu remotiori.
+
+*Habent enim inter se mutuo tres proximae, ut totius circulus & dimidium, & quarta pars se habent inter se mutuo. At cum toto circulo tam dimidia, quam quarta pars consonant, per Ax: I. Cum dimidio vero consonat & quarta, per Ax: V. Quare omnes tres proximae inter se consonant. Identica vero est consonantia etiam partis quartae cum toto circulo, quia Totus & dimidium eius consonant identice, per Prop: I. Sic etiam pars quarta cum dimidia, per eandem: quare per Ax: VII. etiam Quarta pars cum Toto circulo identice consonat; & per Ax: V. quodlibet quadruplum cum simplo.*
+
+*Iam vero quae ratio est primae secundae & tertiae proportionalium, eadem*

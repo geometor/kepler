@@ -1,0 +1,41 @@
+Folio 0129 (Page 39, Sig. E4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0128.rst``): Page 38 (sig. ``E3v``) — defines *Tonus Major*, *Tonus minor*, *Semitonium*, and *Diesis*, ending cleanly at ``iis inservit.`` (catchword ``Coepi-``).
+- **Current Folio** (``0129.rst``): Page 39 (running header ``HARMONICIS LIB. III.   39``, shoulder heading ``Cap. IV.``, unsigned recto ``E4r``, catchword ``CAP. V.``). Concludes **Liber III Caput IV** by naming and computing the tertiary and micro-intervals: *Diesis major* / *Limma* (``128:135``), syntonic *Comma* (``80:81``, decomposing ``8:9 = 72:81`` into ``72:75``, ``75:80``, ``80:81``), *Semitonium duplex*, *Comma duplex* (``125:128``), *Comma triplex* (``625:648``), *Diesis diminuta* (``243:250``), *Limma Platonicum* (``243:256``), *Semitonium auctum* (``25:27``), and :person:`Plato <plato>`'s *Apotome* (``2048:2187``), foreshadowing their reappearance in Book V.
+- **Following Folio** (``0130.rst``): Page 40 (sig. ``E4v``) — opens **Caput V** (*De Consonorum intervallorum sectione naturali in Concinna...*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``Cap. IV.``
+- Right margin, beside paragraph 1 lines 4–6 (anchored at ``irregularis ;`` via ``[#f_0129_m1]_``): ``Dieſis ma-jor ſeu Lim-ma.`` -> ``Diesis major seu Limma.``
+- Right margin, beside paragraph 2 line 2 (anchored at ``Comma,`` via ``[#f_0129_m2]_``): ``Comma.``
+- Right margin, beside paragraph 2 lines 17–18 (anchored at ``Duplex vero semitonium`` via ``[#f_0129_m3]_``): ``Semit: du-plex.`` -> ``Semit: duplex.``
+- Right margin, beside paragraph 3 lines 1–2 (anchored at ``comma duplex.`` via ``[#f_0129_m4]_``): ``Comma du-plex.`` -> ``Comma duplex.``
+- Right margin, beside paragraph 3 line 3 (anchored at ``comma triplex.`` via ``[#f_0129_m5]_``): ``Triplex.``
+- Right margin, beside paragraph 3 lines 4–5 (anchored at ``243. 250.`` via ``[#f_0129_m6]_``): ``Dieſis dimi-nuta.`` -> ``Diesis diminuta.``
+- Right margin, beside paragraph 3 lines 5–7 (anchored at ``Limma Platonicum 243. 256.`` via ``[#f_0129_m7]_``): ``Limma Pla-tonicum.`` -> ``Limma Platonicum.``
+- Right margin, beside paragraph 3 lines 7–8 (anchored at ``25. 27.`` via ``[#f_0129_m8]_``): ``Semit: au-ctum.`` -> ``Semit: auctum.``
+- Right margin, beside paragraph 3 lines 8–9 (anchored at ``Apotomen appellavit,`` via ``[#f_0129_m9]_``): ``Apotome Platonis.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Right-Inset Musical Staff** (beside paragraph 1, lines 2–5): 5-line bass F-clef musical staff divided into two bars showing chromatic note pairs with sharps illustrating *Diesis major* / *Limma* (``128:135``). Not extracted into ``0129.json``.
+- **Right-Inset Numerical Scheme** (beside paragraph 2, lines 10–14): Four-tier horizontal-rule alignment decomposing ``8:9`` (``72:81``) into ``72:75`` (``24:25``), ``75:80`` (``15:16``), and ``80:81``; transcribed as a structured table immediately following paragraph 2 in ``0129.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Typos**:
+  - Paragraph 1, line 4 prints ``poteſt apellari`` (single ``p``); emended to ``appellari`` (matching ``appellare`` on line 12).
+  - Paragraph 3, line 6 prints ``inter 12. 13. eſt 13. 14.`` (``eſt`` set for conjunction ``et``); emended to ``et``.
+- **Expanded Contractions (1619 Print)**:
+  - ``q̄d`` -> ``quod``, ``Eſtq;`` -> ``Estque``, ``undiquaq;`` -> ``undiquaque``, ``Deniq;`` -> ``Denique``, ``indeq;`` -> ``indeque``, ``utrumq;`` -> ``utrumque``, ``ijſq;`` -> ``iisque``, ``eſtq;`` -> ``estque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``tertijs`` -> ``tertiis``, ``ijs`` -> ``iis``, ``ſemitonij`` -> ``semitonii``, ``ijſq;`` -> ``iisque``), spaced ``ad mo-dum`` -> ``admodum``, and Latin grave/circumflex diacritics (``cauſâ``, ``cùm``, ``à``, ``Græcâ``, ``verò``, ``modò``, ``proximè``, ``omnimodè``, ``planè``, ``ideò``, ``ferè``, ``quamproximè``) normalized.
+- **Cross-Folio Boundary**: Opens a fresh paragraph ``Coepimus dicere`` and concludes Caput IV cleanly at ``aliquorum mentio.`` (catchword ``CAP. V.``).

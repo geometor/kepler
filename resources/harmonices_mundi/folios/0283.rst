@@ -1,0 +1,23 @@
+:folio: 0283
+:page: 191
+:signature: Aa4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Axioms XII–XIII (p. 191)
+:language: la
+:kind: body
+:status: ok
+
+tis [#f_0283_n1]_ harmoniis, inter motus extremos binorum, & periodicis temporibus utrique praescriptis, necessitentur intervalla extrema & mediocria, quare etiam Eccentricitates.
+
+Duodecimo, [#f_0283_m1]_ datur etiam ex unius & ejusdem Planetae motibus extremis diversis, invenire *Motum medium*; *Hic enim non praecise est arithmeticum medium inter motus extremos, nec praecise medium geometricum; sed tanto minor geometrico Medio, quanto Medium geometricum minus est, quam medium inter utrumque.* Sint duo motus extremi 8. & 10. Medius motus erit minor quam 9. minor etiam quam radix de 80. dimidio ejus, quod est inter utrumque, 9. & Rad. de 80. Ita si sit Aphelius, 20. perihelius 24. motus medius erit minor quam 22. minor etiam quam radix de 480. dimidio ejus, quod est inter hanc radicem & 22. Hujus theorematis usus est in sequenti.
+
+Decimotertio ex praemissis demonstratur, haec PROPOSITIO, nobis valde necessaria futura, quod quemadmodum [#f_0283_m2]_ proportio mediorum motuum in binis planetis, est sesquialtera eversa proportionis orbium; sic *proportio duorum Apparentium convergentium extremorum Motuum semper deficiat a sesquialtera proportionis intervallorum, illis Extremis motibus respondentium: & quantisper quidem duae proportiones duorum intervallorum respondentium, ad intervalla duo media seu ad semidiametros duorum orbium junctae, faciunt minus quam dimidiam proportionis orbium, tantisper proportio Motuum duorum extremorum convergentium, est major proportione respondentium intervallorum: si vero illa summa superaret dimidiam proportionis orbium, tunc motuum convergentium proportio fieret minor proportione suorum intervallorum.*
+
+Sit Orbium proportio DH. AE, Motuum mediorum proportio HI, EM, prioris sesquialtera eversa. Sit intervallum illic minimum sui orbis sc. CG, hic maximum sui, sc. BF; & junctae proportiones DH, CG, & BF. AE sint primo minores dimidia ipsius DH, AE. Sitque motus superioris perihelius apparens GK, inferioris Aphelius FL. ut sint extremi convergentes. Dico proportionem GK. FL, esse majorem, proportione CG. BF eversa; minorem tamen ejus sesquialtera. Nam proportio HI ad GK, est dupla proportionis CG ad DH, & proportio FL ad EM, dupla proportionis AE ad BF. Junctae igitur duae proportiones, HI ad GK, & FL ad EM, duplum efficient junctarum CG ad DH, & AE ad BF. Sed junctae CG ad DH, & AE ad BF, sunt minores dimidio proportionis AE ad DH, defectu certo, ut est in suppositis; ergo & iunctae HI ad GK, & FL ad EM sunt minores duplo dimidii, id est, minores tota proportione AE ad DH, defecto [#f_0283_n2]_ prioris duplo. Sed HI ad EM, est sesquialtera proportionis AE ad DH, per VIII. praemissum. Ergo minus toto defectu duplicato, ablatum a sesquialtero, scilicet proportiones HI ad GK, & FL ad EM, reliquunt plus quam semis proportionis AE ad DH, excessu duplicato: reliquunt vero proportionem GK ad FL: Ergo proportio GK ad FL, est plus quam dimidia proportionis AE ad DH, excessu duplicato. At proportio AE ad DH, est composita ex tribus; ex AE ad BF, ex BF ad CG, & ex CG ad DH. Et CG ad DH, cum AE ad BF
+
+.. [#f_0283_n1] *Nota diplomatica (1619, p. 191)*: Following the catchword ``impe-`` at the foot of p. 190 (fol. ``0282``), the 1619 compositor omitted ``impera-`` and opened p. 191 with ``tis harmoniis`` (for ``imperatis harmoniis``); preserved verbatim.
+.. [#f_0283_m1] *Marginalis Kepleri (1619, p. 191)*: XII. Quae proportio Motus medii ad extremos.
+.. [#f_0283_m2] *Marginalis Kepleri (1619, p. 191)*: XIII. Quae cognatio proportionis intervallorum inter binos Planetas & Solem cum proportione motuum apparentium utriusque,
+.. [#f_0283_n2] *Nota diplomatica (1619, p. 191)*: The 1619 Linz print reads ``defecto`` (``o`` for ``u``, misprint for ablative ``defectu``, printed correctly on lines 35 and 39); preserved verbatim.

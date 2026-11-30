@@ -1,0 +1,37 @@
+Folio 0319 (Page 227, Sig. Ff2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0318.rst``): Page 226 (sig. ``Ff1v``, catchword ``superat``) — ends mid-clause ``quae per XIV.`` in *XXIX. Propositio.*
+- **Current Folio** (``0319.rst``): Page 227 (running header ``HARMONICIS LIBER V.   227``, signed ``Ff 2.`` = ``Ff2r``, catchword ``per ali-``). Completes **XXIX. Propositio.** (establishing ``5:12`` as the sole harmonic candidate for Mars–Earth diverging motions), proves **XXX. Propositio.** (Mercury's proper ratio ``625:1458`` exceeds every other planet's proper ratio, and the combined proper ratios of Venus and Mercury roughly equal the combined proper ratios of the four superior planets), and begins **XXXI. Propositio.** (Earth's aphelion motion must concord identically by octaves with Saturn's aphelion motion).
+- **Following Folio** (``0320.rst``): Page 228 [impr. 225] (sig. ``Ff2v``) — opens ``*per aliquot Diapason.``, completing *XXXI. Propositio.* and proving *XXXII. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``M`` open *XXX. Propositio.* and *XXXI. Propositio.*)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - *XXX. Propositio.* proof, paragraph 2 prints feminine plural ``propriae junctae,`` (agreeing with ``proportiones``; earlier draft altered this to neuter ``propria juncta``) and ``Iovis`` with capital ``I``.
+  - All numerical ratios verified against the 1619 scan: ``18. 25,``, ``12. 25.``, ``60. 125.``, ``15, 16.``, ``56. 60,``, ``56. 125,``, ``4. 9.``, ``5. 12.``, ``243. 250.``, ``1458. 1500:``, ``625: 1500.``, ``625. 1458.``, ``2. 3.``, ``60. 135,``, ``14. 15.``, ``56, 60.``, ``56. 135,``, ``3. 5.``, ``3. & 5.``, ``3``, ``5.``.
+  - In *XXXI. Propositio.* proof, line 31 shows an inked vertical spacing mark between ``Vide lib. III.`` and ``Non potuit`` (compositor furniture, not text).
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 2 prints ``Telluris propriam 15, 16. hoc est 56. 60,`` (slip ``15, 16.`` for ``14. 15.``); preserved verbatim and annotated via ``[#f_0319_n1]_``.
+  - Lines 7–8 print ``Harmo-cam,`` (omitting ``-ni-`` for ``Harmonicam,``); preserved verbatim and annotated via ``[#f_0319_n2]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄pria`` -> ``propria``, ``omniũ`` -> ``omnium``, ``Diapẽte`` -> ``Diapente``, ``infimorũ`` -> ``infimorum``, ``eorũ`` -> ``eorum``, ``uterq;`` -> ``uterque``, ``utroq;`` -> ``utroque`` (2x).
+  - ``-us`` suspension ``⁹``: ``mot⁹`` -> ``motus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``MOtus`` -> ``Motus`` (*XXXI*).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``, ``proprijs`` -> ``propriis``, ``Mercurij`` -> ``Mercurii`` 3x, ``Harmonijs`` -> ``Harmoniis``, ``Medijs`` -> ``Mediis``), and Latin grave/circumflex diacritics (``quàm``, ``proximè``, ``paulò``, ``Tertiâ``, ``quòd``, ``verò``, ``à``, ``cùm``, ``ferè``, ``modò``, ``ultrò``, ``minùs``, ``Ergò``, ``quippè``, ``continuè``, ``identicè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-clause ``*superat 18. 25,`` (continuing ``quae per XIV.`` from ``0318.rst``) and ends mid-phrase ``identice, seu`` (catchword ``per ali-``, continuing ``*per aliquot Diapason.`` on p. 228 [impr. 225] / ``0320.rst``).

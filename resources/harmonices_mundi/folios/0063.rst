@@ -1,0 +1,30 @@
+:folio: 0063
+:page: 45
+:signature: F3r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_47
+:title: Liber I Prop. XLVII (Giordano Bruno), Cor. XLVIII & Prop. XLIX (p. 45)
+:language: la
+:kind: body
+:status: ok
+
+lineas, Hyperbolam, Quadratricem, Helica, Conchoidea? Ipse quidem :person:`Campanus <campanus>` trisectionem tentans, non animadvertit, se sumere tertiam anguli partem veluti jam certam, quae erat demum quaerenda. Extat locus in meo exemplari ad finem Operis Euclidei fol. 586. pertinens ad finem libri IV.
+
+Jordanus Brunus Nolanus [#f_0063_bruno]_ in sexanguli ABCDEF opposita latera BC, EF, continuata utrinque, ducit perpendiculares GH, IK, circulum in A. D. contingentes : ducta igitur facti parallelogrammi diagonio IH, circulum putabat secari sic, ut inter AD Puncta contactuum & sectiones M. N. existant Nonae partes circuli AN, DM. Atqui demonstratur ex diagrammate, quod cum semidiagonii illius LH, quadratum sit effabile, scilicet 7 decimae sextae de quadrato diametri, (est enim ABH 60. ergo BH semissis de AB, vel AL : & ejus potentia igitur, quadrans de potentia AL; Igitur AH potentia, dodrans de potentia AL : Sed potentia LH aequat potentias LA, AH) sinus igitur graduum 40, hoc est dimidia subtensa duarum Nonarum circuli, futurus fuerit Effabilis potentia, scilicet radix de tribus vicesimis octavis, quadrati diametri : Demissa enim perpendiculari AO ex A in LH, erit sicut LH potentia, 7 sedecimae, ad HA potentiam, 3 sedecimas : sic LA potentia, 4 sedecimae, ad AO potentiam, 12 septimas de una sedecima, id est tres vicesimas octavas. Ita haec nonangularis anguli subtensa esset nobilior aliquibus praemissis, & communicans iis : cum tamen sit numero laterum impari, scilicet numero aliquo, Primi 3 quadrato, nihil communicans cum Tetragono & Trigono, per bisectionem arcuum, quarum figurarum proprius est hic nobilitatis gradus.
+
+.. unit-break:: harmonices_mundi/liber_i/cor_48
+
+XLVIII. Corollarium.
+--------------------
+
+Sequitur igitur, Notionis, Scientiae, Determinationis, Descriptionis, & Demonstrationis metas intra primos figurarum Ordines consistere : ut sint Classes figurarum scibilium non plures quam quatuor : tres, proprias demonstrationes habentium, in quibus capita sunt familiarum; in prima, Tetragonus, post diametrum circuli, cujus character numerus 2; in secunda, Trigonus, cujus character 3; in tertia, Pentagonus; charactere 5 : una vero impropriarum demonstrationum, cujus numerus est multiplex duorum 3 & 5; scilicet 15 : prima enim ejus classis figura est Pentekaedecagonus.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_49
+
+XLIX. Propositio.
+-----------------
+
+Cum autem bisectio (qua propria utitur classis prima), communis sit tam secundae quam tertiae classi : patet, alio jure degere classem primam, alio duas reliquas; ita ut prima familiaritatem habeat ad utramque reliquarum; at illae figurationibus contra se
+
+.. [#f_0063_bruno] *Marginalis (1619, p. 45)*: Jordani Bruni Nonangulum.

@@ -1,0 +1,26 @@
+Folio 0066 (Page 48, Sig. F4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0065.rst``): Page 47 (Sig. ``F4r``) — ends mid-sentence ``contineri in sua abstractione non potuerit`` (catchword ``quin``).
+- **Current Folio** (``0066.rst``): Page 48 (running header ``48   De Figurarum Harmon:``, unsigned verso ``F4v``, italic catchword ``duae,``). Concludes the Liber II *Prooemium*, introduces *De Figurarum Regularium Congruentia.* beneath a typographic fleuron divider, states **Definitions I–V** (planar congruence, perfect, most perfect, imperfect, and solid congruence), and opens the italicized *Nota* on three-dimensional space-filling solids.
+- **Following Folio** (``0067.rst``): Page 49 (Sig. ``G1r``) — completes the *Nota* on the cube and rhombic dodecahedron (bee cells) and presents Definitions VI–X.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Error**:
+  - Line 4 prints ``fignrarum picturâ`` (turned ``u`` set as ``n``); emended to ``figurarum pictura``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Def. V, line 2: ``aptatisq;`` → ``aptatisque``.
+- **1619 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``ijsdem`` → ``iisdem``), ligatures ``æ`` → ``ae`` (``HÆc`` → ``Haec``, ``figuræ`` → ``figurae``, ``solidæ`` → ``solidae``, ``corporeæ`` → ``corporeae``), two-line display capitals (``COngruentia`` → ``Congruentia``, ``HÆc`` → ``Haec``, ``PErfectissima`` → ``Perfectissima``, ``IMperfecta`` → ``Imperfecta``, ``SOlida`` → ``Solida``), and stripped early-modern Latin grave/circumflex diacritics (``cùm``, ``penè``, ``quàm``, ``ipsâ``, ``picturâ``, ``eâdem``, ``oppositâ``, ``figurâ``, ``quòd``, ``tantùm``).
+  - Preserved 1619 ampersands ``&`` and consonantal ``j`` (``cujusque``, ``ejusdem``, ``major``, ``hujusmodi``).
+- **Cross-Folio Continuity**: Opens mid-sentence ``quin in Creationis opus prorumperet`` (matching catchword ``quin`` on p. 47) and closes mid-sentence inside the italic *Nota* at ``sunt tantum*`` (italic catchword ``duae,``), continuing seamlessly into ``0067.rst`` (p. 49).

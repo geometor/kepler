@@ -1,0 +1,39 @@
+Folio 0257 (Page 167, Sig. X4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0256.rst``): Page 166 (sig. ``X3v``, catchword ``externæ``) — ends mid-sentence ``Nullam fieri sensionem rei``.
+- **Current Folio** (``0257.rst``): Page 167 (running header ``HARMONICIS LIB. IV.   167``, unsigned recto ``X4r``, catchword ``hiſce``). Completes the optical explanation of how the Earth-soul registers planetary rays and measures zodiacal angles without requiring a transparent globe or external eyes; shows that this dissolves Pico della Mirandola's objections against Great Conjunctions and aspects because optical projections govern the Earth-soul just as they govern human sight; and transitions from the Earth-soul to the faculties of the human soul, beginning with the Mind (*Mens*) as point, circle, divine image, and Harmony. Ends mid-sentence ``per circulum; dat illa``.
+- **Following Folio** (``0258.rst``): Page 168 (sig. ``X4v``) — opens ``hisce, dat & Harmoniis, Esse suum intellectuale.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 2–5 (anchored at ``Quibus`` via ``[#f_0257_m1]_``): ``Quid ſit ſentire, & quomodo fiat.`` -> ``Quid sit sentire, & quomodo fiat.``
+- Right margin, beside lines 28–33 (anchored at ``Hac`` via ``[#f_0257_m2]_``): ``Valent in Animam Terræ, ejuſque opera deceptio-nes Opticæ.`` -> ``Valent in Animam Terrae, ejusque opera deceptiones Opticae.``
+- Right margin, beside lines 39–40 (anchored at ``Quicquid`` via ``[#f_0257_m3]_``): ``De Anima hominis.``
+- Right margin, beside line 44 (anchored at ``De principe`` via ``[#f_0257_m4]_``): ``De Mente.`` (slight ink smudge on final punctuation after ``e``).
+- Right margin, beside lines 45–47 (anchored at ``Est illa`` via ``[#f_0257_m5]_``): ``f. 140. 143. / 139. 120. / 121. 135. 124. / 115. 117.`` -> ``f. 140. 143. 139. 120. 121. 135. 124. 115. 117.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 34 prints ``ſc.`` (``sc.``, not ``scilic.``).
+  - Line 44 Renaissance spelling ``negocium`` preserved verbatim.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 1 prints ``eâ ro`` (misprint for ``ea re``); preserved verbatim as ``ea ro`` and annotated via ``[#f_0257_n1]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``quaten⁹`` -> ``quatenus`` (line 1), ``eorumq;,`` -> ``eorumque,`` (line 3), ``unoquoq;`` -> ``unoquoque`` (line 3), ``eòq;`` -> ``eoque`` (lines 11, 21), ``n.`` -> ``enim`` (line 12), ``ej⁹`` -> ``ejus`` (line 17), ``radijſq;,`` -> ``radiisque,`` (line 19), ``actib⁹`` -> ``actibus`` (line 20), ``quouſq;`` -> ``quousque`` (line 21), ``neq;`` -> ``neque`` (lines 23, 24), ``uſq;`` -> ``usque`` (line 24, twice), ``tamē`` -> ``tamen`` (line 24), ``ſentiātur`` -> ``sentiantur`` (line 25), ``deq;`` -> ``deque`` (line 28), ``aſpectib⁹,`` -> ``aspectibus,`` (line 28), ``eductarū;`` -> ``eductarum;`` (line 30), ``movēt`` -> ``movent`` (line 32), ``etiā`` -> ``etiam`` (line 39), ``tantòq;`` -> ``tantoque`` (line 41).
+  - Standard scholarly abbreviation retained: ``sc.`` (*scilicet*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radijſq;`` -> ``radiisque``, ``alij`` -> ``alii``, ``ijſdem`` -> ``iisdem``, ``munijs`` -> ``muniis``), diaeresis ``aëris`` -> ``aeris``, and Latin grave/circumflex diacritics (``eâ``, ``à``, ``eòq;``, ``minimè``, ``cùm``, ``tantùm``, ``circùm``, ``minùs``, ``verò``, ``æquè``, ``tantòq;``, ``quantò``, ``quàm``, ``ſuprà``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``externae, nisi quatenus`` (continuing ``Nullam fieri sensionem rei`` from ``0256.rst``) and ends mid-sentence ``per circulum; dat illa`` (catchword ``hiſce``), continuing into ``hisce, dat & Harmoniis,`` on ``0258.rst``.

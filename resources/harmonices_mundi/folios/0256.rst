@@ -1,0 +1,21 @@
+:folio: 0256
+:page: 166
+:signature: X3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 166)
+:language: la
+:kind: body
+:status: ok
+
+piet aut excipiet angulos sine instrumento? Difficultas est aliqua, fateor: at si penitius rem intuearis, [#f_0256_m1]_ communis illa est & hic & illic. Adi meae Optices Astr. partis pag: 169; videbis antiquam querelam, etiam de visu humano. Nam etsi loco illo modum videndi a me tandem post tot frustraneos aliorum conatus solidissime demonstratum fatentur diligentiores Optici & Medici Anatomici (quanquam Fr. Aquilonius, [#f_0256_m2]_ cujus magnum opus Opticorum ante 4. annos prodiit, librum meum non vidit, eoque in antiquo errore circa modum visionis, novam, sane quam pulchram irrito struxit pergulam): tamen ille videndi modus non ultra retiformem tunicam sese porrigit, qua perspicui sunt humores oculi: superest adhuc quaestio, nec dum a Physicis, ad quos provocavi, discussa, quomodo pictura rei videndae, a me formata in retiformi tunica, inde porro per opaca corporis introrsum recipiatur ad Animae penetralia? anne foras anima progrediatur in ejus occursum? & quae his adhaerent. Atque ego, ut ingenue fatear, plus in visione haereo, quam in hac perceptione anguli radiorum: de qua videor mihi balbutire aliquid non inepte posse, cum in illa omnino sim mutus.
+
+Possem quidem salva rerum summa subterfugere speculationis laborem, & quaerenti, quibus oculis anima Terrae videat radios siderum? respondere; Iisdem, quibus vidit militem cum laciniosis caligis, cujus imaginem plantavit in lapide fissili. Verum inertia mors est philosophiae: vivamus nos & exerceamur.
+
+Primum [#f_0256_m3]_ anima puncti rationem sortita est actu (saltem ratione alligationis ad corpus suum), circuli figuram potestate; quae cum sit Energia, didit sese ab illa sede puncti, in circulum; sive enim sentire debeat res externas, illae sphaericum in modum sese circumstant; sive corpus regere, [#f_0256_m4]_ corpus quoque circumjectum habet, ipsa latet intus, radicata in puncto ejus certo, unde exit per speciem sui in corpus reliquum. At qui exeat, nisi per lineas rectas? hoc enim vere est exire; qui alium exeundi morem habeat, ipsa & lux existens & flamma, quam a fontibus suis exeunt alia lumina, lineis sc. rectis? Egreditur igitur versus exteriora corporis, iisdem legibus, quibus circumstantia firmamenti lumina versus illam in puncto residentem ingrediuntur. Cum autem tota dimidii globi terreni superficies, omniaque adeo puncta superficiei aeris, quo amictus est ille, ab uno & eodem Planeta irradientur radiis infinitis; ex iis omnibus unus solus tendit versus punctum illud, quod est sedes animae; Et vicissim, cum Anima in omnia superficiei corporis sui puncta, lineis infinitis exeat, (instar radiorum Solis, quia & ipsa lux quaedam est, & spiritus vulgo celebrati videntur nihil aliud esse, quam hi radii rectilinei, & hae animae species): una tamen sola linea ex omnibus est, quae ex centro in illud superficiei punctum tendat, quod feritur a Planetae illo unico radio, qui versus sedem Animae tendit. Ponamus igitur, in hoc consistere perceptionem unius planetae radiorum, quando hujus incursus & illius occursus in unam lineam rectam geometricam congruunt: exemplo visionis similimo, quae in solo & unico perpendiculari, medio totius oculi radio, est perfecta & accurata. Ponamus & hoc, quod in Dioptricis prop. XLV, ut singulare arcanum sensionum omnium, inculcavi, Nullam fieri sensionem rei
+
+.. [#f_0256_m1] *Marginalis Kepleri (1619, p. 166)*: Verus videndi modus.
+.. [#f_0256_m2] *Marginalis Kepleri (1619, p. 166)*: Fr. Aquilonius.
+.. [#f_0256_m3] *Marginalis Kepleri (1619, p. 166)*: fol. 135. 139. 140. 143.
+.. [#f_0256_m4] *Marginalis Kepleri (1619, p. 166)*: Quomodo corpus suum moderetur Anima Terrae.

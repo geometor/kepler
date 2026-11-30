@@ -1,0 +1,35 @@
+Folio 0301 (Page 209, Sig. Dd1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0300.rst``): Page 208 (unsigned verso ``Cc4v``) — closes mid-sentence ``Harmonia sextuplex, aut`` with catchword ``inter``.
+- **Current Folio** (``0301.rst``): Page 209 (running header ``HARMONICIS LIBER V.   209``, right-margin running chapter mark ``CAP. VII.`` at line 1, printed signature ``Dd`` = ``Dd1r``, catchword ``Secun-``). Continues **Liber V, Caput VII**, initiating the systematic enumeration of all four universal six-planet chord forms starting from the narrowest pair (Earth and Venus), and displaying the first skeleton (*Harmoniae Planetarum omnium seu Universales Generis Duri*, Earth–Venus ``3:5`` major sixth) in its two varieties (*Ut ♮ concordet* and *Ut c concordet*) via engraved plate ``0301.g1`` and its paired commentary blocks.
+- **Following Folio** (``0302.rst``): Page 210 (unsigned verso ``Dd1v``) — opens ``secundum igitur sceleton erit``, presenting the second skeleton (*Genus Molle*, Earth–Venus ``5:8`` minor sixth) via engraved plate ``0302.g1``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 1: ``CAP. VII.``
+- No substantive glosses in the outer margin.
+
+Graphics & Plate Pair
+---------------------
+
+- **Plate Manifest** (``0301.json``): Extracted framed musical-score and numerical-bounds plate ``0301.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0301.g1.svg``, embedded via ``.. container:: kepler-plate-pair``.
+  - Heading: *Harmoniae Planetarum omnium seu Universales Generis Duri*.
+  - Left panel (*Ut ♮ concordet*): Stacked octaves from ``♄ G`` (``1'47"``–``1'49"``) and ``♄ b [♮]`` (``2'14"``), ``♃ ♮ j`` (``4'34"`` in *Acutissima*), ``♂ g iij`` (``28'32"``–``29'17"``) & ``♮ iij`` (``35'39"``–``36'36"``), ``Ter. g iiij`` (``57'3"``–``58'34"``), ``Venus e v`` (``95'5"``–``97'37"``), to ``☿ e vj`` (``190'10"``–``195'14"``), ``g vj`` (``228'12"``–``234'16"``), ``♮ vij`` (``285'15"``–``292'48"``), ``e vij`` (``380'20"``).
+  - Right panel (*Ut c concordet*): Stacked octaves from ``♄ G`` (``1'47"``–``1'49"``), ``♃ c j`` (``4'45"``–``4'53"``), ``♂ g iij`` (``28'32"``–``29'17"``) & ``c iiij`` (``38'2"``–``39'3"``), ``Ter. g iiij`` (``57'3"``–``58'34"``), ``Venus e v`` (``95'5"``–``97'37"``), to ``☿ e vj`` (``190'10"``–``195'14"``), ``g vj`` (``228'12"``–``234'16"``), ``c vij`` (``04'16"`` — 1619 printer's slip omitting leading ``3`` for ``304'16"`` — to ``312'21"``), ``e vij`` (``380'20"``).
+  - Note: Although ``0301.g1.png`` includes the two two-column commentary captions directly beneath the framed plate, both captions (*Ad hanc universalem...* and *Hic caeteris manentibus...*) are also transcribed as full searchable text below ``.. container:: kepler-plate-pair`` in ``0301.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``igr`` -> ``igitur`` (line 7), ``quidq;`` -> ``quidque`` (line 9), ``cuiq;`` -> ``cuique`` (line 9).
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``omninò``, ``à``, ``Terrâ``, ``acutiſſimâ``, ``ergò``, ``ferè``).
+  - Blackletter ``h`` (B-natural) in the plate left heading (*Ut ♮ concordet*) rendered as ``♮``.
+  - Note the 1619 plate numeral slip ``04. 16`` (for ``304. 16``) at Mercury ``c vij`` in the right panel of ``0301.g1``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``inter plures unica insignis ;`` (continuing ``Harmonia sextuplex, aut`` from ``0300.rst``) and closes cleanly at the end of the right plate caption ``Mercurius quatuor.`` (catchword ``Secun-`` introducing ``secundum igitur sceleton`` on ``0302.rst``).

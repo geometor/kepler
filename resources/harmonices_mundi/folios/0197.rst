@@ -1,0 +1,31 @@
+:folio: 0197
+:page: 107
+:signature: O2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/praeambulum
+:title: Liber IV praeambulum (p. 107)
+:language: la
+:kind: body
+:status: ok
+
+Movit me & :person:`Ptolemaei <ptolemy>` exemplum : qui cum libris 2. prioribus operis sui Harmonici absolvisset doctrinam Harmonicam, quae est de cantu, jamque libro tertio demonstrandum suscepisset, omnes naturas perfectas Harmonica vi participare : disputationem & ipse incipit ab hac eadem quaestione : *Sub quod genus rerum referenda sit Natura seu vis Harmonica, ejusque scientia.* Etsi igitur examen & censuram :person:`Ptolemaei <ptolemy>`, ego in hujus mei operis appendicem rejeci : at quid ad hanc :person:`Ptolemaei <ptolemy>` quaestionem ex meis principiis respondendum videatur, id ob dictam causam hoc quarto libro praemitti debuit. Nec id tantum ad praemuniendum lectorem, avertendasque sinistras opiniones pertinet; sed etiam ad explicationem fundamentalem totius quarti libri ; ut quia de Harmoniis radiorum sideralium dicturi sumus, quae & quot sint numero, quibusque geometricis principiis formentur ; prius sciamus, quae sit Harmoniarum essentia, citra & sonorum, qui hic nulli sunt, & ipsorum etiam radiorum considerationem ; & quodnam earum proprium subjectum, qui termini; sintne in rebus extra intellectum, an in sola anima, quo medio percipiantur, introrsumque recipiantur; qua re dijudicentur ; quis effectus hanc perceptionem & agnitionem, quo authore seu primo motore, consequatur: quibus rebus tam generaliter quam specialium subjectorum collatione explicatis, postea nobis facile erit de Animorum, ipsiusque Naturae sublunaris essentia & proprietatibus, Metaphysice disserere, Naturaeque arcana paulo, quam erant hactenus, in majori luce locare.
+
+Capita libri IV.
+----------------
+
+*Caput I. De Essentia Proportionum Harmonicarum tam sensilium, quam Intellectualium.*
+
+*Caput II. Quot qualesque sint Animae facultates secundum Harmonias.*
+
+*Caput III. Quae sint Genera rerum seu sensilium, seu immateriatarum, in quibus expressae sunt Harmoniae, sive a Deo, sive ab Homine, & quomodo?*
+
+*Cap. IV. Quid discriminis sit inter Harmonias hoc libro quarto, & inter illas libro tertio consideratas.*
+
+*Cap. V. De causis efficacium Configurationum, earumque Numero & Ordine graduum.*
+
+*Cap. VI. Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero & causis ejus.*
+
+*Cap. VII. Epilogus habet comtemplationem* [#f_comtemplationem]_ *Naturae sublunaris, facultatumque Animae inferiorum.*
+
+.. [#f_comtemplationem] *Nota diplomatica (1619, p. 107)*: The 1619 Linz print contains the nasal-assimilation misprint ``comtemplationem`` for ``contemplationem``.

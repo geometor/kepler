@@ -1,0 +1,42 @@
+:folio: 0070
+:page: 52
+:signature: G2v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_19
+:title: Liber II Prop. XIX — Planar Tilings & Figure Aa (p. 52)
+:language: la
+:kind: body
+:status: ok
+
+*gura plurilatera, superantur 4 recti: & tunc planities non sternitur, per XVI hujus.*
+
+*1\. Quina vero plana tunc coeunt, si quatuor Trigonicis jungatur unus; aequans duos Trigonicos, talis vero est Hexagonicus; forma qualis litera L.*
+
+*2\. Vel si tribus trigonicis duo tetragonici jungantur; quia aequant tres alios trigonicos. Forma qualis in M, vel qualis in N, sc. continue uniformis; vel denique, qualis in O, difformis continuationis.*
+
+*At si Trigonicos duos, Tetragonicos tres sumpseris, ii jam quatuor rectos superabunt: multo magis si majores duo accersantur anguli ad duos trigonicos.*
+
+*3\. Quaterna vero duorum specierum coeunt, si Trigonicis binis, jungantur bini Hexagonici. Forma qualis in P, vel qualis in R.*
+
+*Aliter utcunque copulaveris quaterna: semper vel plus efficies, vel minus quam quatuor rectos; eoque locum planum non sternes.*
+
+*Ternos igitur si jungamus, caventes, ne sint plures quam duae species; primum non poterunt esse duo Trigonici, nec duo Tetragonici, non superarent enim duos rectos, & relinqueretur pro tertio, quod nullus unus & solus implet.*
+
+*4\. Uno vero inter ternos Trigonico posito, congruunt duo Dodecagonici: estque continuatio possibilis; nec admiscentur alii concursus. Forma hujus planiciei videatur litera S.*
+
+*Huc refer stellam Dodecangulam, ex eo fundamento, quod ejus angulus cavus aequat Trigonicum: itaque dividuus est Dodecagonus in stellam & 12 Trigonos; Ergo quinque Trigonici & duo Radii duarum stellarum coeunt: forma continuabilis, spectetur litera T.*
+
+*5\. Et uno Tetragonico inter ternos assumpto, congruunt duo Octogonici, estque continuabilis & haec forma: videatur litera V.*
+
+*Huc refer stellam Octogonicam, ex eo fundamento, quod ejus angulus cavus aequat Tetragonicum: itaque dividuus est Octogonus in stellam & octo triangula Tetragonica, quorum duo efficiunt Tetragonum. Et sic Tetragonici tres & duarum stellarum radii duo, implent locum: forma mixta, ut litera X: vel aliter etiam mixta, ut litera Y.*
+
+.. unit-break:: harmonices_mundi/liber_ii/figura_aa
+
+*6\. Dimissis jam in ternis coaptandis, Trigonico & Tetragonico, si ad Pentagonicum veniamus, eorum possunt sumi duo, quia superant juncti 2. rectos: & congruit in locum reliquum Decagonicus unus: coronatur enim Decagonus Pentagonis decem: sed non continuatur pure haec forma. Vide Schema litera Z interius.*
+
+*Huc ergo refer* :term:`stellam Pentagonicam <stella-quinquangula>`, *cum sunt Pentagonici tres, & unius stellae radius; quia cavus stellae angulus capit etiam unum angulum pentagonicum, non minus, quam Pentagonicorum trium hiatus, capit radium stellae. Vide eadem litera Z exterius.*
+
+*Quamquam ne sic quidem continuatio succedit in infinitum; est enim insociabile hujus sectae regnum, quae paucis suorum adscitis, statim se munit: Ecce formas has duas etiam aliter, litera Aa.*
+
+*Quod si continuare omnino velis, monstra quaedam sunt adsciscenda, duo Decagoni inter se commissi, extritis in utroque binis Lateribus; fitque series structurae quinquangula etiam in infinita continuatione, sic ut in prima & angustissima quinquangulari serie sint Decagoni quinque, nullum monstrum intermedium: In secunda laxiori, series lineares Decangulorum mediant singulae copulae ex binis Decagonis inter se commissis: In tertia singulorum angulorum*

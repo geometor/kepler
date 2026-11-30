@@ -1,0 +1,34 @@
+Folio 0231 (Page 141, Sig. S3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0230.rst``): Page 140 (sig. ``S2v``, catchword ``Hic``) — concludes the scholium to **Propositio VI** with a full stop (``...prior igitur, & circumferentialis quam centralis figurae respectus.``).
+- **Current Folio** (``0231.rst``): Page 141 (running header ``HARMONICIS LIB. IV.   141``, printed signature ``S 3`` = ``S3r``, catchword ``Hæc``). Opens with the transitional sentence introducing **Propositio VII** (*In figura circumferentiali praestat Congruentia Scibilitati lateris; in centrali vicissim, praestat Scibilitas lateris, Congruentiae figurae*), followed by the italicized scholium setting forth the two counter-objections (*videtur contrarium ejus verum esse, tam in uno, quam in altero*) to be refuted on the verso.
+- **Following Folio** (``0232.rst``): Page 142 (sig. ``S3v``) — opens ``*Haec igitur in contrarium nostrae propositioni allata...*``, refuting both counter-objections.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- No body marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initial ``I``**: Two-line roman capital ``I`` + small capital ``N`` (``IN figurâ``) opening the enunciation of **Propositio VII**; no woodcuts or diagrams on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 2 prints ``Congruitas`` (minor ink speck above ``u``); confirmed against p. 139.
+  - Line 29 prints ``sit ne effabilis`` as two words (preserved verbatim).
+  - Line 33 prints ``quia latus priùs est figurâ`` (adverbial ``prius`` with ablative of comparison ``figura``; preserved verbatim).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Nasal macron: ``separāda:`` -> ``separanda:`` (line 8).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap ``IN`` -> ``In`` (line 4).
+  - Initial italic ``v`` -> ``u``: ``vt`` -> ``ut`` (line 21), ``Vbi`` -> ``Ubi`` (line 38).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radij`` -> ``radii``, ``ij`` -> ``ii``), and Latin grave/circumflex diacritics (``geminâ``, ``suppositâ``, ``eâdem``, ``figurâ``, ``à``, ``cùm``, ``adeòque``, ``præcipuè``, ``quàm``, ``quòd``, ``tantùm``, ``verò``, ``ergò``, ``potissimùm``, ``terrâ``, ``potiùs``, ``eâdem``, ``sanè``, ``priùs``, ``solâ``, ``potentiâ``, ``aliâ``, ``descriptâ``, ``posteà``, ``posteriùs``, ``rectè``) normalized.

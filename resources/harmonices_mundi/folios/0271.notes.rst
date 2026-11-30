@@ -1,0 +1,39 @@
+Folio 0271 (Page 181, Sig. Z3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0270.rst``): Page 180 (sig. ``Z2v``, catchword ``ëdris``) — ends mid-word ``id est, ex Tetra-``.
+- **Current Folio** (``0271.rst``): Page 181 (running header ``HARMONICIS LIB. V.   181``, signed recto ``Z 3``, catchword ``nem``). Completes the cosmic hierarchy of the five regular solids (Icosahedron 4, Octahedron 5) and develops Kepler's celebrated doctrine of the two polyhedral "marriages" (*conjugia*): the *Effabilis* cubic family (Cube–Octahedron mediated by the self-dual *Androgynos* Tetrahedron, volume ratios ``1 : 1/3 : 1/6``) and the *Ineffabilis* yet *Divina* dodecahedral family (Dodecahedron–Icosahedron), accompanied by seven unextracted geometric woodcuts illustrating polyhedral dissections and dual inscriptions.
+- **Following Folio** (``0272.rst``): Page 182 (sig. ``Z3v``) — continues mid-word ``nem deteriorem:`` (healing ``conditio-`` as ``conditionem``), discusses the Divine Proportion and the stellated dodecahedron (*stella solida*), tabulates insphere-to-circumsphere ratios, and opens **CAP. II**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 1–13 alongside the upper Cube/Tetrahedron woodcuts (anchored after ``Cubus intus.`` via ``[#f_0271_m1]_``): ``In priori figura apparet Tetraedron ACDF latens in Cubo, ſic ut quodlibet Tetraedri planum ut ACD, tegatur ab uno cubi angulo ACDB`` (note: ``tegatur`` has a slightly crossbar-like terminal ``r``; no terminal period after ``ACDB`` in 1619).
+- Right margin, beside lines 14–34 alongside the upper-right Dodecahedron/Cube woodcuts (anchored after ``Cubus intus.`` via ``[#f_0271_m2]_``): ``In ſecunda figura apparet Cubus AED latens intus in Dodecaedro, ſic ut quodlibet Cubi planum, ut AED, tegatur à duob⁹ Dodecaedri angulis ſeu Pētaedro, ABCDE quod eſt ſectile in tria Tetraedra diſſimilia per duo plana, DCA, & ABD.`` -> ``In secunda figura apparet Cubus AED latens intus in Dodecaedro, sic ut quodlibet Cubi planum, ut AED, tegatur a duobus Dodecaedri angulis seu Pentaedro, ABCDE quod est sectile in tria Tetraedra dissimilia per duo plana, DCA, & ABD.``
+- Right margin, beside lines 35–44 alongside the dual-inscription woodcuts (anchored after ``Mares,`` via ``[#f_0271_m3]_``): ``Hic vides Octaedron inſcriptum Cubo; Icoſiedron Dodecaedro, Tetraedron Tetraedro.`` -> ``Hic vides Octaedron inscriptum Cubo; Icosiedron Dodecaedro, Tetraedron Tetraedro.``
+
+Graphics & Ornaments (Unextracted Woodcuts)
+-------------------------------------------
+
+All seven woodcut diagrams on ``0271.png`` are **unextracted** (no ``0271.json`` or ``0271.g*.png`` files exist; no ``.. picture::`` directives are embedded in ``0271.rst``):
+
+- **Upper-Left Pair (Tetrahedron in Cube, labeled ``A, B, C, D``)**: Left figure shows a regular tetrahedron (shaded) inscribed inside a dotted wireframe cube (vertices labeled ``A, B, C, D``); adjacent right figure isolates the removed trirectangular tetrahedral corner pyramid ``ACDB`` (one of four irregular tetrahedra covering the tetrahedron inside the cube).
+- **Upper-Right Pair (Cube in Dodecahedron & Pentahedral Roof, labeled ``A, B, C, D, E``)**: Lower figure shows a shaded regular dodecahedron enclosing an inscribed cube (vertex labels ``A, B, C, D, E``); directly above it sits the extracted roof-like pentahedral wedge ``ABCDE`` (two pentagonal faces + two triangular ends over a square cube face ``AED``), which Kepler notes decomposes into three dissimilar tetrahedra along planes ``DCA`` and ``ABD``.
+- **Middle-Left Pair (Octahedron in Cube)**: Left figure shows a shaded regular octahedron inscribed in a dotted wireframe cube (vertices touching face centers); adjacent right figure shows the same octahedron framed inside a solid wooden-beam cube cage.
+- **Middle-Right Single (Icosahedron in Dodecahedron)**: Large shaded regular dodecahedron rendered with transparent front edges revealing the dual regular icosahedron inscribed within it (vertices touching the centers of the 12 pentagonal faces).
+- **Lower-Left Pair (Tetrahedron in Tetrahedron)**: Left figure shows a shaded inverted regular tetrahedron inscribed inside a solid-framed outer tetrahedron; adjacent right figure shows the same self-dual inscription within a dotted wireframe outer tetrahedron.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Orthographic Variants Preserved**:
+  - Kepler varies the spelling of the Greek polyhedral names across the same page: ``Icosaëdron`` (line 1) vs. ``Icosiëdron`` (p. 181 body & margin); ``Octoëdron`` (lines 4, 15) vs. ``Octaëdron`` (lines 20, 24 & margin). All variants and diaereses (``ë``) are preserved verbatim.
+  - Renaissance spelling ``planiciebus`` (line 19) preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Marginalia: ``duob⁹`` -> ``duobus``, ``Pētaedro`` -> ``Pentaedro``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``primarijs`` -> ``primariis``, ``secundarijs`` -> ``secundariis``, ``conjugij`` -> ``conjugii``), ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``fœminæ``, ``cœlebs``, ``fœmellæ``, ``fœminina``, ``fœmina``), and Latin accents (``ideò``, ``uti`` from ``üti``/``ùti``, ``aliâ``, ``quòd``, ``verò``, ``aliâs``, marginal ``à``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``ëdris`` (healing ``Tetra-`` from ``0270.rst`` as ``Tetraëdris``) and ends mid-word ``conditio-`` (catchword ``nem``, healing across ``0272.rst`` as ``conditionem``).

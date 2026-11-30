@@ -1,0 +1,36 @@
+Folio 0285 (Page 193, Sig. Bb1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0284.rst``): Page 192 (sig. ``Aa4v``, catchword ``quan-``) — concludes Caput III, transitions to **CAPUT IV**, and enumerates the five distinct planetary orbital quantities, ending mid-sentence ``minimum vero in extremitatibus,``.
+- **Current Folio** (``0285.rst``): Page 193 (running header ``HARMONICIS LIB. V.   193``, signed recto ``Bb``, catchword ``In his``). Explains why extremal motions remain nearly stationary at perihelion and aphelion, distinguishes eccentric angular degrees from true daily linear journeys through the ether (adding the sixth planetary quantity to be examined), and opens the systematic search for cosmic harmonies with the **Table of Planetary Periodic Times and Mean Daily Motions** (Saturn through Mercury).
+- **Following Folio** (``0286.rst``): Page 194 (sig. ``Bb1v``) — opens ``In his igitur periodicis temporibus`` with the octave-reduction (bisection/doubling) table proving that periodic times (and conjectural planetary body volumes) do not exhibit harmonic proportions.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IV.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **Rule-Boxed Data Table**: Framed by broken brass typographic rules around the six-planet table (*Diebus*, *Diei scrupulis.*, *Ergo diurni medii Min. Sec. Tert.*), rendered as an RST ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_04/la.rst``)**:
+  - Line 1 prints ``conversione facta`` (the vertical ink mark between ``conversione`` and ``facta`` is a rising spacing quad, not ``s``; ``cap_04/la.rst`` misread ``conversiones facta``).
+  - Line 4 prints ``velociſſim⁹`` -> ``velocissimus`` (``cap_04/la.rst`` misread the ``-us`` suspension glyph as ``-o``, yielding ``velocissimo``).
+  - Line 10 prints ``diutiſſimè omnium moratur`` (``cap_04/la.rst`` omitted ``omnium``).
+  - Line 15 prints two words ``sic ut`` (``cap_04/la.rst`` merged to ``sicut``).
+  - Line 21 italicizes ``*Sphaera*`` before ``Saturni``; line 27 prints ``iam`` (with ``i``); line 31 prints lowercase ``solem``.
+  - **Table Misprint Preserved & Annotated**: The 1619 table prints Saturn's period in days as ``18769. 12`` (misprint for ``10759. 12``, which appears correctly on p. 194 / fol. ``0286``); preserved verbatim and annotated via ``[#f_0285_n1]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``diurnū`` -> ``diurnum`` (line 4), ``velociſſim⁹`` -> ``velocissimus`` (line 4), ``mot⁹`` -> ``motus`` (line 5), ``p̄ihelio`` (barred ``p`` = ``per``) -> ``perihelio`` (line 6), ``multoq;`` -> ``multoque`` (lines 9, 12), ``Deniq;`` -> ``Denique`` (line 14), ``denotāt`` -> ``denotant`` (line 25).
+  - Table: ``Tell⁹ cū Luna`` -> ``Tellus cum Luna``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij``/``ej`` -> ``ii``/``ei`` (table headers ``Diej`` -> ``Diei``, ``medij`` -> ``medii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``factâ``, ``unâ``, ``cùm``, ``eóque``, ``quàm``, ``lineâ``, ``rectâ``, ``longiùs``, ``minùs``, ``à``, ``diutiſſimè``, ``contrà``, ``ſuppoſitâ``, ``verò``, ``ferè``, ``Primùm``, ``quòd``, ``Tabellâ``, table ``Ergò``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence from ``0284.rst`` (``quando conversione facta``) and ends cleanly after the periodic-times table (catchword ``In his``, continuing on ``0286.rst``).

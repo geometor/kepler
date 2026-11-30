@@ -1,0 +1,36 @@
+Folio 0325 (Page 233, Sig. Gg1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0324.rst``): Page 232 (sig. ``Ff4v``, catchword ``aphe-``) — ends mid-phrase ``Igitur ab`` in the alternate proof of *XLI. Propositio.*
+- **Current Folio** (``0325.rst``): Page 233 (running header ``HARMONICIS LIBER V.   233``, signed ``Gg`` = ``Gg1r``, catchword ``& inter``). Completes the alternate proof and scholium of **XLI. Propositio.** (explaining why Mars's extreme distances embody the minor third ``5:6``), proves **XLII. Propositio.** (Mars–Earth's diverging ratio is forced to ``54:125``, slightly smaller than ``5:12``), and begins **XLIII. Propositio.** (Mars's aphelion cannot enter any universal harmony, though it accords approximately with the *Molle* scale at an adulterated ``f``; includes Kepler's in-text erratum addendum to Liber III Cap. XII on the deficient minor sixth ``27:32``).
+- **Following Folio** (``0326.rst``): Page 234 (sig. ``Gg1v``) — opens ``*& inter aphelium Martis,``, completing *XLIII. Propositio.* and presenting *XLVI. [XLIV.] Corollarium.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``M`` and ``A`` open *XLII. Propositio.* and *XLIII. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Draft ``cap_09/la.rst``)**:
+  - Preserved planetary glyphs printed on the 1619 scan: ``propria ♂.`` (*XLI*) and ``divergentium ♂ & Telluris,`` (*XLII*).
+  - In *XLIII. Propositio.*, preserved upright Roman musical pitch letters ``d`` and ``f`` inside the italicized proof, AND restored the true 1619 typography of Kepler's Liber III Cap. XII erratum insertion (lines 34–37): the two quoted insertions (``a qua si auferas ...`` with italicized pitch pairs ``*d f.*``, ``*c e*``, ``*a c.*``, and centered ``Pro 5. 6. est 27. 32. deficiens.``) are set in **Roman**, while the intervening editorial instruction ``*Et in subjecta Tabella primam lineam occupent ista.*`` is set in **italic** (earlier draft inverted Roman and italic across all four lines).
+  - Preserved Kepler's authorial/numerical readings verbatim: ``per XXXVIII.`` (for ``XXXVII``) on line 7; ``24 25.`` (no period after ``24``) on line 9; ``608. 1500.`` / ``608. 625.`` / ``36. 37.`` in *XLII* (Kepler's own arithmetic slip for ``54/125 = 648/1500``); ``4, 5.`` (comma) and ``Pro 5. 6.`` (for ``5. 8.``) in the *XLIII* erratum; ``praecedentem Communis`` (no period after ``praecedentem``); ``Maior`` (with ``i``), ``Iovis`` (line 28) alongside ``Jovis`` (lines 2, 40).
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 1 prints dittography ``ad ad aphelium Telluris``; preserved verbatim and annotated via ``[#f_0325_n1]_``.
+  - *XLII. Propositio.* statement prints ``24. 125.`` (digit slip ``2`` for ``5`` in ``54. 125.``, derived correctly in the proof); preserved verbatim and annotated via ``[#f_0325_n2]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄`` -> ``per`` (2x), ``deniq;`` -> ``denique``, ``ademptũ`` -> ``ademptum``, ``fitq;`` -> ``fitque``, ``exq;`` -> ``exque``, ``deducerẽtur`` -> ``deducerentur``, ``Itaq;`` -> ``Itaque``, ``iḡr`` -> ``igitur``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``AD`` -> ``Ad`` (*XLIII*); consonantal ``u`` in ``diuergentium`` -> ``divergentium`` and ``uniuerſalem`` -> ``universalem``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``principijs`` -> ``principiis``), and Latin grave/circumflex diacritics (``ergò``, ``minùs``, ``quàm``, ``Ergò``, ``verò``, ``à``, ``priùs``, ``ſuprà``, ``neceſſariò``, ``unâ``, ``ferè``, ``genuinâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-phrase ``*aphelio Martis`` (continuing ``Igitur ab`` from ``0324.rst``) and ends mid-clause ``constitutum,`` (catchword ``& inter``, continuing ``*& inter aphelium Martis,`` on p. 234 / ``0326.rst``).

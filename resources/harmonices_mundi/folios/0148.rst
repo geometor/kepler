@@ -1,0 +1,175 @@
+:folio: 0148
+:page: 58
+:signature: H1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_11
+:title: Liber III cap_11 (p. 58)
+:language: la
+:kind: body
+:status: ok
+
+nullus est positus, dum Melodias concinentes multiplicant : quod etiam Creator Deus, in contemperatione motuum coelestium praeivit, Systemate facto ex septem diapason, & eo amplius. Veruntamen quia hic componimus systema, ut omnes omnino consonantias speculemur, perfectas, imperfectas ; ad hoc opus sufficiunt nobis duo diapason in unum composita intervallum, quod etiam :person:`Ptolemaeus <ptolemy>` perfectum systema appellavit, in hunc, qui sequitur modum. [#f_0148_staff]_
+
+Nostra scala Musica, quae nihil est aliud quam Systema Musices nostrae Maximum, complectitur duo diapason & unam sextam ; quam huc apponam, comparatam cum systemate veterum, & appellationibus chordarum graecis.
+
+*Chordae cum clavibus & intervallis intra Disdiapason.*
+
+.. list-table::
+   :header-rows: 1
+
+   * - Clavis
+     - Numerus
+     - Intervallum inferius
+   * - *gg*
+     - 540
+     - Semitonium
+   * - *ffe*
+     - 576
+     - Limma.
+   * - *ff*
+     - 607 ½
+     - Semitonium.
+   * - *ee*
+     - 648
+     - Diesis
+   * - *dde*
+     - 675
+     - Semitonium.
+   * - *dd*
+     - 720
+     - Semitonium
+   * - *cce*
+     - 768
+     - Limma
+   * - *cc*
+     - 810
+     - Semitonium
+   * - *♮♮*
+     - 864
+     - Diesis
+   * - *bb*
+     - 900
+     - Semitonium
+   * - *a*
+     - 960
+     - Semitonium
+   * - *ge*
+     - 1024
+     - Limma
+   * - *g*
+     - 1080
+     - Semitonium
+   * - *fe*
+     - 1152
+     - Limma
+   * - *f*
+     - 1215
+     - Semitonium
+   * - *e*
+     - 1296
+     - Diesis
+   * - *de*
+     - 1350
+     - Semitonium
+   * - *d*
+     - 1440
+     - Semitonium
+   * - *ce*
+     - 1536
+     - Limma
+   * - *c*
+     - 1620
+     - Semitonium
+   * - *♮*
+     - 1728
+     - Diesis
+   * - *b*
+     - 1800
+     - Semitonium
+   * - *A*
+     - 1920
+     - Semitonium
+   * - *Ge*
+     - 2048
+     - Limma
+   * - *G*
+     - 2160
+     - —
+
+Hic singulae lineae significant singulas chordas principales.
+
+*Appellationes chordarum Graecae ex perfecto Systemate* :person:`Ptolemaei <ptolemy>`.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Clavis
+     - Syllabae
+     - Appellatio Graeca
+   * - *ee*
+     - *la*
+     -
+   * - *dd*
+     - *la sol*
+     -
+   * - *cc*
+     - *sol fa*
+     -
+   * - *bb*
+     - *fa ♮ mi*
+     -
+   * - *aa*
+     - *la mi re*
+     -
+   * - *g*
+     - *sol re ut*
+     - Nete Hyperbolaeon
+   * - *f*
+     - *fa ut*
+     - Paranete Hyperbolaeon
+   * - *e*
+     - *la mi*
+     - Trite Hyperbolaeon
+   * - *d*
+     - *la sol re*
+     - Nete Diezeugmenon
+   * - *c*
+     - *sol fa ut*
+     - Paranete Diezeugm:
+   * - *b*
+     - *fa ♮ mi*
+     - Trite Diezeugmenon
+   * - *a*
+     - *la mi re*
+     - Paramese
+   * - *G*
+     - *sol re ut*
+     - Mese
+   * - *F*
+     - *fa ut*
+     - Lichanos Meson
+   * - *E*
+     - *la mi*
+     - Parhypate Meson
+   * - *D*
+     - *sol re*
+     - Hypate Meson
+   * - *C*
+     - *fa ut*
+     - Lichanos Hypaton
+   * - *B*
+     - *mi*
+     - Parhypate Hypaton
+   * - *A*
+     - *re*
+     - Hypate Hypaton
+   * - *Γ*
+     - *ut*
+     - Proslambanomenos
+
+Hic non lineae tantum sed etiam intervalla interlineas singula significant singulas chordas seu sonos principales, more hodiernorum Diagrammatum.
+
+De caeteris partibus Musices hodiernae agere non est instituti mei ; nihil enim pertinet ad naturam Intervallorum, quae sit Notarum mensura, varietas, proportio Modorum, Pausae & similia.
+
+.. [#f_0148_staff] *Nota diplomatica (1619, p. 58)*: To the left of lines 2–8 stands an unextracted 10-line double musical staff illustrating the two-octave *Disdiapason* compass (three semibreve notes on the bottom, middle, and top degrees).

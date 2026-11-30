@@ -1,0 +1,36 @@
+Folio 0196 (Page 106, Sig. O1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0195.rst``): Page 105 (sig. ``O1r``) — Liber IV Title Page (*De Configurationibus Harmonicis*).
+- **Current Folio** (``0196.rst``): Page 106 (running header ``106   De Configurationibus``, unsigned verso ``O1v``, catchword ``Mo-``). Opens the **Liber IV Praeambulum & Ratio Ordinis** with a woodcut drop-cap ``P``, explaining why Kepler inverted the descending cosmic order (God -> Nature -> Man) to begin concrete harmonies with human song in Book III before proceeding to Nature in Book IV and celestial Creation in Book V, and why he deferred the full metaphysical treatise on the essence of Harmony to the opening of Book IV to dispel the vulgar Ciceronian-Pythagorean notion of an audible vocal music of the spheres.
+- **Following Folio** (``0197.rst``): Page 107 (sig. ``O2r``) — opens ``Movit me & Ptolemaei exemplum``, concluding the *Praeambulum* and listing the seven chapters of Book IV.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 20–36 (anchored at ``nisi in cantu;`` via ``[#f_socrates_musicus]_``):
+  ``Atqui Socrates apud Platonem, citante Proclo lib. 1. in Eucl. Muſicū illū definit; q̄ ab ijs Harmonijs q̄ insunt in ſenſu, ꝓgreditur ad inſenſiles harmonias, ꝓportionesq; earum inveſtigandas. Qui tādem evadit ipſi in Philoſophū, exp̄gefact⁹ harmoniâ uttaq;, ad contemplādū Primū verum Ens, veritatemq; ipſam.``
+  -> Expanded and normalized in ``[#f_socrates_musicus]_``; note the 1619 printer's slip ``uttaq;`` (``tt`` for ``tr``) for ``utraque``, marked ``uttaque [recte utraque]``.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Drop-Cap ``P``**: Square ornamental foliate-bordered woodcut initial ``P`` (4 lines tall) opening ``Proportiones Harmonicas in abstracto``; not extracted into ``0196.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Corrections Over Earlier Draft ``praeambulum/la.rst``**:
+  - Line 16 prints ``Harmonices concretæ partes`` (feminine genitive agreeing with ``Harmonices``), not ``concreti``.
+  - Line 30 prints ``adeòq; & abſterrere poſſent`` (including ``&`` before ``absterrere``).
+  - Recovered the full 27-line left-margin note on Socrates's definition of the true Musician in Plato (cited via :person:`Proclus <proclus>`, *In Eucl.* I).
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - Body: ``ſitq;`` -> ``sitque``, ``pleriſq;`` -> ``plerisque``, ``inq;`` -> ``inque``, ``imp̄itos`` -> ``imperitos``, ``adeòq;`` -> ``adeoque``, ``veritatiſq;`` -> ``veritatisque``.
+  - Marginalia: ``Muſicū`` -> ``Musicum``, ``illū`` -> ``illum``, ``q`` (crossed descender) -> ``qui``, ``q̄`` -> ``quae``, ``ꝓgreditur`` -> ``progreditur``, ``ꝓportionesq;`` -> ``proportionesque``, ``tādem`` -> ``tandem``, ``Philoſophū`` -> ``Philosophum``, ``exp̄gefact⁹`` -> ``expergefactus``, ``uttaq;`` -> ``uttaque [recte utraque]``, ``contemplādū`` -> ``contemplandum``, ``Primū`` -> ``Primum``, ``veritatemq;`` -> ``veritatemque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``PRoportiones`` (drop-cap ``P`` + ``Roportiones``) -> ``Proportiones``.
+  - ``alijs`` / ``alij`` -> ``aliis`` / ``alii``, ``Harmonijs`` -> ``Harmoniis``; long-s ``ſ`` and ligatures ``æ``/``œ`` normalized; grave/circumflex accents stripped (``verùm``, ``verò``, ``Cùm``, ``vulgò``, ``importunâ``, ``porrò``, ``plurimùm``, ``adeòq;``, ``ſummè``).
+  - Italics preserved verbatim for the two Ciceronian quotations from *Somnium Scipionis* (*tantum & tam dulcem sonum* and *Non posse silentio tantos incitari motus*).

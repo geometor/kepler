@@ -1,0 +1,30 @@
+Folio 0111 (Liber III, Page 21, Sig. C3r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0110.rst``): Liber III, Page 20 (sig. ``C2v``, catchword ``Totus``), ending mid-sentence ``ad illam, quam*`` in **PROPOSITIO VII.**
+- **Current Folio** (``0111.rst``): Liber III, Page 21 (running header ``HARMONICIS LIB. III.   21``, signed ``C 3``, catchword ``CAPVT``). Completes **PROPOSITIO VII.**, presents **PROPOSITIO VIII.** (a remainder standing to its cut-off consonant part as the whole stands to a consonant or dissonant part is correspondingly consonant or dissonant with both the cut-off part and the whole), and closes **Caput I** with the **Corollarium ad has propositiones.** — the five-column master classification table of *Consonae Partes*, *Consona Residua*, *Dissonae Partes*, and *Dissona Residua* *Respectu Totius* for denominators ``2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24``.
+- **Following Folio** (``0112.rst``): Liber III, Page 22 (sig. ``C3v``) — opens **CAPUT II.** (*De sectione Harmonica Chordae.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Table**: Five-column classification table under *Corollarium ad has propositiones.* / *Sunt ergo*, with horizontal dashed leaders (``- - - -``) in empty cells (transcribed as ``--`` in the RST simple table) and vertical rules separating columns in the 1619 print; closed with ``Et caetera.`` at bottom left.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Punctuation Normalization**:
+  - Proof of Prop. VIII, paragraph 2 prints ``ad circuli ſui quartam.: ſic`` (period before colon); normalized to ``quartam:``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``quamcunq;`` -> ``quamcunque``, ``diſſonantq;`` -> ``dissonantque``, ``idq;`` -> ``idque``, ``figurā`` -> ``figuram``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u`` (``vt`` -> ``ut``); ``j`` -> ``i`` (``cujus`` -> ``cuius``, ``majus`` -> ``maius``, ``hujus`` -> ``huius``), ``ſ`` -> ``s``, ``æ`` -> ``ae`` (``cætera`` -> ``caetera``), and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens ``*Totus ad quamcunque...*`` (continuing ``ad illam, quam*`` from ``0110.rst``) and closes **Caput I** cleanly; catchword ``CAPVT`` introduces **CAPUT II.** on ``0112.rst``.

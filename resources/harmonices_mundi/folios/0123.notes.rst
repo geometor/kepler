@@ -1,0 +1,33 @@
+Folio 0123 (Page 33, Sig. E1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0122.rst``): Page 32 (sig. ``D4v``) — discusses pitch height and geometric ratio equality, ending mid-sentence ``eadem censetur proportio`` (catchword ``4. 6.``).
+- **Current Folio** (``0123.rst``): Page 33 (running header ``HARMONICIS LIB. III.   33``, shoulder heading ``Cap. IV.``, printed signature ``E`` [``E1r``], catchword ``rabilia;``). Shows that equal harmonic ratios (``4:6`` and ``6:9``) are represented by equal vertical intervals on the musical staff, distinguishes *concinna* (melodic steps, Greek ``ἐμμελῆ``) from *inconcinna* (``ἐκμελῆ``), and refutes the ancient search for a single minimal interval measuring all consonances by appealing to organic form and geometric incommensurability.
+- **Following Folio** (``0124.rst``): Page 34 (sig. ``E1v``) — opens mid-word ``rabilia; sic quidem,`` (completing ``incommensu-`` as ``incommensurabilia;``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``Cap. IV.``
+- Right margin, beside paragraph 4 lines 2–4 (anchored at ``sunt habendae :`` via ``[#f_0123_m1]_``): ``Quid inter-valla con-ſona quid diſſona?`` -> ``Quid intervalla consona quid dissona?``
+- Right margin, beside paragraph 4 lines 5–10 (anchored at ``Concinnorum,`` via ``[#f_0123_m2]_``): ``Quid Inter-valla con-cinna, quid Incōcinna, cauſa No-minis?`` -> ``Quid Intervalla concinna, quid Inconcinna, causa Nominis?``
+- Right margin, beside paragraph 7 lines 1–2 (anchored at ``Intervalla consona`` via ``[#f_0123_m3]_``): ``Intervalla Muſica ple-raq; incom-menſurabi-lia.`` -> ``Intervalla Musica pleraque incommensurabilia.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Right-Inset Musical Staff** (beside paragraph 2, lines 2–6): 5-line musical staff with bass F-clef on line 4 showing three descending diamond semibreves at equal vertical spacing labeled ``4``, ``6``, and ``9`` (demonstrating that equal ratios ``4:6`` and ``6:9`` occupy equal intervals on the staff despite unequal arithmetic differences ``2`` and ``3``). Not extracted into ``0123.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Preserved**: Paragraph 4 prints ``ἐμμελῆ & ἐκμελῆ``; preserved verbatim.
+- **Cross-Folio Hyphen Preserved**: Last line ends mid-word ``incōmenſu-`` (catchword ``rabilia;``); expanded and preserved as ``incommensu-`` so ``folio_assemble.py`` seamlessly rejoins ``incommensurabilia;`` with ``0124.rst``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``venientiū`` -> ``venientium``, ``utrinq;`` -> ``utrinque``, ``tantū`` -> ``tantum``, ``eaq;`` -> ``eaque``, ``Incōcinna`` -> ``Inconcinna``, ``pleraq;`` -> ``pleraque``, ``alteri⁹`` -> ``alterius``, ``incōmenſu-`` -> ``incommensu-``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``differentijs`` -> ``differentiis``, ``ijs`` -> ``iis``, ``Conſonantijs`` -> ``Consonantiis``, ``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``quòd``, ``cùm``, ``à``, ``numericâ``, ``eâdem``, ``etiàm``, ``porrò``, ``unâ``, ``exceptâ``, ``verò``, ``Naturâ``, ``Græcè``, ``ſecundùm``, ``longè``, ``quàm``, ``præterquàm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``4. 6. quae 6. 9.`` (continuing ``0122.rst``) and ends mid-word ``incommensu-`` (catchword ``rabilia;``), joining ``rabilia;`` on ``0124.rst``.

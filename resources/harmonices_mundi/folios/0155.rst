@@ -1,0 +1,30 @@
+:folio: 0155
+:page: 65
+:signature: I1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_13
+:title: Liber III cap_13 (p. 65)
+:language: la
+:kind: body
+:status: ok
+
+X\. In genere omne Octavae Systema est inconcinnum, quod non statuit & Diatessaron & Diapente infra. [#f_0155_law10]_
+
+Harum legum pleraeque jam nobis servient in constituendo numero Tonorum Cap. sequenti.
+
+VI\. Quantum attinet ad illud membrum definitionis, *Dissona cursim pervolitans, in consonis immorans* : etsi non est instituti mei in opere isto, de mensuris [#f_0155_mensuris]_ disputare : illud tamen in genere moneo, praecipuam esse gratiam cantus Harmonici in mensuratione. Nam quod generalissime dictum est, *Dissona cursim* &c. id in specie sic verum efficitur. Primum Latini habent distinctionem inter longam & brevem Syllabam, quarum hanc faciunt unius, illam duorum Temporum, et sic longitudinis duplae. Quanquam hodie non carmina tantum, sed etiam prosa [#f_0155_prosa]_ canitur ; in qua penitus negligitur ab hodiernis musicis distinctio longae & brevis Syllabae ; respicitur vero unice ad morem pronunciandi, quamvis is hodie sit corruptus ; habeturque pro longa Syllaba, quaecunque cum accentu acuto solet proferri, pro brevi, quae cum gravi.
+
+Id non mirum in Latina lingua fieri, cum idem etiam Graeci posteriores fecerint ; qui quamvis pure scriberent, pronunciationem tamen vitiosissimam sunt amplexi, in qua nulla amplius est distinctio accentus acuti a Syllabae longitudine, gravis a brevitate, cum tamen ad hoc signis abundent, quae apud Latinos non tam frequenti in usu habentur. Itaque Graeci abrogato more pangendi carmen, ab aliquot jam saeculis ceperunt scribere versus Politicos [#f_0155_politici]_ dictos ; in quibus Syllabae numerantur non mensurantur, obtinetque versus penultimam, non quae natura longa est, sed quae accentu acuitur in sermone populari. Id igitur imitantur etiam in Latina nostri Musici ; adeo ut ne carminibus [#f_0155_metris]_ quidem, nisi perraro, nec unquam in totum parcant : credo quia dupla & tripla perpetua in Cantibus est recepta : cum carmina has inaequaliter misceant, excepto Hexametro, quod proportione aequalitatis in spondaeo, & dupla perfecta in dactylo contentum est. Brevem igitur syllabam, aut quae est loco brevis, quando spondaeus succedit jambo, & in genere syllabam cum accentu proferendam, Musici deputant dissono sono, si per illum sit transeundum, longam consonis, vel quasi.
+
+Secundo linguae Ionicae, quae Rhythmo utuntur [#f_0155_hodiernis]_ Teutonica, Gallica, Hispanica, Italica, faciunt vel ultimam Carminis acutam vel penultimam, efferuntque totum versum sic, ac si alternis acuta vel gravis syllabae se mutuo insequantur, sive sit hoc, ut in apto Teutonico versu, sive non sit, ut crebro in Gallicis. Itaque omnis illorum versus aut Trochaico similis est, aut Iambico, iisque aut Acatalectis *Schöpffer Himmels und der Erden. Nun bitten wir den Heylgen Geist.* aut catalectis. *Deß sich wundert alle Welt. Er ist der Morgensterne.* Igitur Musici sonis dissonis sedem in gravibus vel correptis syllabis figunt, Consonis in acutis.
+
+Tertio, cum vero cantus accipit mensuram non a Syllabis textus, sed a Tactu [#f_0155_tactu]_ ; atque is vel duplam sequitur proportionem vel triplam ; primam quidem tactus partem Consonis, posteriorem, & in tripla breviorem, quae significatur elevatione manus, dissonis potissimum reservant :
+
+.. [#f_0155_law10] *Nota diplomatica (1619, p. 65)*: To the right of Law X stands an unextracted 5-line bass-clef musical staff with flat signature illustrating an octave containing both a fourth and a fifth below.
+.. [#f_0155_mensuris] *Marginalis Kepleri (1619, p. 65)*: De Mensuris.
+.. [#f_0155_prosa] *Marginalis Kepleri (1619, p. 65)*: In Prosa.
+.. [#f_0155_politici] *Marginalis Kepleri (1619, p. 65)*: Graecorum versus Politici.
+.. [#f_0155_metris] *Marginalis Kepleri (1619, p. 65)*: In Metris.
+.. [#f_0155_hodiernis] *Marginalis Kepleri (1619, p. 65)*: In hodiernis Metris.
+.. [#f_0155_tactu] *Marginalis Kepleri (1619, p. 65)*: In tactu.

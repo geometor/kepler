@@ -1,0 +1,43 @@
+Folio 0337 (Page 245, Sig. Hh3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0336.rst``): Page 244 (sig. ``Hh2v``, catchword ``lum ex``) — ends mid-word ``cum versicu-`` in **CAPUT X. Epilogus de Sole, coniecturalis.**
+- **Current Folio** (``0337.rst``): Page 245 (running header ``HARMONICIS LIB. V.   245``, signature ``Hh 3``, catchword ``Secun-``). Quotes Psalm 19 (Vulgate 18:6, *IN SOLE POSUIT TABERNACULUM*) and engages extensively with :person:`Proclus's <proclus>` Greek *Hymn to the Sun* (*Hymnus I*), quoting its verses in polytonic Greek, noting :person:`Copernicus <copernicus>` and the Pythagorean *Διὸς φυλακήν*, arguing that Proclus covertly transferred Christian Logos theology onto the Sun, and adding a footnote comparing the Orphic Hymns (via the *Suda*).
+- **Following Folio** (``0338.rst``): Page 246 (sig. ``Hh3v``) — opens ``secundum illud ; Terra erat rudis indigestaque moles;`` continuing the sentence from Proclus's verse.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside lines 1–2: chapter rubric ``CAP: X.`` (with colon; not anchored as footnote).
+- Right margin, beside lines 2–5 (anchored at ``Procli`` via ``[#f_0337_m1]_``): ``Cujus in ſuperioribus libris multa mentio.`` -> ``Cujus in superioribus libris multa mentio.``
+- Right margin, beside lines 6–9 (anchored at ``Vixit`` via ``[#f_0337_m2]_``): ``Sub Conſtantino, Maxentio & Juliano Apoſtata.`` -> ``Sub Constantino, Maxentio & Juliano Apostata.``
+- Right margin, beside lines 10–36 (anchored at ``Proclus`` via ``[#f_0337_m3]_``): ``Veterū de ejus libro Μητρωακῆ judicium hoc fuit ; in eo nō ſine divino raptu expoſitam eſſe doctrinam univerſam de Deo; & lachrymis ex eo frequentibus authoris apparentibus, ſuſpicionem omnem audientibus auferri. Idem tamē ſcripſit cōtra Chriſtianos Epichiremata 18 quibus ſe oppoſuit Joannes Philoponus exprobrans ipſi græcarum rerum inſcitiam, quas tamē defendendas ſuſceperat. Scilicet diſſimulaverat Proclus illa quæ ad ſuam philoſophiā non faciebant,`` (ending with a comma in 1619).
+
+Printed Footnote (1619)
+-----------------------
+
+- Foot of page, anchored by ``*`` at ``in* nullâ`` (line 31) via ``[#f_0337_fn1]_``: ``* Similia tamen non nulla Orpheo vetustissimo, & propè Mosis æquali, tanquam hujus discipulo tribuuntur ap. Suidam, Vide & Hymnos Orphei, in quos scirpsit Proclus.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 27 prints ``cedat vicicissim`` (reduplicated ``-ci-`` for ``vicissim``); preserved verbatim and annotated via ``[#f_0337_n1]_``.
+  - Footnote at bottom of page prints ``in quos scirpsit Proclus.`` (letter transposition for ``scripsit``); preserved verbatim and annotated via ``[#f_0337_n2]_``.
+- **Polytonic Greek Verified Against Scan**:
+  - ``Κλῦθι`` (line 4), ``Χρυσὰ ἡνία`` & ``ταμιεῖον φάους`` (lines 18–19), ``μεσσατίην αἰθέρος ἕδρην, κόσμου κραδιαῖον ἐριφεγγέα κύκλον`` (lines 19–20), ``παλιννόστους διφρείας`` (lines 20–21), ``τὸ κέντρον, διὸς φυλακήν`` (line 22), ``γενέθλην`` & ``βλαστήσασαν`` (line 24), ``ζωαρκέος, ὦ ἄνα, πηγῆς αὐτὸς ἔχων κληίδα`` (lines 29–30), ``πάντα τεῆς ἔπλησας ἐγερσινόοιο προνοίης`` (lines 30–31), ``μοιράων`` (line 31), ``ὄφρα ὑψιτενοῦς λάθοιντο πατρὸς περιφεγγέος αὐλῆς`` (line 33, printing the ``περι-`` ligature ``περιφεγγέος``), ``εἰκὼν παγγενέταο θεοῦ, οὗ φανέντος ἀπ’ ἀῤῥήτου γενετῆρος παύσατο στοιχείων ὀρυμαγδὸς ἐπ’ ἀλλήλοισιν ἰόντων`` (lines 34–35), and marginal ``Μητρωακῆ``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``q̄s`` -> ``quis`` (line 33), ``Verbū`` -> ``Verbum`` (line 34).
+  - Margin: ``Veterū`` -> ``Veterum``, ``nō`` -> ``non``, ``tamē`` -> ``tamen`` (×2), ``cōtra`` -> ``contra``, ``philosophiā`` -> ``philosophiam``.
+  - Standard scholarly abbreviation retained in footnote: ``ap.`` (*apud*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``supplicijs`` -> ``suppliciis``, ``ijs`` -> ``iis``, ``Evangelij`` -> ``Evangelii`` ×2), ligature ``æ`` -> ``ae``, diaeresis in ``poëtarum`` -> ``poetarum``, and Latin grave/circumflex diacritics (``adeò``, ``philosophiâ``, ``suâ``, ``Platonicâ``, ``superstitiosâ``, ``quàm``, ``à``, ``maximè``, ``hunc``, ``Pythagorêos``, ``nullâ``, ``propè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``lum`` (healing ``versicu-`` from ``0336.rst`` as ``versiculum``) and ends cleanly at the close of Proclus's verse ``ἰόντων`` (catchword ``Secun-`` leads into ``0338.rst``).

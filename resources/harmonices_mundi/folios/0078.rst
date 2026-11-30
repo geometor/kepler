@@ -1,0 +1,25 @@
+:folio: 0078
+:page: Tab. Y–Aa (ad p. 53v)
+:signature: Tab. II
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/figura_aa
+:title: Liber II Copperplate II — Star Congruences Y, Z, Aa
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0078.g1.png
+      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa
+      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II (ad fol. 53v) — Figurae Y, Z et Aa.
+
+   .. picture:: 0078.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabula aenea II — Figurae Y, Z et Aa (Lincii 1619, fol. 0078)
+      :caption: Vectorisatio calibrata (0078.g1.svg): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa (fol. 0078).
+
+| **TABULA AENEA II (ad fol. 53v): Y, Z, Aa**
+| *Y.* Stella Octogonica cum Tetragonis et Octogonis aliter mixta (Prop. XIX.5).
+| *Z.* Decagonus Pentagonis decem coronatus, exterius stellis Pentagonicis decem cinctus (Prop. XIX.6).
+| *Aa.* Structura quinquangula continuata ex Pentagonis, Decagonis, stellis Pentagonicis, et binis Decagonis inter se commissis (Prop. XIX.6).

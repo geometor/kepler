@@ -1,0 +1,16 @@
+:folio: 0335
+:page: 243
+:signature: Hh2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 243)
+:language: la
+:kind: body
+:status: ok
+
+*rum geminae. Est enim Harmonia, quaedam unitatis ratio: magis igitur uniti sunt, si omnes simul in unam, quam si bini quique, seorsim in binas conspirent Harmonias. Quare in conflictu utrarumque, cedere debuerunt ex binis binorum Planetarum, alterutrae singulares : ut stare possent universales omnium. Potius autem Majores, divergentium motuum, cedere debuerunt ; quam Minores, convergentium. Si enim divergunt illi, spectant igitur ad Planetas non bigae propositae, sed alios vicinos ; & si convergunt hi, vergunt igitur, alterutrius Planetae motus ad reliqui motum, permutatim: ut in biga Jovis & Martis, illius aphelius ad Saturnum, hujus perihelius ad Tellurem vergit ; at illius perihelius vergit ad Martem, hujus aphelius ad Iovem. Horum igitur Harmonia Iovi & Marti magis est propria; illorum, divergentium, Harmonia a Iove & Marte quodammodo est alienior. Minus autem laedebatur unionis ratio, quae binos & binos vicinos colligat ; si alienior & remotior ab iis Harmonia fermentaretur : quam si propria, quae sc. est inter vicinorum Planetarum motus magis vicinos. Neque tamen valde magna fuit haec fermentatio : Inventa enim est ratio, qua & starent Harmoniae universales omnium Planetarum, eaeque distinctorum duorum generum, & cum aliqua tensionis latitudine, quae saltem Comma aequaret ; & singulares etiam binorum vicinorum binae assererentur, Convergentium quidem motuum in quatuor bigis, perfectae ; apheliorum in una, periheliorum in duabus, itidem perfectae; divergentium vero in quatuor bigis, infra discrepantiam unius Diesios, intervalli minimi, quantum humana vox in cantu figurato fere perpetuo peccat; in unica vero Iovis & Martis, inter Diesin & Semitonium. Apparet igitur hanc mutuam cessionem undiquaque esse valde bonam.*
+
+Hactenus igitur de Dei Creatoris opere nobis ἐπιπεφωνήσθω. Restat nunc, ut vel tandem oculis & manibus de tabula demonstrationum ablatis, inque coelum sublatis, Patrem luminum devotus & supplex comprecer: O qui lumine Naturae desiderium in nobis promoves luminis Gratiae, ut per id transferas nos in lumen Gloriae; gratias ago tibi Creator Domine, quia delectasti me in factura tua, & in operibus manuum tuarum exultavi : En nunc opus consummavi professionis meae, tantis usus ingenii viribus, quantas mihi dedisti ; manifestavi gloriam operum tuorum hominibus, istas demonstrationes lecturis, quantum de illius infinitate capere potuerunt angustiae Mentis meae; promptus mihi fuit animus ad emendatissime philosophandum: si quid indignum tuis consiliis prolatum a me, vermiculo, in volutabro pescatorum [#f_0335_n1]_ nato & innutrito, quod scire velis homines: id quoque inspires, ut emendem: si tuorum operum admirabili pulchritudine in temeritatem prolectus sum, aut si gloriam propriam apud homines amavi, dum progredior in opere tuae gloriae destinato ; mitis & misericors condona : denique ut demonstrationes istae tuae gloriae & Animarum saluti cedant, nec ei ullatenus obsint, propitius efficere digneris.
+
+.. [#f_0335_n1] *Nota diplomatica (1619, p. 243)*: The 1619 Linz print reads ``in volutabro peſcatorum`` (long-s ``ſ`` for ``c`` in ``peccatorum``); preserved verbatim as ``pescatorum``.

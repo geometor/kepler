@@ -1,0 +1,74 @@
+:folio: 0135
+:page: 45
+:signature: F3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_07
+:title: Liber III cap_07 (p. 45)
+:language: la
+:kind: body
+:status: ok
+
+tessaron consonantias; non debere nos uti aliis, quarum exempla natura non monstrat. Docet igitur Arithmetica, 4. 5. constare ex 8. 9. & 9. 10. sic 5. 6. ex 8. 9. & 15. 16. En eadem concinna, quae & hactenus.
+
+Quod nisi ordinaveris imo loco Tertiae cujusque inferioris, Tonum majorem ; non poterit esse chorda una in utroque genere cantus. Si enim in cantu molli non poteris imo loco ponere tonum majorem, oportet igitur ut ibi colloces semitonium 15. 16. quia haec duo sola insunt in intervallo 5. 6. indiviso. In duro contra esset collocandus imo loco Tonus minor, quia illud consonum indivisum, scilicet Tertia major, non habet semitonium, quod antea in molli ponendum fuisset imo loco ; ita fierent duae Chordae, quarum longior cum maxima constitueret semitonium, pro cantu molli, altera tonum mainrem, [#f_0135_mainrem]_ pro duro.
+
+Accedit secundo quod naturae consentaneum videtur, ut, ubicunque liberam sectionis electionem habemus, majora intervalla vergant ad sonos graves, quia etiam ipsi graves acutis sunt minores;
+
+Eadem prima ratione evincemus etiam, superiorem tertiam, indivisam hactenus, sic esse dividendam, ut tonus major sit loco summo, ne septima chorda gemina fiat. Est enim in cantu molli superius 4. 5. in duro 5. 6. naturali methodo in superioribus tradita. Si ergo Tonum perfectum (alterum scilicet elementum Tertiae) ordinaremus loco inferiori hujus Tertiae superioris ; tunc intervallum idem a diversae altitudinis vocibus consurgens, pertingeret etiam ad diversae altitudinis voces, quas pro una faceret duas. Hae rationes demonstrativae & plane necessariae, sufficiunt contra authoritates :person:`Ptolemaei <ptolemy>`, Zarlini, Galilaei, qui imo loco octavae habent tonum minorem.
+
+Igitur chordae octo explicantur his numeris ad eundem communem minimum denominatorem redactis.
+
+**Systema Octavae — In cantu molli.**
+
+.. list-table:: Systema Octavae — In cantu molli
+   :header-rows: 1
+   :widths: 14 26 16 26 18
+
+   * - Voces seu Loca
+     - Longitudo chordarum (vel)
+     - Quartae: Superior.
+     - Quartae: Media naturaliter divisa (vel)
+     - Quartae: Ima.
+   * - VIII\.
+     - 72\. / 360.
+     - 24
+     -
+     -
+   * - VII\.
+     - 81\. / 405.
+     - 27
+     -
+     -
+   * - VI\.
+     - 90\. / 450.
+     - 30
+     - 30\. / 15.
+     -
+   * - V\.
+     - 96\. / 480.
+     - 32
+     - 32\. / 16.
+     -
+   * - IV\.
+     - 108\. / 540.
+     -
+     - 36\. / 18.
+     - 27\.
+   * - III\.
+     - 120\. / 600.
+     -
+     - 40\. / 20.
+     - 30\.
+   * - II\.
+     - 128\. / 640.
+     -
+     -
+     - 32\.
+   * - I\.
+     - 144\. / 720.
+     -
+     -
+     - 36\.
+
+.. [#f_0135_mainrem] *Nota diplomatica (1619, p. 45)*: The 1619 Linz print has the garbled misprint ``tonum mainrem``; by Kepler's *reductio* (lines 5–9, contrasting ``Tonus minor`` in *cantus durus* against ``semitonium`` in *cantus mollis*), the intended reading is ``tonum minorem``.

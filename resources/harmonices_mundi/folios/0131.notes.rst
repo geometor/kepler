@@ -1,0 +1,42 @@
+Folio 0131 (Page 41, Sig. F1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0130.rst``): Page 40 (sig. ``E4v``) — derives the names *Quarta* and *Quinta* and begins deriving the *Sextae*, ending mid-sentence ``superaddunt sesquialterae`` (catchword ``2. 3. u-``).
+- **Current Folio** (``0131.rst``): Page 41 (running header ``HARMONICIS LIB. III.   41``, shoulder heading ``CAP. V.``, printed signature ``F`` [``F1r``], catchword ``Prima``). Derives the names *Sextae* (major ``3:5`` and minor ``5:8``) and *Tertiae* (major ``4:5`` and minor ``5:6``, noting the Greek term *Ditonus* and Vincenzo Galilei's ancient usage in the margin), explains the origin of the terms *mollis* (soft/minor, for ``5:6`` and ``5:8``) and *dura* (hard/major, for ``4:5`` and ``3:5``) from the hexagon vs. pentagon, and introduces the naming of the *Octava* (*Diapason*) by overlapping a fifth and a fourth.
+- **Following Folio** (``0132.rst``): Page 42 (sig. ``F1v``) — opens with the alignment table ``Prima. Secunda. Tertia. Quarta. Quinta. 6. 7. 8.`` showing how the fifth and fourth combine into eight voices.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. V.``
+- Right margin, beside paragraph 1 lines 2–3 (anchored at ``Sextae,`` via ``[#f_0131_m1]_``): ``Sextæ, ma-jor & mi-nor.`` -> ``Sextae, major & minor.``
+- Right margin, beside paragraph 2 lines 5–7 (anchored at ``Tertiae major & minor.`` via ``[#f_0131_m2]_``): ``Quid tertia major & mi-nor.`` -> ``Quid tertia major & minor.``
+- Right margin, beside paragraph 2 lines 9–10 extending past musical block 2 (anchored at ``Ditonos,`` via ``[#f_0131_m3]_``): ``Galilæus Di-toni voce u-titur ad ſig-nificandum aliud quip-piam ex ve-terrima Mu-ſica, quod differt â ter-tia, majore conſonante Vide C. XII.`` -> ``Galilaeus Ditoni voce utitur ad significandum aliud quippiam ex veterrima Musica, quod differt a tertia, majore consonante. Vide C. XII.`` (Refers to Vincenzo Galilei, Galileo Galilei's father, author of *Dialogo della musica antica e della moderna*, 1581; intentionally NOT linked to ``galileo`` in ``persons.json``.)
+- Right margin, beside paragraph 3 lines 1–4 (anchored at ``tertia molli:`` via ``[#f_0131_m4]_``): ``Origo vocū Tertia, vel ſexta dura, & Mollis,`` -> ``Origo vocum Tertia, vel sexta dura, & Mollis.``
+- Right margin, beside paragraph 4 lines 1–2 (anchored at ``intervallum,`` via ``[#f_0131_m5]_``): ``Octava ſeu Diapaſon.`` -> ``Octava seu Diapason.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff Block 1** (below paragraph 1, double 5-line bass F-clef system titled ``Diapente`` | ``Diatessaron`` | ``Dia hex``):
+  - Upper staff: ``Diapente`` (``2:3``, notes ``60, 72, 80, 90``), ``Diatessaron`` (``3:4``, notes ``72, 80, 90, 96``), ``Dia hex`` (``5:8``, notes ``60, 72, 80, 90, 96``).
+  - Lower staff: ``Diapente`` (``2:3``, notes ``80, 90, 96, 120``), ``Diatessaron`` (``3:4``, notes ``72, 80, 90, 96``), ``Dia hex`` (``3:5``, notes ``72, 80, 90, 96, 120``).
+  Not extracted into ``0131.json``.
+- **Unextracted Musical Staff Block 2** (below paragraph 2, two side-by-side 5-line bass F-clef systems showing natural divisions of thirds within ``60..120``):
+  - Left bar: ``60, 72, 80, 90, 96 [printed upside-down as 66], 120`` annotated with ratios ``4:5`` and ``5:6``.
+  - Right bar (with flat ``b``): ``60, 75, 80, 90, 100, 120`` annotated with ratios ``5:6`` and ``4:5``.
+  Not extracted into ``0131.json``.
+- **Unextracted Musical Staff Block 3** (below paragraph 3, centered 5-line bass F-clef staff titled ``Mollis`` | ``Dura``): Two bars contrasting the soft/minor triad (with two flats ``b``) against the hard/major triad. Not extracted into ``0131.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored Original 1619 Ablative ``figura perfectiori``**: Paragraph 3, line 5 clearly prints ``vel figura perfectiori (ſc. Hexagona, cujus latus eſt effabile longitudine)`` (instrumental ablative); restored verbatim (secondary text previously altered this to accusative ``figuram perfectiorem ... Hexagonam``).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``cùmq;`` -> ``cumque``, ``utraq;`` -> ``utraque``, ``vocū`` -> ``vocum``, ``Deniq;`` -> ``Denique``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``), and Latin grave/circumflex diacritics (``verò``, ``quàm``, ``ſolummodò``, ``ideò``, ``continuè``, ``Ergò``, ``durâ``, ``aſperâ``, ``â``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``2. 3. unum`` (continuing ``0130.rst``) and ends with colon ``in hunc modum:`` (catchword ``Prima``), introducing the overlap table on ``0132.rst``.

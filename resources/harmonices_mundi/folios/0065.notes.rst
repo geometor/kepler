@@ -1,0 +1,30 @@
+Folio 0065 (Page 47, Sig. F4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0064.rst``): Page 46 (Sig. ``F3v``) — closes *Liber I* (*L. Comparatio Figurarum*, ``FINIS LIBRI I.``).
+- **Current Folio** (``0065.rst``): Page 47 (unsigned recto ``F4r``, catchword ``quin``). Opens **Liber II** (*IO: KEPPLERI HARMONICES MUNDI LIBER II. De Congruentia Figurarum Harmonicarum.*) beneath an ornamental typographic fleuron divider with the *Prooemium* (ornate floral drop-cap ``E`` in ``ESsentiam``), distinguishing *Demonstrabilitas* (Book I) from *Congruentia* (Book II), equating Latin *congruere / congruentia* with Greek *ἁρμόττειν / ἁρμονία*, and grounding architectural congruence in the divine Mind's archetypes of creation.
+- **Following Folio** (``0066.rst``): Page 48 (Sig. ``F4v``) — completes the opening sentence (``quin in Creationis opus prorumperet...``) and introduces *De Figurarum Regularium Congruentia* (Definitions I–V).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Line 2 of the *Prooemium* prints Greek ``νοερ...`` with final grave accent (transcribed in standard polytonic Greek ``νοερόν``, matching Kepler's Proclean adjective *νοερός*, "mental / intellectual") rather than ``νοητὴν`` (Christian Frisch's 1864 emendation, *Opera Omnia* V, p. 117). In the 1619 Linz font, a compositor's tall-stemmed ligature/sort appears between ``ρ`` and the final ``ν`` with grave accent.
+  - Line 10 explicitly prints ``graduum scientiae demonstrationisque, & plurimùm`` (not ``scientiae demonstrativae`` as in the prior draft); restored ``demonstrationisque`` directly from the 1619 scan.
+  - The entire *Prooemium* on p. 47 is printed as a single continuous paragraph (a slightly wider sentence space precedes ``Quantoperè verò``, not a paragraph break).
+- **Expanded Abbreviations (1619 Print)**:
+  - Line 31: ``congruētiæ`` → ``congruentiae`` (nasal bar over ``e``).
+- **1619 Orthography, Greek & Typography**:
+  - Preserved polytonic Greek ``νοερόν``, ``ἁρμόττειν`` (printed with Renaissance ``ττ`` ligature), and ``ἁρμονία``.
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``ab ijs`` → ``ab iis``), ligatures ``æ``/``œ`` → ``ae``/``oe`` (``Proœmium`` → ``Prooemium``, ``figuræ`` → ``figurae``, ``præstantissimos`` → ``praestantissimos``, ``Græcis`` → ``Graecis``, ``cœlestibus`` → ``coelestibus``), and stripped early-modern Latin grave/circumflex diacritics (``cùm``, ``ipsâ``, ``continuâ``, ``citò``, ``plurimùm``, ``planè``, ``verò``, ``congruentiâ``, ``superbenedictâ``, ``divinâ``, ``suâ``).
+  - Preserved 1619 ampersands ``&`` and consonantal ``j`` (``junctarum``, ``ejusdem``, ``ejusque``).
+  - Line 4 shows a faint stray dot after ``qui est`` (``qui est. Congruentia``); omitted as stray ink/press mark.
+- **Cross-Folio Continuity**: Ends mid-sentence ``contineri in sua abstractione non potuerit`` (catchword ``quin``), seamlessly continuing on ``0066.rst`` (p. 48).

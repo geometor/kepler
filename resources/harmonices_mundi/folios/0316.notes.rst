@@ -1,0 +1,35 @@
+Folio 0316 (Page 224, Sig. Ee4v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0315.rst``): Page 223 (sig. ``Ee4r``, catchword ``rentes,``) — ends mid-word ``unica Diesi diffe-`` in *XXIV. Propositio*.
+- **Current Folio** (``0316.rst``): Page 224 (running header ``224   DE MOTIBUS PLANETARUM``, unsigned verso ``Ee4v``, catchword ``XXVI. Pro-``). Completes **XXIV. Propositio** (eliminating both a zero-eccentricity planet and two half-diesis planets by Axioms IV and XIX and Prop. XXII, leaving unequal variation differing by at least a full diesis) and proves **XXV. Propositio.** (the upper genus-changing planet's proper ratio must be smaller than a minor tone ``9:10``, and the lower's smaller than a semitone ``15:16``, lest a fifth ``2:3`` also arise).
+- **Following Folio** (``0317.rst``): Page 225 (sig. ``Ff1r``) — opens with **XXVI. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``P`` opens *XXV. Propositio.*)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Draft ``cap_09/la.rst``)**:
+  - Line 1 opens mid-word ``*rentes, id potest`` (healing ``diffe-`` from p. 223 / ``0315.rst``).
+  - Line 15 restores a full line accidentally skipped in the earlier draft ``cap_09/la.rst``: ``contra XXII. Minus etiam commodus fuisset, quia Sextae illis tantummodo`` (between ``scalae Musicae,`` and ``momentis contigissent,``).
+  - *XXV. Propositio.* statement prints ``Tono parvo 9 10.`` (no period after ``9``).
+  - *XXV. Propositio.* proof prints ``Non periheliis esset enim`` (no colon after ``periheliis``), ``per 24. 25:`` (colon), and ``totam propriam proportionem.`` on line 32 (without ``suam``, which appears only in the parallel clause on line 34 ``totam suam propriam proportionem.``); all preserved verbatim.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Line 17: ``ſcd̄m`` -> ``secundum``.
+  - Line 20: ``uterq;`` -> ``uterque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``PLanetarum`` -> ``Planetarum``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``ſpacijs`` -> ``spaciis``, ``contrarijs`` -> ``contrariis``, ``aphelijs`` -> ``apheliis`` 2x, ``perihelijs`` -> ``periheliis`` 3x, ``aphelij`` -> ``aphelii``, ``perihelij`` -> ``perihelii``), and Latin grave/circumflex diacritics (``mutuò``, ``verò``, ``minùs``, ``ſolùm``, ``à``, ``tantummodò``, ``unâ``, ``propriâ``, ``quàm``, ``ergò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``*rentes,`` (completing ``diffe-`` from ``0315.rst`` as ``differentes,``) and ends cleanly at the end of *XXV. Propositio.* (catchword ``XXVI. Pro-``).

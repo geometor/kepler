@@ -1,0 +1,28 @@
+Folio 0273 (Page 183, Sig. Z4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0272.rst``): Page 182 (sig. ``Z3v``, catchword ``minatis``) — ends mid-word ``tribus figuris primo no-``.
+- **Current Folio** (``0273.rst``): Page 183 (running header ``HARMONICIS LIB. V.   183``, unsigned recto ``Z4r``, catchword ``aequali-``). Develops the first three degrees of kinship between musical ratios and the five regular polyhedra: (1) face-polygon and vertex-valence species, (2) generative construction — including the Fibonacci approximations ``1:2, 2:3, 3:5, 5:8`` (with ``8:13`` crossing out of the harmonic boundary) converging to the *Divina Proportio* of the dodecahedral family, plus sphere-diameter divisions (``2, 3, 5``) and squared edge-to-diameter ratios (``1:3, 2:3, 1:2``) — and (3) combinatorial counts comparing face edges, total edges, faces, and solid vertices.
+- **Following Folio** (``0274.rst``): Page 184 (sig. ``Z4v``) — continues mid-sentence ``aequalitatis proportionem`` (completing the vertex-to-face ratios), expounds the fourth degree of kinship (insphere-to-circumsphere orbital ratios), and opens **CAP. III**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside lines 1–2: chapter rubric ``CAP. II.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Orthographic Variants Preserved**:
+  - Preserves Kepler's polyhedral spellings and diaereses verbatim: ``Dodecaëdrico``, ``Dodecaëdro``, ``Octoëdro`` (line 7) vs. ``Octaëdro`` (lines 10, 12) and ``Octaëdron`` (lines 25, 42, 45), ``Icosaëdro`` vs. ``Icosiedricae`` (line 13, printed without diaeresis), ``Tetraëdron`` / ``Tetraëdricum`` / ``Tetraëdrica``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``primarijs`` -> ``primariis``, ``conjugij`` -> ``conjugii``), ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``fœmellis`` -> ``foemellis``), and Latin grave/circumflex diacritics (``verò``, ``abſolutè``, ``ideò``, ``Primùm``, ``longâ``, ``cùm``, ``variè``, ``imperfectiſſimè``, ``perfectiſſimè``, ``Porrò``, ``certâ``, ``Tertiò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``minatis`` (healing ``no-`` from ``0272.rst`` as ``nominatis``) and ends mid-sentence ``Tetraëdron`` (catchword ``æquali-``, continuing directly onto ``0274.rst``: ``aequalitatis proportionem``).

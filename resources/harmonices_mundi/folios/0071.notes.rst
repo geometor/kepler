@@ -1,0 +1,36 @@
+Folio 0071 (Page 55, Sig. G3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0070.rst``): Page 52 (Sig. ``G2v``) — ends mid-sentence inside Case 6 (Figure Aa) at ``In tertia singulorum angulorum`` (catchword ``loca``, foot binder's instruction ``Hic inserantur figurae ex``). Printed pagination skips pp. 53–54 for the tipped-in engraved copperplates (bound in the scanned copy after p. 58 as folios ``0076``, ``0078``, ``0079``, ``0081``).
+- **Current Folio** (``0071.rst``): Page 55 (running header ``Congruentia Lib. II.   55``, signed ``G 3`` = ``G3r``, foot-left binder's continuation ``aere foliis 53. 54.``, catchword ``congru-``). Completes **Figure Aa** (Case 6 of Prop. XIX), treats the decagonal star (**Plate Bb**), closes the two-species exhaustion proof of Prop. XIX, then splits via ``.. unit-break:: harmonices_mundi/liber_ii/prop_20`` into **Proposition XX** (the four three-species planar tilings: Case 1 Plates Cc–Hh and opening of Case 2).
+- **Following Folio** (``0072.rst``): Page 56 (Sig. ``G3v``) — completes Case 2 (Plates Ii, Kk) and Cases 3–4 (Plates Ll–Nn) of Proposition XX.
+
+Printed Marginalia & Binder's Note (1619)
+-----------------------------------------
+
+- Right-margin diagram pointers and case markers: ``Aa.``, ``Bb.`` (in ``figura_aa``); ``1.``, ``Cc. Dd. Ee.`` (rightmost letters faintly inked/clipped at trim edge), ``Ff. Gg. Hh.``, ``2.`` (in ``prop_20``). Case numbers ``1.`` and ``2.`` are integrated inline with escaped periods ``1\.``, ``2\.``; bare diagram pointers mirror the inline text verbatim and are logged here rather than as bottom RST footnotes because ``0071.rst`` splits via ``.. unit-break::``.
+- Bottom-left binder's instruction (completing p. 52's ``Hic inserantur figurae ex``): ``aere foliis 53. 54.`` (printed ``ære folijs 53. 54.``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/figura_aa`` (matching ``structure_map.json`` and continuing directly from Case 6 on ``0070.rst``), carrying through Figure Aa, the decagonal star Bb, and the closing paragraph of Prop. XIX.
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_20`` before ``XX. PROPOSITIO.``
+- **Major Scan Corrections Against Prior Draft**:
+  - Line 11 prints ``implent locum solidum.`` (Kepler's own 1619 wording for a completely filled planar region, parallel to ``ad implendam soliditatem`` on p. 56; Frisch emends ``planum``); preserved ``locum solidum.`` faithfully from the 1619 scan.
+  - Prop. XX, Case 1 star paragraph prints ``& unus stellae radius`` (nominative ``unus`` agreeing with ``radius``, not genitive ``unius`` as in the prior draft); restored ``unus``.
+  - Prop. XX, penultimate paragraph prints ``nimium enim conflatur:`` (not ``nimiam`` as in the prior draft); restored ``nimium``.
+  - Restored marginal Case ``2.`` beside ``Addantur uni Trigonico duo Tetragonici;`` (omitted in the prior draft).
+  - Removed injected modern identifier tokens ``(:g:`DEC0`, :g:`D_0`)`` from the prior ``figura_aa/la.rst`` draft, preserving pure 1619 Latin.
+- **Expanded Abbreviations (1619 Print)**:
+  - Line 3: ``mediantq;`` → ``mediantque``.
+  - Line 14: ``ej⁹`` → ``ejus`` (superscript ``-us`` sign).
+  - Prop. XX: ``sc.`` (*scilicet*) retained.
+- **1619 Orthography & Typography**:
+  - Preserved 1619 spellings ``spacii`` (printed ``spacij``, twice in Prop. XX) and ``Lib: I.``
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``aßumi`` → ``assumi``), ``ij`` → ``ii`` (``radijs`` → ``radiis``, ``radij`` → ``radii``, ``ijs`` → ``iis``, ``spacij`` → ``spacii``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, two-line display capital (``EX`` → ``Ex``), and stripped early-modern grave/circumflex diacritics (``quartâ``, ``quintâ``, ``verò``, ``licèt``, ``literâ``, ``ergò``, ``superiùs``, ``cùm``, ``à``, ``quàm``, ``anteà``, ``congruè``, ``pluresvè``, ``Ergò``, ``suprà``, ``porrò``).
+- **Cross-Folio Continuity**: Opens mid-sentence ``*loca occupant singulae copulae...`` (matching catchword ``loca`` on p. 52) and ends mid-sentence inside Case 2 of Prop. XX at ``in residuum ad quatuor rectos*`` (catchword ``congru-`` anticipating ``congruet`` on ``0072.rst``).

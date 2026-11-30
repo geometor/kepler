@@ -1,0 +1,27 @@
+:folio: 0315
+:page: 223
+:signature: Ee4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 223)
+:language: la
+:kind: body
+:status: ok
+
+*Nam ortus & comparatio Harmoniarum inceptarum ah* [#f_0315_n1]_ *uno communi termino genuit scalam Musicam, seu divisionem Diapason in sua loca vel sonos, ut libro III. probatum. Cum igitur requirantur Harmoniae inter motuum extrema variae, per Ax. I. & XX, & XXI : quare requiritur systematis alicujus, coelestis seu scalae Harmonicae, realis distinctio per extrema motuum.*
+
+**XXIII. Propositio.**
+
+Oportuit esse unam bigam Planetarum, inter cuius motus nullae possent existere Harmoniae, praeter duas *Sextas*, Majorem 4. 5. & minorem 5. 6. [#f_0315_n2]_
+
+*Cum enim esset necessaria distinctio generum Harmoniarum, per Axioma XX. idque per motuum extrema in Apsidibus, per XXII ; quia sola extrema, tardissimus scilicet & velocissimus, indigent definitione procurantis & ordinantis, intermediae tensiones proveniunt ultro cum ipso transitu planetae a tardissimo motu ad velocissimum, sine peculiari cura : haec igitur ordinatio aliter fieri non potuit, quin extremis binorum motuum Planetariorum, Diesis seu 24. 25. designaretur; eo quod Genera Harmoniarum Diesi distinguantur, per ea quae libro III. sunt explicata. Atqui Diesis est differentia vel duarum Tertiarum, 4. 5. & 5. 6. vel duarum Sextarum 3. 5. & 5. 8, vel earundem abundantium uno vel pluribus Diapason intervallis. Duae vero Tertiae 4. 5. & 5. 6. non habuerunt locum inter binos Planetas, per Pr. VI. sed neque Tertiae vel Sextae abundantes intervallo Diapason, uspiam inventae sunt, praeterquam 5. 12. in biga Martis & Telluris ; neque tamen illa aliter, nisi cum socia 2. 3: itaque etiam intermediae 5. 8 & 3. 5. & 1. 2. juxta admittebantur. Ergo relinquitur, ut dandae fuerint uni Planetarum bigae, duae sextae, 3. 5. & 5. 8. Sed & solae Sextae variationi motuum illorum concedendae fuerunt, sic ut neque terminos suos ad comprehensionem intervalli proxime majoris unius Octavae 1. 2. dilatarent, neque ad proxime minoris Diapente 2. 3. angustiam contraherent. Nam etsi verum est, quod duo planetae, facientes Diapente convergentibus motuum extremis, & Diapason divergentibus, iidem etiam Sextas facere, & sic Diesin quoque permeare possint; at hoc non redoleret singularem providentiam Ordinatoris motuum. Diesis enim, minimum intervallorum, potestate latens in majoribus omnibus, quae comprehenduntur ab extremis motuum, ipsa permeatur quidem tunc a motibus intermediis, continua tensione variatis ; at non determinatur ab eorum extremis, cum semper minor sit pars toto, Diesis scilicet, intervallo majore 3. 4. quod est inter 2. 3, & 1. 2. quod totum a motuum extremis determinari hic poneretur.*
+
+**XXIV. Propositio**
+
+Planetae duo, qui mutant genus Harmoniae, differentiam propriarum proportionum inter motuum extrema, debent facere Diesin, & unius propria proportio debet esse major Diesi : debentque motibus apheliis facere Sextarum unam, periheliis reliquam.
+
+*Cum enim extrema motuum duas faciant Harmonias, unica Diesi diffe-*
+
+.. [#f_0315_n1] *Nota diplomatica (1619, p. 223)*: The 1619 Linz print reads ``ah uno`` (compositor's slip ``h`` for ``b`` in ``ab uno``); preserved verbatim.
+.. [#f_0315_n2] *Nota diplomatica (1619, p. 223)*: The 1619 Linz print states ``duas Sextas, Majorem 4. 5. & minorem 5. 6.`` (authorial/printer's slip giving the ratios of Thirds instead of Sixths ``3. 5. & 5. 8.``, which are stated correctly in the proof immediately below); preserved verbatim.

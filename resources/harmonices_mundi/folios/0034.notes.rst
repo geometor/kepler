@@ -1,0 +1,36 @@
+Folio 0034 (Page 16, Sig. B4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0033.rst``): Page 15 — ends mid-sentence ``hujus vero partes`` (catchword ``nitunt``).
+- **Current Folio** (``0034.rst``): Page 16 (running header ``16   DE FIGURARUM HARMON.``, unsigned verso ``B4v``, catchword ``quae`` [printed italic ``quæ``]). Concludes **Def. XXVI** (naming *sectio secundum Extrema & Medium*, *sectio proportionalis*, and *Divina Proportio* with Euclid XIII.5), then opens **XXVII. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_27`` (the major segment of a rationally expressible line cut proportionally is a 4th-species Apotome, paired with a 4th-species Binomial), with Kepler's master semicircle woodcut diagram at lower left.
+- **Following Folio** (``0035.rst``): Page 17 — opens italic ``*quae potest tam GA, quam AM illius dimidiam:*`` completing the demonstration of **Prop. XXVII**, followed by **XXVIII. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Lower-left woodcut (beside Prop. XXVII demonstration, ll. 37–45; also referenced as "In schemate fol. 16." on folio 0036 / Prop. XXIX and used in Prop. XXVIII)**:
+  - **Geometry**: Semicircle ``PGX`` on horizontal diameter ``PX`` with center ``M``. Point ``A`` lies on ``PM`` with perpendicular ``GA`` erected from ``A`` to ``G`` on the semicircle (``AM = ½ GA``). Chords/radii ``GP``, ``GM``, and ``GX`` are drawn. A horizontal chord ``GT`` connects ``G`` rightward to ``T`` on the semicircle (with ``GT = GA`` for Prop. XXVIII). On ``PA`` is constructed square ``PO`` (with vertical side rising from ``P`` to height ``O`` on ``GA``); its top edge extends horizontally through ``Y`` (on ``GP``), ``O`` (on ``GA``), and ``U`` (on ``GX``, referred to as ``V`` in Prop. XXIX on p. 20) to meet the perpendicular dropped from ``T``.
+  - **Printed labels**: ``G``, ``T`` (top arc); ``Y``, ``O``, ``U`` (middle horizontal line); ``P``, ``A``, ``M``, ``X`` (bottom diameter).
+  - **Status**: Unextracted 1619 woodcut (no ``0034.g1.png`` / ``0034.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_27`` splits the folio cleanly between ``def_26`` and ``prop_27``.
+  - ``XXVII. Propositio.`` opens with large Roman display ``C`` + small-cap ``V`` (``C`` + ``Vm`` → ``Cum``); enunciation in Roman, demonstration (``Sit GA proposita...``) in italic.
+- **1619 Print Readings Preserved**:
+  - Line 2 preserves Greek genitive plural ``Mesôn`` (μέσων, printed in Roman with circumflex).
+  - Line 41 prints ``in ejus circumferentia puncta PX.`` (without ``-e`` on ``circumferentia``).
+  - Line 43 prints italic ``Hac igitur AO`` (printer's slip for ``Haec igitur AO``; preserved diplomatically in ``0034.rst`` and translated as "This segment AO" in English).
+- **Orthographic Regularizations**:
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, ``ij`` → ``ii`` (``Medij`` → ``Medii``, ``alijs`` → ``aliis``), Latin diacritics stripped (``suâ``, ``immediatè``, ``Eóque``, ``verò``, ``quodammodò``, ``cùm``, ``aliâs``, ``eâ``, ``quâ``, ``hîc``, ``contrà``, ``eâdem``, ``additâ``, ``solâ``, ``potentiâ``, ``ipsâ``, ``qualitativè``).
+- **Cross-Folio Continuity**: Ends mid-sentence in italic ``*...sed ipsius MP vel MG,*`` (catchword ``quæ``), merging seamlessly with ``*quae potest tam GA...*`` on ``0035.rst``.

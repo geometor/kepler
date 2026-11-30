@@ -1,0 +1,25 @@
+:folio: 0317
+:page: 225
+:signature: Ff1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 225)
+:language: la
+:kind: body
+:status: ok
+
+**XXVI. Propositio.**
+
+Planetarum, genus Harmoniae mutantium, superior debuit habere vel Diesin duplicem 576. 625. hoc est 12. 13. fere, pro motuum extremorum intervallo, vel Semitonium 15. 16. vel aliquid intermedium, Commate 80. 81. distans vel ab illo, vel ab hoc : inferior vero, vel Diesin simplicem 24. 25. vel differentiam inter Semitonium & Diesin, quae est 125. 128. hoc est 42. 43. fere : vel denique similiter aliquid intermedium, Commate 80. 81. distans vel ab illo, vel ab hoc : sc. ille duplicem, iste simplicem Diesin, utrumque intervallum Commate diminutum.
+
+*Nam superioris propria debet esse major, quam Diesis, per XXV. minor vero quam Tonus 9. 10. per praecedentem. At vero superior debet excedere inferiorem Diesi una, per XXIV. Et suadet Harmonica pulchritudo, ut propriae horum, si ob parvitatem nequeunt esse Harmonica,* [#f_0317_n1]_ *saltem ex Concinnis sint, si fieri hoc possit, per Ax. I. Atqui Concinna minora, quam est Tonus 9. 10. sunt tantum duo, Semitonium & Diesis : haec vero differunt inter se non Diesi, sed aliquo minori intervallo 125. 128. Non possunt igitur simul habere superior Semitonium, inferior Diesin : sed aut superior habebit Semitonium 15. 16, inferior 125. 128. h. e. 42. 43. aut inferior habebit Diesin 24. 25. superior vero duplicem Diesin 12, 13. fere. Cum vero utriusque Planetae sint aequalia jura : quare si in propriis ipsorum violanda fuit natura Concinni : aequaliter in utroque violanda fuit, ut differentia propriorum ipsis intervallorum manere posset exacta Diesis, ad discriminanda genera Harmoniarum necessaria, per XXIV. Aequaliter autem tunc violabatur Concinni natura in utroque, si quanto superioris propria proportio deficiebat a Diesi duplici, superabatve Semitonium ; tanto etiam inferioris propria deficeret a Diesi simplici, superaretve intervallum 125. 128.*
+
+*Porro hic excessus vel defectus, debuit esse Comma 80. 81. quia rursum nullum aliud intervallam* [#f_0317_n2]_ *monstrabatur a proportionibus Harmonicis; & ut Comma sic exprimeretur inter motus coelestes, sicut expressum est in Harmonicis, scilicet solo excessu & defectu inter se intervallorum. Comma enim in Harmonicis distinguit inter Tonos, majorem & minorem, nec aliter innotescit.*
+
+*Restat ut disquiramus, utra ex propositis, potiora sint intervalla Num Dieses, simplex pro inferiori planeta, duplex pro superiori : an potius Semitonium pro superiori, & 125. 128. pro inferiori. Et vincunt argumentis Dieses. Nam etsi Semitonium varie expressum est in scala Musica : at socium 125. 128. non est expressum. Contra & Diesis est expressa varie, & duplex Diesis quodammodo, sc. in resolutione Tonorum in Dieses Semitonia & Limmata : tunc enim, ut libro III. cap. VIII dictum, proxime invicem succedunt duae Dieses, duobus locis. Alterum argumentum, quod in distinctione generum propria sunt jura Diesios, nulla Semitonii ; major igitur respectus habendus fuit Diesion, quam Semitonii. Conflatur ex omnibus hoc ; superioris propriam debere esse 2916. 3125. seu 14. 15. fere ; inferioris propriam 243. 250, seu 35. 36. fere.*
+
+Quaeritur utrum summa sapientia creatrix occupata fuerit in tenuibus istis ratiunculis conquirendis ? Respondeo, fieri posse, ut multae me rationes lateant, At si ponderosiores Natura Harmonices non tulit,
+
+.. [#f_0317_n1] *Nota diplomatica (1619, p. 225)*: The 1619 Linz print reads ``Harmonica,`` (for feminine plural ``Harmonicae,`` agreeing with ``propriae``); preserved verbatim.
+.. [#f_0317_n2] *Nota diplomatica (1619, p. 225)*: The 1619 Linz print reads ``intervallam`` (foul-case ``a`` for ``u`` in ``intervallum``); preserved verbatim.

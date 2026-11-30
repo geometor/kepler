@@ -1,0 +1,29 @@
+:folio: 0281
+:page: 189
+:signature: Aa3r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_03_prop_08
+:title: Liber V Caput III — Axiom VII & Prop. VIII (Third Law) (p. 189)
+:language: la
+:kind: body
+:status: ok
+
+tuum, si motum medium diurnum sine diminutione applicemus distantiae mediocri, quasi is ex distantia mediocri tantus appareret, quantus est: ut infra in Mercurio apparebit. Haec omnia prolixius traduntur in Ep. Astr. Copernicanae Lib. V: fuerunt autem hic etiam commemoranda, quia attinent ipsissimos terminos harmoniarum coelestium, per se singulos seorsim consideratos.
+
+Septimo, [#f_0281_m1]_ si cui forte occurrant ii motus diurni, qui non apparent velut ex Sole, sed ex Terra spectantibus; de quibus agit lib. VI. Ep. Ast. Cop: is sciat, eorum rationem in hoc negocio plane nullam haberi: sane neque debet, cum Terra non sit fons motus ipsorum; neque potest, cum motus ii non tantum in meram quietem seu stationem apparentem, sed plane in retrogradationem, quantum ad fallacem apparentiam, degenerent: qua ratione omnis proportionum infinitas omnibus planetis simul & ex aequo tribuitur. Ut igitur certum habeamus, quales proportiones proprias constituant diurni motus singularum verarum Orbitarum eccentricarum (licet & ipsi adhuc apparentes sint, veluti spectanti ex Sole fonte motus): removenda prius est ab iis motibus propriis, haec phantasia, communis omnibus quinque, motus annui adventitii; sive ille ex ipsius Telluris motu oriatur, secundum :person:`Copernicum <copernicus>`; sive ex motu systematis totius annuo, secundum :person:`Tychonem Brahe <brahe>`: motusque cuique Planetae proprii, enucleati, sub conspectum subjiciendi sunt.
+
+Octavo [#f_0281_m2]_ hactenus egimus de diversis moris vel arcubus unius & ejusdem Planetae. Jam etiam de binorum Planetarum motibus inter se comparatis agendum. Ubi nota definitionem Terminorum, qui sunt nobis futuri necessarii. *Apsidis* [#f_0281_n1]_ *proximas* duorum planetarum dicemus Perihelium superioris, & Aphelium inferioris: non obstante, quod illae vergunt in plagam Mundi, non eandem, sed diversas, & forte contrarias [#f_0281_m3]_ *Motus extremos*, intellige, tardissimum & velocissimum totius circuitus Planetarii. [#f_0281_m4]_ *Convergentes extremos seu Conversos*, qui sunt in binorum Apsidibus proximis, scilicet in Perihelio superioris, & Aphelio inferioris: [#f_0281_m5]_ *Divergentes vel Diversos*, qui in Apsidibus oppositis, scilicet Aphelio supioris [#f_0281_n2]_ & Perihelio inferioris. Rursum igitur hic aliqua pars mei Mysterii Cosmographici, suspensa ante 22. annos, quia nondum liquebat, absolvenda, & huc inferenda est. Inventis enim veris Orbium intervallis, per observationes :person:`Brahei <brahe>`, plurimi temporis labore continuo, tandem, tandem, genuina proportio Temporum periodicorum ad proportionem Orbium — *sera quidem respexit inertem*,
+
+   *Respexit tamen & longo post tempore venit;*
+
+eaque si temporis articulos petis, 8. Mart. hujus anni millesimi sexcentesimi decimi octavi animo concepta, sed infoeliciter ad calculos vocata, eoque pro falsa rejecta, denique 15. Maji reversa, novo capto impetu, expugnavit Mentis meae tenebras: tanta comprobatione & laboris mei septendecennalis in Observationibus Braheanis, & meditationis hujus, in unum conspirantium; ut somniare me, & praesumere quaesitum inter principia, primo crederem. Sed res est certissima exactissimaque, quod [#f_0281_m6]_ *proportio quae est inter binorum quorumcunque Planetarum tempora periodica, sit praecise sesquialtera proportionis* mediarum distantiarum, id
+
+.. [#f_0281_m1] *Marginalis Kepleri (1619, p. 189)*: VII. Rejectio motuum qui apparent ex terra prospicientibus.
+.. [#f_0281_m2] *Marginalis Kepleri (1619, p. 189)*: VIII. Quae proportio periodicorum Temporum ad intervalla binorum quorumcunque a Sole?
+.. [#f_0281_m3] *Marginalis Kepleri (1619, p. 189)*: 2.
+.. [#f_0281_m4] *Marginalis Kepleri (1619, p. 189)*: 3.
+.. [#f_0281_m5] *Marginalis Kepleri (1619, p. 189)*: 4.
+.. [#f_0281_m6] *Marginalis Kepleri (1619, p. 189)*: 5.
+.. [#f_0281_n1] *Nota diplomatica (1619, p. 189)*: The 1619 Linz print reads ``Apſidis proximas`` (misprint for accusative plural ``Apsides proximas``); preserved verbatim.
+.. [#f_0281_n2] *Nota diplomatica (1619, p. 189)*: The 1619 Linz print reads ``Aphelio ſupioris`` (omitting ``er``, misprint for ``superioris``); preserved verbatim.

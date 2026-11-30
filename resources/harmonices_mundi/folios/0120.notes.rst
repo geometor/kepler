@@ -1,0 +1,43 @@
+Folio 0120 (Page 30, Sig. D3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0119.rst``): Page 29 (sig. ``D3r``) — proves there are six permutations of two simultaneous harmonic means within an octave, ending ``ut in tabella sequitur;`` (catchword ``Ordo``).
+- **Current Folio** (``0120.rst``): Page 30 (running header ``30   De Proportionibus``, shoulder heading ``CAP. III.``, unsigned verso ``D3v``, catchword ``sciri``). Presents the complete six-row table of minimal consonant-interval permutations (``3/4, 4/5, 5/6`` through ``3/4, 5/6, 4/5``) and their corresponding four-term harmonic quadruples (``3. 4. 5. 6.`` through ``15. 20. 24. 30.``) with accompanying musical staves, notes that only ``10. 12. 15. 20.`` obeys the ancients' musical-mean definition, derives the famous triad (three-voice harmony) from octave equivalence (``3, 4, 5`` repeated across ``6, 8, 10, 12, 16, 20, 24``), and refutes attempts to ground the musical triad in three-dimensional space, numerology of 3, or directly in the Divine Trinity.
+- **Following Folio** (``0121.rst``): Page 31 (sig. ``D4r``) — continues mid-sentence ``sciri promiscue est impossibile`` (completing ``quas``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. III.``
+- Left margin, beside paragraph 1 below the table (anchored at ``consonent identice;`` via ``[#f_0120_m1]_``): ``De Trinita-`` / ``te concor-`` / ``dantiarum.`` -> ``De Trinitate concordantiarum.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staves in Table** (six individual 5-line bass F-clef staves embedded to the right of the six quadruples in the upper table):
+  1. ``3. 4. 5. 6.`` (with flat on ``5``).
+  2. ``4. 5. 6. 8.`` (with flats on ``5`` and ``6``).
+  3. ``5. 6. 8. 10.``.
+  4. ``10. 12. 15. 20.``.
+  5. ``12. 15. 20. 24.`` (with flat on ``15``).
+  6. ``15. 20. 24. 30.``.
+  Not extracted into ``0120.json``.
+- **Unextracted Left-Inset 10-Note Stacked Staff** (beside ``Quamvis enim existat...``, lines 5–11 below table): Double 5-line musical staff (treble/C-clef over bass F-clef) depicting ten descending notes labeled ``3., 4., 5., 6., 8., 10., 12., 16., 20., 24.``, visualizing three octaves of the triad ``3:4:5``. Not extracted into ``0120.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Table Layout Fidelity**: Preserves the full 1619 table headings (``Ordo Proportionum Consonarum minimarum in una dupla.`` and ``Fasciculus binarum Medietatum Harmonicarum inter chordas Proportionis duplae.``), the two vertical flanking labels (``Locus Termini minoris seu acutissimi.`` on the left, ``Locus Termini majoris, seu gravissimi.`` on the right), and the right-hand inset commentary (``Ex his vero sex bigis medietatum harmonicarum...``).
+- **Restored Subjunctive ``consonent``**: Paragraph 1 below the table prints ``Cum ergo Chordæ proportionis duplæ conſo-nent identicè`` (matching the following subjunctive ``possint``); restored verbatim (previous secondary text erroneously altered it to ``consonant``).
+- **Emended 1619 Printer's Typos**:
+  - Table right column header prints ``Medietatem Harmonica-rum`` (for genitive plural ``Medietatum``); emended to ``Medietatum``.
+  - Right-hand inset paragraph, line 2 prints ``medie-tantum harmonicarum`` (extraneous ``n`` for ``medietatum``); emended to ``medietatum``.
+  - Final paragraph, lines 1–2 print ``hoc nego-gotiū`` (syllable dittography across the line break for ``negotium``); emended to ``negotium``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``quotcunq;`` -> ``quotcunque``, ``neq;`` -> ``neque``, ``nego-gotiū`` -> ``negotium``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alij`` -> ``alii``, ``ternarij`` -> ``ternarii``, ``medijs`` -> ``mediis``), initial vocalic ``V`` -> ``U`` (``Vt`` -> ``Ut``), and Latin grave/circumflex diacritics (``verò``, ``identicè``, ``quàm``, ``longiſſimè``, ``cauſâ``, ``à``, ``planâ``) normalized.
+- **Cross-Folio Boundary**: Opens with the table announced at the end of ``0119.rst`` and ends mid-sentence ``quas`` (catchword ``sciri``), continuing directly into ``sciri promiscue`` on ``0121.rst``.

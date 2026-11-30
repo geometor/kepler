@@ -1,0 +1,34 @@
+Folio 0013 (Page [ded. 1], Sig. \*2r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0012.png``): Blank verso of the 1619 General Title Page.
+- **Current Folio** (``0013.rst``): First unnumbered page of the *Epistola Dedicatoria* (sig. ``* 2`` = ``*2r``, catchword ``uem``). Opens Kepler's dedication of *Harmonices Mundi* to King James I of Great Britain, France, and Ireland (*Defender of the Faith*), explaining both present and longstanding motives for sending the work across the sea from the Imperial Austrian lands amid the early tremors of the Thirty Years' War, hoping this "somewhat harsh dissonance" (*Dissonantiamque hanc paulo duriorem*) will soon resolve into sweet harmony as in a pathetic melody.
+- **Following Folio** (``0014.rst``): Second page of the *Epistola Dedicatoria* (sig. ``*2v``) — opens mid-word ``vem Clausulam desituram.``, completing ``sua-`` as ``suavem``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None printed.
+- **Historical Library Marks**: Top left margin bears a modern pencil shelfmark (``41 / K38h / 1619 / SCDIR``).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Headpiece**: Rectangular foliate-and-scrollwork woodcut headpiece spanning the full type width above ``AD Serenissimum & Potentissimum`` (ornamental header, not a geometric diagram).
+- **Unextracted Woodcut Drop-Cap ``C``**: Ornate square foliate arabesque woodcut initial ``C`` (6 lines tall) opening ``CUR hos ego libros``; minor ink ring smudge appears directly above the ``V`` of ``VR``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Salutation Typography**: Centered display hierarchy in Roman type (``AD / Serenissimum & Potentissimum / Principem & Dominum / D. IACOBUM, / Magnae Britanniae, Franciae, Hiberniae Regem, Fidei Defensorem, &c.``) followed by italic ``Dominum meum Clementissimum.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``IACOBVM`` -> ``IACOBUM``, ``CVR`` -> ``CUR``, ``Prouinciis`` -> ``Provinciis``, ``prouincias`` -> ``provincias``, ``putaui`` -> ``putavi``, ``vt`` -> ``ut``, ``prouidentiam`` -> ``providentiam``, ``diuiniſſimorum`` -> ``divinissimorum``, ``breui`` -> ``brevi``.
+  - Long-s ``ſ``, italic ``ß``/``ſs``, e-caudata ``ę``, and ligatures ``æ``: ``Magnę`` -> ``Magnae``, ``Britanniæ`` -> ``Britanniae``, ``Franciæ`` -> ``Franciae``, ``Hiberniæ`` -> ``Hiberniae``, ``Sereniſsimum`` -> ``Serenissimum``, ``Potentiſsimum`` -> ``Potentissimum``, ``Defenſorem`` -> ``Defensorem``, ``Clementiſsimum`` -> ``Clementissimum``, ``Auguſtiſſimi`` -> ``Augustissimi``, ``hæreditariis`` -> ``haereditariis``, ``Auſtriacis`` -> ``Austriacis``, ``conſpectui`` -> ``conspectui``, ``ſereniſſimo`` -> ``serenissimo``, ``ſiſterem`` -> ``sisterem``, ``cauſas`` -> ``causas``, ``præſentes`` -> ``praesentes``, ``Cæſaris`` -> ``Caesaris``, ``ſtipendia`` -> ``stipendia``, ``demonſtrarem`` -> ``demonstrarem``, ``Chriſtianæ`` -> ``Christianae``, ``ſtudiorum`` -> ``studiorum``, ``curſu`` -> ``cursu``, ``inteſtini`` -> ``intestini``, ``ſiniſtram`` -> ``sinistram``, ``Diſſonantiamque`` -> ``Dissonantiamque``, ``ſua-`` -> ``sua-``.
+  - Diacritics stripped: ``aulâ`` -> ``aula``, ``Germaniâ`` -> ``Germania``, ``Primùm`` -> ``Primum``, ``à`` -> ``a``, ``Mathematicâ`` -> ``Mathematica``, ``paulò`` -> ``paulo``, ``Patheticâ Melodiâ`` -> ``Pathetica Melodia``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``tuoq́;`` -> ``tuoque``.
+  - Standard abbreviations retained: ``D.`` (*Dominum*), ``&c.``, ``Reip.`` (*Reipublicae*).
+- **Cross-Folio Hyphenation**: Ends mid-word ``in sua-`` (catchword ``uem``), joining ``vem`` on ``0014.rst`` as ``suavem``.

@@ -1,0 +1,21 @@
+:folio: 0020
+:page: 2
+:signature: A1v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prooemium
+:title: Liber I Prooemium (p. 2)
+:language: la
+:kind: body
+:status: ok
+
+Prooemium.
+==========
+
+Cum a divisionibus circuli in partes aliquotas aequales, quae fiunt Geometrice & scientifice, hoc est, a figuris planis Regularibus demonstrabilibus, sint nobis petendae causae Proportionum Harmonicarum; illud initio significandum duxi, differentias rerum Geometricarum mentales, hodie, quantum apparet ex libris editis, in solidum ignorari. Adeoque ne ex veteribus quidem, qui has specificas rerum Geometricarum differentias se exacte cognovisse significaverit, praeter :person:`Euclidem <euclid>`, eiusque commentatorem :person:`Proclum <proclus>`, quisquam occurrit. :person:`Pappi <pappus>` quidem Alexandrini, veterumque, quos ille sequitur, distributio Problematum, in Plana, Solida & Linearia, satis est apposita ad habitus mentis circa unamquamque subiecti Geometrici patrem [#f_patrem]_ orientes, explicandos: illa tamen & brevis est verbis, & ad praxin applicata; de theoria nulla fit mentio: & vero nisi tota mente in theoria huius rei occupemur, nunquam assequi poterimus rationes harmonicas. :person:`Proclus Diadochus <proclus>`, [#f_proclus_essentia]_ libris quatuor in primum :person:`Euclidis <euclid>` editis, Philosophum Theoreticum in mathematico subiecto ex professo egit : qui si commentaria sua in decimum etiam librum :person:`Euclidis <euclid>` nobis reliquisset : & nostros Geometras inscitia liberasset non neglectus; & me labore hoc explicandi rerum Geometricarum differentias in solidum sublevasset. Satis enim illi cognita fuisse discrimina ista Entium Mentalium, ex ipso exordio facile apparet, cum principia totius essentiae Mathematicae statuit eadem, quae etiam per omnia Entia vadunt, omniaque a se gignunt, Finem sc. & Infinitum : seu Terminum & Interminatum : terminum vel circumscriptionem pro Forma, interminatum pro Materia agnoscens rerum Geometricarum.
+
+Quantitatum enim propria sunt, Figuratio & proportio, figuratio singularum, proportio iunctarum. Figuratio perficitur terminis, linea enim recta punctis, superficies plana lineis, corpus superficiebus terminatur, circumscribitur & figuratur. Quae igitur finita circumscripta & figurata sunt, illa etiam comprehendi mente possunt: infinita & indeterminata quatenus talia nullis scientiae, quae definitionibus, comparatur, nullis demonstrationum repagulis coartari possunt. Prius autem figurae sunt in Archetypo, quam in Opere, prius in mente divina, quam in creaturis; diverso quidem subiecti modo, sed eadem tamen essentiae suae forma. Igitur quantitatibus figuratio, Mentalis quaedam essentia fit, seu intellectio, earum essentialis differentia. Id multo magis clarum est ex proportionibus. Cum enim figuratio pluribus terminis perficiatur, fit ut propter hanc pluralitatem figuratio proportionibus utatur. Proportio vero quid sit sine mentis actione; id vero intelligi nullatenus potest. Eoque etiam hoc nomine, qui quantitatibus terminos dat pro principio essentiali, is figuratas quantitates intellectualem essentiam habere ponit. Sed non est opus argumentatione, legatur totus liber :person:`Procli <proclus>`; satis apparebit, ipsi differentias intellectuales rerum Geometricarum probe fuisse cognitas: etsi affirmatum hoc ille non ita seorsim solitarium in aperto & conspicuo ponit, ut etiam oscitantem eius admoneat: fluit enim eius oratio pleno velut alveo, copiosissimis undiqua [#f_undiqua]_ strata sententiis abstrusioris philosophiae Platonicae, quas inter & hoc est, libri huius argumentum singulare.
+
+.. [#f_patrem] *Nota diplomatica (1619, p. 2)*: The 1619 Linz print contains the transposition misprint ``patrem`` for ``partem`` (*circa unamquamque subiecti Geometrici partem*).
+.. [#f_proclus_essentia] *Marginalis Kepleri (1619, p. 2)*: Proclus de intellectuali essentia rerum Geometricarum.
+.. [#f_undiqua] *Nota diplomatica (1619, p. 2)*: The 1619 Linz print truncates ``undiquaque`` to ``undiqua`` at the right end of line 45.

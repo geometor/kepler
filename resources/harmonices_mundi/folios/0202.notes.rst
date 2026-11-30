@@ -1,0 +1,36 @@
+Folio 0202 (Page 112 [impr. 108], Sig. O4v) — Transcription & Diplomatic Notes
+=============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0201.rst``): Page 111 (sig. ``O4r``, catchword ``veni-``), ending mid-word ``in-``.
+- **Current Folio** (``0202.rst``): Page 112, **misprinted ``108``** in the 1619 Linz edition (running header ``108   De Configurationibus``, marginal section label ``CAPUT I.`` at top left, unsigned verso ``O4v``, catchword ``niae``). Opens mid-word ``venire idoneam proportionem:`` (healing ``in-`` -> ``invenire``). Answers the objection through the famous analogy of the Athenians honoring Zeno with the privilege of the Prytaneum (the Soul discovers order in sounds/rays, yet *makes* it harmonic by comparing it with its inner Archetype), then transitions to pure, archetypal Harmonies—whose terms are the whole Circle and a demonstratively cut-off Arc, and whose third principle is the judging Mind. Ends mid-word ``Harmo-``.
+- **Following Folio** (``0203.rst``): Page 113 (sig. ``P1r``) — opens mid-word ``niae Archetypicae,`` (healing ``Harmo-`` -> ``Harmoniae``) and turns to Plato and Aristotle on the subsistence of mathematical entities.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAPVT I.`` (section locator header; not footnoted).
+- Left margin, beside lines 2–7 (anchored at ``Idoneam invenire in sensilibus proportionem,`` via ``[#f_faciat_inveniat]_``): ``Quatenus Anima faciat Harmonias & quatenus inveniat.``
+- Left margin, beside lines 17–19 (anchored at ``puras & secretas Harmonias,`` via ``[#f_harmonia_insensilis]_``): ``Quid ſit Harmonia inſenſilis?`` -> ``Quid sit Harmonia insensilis?``
+- Left margin, beside lines 24–25 (anchored at ``Hi vero termini,`` via ``[#f_ejus_termini]_``): ``Ejus termini.``
+- Left margin, beside lines 44–47 (anchored at ``requiritur etiam Mens,`` via ``[#f_mentem_requiri]_``): ``Ad Eꜱꜱᴇ Harmoniæ abſtractæ, Mentem requiri.`` -> ``Ad ESSE Harmoniae abstractae, Mentem requiri.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Pagination Misprint Logged**:
+  - The 1619 running header prints ``108`` instead of ``112`` (duplicating the page number of ``0198.png``; sequence runs ``111`` [``0201``] -> ``108`` [``0202``] -> ``113`` [``0203``]). Recorded in ``:page: 112 [impr. 108]``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``inq;`` -> ``inque``, ``concretā`` -> ``concretam``, ``n.`` -> ``enim`` (line 37), ``figurationē`` -> ``figurationem``, ``arc⁹`` -> ``arcus``, ``lat⁹`` -> ``latus``, ``Itaq;`` -> ``Itaque``.
+  - Standard abbreviation ``sc.`` (line 18) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``radijs`` -> ``radiis``, ``Harmonijs`` -> ``Harmoniis``, ``alijs`` -> ``aliis``, ``ijs`` -> ``iis``, ``ij`` -> ``ii``; ``ſenſile s`` (line 39 loose letter spacing) -> ``sensiles``; marginal small-caps ``Eꜱꜱᴇ`` -> ``ESSE``.
+  - Long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``ſuprà``, ``ergò``, ``ſalvâ``, ``Animâ``, ``modò``, ``Cùm``, ``verò``, ``demonſtrativè``, ``quâ``, ``tantùm``, ``à``, ``quòd``, ``purâ``, ``dummodò``, ``ſuâ``, ``ſecundùm``).
+- **Cross-Folio Boundary**: Opens mid-word ``venire`` (healing ``in-`` from ``0201.rst``) and ends mid-word ``Harmo-`` (catchword ``niæ``) for automatic healing with ``niae`` on ``0203.rst``.

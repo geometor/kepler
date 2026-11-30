@@ -1,0 +1,64 @@
+Folio 0193 (Page 103, Sig. N4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0192.rst``): Page 102 (sig. ``N3v``, catchword ``pidati-``) — ends mid-word ``tertium Tre-``.
+- **Current Folio** (``0193.rst``): Page 103 (running header ``HARMONICIS LIB. III.   103``, right margin ``POLITICA;``, unsigned fourth recto ``N4r``, catchword ``JOAN-``). Completes Section **XXIV.** listing Bodin's chain of cosmic intermediates (items ``4.``–``14.``, noting :person:`Copernicus <copernicus>` on the trepidation/diurnal motions and :person:`Plato <plato>` on apes/women), closes the *Digressio Politica* and Book III with a doxological meditation on cosmic dissonances (vices, monsters, eclipses, geometric incommensurables, divine wrath, the Devil—all directed by God into an absolute cosmic concert, echoing Psalm 118:17 ``non moriar sed vivam, librisque sequentibus narrabo Opera Domini``) and ``Finis Libri III.``, and appends a four-column errata notice ``Lectori.`` correcting pressmen's errors (*Tirocinium Operarum*) in Book III's musical diagrams and numbers.
+- **Following Folio** (``0194.png``, blank verso): Blank verso of p. 103 (sig. ``N4v``), followed by ``0195`` (p. 105, Liber IV Title Page opening *JOANNIS KEPPLERI...*, matching catchword ``JOAN-``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (right margin carries only the section running label ``POLITICA;`` with semicolon).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Typeset Musical Errata Diagrams in ``Lectori.`` (9 staff diagrams across 4 columns)**:
+  - **Column 1 (``Fol. 23``)**:
+
+    1. Top 5-line bass-clef (``F``-clef) staff showing two flagged/dotted semibreve/minim figures labeled ``1. 1.`` above a second staff with diamond semibreve labeled ``2.``.
+    2. Middle (below ``&``) 10-line grand staff (``C``-clef upper, ``F``-clef lower) with three hollow diamond semibreves labeled ``1``, ``2``, ``3``.
+    3. Bottom (below ``&``) 10-line grand staff (``C``-clef upper, ``F``-clef lower) with three hollow diamond semibreves labeled ``1``, ``3``, ``4``.
+
+  - **Column 2 (``&`` / ``& fol. 24.``)**:
+
+    4. Upper (below ``&``) 10-line grand staff (``C``-clef upper, ``F``-clef lower) with three hollow diamond semibreves labeled ``1``, ``4``, ``5``.
+    5. Lower (below ``& fol. 24.``) 10-line grand staff with treble/``C``-clef + flat ``b`` upper and ``F``-clef + flat ``b`` lower, showing three hollow diamond semibreves labeled ``1``, ``5`` (and final lower note).
+
+  - **Column 3 (``&`` / ``Et fol. 29.`` / ``Et fol. 35.``)**:
+
+    6. Upper (below ``&``) 10-line grand staff (``C``-clef upper, ``F``-clef lower) with three hollow diamond semibreves labeled ``2``, ``3``, ``5``.
+    7. Middle (under ``Et fol. 29. in 1. diagrammate``): inline note-symbol substitution ``[brevis/longa] 6 in [semibrevis/minim] 6`` above ``Noram muta``.
+    8. Bottom (under ``Et fol. 35. primum diagramma tale fiat.``): boxed 5-line ``F``-clef staff with four hollow diamond semibreves, flanked by numerical labels ``6`` (top), ``3`` and ``4`` (left), ``2`` and ``3`` (right), and ``8. 9.`` (bottom).
+
+  - **Column 4 (prose & inline staff errata)**:
+
+    9. Inline musical substitution ``Et pro [3-note staff] scribe [3-note staff]`` (two stem-down hollow minims + brevis, altering middle pitch upward by one step) and ``Fol. 57 [5-line G-clef staff with b-flat] Er permuta voces superius, inferius in non nullis Exemplaribus.``
+
+  - None of these musical errata staves are yet extracted into ``0193.json`` / ``0193.g<k>.png``; therefore no ``.. picture::`` directives are embedded in ``0193.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated in ``Lectori.``**:
+  - Ironically, in Kepler's errata notice apologizing for the apprentices' typesetting mistakes (*Tirocinium Operarum*), the 1619 print introduces six fresh slips (five ``r``/``t`` transpositions plus ``lini:``):
+
+    - ``Noram`` for ``Notam`` (Col. 3; annotated via ``[#f_noram]_``).
+    - ``abertant`` for ``aberrant`` (Col. 4; annotated via ``[#f_abertant]_``).
+    - ``Noris`` for ``Notis`` (Col. 4; annotated via ``[#f_noris]_``).
+    - ``pto`` for ``pro`` (Col. 4; annotated via ``[#f_pto]_``).
+    - ``lini:`` for ``lin:`` (Col. 4; annotated via ``[#f_lini]_``).
+    - ``Er`` for ``Et`` (Col. 4; annotated via ``[#f_er]_``).
+
+  - Unhyphenated line breaks ``quomo`` / ``do`` (``Lectori.`` lines 2–3) and loose-spaced ``Exemp la`` / ``ribus.`` (Col. 4) joined cleanly as ``quomodo`` and ``Exemplaribus.``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``mõ-stra`` -> ``monstra`` (lines 13–14), ``rerumq́;`` -> ``rerumque`` (line 18), ``i-pseq;`` -> ``ipseque`` (lines 20–21), ``librisq;`` -> ``librisque`` (line 21).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``ærosas`` -> ``aerosas``, ``cœlestia`` / ``cœlum`` / ``Cœlo`` / ``cœlestium`` -> ``coelestia`` / ``coelum`` / ``Coelo`` / ``coelestium``).
+  - ``hujus`` -> ``huius``, ``ijs`` -> ``iis``, ``conjunctum`` -> ``coniunctum``.
+  - Preserved diaeresis in ``Aërem`` (line 10), two-word ``non nullis`` (Col. 4), and italic ``*superius, inferius*`` (Col. 4).
+  - Latin diacritics stripped (``solâ``, ``paulò``, ``cùm``, ``longè``, ``rectiùs``, ``à``, ``adeò``).
+  - Tagged ``Copernici`` with ``:person:`Copernici <copernicus>``` and ``Platone`` with ``:person:`Platone <plato>```.

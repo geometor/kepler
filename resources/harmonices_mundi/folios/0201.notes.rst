@@ -1,0 +1,33 @@
+Folio 0201 (Page 111, Sig. O4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0200.rst``): Page 110 (sig. ``O3v``, catchword ``ſeu o-``), ending mid-sentence ``ab sensuum vestibulis``.
+- **Current Folio** (``0201.rst``): Page 111 (running header ``HARMONICIS LIB. IV.   111``, unsigned recto ``O4r``, catchword ``veni-``). First of the nine Caput I folios (pp. 111–119) previously omitted from ``liber_iv/cap_01``. Completes the seventh degree of passion (passage of species through fantasy, common sense, memory, reminiscence, and intellective comparison, analogized to a legal verdict passed on an absent person), notes that :person:`Aristotle <aristotle>` never even glanced through a lattice (*ne per transennam quidem aspexit*) at this part of metaphysics, explains in what respect sensible harmonies are both abstract (operating on received species) and concrete (requiring qualitative species and the continued external presence of the sensible objects), and opens the objection that the Soul merely discovers rather than makes proportion. Ends mid-word ``in-``.
+- **Following Folio** (``0202.rst``): Page 112 [impr. 108] (unsigned verso ``O4v``) — opens mid-word ``venire idoneam proportionem:`` (healing ``in-`` -> ``invenire``) and answers with Kepler's doctrine of the inner Archetype of Harmony.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 25–29 (anchored at ``ab ipsis quodammodo rebus abstractas,`` via ``[#f_concretae_an_abstractae]_``): ``Harmoniæ ſenſiles Cōcretæ ſint an abſtractæ?`` -> ``Harmoniae sensiles Concretae sint an abstractae?``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Typographic Peculiarities Annotated**:
+  - Line 21 sets ``opera`` using an inverted (turned 180-degree) ``p̄`` abbreviation sort (visually resembling ``ođa``) in ``hac enim opera jam porro``; expanded to ``opera`` and recorded in ``[#f_colon_facultatis]_``.
+  - Line 22 inserts a stray printed colon in ``Naturâ Facultatis : Harmonicæ``; preserved and documented via ``[#f_colon_facultatis]_``.
+  - Line 41 prints ``illam ſc. movendo ſenſus, hanc comparando`` (feminine ``illam`` referring ad sensum to the sensible thing/term in contrast to ``hanc`` = ``Animam``); preserved verbatim.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``com̄unem`` -> ``communem``, ``p̄`` -> ``per`` (lines 3, 4, 19, 23), ``memorativā`` -> ``memorativam``, ``promūtur`` -> ``promuntur``, ``q̄`` -> ``quae`` (line 5), ``comparationibuſq;`` -> ``comparationibusque``, ``formatq;`` -> ``formatque``, ``comparationisq; ſpeciē`` -> ``comparationisque speciem``, ``reſq;`` -> ``resque``, ``adeòq;`` -> ``adeoque``, ``q̄cq̄d`` -> ``quicquid``, ``mēti`` -> ``menti``, ``còtinuantur`` -> ``continuantur``, ``reſpuūtur`` -> ``respuuntur``, ``ſufficitq;`` -> ``sufficitque``, ``æq̄vocæ`` -> ``aequivocae``, ``mētalem, paſſionē`` -> ``mentalem, passionem``, ``prolix⁹`` -> ``prolixus``, ``ſignificatib⁹`` -> ``significatibus``, ``o[turned p̄]a`` -> ``opera``, ``q̃`` -> ``quam`` (line 23), ``quoq;`` -> ``quoque`` (lines 24, 40), ``adq;`` -> ``adque``, ``miniméq;`` -> ``minimeque``, ``mutuasq;`` -> ``mutuasque``; marginal ``Cōcretæ`` -> ``Concretae``.
+  - Standard abbreviations ``sc.`` (lines 24, 41) and ``&c:`` (line 32) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``orificijs`` -> ``orificiis``, ``ijs`` -> ``iis``, ``ſenſorijs`` -> ``sensoriis``; long-s ``ſ`` and ligatures ``æ`` normalized; accents stripped (``cùm``, ``famâ``, ``Omninò``, ``adeòq;``, ``paulò pòſt``, ``eventûs``, ``porrò``, ``mirificè``, ``Naturâ``, ``quòd``, ``quâ``, ``ſecundò``, ``primùm``, ``verò``, ``potiùs``, ``purâ``, ``miniméq;``, ``coloratâ``, ``coloratè``).
+- **Cross-Folio Boundary**: Opens mid-sentence ``seu orificiis`` (continuing ``ab sensuum vestibulis`` from ``0200.rst``) and ends mid-word ``in-`` (catchword ``veni-``) for automatic healing with ``venire`` on ``0202.rst``.

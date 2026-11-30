@@ -1,0 +1,20 @@
+:folio: 0306
+:page: 214
+:signature: Dd3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 214)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT IX.
+=========
+
+Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus.
+-----------------------------------------------------------------------------------------
+
+Cum igitur videamus, Harmonias universales omnium sex Planetarum non temere posse evenire, praesertim per extremitates motuum, quas vidimus omnes concurrere ad universales Harmonias, exceptis duabus, quae ad proximas universalibus concurrebant : cum multo minus temere possit accidere, ut omnia loca systematis Octavae, constituta libro tertio per sectiones Harmonicas, signentur extremitatibus motuum Planetariorum ; omnium vero minime, ut subtilissimum negocium distinctionis Harmoniarum coelestium in duo genera, durum & molle, casu proveniat, sine cura singulari Opificis : sequitur igitur ut Creator, sapientiae omnis fons, approbator Ordinis perpetuus, scaturigo Geometriae & Harmonices aeterna & superessentialis, ut hic inquam coelestium Opifex ipsissimus, Harmonicas proportiones, ortas ex figuris planis regularibus, adjunxerit ad solidas quinque figuras regulares, exque utraque classe, unum perfectissimum Archetypum coelorum conformaverit ; in quo, sicut per solidas quinque figuras, Ideae relucerent orbium, quibus sex stellae vehuntur : sic etiam per planarum figurarum soboles, Harmonias (libro tertio ex iis deductas), Eccentricitatum in singulis orbibus mensurae, ad motus corporum proportionandos, continerentur : exque his duabus rebus contemperatio una fieret, & majores Orbium proportiones, minoribus Eccentricitatum, ad Harmonias procurandas necessariarum, nonnihil concederent ; & vicissim, ex proportionibus Harmonicis, illae potissimum Planetis accommodarentur, quae cum solida quaque figura cognationem majorem haberent ; qua id per Harmonias fieri potuit : eaque tandem ratione & proportiones Orbium, & singulorum Eccentricitates, ex Archetypo simul enascerentur, ex Orbium vero amplitudine & mole corporum, periodica Tempora singulorum resultarent.
+
+Quam methodum, dum per usitatam Geometris stoecheiosin in lucem Intellectus humani proferre nitor : faveat Author ipse Coelorum, Pater Intellectuum, Largitor sensuum mortalium, ipse immortalis & superbenedictus ; impediatque, ne quid indignum ipsius Majestate, de hoc opere suo, nostrae mentis tenebrae proferant ; efficiatque, ut perfectionem ipsius operum, sanctitate vitae, ad quam Ecclesiam suam in terris elegit, & sanguine filii sui a peccatis mundavit, ope Spiritus sui sancti, nos Dei imitatores aemulemur ; procul habentes omnes dissonantias inimicitiarum, omnes contentiones, aemulationes, iras, rixas, dissensiones, sectas, invidiam, provocationes, irritationes per dicteria, caeteraque carnis opera ; quod mecum omnes, qui spiritum

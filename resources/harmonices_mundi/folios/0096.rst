@@ -1,0 +1,25 @@
+:folio: 0096
+:page: 6
+:signature: A3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 6)
+:language: la
+:kind: body
+:status: ok
+
+*(compositum scilicet ex omnibus suis partibus aliquotis 3. 2. & 1.) Idem etiam conficitur multiplicatione duorum primorum quadratorum 4. & 9.* [#f_fig_4x9]_ *Idem colligitur & componitur ex duobus primis cubis 8. & 27. cum unitate cubica.* [#f_sum_36]_ *Propter usum tam multiplicem huius Speculationis, Tetractys ista a Pythagoreis consideratione & admiratione digna fuit habita inter primas; itaque transsumserunt illam ad Physica, maximeque ad contemplationem Animae, nec minus ad Ethica; & admiscuerunt Theologica aliqua. Nam ut Epiphanius ex Irenaeo contra Valentinianos ostendit, iuramentum fecerunt Tetractyn: intelligebant autem per illa quatuor, Fundum, Silentium, Mentem, Veritatem. Etsi in Carminibus aureis, iuramenti formula non est Tetractys ipsa, sed ille qui per Tetractyn exhibuit Animae perennitatem Essentiae. Animalem quidem Tetractyn Plutarchus physice explicavit; ut sit Sensus, Opinio, Scientia; Mens; addiditque versum*
+
+   Fontem, Naturae quo turget vena perennis.
+
+*Mundanam vero Tetractyn licet accuratius in hunc modum intueri: quod ab unitate, per Ternariam rationem producta, unitate ad implendum intervallum in medium assumpta, Quaternariisque circum veluti lineis rectis septa, sic tandem Tetractys ista Denarium efficiat: cum ipsa sit hoc pacto tertius Trigonorum in genesi: (Nam post unitatem, primus trigonus est 3. cuius basis 2. secundus 6. cuius basis 3. quorum exteriores ternas lineas si duxeris per puncta illic duo, hic tria, Trigonum adumbrantia, relinquitur in medio nihil; Tertius vero Trigonus 10. basi 4.* [#f_trig_3_6_10]_ *si loco punctorum quaternorum, lineas singulas acceperit, exterius circumeuntes: relinquetur in medio punctum unum, quod ad nullam figurantium linearum pertinet, sed interius spacium, veluti cor aut nucleum, adumbrat.) Hac de causa Pythagorei Decadem*
+
+|    Omnicapam Matrem, quae sepiat omnia circum,
+|    Cedere nesciam & Indomitam castamque vocarunt
+
+*ut ait Proclus. Atque ipsa decem unitatum consummatio, sc. denarius ex hac Tetracty collectus, continere & absolvere, seu consummare exornationem totius universi, traditus est a Pythagoreis, quos & Plato sequitur. Nam 1. universitas facta est corporea & sensilis, 2. continet omnia quae sunt in ipsa, indissolubiliter, per vinculum Analogiae seu commensus. 3. Tota est, quippe ex totis Elementis. 4. Rotundum eius corpus est. 5. Ipsa est quae in seipsa patitur, & a seipsa, passiones omnes. 6. Movetur in circulum. 7. Animatum eius corpus est. 8. Temporis effectrix est per revolutiones astrorum. 9. Habet sacra certa sidera, in Deorum numerum relata, quae Annum magnum, ut perfectum, conficiunt. 10. Undiquaque perfecta est universitas rerum, habens in se animalia omnia, quatuor formis assimilata (astra caelo, aves aëri, pisces aquae, quadrupedes terrae.) Hoc pacto ab unitate, (ut Pythagorei,* Munadis ex antro) *progressio est usque ad Quatuor, (ut illi* donec veniatur ad ipsam Tetrada divinam) *sicque denarium parit, matrem omnium uti diximus. Est autem unitatis progressus huiusmodi. Unus enim est Mundus. Binarius signat primam in eo comprehensam multiplicitatem. Ternarius, vinculum & Nodum, coaptationi rerum necessarium: Nam ut duae solae res coeant in unum, seorsim a Tertio, non est possibile.*
+
+.. [#f_fig_4x9] *Diagramma marginale (1619, Liber III p. 6)*: Left margin beside lines 1–7 displays a ``4 x 9`` array of ``36`` units (``4`` columns by ``9`` rows of ``1``s) illustrating ``4 x 9 = 36``.
+.. [#f_sum_36] *Tabula marginalis (1619, Liber III p. 6)*: Left margin beside lines 8–11 displays the vertical cube summation ``27`` + ``8`` + ``1`` = ``36`` (separated by a horizontal rule).
+.. [#f_trig_3_6_10] *Diagrammata marginalia (1619, Liber III p. 6)*: Left margin beside lines 15–24 displays the first three triangular numbers in units: ``3`` (``1`` / ``1 1``), ``6`` (``1`` / ``1 1`` / ``1 1 1``), and ``10`` with a hollow interior center marked ``0`` (``1`` / ``1 1`` / ``1 0 1`` / ``1 1 1 1``).

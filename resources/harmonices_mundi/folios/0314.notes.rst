@@ -1,0 +1,34 @@
+Folio 0314 (Page 222, Sig. Ee3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0313.rst``): Page 221 (sig. ``Ee3r``, catchword ``propor-``) — ends mid-phrase ``majori duorum Planetarum`` in *XVII. Propositio.*
+- **Current Folio** (``0314.rst``): Page 222 (running header ``222   DE MOTIBUS PLANETARUM``, unsigned verso ``Ee3v``, catchword ``Nam``). Concludes **XVII. Propositio.**, summarizes that every adjacent pair except Earth–Venus now has both harmonies, and inaugurates the second deductive division (*Posteriores Rationes*) with **XVIII. Axioma.** (universal six-planet harmonies via extreme motions), **XIX. Axioma.** (latitude of tuning so universal harmonies occur frequently), **XX. Axioma.** (universal harmonies in both *Durum* and *Molle* genera), **XXI. Axioma.** (diverse species of each genus), and the statement of **XXII Propositio.** (extreme planetary motions mark the pitches/keys of the musical scale).
+- **Following Folio** (``0315.rst``): Page 223 (sig. ``Ee4r``) — opens with the proof of *XXII Propositio.* (``*Nam ortus & comparatio...*``), followed by *XXIII* and *XXIV. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``H``, ``H``, ``V``, ``H``, ``E`` open *XVIII–XXII*.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Headings ``XVIII. Axioma.``, ``XIX. Axioma.``, ``XX. Axioma.``, and ``XXI. Axioma.`` carry periods; ``XXII Propositio.`` prints no period after ``XXII``; preserved verbatim.
+  - Line 7 prints ``ſc.,`` (period followed by comma).
+  - Final line of *XXII Propositio.* terminates with a comma ``Musicae,`` (instead of a period) before the proof on p. 223; preserved verbatim.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Line 5: ``uſq;`` -> ``usque``.
+  - Line 7: ``p̄quirem⁹.`` -> ``perquiremus.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``HArmoniæ`` -> ``Harmoniae`` (2x), ``HArmoniarum`` -> ``Harmoniarum``, ``EXtremi`` -> ``Extremi``; vocalic drop-cap ``Vt`` -> ``Ut`` (*XX. Axioma.*).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``neceſſarijs`` -> ``necessariis``), and Latin grave diacritics (``quàm``, ``porrò``, ``præcipuè``, ``tantò``, ``crebriùs``, ``certè``, ``rariſſimè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-phrase ``*proportione motuum,`` (continuing ``duorum Planetarum`` from ``0313.rst``) and ends after the statement of *XXII Propositio.* ``Musicae,`` (catchword ``Nam``, opening the italicized proof on p. 223 / ``0315.rst``).

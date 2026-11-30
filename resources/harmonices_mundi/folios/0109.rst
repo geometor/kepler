@@ -1,0 +1,33 @@
+:folio: 0109
+:page: 19
+:signature: C2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 19)
+:language: la
+:kind: body
+:status: ok
+
+*erit & secundae tertiae & quartae; & sic continue trium inter se proximarum. Omnes igitur proportionales in dupla continua proportione, consonant inter se identice.*
+
+*Nota igitur in talibus, discrimen Consonantiae in genere, & Identisonantiae in specie. Consonant Partes Quarta, Octava, Sedecima & similes etiam propter Axioma I. & figuras, Tetragonum, Octogonum &c: identice vero consonant, propter accedentem propagationem huius sectae figurarum ex bisectione circuli.*
+
+*Nam si absque hac propagatione fuisset; non fuissent identicae earum consonantiae. Cum enim figurae omnes faciant vel multas partes circuli, si aequales; vel inaequales, si tantum binas; cum aream comprehendant; nec circuli aream in aequalia dividant; nec earum latera per centrum ducantur; nec in seipsa recidant; nec aequentur diametro: Consonantiae etiam ex figuris Tetragonicae sectae ortae, dilatassent se quodommodo* [#f_0109_quodommodo]_ *in auditu, & distendissent animum varietate & diversitate vocum manifesta; ut faciunt consonantiae, quae sunt a figuris caeteris, numero non pariter pari laterum constantibus: per prop. I.*
+
+*Non omnis tamen vis adempta est huic figurarum sectae, variandi consonantias, & deflectendi illas a puritate Identisonantiae (sicut ipsae a simplicitate Diametri recesserunt). Primum enim etsi Partis circuli a figura rescissae Consonantia convertitur in meram Identisonantiam (propter dictam propagationem partium circuli, a prima omnium bisectione); tamen gradus Identisonantiae fiunt remotiores, semper enim minor cum proxima se maiore consonans ex opposito identice, fit acutior, multiplicatis oppositionum vicibus; itaque semper augentur vocum intervalla. Secundo, in Parte quidem manet Identisonantia (ut in sectione per diametrum): at in Residuo nequaquam; fit enim Residuum hoc semper in figuris posterioribus seipso deterius, quantum ad Naturam Harmonicam. Sed de Residuis talibus sequuntur Propositiones peculiares.*
+
+*Et vicissim, non sola Tetragonica secta, Identicas gignit consonantias; sed etiam sectae ceterae, in quantum participant bisectione, in tantum etiam Identicas faciunt consonantias; semper enim Pars circuli rescissa a latere figurae posterioris, cum Parte a Prioris latere rescissa consonat identice; ut docent propositiones reliquae. Ita constat Analogia omnibus suis membris.*
+
+*Usus huius Prop: est in sequenti.*
+
+**PROPOSITIO IV.**
+
+Chorda quae consonat cum alterutra Multiplicium proportionis duplae continuae, consonat & cum reliqua: & si ab una dissonat, etiam ab altera dissonat.
+
+*Nam per Pr. III. soni continue duplarum sunt inter se identici. Quod vero Identicarum chordarum uni consonat; & alteri consonat: & caetera, per Ax: VI.*
+
+*Huius propositionis causa positum fuit Axioma VI. & servit haec propositio iam Partibus & Residuis circulorum examinandis. Caveant scioli a contractione Propositionum & Axiomatum: nullan.* [#f_0109_nullan]_ *Tautologia est, omnia necessaria: involvet se, quisquis rem brevius transigere voluerit.*
+
+.. [#f_0109_quodommodo] *Nota diplomatica (1619, Liber III p. 19)*: The 1619 Linz print has the foul-case vowel ``quodommodo`` for ``quodammodo``.
+.. [#f_0109_nullan] *Nota diplomatica (1619, Liber III p. 19)*: The 1619 Linz print contains the compositor's slip ``nullan.`` for ``nulla`` (*nulla Tautologia est*).

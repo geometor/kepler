@@ -1,0 +1,28 @@
+:folio: 0116
+:page: 26
+:signature: D1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_02
+:title: Liber III cap_02 (p. 26)
+:language: la
+:kind: body
+:status: ok
+
+Hic sunt tria exempla, in primo maior pars, est septem octavae, in ultimo Minor est una Nona: in medio, Totum capit partes septem, omnia dissona.
+
+Loca sic [#f_0116_signum]_ notata, Notis usitatae Musicae nequeunt exprimi.
+
+**PROPOSITIO XIX.**
+
+Post Octogonicam nulla datur sectio chordae Harmonica.
+
+*Sequentes enim sectiones aut fiunt per figuras indemonstrabiles, earumque stellas; & tunc partes licet, inter se consonare possint, tamen dissonant a toto, per Ax. III. Aut per figuras demonstrabiles demonstratione impropria, ut per Pentekaedecagonum; dissonantque propriae partes sectionis a toto, per Corollarium ad Ax. III. Aut per demonstrabiles demonstratione propria: quae post Pentagonum omnes sunt parilatera, vide librum I. Ergo partes talium sectionum proprias, oportet constituere numero portionum sectionis impari; si enim pari numero sumerentur, Pars esset non huius sectionis sed prioris propria: ut divisa chorda in 10. si portionum 4. vel 6. sumpseris, perinde est, ac si divisa chorda in 5. sumeres portionum 2. vel 3. Cum ergo Pars sit numero impari, Tota numero pari; ipsa quidem Pars poterit consonare Toti, si non sit maior quinario (per Pr. V.) at una consonantia non sufficit ad sectionem harmonicam, ut patet ex definitione: tunc vero dissonum erit Residuum: tota enim ponitur portionum plurium quam 8. & Residui definitio est, ut sit maius dimidio, sc: maius quam 4. Minimum ergo Residuum in divisione octonaria, est 5. in numerosioribus est maius quam 5. In omnibus ergo sectionibus Chordae post Octonariam, Residua sunt impari numero, maiori quam 5. At qui Numeri impares, maiores quam 5. proprii sunt figurarum indemonstrabilium, per XLV & XLVII libri primi. Ergo per Prop: XVIII huius, Residua haec causantur sectiones non harmonicas.*
+
+**Corollaria.**
+
+I. Sectiones unius chordae Harmonicae sunt numero septem, non plures.
+
+II. Propagatio numerorum, qui sunt characteres sectionum, fit hoc pacto. Initio ponitur Fractionis forma Totum, unitas scilicet su-
+
+.. [#f_0116_signum] *Nota diplomatica (1619, Liber III p. 26)*: In the 1619 Linz print, an inline special double-stroked musical signum stands between ``Loca sic`` and ``notata``, matching the indeterminate pitch marker placed over ``7.`` and ``8.`` in the first and second counterexample staves above.

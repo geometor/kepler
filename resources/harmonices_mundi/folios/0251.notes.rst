@@ -1,0 +1,43 @@
+Folio 0251 (Page 161, Sig. X1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0250.rst``): Page 160 (sig. ``V4v``, catchword ``querer,``) — ends mid-word ``ut eandem ulterius prose-``.
+- **Current Folio** (``0251.rst``): Page 161 (running header ``HARMONICIS LIB IV   161``, printed signature ``X`` = ``X1r``, catchword ``Quod`` — a 1619 catchword slip for ``Quid``). Develops the extended anatomical-physiological analogy between animal bodies and the Earth (plants as hairs, amber/bitumen as secretions, rivers as urine, subterranean sulphur/lightning, metals as blood, seawater absorption as nourishment), answers the objection from *De Stella Nova* that the Earth lacks limbs or growth (invoking Socrates in the *Phaedo* and proposing a fifth species of soul), and cites the formative imagination in fissile stones, the five regular solids in gems/crystals, and the Copernican diurnal rotation of the Earth.
+- **Following Folio** (``0252.rst``): Page 162 (sig. ``X1v``) — opens ``Quid quod & sensus quidam vel tactus vel auditus Telluris globo``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 3–5 (anchored at ``Ut enim`` via ``[#f_0251_m1]_``): ``Animæ Terrenæ opera.`` -> ``Animae Terrenae opera.``
+- Right margin, beside lines 13–14 (anchored at ``Oportet igitur`` via ``[#f_0251_m2]_``): ``Terræ pabulum.`` -> ``Terrae pabulum.``
+- Right margin, beside lines 21–23 (anchored after ``videatur;`` via ``[#f_0251_m3]_``): ``Quæ ſpeci[es] Animæ Telluris.`` -> ``Quae species Animae Telluris.`` (final ``es`` slightly trimmed/tight at the right gutter edge).
+- Right margin, beside lines 40–42 (anchored after ``videret,`` via ``[#f_0251_m4]_``): ``Animæ Telluris imaginatio.`` -> ``Animae Telluris imaginatio.``
+- Right margin, beside lines 43–44 (anchored after ``perpetuo,`` via ``[#f_0251_m5]_``): ``Geometria in gemmis.``
+- Right margin, beside lines 45–46 (anchored after ``sequitur,`` via ``[#f_0251_m6]_``): ``Motus corporis ſui.`` -> ``Motus corporis sui.``
+- Faint handwritten reader annotation in right margin beside lines 37–38 (non-printed; omitted from transcription).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 1 begins mid-word ``querer,`` (healing ``prose-`` from p. 160 / fol. ``0250`` as ``prosequerer,``) and prints ``Animantum`` (not ``Animantium``).
+  - Line 3 prints ``in eſſe`` as two words (``in esse``); preserved verbatim.
+  - Line 12 prints a colon after ``ejectus:`` (not semicolon).
+  - Line 24 prints ``ſic ſit ob Animam`` (subjunctive ``sit``, parallel to ``cùm hæc anima ſit``; not ``fit`` as in the earlier draft).
+  - Lines 28–29 print ``omnia Menti gubernatrici, omnia deliberationi de eo quod optimum, tribuens.`` — the clause ``omnia Menti gubernatrici,`` had been omitted by homoeoteleuton (``omnia ... omnia``) in ``cap_07/la.rst`` and is restored here directly from the 1619 scan.
+  - Line 38 prints ``fæminæ`` (normalized to ``faeminae``, rather than ``foeminae``).
+  - Bottom catchword prints ``Quod`` (printer's slip for ``Quid``, as p. 162 opens ``Quid quòd & ſenſus``).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Line 41: ``inſolenteſq;`` -> ``insolentesque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``ijſdemque`` -> ``iisdemque``), and Latin grave/circumflex diacritics (``hîc``, ``quâ``, ``Hîc``, ``quàm``, ``quòd``, ``cùm``, ``verò``, ``ergò``, ``tantò``, ``confidentiùs``, ``præcipuè``, ``rariùs``, ``perpetuò``, ``rectiſſimè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``querer,`` (healing ``prose-`` from ``0250.rst`` as ``prosequerer,``) and ends cleanly at paragraph end ``accensebit.`` (catchword ``Quod`` [for ``Quid``]).

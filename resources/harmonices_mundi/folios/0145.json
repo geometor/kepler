@@ -1,0 +1,20 @@
+{
+  "folio": "0145",
+  "section": "liber_iii_cap_10",
+  "title": "Harmonices Mundi — liber_iii/cap_10 (fol. 0145)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0145.g1.png",
+      "svg_file": "0145.g1.svg",
+      "bbox": [
+        144,
+        1424,
+        1441,
+        225
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 55, fol. 0145): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct)."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+:folio: 0058
+:page: 40
+:signature: E4v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV end & Prop. XLVI — Arc Trisection & General Division (p. 40)
+:language: la
+:kind: body
+:status: ok
+
+metra speciem lineae considerat, quae necessario communicat aliquid ex Trigonico & Tetragonico lateribus, quantumvis remoto gradu. Atqui numerus 11, Primus existens, nullo modo ad has figuras ducit, cum sit Primus, nihil cum 3. & cum 4. commune habens. Securus igitur est Geometra, falsam esse descriptionem; & potest facile supersedere labore computandi.
+
+Manet igitur per omnes objectiones, per omnes omnium frustraneos conatus, latera figurarum hujusmodi suapte Natura esse ignota & inscibilia. Ut nihil mirum sit, id quod in Archetypo Mundi non potuit inveniri, neque etiam expressum esse in conformatione ipsius Mundi partium.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_46
+
+XLVI. Propositio.
+-----------------
+
+**Sectio circuli arcus cujuscunque in aequalia tria, quinque, septem, &c. & in quacunque ratione, quae non sit antedemonstratarum continue dupla, non est de possibilitate Geometrica tali, quae scientiam generet.**
+
+Sectio arcus in duo, & quatuor, & octo, &c. continue scilicet dupla, Geometrica sane est, fuitque hactenus adhibita. In tria contingit secari & totum Circulum per Trigonum; & Semicirculum, ut in Hexagono; & quartam partem, ut in Dodecagono; & quintam, ut in Pentekaedecagono; & arcum 135 Graduum, ut in Octogono; & arcum 108 graduum, ut in Decagono. In quinque vero contingit secari similiter & totum circulum, per Pentagonum; & semicirculum, ut in Decagono; & tertiam circuli partem, ut in Pentekaedecagono; & arcum 150 graduum, ut in Dodecagono. Idem verum est de horum arcuum semissibus, quadrantibusque, & caeteris partibus proportionis continue subduplae. At hoc non fit propter Trisectionis & Quinisectionis ingenium, sed per accidens, & propter alias figurarum proprietates, de quibus hactenus.
+
+At promiscuam trisectionem, aut sectionem in alia quacunque ratione proposita, quae non sit continue dupla, impossibilem esse, patet ex comparatione bisectionis possibilis. In ea medium ad arcum, & quem ille mensurat, angulum bisecandum, est linea recta, subtensa arcui, quae in duo aequalia secari potest Geometrice : cum aequalitatem harum partium sequatur aequalitas partium arcus cujuscunque, sive parvi sive magni, respectu totius circuli : ex quo fonte & hoc est, quod in Triangulo ab aequalitate laterum licet argumentari ad aequalitatem angulorum oppositorum. Hoc vero medium nos in caeteris sectionibus deserit. Nam etsi recta, arcui subtensa, secari potest in partes quotlibet, idque Geometrice; at non ideo & proportionem ullam partium subtensae (post proportionem aequalitatis) sequitur proportio partium arcus : quemadmodum neque in Triangulo licet a proportione laterum quacunque (praeter unam aequalitatis) argumentari ad eandem proportionem oppositorum angulorum. Nam si subtensa arcus, verbi causa, in tria aequalia, secetur; si quae secant, perpendiculares in subtensam fuerint, media pars arcus erit minor lateralibus : sin ex centro arcus fuerint egressae sectrices, media pars arcus erit major lateralibus. Igitur inter distantiam in-

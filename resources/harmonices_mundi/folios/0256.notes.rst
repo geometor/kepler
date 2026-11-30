@@ -1,0 +1,37 @@
+Folio 0256 (Page 166, Sig. X3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0255.rst``): Page 165 (sig. ``X3r``, catchword ``piet``) — ends mid-word ``quomodo perci-``.
+- **Current Folio** (``0256.rst``): Page 166 (running header ``166   DE CONFIGURATIONIBUS``, unsigned verso ``X3v``, catchword ``externæ``). Replies to the optical objection by observing that even human retinal vision (which Kepler proved in *Astronomiae Pars Optica* p. 169 — noting that François d'Aguilon's *Optica* four years prior missed it) leaves open how the retinal image reaches the soul; then explains how the Earth-soul, situated in a central point yet acting as a spherical/circular *Energia*, emits rectilinear species outward so that a unique planetary ray directed toward its central seat coincides geometrically with its own outward radius, invoking *Dioptrice* Prop. XLV. Ends mid-sentence ``Nullam fieri sensionem rei``.
+- **Following Folio** (``0257.rst``): Page 167 (sig. ``X4r``) — opens ``externae, nisi quatenus ea re sensorium instrumentum afficiatur.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside lines 2–3 (anchored after ``intuearis,`` via ``[#f_0256_m1]_``): ``Ver⁹ viden-di modus.`` -> ``Verus videndi modus.``
+- Left margin, beside lines 6–7 (anchored at ``Fr. Aquilonius,`` via ``[#f_0256_m2]_``): ``Fr. Aquilo-nius.`` -> ``Fr. Aquilonius.``
+- Left margin, beside lines 23–24 (anchored at ``Primum`` via ``[#f_0256_m3]_``): ``fol. 135. 139. 140. 143.``
+- Left margin, beside lines 27–30 (anchored after ``regere,`` via ``[#f_0256_m4]_``): ``Quomodo corpus ſuū moderetur Anima Ter-ræ.`` -> ``Quomodo corpus suum moderetur Anima Terrae.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 1 begins mid-word ``piet`` (healing ``perci-`` from p. 165 / fol. ``0255`` as ``percipiet``).
+  - Line 44 prints ``ſimilimo`` (single ``l``); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``inſtrumēto?`` -> ``instrumento?`` (line 1), ``eóq;`` -> ``eoque`` (line 8), ``Atq;`` -> ``Atque`` (line 15), ``quoq;`` -> ``quoque`` (line 27), ``ej⁹`` -> ``ejus`` (line 28), ``p̄`` -> ``per`` (line 28), ``omniaq;`` -> ``omniaque`` (line 34), ``ſup̄ficiei`` -> ``superficiei`` (lines 34, 37), ``irradiētur`` -> ``irradientur`` (line 35), ``ſol⁹`` -> ``solus`` (line 36), ``punctū`` -> ``punctum`` (line 41), ``iḡr`` -> ``igitur`` (line 42), ``perceptionē`` -> ``perceptionem`` (line 42), ``uni⁹`` -> ``unius`` (line 42), ``congruūt:`` -> ``congruunt:`` (line 44).
+  - Margin: ``Ver⁹`` -> ``Verus``, ``ſuū`` -> ``suum``.
+  - Standard scholarly abbreviations retained: ``Astr.``, ``pag:``, ``Fr.``, ``sc.``, ``prop.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``prodijt`` -> ``prodiit``, ``Ijſdem`` -> ``Iisdem``, ``ijſdem`` -> ``iisdem``, ``dimidij`` -> ``dimidii``, ``radijs`` -> ``radiis``, ``ijs`` -> ``iis``, ``radij`` -> ``radii``), diaeresis ``aëris`` -> ``aeris``, and Latin grave/circumflex/acute diacritics (``penitiùs``, ``hîc``, ``illîc``, ``à``, ``ſolidiſſimè``, ``eóq;``, ``ſanè``, ``quàm``, ``irritò``, ``quâ``, ``quomodò``, ``tunicâ``, ``porrò``, ``forâs``, ``ingenuè``, ``ineptè``, ``cùm``, ``illâ``, ``omninò``, ``ſalvâ``, ``ſummâ``, ``Verùm``, ``Primùm``, ``quî``, ``verè``, ``Cùm``, ``adeò``, ``vulgò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``piet`` (healing ``perci-`` from ``0255.rst`` as ``percipiet``) and ends mid-sentence ``Nullam fieri sensionem rei`` (catchword ``externæ``), continuing into ``externae, nisi quatenus`` on ``0257.rst``.

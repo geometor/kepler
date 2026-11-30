@@ -1,0 +1,65 @@
+:folio: 0127
+:page: 37
+:signature: E3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 37)
+:language: la
+:kind: body
+:status: ok
+
+His addi potest duplicatum intervallum 15. 16. sc. 225. 256. quod paulo minus excedit intervallum 8. 9. quam 15. 16. intervallum 128. 135. Et priora quidem tria oriuntur ex subtractione mutua Concinnorum diversorum : hoc vero ex additione duorum concinnorum aequalium, sed minus usitate.
+
+Atque hinc emicat
+
+Corollarium arithmeticum
+------------------------
+
+*pulchrum admodum in numeris & typo sequenti.*
+
+.. list-table:: Corollarium arithmeticum (quadrata et rectangula numerorum 1–10)
+   :header-rows: 1
+   :widths: 10 10 10 10 10 10 10 10 10 10
+
+   * - 1\.
+     - 2\.
+     - 3\.
+     - 4\.
+     - 5\.
+     - 6\.
+     - 7\.
+     - 8\.
+     - 9\.
+     - 10\.
+   * -
+     - 3\. / 4.
+     -
+     - 15\. / 16.
+     -
+     - 35\. / 36.
+     -
+     - 63\. / 64.
+     -
+     -
+   * -
+     -
+     - 9 / 8.
+     -
+     - 25\. / 24.
+     -
+     - 49\. / 48.
+     -
+     - 81\. / 80.
+     -
+
+Omnis sc. numeri infra decem quadratum cum rectangulo binorum numerorum illum proxime circumstantium constituit intervallum vel consonum vel concinnum vel Tertium, excepto septenarii quadrato 49. & rectangulis ejus duobus 35. & 63. Sed hic exulat concinnum 9. 10. & consona pleraque, praeter 3. 4. Est igitur fortuitum, respectu ordinis Numerorum & facturae hujus typi.
+
+Frustra causas hinc petet arithmeticus, frustra septenarii superstitione occupabitur Pythagoricus, tanquam numeri numerantis: altius res est repetenda ex Geometria, & Numeris numeratis & figuratis, sc. ex ipsis figuris indemonstrabilibus, quarum est prima septangulum. Nam quo minus ultra decem typus continuari possit, sequente Concinni natura ; non jam septenarius amplius impedit, sed alii numeri figurarum indemonstrabilium 9. & 11. qui rectangulum efficiunt 99. quod cum quadrato Denarii 100. constituit intervallum penitus abhorrens a natura Cantus. Usque adeo multum interest inter Axiomata doxastica & epistemonica.
+
+Ordo concinnorum in perfectione, & appellationes.
+-------------------------------------------------
+
+Diximus hactenus de origine & ordine Intervallorum, quae sunt minora consonis: dicendum nunc etiam de eorundem differentiis, deque appellationibus, quas non plane easdem cum veteribus retinere possumus, cum & in rebus ipsis & in causis earum, nobis ab illis discedendum fuerit.
+
+Consentaneum igitur est supra dictis, praesertim Axiomati II. ut horum intervallorum ad concinni naturam pertinentium, quodlibet retineat naturam illorum consonorum, a quibus constituitur. Cum igitur ex consonis duplo intervallo minoribus, perfectissima sint ista 2. 3. & 3. 4.

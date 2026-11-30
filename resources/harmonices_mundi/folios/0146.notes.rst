@@ -1,0 +1,37 @@
+Folio 0146 (Page 56, Sig. G4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0145.rst``): Page 55 (sig. ``G4r``, catchword ``quodam-``), ending mid-sentence ``nam superius est inferiori``.
+- **Current Folio** (``0146.rst``): Page 56 (running header ``56   DE PROPORTIONIBUS``, left-margin running chapter mark ``CAP. X.``, unsigned verso ``G4v``, catchword ``inven-``). Completes the sentence opening the six-row tetrachord table (*Prima forma* through *Sexta forma*), notes how organists ignore the comma between major and minor tones so that disjunct tetrachords become alike and allow transposition from key to key, and derives the six Guidonian solmization syllables (*ut, re, mi, fa, sol, la*) from the three positions of the semitone within a tetrachord.
+- **Following Folio** (``0147.rst``): Page 57 (sig. ``H1r``) — opens ``inventores Musices, non octo.``, continuing the sentence from the bottom of p. 56.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 2: ``CAP. X.`` (running chapter marker, logged here rather than as a body footnote).
+- Left margin, beside ``Huic igitur Tetrachordorum`` (anchored at ``Transpositio`` via ``[#f_0146_transpositio]_``): ``Tranſpoſi-ito.`` -> ``Transposiito.`` (1619 transposition slip for ``Transpositio.``).
+- Left margin, beside ``Rursum haec Tetrachordorum`` (anchored at ``sex illas syllabas`` via ``[#f_0146_syllabarum]_``): ``Vſus ſyllaba rum Vt, Re, Mi, fa, Sol, La,`` -> ``Usus syllabarum Ut, Re, Mi, fa, Sol, La.``
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Length-Bar Diagrams in the Six-Form Table**: To the right of each of the six rows of the tetrachord table, the 1619 print sets three stacked horizontal printer's rules of short, medium, and long lengths illustrating the bottom-to-top ordering of semitone, minor tone, and major tone (corresponding to the legend in the right margin of p. 55). Not extracted into ``0146.json``.
+- **Vertical & Horizontal Rules in Disjunct Tetrachord Comparison**: A vertical rule separates the lower (``G A ♮ c`` / ``G A b c`` / ``Haec ima``) and upper (``& d e fe g`` / ``& d e f g`` / ``& haec summa.``) columns, underscored by a horizontal rule; represented as a two-column ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Slip**:
+  - Paragraph 5, line 4 prints ``compoſità ex duobas Tetrachordis`` (misprint ``duobas`` for ``duobus``); emended to ``duobus``.
+  - Marginal transposition slip ``Tranſpoſi-ito.`` preserved verbatim in ``[#f_0146_transpositio]_`` with ``[sic, pro Transpositio.]``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``Vtrinq;`` -> ``Utrinque``, ``deniq;`` -> ``denique``, ``Atq;`` -> ``Atque``.
+  - Abbreviated table labels ``T.``, ``semiton:``, ``semit:``, ``Semito:`` preserved verbatim as printed, including the italicized ``*Semito:*`` in ``Quinta forma``.
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V``/``v`` -> ``U``/``u``: ``Vtrinq;`` -> ``Utrinque``, ``Vſus`` -> ``Usus``, ``vt, re, mi, fa, sol, la`` -> ``ut, re, mi, fa, sol, la``, ``Vt`` -> ``Ut``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ſemitonij`` -> ``semitonii``); Latin grave/circumflex diacritics stripped (``tantùm``, ``ſolùm``, ``quàm``, ``tantò``, ``quòd``, ``compoſità``, ``pòteramus``, ``nimiùm``, ``verò``).
+  - Blackletter ``h`` for *b durum* (B-natural) in ``G A ♮ c``, ``♮ c d e``, and ``A ♮ c d`` rendered as ``♮``; subscript-style ``dₑ`` and ``fₑ`` normalized to ``de`` and ``fe``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``quodammodo simile`` (continuing ``superius est inferiori`` from ``0145.rst``) and ends mid-sentence ``cur sex syllabis usi sint`` (catchword ``inven-``), continuing ``inventores Musices, non octo.`` on ``0147.rst``.

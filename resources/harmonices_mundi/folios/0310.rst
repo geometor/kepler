@@ -1,0 +1,34 @@
+:folio: 0310
+:page: 218
+:signature: Ee1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 218)
+:language: la
+:kind: body
+:status: ok
+
+**IX. Propositio.**
+
+Saturni & Iovis Motuum extremorum propriae proportiones junctae debuerunt fieri 2. 3. Diapente circiter.
+
+*Id ex antecedenti sequitur, si enim Iovis perihelius motus est triplus aphelii Saturni, & vicissim Iovis aphelius duplus perihelii ♄, quare ablata 1. 2. ab 1. 3; restat 2. 3.*
+
+**X. Axioma.**
+
+Cum libera est electio per caetera, Planetae superiori debetur proportio motuum propria, quae natura prior, aut quae generis praestantioris, aut etiam quae major est.
+
+**XI. Propositio.**
+
+Proportio aphelii motus Saturni ad perihelium debuit fieri 4. 5. Tertia major, Jovialium vero 5. 6. Tertia minor.
+
+*Nam quia junctim possident 2. 3, hoc vero harmonice aliter non dividitur, quam in 4. 5. & 5. 6: Harmostes igitur Deus Harmoniam 2. 3. divisit harmonice, per Ax. I. ejusque partem Harmonicam majorem, & generis Duri praestantioris, quippe masculi, majori & altiori Planetae ♄ dedit, minorem 5. 6. inferiori Iovi, per X.*
+
+**XII. Propositio.**
+
+Veneri & Mercurio debebatur Major Harmonia 1. 4. Disdiapason.
+
+*Nam sicut Cubus est figura prima primariarum : sic Octaedron est prima Secundariarum, per cap. I. hujus libri. Et sicut Cubus geometrice consideratus, est exterior, Octaedron interius, illi sc. inscriptile; sic etiam in Mundo ♄ quidem & ♃ sunt superiorum & exteriorum Planetarum principium, sive ab extra; ☿ vero & ♀ sunt principium interiorum, sive ab intra : & interlocatum est inter illorum curricula Octaedron : vide cap. III. Debetur igitur ♀ & ☿ etiam ex Harmoniis aliqua primaria & cognata Octaedro. Porro ex Harmoniis post 1. 2. & 1. 3, sequitur ordine naturali 1. 4. & est illa cognata cubicae 1. 2. quia ex eadem figurarum secta, sc. Tetragonica est orta, illique commensurabilis est, sc. illius dupla;* [#f_0310_m1]_ *Octaedron vero etiam est Cubo cognatum & commensurabile. Est & cognata 1. 4. Octaedro, privato nomine, propter numerum in illa quidem quaternarium, figuram vero in Octaedro latentem Quadrangulam, cujus orbium proportio dicitur Semidupla. Ejus igitur proportionis est Harmonia 1. 4. continue multiplex, in proportione dupla, est scil. Semiduplae quadrupla, vide cap. II. Ergo 1. 4. debebatur ♀ & ☿. Et quia 1. 2. in Cubo facta est minor Harmonia binorum : cum illi situs obtigerit extimus : erit in Octaedro haec 1. 4. jam major Harmonia binorum ; ut cui situs obtigit intimus. Sed & haec causa est, cur 1. 4. hic pro majori data sit, non pro minori. Cum enim proportio orbium Octaedri sit Semitripla; posito quod perfecta sit inscriptio Octaedri inter planetas, (quanquam non perfecta est, sed penetrat aliquatenus ☿, quod prodest nobis): proportionem igitur convergentium oportet illius Semitriplae sesquialtera esse minorem : atqui vel 1. 3. est plane dupla Semitriplae, & sic major justa; quanto major erit justo 1. 4. quippe major quam 1. 3. Ergo ne dimidium quidem de 1. 4. toleratur inter convergentes. Non potest igitur 1. 4. esse minor Octaedrica : erit igitur Ma-*
+
+.. [#f_0310_m1] *Marginalis Kepleri (1619, p. 218)*: Memineris Voces, Dupla, Tripla, Semitripla &c. interdum dare nomen proportionibus singulis, absolute consideratis ut sunt aliqua Quantitas. interdum vero exprimere proportionem comparatarum inter se binarum Proportionum.

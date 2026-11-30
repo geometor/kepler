@@ -1,0 +1,42 @@
+Folio 0188 (Page 98, Sig. N1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0187.rst``): Page 97 (sig. ``N1r``, catchword ``4. Evi-``) — closes subcase ``3.`` of Section **XXI.**
+- **Current Folio** (``0188.rst``): Page 98 (running header ``98   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``N1v``, catchword ``rerum``). Completes Section **XXI.** across subcases ``4.`` non-malicious damages (*Damna*) and *Arbitri*, ``5`` interest rates (*Usurae*), ``6.`` physician fees (*Remuneratio*, quoting Bodin verbatim with three dry parenthetical ironies from Kepler in Roman type), ``7.`` judicial fees (*Merces iudicis*, pointedly rejected by Kepler for German courts), and ``8.`` inheritance division (*Haereditatum divisio*, primogeniture vs. equal division), then launches Section **XXII.** (*Formae Reip.*). Ends mid-sentence ``Ut cum Populus ipse``.
+- **Following Folio** (``0189.rst``): Page 99 (sig. ``N2r``) — opens ``rerum potens, sponte sua patriciis potissimum,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 1 (anchored at ``illatorum :`` via ``[#f_damna]_``): ``Damna.``
+- Left margin, beside line 6 (anchored at ``& illud,`` via ``[#f_arbitri]_``): ``Arbitri.``
+- Left margin, beside line 11 (anchored at ``partem spectant ;`` via ``[#f_usurae]_``): ``Vſuræ.`` -> ``Usurae.``
+- Left margin, beside lines 16–17 (anchored at ``exscribam.`` via ``[#f_remuneratio]_``): ``Remunera-tio.`` -> ``Remuneratio.``
+- Left margin, beside lines 24–25 (anchored at ``consueverunt.`` via ``[#f_merces_iudicis]_``): ``Merces ju-dicis.`` -> ``Merces iudicis.``
+- Left margin, beside lines 34–35 (anchored at ``utriusque,`` via ``[#f_haereditatum_divisio]_``): ``Hæredita-tũ diviſio.`` -> ``Haereditatum divisio.``
+- Left margin, beside lines 45–46 (anchored at ``conformatum est,`` via ``[#f_formae_reip]_``): ``Formæ Reip.`` -> ``Formae Reip.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 34 prints ``Haereditatem distributio`` (accusative singular slip for genitive plural ``Haereditatum``, confirmed by the marginal note ``Hæredita-tũ diviſio.``); preserved verbatim and annotated via ``[#f_haereditatem]_``.
+- **Typeface Alternation Restored Against Secondary Draft**:
+  - In subcase ``6.`` (lines 17–22), Bodin's direct quotation (*Medicus ad calculum... comparantur.*) is set in italics while all three of Kepler's parenthetical interpolations—``(imo exigit)``, ``(imo nihil, ex formula iuramenti Hippocratis) :``, and ``(non equidem eadem certitudine)``—are set in Roman type in the 1619 print; restored verbatim.
+  - Line 11 prints ``5 Etiam`` without a trailing period after ``5``; preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``utriusq;`` / ``utriusq́;`` -> ``utriusque`` (lines 2, 9, 34), ``neq;`` -> ``neque`` (line 11), ``undiquaq;`` -> ``undiquaque`` (line 20), ``n.`` -> ``enim`` (line 24), ``dumq;`` -> ``dumque`` (line 38).
+  - ``p̄ferũtur`` -> ``praeferuntur`` (line 39), ``reliqⁱs`` -> ``reliquis`` (line 39), marginal ``Hæredita-tũ`` -> ``Haereditatum``.
+  - Standard abbreviations ``Reip:`` (lines 9, 36), ``Rep.`` (line 28), ``reip;`` (line 41, with semicolon) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``fœminas`` -> ``foeminas``), marginal ``Vſuræ.`` -> ``Usurae.``.
+  - ``circumstantijs`` -> ``circumstantiis``, ``jubente`` / ``jubentur`` -> ``iubente`` / ``iubentur``, ``Hujus`` / ``hujusmodi`` -> ``Huius`` / ``huiusmodi``, ``jure`` -> ``iure``, ``justitiæ`` -> ``iustitiae``, ``juramenti`` -> ``iuramenti``, ``judices`` / ``judicibus`` / ``judicia`` -> ``iudices`` / ``iudicibus`` / ``iudicia``, ``major`` / ``majori`` -> ``maior`` / ``maiori``, ``vindicijs`` -> ``vindiciis``, ``adjudicatis`` -> ``adiudicatis``, ``provincijs`` -> ``provinciis``, ``familijs`` -> ``familiis``.
+  - Latin diacritics stripped (``quòd``, ``geometricâ``, ``mixturâ``, ``imò``, ``verò``, ``eâdem``, ``à``, ``Quanquàm``, ``turbatâ``, ``cùm``).

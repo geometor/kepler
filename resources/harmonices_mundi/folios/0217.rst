@@ -1,0 +1,27 @@
+:folio: 0217
+:page: 127
+:signature: Q4r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_03
+:title: Liber IV cap_03 (p. 127)
+:language: la
+:kind: body
+:status: ok
+
+tatis, & non ductis, ut ejus congruentiam aut incongruitatem seorsim a caeteris mens intueatur.
+
+Mens quidem ista potest, quia voluntate utitur, suoque arbitratu saltat [#f_0217_m1]_ in illa quantitatum infinita divisione, quae tota menti simul praesto est ad cogitandum: sensiones vero, perceptionesque aliae naturales, motus denique corporum, per quos adjuvantur perceptiones, non sic in animantis potestate sunt; ut, si infiniti soni, aut binorum planetarum infinitae [#f_0217_m2]_ angulationes per totum circuli ambitum, simul eodem tempore inter se confusae essent, possint se subducere a rejecticiis, inque solos placentes sese recipere: opus igitur habent motu, quo intercedente, omnia quae quantitatis causa confusa essent, per tempora succedentia evolvantur, ut singula sola sensibus accidant. Quod si oculi simile quid menti possunt, ut ex confusione infinita una praesentium sine motu, eligant praestantiora (ut si manuum usae [#f_0217_usae]_ ministerio, ex infinitis circuli subtensis possibilibus eligant delineentque subtensam tertiae parti, latus sc. trianguli): id ipsum non tam oculi, quam mens ipsa per oculos censenda est facere; nec hoc plane sine motu, ut dixi, manuum.
+
+Ut igitur hanc observationem prioribus pronunciatis applicemus [#f_0217_m3]_: oportet, si res aliqua genuinum debet esse subjectum proportionis harmonicae, oportet inquam & quantitatem, longitudinem sc. in illa re inesse, & signa esse bina ad minus, si longitudo est circulus, vel trina, si recta linea, quorum vel unum vel omnia, motu quodam longitudinem rei percurrant, terminique fiant partium longitudinis, inter quas sit proportio: et hoc ad minimum. Atque id fit ex parte in configurationibus, hujus lib. IV. proprio subjecto. Nam ut dicetur capite sequenti, Harmoniae quidem in angulis, quos metitur Zodiacus, considerantur sine motu: anguli tamen ipsi, alii ex aliis, corporum radiantium motu per Zodiacum constituuntur. Sunt tamen modi praestantiores, ad eundem finem tendentes: ut cum corpora, quae habent longitudinem, ipsa & determinantur talibus signis, sursum deorsum errantibus, & trunci qualibet vice intercepti, simul moventur: ut ita non jam corpora, sed motus ipsi corporum, causa longitudinis & brevitatis non temporalis, sed corporeae (quippe motuum incorporatorum, seu corporum in motu constitutorum) [#f_0217_m4]_ inter se comparentur. Quemadmodum se res habet cum sonis: nam sonus est species emissa e corpore, & ut quantum illud, & ut figuratum quadamtenus, & ut in motu constitutum est: quia pro aptitudine figurae est & motus & sonus.
+
+Atque haec jam altera magisque evidens causa est, cur natura hominis, sonorum potissimum proportionibus harmonicis sit dedita. Fit enim hoc rursum ob conformationem sui corporis: in quo guttur illud corpus est, quod pro superioris vel inferioris circuli cartilaginei in aspera arteria [#f_0217_m5]_ constrictione, nunc longum nunc breve est, quodque impulsum spiritu [#f_0217_spiritu]_ ex pulmonum follibus expressi, cavitate sua (figura nempe) motum edit similem, cujus & species accidit auribus, & sensio (arteriae ipsius, ut est in motu constituta) animae sentienti praesto est: quippe hoc communi sensu sentire est, frui speciebus membrorum corporis, ut sunt illa variis affecta & quasi formata motibus: quae species, ut in Dioptricis explicavi, spirituum continuitate feruntur a membris [#f_0217_cor]_
+
+.. [#f_0217_m1] *Marginalis (1619, p. 127)*: Cur motu potissimum enitescant proportiones?
+.. [#f_0217_m2] *Marginalis (1619, p. 127)*: Hoc tamen infra serviet nobis exemplum, adumbrandis Harmoniis radiorum, quadamtenus.
+.. [#f_0217_usae] *Nota diplomatica (1619, p. 127)*: The 1619 Linz print reads ``uſæ`` (*manuum usae ministerio*, feminine plural slip for masculine ``usi`` agreeing with ``oculi``).
+.. [#f_0217_m3] *Marginalis (1619, p. 127)*: Quomodo debeant esse comparata sensilia, ut in iis harmoniae insint.
+.. [#f_0217_m4] *Marginalis (1619, p. 127)*: Quomodo sonantia fiant harmoniarum subjectum.
+.. [#f_0217_m5] *Marginalis (1619, p. 127)*: Quid aspera Arteria sonis conferat ad Harmonias exprimendas.
+.. [#f_0217_spiritu] *Nota diplomatica (1619, p. 127)*: The 1619 Linz print reads ``impulſum ſpiritu`` at the tight right margin (missing final ``s`` of genitive ``spiritus`` matching ``expressi``, or missing nasal macron for ``spiritum``).
+.. [#f_0217_cor] *Nota diplomatica (1619, p. 127)*: Line 47 of the 1619 Linz print ends ``à membris cor-`` (with catchword ``poris``), while p. 128 (fol. 0218) opens with the full word ``corporis,``; the dittographic ``cor-`` is omitted here so the cross-folio text joins cleanly as ``a membris corporis,``.

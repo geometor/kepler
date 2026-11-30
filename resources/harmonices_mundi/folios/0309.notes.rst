@@ -1,0 +1,37 @@
+Folio 0309 (Page 217, Sig. Ee1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0308.rst``): Page 216 (sig. ``Dd4v``, catchword ``VII. Pro-``) — ends *VI. Propositio.*
+- **Current Folio** (``0309.rst``): Page 217 (running header ``HARMONICIS LIBER V.   217``, signed ``Ee`` = ``Ee1r``, catchword ``IX. Pro-``). Proves **VII Propositio.** (a fourth ``3:4`` cannot occur between converging extreme motions unless the sum of the two planets' individual motion-ratios exceeds a fifth ``2:3``) and **VIII. Propositio.** (Saturn and Jupiter, governed by the first Platonic solid, the Cube, receive the primary harmonies ``1:2`` and ``1:3``, i.e., octave and octave-plus-fifth).
+- **Following Folio** (``0310.rst``): Page 218 (sig. ``Ee1v``) — opens with **IX. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside lines 1–2 of *VII Propositio.*: chapter rubric ``CAP. IX.`` (lightly inked at ``IX``; not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``H`` and ``S`` open *VII Propositio.* and *VIII. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Heading ``VII Propositio.`` prints no period after ``VII``; ``VIII. Propositio.`` prints periods after both ``VIII.`` and ``Propositio.``; preserved verbatim.
+  - All numerical ratios verified against the 1619 scan: ``3. 4.``, ``4480. 5424.``, ``75. 100.``, ``1000. 795.``, ``750. 795 :``, ``9434. 7950.``, ``8901. 6320.``, ``10000. 7100.``, ``7100. 795.``, ``1. 2. & 1. 3.``, ``1. 2,``, ``1. 3.``.
+  - *VIII. Propositio.* prints ``Iovi`` (statement) and ``Iovis`` (proof) with capital ``I``; ``cubicorum. per cap. III.`` prints a period before lowercase ``per``.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - *VII Propositio.* proof, line 10: ``inscripta.`` (missing final ``e`` for ``inscriptae`` agreeing with ``regularis figurae``); preserved verbatim and annotated via ``[#f_0309_n1]_``.
+  - *VII Propositio.* proof, line 18: ``7100. 795.`` (dropped trailing ``0`` for ``7100. 7950.``); preserved verbatim and annotated via ``[#f_0309_n2]_``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``p̄portionis`` -> ``proportionis``, ``p̄`` -> ``per`` (*VIII. Propositio.* proof), ``iḡr`` -> ``igitur`` (3x), ``cujuſcunq;`` -> ``cujuscunque``, ``Itaq;`` -> ``Itaque``, ``cuicunq;`` -> ``cuicunque``, ``utrinq;`` -> ``utrinque``.
+  - ``-us`` suspension ``⁹``: ``mot⁹`` -> ``motus`` (2x), ``Ton⁹`` -> ``Tonus``, ``huj⁹`` -> ``hujus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``HArmonia`` -> ``Harmonia``, ``SAturno`` -> ``Saturno``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijdem`` -> ``iidem``, ``Medij`` -> ``Medii``, ``medij`` -> ``medii``), and Latin grave/circumflex diacritics (``quàm``, ``primò``, ``à``, ``verò``, ``ſecundò``, ``cùm``, ``ſecundùm``, ``Ergò``, ``proximè``, ``Semitriplâ``, ``meritò``, ``multò``, ``ſeſquialterâ``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **VII Propositio.** and ends cleanly at the end of **VIII. Propositio.** (catchword ``IX. Pro-``).

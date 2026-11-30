@@ -1,0 +1,2760 @@
+{
+  "edition": "harmonices_mundi",
+  "title": "Harmonices Mundi Libri V",
+  "author": "Johannes Kepler",
+  "imprint": "Linz: Johann Planck for Gottfried Tampach, 1619",
+  "witness": "Editio princeps (Linz, 1619), 358 scanned images (329 content folios, 29 non-content scans)",
+  "total_scans": 358,
+  "content_folios": 329,
+  "non_content_folios": 29,
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "Front marbled binding cover (1619 Linz copy)"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "note": "Front marbled pastedown / endpaper"
+    },
+    "0003": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0004": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0005": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0006": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0007": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0008": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0009": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0010": {
+      "kind": "blank",
+      "note": "Front blank flyleaf"
+    },
+    "0011": {
+      "kind": "frontmatter",
+      "page": "[i]",
+      "book": "Harmonices Mundi",
+      "section": "00_frontmatter",
+      "unit": "",
+      "title": "General Title Page — Harmonices Mundi Libri V (Linz, 1619)"
+    },
+    "0012": {
+      "kind": "blank",
+      "note": "Blank verso of 1619 General Title Page"
+    },
+    "0013": {
+      "kind": "frontmatter",
+      "page": "[ded. 1]",
+      "book": "Harmonices Mundi",
+      "section": "00_dedicatio",
+      "unit": "harmonices_mundi/dedicatio",
+      "title": "Dedicatio — To King James I of Great Britain (fol. 0013)"
+    },
+    "0014": {
+      "kind": "frontmatter",
+      "page": "[ded. 2]",
+      "book": "Harmonices Mundi",
+      "section": "00_dedicatio",
+      "unit": "harmonices_mundi/dedicatio",
+      "title": "Dedicatio — To King James I of Great Britain (fol. 0014)"
+    },
+    "0015": {
+      "kind": "frontmatter",
+      "page": "[ded. 3]",
+      "book": "Harmonices Mundi",
+      "section": "00_dedicatio",
+      "unit": "harmonices_mundi/dedicatio",
+      "title": "Dedicatio — To King James I of Great Britain (fol. 0015)"
+    },
+    "0016": {
+      "kind": "frontmatter",
+      "page": "[ded. 4]",
+      "book": "Harmonices Mundi",
+      "section": "00_dedicatio",
+      "unit": "harmonices_mundi/dedicatio",
+      "title": "Dedicatio — To King James I of Great Britain (fol. 0016)"
+    },
+    "0017": {
+      "kind": "frontmatter",
+      "page": "[ded. 5]",
+      "book": "Harmonices Mundi",
+      "section": "00_dedicatio",
+      "unit": "harmonices_mundi/dedicatio",
+      "title": "Dedicatio — To King James I of Great Britain (fol. 0017)"
+    },
+    "0018": {
+      "kind": "blank",
+      "note": "Blank verso of Epistola Dedicatoria"
+    },
+    "0019": {
+      "kind": "frontmatter",
+      "page": "1",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "",
+      "title": "Liber I Title Page — De Figurarum Regularium Demonstratione"
+    },
+    "0020": {
+      "kind": "body",
+      "page": "2",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prooemium",
+      "title": "Liber I Prooemium (p. 2)"
+    },
+    "0021": {
+      "kind": "body",
+      "page": "3",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prooemium",
+      "title": "Liber I Prooemium (p. 3)"
+    },
+    "0022": {
+      "kind": "body",
+      "page": "4",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prooemium",
+      "title": "Liber I Prooemium (p. 4)"
+    },
+    "0023": {
+      "kind": "body",
+      "page": "5",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prooemium",
+      "title": "Liber I Prooemium (p. 5)"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "6",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prooemium",
+      "title": "Liber I Prooemium end, Def. I–II (p. 6)"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "7",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_02",
+      "title": "Liber I Def. II–V & Prop. IV (p. 7)"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "8",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_06",
+      "title": "Liber I Def. VI–IX (p. 8)"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "9",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_10",
+      "title": "Liber I Def. X–XIII (p. 9)"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "10",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_14",
+      "title": "Liber I Def. XIV–XVI (p. 10)"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "11",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_16",
+      "title": "Liber I Def. XVI–XVIII (p. 11)"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "12",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_18",
+      "title": "Liber I Def. XVIII–XX & Prop. XXI (p. 12)"
+    },
+    "0031": {
+      "kind": "body",
+      "page": "13",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_21",
+      "title": "Liber I Prop. XXI, Def. XXII, Prop. XXIII–XXIV (p. 13)"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "14",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_24",
+      "title": "Liber I Prop. XXIV & Def. XXV (p. 14)"
+    },
+    "0033": {
+      "kind": "body",
+      "page": "15",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_26",
+      "title": "Liber I Def. XXVI — Divina Proportio (p. 15)"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "16",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/def_26",
+      "title": "Liber I Def. XXVI & Prop. XXVII (p. 16)"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "17",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_27",
+      "title": "Liber I Prop. XXVII & Prop. XXVIII (p. 17)"
+    },
+    "0036": {
+      "kind": "body",
+      "page": "18",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_29",
+      "title": "Liber I Prop. XXIX — Mizon & Elasson (p. 18)"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "19",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_29",
+      "title": "Liber I Prop. XXIX cont. (p. 19)"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "20",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_29",
+      "title": "Liber I Prop. XXIX end, Prop. XXX & Prop. XXXI (p. 20)"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "21",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_32",
+      "title": "Liber I Prop. XXXII & Prop. XXXIII (p. 21)"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "22",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_34",
+      "title": "Liber I Prop. XXXIV, Prop. XXXV & Prop. XXXVI (p. 22)"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "23",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_36",
+      "title": "Liber I Prop. XXXVI — Octagon & Octagram (p. 23)"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "24",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_36",
+      "title": "Liber I Prop. XXXVI end, Prop. XXXVII & Prop. XXXVIII (p. 24)"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "25",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_38",
+      "title": "Liber I Prop. XXXVIII — Triangle & Hexagon, Prop. XXXIX (p. 25)"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "26",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_39",
+      "title": "Liber I Prop. XXXIX — Dodecagon & Star (p. 26)"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "27",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_39",
+      "title": "Liber I Prop. XXXIX end, Prop. XL (24-gon) & Prop. XLI (p. 27)"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "28",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_41",
+      "title": "Liber I Prop. XLI — Decagon & Decagram (p. 28)"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "29",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_42",
+      "title": "Liber I Prop. XLII — Pentagon & Pentagram (p. 29)"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "30",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_42",
+      "title": "Liber I Prop. XLII end & Prop. XLIII (p. 30)"
+    },
+    "0049": {
+      "kind": "body",
+      "page": "31",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_43",
+      "title": "Liber I Prop. XLIII end & Prop. XLIV (15-gon) (p. 31)"
+    },
+    "0050": {
+      "kind": "body",
+      "page": "32",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_44",
+      "title": "Liber I Prop. XLIV end & Prop. XLV — Unconstructibility of Heptagon (p. 32)"
+    },
+    "0051": {
+      "kind": "body",
+      "page": "33",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. (p. 33)"
+    },
+    "0052": {
+      "kind": "body",
+      "page": "34",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. (p. 34)"
+    },
+    "0053": {
+      "kind": "body",
+      "page": "35",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. (p. 35)"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "36",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. — Bürgi's Coss (p. 36)"
+    },
+    "0055": {
+      "kind": "body",
+      "page": "37",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. — Cossic Analysis of Pentagon (p. 37)"
+    },
+    "0056": {
+      "kind": "body",
+      "page": "38",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. — Metaphysics of Non-Entities (p. 38)"
+    },
+    "0057": {
+      "kind": "body",
+      "page": "39",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV cont. — Dürer's Heptagon & Hendecagon (p. 39)"
+    },
+    "0058": {
+      "kind": "body",
+      "page": "40",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_45",
+      "title": "Liber I Prop. XLV end & Prop. XLVI — Arc Trisection (p. 40)"
+    },
+    "0059": {
+      "kind": "body",
+      "page": "41 [impr. 43]",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_46",
+      "title": "Liber I Prop. XLVI — Bürgi Analytic Trisection (p. 41 [impr. 43])"
+    },
+    "0060": {
+      "kind": "body",
+      "page": "42",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_46",
+      "title": "Liber I Prop. XLVI — Pappus & Clavius Trisection (p. 42)"
+    },
+    "0061": {
+      "kind": "body",
+      "page": "43",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_46",
+      "title": "Liber I Prop. XLVI — Hyperbola & Viète (p. 43)"
+    },
+    "0062": {
+      "kind": "body",
+      "page": "44",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_46",
+      "title": "Liber I Prop. XLVI end & Prop. XLVII — Nonagon (p. 44)"
+    },
+    "0063": {
+      "kind": "body",
+      "page": "45",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_47",
+      "title": "Liber I Prop. XLVII (Giordano Bruno), Cor. XLVIII & Prop. XLIX (p. 45)"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "46",
+      "book": "Harmonices Mundi — Liber I",
+      "section": "01_liber_i",
+      "unit": "harmonices_mundi/liber_i/prop_49",
+      "title": "Liber I Prop. XLIX end & L. Comparatio Figurarum — Finis Libri I (p. 46)"
+    },
+    "0065": {
+      "kind": "body",
+      "page": "47",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/definitiones",
+      "title": "Liber II Prooemium (p. 47)"
+    },
+    "0066": {
+      "kind": "body",
+      "page": "48",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/definitiones",
+      "title": "Liber II Def. I–V (p. 48)"
+    },
+    "0067": {
+      "kind": "body",
+      "page": "49",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/definitiones",
+      "title": "Liber II Def. V–XIII (p. 49)"
+    },
+    "0068": {
+      "kind": "body",
+      "page": "50",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/definitiones",
+      "title": "Liber II Def. XIII end, Prop. XIV–XVI (p. 50)"
+    },
+    "0069": {
+      "kind": "body",
+      "page": "51",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_16",
+      "title": "Liber II Prop. XVI–XIX (p. 51)"
+    },
+    "0070": {
+      "kind": "body",
+      "page": "52",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_19",
+      "title": "Liber II Prop. XIX — Planar Tilings & Figure Aa (p. 52)"
+    },
+    "0071": {
+      "kind": "body",
+      "page": "55",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/figura_aa",
+      "title": "Liber II Figure Aa–Bb & Prop. XX (p. 55)"
+    },
+    "0072": {
+      "kind": "body",
+      "page": "56",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_20",
+      "title": "Liber II Prop. XX — Three-Species Planar Tilings (p. 56)"
+    },
+    "0073": {
+      "kind": "body",
+      "page": "57",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_21",
+      "title": "Liber II Prop. XXI, Ax. XXII, Prop. XXIII–XXV (p. 57)"
+    },
+    "0074": {
+      "kind": "body",
+      "page": "58",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_25",
+      "title": "Liber II Prop. XXV — Five Platonic Solids (p. 58)"
+    },
+    "0075": {
+      "kind": "blank",
+      "note": "Blank verso of Liber II tipped-in copperplate"
+    },
+    "0076": {
+      "kind": "body",
+      "page": "Tab. A–X (ad p. 53)",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_19",
+      "title": "Liber II Copperplate I — Planar Congruences A–X"
+    },
+    "0077": {
+      "kind": "blank",
+      "note": "Blank verso of Liber II tipped-in copperplate"
+    },
+    "0078": {
+      "kind": "body",
+      "page": "Tab. Y–Aa (ad p. 53v)",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/figura_aa",
+      "title": "Liber II Copperplate II — Star Congruences Y, Z, Aa"
+    },
+    "0079": {
+      "kind": "body",
+      "page": "Tab. Bb–Ll (ad p. 54)",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_20",
+      "title": "Liber II Copperplate III — Planar Congruences Bb–Ll"
+    },
+    "0080": {
+      "kind": "blank",
+      "note": "Blank verso of Liber II tipped-in copperplate"
+    },
+    "0081": {
+      "kind": "body",
+      "page": "Tab. Mm–Xx (ad p. 54v)",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_25",
+      "title": "Liber II Copperplate IV — Platonic, Stellated (Ss, Tt) & Rhombic (Vv, Xx) Solids"
+    },
+    "0082": {
+      "kind": "blank",
+      "note": "Blank verso of Liber II tipped-in copperplate"
+    },
+    "0083": {
+      "kind": "body",
+      "page": "59",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_25",
+      "title": "Liber II Prop. XXV — Cosmic Elements & Polyhedral Hypothesis (p. 59)"
+    },
+    "0084": {
+      "kind": "body",
+      "page": "60",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_25",
+      "title": "Liber II Prop. XXV end & Prop. XXVI — Stellated Solids (p. 60)"
+    },
+    "0085": {
+      "kind": "body",
+      "page": "61",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_27",
+      "title": "Liber II Prop. XXVII — Rhombic Solids & Prop. XXVIII start (p. 61)"
+    },
+    "0086": {
+      "kind": "body",
+      "page": "62",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_28",
+      "title": "Liber II Prop. XXVIII — Archimedean Solids (p. 62)"
+    },
+    "0087": {
+      "kind": "body",
+      "page": "63",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_28",
+      "title": "Liber II Prop. XXVIII cont. (p. 63)"
+    },
+    "0088": {
+      "kind": "body",
+      "page": "64",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_28",
+      "title": "Liber II Prop. XXVIII cont. (p. 64)"
+    },
+    "0089": {
+      "kind": "body",
+      "page": "65",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/prop_28",
+      "title": "Liber II Prop. XXVIII end & Consectarium XXIX (p. 65)"
+    },
+    "0090": {
+      "kind": "body",
+      "page": "66",
+      "book": "Harmonices Mundi — Liber II",
+      "section": "02_liber_ii",
+      "unit": "harmonices_mundi/liber_ii/consectarium_29",
+      "title": "Liber II Consectarium XXIX end & XXX — Finis Libri II (p. 66)"
+    },
+    "0091": {
+      "kind": "frontmatter",
+      "page": "1",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "",
+      "title": "Liber III Title Page — De Ortu Proportionum Harmonicarum"
+    },
+    "0092": {
+      "kind": "body",
+      "page": "2",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 2)"
+    },
+    "0093": {
+      "kind": "body",
+      "page": "3",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 3)"
+    },
+    "0094": {
+      "kind": "body",
+      "page": "4",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 4)"
+    },
+    "0095": {
+      "kind": "body",
+      "page": "5",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 5)"
+    },
+    "0096": {
+      "kind": "body",
+      "page": "6",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 6)"
+    },
+    "0097": {
+      "kind": "body",
+      "page": "7",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 7)"
+    },
+    "0098": {
+      "kind": "body",
+      "page": "8",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 8)"
+    },
+    "0099": {
+      "kind": "body",
+      "page": "9",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/prooemium",
+      "title": "Liber III prooemium (p. 9)"
+    },
+    "0100": {
+      "kind": "body",
+      "page": "10",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 10)"
+    },
+    "0101": {
+      "kind": "body",
+      "page": "11",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 11)"
+    },
+    "0102": {
+      "kind": "body",
+      "page": "12",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 12)"
+    },
+    "0103": {
+      "kind": "body",
+      "page": "13",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 13)"
+    },
+    "0104": {
+      "kind": "body",
+      "page": "14",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 14)"
+    },
+    "0105": {
+      "kind": "body",
+      "page": "15",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 15)"
+    },
+    "0106": {
+      "kind": "body",
+      "page": "16",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 16)"
+    },
+    "0107": {
+      "kind": "body",
+      "page": "17",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 17)"
+    },
+    "0108": {
+      "kind": "body",
+      "page": "18",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 18)"
+    },
+    "0109": {
+      "kind": "body",
+      "page": "19",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 19)"
+    },
+    "0110": {
+      "kind": "body",
+      "page": "20",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 20)"
+    },
+    "0111": {
+      "kind": "body",
+      "page": "21",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_01",
+      "title": "Liber III cap_01 (p. 21)"
+    },
+    "0112": {
+      "kind": "body",
+      "page": "22",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 22)"
+    },
+    "0113": {
+      "kind": "body",
+      "page": "23",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 23)"
+    },
+    "0114": {
+      "kind": "body",
+      "page": "24",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 24)"
+    },
+    "0115": {
+      "kind": "body",
+      "page": "25",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 25)"
+    },
+    "0116": {
+      "kind": "body",
+      "page": "26",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 26)"
+    },
+    "0117": {
+      "kind": "body",
+      "page": "27",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 27)"
+    },
+    "0118": {
+      "kind": "body",
+      "page": "28",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_02",
+      "title": "Liber III cap_02 (p. 28)"
+    },
+    "0119": {
+      "kind": "body",
+      "page": "29",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_03",
+      "title": "Liber III cap_03 (p. 29)"
+    },
+    "0120": {
+      "kind": "body",
+      "page": "30",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_03",
+      "title": "Liber III cap_03 (p. 30)"
+    },
+    "0121": {
+      "kind": "body",
+      "page": "31",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_03",
+      "title": "Liber III cap_03 (p. 31)"
+    },
+    "0122": {
+      "kind": "body",
+      "page": "32",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 32)"
+    },
+    "0123": {
+      "kind": "body",
+      "page": "33",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 33)"
+    },
+    "0124": {
+      "kind": "body",
+      "page": "34",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 34)"
+    },
+    "0125": {
+      "kind": "body",
+      "page": "35",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 35)"
+    },
+    "0126": {
+      "kind": "body",
+      "page": "36",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 36)"
+    },
+    "0127": {
+      "kind": "body",
+      "page": "37",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 37)"
+    },
+    "0128": {
+      "kind": "body",
+      "page": "38",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 38)"
+    },
+    "0129": {
+      "kind": "body",
+      "page": "39",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_04",
+      "title": "Liber III cap_04 (p. 39)"
+    },
+    "0130": {
+      "kind": "body",
+      "page": "40",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_05",
+      "title": "Liber III cap_05 (p. 40)"
+    },
+    "0131": {
+      "kind": "body",
+      "page": "41",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_05",
+      "title": "Liber III cap_05 (p. 41)"
+    },
+    "0132": {
+      "kind": "body",
+      "page": "42",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_05",
+      "title": "Liber III cap_05 (p. 42)"
+    },
+    "0133": {
+      "kind": "body",
+      "page": "43",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_06",
+      "title": "Liber III cap_06 (p. 43)"
+    },
+    "0134": {
+      "kind": "body",
+      "page": "44",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_06",
+      "title": "Liber III cap_06 (p. 44)"
+    },
+    "0135": {
+      "kind": "body",
+      "page": "45",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_07",
+      "title": "Liber III cap_07 (p. 45)"
+    },
+    "0136": {
+      "kind": "body",
+      "page": "46",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_07",
+      "title": "Liber III cap_07 (p. 46)"
+    },
+    "0137": {
+      "kind": "body",
+      "page": "47",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_08",
+      "title": "Liber III cap_08 (p. 47)"
+    },
+    "0138": {
+      "kind": "body",
+      "page": "48",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_08",
+      "title": "Liber III cap_08 (p. 48)"
+    },
+    "0139": {
+      "kind": "body",
+      "page": "49",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_08",
+      "title": "Liber III cap_08 (p. 49)"
+    },
+    "0140": {
+      "kind": "body",
+      "page": "47bis",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_08",
+      "title": "Liber III cap_08 (p. 47bis)"
+    },
+    "0141": {
+      "kind": "body",
+      "page": "51",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_09",
+      "title": "Liber III cap_09 (p. 51)"
+    },
+    "0142": {
+      "kind": "body",
+      "page": "52",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_09",
+      "title": "Liber III cap_09 (p. 52)"
+    },
+    "0143": {
+      "kind": "body",
+      "page": "53",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_09",
+      "title": "Liber III cap_09 (p. 53)"
+    },
+    "0144": {
+      "kind": "body",
+      "page": "54",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_09",
+      "title": "Liber III cap_09 (p. 54)"
+    },
+    "0145": {
+      "kind": "body",
+      "page": "55",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_10",
+      "title": "Liber III cap_10 (p. 55)"
+    },
+    "0146": {
+      "kind": "body",
+      "page": "56",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_10",
+      "title": "Liber III cap_10 (p. 56)"
+    },
+    "0147": {
+      "kind": "body",
+      "page": "57",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_10",
+      "title": "Liber III cap_10 (p. 57)"
+    },
+    "0148": {
+      "kind": "body",
+      "page": "58",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_11",
+      "title": "Liber III cap_11 (p. 58)"
+    },
+    "0149": {
+      "kind": "body",
+      "page": "59",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_11",
+      "title": "Liber III cap_11 (p. 59)"
+    },
+    "0150": {
+      "kind": "body",
+      "page": "60",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_12",
+      "title": "Liber III cap_12 (p. 60)"
+    },
+    "0151": {
+      "kind": "body",
+      "page": "61",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_13",
+      "title": "Liber III cap_13 (p. 61)"
+    },
+    "0152": {
+      "kind": "body",
+      "page": "62",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_13",
+      "title": "Liber III cap_13 (p. 62)"
+    },
+    "0153": {
+      "kind": "body",
+      "page": "63 [impr. 73]",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_13",
+      "title": "Liber III cap_13 (p. 63 [impr. 73])"
+    },
+    "0154": {
+      "kind": "body",
+      "page": "64",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_13",
+      "title": "Liber III cap_13 (p. 64)"
+    },
+    "0155": {
+      "kind": "body",
+      "page": "65",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_13",
+      "title": "Liber III cap_13 (p. 65)"
+    },
+    "0156": {
+      "kind": "body",
+      "page": "66",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_13",
+      "title": "Liber III cap_13 (p. 66)"
+    },
+    "0157": {
+      "kind": "body",
+      "page": "67",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 67)"
+    },
+    "0158": {
+      "kind": "body",
+      "page": "68",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 68)"
+    },
+    "0159": {
+      "kind": "body",
+      "page": "69",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 69)"
+    },
+    "0160": {
+      "kind": "body",
+      "page": "70",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 70)"
+    },
+    "0161": {
+      "kind": "body",
+      "page": "71",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 71)"
+    },
+    "0162": {
+      "kind": "body",
+      "page": "72",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 72)"
+    },
+    "0163": {
+      "kind": "body",
+      "page": "73",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 73)"
+    },
+    "0164": {
+      "kind": "body",
+      "page": "74",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_14",
+      "title": "Liber III cap_14 (p. 74)"
+    },
+    "0165": {
+      "kind": "body",
+      "page": "75",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_15",
+      "title": "Liber III cap_15 (p. 75)"
+    },
+    "0166": {
+      "kind": "body",
+      "page": "76",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_15",
+      "title": "Liber III cap_15 (p. 76)"
+    },
+    "0167": {
+      "kind": "body",
+      "page": "77",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_15",
+      "title": "Liber III cap_15 (p. 77)"
+    },
+    "0168": {
+      "kind": "body",
+      "page": "78",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_15",
+      "title": "Liber III cap_15 (p. 78)"
+    },
+    "0169": {
+      "kind": "body",
+      "page": "79",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_15",
+      "title": "Liber III cap_15 (p. 79)"
+    },
+    "0170": {
+      "kind": "body",
+      "page": "80",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_15",
+      "title": "Liber III cap_15 (p. 80)"
+    },
+    "0171": {
+      "kind": "body",
+      "page": "81",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 81)"
+    },
+    "0172": {
+      "kind": "body",
+      "page": "82",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 82)"
+    },
+    "0173": {
+      "kind": "body",
+      "page": "83",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 83)"
+    },
+    "0174": {
+      "kind": "body",
+      "page": "84",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 84)"
+    },
+    "0175": {
+      "kind": "body",
+      "page": "85",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 85)"
+    },
+    "0176": {
+      "kind": "body",
+      "page": "86",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 86)"
+    },
+    "0177": {
+      "kind": "body",
+      "page": "87",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 87)"
+    },
+    "0178": {
+      "kind": "body",
+      "page": "88",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 88)"
+    },
+    "0179": {
+      "kind": "body",
+      "page": "89",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 89)"
+    },
+    "0180": {
+      "kind": "body",
+      "page": "90",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 90)"
+    },
+    "0181": {
+      "kind": "body",
+      "page": "91",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 91)"
+    },
+    "0182": {
+      "kind": "body",
+      "page": "92",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 92)"
+    },
+    "0183": {
+      "kind": "body",
+      "page": "93",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 93)"
+    },
+    "0184": {
+      "kind": "body",
+      "page": "94",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 94)"
+    },
+    "0185": {
+      "kind": "body",
+      "page": "95",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 95)"
+    },
+    "0186": {
+      "kind": "body",
+      "page": "96",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 96)"
+    },
+    "0187": {
+      "kind": "body",
+      "page": "97",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 97)"
+    },
+    "0188": {
+      "kind": "body",
+      "page": "98",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 98)"
+    },
+    "0189": {
+      "kind": "body",
+      "page": "99",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 99)"
+    },
+    "0190": {
+      "kind": "body",
+      "page": "100",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 100)"
+    },
+    "0191": {
+      "kind": "body",
+      "page": "101",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 101)"
+    },
+    "0192": {
+      "kind": "body",
+      "page": "102",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 102)"
+    },
+    "0193": {
+      "kind": "body",
+      "page": "103",
+      "book": "Harmonices Mundi — Liber III",
+      "section": "03_liber_iii",
+      "unit": "harmonices_mundi/liber_iii/cap_16",
+      "title": "Liber III cap_16 (p. 103)"
+    },
+    "0194": {
+      "kind": "blank",
+      "note": "Blank verso following Finis Libri III (p. 103)"
+    },
+    "0195": {
+      "kind": "frontmatter",
+      "page": "105",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/praeambulum",
+      "title": "Liber IV Title Page — De Configurationibus Harmonicis"
+    },
+    "0196": {
+      "kind": "body",
+      "page": "106",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/praeambulum",
+      "title": "Liber IV praeambulum (p. 106)"
+    },
+    "0197": {
+      "kind": "body",
+      "page": "107",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/praeambulum",
+      "title": "Liber IV praeambulum (p. 107)"
+    },
+    "0198": {
+      "kind": "body",
+      "page": "108",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 108)"
+    },
+    "0199": {
+      "kind": "body",
+      "page": "109",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 109)"
+    },
+    "0200": {
+      "kind": "body",
+      "page": "110",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 110)"
+    },
+    "0201": {
+      "kind": "body",
+      "page": "111",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 111)"
+    },
+    "0202": {
+      "kind": "body",
+      "page": "112 [impr. 108]",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 112 [impr. 108])"
+    },
+    "0203": {
+      "kind": "body",
+      "page": "113",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 113)"
+    },
+    "0204": {
+      "kind": "body",
+      "page": "114",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 114)"
+    },
+    "0205": {
+      "kind": "body",
+      "page": "115",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 115)"
+    },
+    "0206": {
+      "kind": "body",
+      "page": "116",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 116)"
+    },
+    "0207": {
+      "kind": "body",
+      "page": "117",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 117)"
+    },
+    "0208": {
+      "kind": "body",
+      "page": "118",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 118)"
+    },
+    "0209": {
+      "kind": "body",
+      "page": "119",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 (p. 119)"
+    },
+    "0210": {
+      "kind": "body",
+      "page": "120",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_01",
+      "title": "Liber IV cap_01 end & cap_02 start (p. 120)"
+    },
+    "0211": {
+      "kind": "body",
+      "page": "121",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_02",
+      "title": "Liber IV cap_02 (p. 121)"
+    },
+    "0212": {
+      "kind": "body",
+      "page": "122",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_02",
+      "title": "Liber IV cap_02 (p. 122)"
+    },
+    "0213": {
+      "kind": "body",
+      "page": "123",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_02",
+      "title": "Liber IV cap_02 (p. 123)"
+    },
+    "0214": {
+      "kind": "body",
+      "page": "124",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_03",
+      "title": "Liber IV cap_03 (p. 124)"
+    },
+    "0215": {
+      "kind": "body",
+      "page": "125",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_03",
+      "title": "Liber IV cap_03 (p. 125)"
+    },
+    "0216": {
+      "kind": "body",
+      "page": "126",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_03",
+      "title": "Liber IV cap_03 (p. 126)"
+    },
+    "0217": {
+      "kind": "body",
+      "page": "127",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_03",
+      "title": "Liber IV cap_03 (p. 127)"
+    },
+    "0218": {
+      "kind": "body",
+      "page": "128",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_03",
+      "title": "Liber IV cap_03 (p. 128)"
+    },
+    "0219": {
+      "kind": "body",
+      "page": "129",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_04",
+      "title": "Liber IV cap_04 (p. 129)"
+    },
+    "0220": {
+      "kind": "body",
+      "page": "130",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_04",
+      "title": "Liber IV cap_04 (p. 130)"
+    },
+    "0221": {
+      "kind": "body",
+      "page": "131",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_04",
+      "title": "Liber IV cap_04 (p. 131)"
+    },
+    "0222": {
+      "kind": "body",
+      "page": "132",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_04",
+      "title": "Liber IV cap_04 (p. 132)"
+    },
+    "0223": {
+      "kind": "body",
+      "page": "133",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 133)"
+    },
+    "0224": {
+      "kind": "body",
+      "page": "134",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 134)"
+    },
+    "0225": {
+      "kind": "body",
+      "page": "135",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 135)"
+    },
+    "0226": {
+      "kind": "body",
+      "page": "136",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 136)"
+    },
+    "0227": {
+      "kind": "body",
+      "page": "137",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 137)"
+    },
+    "0228": {
+      "kind": "body",
+      "page": "138",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 138)"
+    },
+    "0229": {
+      "kind": "body",
+      "page": "139",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 139)"
+    },
+    "0230": {
+      "kind": "body",
+      "page": "140",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 140)"
+    },
+    "0231": {
+      "kind": "body",
+      "page": "141",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 141)"
+    },
+    "0232": {
+      "kind": "body",
+      "page": "142",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 142)"
+    },
+    "0233": {
+      "kind": "body",
+      "page": "143",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 143)"
+    },
+    "0234": {
+      "kind": "body",
+      "page": "144",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 144)"
+    },
+    "0235": {
+      "kind": "body",
+      "page": "145",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 145)"
+    },
+    "0236": {
+      "kind": "body",
+      "page": "146",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 146)"
+    },
+    "0237": {
+      "kind": "body",
+      "page": "147",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 147)"
+    },
+    "0238": {
+      "kind": "body",
+      "page": "148",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 148)"
+    },
+    "0239": {
+      "kind": "body",
+      "page": "149",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 149)"
+    },
+    "0240": {
+      "kind": "body",
+      "page": "149bis",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_05",
+      "title": "Liber IV cap_05 (p. 149bis)"
+    },
+    "0241": {
+      "kind": "body",
+      "page": "151",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_06",
+      "title": "Liber IV cap_06 (p. 151)"
+    },
+    "0242": {
+      "kind": "body",
+      "page": "152",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_06",
+      "title": "Liber IV cap_06 (p. 152)"
+    },
+    "0243": {
+      "kind": "body",
+      "page": "153",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_06",
+      "title": "Liber IV cap_06 (p. 153)"
+    },
+    "0244": {
+      "kind": "body",
+      "page": "154",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_06",
+      "title": "Liber IV cap_06 (p. 154)"
+    },
+    "0245": {
+      "kind": "body",
+      "page": "155",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_06",
+      "title": "Liber IV cap_06 (p. 155)"
+    },
+    "0246": {
+      "kind": "body",
+      "page": "156",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_06",
+      "title": "Liber IV cap_06 (p. 156)"
+    },
+    "0247": {
+      "kind": "body",
+      "page": "157",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 157)"
+    },
+    "0248": {
+      "kind": "body",
+      "page": "158",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 158)"
+    },
+    "0249": {
+      "kind": "body",
+      "page": "159",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 159)"
+    },
+    "0250": {
+      "kind": "body",
+      "page": "160",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 160)"
+    },
+    "0251": {
+      "kind": "body",
+      "page": "161",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 161)"
+    },
+    "0252": {
+      "kind": "body",
+      "page": "162",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 162)"
+    },
+    "0253": {
+      "kind": "body",
+      "page": "163",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 163)"
+    },
+    "0254": {
+      "kind": "body",
+      "page": "164",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 164)"
+    },
+    "0255": {
+      "kind": "body",
+      "page": "165",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 165)"
+    },
+    "0256": {
+      "kind": "body",
+      "page": "166",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 166)"
+    },
+    "0257": {
+      "kind": "body",
+      "page": "167",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 167)"
+    },
+    "0258": {
+      "kind": "body",
+      "page": "168",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 168)"
+    },
+    "0259": {
+      "kind": "body",
+      "page": "169",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 169)"
+    },
+    "0260": {
+      "kind": "body",
+      "page": "170",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 170)"
+    },
+    "0261": {
+      "kind": "body",
+      "page": "171",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 171)"
+    },
+    "0262": {
+      "kind": "body",
+      "page": "172",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 172)"
+    },
+    "0263": {
+      "kind": "body",
+      "page": "173",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 173)"
+    },
+    "0264": {
+      "kind": "body",
+      "page": "174",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 174)"
+    },
+    "0265": {
+      "kind": "body",
+      "page": "175",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 175)"
+    },
+    "0266": {
+      "kind": "body",
+      "page": "176",
+      "book": "Harmonices Mundi — Liber IV",
+      "section": "04_liber_iv",
+      "unit": "harmonices_mundi/liber_iv/cap_07",
+      "title": "Liber IV cap_07 (p. 176)"
+    },
+    "0267": {
+      "kind": "frontmatter",
+      "page": "177",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "",
+      "title": "Liber V Title Page — De Harmonia Perfectissima Motuum Coelestium"
+    },
+    "0268": {
+      "kind": "body",
+      "page": "178",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/prooemium",
+      "title": "Liber V Prooemium — Jacio en Aleam (p. 178)"
+    },
+    "0269": {
+      "kind": "body",
+      "page": "179",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/prooemium",
+      "title": "Liber V Prooemium, Capita Index & Timaeus Greek (p. 179)"
+    },
+    "0270": {
+      "kind": "body",
+      "page": "180",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/prooemium",
+      "title": "Liber V Prooemium end & Caput I — Five Solid Figures (p. 180)"
+    },
+    "0271": {
+      "kind": "body",
+      "page": "181",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_01",
+      "title": "Liber V Caput I — Polyhedral Nestings & Marriages (p. 181)"
+    },
+    "0272": {
+      "kind": "body",
+      "page": "182",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_01",
+      "title": "Liber V Caput I end (Stellated Solid) & Caput II start (p. 182)"
+    },
+    "0273": {
+      "kind": "body",
+      "page": "183",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_02",
+      "title": "Liber V Caput II — Kinship of Harmonies & Solids (p. 183)"
+    },
+    "0274": {
+      "kind": "body",
+      "page": "184",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_02",
+      "title": "Liber V Caput II end & Caput III start (p. 184)"
+    },
+    "0275": {
+      "kind": "body",
+      "page": "185",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Copernicus & Tycho Brahe (p. 185)"
+    },
+    "0276": {
+      "kind": "body",
+      "page": "186",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Axioms I–IV (p. 186)"
+    },
+    "0277": {
+      "kind": "blank",
+      "note": "Blank verso of Liber V folding planetary-orbits copperplate (ad p. 186)"
+    },
+    "0278": {
+      "kind": "body",
+      "page": "ad pag. 186",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Folding Copperplate — Planetary Orbs & Polyhedra"
+    },
+    "0279": {
+      "kind": "body",
+      "page": "187",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Echinus & Axiom V (p. 187)"
+    },
+    "0280": {
+      "kind": "body",
+      "page": "188",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Axioms V–VI (p. 188)"
+    },
+    "0281": {
+      "kind": "body",
+      "page": "189",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Axiom VII & Prop. VIII (Third Law) (p. 189)"
+    },
+    "0282": {
+      "kind": "body",
+      "page": "190",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Prop. VIII cont. & Axioms IX–XI (p. 190)"
+    },
+    "0283": {
+      "kind": "body",
+      "page": "191",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V Caput III — Axioms XII–XIII (p. 191)"
+    },
+    "0284": {
+      "kind": "body",
+      "page": "192",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_03_prop_08",
+      "title": "Liber V cap_03_prop_08 end & cap_04 start (p. 192)"
+    },
+    "0285": {
+      "kind": "body",
+      "page": "193",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 193)"
+    },
+    "0286": {
+      "kind": "body",
+      "page": "194",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 194)"
+    },
+    "0287": {
+      "kind": "body",
+      "page": "195",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 195)"
+    },
+    "0288": {
+      "kind": "body",
+      "page": "196",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 196)"
+    },
+    "0289": {
+      "kind": "body",
+      "page": "197",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 197)"
+    },
+    "0290": {
+      "kind": "body",
+      "page": "198",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 198)"
+    },
+    "0291": {
+      "kind": "body",
+      "page": "199",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 199)"
+    },
+    "0292": {
+      "kind": "body",
+      "page": "200",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 200)"
+    },
+    "0293": {
+      "kind": "body",
+      "page": "201",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 201)"
+    },
+    "0294": {
+      "kind": "body",
+      "page": "202",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_04",
+      "title": "Liber V cap_04 (p. 202)"
+    },
+    "0295": {
+      "kind": "body",
+      "page": "203",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_05",
+      "title": "Liber V cap_05 (p. 203)"
+    },
+    "0296": {
+      "kind": "body",
+      "page": "204",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_05",
+      "title": "Liber V cap_05 (p. 204)"
+    },
+    "0297": {
+      "kind": "body",
+      "page": "205",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_05",
+      "title": "Liber V cap_05 (p. 205)"
+    },
+    "0298": {
+      "kind": "body",
+      "page": "206",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_05",
+      "title": "Liber V cap_05 (p. 206)"
+    },
+    "0299": {
+      "kind": "body",
+      "page": "207",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_06",
+      "title": "Liber V cap_06 (p. 207)"
+    },
+    "0300": {
+      "kind": "body",
+      "page": "208",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_07",
+      "title": "Liber V cap_07 (p. 208)"
+    },
+    "0301": {
+      "kind": "body",
+      "page": "209",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_07",
+      "title": "Liber V cap_07 (p. 209)"
+    },
+    "0302": {
+      "kind": "body",
+      "page": "210",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_07",
+      "title": "Liber V cap_07 (p. 210)"
+    },
+    "0303": {
+      "kind": "body",
+      "page": "211",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_07",
+      "title": "Liber V cap_07 (p. 211)"
+    },
+    "0304": {
+      "kind": "body",
+      "page": "212 (misprinted 213)",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_07",
+      "title": "Liber V cap_07 (p. 212 (misprinted 213))"
+    },
+    "0305": {
+      "kind": "body",
+      "page": "213",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_08",
+      "title": "Liber V cap_08 (p. 213)"
+    },
+    "0306": {
+      "kind": "body",
+      "page": "214",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 214)"
+    },
+    "0307": {
+      "kind": "body",
+      "page": "215",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 215)"
+    },
+    "0308": {
+      "kind": "body",
+      "page": "216",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 216)"
+    },
+    "0309": {
+      "kind": "body",
+      "page": "217",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 217)"
+    },
+    "0310": {
+      "kind": "body",
+      "page": "218",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 218)"
+    },
+    "0311": {
+      "kind": "body",
+      "page": "219",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 219)"
+    },
+    "0312": {
+      "kind": "body",
+      "page": "220",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 220)"
+    },
+    "0313": {
+      "kind": "body",
+      "page": "221",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 221)"
+    },
+    "0314": {
+      "kind": "body",
+      "page": "222",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 222)"
+    },
+    "0315": {
+      "kind": "body",
+      "page": "223",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 223)"
+    },
+    "0316": {
+      "kind": "body",
+      "page": "224",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 224)"
+    },
+    "0317": {
+      "kind": "body",
+      "page": "225",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 225)"
+    },
+    "0318": {
+      "kind": "body",
+      "page": "226",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 226)"
+    },
+    "0319": {
+      "kind": "body",
+      "page": "227",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 227)"
+    },
+    "0320": {
+      "kind": "body",
+      "page": "228 (misprinted 225)",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 228 (misprinted 225))"
+    },
+    "0321": {
+      "kind": "body",
+      "page": "229 (misprinted 226)",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 229 (misprinted 226))"
+    },
+    "0322": {
+      "kind": "body",
+      "page": "230",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 230)"
+    },
+    "0323": {
+      "kind": "body",
+      "page": "231",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 231)"
+    },
+    "0324": {
+      "kind": "body",
+      "page": "232",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 232)"
+    },
+    "0325": {
+      "kind": "body",
+      "page": "233",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 233)"
+    },
+    "0326": {
+      "kind": "body",
+      "page": "234",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 234)"
+    },
+    "0327": {
+      "kind": "body",
+      "page": "235",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 235)"
+    },
+    "0328": {
+      "kind": "body",
+      "page": "236 (misprinted 225)",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 236 (misprinted 225))"
+    },
+    "0329": {
+      "kind": "body",
+      "page": "237 (misprinted 231)",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 237 (misprinted 231))"
+    },
+    "0330": {
+      "kind": "body",
+      "page": "238",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 238)"
+    },
+    "0331": {
+      "kind": "body",
+      "page": "239",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 239)"
+    },
+    "0332": {
+      "kind": "body",
+      "page": "240",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 240)"
+    },
+    "0333": {
+      "kind": "body",
+      "page": "241",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 241)"
+    },
+    "0334": {
+      "kind": "body",
+      "page": "242",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 242)"
+    },
+    "0335": {
+      "kind": "body",
+      "page": "243",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_09",
+      "title": "Liber V cap_09 (p. 243)"
+    },
+    "0336": {
+      "kind": "body",
+      "page": "244",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_10",
+      "title": "Liber V Caput X — Epilogus de Sole (p. 244)"
+    },
+    "0337": {
+      "kind": "body",
+      "page": "245",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_10",
+      "title": "Liber V Caput X — Epilogus de Sole (p. 245)"
+    },
+    "0338": {
+      "kind": "body",
+      "page": "246",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_10",
+      "title": "Liber V Caput X — Epilogus de Sole (p. 246)"
+    },
+    "0339": {
+      "kind": "body",
+      "page": "247",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_10",
+      "title": "Liber V Caput X — Epilogus de Sole (p. 247)"
+    },
+    "0340": {
+      "kind": "body",
+      "page": "248",
+      "book": "Harmonices Mundi — Liber V",
+      "section": "05_liber_v",
+      "unit": "harmonices_mundi/liber_v/cap_10",
+      "title": "Liber V Caput X — Epilogus de Sole (p. 248)"
+    },
+    "0341": {
+      "kind": "body",
+      "page": "249",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 249)"
+    },
+    "0342": {
+      "kind": "body",
+      "page": "250",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 250)"
+    },
+    "0343": {
+      "kind": "body",
+      "page": "251",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 251)"
+    },
+    "0344": {
+      "kind": "body",
+      "page": "252",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 252)"
+    },
+    "0345": {
+      "kind": "body",
+      "page": "253",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 253)"
+    },
+    "0346": {
+      "kind": "body",
+      "page": "254",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Appendix ad L. V. Harmonicorum — Ptolemy & Fludd (p. 254)"
+    },
+    "0347": {
+      "kind": "body",
+      "page": "255",
+      "book": "Harmonices Mundi — Appendix",
+      "section": "06_appendix",
+      "unit": "harmonices_mundi/liber_v/appendix",
+      "title": "Emendanda in Opere (p. 255)"
+    },
+    "0348": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0349": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0350": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0351": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0352": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0353": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0354": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0355": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0356": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0357": {
+      "kind": "blank",
+      "note": "Rear blank verso / flyleaf"
+    },
+    "0358": {
+      "kind": "archive_boilerplate",
+      "note": "Back marbled binding cover (1619 Linz copy)"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+:folio: 0336
+:page: 244
+:signature: Hh2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_10
+:title: Liber V Caput X — Epilogus de Sole (p. 244)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT X.
+========
+
+Epilogus de Sole, coniecturalis.
+--------------------------------
+
+A Musica caelesti ad auditorem, a Musis ad Choragum Apollinem; a Planetis sex circumeuntibus, Harmoniasque facientibus, ad Solem in curriculorum omnium centro, immobilem loco, in seipsum tamen se revolventem. Cum enim absolutissima sit inter extremos Planetarum motus Harmonice, non quoad veras celeritates per auram aetheriam: sed quoad angulos, quos formant termini diurnorum arcuum de orbitis planetarum, connexi cum centro Solis; Harmonia vero non decoret terminos, id est, motus per se singulos; sed quatenus inter se juncti & comparati, fiunt objectum alicujus Mentis: & cum nullum objectum frustra sit ordinatum, non existente aliqua re, quae illo moveatur; anguli vero isti praesupponere videantur actionem aliquam, similem visus nostri, aut certe sensionis illius, qua libr. IV Natura sublunaris percipiebat angulos radiorum ex Planetis, in terra formatos: equidem qualis in Sole visus, qui oculi sint, aut quis instinctus alius, percipiendi hos angulos, etiam sine oculis, aestimandique Harmonias motuum, ad mentis vestibulum quacunque porta ingredientium, quae denique Mens ista in Sole; conjicere non facile est, terram incolentibus. Utcunque tamen se habeant ista, certe circumpositio illa sex orbium primariorum circa Solem, colentium illum perpetuis circumvolutionibus, & veluti adorantium (sicut seorsim Jovis globum quatuor, Saturnum duo, Tellurem vero & nos ejus incolas unica Luna cursu cingit, colit, fovet, nobisque famulatur) ; & illi considerationi jam accedens speciale hoc negocium Harmonicum, vestigium evidentissimum summae providentiae rerum Solarium, hanc a me confessionem extorquent: Non tantum exire in totum Mundum ex Sole, ut a foco vel oculo Mundi, Lucem; ut ex corde, vitam & calorem, ut a rege & motore, motum omnem: sed vicissim etiam in Solem colligi ex omni Mundana provincia, jure regio, hos veluti reditus Harmoniae desiderabilissimae, imo confluentes eo species motuum binorum, mentis alicujus opera in unam Harmoniam colligari, & velut ex rudi argento atque auro Monetam signari : denique in Sole CURIAM, Palatium, & Praetorium seu Regiam esse totius regni Naturae ; quoscunque dederit illi Creator Cancellarios, Palatinos, Praefectos; quibuscunque paraverit istas sedes, seu creatis statim ab initio, seu olim huc transferendis. Nam & terrestris iste ornatus potissima sui parte, diu admodum speculatoribus & usurpatoribus, quibus tamen erat destinatus, carebat, sedesque vacuae erant. Subit igitur animum cogitatio, quid sibi voluerint antiqui Pythagoraei apud :person:`Aristotelem <aristotle>`, qui centrum Mundi (quorsum Ignem referebant, Solem vero subintelligebant) soliti sunt appellare Jovis EXCUBIAS, ΔΙΟΣ ΦΥΛΑΚΗΝ ; quid item vetus interpres agitaverit animo, cum versicu-

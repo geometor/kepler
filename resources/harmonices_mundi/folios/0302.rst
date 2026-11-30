@@ -1,0 +1,34 @@
+:folio: 0302
+:page: 210
+:signature: Dd1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_07
+:title: Liber V cap_07 (p. 210)
+:language: la
+:kind: body
+:status: ok
+
+secundum [#f_0302_secundum]_ igitur sceleton erit, in quo inter Terram & ♀ est altera possibilis Harmonia 5. 8. Ubi de ♀ aphelio motu diurno 94 *pr.* 50 *sec.* pars octava 11 *pr.* 51 *sec* + sumpta quinquies, occupat de motu Telluris 59 *pr.* 16 *sec.* & de perihelio ♀ 97 *pr.* 37 *sec.* pars consimilis, occupat de motu Telluris 61 *pr.* 1 *sec.* Caeteri igitur Planetae concordant sequentibus motibus diurnis.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0302.g1.png
+      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Molle (Ut ♮ [pro b] concordet and Ut c concordet) (Harmonices Mundi V.7, p. 210, fol. 0302)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 210, fol. 0302): Harmoniae Planetarum omnium seu universales Generis Mollis (*Ut ♮ [pro b] concordet.* / *Ut c concordet.*).
+
+   .. picture:: 0302.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Universal six-planet harmonies of the Genus Molle (Harmonices Mundi V.7, p. 210, fol. 0302)
+      :caption: Vectorisatio calibrata (0302.g1.svg): Harmoniae Planetarum omnium seu universales Generis Mollis.
+
+*Ut ♮* [#f_0302_b]_ *concordet:* Rursum hic in tensione media concurrunt Satutnus [#f_0302_satutnus]_ motu perihelio, Jupirer [#f_0302_jupirer]_ aphelio, Mercurius perihelio. In tensione altissima fere concurrit perihelius Telluris motus.
+
+*Ut c concordet:* Et hic extriris [#f_0302_extriris]_ aphelio Jovis, & perihelio Saturni, admittitur Mercurii aphelius proxime praeter perihelium. Caetera manent.
+
+Testatur igitur experientia Astronomica, posse contingere universales omnium motuum Harmonias, easque duorum generum, Duri & Mollis ; & in utroque genere, formae seu (si ita licet) Toni duplicis ; & in uno quolibet quatuor casuum, cum aliqua tensionis latitudine, & cum aliqua etiam varietate particularium Harmoniarum Saturni, Martis & Mercurii, cujusque cum caeteris : nec id praestari solis motibus intermediis, sed omnino extremis omnibus, praeterquam aphelio Martis, & perihelio Jovis ; quia cum ille obtineat *fe*, hic *d*, Venus obtinens intermedium *de* vel *e* perpetuo, non fert illos suos vicinos dissonos in harmonia universali, quod faceret, si nacta fuisset spacium excedendi ex *e* vel *de*. Hoc impedimenti habet conjugium hoc Telluris & Veneris, ceu maris & foeminae, qui duo planetae genera Harmoniarum distinguunt, in duras scilicet & masculas, mollesque & foemininas :
+
+.. [#f_0302_secundum] *Nota diplomatica (1619, p. 210)*: The 1619 Linz print opens line 1 with lowercase long-s ``secundum`` (despite the capitalized catchword ``Secun-`` on p. 209); preserved verbatim.
+.. [#f_0302_b] *Nota diplomatica (1619, p. 210)*: The 1619 Linz plate heading prints blackletter ``♮`` (``Ut ♮ concordet.``) where the flat-key *Genus Molle* diagram directly beneath requires ``b`` (``b``-flat, as labeled in the rows ``b vii``, ``b iiii``, ``Jup. b j``, ``♄ b``); preserved verbatim.
+.. [#f_0302_satutnus] *Nota diplomatica (1619, p. 210)*: The 1619 Linz print contains the wrong-sort misprint ``Satutnus`` (``t`` for ``r``) for ``Saturnus``; preserved verbatim.
+.. [#f_0302_jupirer] *Nota diplomatica (1619, p. 210)*: The 1619 Linz print contains the wrong-sort misprint ``Jupirer`` (``r`` for ``t``) for ``Jupiter``; preserved verbatim.
+.. [#f_0302_extriris] *Nota diplomatica (1619, p. 210)*: The 1619 Linz print contains the misprint ``extriris`` for ``extrusis``; preserved verbatim.

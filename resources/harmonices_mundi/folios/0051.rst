@@ -1,0 +1,31 @@
+:folio: 0051
+:page: 33
+:signature: E1r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV cont. — Refutation of Cardano's Reflex Proportion (p. 33)
+:language: la
+:kind: body
+:status: ok
+
+in proportione continue dupla. Simplum enim est, angulus B, duplum E, quadruplum D, hoc est ipsius E duplum.
+
+Quod si haec figura descriptionem suam certam habet extra circulum, non minus quam habebat supra quinquangulum, oportet, (ut jam olim monuerunt :person:`Campanus <campanus>` & Hieronymus Cardanus, & Candalla Flussas) ante omnia talia triangula dari posse, sicut ante Pentagonum dabatur triangulum, cujus uterque ad basin erat duplus anguli ad verticem. Atqui dabatur nobis in illo Triangulo Pentagonico, laterum proportio certa ex angulis : in hoc Heptagonico triangulo, certa proportio nulla datur. Sint enim I, K signa, quibus BF secatur ab EH, EG, trisecantibus angulum BEF. Igitur in FEI, quia bisectus est angulus FEI; ut igitur in eo FE ad EI, sic FK ad KI. Sed EF aequatur toti FI. Est enim FEI partium 4 septimarum unius recti, qualium EFI est 6 septimarum, ergo EIF est etiam 4. septimarum. Crura igitur FE, FI, aequalibus angulis opposita, sunt aequalia. Eademque de causa etiam EI, & IB sunt aequales : quare etiam ut FI ad IB, sic FK ad KI. Amplius, in KEB, quia angulus KEB bisectus est per EIH : ut igitur KE ad EB; sic KI ad IB. At KE & FE sunt aequales, quia KEF aequicrurum & simile ipsi EBF; erat vero EF aequalis ipsi IF, & EB est aequalis ipsi FB; quare etiam ut IF ad FB sic KI ad IB. In eadem igitur BF subtensa tribus septimis circuli, duae sunt inventae proportiones, partium trium : primum ut media KI, ad minimam KF; sic maxima IB ad IF compositam ex utraque minore, hoc est ad FE latus septanguli : iterum ut maxima IB ad mediam IK : sic tota BF ad FI compositam ex 2. minimis. Haec proportio [#f_0051_card]_ speciem quidem prae se fert necessariae determinationis ad certam & unam proportionem ipsius EF ad FB; imposuitque Cardano, qui cum tale quid in lateribus Scaleni trianguli BED animadvertisset, quod Proportionem Reflexam appellavit, de invento septanguli latere frustra gloriatus est. Nam nulla certa sequitur quantitas, ipsius EF vel IF; quia id quod putamus nos nancisci novum in secunda vice, coincidit cum primo. Quotiescunque enim sunt 4. Proportionales, in quibus duae primae aequant tertiam : fit etiam, ut sicut prima est ad tertiam, secunda ad quartam, sic sit & tertia ad compositam ex tertia & quarta, quae composita fit numero quinta. Horum vero Casuum sunt infiniti, tam in terminis commensurabilibus, quam in incommensurabilibus. Et nominatim commensurabilium terminorum casus totidem sunt, quot proportiones superparticulares, scilicet quot quadrati Numeri impares.
+
+.. table::
+   :widths: auto
+
+   ======================= ==== === === =======
+   Proportio               BF.  BI. IK. KF.
+   ======================= ==== === === =======
+   *Superparticularis*     9.   6.  2.  1.
+   vel                     25.  15. 6.  4.
+   vel                     49.  28. 12. 9.
+   vel                     81.  45. 20. 16.
+   vel                     121. 66. 30. 25. &c.
+   Et quot superpartientes 49.  35. 10. 4.
+   vel                     64.  40. 15. 9. &c.
+   ======================= ==== === === =======
+
+.. [#f_0051_card] *Marginalis (1619, p. 33)*: Cardani proportio Heptagonica Reflexa.

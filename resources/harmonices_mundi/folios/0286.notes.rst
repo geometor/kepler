@@ -1,0 +1,34 @@
+Folio 0286 (Page 194, Sig. Bb1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0285.rst``): Page 193 (sig. ``Bb1r``, catchword ``In his``) — concludes with the Table of Planetary Periodic Times and Mean Daily Motions.
+- **Current Folio** (``0286.rst``): Page 194 (running header ``194   DE MOTIBUS PLANETARUM``, unsigned verso ``Bb1v``, catchword ``diurno-``). Applies successive bisection (*dimidia*) and doubling (*Dupla*) to reduce all six planetary periodic times into a single octave, proving via monochord normalization against ``120`` that neither periodic times nor conjectural planetary globe volumes (*moles corporum*, citing *Astronomia Nova*) obey harmonic proportions — thereby steering the inquiry to daily delays (*Morae*), daily arcs, and extremal distances.
+- **Following Folio** (``0287.png``, read-only verification): Page 195 (sig. ``Bb2r``) — opens ``diurnorum proportionibus; quia arcus proportionem eversam habent proportionis Morarum.`` and presents the Table of Extreme Planetary Distances (*Comparata Intervalla cum Harmonicis*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IV`` (without period after ``IV``; not anchored as footnote).
+- Left margin, beside lines 26–29 (anchored after ``Ac cum`` via ``[#f_0286_m1]_``): ``Proportio inter ſe globorum Planetariorum`` -> ``Proportio inter se globorum Planetariorum`` (no terminal period in 1619; omitted from earlier draft ``cap_04/la.rst``).
+
+Graphics & Ornaments
+--------------------
+
+- **Columnar Bisection/Doubling Table**: Vertical brass rules separate the six planetary columns (*Saturni*, *Iovis*, *Martis*, *Telluris.*, *Veneris.*, *Mercurii*), flanked by vertical labels ``di-mi-di-a`` (left) and ``Du-pla.`` (right); rendered as an RST ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Notable Readings Preserved & Annotated**:
+  - Table cell for Earth prints ``355. 15`` (misprint for ``365. 15``, printed correctly on p. 193 / fol. ``0285``); preserved verbatim and annotated via ``[#f_0286_n1]_``. By contrast, Saturn's period is printed correctly here as ``10759. 12`` (correcting p. 193's ``18769. 12``).
+  - Line 18 prints ``Mereurius`` (``e`` for ``c``, misprint for ``Mercurius``); preserved verbatim and annotated via ``[#f_0286_n2]_``.
+  - Lines 39–40 omit ``t`` across the line break ``conciñi-`` / ``ates`` (for ``concinnitates``); expanded nasal tilde and preserved as ``concinniates`` via ``[#f_0286_n3]_``.
+  - Line 28 prints two words ``sic ut`` (earlier draft ``cap_04/la.rst`` merged to ``sicut``); line 14 prints single-word ``plusquam``; ``Jovi`` / ``Jupiter`` use ``J`` in body text while the table header sets ``Iovis``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``videnturq;`` -> ``videnturque`` (line 6), ``demonſtrationib⁹`` -> ``demonstrationibus`` (line 26), ``com̄entarijs`` -> ``commentariis`` (line 27), ``mediocrib⁹`` -> ``mediocribus`` (line 38), ``conciñi-ates`` -> ``concinniates`` (lines 39–40).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (table ``Mercurij`` -> ``Mercurii``, body ``Mercurij`` -> ``Mercurii``, ``com̄entarijs`` -> ``commentariis``, ``ijs`` -> ``iis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``facilè``, ``continuè``, ``à``, ``mensurâ``, ``ſedecimâ``, ``paulò``, ``quàm``, ``octavâ``, ``ferè``, ``Quòd``, ``hîc``, ``omninò``, ``verò``, ``cùm``, ``doctrinâ``, ``traditâ``, ``minùs``, ``Cùm``, ``Geometricâ``, ``adeòque``, ``quòd``, ``priùs``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at paragraph start ``In his igitur`` (following ``0285.rst`` catchword ``In his``) and ends mid-sentence ``ab arcuum`` (catchword ``diurno-``, continuing on ``0287.png``: ``diurnorum proportionibus;``).

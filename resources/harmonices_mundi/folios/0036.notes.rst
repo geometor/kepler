@@ -1,0 +1,27 @@
+Folio 0036 (Page 18, Sig. C1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0035.rst``): Page 17 — concludes **Prop. XXVIII** (catchword ``XXIX``).
+- **Current Folio** (``0036.rst``): Page 18 (running header ``18   DE FIGURARUM HARMON:``, unsigned verso ``C1v``, catchword ``Dico``). Opens **XXIX. Propositio.** (*Proportional division of a Mizon into its Elements*), proving that ``PGX`` is a *Mizon* cut at ``G`` simultaneously into its qualitative Euclidean Elements (``PG``, ``GX``) and into its segments of the divine proportion.
+- **Following Folio** (``0037.rst``): Page 19 — opens italic ``*Dico easdem partes proportionaliter sectae...*`` continuing **Prop. XXIX**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside ll. 8–9 (anchored at ``Sit ut prius,`` via ``[#f_0036_m1]_``): ``In schemate fol. 16.`` (printed across two lines ``In schema- / te fol. 16.``), pointing back to the semicircle woodcut ``PGX`` on folio ``0034`` (p. 16).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography & Drop-Cap**:
+  - Heading ``XXIX. Propositio.`` in Roman display; enunciation in Roman with drop-cap ``Q`` + small-cap ``V`` (``Q`` + ``Vando`` → ``Quando``); demonstration in italic.
+- **1619 Print Readings Preserved & Noted**:
+  - Line 24 prints ``aliqua sibi commensurabili longitudine`` (a 1619 slip for ``incommensurabili``, immediately corrected by Kepler's own parenthetical proof ``quae incommensurabilis est ipsi PX``).
+  - Line 28 prints ``sub Apotome quarta`` (a 1619 slip for ``sub Binomine quarta``, following ``est Binominis quartae speciei`` one line earlier; note also existing draft ``prop_29/la.rst`` had dropped the ``e`` from printed ``quartae`` on l. 27, here restored to ``quartae``).
+  - Line 36 prints ``Nam ut PA ad AG, sit PG ad XG.`` (printed ``sit`` for ``sic``; preserved diplomatically).
+- **Expanded Abbreviations & Regularizations**:
+  - ``quinq;`` → ``quinque`` (ll. 3, 11, 13), ``ejusq;`` → ``ejusque`` (l. 8), ``utrinq;`` → ``utrinque`` (l. 10), ``potentijs`` → ``potentiis`` (l. 32).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``compositâ``, ``propositâ``, ``verò``, ``qualitativè``, ``potentiâ``, ``ergò``, ``Porrò``, ``duplâ``, ``solâ``, ``Cùm``, ``aliquâ``, ``eò``, ``duplicatâ``, ``quartâ``, ``ablatâ``, ``à``).

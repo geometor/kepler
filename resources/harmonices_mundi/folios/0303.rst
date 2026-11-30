@@ -1,0 +1,105 @@
+:folio: 0303
+:page: 211
+:signature: Dd2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_07
+:title: Liber V cap_07 (p. 211)
+:language: la
+:kind: body
+:status: ok
+
+prout alter conjugum alteri fuerit gratificatus, Terra scilicet vel in Aphelio suo fuerit, tanquam dignitatem tuens maritalem, & opera urgens viro digna, Venere in perihelium suum velut ad colum semota & detrusa : vel eam in Aphelium ascendentem blande admiserit ; ipsave Tellus, suum in Perihelium versus ♀ ; inque ejus veluti complexus descenderit, voluptatis causa, positis clypeo paulisper & armis, operibusque viro convenientibus : tunc enim Harmonia mollis est.
+
+Quod si hanc oblocutricem ♀ silere jubeamus, hoc est, si consideraverimus, quaenam esse possint Harmoniae, non omnium, sed quinque saltem reliquorum Planetarum, excluso motu ♀ : adhuc quidem Tel-
+
+.. list-table:: Harmoniae Planetarum quinque, dissimulata Venere
+   :header-rows: 1
+
+   * - *Generis Duri* (Planeta & Clavis)
+     - In Tensione Gravissima (*Sc. pr. sec.*)
+     - Acutissima (*Sc. Pr. Se.*)
+     - *Generis Mollis* (Planeta & Clavis)
+     - In Tensione Gravissima (*Sc. pr. Sec*)
+     - Acutissima (*Sc. Pr. Se.*)
+   * - d vii.
+     - 342. 18
+     - 351. 24.
+     - ☿ d vii.
+     - 342. 18.
+     - 351. 24
+   * - ♮ vii.
+     - 285. 15
+     - 292. 48.
+     - ☿ h [#f_0303_h]_ vii.
+     - 273. 50
+     - 280. 57.
+   * - g vi
+     - 228. 12
+     - 234. 16.
+     - ☿ g vi
+     - 228. 12.
+     - 234. 16.
+   * - d vi
+     - 171. 9
+     - 175. 42.
+     - ☿ d vi
+     - 171. 9.
+     - 175. 42.
+   * - Venus hic obstrepit e v
+     - 95. 5
+     - 97. 37
+     - Venus obstrepit. e v
+     - 95. 5
+     - 97. 37.
+   * - Ter. g iiii
+     - 7. 3 [#f_0303_7_3]_
+     - 58. 34.
+     - Ter. g iiii
+     - 57. 3.
+     - 58. 34.
+   * - ♂ ♮ iiii
+     - 35. 39.
+     - 36. 36.
+     - ♂ b iiii
+     - 34. 14.
+     - 35. 8.
+   * - ♂ g iii.
+     - 28. 32.
+     - 29. 17.
+     - ♂ g iii
+     - 28. 31.
+     - 29. 17.
+   * - ♃ d i
+     - 5. 21.
+     - 5. 30.
+     - ♃ d i.
+     - 5. 21.
+     - 5. 30.
+   * - ♃ ♮ i
+     - —
+     - 4. 35.
+     - —
+     - —
+     - —
+   * - ♄ b
+     - 2. 13.
+     - —
+     - ♄ b
+     - 2. 8.
+     - 2. 12.
+   * - ♄ G.
+     - 1. 47.
+     - —
+     - ♄ G
+     - 1. 47.
+     - 1. 50.
+
+*Generis Duri:* Hic in gravissima tensione concurrunt Saturnus, Terra, apheliis ; in media Saturnus perihelio, Jupiter aphelio ; in acutissima, Jupiter perihelio.
+
+*Generis Mollis:* Hic non toleratur aphelius Jovis, at in acutissima tensione concurrit Saturnus perihelio proxime.
+
+lus oberrat chorda sua *g*, nec ascendit ab ea ultra semitonium : possunt igitur cum *g* conspirare *b*, *♮*, *c*, *d*, *de*, *e*: ubi Jupiter, ut vides, chordam *d* signans motu perihelio, admittitur ; superest igitur de Martis aphelio difficultas. Nam Telluris aphelius, obtinens *g*, non fert illum in *fe*. perihelius vero, ut supra dictum Cap. V. ab aphelii Martii consensu abhorret circiter dimidia Diesi.
+
+.. [#f_0303_h] *Nota diplomatica (1619, p. 211)*: In the *Generis Mollis* right panel, the 1619 Linz table sets roman ``h vii.`` beside the flat-marked staff note ``b♭`` (where the Mars and Saturn rows below print ``b iiii`` and ``b``); preserved verbatim.
+.. [#f_0303_7_3] *Nota diplomatica (1619, p. 211)*: In the *Generis Duri* left panel, the 1619 Linz print omits the tens digit ``5``, setting ``7. 3`` for Earth's aphelion ``57. 3`` (printed correctly as ``57. 3.`` in the right panel); preserved verbatim.

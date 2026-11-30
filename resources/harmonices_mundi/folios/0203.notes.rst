@@ -1,0 +1,38 @@
+Folio 0203 (Page 113, Sig. P1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0202.rst``): Page 112 [impr. 108] (sig. ``O4v``, catchword ``niæ``), ending mid-word ``Harmo-``.
+- **Current Folio** (``0203.rst``): Page 113 (running header ``HARMONICIS LIB. IV.   113``, marginal section label ``CAPUT I.`` at top right, signed recto ``P``, catchword ``aliam``). Opens mid-word ``niae Archetypicae,`` (healing ``Harmo-`` -> ``Harmoniae``). Defines archetypal Harmony through three principles (Material: Circle and part; Formal: demonstrative section; Efficient: Mind) as a qualitative relation (*Relatio qualitativa*), distinguishes the debate of :person:`Aristotle <aristotle>`, :person:`Plato <plato>`, and :person:`Proclus <proclus>` (on the subsistence of mathematical species) from :person:`Ptolemy <ptolemy>` (on the being of Harmony, deferred to the Appendix), summarizes Plato's *Meno* recollection thesis, and introduces Aristotle's dismissal in Greek (``λόγον πλασματώδη, πρὸς τὴν ὑπόθεσιν βεβιασμένον:``). Ends mid-sentence ``subsistere : nec``.
+- **Following Folio** (``0204.rst``): Page 114 (unsigned verso ``P1v``) — opens ``aliam esse illorum subsistentiam,``, continuing Kepler's critique of Aristotle's *tabula rasa* and beginning his verbatim Latin translation of Proclus *In Euclidem* I.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: ``CAPVT I.`` (section locator header; not footnoted).
+- Right margin, beside lines 5–7 (anchored at ``Relatio quodammodo qualitativa`` via ``[#f_relatio_qualitativa]_``): ``Harmonia eſt Relatio qualitativa.`` -> ``Harmonia est Relatio qualitativa.``
+- Right margin, beside lines 16–22 (anchored at ``distinguendum esse inter species ipsas mathematicas,`` via ``[#f_species_in_anima]_``): ``Quomodo Genera & Species rerum Mathematicarum inſint in Anima.`` -> ``Quomodo Genera & Species rerum Mathematicarum insint in Anima.``
+- Right margin, beside lines 36–40 (anchored at ``sententia haec erat,`` via ``[#f_platonis_dogma]_``): ``Platonis dogma de ſubſiſtentia Mathematicarum rerum.`` -> ``Platonis dogma de subsistentia Mathematicarum rerum.``
+- Right margin, beside lines 41–43 (anchored at ``commentum hoc appellat,`` via ``[#f_aristotelis_dogma]_``): ``Ariſtotelis dogma cōtrarium.`` -> ``Aristotelis dogma contrarium.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Quotation (Line 42)**:
+  - Preserved verbatim in Unicode polytonic Greek with 17th-century ligatures expanded (``πρ`` in ``πρὸς``, ``ην`` in ``τὴν``): ``λόγον πλασματώδη, πρὸς τὴν ὑπόθεσιν βεβιασμένον:`` (from :person:`Aristotle <aristotle>`, *Metaphysics*, echoing the critique of Platonic mathematical subsistence).
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 29 prints ``præripuè`` for ``praecipue`` (``r`` substituted for ``c``); preserved verbatim as ``praeripue`` and annotated via ``[#f_praeripue]_``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``interq;`` -> ``interque``, marginal ``cōtrarium`` -> ``contrarium``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ij`` -> ``ii`` (``ii sint``), ``ingenij`` -> ``ingenii``; small-caps ``Eꜱꜱᴇ`` -> ``ESSE`` (twice in line 32).
+  - Long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``analogicè``, ``quodammodò``, ``Cùmque``, ``à``, ``priùs``, ``intrò``, ``porrò``, ``tàm``, ``quàm``, ``ideò``, ``multò``, ``præripuè``, ``verò``, ``appoſitiſſimè``, ``contrà``).
+  - Preserved 1619 internal variation between ``ejus``/``eius`` and ``huius``.
+- **Cross-Folio Boundary**: Opens mid-word ``niae`` (healing ``Harmo-`` from ``0202.rst``) and ends mid-sentence ``subsistere : nec`` (catchword ``aliam``) for clean joining with ``0204.rst``.

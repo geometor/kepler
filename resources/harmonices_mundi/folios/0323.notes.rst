@@ -1,0 +1,36 @@
+Folio 0323 (Page 231, Sig. Ff4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0322.rst``): Page 230 (sig. ``Ff3v``, catchword ``tio 243``) — ends mid-word ``motuum propor-`` in the scholium to *XXXVII. Propositio.*
+- **Current Folio** (``0323.rst``): Page 231 (running header ``HARMONICIS LIB. V.   231``, unsigned recto ``Ff4r``, catchword ``Telluris``). Completes the scholium to *XXXVII. Propositio.* (noting that adding a single arcsecond to Saturn's aphelion reconciles observation with theory), proves **XXXVIII. Propositio.** (splitting the ``243:250`` increment into a syntonic comma ``80:81`` for Saturn — yielding adulterated major third ``64:81`` and explaining why Saturn's extreme distances approximate a major tone ``8:9`` — and the remainder ``19683:20000 ≈ 62:63`` for Jupiter — yielding ``6561:8000``), and begins **XXXIX. Propositio.** (in *Durum* universal harmonies neither Saturn's exact perihelion nor Jupiter's exact aphelion can concur).
+- **Following Folio** (``0324.rst``): Page 232 (sig. ``Ff4v``) — opens ``*Telluris & Veneris faciunt``, completing *XXXIX. Propositio.* and proving *XL–XLI. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``A`` and ``I`` open *XXXVIII. Propositio.* and *XXXIX. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Line 1 opens mid-word ``tio 243. 250.`` (healing ``propor-`` from p. 230 / ``0322.rst``).
+  - Preserved italic words inside Roman scholia: ``*Saturni*`` (lines 1, 26, 29), ``*Secundo*`` (line 3), ``*Astronomia*`` (line 4), ``*Saturno*`` (line 25).
+  - *XXXVIII. Propositio.* proof prints feminine plural ``propriae Saturni & Iovis`` (earlier draft changed this to neuter ``propria``), ``sc.`` (lines 15, 17), ``64 ; 81 ,``, ``lib, III. Cap: XII.``, and swash ``Jovis`` on line 27 alongside ``Iovis`` on line 18; scholium ends with a comma ``complecti proxime,``; all preserved verbatim.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - *XXXVIII. Propositio.* proof, line 16 prints ``19682. 20000.`` (digit slip ``2`` for ``3`` in ``19683. 20000``, printed accurately in the proposition statement); preserved verbatim and annotated via ``[#f_0323_n1]_``.
+  - Scholium, line 26 prints ``iutervalla`` (turned ``n`` for ``intervalla``); preserved verbatim and annotated via ``[#f_0323_n2]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``utrumq;`` -> ``utrumque``, ``uterq;`` -> ``uterque``, ``cõmemoran-dum`` -> ``commemorandum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``ADditamentum`` -> ``Additamentum``, ``IN`` -> ``In``; consonantal ``u`` in ``uniuerſalibus`` -> ``universalibus``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis`` 2x, ``Corollarij`` -> ``Corollarii``, ``aphelijs`` -> ``apheliis``, ``ijſdem`` -> ``iisdem``, ``aphelij`` -> ``aphelii``), and Latin grave/circumflex diacritics (``proximè``, ``verò``, ``paulò``, ``planè``, ``hîc``, ``ferè``, ``aliquâ``, ``ſolùm``, ``nimiùm``, ``cùm``, ``ſecundùm``, ``ideò``, ``Porrò``, ``potiùs``, ``ultrò``, ``ſuprà``, ``exactè``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``tio 243. 250.`` (completing ``propor-`` from ``0322.rst`` as ``proportio``) and ends mid-clause ``aphelii enim`` (catchword ``Telluris``, continuing ``*Telluris & Veneris`` on p. 232 / ``0324.rst``).

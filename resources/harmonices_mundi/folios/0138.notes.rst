@@ -1,0 +1,32 @@
+Folio 0138 (Page 48, Sig. F4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0137.rst``): Page 47 (sig. ``F4r``) — explains the raised leading-tone seventh and displays the 13-pitch chromatic octave plate ``0137.g1`` (catchword ``Vides``).
+- **Current Folio** (``0138.rst``): Page 48 (running header ``48   De Proportionibus``, shoulder heading ``CAP. VIII.``, unsigned verso ``F4v``, catchword ``tamen``). Critiques organists' equalizing temperament (*Organistarum Atechnia*), then opens the subsection **Sectio Monochordi expedita pro chely ejusque reprobatio per Auditus sensum.**, recounting Vincenzo Galilei's 18:17 iterative lute-fretting rule (attributed to Aristoxenus) on string length ``100000`` and noting that ``(17/18)^12`` is arithmetically incommensurable with the exact octave ``1:2``.
+- **Following Folio** (``0139.rst``): Page 49 (sig. ``G1r``) — continues mid-sentence ``tamen mechanica sectio chordae satisfacit...`` (completing ``Haec``) alongside the comparative table ``Ratio Galilaei`` vs. ``Vera ratio``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. VIII.``
+- Left margin, beside paragraph 1 lines 2–4 (anchored at ``artifices in organis,`` via ``[#f_0138_m1]_``): ``Organiſta-rum Atech-nia.`` -> ``Organistarum Atechnia.``
+
+Graphics & Ornaments
+--------------------
+
+- No figures, tables, or musical staves appear on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Pitch-Letter Typography**: Paragraph 3, line 5 prints the thirteen pitch names in italic: ``*G. Ge. A. b. h. c. ce. d. de. e. f. fe. g:*``, using a German blackletter/Fraktur ``h`` glyph for B-natural (*b quadratum*); transcribed as ``h.`` matching standard German-Latin musicological notation.
+- **Person Identification**: ``Vincentio Galilaeo`` is Vincenzo Galilei (fl. 1520–1591, father of Galileo Galilei), intentionally NOT tagged with ``galileo`` from ``persons.json``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``Atq;`` -> ``Atque``, ``cæterorū`` -> ``caeterorum``, ``adeòq;`` -> ``adeoque``, ``eiusq;`` -> ``ejusque``, ``quoq;`` -> ``quoque``, ``quinq;`` -> ``quinque``, ``pleraq;`` -> ``pleraque``, ``idq;`` -> ``idque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ſemitonijs`` -> ``semitoniis``, ``inſtrumentarij`` -> ``instrumentarii``, ``teſtudinarij`` -> ``testudinarii``), initial vocalic ``v`` -> ``u`` (``vtuntur`` -> ``utuntur``), unhyphenated line-break ``in / ter`` -> ``inter``, and Latin grave/circumflex diacritics (``quâ``, ``à``, ``nî``, ``Cùm``, ``verò``, ``viâ``, ``minimè``, ``omninò``, ``ſecundâ``, ``ligaturâ``, ``duodecimâ``, ``ergò``, ``ſanè``) normalized.
+  - Preserved italic numerals ``*Si 18.*``, ``*17.*``, ``*17*`` in paragraph 3 lines 17–18 as printed in 1619.
+- **Cross-Folio Boundary**: Opens a fresh paragraph ``Vides duobus locis`` and ends mid-sentence ``Haec`` (catchword ``tamen``), joining ``tamen mechanica sectio`` on ``0139.rst``.

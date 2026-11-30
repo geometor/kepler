@@ -1,0 +1,28 @@
+Folio 0037 (Page 19, Sig. C2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0036.rst``): Page 18 — opens **Prop. XXIX** (catchword ``Dico``).
+- **Current Folio** (``0037.rst``): Page 19 (running header ``DEMONSTRATIONE. LIB: I.   19``, printed signature ``C 2`` = ``C2r``, catchword ``ditâ``). Completes the italic proof of **Prop. XXIX** (``PG`` is *Elasson*, ``GX`` is *Mizon* via Euclid X.94), then transitions to Roman type for Kepler's extended philosophical scholium distinguishing absolute proportional section from qualitative *Mizon* / *Elasson* rank relative to the proposed expressible line ``GA``.
+- **Following Folio** (``0038.rst``): Page 20 — opens ``dita PG, quae est ipsius GX...``, healing ``ad-`` into ``addita``, closes **Prop. XXIX**, and presents **Prop. XXX** and **Prop. XXXI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography**:
+  - Paragraph 1 (``Dico easdem partes...``) is printed in italic (continuing the formal proof from p. 18); paragraphs 2–7 (``Conveniunt igitur...`` through ``ad-``) are printed in Roman type.
+- **Correction vs. Draft ``prop_29/la.rst``**:
+  - Lines 38–39 of the 1619 scan explicitly print ``rectangulum, sub duplici GA & sub PX, totum. ... de rectangulo vero sub duplici GA & sub PX, pars solummodo quarta, sc. quod sub AM & sub PX.`` (whereas the earlier draft ``prop_29/la.rst`` had misread ``sub PX`` on l. 39 as ``sub ipsi PG``). Restored to ``sub PX`` verbatim from the 1619 scan.
+  - Line 43 prints ``de, mõstrare`` (mis-spaced comma inside ``demonstrare``); regularized to ``demonstrare``.
+  - Line 18 prints ``Elassonis,`` with a final comma; normalized to a period ``Elassonis.`` at paragraph close.
+- **Expanded Abbreviations & Regularizations**:
+  - ``p`` (crossed-p, l. 3) → ``per``, ``nulloq;`` → ``nulloque`` (l. 26), ``Itáq;`` → ``Itaque`` (l. 27), ``eoq;`` → ``eoque`` (l. 28), ``q̃diu`` → ``quamdiu`` (ll. 29–30), ``igr`` (with macron, l. 41) → ``igitur``, ``eiufq;`` → ``ejusque`` (l. 42), ``mõstrare`` → ``monstrare`` (l. 43), ``ijsdem`` → ``iisdem`` (l. 42), ``sc,`` → ``sc.`` (l. 45).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``ergò``, ``qualitativè``, ``graecè``, ``Latinè``, ``alterâ``, ``primò``, ``secundò``, ``suâ``, ``hîc``, ``notitiâ``, ``verò``, ``à``, ``primâ``, ``propositâ``, ``illâ``, ``nunquàm``, ``quàm``, ``solùm``, ``propriâ``, ``quòd``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``sc. PGX, ad-`` (catchword ``ditâ``), joining ``dita PG`` on ``0038.rst`` as ``addita PG``.

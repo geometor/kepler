@@ -1,0 +1,18 @@
+:folio: 0246
+:page: 156
+:signature: V2v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_06
+:title: Liber IV cap_06 (p. 156)
+:language: la
+:kind: body
+:status: ok
+
+Ex his apparet id, quod in Prolegomenis Ephemer: dixi, *in Aspectuum constitutione valere causas diversas, earumque concursum: & Naturam habere delectum eorum, qui pluribus sunt instructi praerogativis: & Semisexto quaedam jura esse communia cum Quadrato*; nimirum Effabilitatem areae in figura; *quaedam cum Sextili*, sc. multivariam congruentiam in plano; *quibus junctis copiis semisextus quodammodo potentior evadit ipso sextili*, quatenus nimirum potior est Dodecagonicae areae effabilitas, effabilitate lateris Hexagonici; quia illam sequitur perfectior in plano Congruentia. Etsi hoc libro IV. Semisextum ego sequi jussi Sextilem, sed eodem in gradu.
+
+Trinum etiam & Quadratum, & Quintilem & Biquintilem Prolegomena Ephemeridis faciunt *aequales in prima & validissima causa*; puta Congruentiae purae in solido, ad constituendas figuras solidas Regulares; *Trinum & Quadratum* dixi *addere causam secundam, non multo leviorem*; intellige Congruentiam puram figurarum in plano. Haec quidem etiam Sextili communis est; verum eam ille non addit primae, sed separatam ab illa possidet. Quemadmodum *Quadratus & tertiam causam addere* perhibetur, puta Effabilitatem plani; non quod ea non etiam Semisextus participet; sed quia quae sunt in caeteris singulae, illae in Quadrato cumulantur, ut fiat omnium potentissimus.
+
+Sic in colligendis suffragiis pro sextili, *aliquam nobilitatem ei communem cum Opposito esse* dixi, Effabilitatem innuens lateris figurae, quia est dimidium diametri circuli. Rursum eidem *aliqua nobilitas est communis cum Trino & Quadrato*; nimirum Congruentia pura in plano, de qua prius. Nam *ejus aliqua solum particula*, hoc est, Congruentia cum aliarum specierum figuris, *competit Semisexto, & caeteris ignobilioribus*. In hac vero Congruentiae particula *primum gradum obtinent Semisexti & Octilis* figurae: cui posset associari etiam Semisexti stella: quia Congruentia, quam inchoant, continuabilis est, sine mixtura formarum diversarum: *secundum* gradum habent Quintilis & Biquintilis, nisi quod iidem nobiliorem habent congruentiam in solido: item Trioctilis, *Decilis & Tridecilis*, quia eorum figurae continuant quidem Congruentiam; sed non sine mixtione diversarum formarum; & omnes istae congruunt quadamtenus etiam in solido, secundum magis & minus: excepta *Quincuncis* stella Dodecagonica; quae ideo *in Tertium gradum* refertur: cui etiam *Sesquadrus*, seu Octogoni stella adjungi potest, propter obscuritatem scientiae.
+
+Extendi quidem gradus etiam ulterius, ad *Vigintilem & Quindecilem*, hoc est, ad figuras Quindecim & Viginti angulorum; quibus *Quartum gradum* (in dicta congruentiae particula sola) dedi; causam continet nostra pr. III. hujus Libri. *Stellis vero earum Quintus gradus* fuit assignatus, quia Scibilitate pares sunt figuris suis primaevis, Congruentia longissime posteriores, ut quae tantum eorum angulos singulos attinet. Verum id non erat necesse, ut facerem: cum ne quidem ad tertium gradum usque, gignantur aspectus plane indubii; possimusque speciose metam figere pullulantibus Aspectibus, in solidi Congruentia, & in perfecta lateris vel plani Effabilitate. Quare potius ex finibus librorum I. & II. petantur gradus nobilitatis Figurarum: ex quibus hoc libro distincti sunt gradus Aspectuum.

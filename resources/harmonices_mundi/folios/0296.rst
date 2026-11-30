@@ -1,0 +1,73 @@
+:folio: 0296
+:page: 204
+:signature: Cc2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_05
+:title: Liber V cap_05 (p. 204)
+:language: la
+:kind: body
+:status: ok
+
+& partem unam 24 *sec.* aufer a toto, restat 3 *pr.* 10 *sec.* + pro clave *f*, quam signat fere aphelius Martis 3 *pr.* 7 *sec.* [#f_0296_3_7]_ sed per tria Diapason altius, & ipse numerus paulo major justo, appropinquans clavi *fe*. Nam pars sedecima de 3 *pr.* 34 *sec.* scilicet 13 *sem. pr.* [#f_0296_pr]_ ablata a 3 *pr.* 34 *sec.* relinquit 3 *pr.* 20 *sem. sec.* cui proximus est 3 *pr.* 17 *sec.* Et sane etiam in Musica loco *f*, crebro adhibetur *fe*, ut videre est passim.
+
+Omnes igitur claves cantus duri, intra una [#f_0296_una]_ Octavam (excepta clave *A*, quae neque per sectiones Harmonicas Libro III. Cap. II. signabatur) signantur ab extremis Planetarum motibus omnibus, exceptis periheliis Veneris & Telluris, & aphelio Mercurii, cujus numerus 2 *pr.* 34 *sec.* appropinquat clavi *ce*. Nam aufer a *d.* 2 *pr.* 41 *sec.* partem sedecimam 10 *pr* +. [#f_0296_10pr]_ restat 2 *pr.* 30 *sec.* clavi *ce*: ita soli perihelii Veneris & Terrae exulant ab hac Scala, ut vides in tabella.
+
+.. list-table:: Scala Cantus Duri (ex tabula notarum musicalium)
+   :header-rows: 1
+
+   * - *Clavis*
+     - *Motus Planetarum*
+   * - *G*
+     - *♄ aphelius*
+   * - *A*
+     - *Vacat.*
+   * - *♮*
+     - *♄ perihelius* ; *♃ aphelius*
+   * - *c*
+     - *♂ perihelius*
+   * - *ce*
+     - *☿ aphelius fere.*
+   * - *d*
+     - *♃ perihelius fere.*
+   * - *e*
+     - *☿ perihelius fere.* ; *♀ aphelius.*
+   * - *fe*
+     - *♂ aphelius*
+   * - *g*
+     - *Terra aphelius*
+
+Contra si a Saturni motu perihelio 2 *pr.* 15 *sec.* fiat initium scalae, jubeaturque is repraesentare clavem *G* : tunc clavi *A* veniunt 2 *pr.* 32 - *sec.* quae appropinquat valde aphelio Mercurii ; Clavi *b* veniunt 2 *pr.* 42. *sec.* quae est proxime perihelius ♃, per aequipollentiam Octavarum ; Clavi *c* veniunt 3 *pr.* 0 *sec.* perihelius Mercurii & Veneris proxime ; Clavi *d* veniunt 3 *pr.* 23 *sec.* - nec multo est obtusior aphelius Martis, sc. 3 *pr.* 18 *sec.* ut sit hic fere tanto minor numerus sua clavi, quanto prius itidem sua major erat : Clavi *de* veniunt 3 *pr.* 36 *sec.* quam obit aphelius motus Telluris fere, Clavi *e* veniunt 3 *pr.* 50 *sec.* estque perihelius Telluris 3 *pr.* 49 *sec.* Jovis vero aphelius rursum tenet *g*.
+
+Hoc pacto claves omnes intra unam octavam cantus mollis, excepta *f*, exprimuntur ab apheliis & periheliis plerisque planetarum motibus, praesertim iis, qui prius erant omissi, ut vides in Tabella :
+
+.. list-table:: Scala Cantus Mollis (ex tabula notarum musicalium)
+   :header-rows: 1
+
+   * - *Clavis*
+     - *Motus Planetarum*
+   * - *G*
+     - *♄ perihelius*
+   * - *A*
+     - *☿ aphelius*
+   * - *b*
+     - *♃ perihelius*
+   * - *c*
+     - *☿ perihelius* ; *♀ perihelius*
+   * - *d*
+     - *♂ aphelius fere*
+   * - *de*
+     - *Terra aphelius*
+   * - *e*
+     - *Terra perihelius fere.*
+   * - *f*
+     - *Vacat.*
+   * - *g*
+     - *♃ aphelius*
+
+Erat autem prius *fe* signata, *A* omissa : jam *A* signatur, *fe* omittitur ; nam sectiones Harmonicae CAP: II. clavem *f* etiam omiserunt.
+
+.. [#f_0296_3_7] *Nota diplomatica (1619, p. 204)*: The 1619 Linz print drops the tens digit ``1``, setting ``3 pr. 7 sec.`` for Mars's octave-reduced aphelion motion ``3 pr. 17 sec.`` (printed correctly three lines below as ``3 pr. 17 sec.``); preserved verbatim.
+.. [#f_0296_pr] *Nota diplomatica (1619, p. 204)*: The 1619 Linz print reads ``13 sem. pr.`` (slip of ``pr.`` for ``sec.``, since 1/16 of ``3'34"`` is ``13½"``); preserved verbatim.
+.. [#f_0296_una] *Nota diplomatica (1619, p. 204)*: The 1619 Linz print omits the final ``m`` (or nasal macron), setting ``intra una Octavam`` for ``intra unam Octavam``; preserved verbatim.
+.. [#f_0296_10pr] *Nota diplomatica (1619, p. 204)*: The 1619 Linz print reads ``10 pr +.`` (slip of ``pr`` for ``sec.``, since 1/16 of ``2'41"`` is ``10" +``); preserved verbatim.

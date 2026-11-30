@@ -1,0 +1,35 @@
+Folio 0280 (Page 188, Sig. Aa2v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0279.rst``): Page 187 (sig. ``Aa2r``, catchword ``Quod``) — opens Axiom V (inverse speed–distance law from *Astronomia Nova*), ending mid-sentence ``& vicissim,``.
+- **Current Folio** (``0280.rst``): Page 188 (running header ``188   DE MOTIBUS PLANETARUM``, unsigned verso ``Aa2v``, catchword ``tuum``). Completes **Axiom V** (sub-axioms 2–8: elliptical orbit, Sun at one focus, exact mean distance at the eccentric quadrant, mean-anomaly speed identity, and symmetry of paired aphelion/perihelion arcs) and expounds **Axiom VI** (sub-axioms 1–7: apparent daily angular motions as seen from the Sun vary inversely as the square of distance — illustrated by ``10 : 9`` distance giving ``81 : 100`` angular speed — together with optical cautions citing :person:`Euclid's <euclid>` *Optics* Thm. 8, Kepler's own *Astronomiae Pars Optica* Ch. XI, and foreshortening at mean anomaly for high-eccentricity orbits).
+- **Following Folio** (``0281.rst``): Page 189 (sig. ``Aa3r``) — continues mid-word ``tuum, si motum medium`` (healing ``mo-`` as ``motuum``), completes Axiom VI, states **Axiom VII** (rejection of geocentric apparent stations/retrogradations), and announces **Proposition VIII — Kepler's Harmonic Third Law** (conceived March 8, 1618; recovered May 15, 1618).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, sub-axiom numerals of Axiom V: ``2.`` (line 1, ``[#f_0280_m1]_``), ``3.`` (line 4, ``[#f_0280_m2]_``), ``4.`` (line 5, ``[#f_0280_m3]_``), ``5.`` (line 6, ``[#f_0280_m4]_``), ``6.`` (line 8, ``[#f_0280_m5]_``), ``7.`` (line 12, ``[#f_0280_m6]_``), ``8.`` (line 15, ``[#f_0280_m7]_``).
+- Left margin, beside lines 19–27 (anchored after ``Sexto,`` via ``[#f_0280_m8]_``): ``VI. Axiomata Aſtronomica motuum ex Sole apparentiū ſeu angulorum, quos lineæ diurnos comprehendentes conformant in cētro Solis.`` -> ``VI. Axiomata Astronomica motuum ex Sole apparentium seu angulorum, quos lineae diurnos comprehendentes conformant in centro Solis.``
+- Left margin, sub-axiom numerals of Axiom VI: ``2.`` (line 28, ``[#f_0280_m9]_``), ``3.`` (line 36, ``[#f_0280_m10]_``), ``4.`` (line 38, ``[#f_0280_m11]_``), ``5.`` (line 41, ``[#f_0280_m12]_``), ``6.`` (line 43, ``[#f_0280_m13]_``), ``7.`` (line 46, ``[#f_0280_m14]_``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Orthographic & Typographic Details Verified Against Scan**:
+  - Preserves ``Opt:`` (with abbreviation colon, line 42) and Greek accusative plural ``Apsidas`` (line 45).
+  - Preserves italicized axiomatic clauses verbatim from the 1619 print.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``utrinq;`` -> ``utrinque`` (line 1).
+  - Marginalia: ``apparentiū`` -> ``apparentium``, ``cē-tro`` -> ``centro``.
+  - Standard abbreviation ``sc.`` (*scilicet*) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis`` twice, ``medij`` -> ``medii`` twice, ``diſtantijs`` -> ``distantiis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Quòd``, ``à``, ``præcisè``, ``verò``, ``quòd``, ``verè``, ``cùm``, ``Sextò``, ``antiquâ``, ``longiùs``, ``Cùm``, ``unâ``, ``primò``, ``valdè``, ``magnâ``, ``diſtantiâ``, ``obliquè``, ``rectè``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence from ``0279.rst`` (``Quod suppositis``) and ends mid-word ``proportioni mo-`` (catchword ``tuum``, healing across ``0281.rst`` as ``motuum``).

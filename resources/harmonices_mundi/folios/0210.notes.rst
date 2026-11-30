@@ -1,0 +1,33 @@
+Folio 0210 (Page 120, Sig. P4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0209.rst``): Page 119 (sig. ``P4r``, catchword ``ad di-``), ending mid-sentence ``ut est mens humana``.
+- **Current Folio** (``0210.rst``): Page 120 (running header ``120   DE CONFIGURATIONIBUS``, marginal section label ``CAPVT I.`` at top left, unsigned verso ``P4v``, catchword ``pro-``). Opens ``ad divinam``, completes Kepler's Trinity/Sphere/Circle analogy and summary recapitulation of **Caput I** (``tandemque Harmonia penitus animificatur, adeoque deificatur.``), inserts ``.. unit-break:: harmonices_mundi/liber_iv/cap_02``, and opens **CAPUT II.** (*Quot qualesque sint Animae facultates secundum Harmonias.*) with drop-cap ``D`` in ``Diximus``, ending mid-sentence ``Hactenus igitur de`` (catchword ``pro-``).
+- **Following Folio** (``0211.rst``): Page 121 (sig. ``Q1r``) — opens ``proportionibus egimus``, continuing **Caput II**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAPVT I.`` (section locator header; not footnoted).
+- Left margin, beside lines 3–5 (anchored after ``sicut animus,`` via ``[#f_0210_animi_definitio]_``): ``Animi quaedam definitio.`` (printed ``Animi quæ- | dam defini- | tio.``).
+
+Graphics & Ornaments
+--------------------
+
+- Display drop-cap ``D`` (2-line woodcut initial) opening ``DIximus`` at the start of **CAPUT II.**; no diagrams or ornaments.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary**: ``:unit:`` remains ``harmonices_mundi/liber_iv/cap_01`` for the closing paragraphs of Caput I; ``.. unit-break:: harmonices_mundi/liber_iv/cap_02`` is placed directly before ``CAPUT II.``.
+- **1619 Printer's Slips & Abbreviations Preserved & Annotated**:
+  - Line 16 prints ``obectis,`` (omitting ``j`` from ``objectis,``); preserved verbatim and annotated via ``[#f_0210_obectis]_``.
+  - Line 33 prints ``termini sc. Harmoniae:`` (abbreviation for ``scilicet``); preserved verbatim.
+  - Line 38 prints ``DIximus`` with drop-cap ``D`` + small-cap/capital ``I``; normalized to ``Diximus``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``utraq;`` -> ``utraque``, ``inestq;`` -> ``inestque``, ``connexusq;`` -> ``connexusque``, ``eorumq;`` -> ``eorumque``, ``utrarumq;`` -> ``utrarumque``, ``extraq;`` -> ``extraque``, ``eiusq;`` -> ``eiusque`` (note 1619 prints ``eiusq;`` with ``i`` here vs ``ejusq;`` on line 26), ``tandemq;`` -> ``tandemque``, ``adeòq;`` -> ``adeoque``, ``qualesq;`` -> ``qualesque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ`` -> ``ae``, ``CAPVT II.`` -> ``CAPUT II.``, grave/circumflex accents stripped (``verò``, ``pulchrè``, ``quàm``, ``maximè``, ``cùm``, ``umbrâ``, ``potissimùm``, ``quòd``, ``adeò``).

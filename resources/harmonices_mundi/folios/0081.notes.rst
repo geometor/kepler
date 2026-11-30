@@ -1,0 +1,35 @@
+Folio 0081 (Tab. Mm–Xx, Copperplate IV) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0080.png``): Blank verso separating Copperplate III (``0079``) from Copperplate IV (``0081``).
+- **Current Folio** (``0081.rst``): Unnumbered, unsigned engraved copperplate leaf (*Tabula aenea IV*, designated for ``fol. 54v``, bound in the scanned copy between p. 58 and p. 59). Houses the culminating polyhedral illustrations of Liber II: planar tilings ``Mm`` & ``Nn`` (upper left, Prop. XX Case 4), exploded constructions of the five Platonic solids ``Oo``–``Rr`` (upper right) together with their five emblematic elemental versions (middle right, ``0081.g1``), Kepler's two newly discovered regular star dodecahedra ``Ss`` & ``Tt`` above the two semi-solid "auriculate" star polyhedra (lower left, ``0081.g2``), and the exploded and assembled rhombic dodecahedron ``Vu`` [= ``Vv``] and rhombic triacontahedron ``Xx`` (lower right, ``0081.g3``).
+- **Following Folio** (``0082.png``): Blank verso preceding Page 59 (``0083.rst``, Sig. ``H1r``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (engraved copperplate sheet bearing engraved figure labels ``Mm``, ``Nn``, ``Oo``, ``Pp``, ``Qq``, ``Rr``, ``Ss``, ``Tt``, ``Vu`` [for ``Vv``], and ``Xx``).
+
+Graphics & Calibration
+----------------------
+
+- **Three Extracted Plate Segments** (``0081.json``):
+  1. ``0081.g1.png`` + ``0081.g1.svg`` (routed to ``harmonices_mundi/liber_ii/prop_25``): Five Platonic solids with elemental emblems (Air/birds on Octahedron, Fire/flames on Tetrahedron, Heavens/Sun-Moon-stars on Dodecahedron, Earth/tree-mattock-spade-carrot on Cube, Water/crayfish-fish-waves on Icosahedron).
+  2. ``0081.g2.png`` + ``0081.g2.svg`` (routed to ``harmonices_mundi/liber_ii/prop_26`` via ``.. unit-break:: harmonices_mundi/liber_ii/prop_26``): Small Stellated Dodecahedron (``Ss``), Great Stellated Dodecahedron (``Tt``), and the two semi-solid *auriculatae* star polyhedra from octagonal and decagonal stars directly beneath them.
+  3. ``0081.g3.png`` + ``0081.g3.svg`` (routed to ``harmonices_mundi/liber_ii/prop_27`` via ``.. unit-break:: harmonices_mundi/liber_ii/prop_27``): Exploded and assembled Rhombic Dodecahedron (engraved ``Vu`` for ``Vv``) and Rhombic Triacontahedron (``Xx``).
+- **Unextracted Upper Regions of Full Scan** (``0081.png``):
+  - Upper left: Planar tiling figures ``Mm`` (4.6.12) and ``Nn`` (dodecagonal star decomposition of 4.6.12), belonging to Prop. XX Case 4 (p. 56).
+  - Upper right: Geometric shell-construction views of the Tetrahedron (unlabeled, left of ``Oo``), Octahedron (``Oo``), Icosahedron (``Pp``), Cube (``Qq``), and Dodecahedron (``Rr``), belonging to Prop. XXV (pp. 57–58). Preserved in the full 300-DPI scan ``0081.png`` and documented here without referencing non-existent ``.g*.png`` files.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Routing (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/prop_25`` (syncing ``0081.g1``).
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_26`` between ``0081.g1`` and ``0081.g2`` (syncing ``0081.g2``).
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_27`` between ``0081.g2`` and ``0081.g3`` (syncing ``0081.g3``).
+- **Engraved Orthography**: Visually verified that the copperplate engraves ``Vu`` (not ``Vv``) for the rhombic dodecahedron, reflecting the Renaissance convention of pairing capital ``V`` with lowercase ``u``; cross-referenced as ``Vv`` (in aere ``Vu``) to match standard catalog citations.
+- **Assembly Ordering Note**: Because ``0081`` sits numerically before text folios ``0083``–``0085``, ``assemble.py`` should emit ``prop_25`` text folios ``0073``, ``0074``, ``0083``, ``0084`` contiguously before appending plate ``0081`` (and similarly append ``0081`` after ``0084`` in ``prop_26`` and after ``0085`` in ``prop_27``).

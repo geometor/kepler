@@ -1,0 +1,34 @@
+Folio 0061 (Page 43, Sig. F2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0060.rst``): Page 42 (sig. ``F1v``) — ends complete paragraph ``omnivariam vero sectionem, per lineas figuratas.`` (catchword ``Tri-``).
+- **Current Folio** (``0061.rst``): Page 43 (running header ``DEMONSTRATIONE LIB. I.   43``, printed lowercase signature ``f 2`` = ``F2r``, catchword ``Nam``). Recounts Pappus's angle trisection (*Synagoge* IV.31) via a rectangular hyperbola generated either by tilting a solid cone (*annutu Coni*) or by pointwise plane tracing between perpendicular asymptotes (*Asymptotôn*), then delivers Kepler's incisive epistemological critique: both solid/mechanical curves (hyperbola, quadratrix, spiral) and analytic Cossic equations presuppose traversing an actual/potential infinity (*infinitate potestativa*) by continuous motion rather than finite Euclidean plane determinations—remarking that François Viète (*Franciscus Vieta Gallus*) and the contemporary Belgian/Dutch geometers frequently invoke such non-planar postulates.
+- **Following Folio** (``0062.rst``): Page 44 (sig. ``F2v``) — opens ``Nam ubi omnia fuerint in promptu,``, concluding Proposition XLVI on the impossibility of constructing two mean proportionals in the plane and opening Proposition XLVII.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - ``perpendiculoq́;`` → ``perpendiculoque``, ``quoaduſq́;`` → ``quoadusque``, ``eóq́;`` → ``eoque``, ``ductaq́;`` → ``ductaque``.
+- **Emended 1619 Printer's Typos & Margin-Dropped Initials**:
+  - Line 17: ``perficit, Sic habet`` → ``perficit. Sic habet`` (sentence-ending comma before capital ``Sic`` emended to period).
+  - Line 24: ``hæs omnia`` → ``haec omnia`` (``s`` for ``c``).
+  - Line 25: ``ãm ſit deſcripta.`` (left-edge ``j`` dropped/failed to ink in ``jam``) → restored ``jam sit descripta.``.
+  - Line 41: ``non / unt ſolubilia,`` (left-edge ``s`` dropped in ``sunt``) → restored ``non sunt solubilia,``.
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``Byrgij`` → ``Byrgii``, Latin diacritics (``demiſsâ``, ``eâdem``, ``ſuâ``, ``continuâ``, ``quàm``, ``unâ``, ``plagâ``, ``priùs``, ``analyticâ``, ``factâ``, ``ideò``, ``Analyticâ``, ``ſanè``, ``eâ``, ``ductâ``, ``illâ``, ``potestativâ``, ``à``, ``crebrò``, ``naturâ``, ``quâdam``) normalized.
+  - Preserved Greek genitive plural form ``Asymptotôn`` (line 7, ἀσυμπτώτων) and Kepler's ``quid ad quaesitam linearum scientiam faciat`` (line 29).
+- **Cross-Folio Boundary**: Opens fresh paragraph ``Trisectionis modus est talis.`` (matching catchword ``Tri-`` on ``0060.rst``) and ends complete paragraph ``mutationum gubernandos.`` (catchword ``Nam``).

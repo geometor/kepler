@@ -1,0 +1,38 @@
+Folio 0322 (Page 230, Sig. Ff3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0321.rst``): Page 229 [impr. 226] (sig. ``Ff3r``, catchword ``XXXVI. Pro-``) — ends *XXXV. Propositio.*
+- **Current Folio** (``0322.rst``): Page 230 (running header ``230   DE MOTIBUS PLANETARUM`` — pagination resumes correctly after the two misnumbered pages ``225``/``226``; unsigned verso ``Ff3v``, catchword ``tio 243``). Proves **XXXVI Propositio** (Jupiter's perihelion tunes to the same *Molle* scale as Venus's perihelion without forming a consonance with either Venus's perihelion — separated by minor tone ``9:10`` between ``d`` and ``e`` — or Earth's perihelion — separated by the dissonant ``25:36``) and **XXXVII. Propositio.** (an increment equal to Venus's proper interval must be added to both Saturn–Jupiter's diverging harmony ``1:3`` and their combined proper ratios ``2:3``), opening the numerical scholium on the final line.
+- **Following Folio** (``0323.rst``): Page 231 (sig. ``Ff4r``) — opens mid-word ``tio 243. 250.``, completing the scholium and presenting *XXXVIII* and *XXXIX. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside *XXXVI Propositio* heading: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``I`` and ``A`` open *XXXVI* and *XXXVII*.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Heading ``XXXVI Propositio`` carries no periods after either word; ``XXXVII. Propositio.`` carries both periods.
+  - Upright Roman musical pitch letters ``d``, ``G``, ``e``, ``d. e.``, ``d`` inside the italicized proof of *XXXVI Propositio* preserved faithfully.
+  - Line 14 prints ``Ac etsi`` (not ``At etsi`` as in the earlier draft); line 21 prints ``sc 9 10.`` (abbreviated ``sc`` with no periods after ``sc`` or ``9``).
+  - Line 5 prints ``per XXX :`` (Kepler's cross-reference slip for ``XXXIII``); preserved verbatim.
+  - Last line of p. 230 ends mid-word ``motuum propor-`` (catchword ``tio 243``; earlier draft broke the page before ``proportio``).
+  - Preserved ``Iovis`` / ``Iupiter`` with capital ``I`` throughout *XXXVI* and proof of *XXXVII*, alongside Roman ``Jovis`` in *XXXVII* statement.
+- **1619 Slip Preserved & Annotated**:
+  - Final line prints ``Supra prop. XXXIII.`` (slip for ``XXIIX.`` / Prop. 28); preserved verbatim and annotated via ``[#f_0322_n1]_``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``eâq;`` -> ``eaque``, ``Itaq;`` -> ``Itaque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``IOvis`` -> ``Iovis``, ``AD`` -> ``Ad``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``perihelij`` -> ``perihelii`` 4x, ``perihelijs`` -> ``periheliis``, ``ijs`` -> ``iis``), and Latin grave/circumflex diacritics (``multòque``, ``minùs``, ``potiſſimùm``, ``verò``, ``Ergò``, ``multò``, ``periheliâ``, ``à``, ``eâq;``, ``unâ``, ``propriè``, ``præcisè``, ``quàm``, ``ſummâ``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **XXXVI Propositio** and ends mid-word ``motuum propor-`` (catchword ``tio 243``, completing as ``proportio`` on p. 231 / ``0323.rst``).

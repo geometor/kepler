@@ -1,0 +1,74 @@
+:folio: 0126
+:page: 36
+:signature: E2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 36)
+:language: la
+:kind: body
+:status: ok
+
+monicis. Igitur omnibus numeris majorum terminorum ex sectionibus 7. Harmonicis, scilicet 2. 3. 4. 5. 6. 5. 8. quaerendus est communis minimus dividuus 120; & chorda tota est distinguenda in totidem partes aequales, ut sonus totius chordae constituatur pro communi termino majore omnium consonorum per sectiones factorum, & accomodandi termini minores, ut inter se comparati constituant intervalla concinna, quae hoc capite investigantur : prodeunt autem eadem, quae prius arithmetice.
+
+Ecce in Notis ex anticipato.
+
+.. list-table:: Nam De 120. pars est & Et partium proportio haec
+   :header-rows: 1
+   :widths: 18 18 32 32
+
+   * - Nam De 120. pars est
+     - Pars (de 120)
+     - Et partium proportio haec
+     - Proportio composita
+   * - 1/2
+     - 60
+     -
+     -
+   * - 3/5
+     - 72
+     - 72 : 75 = 24/25
+     - 72 : 80 = 9/10
+   * - 5/8
+     - 75
+     - 75 : 80 = 15/16
+     -
+   * - 2/3
+     - 80
+     - 80 : 90 = 8/9
+     -
+   * - 3/4
+     - 90
+     - 90 : 96 = 15/16
+     - 90 : 100 = 9/10
+   * - 4/5
+     - 96
+     - 96 : 100 = 24/25
+     -
+   * - 5/6
+     - 100
+     - (chorda tota 120)
+     -
+
+Hic igitur est ortus intervallorum Concinnorum dissonorum, quibus paulo post sua dabimus nomina.
+
+Sequitur, ut etiam de ortu tertiorum intervallorum [#f_0126_m1]_ dicamus, quae licet concinna exquisite non sint, concinno tamen cantui inserviunt, aut concinnorum vicem sustinent. Illa vero ex concinnorum (similiter ut concinna ex consonorum) subtractionibus seu comparationibus oriuntur. Nam inter concinna seu secunda intervalla sunt tertia intervalla ista:
+
+.. list-table:: Intervalla tertia ex concinnis
+   :header-rows: 1
+   :widths: 28 22 50
+
+   * - Inter concinna seu secunda intervalla.
+     - Sunt tertia intervalla ista.
+     - Adnotatio
+   * - 8/9 & 9/10
+     - 80/81
+     -
+   * - 8/9 & 15/16
+     - 128/135
+     - Quod componitur ex 24. 25. & 80. 81. & paulo admodum est minus quam duae 15. 16.
+   * - 9/10 & 15/16
+     - 24/25
+     -
+
+.. [#f_0126_m1] *Marginalis (1619, p. 36)*: De genesi tertiorum intervallorum.

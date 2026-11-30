@@ -1,0 +1,47 @@
+:folio: 0304
+:page: 212 [impr. 213]
+:signature: Dd2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_07
+:title: Liber V cap_07 (p. 212 [impr. 213])
+:language: la
+:kind: body
+:status: ok
+
+Quatuor vero Planetarum, Saturni, Jovis, Martis, Mercurii, potest & haec esse Harmonia, in qua sit etiam aphelius Martis, sed est sine sionis [#f_0304_sionis]_ latitudine.
+
+.. list-table:: Harmonia quatuor Planetarum (Saturni, Jovis, Martis, Mercurii)
+   :header-rows: 1
+
+   * - *Ut ♮ concordet* (Planeta & Clavis)
+     - *Sc. Pr. Sec.*
+     - *Ut a concordet.* (Planeta & Clavis)
+   * - ☿ d vii.
+     - 335. 50.
+     - ☿ d vii
+   * - ☿ ♮ vii.
+     - 279. 52.
+     - ☿ a vi
+   * - ☿ fe vi.
+     - 209. 52.
+     - ☿ fe vi.
+   * - ☿ d vi
+     - 167. 55.
+     - ☿ d vi
+   * - ♂ ♮ iiii
+     - 34. 59.
+     - ♂ a iiii
+   * - ♂ fe iii.
+     - 26. 14.
+     - ♂ fe iii
+   * - ♃ d i.
+     - 5. 15.
+     - ♃ d i
+   * - ♄ ♮
+     - 2. 11.
+     - ♄ A
+
+Nihil igitur aliud sunt motus coelorum, quam perennis quidam concentus (rationalis non vocalis) per dissonantes tensiones, veluti quasdam Syncopationes vel Cadentias (quibus homines imitantur istas dissonantias naturales) tendens in certas & praescriptas clausulas, singulas sex terminorum (veluti Vocum) iisque Notis immensitatem Temporis insigniens & distinguens ; ut mirum amplius non sit, tandem inventam esse ab Homine, Creatoris sui Simia, rationem canendi per concentum, ignotam veteribus ; ut scilicet totius Temporis mundani perpetuitatem in brevi aliqua Horae parte, per artificiosam plurium vocum symphoniam luderet, Deique Opificis complacentiam in operibus suis, suavissimo sensu voluptatis, ex hac Dei imitatrice Musica perceptae, quadamtenus degustaret.
+
+.. [#f_0304_sionis] *Nota diplomatica (1619, p. 212 [impr. 213])*: The 1619 Linz print omits the syllable ``ten-`` across the line break between lines 2 and 3, setting ``sed est sine / sionis latitudine.`` for ``sed est sine tensionis latitudine.``; preserved verbatim.

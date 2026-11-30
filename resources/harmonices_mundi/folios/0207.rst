@@ -1,0 +1,32 @@
+:folio: 0207
+:page: 117
+:signature: P3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 117)
+:language: la
+:kind: body
+:status: ok
+
+*ter est, erit & Anima omnia animaliter; & si ille exemplariter; Anima imaginis in modum; & si ille contractim & unitim, anima divisim.*
+*Quod cum &* :person:`Plato <plato>` *intellexisset, Animam ex omnibus constituit,* [#f_0207_in_timaeo]_ *divisitque secundum numeros, revinxitque Analogiis & Rationibus Harmonicis;*
+*inque ipsam contulit Principia prima, Figurarum effectricia, puta Rectum & curvum, movetque circulos, qui sunt in ipsa intellectualiter.*
+*Omnia ergo Mathematica primum sunt in Anima; & ante Numeros Numeri seipsos moventes, & ante figuras apparentes, figurae vitales,*
+*& ante Concordata vel concinnata, ipsae Rationes concordantiarum, seu Harmonicae; & ante corpora, quae moventur in circulum, ipsi inconspicui cycli conditi sunt;*
+*estque Anima omnium rerum Consummatio; & haec est exornatio quaedam alia* (praeter sensilem) *quae & ipsa scit: Jam adducit (ad res) & a familiari & cognato principio adducitur;*
+*quaeque vitam & seipsam implet, & a Creatore impletur, incorporeo & indistanti modo.* (Non longa [#f_0207_longa]_ abest ab unoquoque; in ipso vivimus, movemur & sumus) *Et cum profert explicatque Rationes ejus: tunc & Scientias detegit omnes, & virtutes.*
+*Essentiatur igitur in hisce speciebus Anima; nec existimandum, Numerum, qui in ipsa inest, esse multitudinem unitatum; neque forma & idea eorum quae locis sunt dislocabilia, subaudienda est corporea:*
+*sed omnia vitaliter & intellectualiter supponenda, & prima exempla apparentium Numerorum & Figurarum & Rationum & motuum: & sequendus hic Timaeus,* [#f_0207_animam_mundi]_ *qui omnem ipsius ortum & fabricam a Generibus Mathematicis consummat & perficit, inque ipsa rerum omnium causas reponit.*
+*Septem enim illi termini Numerorum omnium secundum causam in ipso praextiterunt. Rursum Figurarum principia architectonico seu fabrili modo in ipsa reposita sunt; & motuum omnium primus & principalissimus,*
+*qui motus reliquos omnes circumdat incitatque, una cum ipsa extitit; omnium enim quae moventur, principium est circulus, & motus circularis. Sunt igitur essentiales & seipsas moventes Mathematicarum rerum Rationes, quae consummant Animas:*
+*quas Anima proferens & propagans evolvensque, omnem varietatem scientiarum Mathematicarum facit subsistere. Neque erit unquam ut desinat illa progignere & eruere semper alia post alia;*
+*dum Rationes suas impartibiles simplicitate exuit. Omnia enim prius accepit, specierum principum & primaevarum in modum; & secundum infinitam suam facultatem, ex principiis anticipatis, omnis generis speculationum propagationes architectatur.* Hactenus :person:`Proclus <proclus>`.
+
+Totum locum exscribere volui, quia non tantum genuinos Harmoniarum terminos, Circulos & arcus a figuris rescissos, inter caetera mathematica, in Anima, inque mente statuit essentialiter, sic ut haec mathematica fiant ipsi animae, vicissimque Anima ipsis (in quantum sunt secreta a singularibus) quaedam velut Essentia: sed etiam quia mihi similia proferenti, demit invidiam rejecti hinc inde :person:`Aristotelis <aristotle>`; totamque hanc philosophiam eximie commendat.
+
+De Numeris quidem haud contenderim; quin :person:`Aristoteles <aristotle>` recte refutaverit Pythagoricos: sunt enim illi secundae quodammodo intentionis, imo & tertiae, & quartae, & cujus non est dicere terminum: nec habent in se quicquam, quod non vel a quantitatibus, vel ab aliis veris & realibus entibus, vel etiam a variis Mentis intentionibus accepe-
+
+.. [#f_0207_in_timaeo] *Marginalis Kepleri (1619, p. 117)*: In Timaeo, qui est citra omnem dubitationis aleam, commentarius quidam in primum caput Geneseos seu lib. 1. Mosis, transformans illum in Philosophiam Pythagoricam, ut facile patet attente legenti, & verba ipsa Mosis identidem conferenti.
+.. [#f_0207_longa] *Nota diplomatica (1619, p. 117)*: The 1619 Linz print reads ``longà`` (for ``longe``) in ``(Non longà abest ab unoquoque; in ipso vivimus, movemur & sumus)``.
+.. [#f_0207_animam_mundi] *Marginalis Kepleri (1619, p. 117)*: Animam Mundi Timaeus intelligit. Puto 1.2.4.8 3.9.27.

@@ -1,0 +1,25 @@
+:folio: 0034
+:page: 16
+:signature: B4v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/def_26
+:title: Liber I Def. XXVI & Prop. XXVII (p. 16)
+:language: la
+:kind: body
+:status: ok
+
+nituntur proportione sua, quam habent immediate ad ipsam Effabilem propositam. Eoque fit ut Mesôn possint esse multae, eodem omnes gradu distantes ab Effabili; pars vero major in hac proportione ipsius Effabilis una sola sit, & omnino cujusque lineae post Effabilem, una singularis. Quo nomine aequiparatur ejus demonstratio primo quodammodo gradui.
+
+Quando igitur proposita Recta jubetur esse tota, ejusque duae tales partes quaeruntur, tunc haec Geometris dicitur sectio secundum Extrema & Medium. Nimirum hoc sibi vult Nomen, quod cum alias vulgaris sectio totius in partes duas, non respiciat proportionem, aut si ad totam aliqua comparetur in ea proportione, in qua est minor pars ad majorem, tunc fiant quatuor termini, duo extremi & duo Medii: hic contra fiant tantum tres termini, tota quidem & pars minor, duo extremi; pars vero major, medius terminus unicus.
+
+Dicitur etiam eadem de causa sectio proportionalis. Hodierni & sectionem & proportionem ejus cognominant Divinam, propter admirabile ejus ingenium, & multiplicia privilegia; quorum praecipuum est, quod semper parte majori ad totam addita, composita rursum est similiter secta; & quae pars major erat, jam fit minor; quae tota, jam major pars fit compositae, per 5. Tredecimi Euclidis.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_27
+
+XXVII. Propositio.
+------------------
+
+Cum autem sectio talis in omnibus lineis locum habeat, in Effabili longitudine, in Effabili sola potentia, in Mese, in duodecim reliquis speciebus recensitis, in aliis omnibus: nos in praesenti opere duabus solis ejus speciebus habemus opus, quae cum speciebus hactenus explicatis coincidunt; secundum duas lineas secandas. Nam aut Effabilis est illa longitudine, aut Mizon. Quod si Effabilis est longitudine, quae ad secandum proponitur; sectae pars major fit Apotome quartae speciei; & respondet ei Binominis ejusdem quartae speciei, communia cum ipsa habens nomina. Sed cave confundaris, pars quidem major illa dicitur, relatione ad propositam; at eadem Apotome hic dicitur, non relatione ad propositam; sed qualitative. Quod si quaeras, cujus sit apotome; respondetur, quod sit apotome alicujus, quae sola potentia est commensurabilis propositae, quae sc. potest sesquiquartum propositae.
+
+*Sit GA proposita ad secandum, sitque Effabilis longitudine. Fiat rectus angulus GAM & AM sit dimidia ipsius GA, & connexis GM punctis, centro M, intervallo GM scribatur semicirculus PGX, & AM continuetur in ejus circumferentia puncta PX. fiat super PA, quadratum PO. Ergo linea GA secta est proportionaliter in puncto O. Hac igitur AO est pars major sectae proportionaliter GA; at eadem AO vel ei aequalis AP, est Apotome non ipsius GA, sed ipsius MP vel MG,*

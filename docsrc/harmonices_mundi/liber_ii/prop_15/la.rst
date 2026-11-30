@@ -14,8 +14,8 @@ Propositio XV — Non Pauciores Quam Terni ad Solidum Angulum Assurgunt
 
 .. rst-class:: latin-source
 
-**XV. Propositio.**
+**XV. PROPOSITIO.**
 
-*Angulorum planorum non pauciores, quàm terni, ad solidum angulum formandum congruunt vel assurgunt.*
+Angulorum planorum non pauciores, quam terni, ad solidum angulum formandum congruunt vel assurgunt.
 
-Bini enim non lateribus tantùm, sed totis planitiebus congruerent, nihilque de corpore solido complecterentur: quod est contrà def. anguli solidi ap. Euclidem.
+*Bini enim non lateribus tantum, sed totis planitiebus congruerent, nihilque de corpore solido complecterentur: quod est contra def. anguli solidi ap.* :person:`Euclidem <euclid>`.

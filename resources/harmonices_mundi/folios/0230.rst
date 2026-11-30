@@ -1,0 +1,21 @@
+:folio: 0230
+:page: 140
+:signature: S2v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 140)
+:language: la
+:kind: body
+:status: ok
+
+*vicissim punctum circa se habet regionem scribendo circulo: sic in Anima quoque operatio nulla est sine impressione imaginativa; omnis vicissim interna receptio vel meditatio, est propter motum externum; omnis animae facultas interior, propter magis exteriores. Ipsa princeps & suprema Animae facultas, Mens dicta, quid est nisi Centrum? quid Ratiocinativa, nisi Circulus? Nam sicut centrum intus est, circulus exterius; sic Mens secum ipsa manet, ratiocinatio telam quandam exteriorem texit: & sicut centrum, circuli; sic Mens ratiocinationum basis, fons, & origo est. Rursum omnis haec Animae facultas tam Intellectus, quam Discursus, denique etiam Sensitiva, sunt Centrum quoddam; at facultates Animae motrices, Circulus:* [#f_0230_m1]_ *quia rursum ut circulus externus circumponitur centro, sic operatio ad extra est, cognitio meditatioque perficitur intus, & ut circulus ad punctum, sic quodammodo se habet Actio externa, ad Contemplationem internam, motus animalis ad sensionem. Punctum enim, quia undique oppositum circumferentiae, aptum natum est repraesentando Patienti; & Anima sensitiva, vel hic Radiationum perceptiva, quid aliud sentiendo & percipiendo, quam patitur? sc. quia movetur objectis.*
+
+[#f_0230_m2]_ *Comparando etiam utramque comparationem; ut idem utrinque centrum; sic etiam eadem quodammodo cognitionis forma est, mentalis princeps, & sensitiva, vel ei analoga, perceptiva Radiationum: neutra discursu in seipsa, quatenus talis, utitur, sed cognoscit citra illum. Ut ita sit haec illius, Natura dico sublunaris, aut etiam sensitiva, Mentis humanae Principis, tenuis quaedam imago: sicut ille discursus rationis, harum actionum aut operationum animae imago est, utraque circulus.*
+
+*Quatenus igitur Animae percipiunt radiationes coelestes, & sic iis quasi moventur secum ipsae intus, nobis puncta sunto, quatenus vero vicissim movent, hoc est, quatenus perceptas radiationum harmonias transferunt in opera sua, iisque stimulantur ad agendum: considerari debent ut circulus.*
+
+*Sequitur igitur, ut in quantum cognoscit Harmonias radiorum, occupetur potissimum circa centralem figuram; in quantum vero operatur, ciens meteora (& quae similia in homine) circumferentiali sese accommodet. Et vero in aspectu, prior est nobis cura efficaciae, quam modi, quo is percipiatur ab Anima operante, prior igitur, & circumferentialis quam centralis figurae respectus.*
+
+.. [#f_0230_m1] *Marginalis (1619, p. 140)*: Figura XI.
+.. [#f_0230_m2] *Marginalis (1619, p. 140)*: Figura XII.

@@ -1,0 +1,40 @@
+Folio 0160 (Page 70, Sig. I3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0159.rst``): Page 69 (sig. ``I3r``, catchword ``Deniq;``) — completes Species ``VI``–``XIII`` (*♮* through *f*).
+- **Current Folio** (``0160.rst``): Page 70 (running header ``70   DE PROPORTIONIBUS``, left-margin running chapter mark ``CAP. XIV.``, unsigned verso ``I3v``, catchword ``Ut``). Concludes the 14-species enumeration with *Octava fe* (yielding a duplicate of Species ``I`` and the final Species ``XIV``), summarizes which columns produce no unique species and which genuine transpositions preserve exact interval order, explains how organists who ignore the comma collapse all 14 species into three ancient modes (*Dorius, Phrygius, Lydius*, citing Vincenzo Galilei), and presents the first two tables of *Ecce tres ordines vulgares Octavarum* (Order ``I.`` Phrygian with semitone at the bottom; Order ``II.`` Dorian with semitone in the second place) with right-hand marginal notes rating the exactness of each equivalence (*aequipollentia*).
+- **Following Folio** (``0161.rst``): Page 71 (sig. ``I4r``) — opens ``III. Ut semitonium sit loco tertio,``, presenting Order ``III.`` (Lydian) and the five skeletal articulations of the octave.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 1: ``CAP. XIV.`` (running chapter marker, logged here rather than as a body footnote).
+- The right-hand equivalence annotations (*Aequipollentia quoad imum Tetrachordum, est vera.*, *Mediocris aequipollentia.*, *Aequipollentia quoad imum systema diapente est vera.*, *Hic aequipollentia minima.*, *Aequipollentia mediocris cum superioribus.*) are integrated directly into the third column of the two ``.. list-table::`` blocks mirroring the 1619 tabular layout (note that Kepler later refers to them on p. 74 as *aequipollentias ad marginem supra annotatas*).
+
+Graphics & Ornaments
+--------------------
+
+- **Two Unextracted 5-Line Bass-Clef Musical Staves (top-left, beside paragraph 1)**: Labeled ``I.`` and ``XIV.`` in the left margin, illustrating the two *fe* octave scales. Not registered in ``0160.json``; documented via ``[#f_0160_staves]_``.
+- **Ruled Tabular Layout**: Horizontal rules frame Order I and head Order II, with vertical bars separating the *Octava* column from the interval strings.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Slip**:
+  - Order II, row 3 prints ``VI. In O&ava c`` (typesetter picked ampersand ``&`` instead of the ``ct`` ligature); emended to ``Octava``.
+  - Order I right column breaks ``æquipol / lentia.`` across lines without a hyphen; Order II right column tightly kerns ``mediocriscum`` -> ``mediocris cum``.
+- **Person Tagging Note**:
+  - ``Galilaeus`` refers to Vincenzo Galilei (*Dialogo della musica antica e della moderna*, 1581), left untagged rather than mis-linked to ``galileo`` (Galileo Galilei).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Deniq;`` -> ``Denique``, ``minoremq;`` -> ``minoremque``.
+  - ``collatiōe`` -> ``collatione``; ``-us`` suspension ``⁹`` in ``temp⁹`` -> ``tempus``, ``Dori⁹`` -> ``Dorius``.
+  - Standard abbreviation ``sc:`` preserved as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ſemitonij`` -> ``semitonii``); Latin grave/circumflex diacritics stripped (``penultimâ``, ``ultimâ``, ``ſecundò``, ``à``, ``vulgò``, ``quàm``, ``cùm``, ``verò``).
+  - Preserved Greek-inflected genitive plural ``sceletôn`` (``σκελετῶν``) verbatim.
+  - Blackletter ``h`` in *Octavis Ge. b. ♮. ce. de.*, *IV. a ♮. in c.*, and Order II *In Octava ♮* rendered as ``♮``; subscript-style ``fₑ``, ``Gₑ``, ``gₑ``, ``cₑ``, ``dₑ`` normalized to ``fe``, ``Ge``, ``ge``, ``ce``, ``de``.
+  - Small-caps/Roman interval strings in the bottom half of the page (where the printer ran short of italic capitals) uniformly italicized for consistency.
+- **Cross-Folio Boundary**: Opens cleanly with ``Denique in Octava fe`` and closes cleanly after Order II (catchword ``Ut`` introducing Order ``III.`` on ``0161.rst``).

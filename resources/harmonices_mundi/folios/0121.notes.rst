@@ -1,0 +1,32 @@
+Folio 0121 (Page 31, Sig. D4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0120.rst``): Page 30 (sig. ``D3v``) — presents the table of six harmonic-mean pairs and begins refuting numerological and Trinitarian explanations of the musical triad, ending mid-sentence ``quas`` (catchword ``sciri``).
+- **Current Folio** (``0121.rst``): Page 31 (running header ``HARMONICIS LIB. III.   31``, shoulder heading ``CAP. IV.``, unsigned recto ``D4r``, catchword ``Nam``). Concludes **Liber III Caput III** (``harmonices_mundi/liber_iii/cap_03``), demonstrating that the musical triad is an *ens rationis secundarium* and accidental consequence of geometric consonances rather than an exemplary effect of the Divine Trinity, then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_04`` and opens **Caput IV** (*De ortu concinnorum intervallorum quae Consonis minora sunt.*), analyzing the harmonic terms *Acutum* (high/sharp) and *Grave* (low/deep, *bassa*) across geometry, mechanics, physics, and German usage (*idiotismo Teutonico*).
+- **Following Folio** (``0122.rst``): Page 32 (sig. ``D4v``) — begins a new paragraph ``Nam quod in Testudine Hypate...``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. IV.``
+- Right margin, beside Cap. IV paragraph 1 lines 2–9 (anchored at ``*Acutum & Grave*,`` via ``[#f_0121_m1]_``): ``Quid Gra-ve?`` / ``Quid Acu-tum?`` / ``Quid Pro-fundum?`` / ``Quid Al-tum?`` -> ``Quid Grave? Quid Acutum? Quid Profundum? Quid Altum?``
+
+Graphics & Ornaments
+--------------------
+
+- No figures, tables, or musical staves appear on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``cap_03`` -> ``cap_04``)**: Top two paragraphs conclude ``harmonices_mundi/liber_iii/cap_03``; ``.. unit-break:: harmonices_mundi/liber_iii/cap_04`` introduces ``CAPUT IV.``.
+- **Polytonic Greek Preserved**: Paragraph 2 prints Aristotelian final-cause formula ``οὗ ἕνεκα`` (*hou heneka*, "that for the sake of which"); preserved verbatim.
+- **Restored 1619 Italics**: Both technical pairings ``*Acutum & Grave*`` and the Italian musical term ``(*bassa.*)`` are printed in italic in 1619 (restored here).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``neq;`` -> ``neque``, ``deniq;`` -> ``denique``, ``reb⁹`` -> ``rebus``, ``ubicunq;`` -> ``ubicunque``, ``cauſarū`` -> ``causarum``, ``conſpirationē`` -> ``conspirationem``, ``q̄dem`` -> ``quidem``, ``interq;`` -> ``interque``, ``aliq̄d`` -> ``aliquid``, ``eoq;`` / ``eóq;`` -> ``eoque``, ``p̄p̄`` -> ``propter``, ``utq;`` -> ``utque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``principijs`` -> ``principiis``, ``alijs`` -> ``aliis``), initial vocalic ``V`` -> ``U`` (``Vt`` -> ``Ut``), and Latin grave/circumflex diacritics (``promiſcuè``, ``immediatè``, ``eſſentiâ``, ``divinâ``, ``cùm``, ``ſuprà``, ``harmonicè``, ``Harmonicâ``, ``quodammodò``, ``quàm``, ``à``, ``minùs``, ``hîc``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``sciri promiscue`` (continuing ``0120.rst``) and ends cleanly at sentence/paragraph end ``pro alta.`` (catchword ``Nam``), before a fresh paragraph on ``0122.rst``.

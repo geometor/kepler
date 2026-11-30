@@ -1,0 +1,38 @@
+Folio 0072 (Page 56, Sig. G3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0071.rst``): Page 55 (Sig. ``G3r``) — ends mid-sentence inside Prop. XX Case 2 at ``in residuum ad quatuor rectos`` (catchword ``congru-``).
+- **Current Folio** (``0072.rst``): Page 56 (running header ``56   De Figurarum Harmon:``, unsigned verso ``G3v``, catchword ``XXI. Pro-``). Concludes **Proposition XX** (completing Case 2 Plates Ii & Kk, ruling out all non-congruent 15-gon/11-gon/7-gon/8-gon/9-gon combinations, proving Case 3 Plate Ll [4.5.20 imperfect congruence] and Case 4 Plates Mm & Nn [4.6.12 and its dodecagonal star decomposition], and exhausting all three-species planar mixtures).
+- **Following Folio** (``0073.rst``): Page 57 (Sig. ``G4r``) — opens with **Proposition XXI**, **Axiom XXII**, **Propositions XXIII–XXIV**, and the start of **Proposition XXV** (five Platonic solids).
+
+Printed Marginalia (1619)
+-------------------------
+
+Left-margin diagram index markers (each mirroring the exact figure letters cited in the adjacent body line):
+
+- ``Ii. Kk.`` (line 1)
+- ``Ll.`` (Case 3)
+- ``Mm.`` (Case 4)
+- ``Nn`` (Case 4 dodecagonal star)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Major Scan Corrections Against Prior Draft**:
+  - Paragraph 2 prints ``40 Unevicesimae`` (not ``uniusvicesimae`` as in the prior draft); restored ``Unevicesimae`` verbatim.
+  - Paragraph 3 consistently prints ``Pentekaedecagonicus`` / ``Pentekaedecagonus`` / ``Pentekaedecagono`` / ``Pentekaedecagoni`` (Greek *πεντεκαιδεκάγωνος* transliterated with ``-kae-``, not ``-ka-``); restored all four occurrences.
+  - Paragraph 4 prints ``56 Tresettricesimae`` as one compound word (not three words ``Tres et tricesimae``); restored ``Tresettricesimae``.
+  - Closing paragraph prints ``cum mistione`` (two words with ``s``, not ``cummixtione`` as in the prior draft); restored ``cum mistione``.
+- **Authorial/1619 Quirks Preserved**:
+  - Paragraph 10 (Plate Nn) prints ``ut sic quatuor hic anguli concurrant ad implendam soliditatem, duo Trigonici, Tetragonicus, Hexagonicus, & radius stellae`` (Kepler counts ``quatuor`` when enumerating five individual angles—two triangles, square, hexagon, and star ray—and uses ``soliditatem`` for planar filling just as he used ``locum solidum`` on p. 55); preserved verbatim.
+- **Expanded Abbreviations (1619 Print)**:
+  - Line 2: ``Estq;`` → ``Estque``.
+  - Paragraph 5: ``Deniq;`` → ``Denique``.
+  - Case 3: ``congruitq;`` → ``congruitque``.
+- **1619 Orthography & Typography**:
+  - Preserved 1619 ``spacii`` (printed ``spacij``) and inline Case numbers ``3.`` and ``4.`` (escaped as ``3\.`` and ``4\.`` to prevent Docutils list-start warnings).
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``spacij`` → ``spacii``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, and stripped early-modern grave/circumflex diacritics (``mixturâ``, ``à``, ``cùm``, ``verò``, ``Ergò``, ``mutuò``, ``legitimè``, ``ergò``, ``literâ``, ``suprà``).
+- **Cross-Folio Continuity**: Opens mid-sentence ``*congruet Hexagonicus;`` (matching catchword ``congru-`` on p. 55) and closes Prop. XX cleanly at ``trium figurarum.*`` (catchword ``XXI. Pro-`` anticipating ``XXI. PROPOSITIO.`` on ``0073.rst``).

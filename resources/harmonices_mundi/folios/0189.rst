@@ -1,0 +1,22 @@
+:folio: 0189
+:page: 99
+:signature: N2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 99)
+:language: la
+:kind: body
+:status: ok
+
+rerum potens, sponte sua patriciis potissimum, honores, magistratus, sacerdotia mandat ; aut cum Optimates plebem honorum nonnullorum participem faciunt, fructuosissima munera solis plebeiis concedunt, iniurias eis ab Optimatibus illatas gravissime ulciscuntur, libertatem tribuunt fruendarum voluptatum, quae per se statum popularem sapit ; suffragii quoddam ius plebi permittunt, in Candidatis ex gente Optimatum certo numero nuncupandis, ex quo numero ipsi postea Optimates, quibus volunt, Magistratus credunt.
+
+Quae communio, quandiu sponte eius Ordinis penes quem summum est imperium, consistit ; suavissimus concordiae civium concentus durat : at si revocetur, primum querelae emergunt partis multatae, deinde discordiae, quasi turbato concentu, denique vel transfertur imperium, vel tota civitas hostibus succumbit. Idem de Regio statu, cui familiaris est harmonica ratio, tenendum erit : in quo unus quantum caeteris omnibus praestat, tantum etiam solus summum ius imperii possidet : caeteri sub illo degunt arithmetica aequalitate.
+
+Hac igitur in Politiae forma, potest esse gubernandi ratio trium generum, quod supra etiam No: IX. tangebamus, sed illic de re, hic de personis, seu Ordinibus, Reip. membris agimus. Nam si omnia munia Rex ex aequo communicet, nulla distinctione nobilitatis a plebe, popularis erit & arithmeticae similis moderatio, non decora maiestati summae : quippe summus ipse cum infima faece copulabitur, nullo medio interiecto ordine, quod Natura tamen amat. Quin imo cives generosae indolis regno excedent, si nullus generis respectus.
+
+Sin omnia conferat in nobilitatem, seclusa penitus plebe, Geometrica haec imperandi forma erit, sed periculosa, & harmonica suavitate carens : populus enim pollens multitudine, tandem offensus, Nobilitatem Magistratibus & honoribus, Regem ipsum imperio expoliabit. Et quamvis argutius distinguat Moderator Ordines in plures gradus, distinguat & munia ; si tamen cuique ordini sua soli conservet ; ut Romae Tribunatus plebis solius erat, Consulatus patritiorum tantum : alienabuntur ab invicem Ordines, nec firma inter se concordia in unum corpus coalescent. Nam munia inferiorum cum ipso ordine contemnentur : adeo ut Romae Tribunatum gerere patricius non potuerit, nisi eiurata nobilitate ; & cum extorsisset aliquando plebs consulatum, tamen plebeii Consules ipsi pauci numero, plebem exinde contemnerent.
+
+Harum disputationum ideam Bodinus in numeris proponit : & primum in his 4. 6. 7. Hic 4. Regem repraesentat. 6. Nobilitatem, interque hos esse harmoniam monet, 7. vero plebem, quem numerum recte affirmat ab utroque priorum discordare. Potuisset melius uti hisce 4. 6. 9. Nam ut 6. cum 9. harmoniam facit, 4. cum eodem 9. nullam facit, ita Nobilitati facilior est consociatio cum plebe, quam Regi : & ut 6. est medium Geometricum inter 4. & 9. concordans utrique : sic Nobilitas pro vinculo interiecta est inter Regem & plebem infimam.
+
+Aristocraticam vero Regni gubernandi formam repraesentat numeris proportionis Geometricae disiunctae 3. 6. 5. 10. Disiunctionem comparat dissidiis in Civitate, ex ordinum seclusione nimium accurata ;

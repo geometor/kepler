@@ -1,0 +1,21 @@
+:folio: 0185
+:page: 95
+:signature: M4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 95)
+:language: la
+:kind: body
+:status: ok
+
+qui ve unum e Collegio Electorum occidit, quam qui agricolam ; gravius qui liberum, quam qui servum. Nam etsi haec varietas ad Geometricam est referenda similitudinem inter personam & illatae eidem iniuriae vindictam ; rara tamen est : plurimum vicissim in poenis homicidii aequalitatis arithmeticae, praesertim inter Christianos, ex lege divina, qua homo homini aequiparatur, & sanguis sanguine rependitur. Haec igitur utriusque generis rationum confusio pertinet ad Bodino dictam Harmonicam : Inprimis illud, quod in lege divina sicarii omnes morte puniuntur arithmetica aequalitate, at genus mortis in potestate iudicis est, Geometrico responsu, factis, circumstantiarum varietate dissimilibus, irrogandum ; ut Bodinus refert, puto ex Rabbinis.
+
+Neque tam personis singulis laesis haec poenarum inaequalitas tribuitur, quam saluti totius reip. quae omnes hostes patriae impune occidi permittit, civium simul omnium salutem in Principis, Optimatumque incolumitate, inque tranquillitate publica conservata, tuetur. Saepius autem dictum, Bonum publicum habere responsum quendam ad suavitatem concentus Harmonici. Quae una summa lex, legum omnium mater, si observetur : Ut id sanctum & legitimum esse iubeatur, in quo salus vertitur Reip. iam statim constat de similitudine cum Harmonicis rationibus, ex mea ipsius etiam sententia descriptis, etiamsi nihil lex illa simile praeterea contineat neque Geometricae, neque Arithmeticae proportionum. Nam neque hi numeri 15. 20. 24. 30. qui Harmoniam continent dulcissimam, proportionem observant vel unam vel alteram : excessus enim sunt 5. 4. 6. neque aequales, neque similes proportione, terminorum proportionibus, sed neque eodem cum illis ordine crescentes.
+
+XIV. Aliud exemplum, Geometricae disciplinae familiarius, affert Bodinus in Legum de mulctis interpretatione ; [#f_aestimatio_mulctae]_ ut quae antiquitus statutae sunt multae pecuniariae, pro ratione praesentis publicae opulentiae vel inopiae aestimentur. Hic intolerabilis aequalitas Arithmetica omnium temporum ; neque tamen observatu facilis proportio Geometrica in omnibus. Itaque pro sua prudentia iudex, proque rerum circumstantiis, medium sectabitur harmonicum, cavebitque ne vel leges violasse videatur, vel legum interpretatione malitiosa inopes opprimantur, locupletibus ac potentioribus peccandi licentia detur. Quin etiam eiusdem harmoniae studio interdum pecuniariam, quae contemneretur, in corpoream permutabit.
+
+XV. Legem quae fures suspendio punit, [#f_poena_furti]_ Bodinus eatenus probat, quod nititur ratione, ne fures augeantur, ut peccata quae frequentia futura fuerunt, gravius puniantur, quod Geometricam sapit proportionem. Eandem reprehendit ob aequalitatem Arithmeticam. Frequentissima quippe actio furti per omnia oppida pagosque, iudices plerumque plebeios habet, qui dum aequaliter omnes ad supplicia rapiunt, non intelligunt se iniquissimam inducere poenarum inaequalitatem, dum peccatis circumstantiarum varietate inaequalissimis eandem poenam irrogant. Plerisque reis de est iudicii firmitudo, qua sibi magis ab infortunio, quam a magnitudine sceleris cavere deberent : quos occasio, fa-
+
+.. [#f_aestimatio_mulctae] *Marginalis Kepleri (1619, p. 95)*: Aestimatio mulctae.
+.. [#f_poena_furti] *Marginalis Kepleri (1619, p. 95)*: Poena furti.

@@ -1,0 +1,30 @@
+:folio: 0103
+:page: 13
+:signature: B3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III Caput I (p. 13)
+:language: la
+:kind: body
+:status: ok
+
+tertia, consonans earum uni, consonabit & alteri; dissonans vero ab una, dissonabit & ab altera, qualibuscunque diversis etiam consonantiis vel dissonantiis.
+
+*Nota in subiecto poni speciem Identisoni, in Praedicato Genus Consoni; ut haec duo intelligamus; Primo, Non sequi, Duae consonant qualitercunque, ergo & tertia consonat utrique, vel dissonat ab utraque. Hoc enim est falsum de Genere, verum vero de specie Identisonorum: deinde, nec hoc sequitur, Si tertia consonat uni Identisonorum aliqua certa consonantia, consonabit & alteri eadem specie consonantiae; hoc enim non semper verum esset, quod declarabo exemplo, licet ex anticipato. Sint duae voces, facientes diapason* G *&* g; *sit tertia* d, *illa facit cum* G *diapente; ergo etiam cum* g *consonat, at non per Diapente, sed per diatessaron.*
+
+*Usus autem praecipuus huius axiomatis est Prop. IV.*
+
+**AXIOMA VII.**
+
+Cum duae Chordae vel Voces ediderint sonos Identicos, vox tertia existens cum illarum una Identisona, etiam cum illarum altera Identice consonabit.
+
+*Quod in priori axiomate generaliter non potuit affirmari, id iam in specie verum est de Identisonantia.*
+
+*Usus est in Prop. III.*
+
+De his igitur Axiomatibus, [#f_causa_metaphysica]_ praesertim de quinque prioribus, speculatio est sublimis, Platonica, Fideique Christianae analoga, ad Metaphysicam, adque doctrinam de Anima spectans. Geometria enim, cuius partem huc spectantem libri duo priores sunt complexi, Deo coaeterna, inque Mente divina relucens, exempla Deo suppeditavit, ut in huius libri praeambulo dictum, exornandi Mundi, ut is fieret Optimus & Pulcherimus, denique Creatoris similimus. Dei vero Creatoris imagines sunt, quotquot Spiritus, Animae, Mentes, suis singulae corporibus sunt praefectae, ut illa gubernarent, moverent, augerent, conservarent, adeoque & propagarent.
+
+Cum igitur typum quendam Creationis sint complexae suis muniis: leges etiam cum Creatore easdem observant operis, ex geometria desumptas: gaudentque proportionibus iisdem, quibus Deus est usus, ubicunque illas invenerint, sive nuda speculatione, sive interpositis sensibus, in rebus sensui subiectis; sive etiam sine discursu Mentis, per occultum & concreatum instinctum: sive Deus ipse proportiones hasce in corporibus & motibus expresserit invariabiliter; sive quadam Geometrica necessitate materiae in infinitum dividuae, motuumque per materiae quantitatem, inter infinitas proportiones non harmonicas, occurrerint etiam harmonicae istae suis temporibus, & sic non in ESSE sed in FIERI consistant. Nec tantum gaudent Mentes,
+
+.. [#f_causa_metaphysica] *Marginalis Kepleri (1619, Liber III p. 13)*: Causa Harmoniarum Metaphysica.

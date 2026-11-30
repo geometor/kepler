@@ -1,0 +1,41 @@
+Folio 0025 (Page 7, Sig. A4r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0024.rst``): Page 6 (sig. ``A3v``, catchword ``Ut hic``), ending Def. II mid-sentence ``dicuntur Stellae,``.
+- **Current Folio** (``0025.rst``): Page 7 (running header ``Demonstratione. Lib. I.   7``, unsigned fourth recto ``A4r``, catchword ``VI. De-``). Completes **Definitio II** with italic examples of the regular pentagon ``ABCDE`` and pentagonal star ``FGHIK``, then presents **Definitio III** (semiregular rhombuses ``NMPO``, ``GEKD``; ``.. unit-break:: harmonices_mundi/liber_i/def_03``), **Propositio IV** (circumscription of all regular figures in a circle via Euclid III.21 & III.24; ``.. unit-break:: harmonices_mundi/liber_i/prop_04``), and **Definitio V** (describing a figure by constructing and joining elementary triangles; ``.. unit-break:: harmonices_mundi/liber_i/def_05``).
+- **Following Folio** (``0026.rst``): Page 8 (sig. ``A4v``) — opens **Definitio VI** (``Inscribere Figuram circulo``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut Diagrams (5 figures on page)**:
+  1. **Def. II (left diagram, beside lines 1–7)**: Regular pentagon ``ABCDE`` inscribed in a circle (top ``A``, right ``B``, lower-right ``C``, lower-left ``D``, left ``E``, center ``L``).
+  2. **Def. II (right diagram, beside lines 1–7)**: Regular pentagonal star (pentagram) ``FGHIK`` inscribed in a circle (outer star vertices: top ``K``, right ``I``, lower-right ``H``, lower-left ``G``, left ``F``; inner core pentagon vertices ``A``, ``B``, ``C``, ``D``, ``E``).
+  3. **Def. III (left rhombus)**: Rhombus ``NMPO`` (top-left ``M``, top-right ``P``, bottom-right ``O``, bottom-left ``N``).
+  4. **Def. III (right rhombus)**: Acute rhombus ``GEKD`` (top-left ``E``, top-right ``K``, bottom-right ``D``, bottom-left ``G``).
+  5. **Def. V (right diagram, bottom)**: Regular pentagon ``ABCDE`` (top ``A``, right ``B``, lower-right ``C``, lower-left ``D``, left ``E``) subdivided into three elementary triangles (``DAE``, ``DAC``, ``CAB``) by two dotted diagonals ``AD`` and ``AC``.
+  - None of these five woodcuts are yet extracted into ``0025.json`` / ``0025.g<k>.png``; therefore no ``.. picture::`` blocks are embedded in ``0025.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_03`` before ``III. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_04`` before ``IV. Propositio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_05`` before ``V. Definitio.``.
+- **Scan Verification Against Prior Drafts**:
+  - Line 5 clearly prints ``At F G H I K eſt ſtella quinquangula`` (five vertices ``FGHIK`` matching the pentagram woodcut, NOT ``FGHIKE``—the ``e`` belongs to ``eſt``).
+- **Display Initials & Italics**:
+  - Two-line Roman initials ``S`` + ``Emiregulares``, ``O`` + ``Mnes``, and ``D`` + ``Escribere`` normalized to ``Semiregulares``, ``Omnes``, and ``Describere``.
+  - Italic proofs and examples preserved in italics (keeping ``Euclidis`` untagged inside italic spans to avoid nested RST inline markup).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``Tertij`` -> ``Tertii``, ``ejuſdem`` -> ``eiusdem``; long-s ``ſ`` and ligatures ``æ`` normalized; grave accents stripped (``à``, ``quàm``, ``verò``).
+  - Authentic Keplerian verb participle ``coassatis`` (*coassare*, joined like planks) preserved verbatim.

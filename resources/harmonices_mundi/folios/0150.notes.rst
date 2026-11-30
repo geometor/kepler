@@ -1,0 +1,42 @@
+Folio 0150 (Page 60, Sig. H2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0149.rst``): Page 59 (sig. ``H2r``, catchword ``CAP. XII.``) — *Corollaria Arithmetica & Mechanica* closing Caput XI.
+- **Current Folio** (``0150.rst``): Page 60 (running header ``60   DE PROPORTIONIBUS``, unsigned verso ``H2v``, catchword ``CAP. XIII.``). Contains the complete text of **Liber III, Caput XII** (*De Consonantiis adulterinis.*), deriving the six comma-altered ("adulterine") consonances arising at the junction of two octaves (*f–g* and *g–a*, two successive major tones ``8:9``): the abundant ditone ``64:81`` (with Vincenzo Galilei), abundant fourth ``20:27`` (``60:81``), deficient minor sixth ``81:128``, diminished fifth ``27:40`` (``81:120``), abundant fifth ``160:243``, and deficient fourth ``243:320``, summarizing them in *Tabella imperfectarum Consonantiarum sex* and explaining why Plato's limma ``243:256`` is unnecessary in Kepler's system.
+- **Following Folio** (``0151.rst``): Page 61 (sig. ``H3r``) — opens **Liber III, Caput XIII** (*Quid sit Cantus naturaliter Concinnus & aptus.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside paragraph 1, line 5 and Musical Staff #1 (anchored at ``ditonum`` via ``[#f_0150_ditonus]_``): ``Ditonus.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff #1 (left of lines 5–7)**: Two-bar 5-line bass-clef musical staff with central ratio column ``64 / 81 / 128`` contrasting *f–a–ff* and *e–ge–ee* (with sharp signs). Not registered in ``0150.json``; documented via ``[#f_0150_staff1]_``.
+- **Unextracted Musical Staff #2 (left of paragraph 3)**: Two-bar 5-line bass-clef musical staff with central ratio column ``20 / 27 / 40`` contrasting *f–bb–ff* and *e–a–ee*. Not registered in ``0150.json``; documented via ``[#f_0150_staff2]_``.
+- **Unextracted Musical Staff #3 (left of paragraph 9)**: Single-bar 5-line bass-clef musical staff with flat signature and right-hand ratio column ``160 / 243 / 320`` showing *f–cc–ff*. Not registered in ``0150.json``; documented via ``[#f_0150_staff3]_``.
+- **Tabella Vertical Divider**: A vertical rule separates the four left-column rows from the two right-column extensions (``& 243. 320. deficiens.`` and ``& 160. 243. abundans.``); represented as a two-column ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved/Emended**:
+  - Paragraph 7, line 1 prints ``poſt ſubtractionen`` (misprint ``n`` for ``m``); emended to ``subtractionem``.
+  - ``Tabella`` row 2 prints ``Pro 3. 8.`` (misprint for ``Pro 3. 4.``); preserved verbatim with ``[#f_0150_38]_``.
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Paragraph 5, line 3 prints ``unius octavæ erit 81. 128.`` (future ``erit``, NOT ``erat`` as in legacy ``la.rst``).
+  - Paragraph 9, line 1 clearly prints italic ``ad Tertiam minorem a c. 5. 6.`` (the minor third *a–c*, NOT ``&c.`` as misread in legacy ``la.rst``).
+  - Paragraph 10, line 2 prints ``quarta c f. 243. 320.`` (single ``c``, preserved verbatim; legacy ``la.rst`` silently altered to ``cc f.``).
+- **Person Tagging Note**:
+  - ``Galilaeo`` refers here to **Vincenzo Galilei** (*Dialogo della musica antica e della moderna*, 1581), father of Galileo Galilei; deliberately left untagged rather than mis-linked to ``persons.json`` key ``galileo`` (Galileo Galilei, 1564–1642).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``utriuſq;`` -> ``utriusque``, ``Itaq;`` -> ``Itaque``, ``utrinq;`` -> ``utrinque``, ``Neq;`` -> ``Neque``.
+  - Standard abbreviation ``ſc:`` preserved as ``sc:``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V`` -> ``U``: ``CAPVT`` -> ``CAPUT``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``Conſonantijs`` -> ``Consonantiis``, ``ſemitonij`` -> ``semitonii``); Latin grave/circumflex diacritics stripped (``commiſſurâ``, ``Tertiâ``, ``unâ``, ``quartâ``, ``verò``, ``ablatâ``, ``ideò``, ``quàm``).
+- **Cross-Folio Boundary**: Self-contained single-folio chapter (opens with ``CAPUT XII.`` and closes completely at ``& fit 20. 27.``; catchword ``CAP. XIII.``).

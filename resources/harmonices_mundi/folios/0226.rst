@@ -1,0 +1,27 @@
+:folio: 0226
+:page: 136
+:signature: R4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 136)
+:language: la
+:kind: body
+:status: ok
+
+*tos distingui possit. Nam si ad usitatos octo, quatuor insuper admittere voluissem sine omni discretione; potuisset haec disputatio carere aliquot sequentibus quasi propositionibus, quippe tantum in comparatione occupatis.*
+
+**Propositio I.**
+
+Maior est Radiationum cognatio cum Circulo eiusque arcubus: quam erat Consonantiarum.
+
+*Cujus fundamenta libro III. praemissa sunt, id jam in librum IV. merito transsumeretur, ut Axioma: probatur tamen sic. 1. Consonantiae sunt sonorum, soni consistunt in motibus; illorumque acumina & gravitates, quibus Consonantiae exprimuntur, oriuntur a celeritate & tarditate motuum, per demonstrata libri III. Atqui sonitus celeres & tardi eliciuntur ex tensis pulsatis, non tantum si circularis sit tensio, sed etiam, & multo magis, si rectilinea.* [#f_0226_m1]_ *Non respiciunt igitur consonantiae immediate circulum ejusque arcus, causa suae figurae circularis, sed causa longitudinis partium, proportionis sc. illarum mutuae; habentque quod habent, a circulo, etiam tunc, si circulus destructus, inque rectum extensus est. Aspectus contra per definitionem I. sunt anguli, quos metitur circulus suis cum arcubus, non aliter, nisi maneat id quod esse dicitur, quatenus sc. & figuram habet circularem, & eam integram retinet.*
+
+[#f_0226_m2]_ *2. Consonantiae non omnes aequali propinquitate propagabantur a circulo ejusque partibus; Nam aliquae ortum suum referebant ad partes circuli, quatenus ipsis non ut circuli partibus, sed ut rectis lineis, accidebat aliquid, eadem sc. divisio, quae circulo toti: ut ostensum libro III. Contra est in Aspectibus: ejus enim, quod tantum circulo respondet, mensura, nullo modo potest habere respectum rectitudinis.*
+
+**Propositio II.**
+
+Maior est Radiationum cognatio cum figuris Regu-
+
+.. [#f_0226_m1] *Marginalis (1619, p. 136)*: Figura III.
+.. [#f_0226_m2] *Marginalis (1619, p. 136)*: Figura IV.

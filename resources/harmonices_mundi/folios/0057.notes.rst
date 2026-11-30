@@ -1,0 +1,35 @@
+Folio 0057 (Page 39, Sig. E4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0056.rst``): Page 38 (sig. ``E3v``) — ends mid-word ``actu sim-`` (catchword ``plici``), with the opening of the theological marginal note ``Haec ne blaspheme... Atque nihil est vul-``.
+- **Current Folio** (``0057.rst``): Page 39 (running header ``DEMONSTRATIONE LIB. I.   39``, unsigned fourth leaf ``E4r``, catchword ``metra``). Concludes the *Non Entis* metaphysical-theological passage (carrying the completion of the ``Haec ne blaspheme...`` marginal scholium in the top-right margin and across four full-width small-type lines below ``Sufficiat monuisse.``), refutes Albrecht Dürer's approximate heptagon side (:math:`\frac{1}{2} s_3 = \frac{\sqrt{3}}{2} R \approx 0.8660 R` vs. true :math:`s_7 \approx 0.8678 R`) via incommensurability of prime species, cites Clavius on the heptagon paralogisms of Carlo Mariani of Cremona and François Foix de Candale, describes the 1614 Parma envoy Marquis of Malaspina's ingenious false construction equating the :math:`3/14` chord to :math:`\frac{5}{4} R`, and introduces a circulating approximate hendecagon (*Undecangulum*) construction.
+- **Following Folio** (``0058.rst``): Page 40 (sig. ``E4v``) — opens mid-word ``metra`` (completing ``Geo-`` as ``Geometra``), refutes the hendecagon approximation algebraically, closes Proposition XLV, and opens Proposition XLVI.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top-right margin + 4 full-width small-type lines below ``Sufficiat monuisse.``: Continuation of the ``Haec ne blaspheme...`` marginal scholium from p. 38 (``gatius apud Theologos quam impossibilia esse... propter imperitos librum non lecturos, defraudare caeteros.``), consolidated into unified footnote ``[#f_0056_blaspheme]_`` on ``0056.rst``.
+- Right margin beside the Dürer heptagon woodcut, anchored as ``[#f_0057_durer]_``: ``Alb. Dureri definitio lat. Septanguli.`` (*Alberti Dureri definitio lateris Septanguli*).
+- Right margin beside ``Candallae``, anchored as ``[#f_0057_aliorum]_``: ``Aliorum.``.
+- Right margin beside ``Pro latere Hendecagoni``, anchored as ``[#f_0057_undec]_``: ``Vndecangulum.`` (regularized to ``Undecangulum.``).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut 1 (Dürer's Approximate Heptagon, middle right beside lines 12–19)**: Circle with inscribed equilateral triangle (top vertex ``A``), midpoint ``B`` on its left side with dashed horizontal altitude segment, and chord ``AC`` laid off from ``A`` equal to the half-side ``AB``. Not yet extracted as a ``0057.g1.{png,svg}`` pair; no ``.. picture::`` directive is emitted in ``0057.rst``.
+- **Unextracted 1619 Woodcut 2 (Approximate Hendecagon Construction, bottom right beside lines 32–42)**: Circle with center ``I``, square chord ``AC``, triangle chord ``AD``, hexagon chords ``AB`` and ``AF``, second triangle chord ``BF`` intersecting ``AD`` at ``G``, diameter ``CE`` through ``I``, and secant ``EG`` cutting ``AC`` at ``H`` to define the claimed hendecagon side ``GH``. Not yet extracted as a ``0057.g2.{png,svg}`` pair; no ``.. picture::`` directive is emitted in ``0057.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - ``Serᵐⁱ`` → ``Serenissimi`` (line 26).
+- **Emended 1619 Punctuation**:
+  - Line 4 prints ``tales haberet affectiones Sufficiat monuisse.`` without sentence-ending punctuation after ``affectiones``; period supplied (``affectiones. Sufficiat``).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ij`` → ``ii`` (``commentarijs`` → ``commentariis``), ``Vndecangulum`` → ``Undecangulum``, Latin diacritics (``ſuâ``, ``Naturâ``, ``verò``, ``cauſâ``, ``nimiùm``, ``ſolâ``, ``potentiâ``, ``eò``, ``à``, ``Mechanicâ``) normalized.
+  - Preserved Keplerian spellings/emphasis: ``SI`` and ``ESSET`` (emphasized uppercase in 1619 print), neuter ``tria`` (line 20: ``neque sex sunt, neque quinque, neque tria``), ``assumtum`` (without epenthetic ``p``), ``Chr. Clavium``.
+- **Cross-Folio Boundary**: Opens mid-word ``plici aeterno :`` (completing ``sim-`` from ``0056.rst`` as ``simplici``) and ends mid-word ``At sollers Geo-`` (catchword ``metra``), joining ``metra`` on ``0058.rst`` as ``Geometra``.

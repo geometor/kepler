@@ -1,0 +1,20 @@
+:folio: 0124
+:page: 34
+:signature: E1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 34)
+:language: la
+:kind: body
+:status: ok
+
+rabilia, sic quidem, ut quamvis eorum differentiae numeris exprimantur, quod in simplicibus numeris est signum commensurationis, hae tamen differentiae, quippe non simplices numeri, sed fractiones, non sint differentium pars vel partes aliquotae, secundum aliquem numerum. Verbi causa duae proportiones 1. 2. & 1. 4. sunt inter se, ut numerus 1. ad numerum 2. sunt ergo commensurabiles ; nam 1. 4. est dupla ipsius 1. 2. Hoc in sola serie continue duplarum locum habet. Nam in serie triplarum, & caeterarum Multiplicium, non dantur duae proportiones consonae, ut 1. 9. est quidem tripla ipsius 1. 3. at sola 1. 3. est inter consonas, 1. 9. vero est inter dissonas, per Ax: III. Idem videre est etiam in non multiplicibus, ut in sesquialtera 2. 3. consona, datur sane ejus multiplex & sic commensurabilis ; Nam 4. 9. est ad 2. 3. ut Numerus 2. ad 1. at 4. 9. non est inter consonas. Econtra sint aliae duae consonae, quam ex serie continue duplarum, ut 1. 4. & 2. 3. hae duae proportiones non sunt inter se commensurabiles, hoc est, non ut numerus ad numerum : Excessus enim 3. 8. ipsius 1. 4. super 2. 3. non metitur neque 1. 4. neque 2. 3.
+
+Consona igitur Intervalla, Natura priora sunt minoribus intervallis, quae concinna appellamus : nec illa componuntur ex istis tanquam ex Elementis, aut ex minori aliqua quantitate : sed contra haec ex illis, tanquam ex causis oriuntur.
+
+Ubi notanda est vox ambigua compositionis ; quae interdum ortum denotat rei naturalem, interdum vero divisionem rei quantitativam, quae non ortus est, sed destructio potius; ut cum circulum dicimus constare ex tribus trientibus, dividentes prius circulum mente in tria, aut cum humanum corpus dicimus esse compositum ex membris, non quod fuerint membra ante corpus, & corpus ex illis collectum & constructum, ut domus ex lapidibus & lignis ; sed quia corpus caussa molis in haec membra, quae singula seorsim corpus organicum amplius non sunt, est dividuum.
+
+Priori significatu negandum est, Intervalla consona vel ex aliis consonis vel ex concinnis componi ; posteriori significatu sane constant, & sic quasi componuntur, (quod ipsi in superioribus usurpaveramus) intervalla consona majora ex minoribus consonis, Consona minima ex concinnis &c. quia in haec velut elementa dissolvuntur : at non constant diversa inter se ex unius communis minimae speciei intervallis aliquam multis, nec in talia dissolvi possunt.
+
+Quamvis etiam habeant intervalla consona causas cognatas, non omnia tamen eandem, sed quodlibet suam peculiarem caussam habet, distinctam a causis caeterarum, ut in superioribus explicatum. Consonantia enim ipsis intervallis competit, non ut quanta sunt simpliciter, neque simpliciter ut sunt Relationes ; sed ut qualitativae (hoc est quodammodo figuratae) sunt relationes. Itaque commune ipsarum minimum intervallum constituere velle, res est impertinens, cum minimum & maximum non in qualitativis sed in nudis quantitatibus, earumque proportionibus considerentur: Consona vero, ut consona, dividere, est speciem abolere consoni, & pro ea vel alias consoni species, vel concinna dissona, vel etiam plane Inconcinna intervalla constituere. Non ha-

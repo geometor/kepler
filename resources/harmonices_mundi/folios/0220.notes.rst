@@ -1,0 +1,36 @@
+Folio 0220 (Page 130, Sig. R1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0219.rst``): Page 129 (sig. ``R1r``, catchword ``sui sub-``) — opens **Difference III** of Caput IV, ending ``Influebant enim libro III. harmoniae ratione``.
+- **Current Folio** (``0220.rst``): Page 130 (running header ``130   DE CONFIGURATIONIBUS``, unsigned verso ``R1v``, catchword ``denti``). Continues **Difference III**, showing that just as music passes from innate mental discernment into emotional and bodily motion, planetary radiation harmonies require a Soul endowed from creation with an innate ``κριτήριον`` of harmonic ratios; identifies the two seats of this reception—(1) the vital and natural faculties of all human souls (not eyesight or voluntary astronomical calculation), and (2) above all the *Natura sublunaris* or Earth-Soul rooted within Earth's body like the human soul in the heart—and compares the Earth-Soul's meteorological response to a listener beating time to a sweet melody.
+- **Following Folio** (``0221.rst``): Page 131 (sig. ``R2r``) — opens mid-word ``denti viscerum Telluris,`` (completing ``& evi-`` as ``& evidenti``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. IV.`` (not anchored as footnote).
+- Left margin, beside lines 20–23 (anchored at ``ubi vel in quo corpore collocetur`` via ``[#f_0220_m1]_``): ``Harmoniæ / iſtæ relucēt, / 1. in Anima / hominis.`` -> ``Harmoniae istae relucent, 1. in Anima hominis.``
+- Left margin, beside lines 39–42 (anchored at ``hae radiationum Harmoniae influunt`` via ``[#f_0220_m2]_``): ``2. In Natura / ſublunari / ſeu animâ / Terræ.`` -> ``2. In Natura sublunari seu anima Terrae.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Pure prose folio with 2 left-margin notes.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Paragraph 3, line 12 prints polytonic Greek ``κριτήριον`` (with cursive ``ρι`` ligature).
+  - Paragraph 3, line 16 prints ``ęſtimet`` (e-caudata ``ę``) -> ``aestimet``.
+  - Paragraph 4, line 31 prints Kepler's self-reference ``ut dictū Cap. IV.`` -> ``ut dictum Cap. IV.`` (preserved verbatim as printed; Kepler refers back to the opening chapters of Book IV, specifically Cap. I–II).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``fiuntq;`` -> ``fiuntque``, ``inq;`` -> ``inque``.
+  - Nasal macrons: ``proportionū`` -> ``proportionum``, ``dictū`` -> ``dictum``, marginal ``relucēt`` -> ``relucent``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` & e-caudata ``ę`` (``ęſtimet``) -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radij`` -> ``radii``), and Latin grave/circumflex diacritics (``quâ``, ``tantummodò``, ``verò``, ``hîc``, ``à``, ``Harmonicarùm``, ``intrò``, ``primùm``, ``promiſcuè``, ``voluntariè``, ``ſecundò``, ``quàm``, ``lætitiâ``, marginal ``animâ``) normalized.
+  - Preserved small-caps/all-caps ``ESSE`` (line 18).
+- **Cross-Folio Boundary**: Opens mid-sentence ``sui subjecti materialis`` (continuing ``0219.rst``) and ends mid-word ``commotione insigni & evi-`` (catchword ``denti``), preserved with trailing hyphen so ``folio_assemble.py`` heals ``evidenti`` across ``0220`` -> ``0221``.

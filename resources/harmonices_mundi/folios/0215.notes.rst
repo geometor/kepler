@@ -1,0 +1,43 @@
+Folio 0215 (Page 125, Sig. Q3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0214.rst``): Page 124 (sig. ``Q2v``, catchword ``toto``) — ends mid-sentence ``Sicut enim non in``.
+- **Current Folio** (``0215.rst``): Page 125 (running header ``HARMONICIS LIB. IV.   125``, printed signature ``Q 3`` = ``Q3r``, catchword ``Ioni``). Continues **Liber IV Caput III**, concluding the survey of divine cosmic harmonies (the harmonic extremes of proper planetary speeds treated in Book V, and the apparent zodiacal configurations observed by sublunary souls in Book IV), contrasting celestial continuous motion with human singing (discrete cartilaginous larynx rings excluding dissonances), and cataloging further human harmonic arts: musical tactus (duple/triple), dance (*Choreae*), and classical poetic meter (comparing 3-, 4-, 5-, and 6-morae feet with inline scansion glyphs).
+- **Following Folio** (``0216.rst``): Page 126 (sig. ``Q3v``) — continues mid-sentence ``Ionicos & compositos suos, ut 1. ad 2.`` (completing ``Choriambum −˘˘−,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 2: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Right margin, beside lines 2–3 (anchored at ``in certis aliquibus`` via ``[#f_0215_m1]_``): ``Vide fol. 23. / 24.`` (slightly ink-smeared on ``3``, referring to Liber III pp. 23–24).
+- Right margin, beside lines 11–13 (anchored at ``ut motus`` via ``[#f_0215_m2]_``): ``8. In itine- / rum celeri- / tatibus.`` -> ``8. In itinerum celeritatibus.``
+- Right margin, beside lines 14–17 (anchored at ``satis`` via ``[#f_0215_m3]_``): ``7. Itinerum / longitudini / bus per Zo / diacum.`` -> ``7. Itinerum longitudinibus per Zodiacum.`` (1619 printer's slip misnumbering item ``9.`` as ``7.`` between ``8.`` and ``10.`` and omitting ``In``; preserved verbatim).
+- Right margin, beside lines 20–24 (anchored at ``ad quae si jam`` via ``[#f_0215_m4]_``): ``10. in Cantu / Differentia / Harmonia / rum coele- / stium & cā- / tus humani`` -> ``10. in Cantu. Differentia Harmoniarum coelestium & cantus humani.``
+- Right margin, beside lines 27–33 (anchored at ``sonitusque discretos`` via ``[#f_0215_m5]_``): ``Cur vox ho- / minis non / continuis / augmentis / intendi pos / sit: ut instru / mentum / vel chorda?`` -> ``Cur vox hominis non continuis augmentis intendi possit: ut instrumentum vel chorda?``
+- Right margin, beside lines 33–39 (anchored at ``Neque habet ideo, quo`` via ``[#f_0215_m6]_``): ``Cur non / merae har- / monicae cō / figuratio- / nes, ut in cā / tu mera cō- / cinnae?`` -> ``Cur non merae harmonicae configurationes, ut in cantu mera concinnae?`` (1619 prints ``mera cō-cinnæ?`` with feminine plural ``concinnae`` alongside neuter ``mera``; preserved verbatim).
+- Right margin, beside lines 40–42 (anchored at ``in motu corporum;`` via ``[#f_0215_m7]_``): ``11. In tactus / mensura. / Vide lib. III. / fol. 14.`` -> ``11. In tactus mensura. Vide lib. III. fol. 14.``
+- Right margin, beside lines 43–44 (anchored at ``ubi Iambus ˘−,`` via ``[#f_0215_m8]_``): ``12. In Salta / tione.`` -> ``12. In Saltatione.``
+- Right margin, beside lines 45–47 (anchored at ``est,`` via ``[#f_0215_m9]_``): ``13. Harmo- / niae pedum / poeticorū.`` -> ``13. Harmoniae pedum poeticorum.``
+
+Graphics & Ornaments
+--------------------
+
+- None (inline typographic prosodic scansion marks for long and short syllables appear on lines 43–47).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Paragraph 2, line 33 prints ``prae motionibus coelestibus:`` (``motionibus``, not secondary ``motibus``).
+  - Paragraph 3, lines 43–47 set prosodic long and short syllable quantities inline using mid-height dashes and italic short-breve glyphs (``v``-like breves). Transcribed using Unicode ``−`` (U+2212) and ``˘`` (U+02D8) so repeated longs (``−−``, ``−−−``) are preserved distinctly without SmartyPants dash collapsing.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``inq;`` -> ``inque``, ``neq;`` / ``Neq;`` -> ``neque`` / ``Neque``, ``faciliùsq;`` -> ``faciliusque``, ``ſonitusq;`` -> ``sonitusque``.
+  - ``n.`` -> ``enim`` (lines 26, 33), ``p̄`` -> ``per`` (line 27), ``iḡr`` -> ``igitur`` (line 28), ``op̄a`` -> ``opera`` (line 37).
+  - ``-us`` glyph ``⁹``: ``apparentib⁹`` -> ``apparentibus``, ``Cant⁹`` -> ``Cantus``.
+  - Nasal macrons: ``tamē`` -> ``tamen``, ``momētis`` -> ``momentis``, ``ordinē`` -> ``ordinem``, ``mūdanis`` -> ``mundanis``, ``totū`` -> ``totum``, ``corporū`` -> ``corporum``, ``conciñatione`` -> ``concinnatione``, ``quarū`` -> ``quarum``, marginal ``cātus`` -> ``cantus``, ``cōfigurationes`` -> ``configurationes``, ``cātu`` -> ``cantu``, ``cōcinnæ`` -> ``concinnae``, ``poeticorū`` -> ``poeticorum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ſpacijs`` -> ``spaciis``, ``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``rectâ``, ``hîc``, ``omninò``, ``quàm``, ``potiùs``, ``ipsâ``, ``Terrâ``, ``Primùm``, ``humanâ``, ``continuâ``, ``ideò``, ``tantùm``, ``extrà``, ``obscuriùs``, ``viliùs``, ``cùm``, ``mensurâ``, ``posteriùs``, ``duplâ``, ``longâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``toto circulo,`` (continuing ``Sicut enim non in`` from ``0214.rst``) and ends mid-sentence ``Choriambum −˘˘−,`` (catchword ``Ioni``), joining ``Ionicos & compositos suos`` on ``0216.rst``.

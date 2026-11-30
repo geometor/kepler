@@ -1,0 +1,32 @@
+Folio 0297 (Page 205, Sig. Cc3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0296.rst``): Page 204 (unsigned verso ``Cc2v``) — closes cleanly ``clavem f etiam omiserunt.`` with catchword ``Est igi-``.
+- **Current Folio** (``0297.rst``): Page 205 (running header ``HARMONICIS LIB. V.   205``, right-margin running chapter mark ``CAP. V.``, printed signature ``Cc 3`` = ``Cc3r``, catchword ``helijs``). Continues **Liber V, Caput V**, pairing the framed double musical-scale plate (``0297.g1``) comparing the celestial scales (*In motibus caelorum sic*) against the monochord harmonic-section scales (*Per sectiones Harmonicas sic*) with Kepler's proportional equation (``2160 : 1800, 1620, 1440, 1350, 1080 :: 1728 : 1440, 1296, 1152, 1080, 864``), his famous remark that human musicians act as *Dei Creatoris simiae* ("apes of God the Creator"), and an alternative twin-tuning interpretation anchored on Venus's aphelion and perihelion.
+- **Following Folio** (``0298.rst``): Page 206 (unsigned verso ``Cc3v``) — opens mid-word ``heliis vero Jovis, Veneris`` (healing ``peri-`` / ``heliis``), concludes Caput V, and opens **Liber V, Caput VI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 1: ``CAP. V.``
+- No substantive glosses in the outer margin.
+
+Graphics & Plate Pair
+---------------------
+
+- **Plate Manifest** (``0297.json``): Extracted framed musical-scale woodcut plate ``0297.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0297.g1.svg``, embedded via ``.. container:: kepler-plate-pair``.
+  - Upper staff (*In motibus caelorum sic:*): Bass F-clef *cantus durus* scale with vertical string lengths ``2160, 1920, 1728, 1620, 1440, 1296, 1152, 1080, 960, 864`` (``G`` through ``♮'``), separated by a vertical bar from bass F-clef *cantus mollis* (flat ``♭`` on line 2) with vertical string lengths ``1728, 1536, 1440, 1296, 1152, 1080, 972, 864``.
+  - Lower staff (*Per sectiones Harmonicas sic:*): Bass F-clef *cantus durus* with string lengths ``2160, 1920, 1728, 1620, 1440, 1296, 1152, 1080`` separated by a vertical bar from *cantus mollis* with string lengths ``2160, 1920, 1800, 1620, 1440, 1350, 1215, 1080``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 1 of the final paragraph prints ``Verum ſupeſt etiam alius modus`` (omitting ``r`` in ``superest``); preserved verbatim and annotated via ``[#f_0297_supest]_``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``aphelijs`` -> ``apheliis``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``viâ``, ``Muſicâ``, ``quòd``, ``hîc``, ``verò``, ``cùm``, ``quàm``, ``ſuprà``, ``ferè``, ``primâ``, ``contrà``).
+  - Blackletter ``h`` (B-natural) rendered as ``*♮*`` (lines 6, 26, 28).
+- **Cross-Folio Boundary**: Opens cleanly ``Est igitur in coelo`` and closes with a cross-page hyphenated word break ``peri-`` (catchword ``helijs``, continuing ``heliis vero Jovis`` on ``0298.rst``).

@@ -1,0 +1,18 @@
+:folio: 0237
+:page: 147
+:signature: T2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 147)
+:language: la
+:kind: body
+:status: ok
+
+**Propositio XIII.**
+
+Quartus in Efficacitate Configurationum Gradus est Quintilis, Biquintilis, & Quincuncis.
+
+*His enim communis est congruentia figurarum primariarum totarum in plano, non tamen singularum specierum secum ipsis; sed primarum duarum inter se mutuo, ultimae cum aliis sibi cognatis. Praecellunt duo priores aspectus eo, quod congruunt figurae, Pentagonus & stella ejus, etiam in solido, faciuntque duas figuras solidas regulares; qua nobilitate pene associant aspectus suos Trino & Quadrato; stella Dodecagonica in solido non congruit. At vicissim praecellit & Dodecagonica, congruentia plana; quam habet continuabilem in infinitum; cum illae non longe continuari possint sine mixtura irregulari. Vide haec omnia libr. II.*
+
+*Quod scibilitatem attinet laterum in figuris centralibus; hic etiam medio loco consistunt latera Decagoni & Tridecilis & Dodecagoni, quae sunt hac in classe centrales, inter latus Trigoni praecedentis, & latera Pentagoni, stellaeque Pentagonicae, centralium figurarum in classe sequenti; Nam libro I. demonstratum est, prius esse in scientia, Decagonicum latus Pentagonico, Tridecile stellari Pentagonico. Itaque & Scibilitas eodem ducit, quo & Congruentia, per pr. VII: quae hujus potissimum demonstrationis causa fuit praemittenda, ne Decilis vel Tridecilis praeferrentur Quintili & Biquintili. Si vero quis missa figura centrali, Scibilitatem potius in circumferentiali quaerere velit, non minus quam Congruentiam: etsi fatendum est, hoc pacto praelatum iri Decilem Quintili, Tridecilem Biquintili; at meminerit is, praecipuas esse partes Congruentiae, ut*

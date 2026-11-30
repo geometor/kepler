@@ -1,0 +1,25 @@
+:folio: 0091
+:page: 1
+:signature: A1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:title: Liber III Title Page — De Ortu Proportionum Harmonicarum
+:language: la
+:kind: frontmatter
+:status: ok
+
+IO. KEPLERI HARMONICES MUNDI LIBER III.
+=======================================
+
+DE ORTU PROPORTIONUM HARMONICARUM, DEQUE Natura & differentiis rerum ad Cantum pertinentium.
+
+:person:`PROCLUS DIADOCHUS <proclus>`
+Lib: I. Com: in I. Elementorum :person:`Euclidis <euclid>` [#f_proclus_foulcase]_
+
+*Cum philosophia multas sit complexa facultates, multas & Mathematica; de una quidem huius parte Harmonice dicta, deque Numeris (Harmoniarum principiis creditis) haec scribit.*
+
+   Ad Theologiam praeparat Mentis conatus. Nam ea quae non Initiatis circa veritatem rerum divinarum videntur esse captu difficilia & sublimiora, illa Mathematicis Rationibus demonstrantur esse fida manifesta & sine controversia, per quasdam Imagines. Nam Proprietatum superessentialium evidentiam ostendunt in Numeris: & quae sint Intellectualium Formarum Potestates, in Ratiocinativis clarum efficiunt. Itaque :person:`Plato <plato>` multa mirabilia de Natura Deorum nos per species rerum Mathematicarum edocet: & Pythagorica Philosophia, his ceu velis obnubit institutionem de rebus divinis. Huius enim generis est universus ille SERMO SACER, & Philolaus in Bacchis, & tota :person:`Pythagorae <pythagoras>` ratio docendi de Deo.
+
+   Rursum ad Moralem philosophiam nos perficit, implantans nostris moribus Ordinem, decentiam & conversationem Harmonicam; tradit etiam, quae figurae, quae Cantilenae, qui Motus virtutem deceant: qua doctrina etiam Athenaeus excoli & perfici vult eos, qui virtutibus Moralibus ab adolescentia daturi sunt operam. Quin etiam proportiones Numerorum, virtutibus familiares, explanat, alias quidem arithmeticas, alias Geometricas, alias Harmonicas: ostendit & Vitiorum Excessus Defectusque, quibus omnibus dirigimur ad mediocritatem Morum, & decentiam,
+
+.. [#f_proclus_foulcase] *Nota diplomatica (1619, Liber III p. 1)*: The small roman type in the 1619 Linz print of this :person:`Proclus <proclus>` epigraph (Barocius's Latin version of *In Eucl.* I, Prolog. I) exhibits systematic compositor foul-case sorts (``t`` for ``r`` in ``Elementotum``, ``divinatum``, ``videntut``, ``demonſtrantut``, ``Numetis``, ``Hatmonicam``, ``docttina``, ``datuti``; broken ``e`` / foul-case ``c`` in ``Dcorum``, ``tradit ctiam``, ``Quin ctiam``, ``arithmcticas``, ``Gcometricas``, ``Defcctusq;``; spacing slips ``inRatiocinativis`` and ``Math ematicarum``), all regularized here.

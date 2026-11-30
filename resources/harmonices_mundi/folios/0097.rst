@@ -1,0 +1,22 @@
+:folio: 0097
+:page: 7
+:signature: A4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 7)
+:language: la
+:kind: body
+:status: ok
+
+*Quaternarius, est numerus Elementorum definitor & recensitor. Mundus enim est corpus solidum; solida vero duo, duabus semper medietatibus indigent, ut in continua proportione congruant. Horum vero (sc. 1. 2. 3. & 4.) summa est denarius, de quo hactenus. Hic enim ornatus est universitatis, haec dos, qua dotavit illam factor eius.* Hactenus Camerarius ex veteribus: quibus pleraque consentientia inculcat Hermes Trismegistus [#f_hermes_num]_ (quisquis ille fuit) filio suo Tatio: cuius haec verba, *Unitas secundum rationem Denarium complectitur, rursumque Denarius unitatem.* Deinde concupiscibilem Animae facultatem componit ex 12. ultoribus, seu vitiis Ethicis, ad numerum signorum Zodiaci, cui Corpus & hanc ad corpus vergentem Animae potentiam subiicit: Rationalem vere [#f_vere]_ facultatem Animae ex Denario & ipse componit Virtutum Ethicarum. Sic quod Pythagoraei celebrant Tetractyn fontem Animarum, & Camerarius plures ait fuisse Tetractyas, non illam solum, quae a quaternarii basi surgit ad summam 10. sed etiam aliam praecipuam, quae ab Ogdoadis basi ad verticem usque colligit summam 36: idem & Tatius hic ex doctrina patris Hermetis innuit, dum tempus ait fuisse, cum ipse adhuc esset in Ogdoade, Octonario: Filium vero Pater ad Pimandrum remittit, de Octonario canentem; in quo sane occurrit Octonarius habituum Animae Ethicorum, septem quidem respondentium planetis teptem [#f_teptem]_, ut apparet, initio a Luna facto; octavi vero divinioris & quietioris, ad sphaerae puto fixarum ideam. Omnia etiam geruntur per Harmonias; plurima inculcatio *Silentii*, plurima *Mentis*, *Veritatisque*, mentio; proponitur & *Antrum*, *Fundus*, Penetrale, Crater Animarum, & caetera multa: ut dubium nullum esse possit, quin aut :person:`Pythagoras <pythagoras>` Hermetiset, aut Hermes Pythagoriset. Accedit enim & hoc, quod Hermes Theologiam quandam tradit, cultumque divini numinis; saepe Mosis, saepe Evangelistae Ioannis in suo sensu paraphrastes, praesertim de Regeneratione; [#f_ioan3]_ caeremoniasque discipulo certas inculcat; cum idem de Pythagoraeis affirment authores, partem eorum Theologiae variisque caeremoniis & superstitionibus deditam fuisse; & :person:`Proclus <proclus>` Pythagoricus Theologiam in Numerorum contemplatione collocet.
+
+Haec per digressionem: redeamus nunc ad Pythagoricam Harmonicarum proportionum demonstrationem.
+
+Huic enim philosophandi formae per Numeros, tantopere fuerunt dediti Pythagoraei; [#f_error_pythag]_ ut iam ne aurium quidem iudicio starent, quarum tamen indiciis ad Philosophiam hanc initio perventum erat: sed quid Concinnum esset, quid inconcinnum; quid Consonum, quid dissonum, ex solis suis Numeris definirent, vim facientes instinctui naturali auditus. Stetitque tyrannis ista Harmonica usque ad :person:`Ptolemaeum <ptolemy>`; qui primus ante annos mille quingentos, sensum auditus contra Philosophiam Pythagoricam asseruit, recepitque inter concinna, non tantum supra dictas proportiones, & sesquioctavam pro Tono; sed admisit etiam sesquinonam pro Tono minori, & sesquiquindeci-
+
+.. [#f_hermes_num] *Marginalis Kepleri (1619, Liber III p. 7)*: Hermetis Trismegisti de Numeris philosophia.
+.. [#f_vere] *Nota diplomatica (1619, Liber III p. 7)*: The 1619 Linz print reads ``verè`` (compositor's slip for ``verò``: *Rationalem vero facultatem Animae*).
+.. [#f_teptem] *Nota diplomatica (1619, Liber III p. 7)*: The 1619 Linz print contains the foul-case misprint ``teptem`` for ``septem`` (*planetis septem*).
+.. [#f_ioan3] *Marginalis Kepleri (1619, Liber III p. 7)*: Ioan. 3.
+.. [#f_error_pythag] *Marginalis Kepleri (1619, Liber III p. 7)*: Error Pythagoraeorum circa Numerum Harmoniarum.

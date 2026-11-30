@@ -1,0 +1,16 @@
+:folio: 0266
+:page: 176
+:signature: Y4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 176)
+:language: la
+:kind: body
+:status: ok
+
+Satis in praesentia dictum esto, de humanae etiam Animae facultate inferiore: deque universa hac materia.
+
+Porro haec ego de Anima disputavi hactenus, non equidem hoc consilio, ut philosophiae divinae studiosos penitus avocem a lectione Metaphysicorum authorum: utve tot :person:`Platonis <plato>` & :person:`Aristotelis <aristotle>` interpretibus, profundissimae indaginis, Graecis, Arabibus, Latinis; Plotino, Themistio, Simplicio, Porphyrio, Alexandro, Averroi, & quos ille allegat suae gentis non paucos, Boetioque, & recentissimo subtilissimoque I. C Scaligero, de Anima, deque Intelligentiis disputantibus oculos configerem: sed ut haec ex mea professione, exque intimo hujus operis Harmonici penu deprompta, nec dum tacta ab iis, quod sciam, considerationibus illorum, veluti supplementi loco, adjicerem; unde ab iis, qui post me sese huic contemplationi Metaphysicae dedituri, authores dictos lecturi, nostra haec veluti experimenta, cum illorum ratiocinationibus collaturi, & utrumque ad alterius limam liberrima rationis censura exacturi sunt (quod fateor a me hac vice factum esse minime), haec Metaphysicae scientiae pars denique illustrior & locupletior, omnibusque numeris absolutior constitui possit: quod ut ad gloriam Nominis superbenedicti, Dei Creatoris Visibilium & Invisibilium, inque augmentum sanctimoniae & innocentiae vitae contemplatorum, denique in salutem aeternam plurimarum Animarum cedat, illum ipsum Deum Trinunum supplex precor.
+
+*Finis Libri IV.*

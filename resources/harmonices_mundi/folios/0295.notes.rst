@@ -1,0 +1,32 @@
+Folio 0295 (Page 203, Sig. Cc2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0294.rst``): Page 202 (unsigned verso ``Cc1v``) — opens **Liber V, Caput V** and closes cleanly at ``intervallum inconcinnum 12. 25.`` with catchword ``Age ve-``.
+- **Current Folio** (``0295.rst``): Page 203 (running header ``HARMONICIS LIB. V.   203``, right-margin running chapter mark ``CAP. V.``, printed signature ``Cc 2`` = ``Cc2r``, catchword ``& par-``). Continues **Liber V, Caput V**, setting two preliminary cautions (temporarily ignoring discrepancies smaller than a semitone, and reducing all motions into a single octave by repeated octave-halving), tabulating the octave-reduced apparent daily velocities of all twelve planetary apsidal extremes (citing Liber III Cap. VIII fol. 47), and assigning Saturn's aphelion ``1'46"`` (and Earth's ``1'47"`` five octaves higher) to ``G`` to derive pitches ``♮``, ``c``, ``d``, and ``e`` of the *cantus durus* scale.
+- **Following Folio** (``0296.rst``): Page 204 (unsigned verso ``Cc2v``) — opens ``& partem unam 24 sec. aufer a toto``, completing the *cantus durus* derivation, presenting the musical staff diagrams for both *cantus durus* and *cantus mollis*, and deriving the *cantus mollis* scale starting from Saturn's perihelion ``2'15"``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 1: ``CAP. V.``
+- No substantive glosses in the outer margin.
+
+Graphics & Tables
+-----------------
+
+- **Typeset Octave-Reduction Table** (*Motus | Prim. | Sec.*): Three-column table spanning lines 14–26 listing all twelve planetary aphelion and perihelion apparent daily motions halved by powers of 2 (``128va``, ``64ta``, ``32da``, ``16da``, ``8va``, ``subdupla``, and unreduced Saturn) into the single octave ``1'46"``–``3'17"``; encoded as a ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Abbreviations (1619 Print)**:
+  - ``q̄`` (with superscript ``a``) -> ``quam`` (line 31), ``Igr`` -> ``Igitur`` (line 34), ``quinq;`` -> ``quinque`` (line 42), ``periheli⁹`` -> ``perihelius`` (line 43), ``Deniq;`` -> ``Denique`` (line 44).
+  - Preserved ordinal suffix ``16da`` (Kepler's Latin *decima sexta* abbreviation in ``16da``, parallel to ``32da``) and scholarly abbreviations ``sc.``, ``prim.``, ``secund.``, ``pr.``, ``sec.`` verbatim.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``tertij`` -> ``tertii``, ``Perihelij`` -> ``Perihelii``, ``Aphelij`` -> ``Aphelii``, ``Mercurij`` -> ``Mercurii``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``verò``, ``Primùm``, ``posteà``, ``contrariâ``, ``continuâ``, ``continuè``, ``septimùm``, ``sextùm``, ``quintùm``, ``quartùm``, ``tertiùm``, ``altiùs``, ``cùm``, ``paulò``, ``hîc``, ``multùm``, ``Diapasôn``, ``superiùs``).
+  - Blackletter ``h`` (B-natural) on line 34 rendered as ``*♮*`` (consistent with Liber III folios).
+  - Planetary glyphs ``☿``, ``♀`` and rounding signs ``+`` / ``-`` preserved verbatim; preserved ``Iovis`` (table row 10 and line 39) vs. ``Jovis`` (table row 9 and line 33) as printed.
+- **Cross-Folio Boundary**: Opens cleanly ``Age vero videamus`` and closes mid-sentence ``in novem,`` (catchword ``& par-`` introducing ``& partem unam`` on ``0296.rst``).

@@ -1,0 +1,40 @@
+Folio 0147 (Page 57, Sig. H1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0146.rst``): Page 56 (sig. ``G4v``, catchword ``inven-``), ending mid-sentence ``cur sex syllabis usi sint``.
+- **Current Folio** (``0147.rst``): Page 57 (running header ``HARMONICIS LIB. III.   57``, right-margin running chapter mark ``CAP. X.``, printed signature ``H`` = ``H1r``, catchword ``nullus``). Closes **Liber III, Caput X** — criticizing the Belgian innovator (Erycius Puteanus) who proposed seven syllables (*Bo, ce, di, ga, lo, ma, ni*), explaining Guidonian *Mutationes*, and showing how contiguous similar tetrachords ground polyphonic *Fugues* and *Fantasies* — then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_11`` and opens **Liber III, Caput XI** (*De Systematum compositione.*), contrasting the ancients' *Diapason epidiapente* (``1. 2. 3.``) with Kepler's *Disdiapason-epidiapente* (``1. 5. 6.``).
+- **Following Folio** (``0148.rst``): Page 58 (sig. ``H1v``) — opens ``nullus est positus,``, completing the sentence from the bottom of p. 57 and presenting the Disdiapason ratio table and Guidonian/Ptolemaic scale comparison.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 2: ``CAP. X.`` (running chapter marker, logged here rather than as a body footnote).
+- Right margin, beside paragraph 2, lines 1–2 (anchored at ``doctrina Mutationum`` via ``[#f_0147_mutatio]_``): ``Mutatio / cantus.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff #1 (right of the solmization table, middle-upper page)**: 5-line bass-clef musical staff with eight ascending notes; captioned above ``ut re mi fa mi`` and beneath ``ut re mi fa sol la fa la``. Not registered in ``0147.json``; documented via ``[#f_0147_staff1]_``.
+- **Unextracted Musical Staff #2 & Nested Brace Diagram (left of paragraph 3, middle-lower page)**: 5-line musical staff (alto/C-clef with flat signature) showing a two-voice fugal imitation, directly above a typographical curly-brace interval decomposition labeling ``Tonus adjunctus.`` (``Semito. / Limma``) and ``Tetrachorda similia.`` divided into ``Superius`` and ``Inferius`` (each comprising ``T. minor`` = ``Semito: + Diesis``, ``Semitonium``, and ``T. major`` = ``Semito: + Limma``). Not registered in ``0147.json``; documented via ``[#f_0147_fugue]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Break**:
+  - ``.. unit-break:: harmonices_mundi/liber_iii/cap_11`` inserted directly before ``CAPUT XI.`` and ``De Systematum compositione.``.
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Paragraph 1, line 2 prints semicolon ``habeat ;`` (not ``?``), and lines 5–6 print ``jam du- / dum`` as two words (``jam dudum``).
+  - Paragraph 3, line 5 clearly prints ``tonus major ſuperſit`` (present subjunctive ``supersit``, NOT ``superfuit`` as misread in legacy ``la.rst``).
+  - Cap. XI opening, line 6 prints ``reddiderunt`` with double ``d`` (legacy ``la.rst`` dropped one ``d`` as ``rediderunt``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Itaq;`` -> ``Itaque``, ``oſtenditq;`` -> ``ostenditque``, ``nulloq;`` -> ``nulloque``, ``utrinq;`` -> ``utrinque``, ``plerunq;`` -> ``plerunque`` (preserving the printed ``n``).
+  - ``quorū`` -> ``quorum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V``/``v`` -> ``U``/``u``: ``CAPVT`` -> ``CAPUT``, ``vt`` -> ``ut`` (in ``*ut, re*`` and table ``*Ut, re, mi, ut...*``).
+  - Consonantal ``u`` -> ``v``: ``definiuerunt`` -> ``definiverunt``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``; Latin grave/circumflex diacritics stripped (``unâ``, ``minùs``, ``à``, ``primâ``, ``ſyllabâ``, ``Cùm``, ``verò``, ``ſuprà``, ``infrà``, ``quartâ``, ``quodammodò``, ``ſuperiùs``, ``inferiùs``, ``quâ``).
+  - Preserved Keplerian punctuation ``Numeris 1. 2. 3.,`` verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``inventores Musices, non octo.`` (from ``0146.rst``) and ends mid-sentence ``ut vocant, limes`` (catchword ``nullus``), joining ``nullus est positus,`` on ``0148.rst``.

@@ -1,0 +1,31 @@
+Folio 0019 (Page 1, Sig. A1r) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0018.png``): Blank verso (``*4v``) of the *Epistola Dedicatoria*.
+- **Current Folio** (``0019.rst``): Unnumbered Title Page opening pagination as Page 1 (unsigned ``A1r``) of *Harmonices Mundi Liber I* (*De Figurarum Regularium, quae Proportiones Harmonicas pariunt, ortu, classibus, ordine & differentiis, causa scientiae & Demonstrationis*). Bears a polytonic Greek epigraph from :person:`Proclus Diadochus <proclus>` (*Commentary on Euclid Book I*, Prologue I, Friedlein p. 22.17–23), the crowned Upper Austrian woodcut coat of arms flanked by the imperial privilege, and the Linz 1619 imprint of Johann Planck.
+- **Following Folio** (``0020.rst``): Page 2 (sig. ``A1v``) — opens the *Prooemium* of Book I (``Cum a divisionibus circuli``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut Crest**: Centered circular laurel-wreath woodcut enclosing the crowned coat of arms of the Archduchy of Upper Austria (*Archiducatus Austriae supra Anisum*: divided shield bearing the Austrian eagle on the dexter side and vertical pales on the sinister side), flanked horizontally by ``Cum S. C. Mᵗⁱˢ. Pri-`` (left) and ``vilegio ad annos XV.`` (right). Not yet extracted into ``0019.json`` / ``0019.g1.png``; therefore no ``.. picture::`` block is embedded in ``0019.rst``.
+- **Typographic Rule**: Single horizontal printer's rule separates ``Excudebat Johannes Plancus,`` from ``ANNO M. DC. XIX.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Epigraph (Proclus, *In Eucl.* I)**:
+  - Preserved verbatim in standard Unicode polytonic Greek with all 17th-century Greek ligatures expanded (``ην`` in ``τὴν``, ``φυσικὴν``, ``ἣν``; ``στ`` in ``μέγιστα``, ``στοιχεῖα``; ``ται`` in ``συμβάλλεται``, ``δεδημιούργηται``; ``ου`` in ``ἀναφαίνουσα``, ``δεδημιούργηται``, ``πρωτουργὰ``, ``οὐρανὸς``, ``ἑαυτοῦ``; ``μεν``/``ος`` in ``συνεχόμενα``, ``ὑποδεξάμενος``; ``πρ`` in ``προσήκοντα``).
+  - Iota subscripts preserved faithfully from the 1619 print (``πάντῃ``, ``τῇ``, ``συμμετρίᾳ``, ``τῇ``).
+  - The 1619 print sets ``ΠΑΝ`` in capitals with a supralinear circumflex over ``Α`` (``ΠΑ͂Ν``) followed by the Latin ellipsis ``&c:``; transcribed as ``ΠΑΝ, &c:``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``FIGVRARVM REGVLARIUM`` -> ``FIGURARUM REGULARIUM``, ``QUÆ`` -> ``QUAE``, ``HAR-monicas`` -> ``Harmonicas`` (split across display small-caps and lower-case body line), ``claſsibus`` -> ``classibus``, ``differentijs`` -> ``differentiis``, ``causâ`` -> ``causa``, ``ſcientiæ`` -> ``scientiae``, ``Demonſtrationis`` -> ``Demonstrationis``, ``AUSTRIÆ`` -> ``AUSTRIAE``.
+  - ``Cum S. C. Mᵗⁱˢ. Privilegio`` normalized to ``Cum S. C. Mtis. Privilegio``; imprint preserves ``Johannes Plancus,`` (1619 uses ``J`` and trailing comma here).

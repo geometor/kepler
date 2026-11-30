@@ -1,0 +1,41 @@
+Folio 0217 (Page 127, Sig. Q4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0216.rst``): Page 126 (sig. ``Q3v``, catchword ``tatis``) — ends mid-word ``non cogi-``.
+- **Current Folio** (``0217.rst``): Page 127 (running header ``HARMONICIS LIB. IV.   127``, unsigned recto ``Q4r``, catchword ``poris``). Continues **Liber IV Caput III**, explaining why lower senses and natural faculties require temporal succession (motion) to unfold harmonic ratios one by one out of infinite continuous confusion; stating the minimum conditions for a genuine sensible subject of harmony (a length plus at least two moving markers on a circle or three on a line); contrasting planetary aspects with sounding bodies; and explaining how the cartilaginous rings of the human windpipe (*aspera arteria*) emit and communicate sounding motion to the *sensus communis* (citing Kepler's *Dioptrice*).
+- **Following Folio** (``0218.rst``): Page 128 (sig. ``Q4v``) — opens ``corporis, etiam remotis, ad sedem sensus communis.`` (printing the full word ``corporis`` despite ``cor-`` / catchword ``poris`` on p. 127).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Right margin, beside lines 3–6 (anchored at ``suoque arbitratu saltat`` via ``[#f_0217_m1]_``): ``Cur motu / potissimū / enitescant / proportio- / nes?`` -> ``Cur motu potissimum enitescant proportiones?``
+- Right margin, beside lines 7–13 (anchored at ``binorum planetarum infinitae`` via ``[#f_0217_m2]_``): ``Hoc tamen / infra serviet / nobis exem / plum, ad- / umbrandis / Harmonijs / radiorum, / quadamte- / nus.`` -> ``Hoc tamen infra serviet nobis exemplum, adumbrandis Harmoniis radiorum, quadamtenus.``
+- Right margin, beside lines 18–23 (anchored at ``prioribus pronunciatis applicemus`` via ``[#f_0217_m3]_``): ``Quomodo / debeant es- / se compara / ta sensilia, / ut in ijs har / moniae in- / sint.`` -> ``Quomodo debeant esse comparata sensilia, ut in iis harmoniae insint.``
+- Right margin, beside lines 33–36 (anchored at ``in motu constitutorum)`` via ``[#f_0217_m4]_``): ``Quomodo / sonantia fi- / ant harmo- / niarum su / bjectum.`` -> ``Quomodo sonantia fiant harmoniarum subjectum.``
+- Right margin, beside lines 41–45 (anchored at ``in aspera arteria`` via ``[#f_0217_m5]_``): ``Quid aspe- / ra Arteria / sonis confe- / rat ad Har- / monias ex- / primendas.`` -> ``Quid aspera Arteria sonis conferat ad Harmonias exprimendas.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Pure prose folio with 5 right-margin notes.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips & Cross-Folio Dittography**:
+  - Paragraph 2, line 14 prints ``manuum uſæ miniſterio`` (feminine plural ``usae`` where masculine ``usi`` is expected for ``oculi``); preserved verbatim and annotated via ``[#f_0217_usae]_``.
+  - Paragraph 4, line 42 prints ``impulſum ſpiritu`` at the tight right line edge (before ``ex pulmonum follibus expressi``, lacking final ``s`` of genitive ``spiritus`` or nasal macron for ``spiritum``); preserved verbatim and annotated via ``[#f_0217_spiritu]_``.
+  - Paragraph 4, line 47 ends ``feruntur à membris cor-`` with catchword ``poris``, while ``0218.png`` (p. 128) prints the complete word ``corporis,`` at line 1 (cross-page dittography). The redundant ``cor-`` is suppressed at the end of ``0217.rst`` and documented via ``[#f_0217_cor]_`` so assembly across ``0217`` -> ``0218`` produces ``a membris corporis,`` rather than ``corcorporis``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``ſuoq;`` -> ``suoque``, ``perceptioneſq;`` -> ``perceptionesque``, ``deniq;`` -> ``denique``, ``inq;`` -> ``inque``, ``delineentq;`` -> ``delineentque``, ``terminiq;`` -> ``terminique``, ``Atq;`` -> ``Atque``, ``magiſq;`` -> ``magisque``, ``quodq;`` -> ``quodque``.
+  - ``n.`` -> ``enim`` (line 39), ``p̄ſtantiores`` -> ``praestantiores`` (line 28).
+  - ``-us`` glyph ``⁹``: ``min⁹`` -> ``minus``, ``circul⁹`` -> ``circulus``, ``corp⁹`` -> ``corpus``.
+  - Nasal macrons: ``intercedēte`` -> ``intercedente``, ``evolvātur`` -> ``evolvantur``, ``genuinū`` -> ``genuinum``, ``corporū`` -> ``corporum``, marginal ``potiſſimū`` -> ``potissimum``.
+  - Standard scholarly abbreviation ``ſc.`` retained as ``sc.`` (lines 15, 20).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``rejecticijs`` -> ``rejecticiis``, ``alij`` / ``alijs`` -> ``alii`` / ``aliis``, ``varijs`` -> ``variis``, marginal ``Harmonijs`` -> ``Harmoniis``, ``ijs`` -> ``iis``), initial ``Vt`` -> ``Ut``, and Latin grave/circumflex diacritics (``à``, ``præſtò``, ``verò``, ``cauſâ``, ``Quòd``, ``infinitâ``, ``unâ``, ``quàm``, ``planè``, ``cùm``, ``è``, ``potiſſimùm``, ``aſperâ``, ``arteriâ``, ``figurâ``, ``nempè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``tatis, & non ductis,`` (completing ``non cogi-`` from ``0216.rst`` as ``cogitatis``) and ends mid-sentence ``feruntur a membris`` (suppressing dittographic ``cor-``), joining ``corporis, etiam remotis,`` on ``0218.rst``.

@@ -1,0 +1,41 @@
+Folio 0167 (Page 77, Sig. K3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0166.rst``): Page 76 (sig. ``K2v``, catchword ``medij 2.``), ending mid-sentence ``aequet quadratum``.
+- **Current Folio** (``0167.rst``): Page 77 (running header ``HARMONICIS LIB. III.   77``, right-margin running chapter mark ``CAP. XV.``, printed signature ``K 3`` = ``K3r`` with lightly inked ``3``, catchword ``Nunc``). Completes Kepler's exposition of the Fibonacci sequence (``1, 2, 3, 5, 8, 13, 21, ...``) alternating ``±1`` around the squares of intermediate terms (illustrated by an unextracted marginal square-grid diagram), links the major third ``4:5`` (pentagon) and minor third ``5:6`` (decagon) to :person:`Pythagoras's <pythagoras>` masculine odd vs. feminine even numbers, and analyzes the dynamic pull of the semitone in *RE, MI -> FA* and in major vs. minor thirds (using Greek physiological terms ``γόνιμος``, ``ἀκμὴ ἄσχετος``, ``ἔκχυσις``).
+- **Following Folio** (``0168.rst``): Page 78 (sig. ``K3v``) — opens ``Nunc eundem semitonii situm contemplemur``, applying semitone placement and adulterine consonances across all eight Ecclesiastical Modes.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 1: ``CAP. XV.`` (running chapter marker, logged here rather than as a body footnote).
+- Right margin, beside paragraph 2: typographic square-grid figure labeled ``1. 1. 2.``, ``1. 2. 3.``, ``2. 3. 5.``, ``3. 5. 8.`` (logged below under Graphics & Ornaments).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Marginal Fibonacci Square-Grid Diagram (right margin, beside paragraph 2)**: Four stacked arrays of small printed hollow squares visually demonstrating Cassini's identity ``F_{n-1} · F_{n+1} = F_n^2 ± 1``:
+  - ``1. 1. 2.``: 2 offset unit squares.
+  - ``1. 2. 3.``: ``2 x 2`` grid missing 1 upper-right unit square (``1 · 3 = 3 = 2^2 - 1``, feminine/deficient).
+  - ``2. 3. 5.``: ``3 x 3`` grid plus 1 protruding lower-right unit square (``2 · 5 = 10 = 3^2 + 1``, masculine/abundant).
+  - ``3. 5. 8.``: ``5 x 5`` grid missing 1 upper-left unit square (``3 · 8 = 24 = 5^2 - 1``, feminine/deficient).
+  Not registered in ``0167.json``; documented via ``[#f_0167_squares]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Supplied Terminal Period**:
+  - Final line prints ``ex G surgentis`` without a period before the indented new paragraph ``Nunc eundem`` on p. 78; terminal period supplied and annotated via ``[#f_0167_period]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``totū`` -> ``totum`` (twice), ``cùmq;`` -> ``cumque``, ``itaq;`` -> ``itaque``, ``Reſiduū`` -> ``Residuum``, ``ejuſq;`` -> ``ejusque``, ``cuiq;`` -> ``cuique``, ``concinnorū`` -> ``concinnorum``, ``minimū`` -> ``minimum``, ``Semitoniū`` -> ``Semitonium``, ``ſuperandū`` -> ``superandum``, ``parvitatē`` -> ``parvitatem``, ``molleſcēte`` -> ``mollescente``, ``quædā`` -> ``quaedam``, ``indeq;`` -> ``indeque``, ``ſuâq;`` -> ``suaque``, ``paſſionē`` -> ``passionem``, ``inq;`` -> ``inque``.
+  - Standard abbreviation ``ſc.`` preserved as ``sc.``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Vocalic ``v``/``V`` -> ``u``/``U``: ``vnitate`` -> ``unitate`` (three times), ``vnius`` -> ``unius``, ``vnitas`` -> ``unitas``, ``Vbi`` -> ``Ubi``, ``vt`` -> ``ut`` (twice).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``medij`` -> ``medii``, ``primarij`` -> ``primarii``); Latin grave/circumflex diacritics stripped (``à``, ``cùm``, ``ſeipſâ``, ``ſolâ``, ``verò``, ``quòd``, ``tàm``, ``quàm``, ``imparilaterâ``, ``crebrò``, ``Certè``, ``meritò``, ``plenâ``, ``ſuâq;``, ``naturâ``).
+  - Preserved Renaissance spelling ``negocio`` (twice) verbatim.
+  - Polytonic Greek ``γόνιμος``, ``ἀκμὴ ἄσχετος`` (printed with Renaissance ``τ``+``ος`` ligature), and ``ἔκχυσις`` preserved verbatim.
+  - Tagged :person:`Pythagorae <pythagoras>` against ``persons.json``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``medii 2.`` (continuing ``aequet quadratum`` from ``0166.rst``) and closes a complete paragraph at ``ex G surgentis.`` (catchword ``Nunc`` leading into ``0168.rst``).

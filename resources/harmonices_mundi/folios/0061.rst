@@ -1,0 +1,20 @@
+:folio: 0061
+:page: 43
+:signature: F2r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_46
+:title: Liber I Prop. XLVI cont. — Pappus's Hyperbola, Continuous Motion & Viète (p. 43)
+:language: la
+:kind: body
+:status: ok
+
+Trisectionis modus est talis. Proposito angulo trisecando, demissa ex puncto cruris unius perpendiculari in crus alterum, quae longitudinem crurum intelligatur determinare, & ei cruri alteri breviori facto, perpendiculoque, ductis parallelis, illi ex puncto primo, huic ex proposito angulo, sic ut concurrentes rectum & ipsae faciant angulum : jam per punctum, in quod demissa perpendicularis, facit transire superficiem Coni, figurae solidae; deinde sic applicatum Conum inclinat, seu annuere facit, quoadusque is cum eadem sua superficie, sectionem Hyperbolen dictam in plano designet, ductarum parallelarum, ut Asymptotôn, propriam : tunc ex puncto illo, in quod est demissa perpendicularis, intervallo, quod sit duplum cruris primi, describit in plano arcum, secantem sectionis Conicae lineam; & connexo centro arcus cum hac communi sectione, rectam ei parallelam ex angulo proposito ducit; eoque facto, demonstrat, absectam esse ab angulo partem tertiam.
+
+Solidum quidem hoc pacto problema facit :person:`Pappus <pappus>`, usu Coni, figurae solidae. At quatenus inter datas Asymptotos (ductas perpendiculares) angulum rectum facientes, per punctum intra illas datum, sectio Conica, dicta Hyperbola, etiam sine Cono, delineari in plano potest : problema idem videtur etiam inter Linearia referendum. Gignitur enim talis linea motu Geometrico, & mutatione continua intervallorum, hoc est, repraesentatur per puncta quotvis, indeterminato numero; idque non minus, quam Quadratrix & Helix, quibus lineis Proposit. 35. & Ternariam & Omnivariam sectionem perficit. Sic habet :person:`Pappi <pappus>` machinatio.
+
+Quid igitur dicemus? Nonne inter datas Asymptotos, per punctum datum, una sola scribitur Hyperbola, sive id fiat annutu Coni, sive punctorum infinitorum continuatione? Nonne una sola sectio circuli cum Hyperbola ex una plaga? Nonne una sola & certa inclinatio est lineae, puncta Hyperbolae connectentis, ad figurae diametrum?
+
+Equidem fateor, haec omnia necessaria & certa esse, si quidem Hyperbola jam sit descripta. Erat enim etiam prius in analytica :person:`Byrgii <buergi>` trisectione, tertiae constitutae partis subtensa certa & necessaria longitudo seu proportio, ad subtensam toti arcui. At quia non de hoc quaerimus, quid sit, re jam facta; sed quomodo, ut sit quidque, res nondum facta, sit facienda demum : ideo nihilo plus habemus ex Problematibus Solidis & Linearibus veterum, quid ad quaesitam linearum scientiam faciat; quam prius ex doctrina Analytica modernorum. Est sane una sola Hyperbolae linea, inter Asymptotos positas, per punctum propositum, in earum plano ductilis. At ea nondum ducta, Conum jubeor tantisper inclinare super puncto applicationis, donec existat illa, ductaque sit : vel sine Cono; lineas, quae Hyperbolam delineant per continuata puncta, jubeor tantisper mutare, donec satis prolongata sit Hyperbola : & quae partes inter facta puncta cadunt intermediae, eas jubeor imaginari factas : jubeor utrinque, id quod est potestate divisionis infinitae, actu seu motu uno transire; ut hoc transitu etiam id attingatur, quod latet in illa infinitate potestativa, sine perfectae scientiae luce, qualem habent problemata a veteribus Plana cognominata.
+
+Hujusmodi postulatis crebro utuntur Franciscus Vieta Gallus, & Geometrae Belgici hodierni, in solutionibus eorum problematum, quae suapte natura non sunt solubilia, nisi inartificialiter, per numeros, aut per motus Geometricos, infinitate quadam mutationum gubernandos.

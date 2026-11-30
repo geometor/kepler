@@ -1,0 +1,31 @@
+Folio 0115 (Liber III, Page 25, Sig. D1r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0114.rst``): Liber III, Page 24 (sig. ``C4v``, catchword ``5. ad``), ending mid-sentence ``Denique quia Residuum*`` in **PROPOSITIO XV.**
+- **Current Folio** (``0115.rst``): Liber III, Page 25 (running header ``HARMONICIS LIB. III.   25``, signed ``D``, no catchword). Completes **PROPOSITIO XV.** (with its right-inset musical staff and string lines), then presents **PROPOSITIO XVI.** (if one of the three ratios of a divided string is dissonant, another must also be dissonant — with a geometric analogy to incommensurables), **PROPOSITIO XVII.** (if two of the three ratios are consonant, the third must also be consonant), and **PROPOSITIO XVIII.** (any coprime rational division involving an indemonstrable polygon's number is non-harmonic).
+- **Following Folio** (``0116.rst``): Liber III, Page 26 (sig. ``D1v``) — opens with the three non-harmonic counterexample diagrams/staves and prose ``Hic sunt tria exempla...``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Inset Musical Staff & Monochord String Diagram** (top right, completing Prop. XV, not extracted into ``0115.json``):
+  - **Prop. XV (3:5:8)**: Double staff with ladder C-clef + bass F-clef, flat (``b``) signatures, and notes labeled ``3``, ``5``, ``8``; vertical divided string lines in right margin (``8`` vs. ``3`` + ``5``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Print Form Preserved**:
+  - Prop. XVII enunciation prints ``Si chorda ſectetur`` (preserving ``sectetur`` verbatim).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``interq;`` -> ``interque``, ``neq;`` -> ``neque``, ``fueritq;`` -> ``fueritque``, ``utraq;`` -> ``utraque``, ``quóq;`` -> ``quoque``, ``utraq;`` -> ``utraque``, ``fuerintq;`` -> ``fuerintque``, ``utriq;`` -> ``utrique``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u`` (``vt`` -> ``ut``); ``j`` -> ``i`` (``majori`` -> ``maiori``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens ``*5. ad totius 8...*`` (completing ``Denique quia Residuum*`` from ``0114.rst``) and closes **PROPOSITIO XVIII.** cleanly at the bottom of the page.

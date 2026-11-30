@@ -1,0 +1,33 @@
+Folio 0345 (Page 253, Sig. Ii3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0344.rst``): Page 252 (sig. ``Ii2v``, catchword ``varian-``) — breaks mid-clause ``ea confusa (propter``.
+- **Current Folio** (``0345.rst``): Page 253 (running header ``APPENDIX   253``, signature ``Ii 3``, catchword ``randas``). Continues Kepler's critique of Robert Fludd: contrasting Fludd's uncritical acceptance of ancient authorities as a practical musician against Kepler's mathematical search for physical causes; dismissing Fludd's Hermetic macrocosm/microcosm analogies (*supera similia seu analoga inferis*) as poetic/oratorical symbolisms rather than exact quantitative proportions; distinguishing Kepler's own argument for the Earth's soul in Book IV; and attacking Fludd's equal tripartition of the universe (Elemental, Aetherial, Empyrean) on the ground that true harmonies require homogeneous, commensurable physical quantities.
+- **Following Folio** (``0346.rst``): Page 254 (sig. ``Ii3v``) — opens mid-word ``randas`` (completing ``nume-`` / ``randas``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 13 omits period after ``Microcoſmi`` (``Macrocoſmi & Microcoſmi Nam``); preserved verbatim.
+  - Line 21 prints ``quantitativà`` (for ``quantitativae``); preserved verbatim (diacritic normalized to ``quantitativa``) and annotated via ``[#f_0345_n1]_``.
+  - Line 33 prints ``eius`` (with ``i``) and line 43 prints ``ætherius`` (for ``aethereus``); both preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``-que`` and ``-us`` contractions: ``adeòq;`` -> ``adeoque``, ``omniumq;`` -> ``omniumque``, ``omnesq;`` -> ``omnesque``, ``quomodocunq;`` -> ``quomodocunque``, ``Toti⁹`` -> ``Totius``, ``ej⁹`` -> ``ejus``.
+  - Nasal macrons: ``ſecūdum`` -> ``secundum``, ``emēdata`` -> ``emendata``, ``concordātiarum`` -> ``concordantiarum``, ``diſſerētes`` -> ``disserentes``, ``philoſophū`` -> ``philosophum``, ``Mathematicū`` -> ``Mathematicum``, ``diſcrimē`` -> ``discrimen``, ``harmonicarū`` -> ``harmonicarum``, ``dēfiniant`` -> ``definiant``, ``nūmeris`` -> ``numeris``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``analogijs`` -> ``analogiis``, ``ſolitarijs`` -> ``solitariis``, ``ijs`` -> ``iis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, diaeresis in ``poëticos`` normalized, and Latin grave/circumflex diacritics (``expreſsè``, ``Hîc``, ``verò``, ``Primùm``, ``potiùs``, ``quàm``, ``ſecundùm``, ``longè``, ``aliâ``, ``ipsâ``, ``Terrâ``, ``præſentiâ``, ``proculdubio``/``quantitativâ``, ``curâ``, ``menſurâ``, ``eâdem``, ``cauſâ``, ``Proptereà``, ``minimè``, ``ideò``, ``ſolùm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``variantes`` (healing ``varian-`` catchword from ``0344.rst``) and breaks mid-word at ``nume-`` (catchword ``randas`` leads into ``0346.rst``).

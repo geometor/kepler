@@ -1,0 +1,70 @@
+:folio: 0139
+:page: 49
+:signature: G1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_08
+:title: Liber III cap_08 (p. 49)
+:language: la
+:kind: body
+:status: ok
+
+tamen mechanica sectio chordae satisfacit auditui utcunque ; propterea quod numeri singuli ad veros juxta positos appropinquant, & quia chordae chelyum tensiles sunt, & diversi quodammodo soni, acutiores in principio, cum est earum motus adhuc magnus, recens dimissarum a digito ; graviores & remissiores, cum latitudo vibrationis contrahitur in angustum, chorda in se redeunte. Quin etiam in tactu leniori vel fortiori differentia est, inque latiori vel reductiori, pro scientia Musici.
+
+.. list-table:: Numerorum forma eadem expressa
+   :header-rows: 1
+   :widths: 20 40 40
+
+   * - Nota
+     - Ratio Galilaei.
+     - Vera ratio hactenus demonstrata
+   * - *G.*
+     - 100000\.
+     - 100000\.
+   * - *Ge.*
+     - 94444\.
+     - 93750\.
+   * - *A.*
+     - 89198\.
+     - 88889\.
+   * - *b.*
+     - 84242\.
+     - 83333\.
+   * - *h.*
+     - 39562\. [#f_0139_39562]_
+     - 80000\.
+   * - *c.*
+     - 75242\. [#f_0139_75242]_
+     - 75000\.
+   * - *ce.*
+     - 70967\.
+     - 71111\.
+   * - *d.*
+     - 67025\.
+     - 66667\.
+   * - *de.*
+     - 63301\.
+     - 62500\.
+   * - *e.*
+     - 59785\.
+     - 60000\.
+   * - *f.*
+     - 56463\.
+     - 56250\.
+   * - *fe.*
+     - 53325\.
+     - 53333\.
+   * - *g.*
+     - 50363\.
+     - 50000\.
+
+At si auditus judicium cum Rationis sollerti indagine examines ; statim apparebit dissensus : quod sic probo. Agnoscunt sane aures harmoniam inter 100000. & 50363 ; ut affirmat Mechanicus : agnoscunt eandem etiam inter 100000. & 50000. ut ego affirmo. Quaeritur utrum nihil diversitatis animadvertant aures, & utrum harmonia haec obtineat tantam latitudinem ? Respondeo ex meis sectionibus harmonicis Cap : II. quod non. Nam quomodo nihil discernunt inter duas Consonantias, chordarum 100000. 50000. & chordarum 100000. 50363. eodem modo neque discernent inter duas Consonantias, chordarum 100000. 50000. & chordarum 100000. 49637. quia aequalis hic & illic est differentia binarum consonantiarum.
+
+At si non juxta totam 100000. pulsetur pars haec vel illa, sed partes ipsae, hinc 50363. inde 49637. juxta se invicem pulsentur : tunc omnino necesse est, partem breviorem emittere sonum acutiorem, partem longiorem graviorem : & haec differentia sonorum facile deprehenditur ab auribus, in examine unisonarum partium. Patet ergo, quod aures non alia de causa judicent eandem esse consonantiam inter 50363. 100000. & inter 49637. 100000. ; quam quatenus 50363. & 49637. aequales esse videntur ; id est, quatenus nihil sensibile differunt nec haec nec illa a 50000. Ergo si respondeant aures secundum Rationis interrogata ; dicent, exactam Harmoniam inter 100000. & 50000. hoc est inter 2. & 1. interesse. Quare falsum est, exactam esse Consonantiam inter 100000. & 50363.
+
+Idem judicium est de Harmonia inter 100000. 67025. nam etsi primo non discernunt eam aures a 66667. justa longitudine Partis vere consonantis : at residuum illius 32975. non est dimidium ipsius 67025. Aliter ergo consonabit duplum illius 65950. aliter ipsa 67025. cum inter se collatae hae chordae diversum sonum faciant. Quod igitur in Harmonia non discernunt illos aures, fit ideo, quia medium numerum probant, si sensus ratione acuatur, scilicet 66667. ut ejus complementum sit 33333. dimidium sc: illius exacte.
+
+Stabilito jam sensus acumine in dijudicatione Harmoniae 2. ad 3.
+
+.. [#f_0139_39562] *Nota diplomatica (1619, p. 49)*: The 1619 Linz print has the digit misprint ``39562.`` for ``79562.`` (``84242 × 17/18 = 79561.89``).
+.. [#f_0139_75242] *Nota diplomatica (1619, p. 49)*: The 1619 Linz print has the digit misprint ``75242.`` for ``75142.`` (``79562 × 17/18 = 75141.89``, and the next entry ``70967`` is computed from ``75142 × 17/18 = 70967.44``).

@@ -1,0 +1,42 @@
+Folio 0204 (Page 114, Sig. P1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0203.rst``): Page 113 (sig. ``P1r``, catchword ``aliam``), ending mid-sentence ``subsistere : nec``.
+- **Current Folio** (``0204.rst``): Page 114 (running header ``114   DE CONFIGURATIONIBUS``, marginal section label ``CAPVT I.`` at top left, unsigned verso ``P1v``, catchword ``de ve-``). Opens ``aliam esse illorum subsistentiam,`` completing Kepler's critique of :person:`Aristotle's <aristotle>` *tabula rasa* epistemology (noting that Aristotle considers only the highest genera of Quantity—Point, Line, Surface, Body, Number—and neglects figures in the fourth species of Quality and Relations, dismissing Plato's *Meno* boy ``αὐτοδιδάκτῳ`` and drawing ``εὐθύνας`` from :person:`Proclus <proclus>`), then introduces and begins a verbatim Latin translation of :person:`Proclus <proclus>` (*In Euclidem*, Book I) set in italic type. Ends mid-word ``un-`` (catchword ``de ve-``).
+- **Following Folio** (``0205.rst``): Page 115 (sig. ``P2r``) — opens mid-word ``de`` (healing ``un-`` -> ``unde``), continuing Proclus's argument against empirical abstraction of mathematical species.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAPVT I.`` (section locator header; not footnoted).
+- Left margin, beside lines 5–6 (anchored at ``Ubi notandum,`` via ``[#f_quid_nocuerit]_``): ``Quid nocuerit Ariſtoteli.`` -> ``Quid nocuerit Aristoteli.``
+- Left margin, beside lines 21–24 (anchored by an inline asterisk ``*`` after ``univerſum``, rendered via ``[#f_speciebus_individuis]_``): ``* etiam de ſpeciebꝰ individuis (formaliter), ut circulo, Trigono &c.`` -> ``* etiam de speciebus individuis (formaliter), ut circulo, Trigono &c.``
+- Left margin, beside lines 25–27 (anchored at ``Tabulam raſam,`` via ``[#f_tabula_rasa]_``): ``Ariſtotelis tabula raſa, mentis idea`` -> ``Aristotelis tabula rasa, mentis idea``
+- Left margin, beside lines 32–35 (anchored at ``Procli philoſophiam`` via ``[#f_procli_philosophia]_``): ``Procli Philoſophia de Eſſentia rerum Mathematicarum`` -> ``Procli Philosophia de Essentia rerum Mathematicarum``
+- Left margin, beside lines 43–46 (anchored at ``ſpecies Mathematicas`` via ``[#f_species_mathematica]_``): ``Species mathematica conſtitutas non eſſe à ſinguaribus ſenſilibus quantis.`` (1619 print omits final ``s`` in ``mathematica`` and ``l`` in ``singuaribus``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Quotations**:
+  - Line 23: ``αὐτοδιδάκτῳ`` (referring to the untaught slave boy in Plato's *Meno*).
+  - Line 29: ``εὐθύνας`` (examinations/refutations, ``κτ`` and ``ευ``/``υν`` ligatures expanded cleanly to Unicode polytonic Greek).
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Lines 27–28 print ``Chriſti- | nâ`` (omitting ``a`` for ``Christianâ``); preserved as ``Christina`` and annotated via ``[#f_christina]_``.
+  - Line 19 shows a narrow vertical type-spacer work-up immediately after ``libro I.)``; omitted as non-textual printing artifact.
+  - Line 45 prints a double punctuation mark ``format, :`` (comma followed by colon); preserved verbatim.
+  - Bottom-left marginal note prints ``mathematica`` (for ``mathematicas``) and ``ſinguaribus`` (for ``singularibus``); noted in ``[#f_species_mathematica]_``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``itaq;`` -> ``itaque``, ``deq;`` -> ``deque``, ``quã-tum`` -> ``quantum``, marginal ``ſpeciebꝰ`` -> ``speciebus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ijs`` -> ``iis``, ``ſ`` -> ``s``, ``æ`` -> ``ae``, grave/circumflex accents stripped (``ferè``, ``gratiâ``, ``verò``, ``planè``, ``Adeò``, ``ulteriùs``, ``differentiâ``, ``ſeipsâ``, ``cùm``, ``apertè``, ``à``, ``ſecundariâ``, ``geniturâ``, ``Primùm``).
+  - Italic Proclus quotation (lines 36–45) enclosed per paragraph in ``*...*`` with inline ``:person:`` roles and footnote anchors placed outside emphasis spans.
+- **Cross-Folio Boundary**: Opens ``aliam esse illorum subsistentiam,`` (continuing ``nec`` from ``0203.rst``) and ends mid-word ``un-`` (catchword ``de ve-``) for clean joining with ``0205.rst``.

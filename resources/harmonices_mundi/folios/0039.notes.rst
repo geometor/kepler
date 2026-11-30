@@ -1,0 +1,27 @@
+Folio 0039 (Page 21, Sig. C3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0038.rst``): Page 20 — concludes **Prop. XXXI** (catchword ``XXXII``).
+- **Current Folio** (``0039.rst``): Page 21 (running header ``DEMONSTRATIONE. LIB. I.   21``, printed signature ``C 3`` = ``C3r``, catchword ``XXXIV.``). Presents the complete text of **XXXII. Propositio.** (squares of odd primes—``9``, ``25``, ``49``, etc.—and their products generate further distinct polygon classes) and **XXXIII. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_33`` (general interior-angle formula for a regular $n$-gon: $(2n - 4)/n$ right angles).
+- **Following Folio** (``0040.rst``): Page 22 — opens **XXXIV. Propositio.** (*Bisection of the circle by its diameter*), followed by **Prop. XXXV** and **Prop. XXXVI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_33`` splits the folio cleanly between ``prop_32`` and ``prop_33``.
+  - ``XXXII. Propositio.`` opens with drop-cap ``S`` + small-cap ``E`` (``S`` + ``Ed`` → ``Sed``); ``XXXIII. Propositio.`` opens with drop-cap ``S`` + small-cap ``I`` (``S`` + ``I`` → ``Si``); enunciations in Roman, demonstrations in italic.
+  - The ten-line catalog of squared-prime and composite polygon classes in Prop. XXXII is formatted as an RST line block (``| ...``) to preserve the 1619 tabular line layout faithfully.
+- **1619 Print Reading Preserved**:
+  - Line 25 prints ``ex Primis in quadraſos`` (1619 printer's typo for ``quadratos``); preserved diplomatically as ``quadrasos`` in ``0039.rst`` and translated as "squares" in English.
+- **Expanded Abbreviations & Regularizations**:
+  - ``circulū`` → ``circulum`` (l. 5), ``figurationisq;`` → ``figurationisque`` (l. 8), ``cujusq;`` → ``cujusque`` (l. 34).
+  - ``Binarij`` → ``Binarii`` (l. 2), ``binarij`` → ``binarii`` (l. 10), ``speciej`` → ``speciei`` (l. 8), long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``à``, ``Quòd``, ``cùm``, ``omninò``, ``multùm``, ``causâ``, ``quâ``, ``verò``, ``Ergò``, ``quàm``, ``minùs``).

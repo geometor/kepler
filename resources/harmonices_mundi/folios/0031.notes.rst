@@ -1,0 +1,36 @@
+Folio 0031 (Page 13, Sig. b3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0030.rst``): Page 12 (sig. ``b2v``, catchword ``per de-``) — opens Propositio XXI.
+- **Current Folio** (``0031.rst``): Page 13 (running header ``Demonstratione. Lib. I.   13``, printed signature ``b 3`` = ``b3r``, catchword ``Bino-``). Completes the italic proof of **Propositio XXI** (citing Euclid X.24, 66–70, 103–107), then presents **Definitio XXII** (forming *Binominis*, *Apotome*, *Bimediales*, and *Meses Apotomae* Priores/Posteriores from power-commensurable pairs, citing Euclid X.48 & X.85; ``.. unit-break:: harmonices_mundi/liber_i/def_22``), **Propositio XXIII** (excluding pairs of two Medials and a Medial with a Rational as wholly incommensurable pairs, citing Euclid X.71, 108, 109; ``.. unit-break:: harmonices_mundi/liber_i/prop_23``), and opens **Propositio XXIV** (showing that the first fifth-degree wholly incommensurable pair yields a Rational upon composition or subtraction, being necessarily a Binomial and its conjugate Apotome, citing Euclid X.112–114; ``.. unit-break:: harmonices_mundi/liber_i/prop_24``).
+- **Following Folio** (``0032.rst``): Page 14 (sig. ``b3v``) — opens ``Binominis & Apotome ; demonstratur``, completing the italic proof of Propositio XXIV and continuing to Definitio XXV.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_22`` before ``XXII. Definitio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_23`` before ``XXIII. Propositio.``.
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_24`` before ``XXIV. Propositio.``.
+- **Presswork Artifacts**:
+  - Prop. XXI line 4 prints ``103. 104`` without a visible trailing period at the tight line edge before ``105. 106. 107.``; normalized to ``103. 104. 105. 106. 107.``.
+  - Def. XXII line 5 shows an isolated stray comma near the far right margin after ``libri decimi.`` (presswork spacing artifact); omitted.
+- **Display Initials, Abbreviations & Orthography**:
+  - Two-line Roman initials ``T`` + ``Ransmissis``, ``R`` + ``Estant``, ``E`` + ``X`` normalized to ``Transmissis``, ``Restant``, ``Ex``.
+  - Small-caps/capital technical terms ``BINOMINIS``, ``BIMEDIALES``, ``MESES APOTOMAE``, ``PRIORES``, ``POSTERIORES``, ``MESE``, ``APOTOME``, ``BINOMINIBUS``, ``APOTOMIS`` preserved in uppercase.
+  - Abbreviations ``Eucl.``, ``P.`` (*Propositiones*), ``scilic.`` (*scilicet*) retained verbatim; ``restantq;`` expanded to ``restantque``.
+  - ``j`` -> ``i`` and ``ij`` -> ``ii`` (``ejusdem`` -> ``eiusdem``, ``jam`` -> ``iam``, ``alijs`` -> ``aliis``, ``ijs`` -> ``iis``, ``hujus`` -> ``huius``, ``conjungere`` -> ``coniungere``); long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped.
+- **Cross-Folio Boundary**: Ends Prop. XXIV's opening italic proof line mid-sentence ``necessario fiant`` (catchword ``Bino-``), joining ``Binominis & Apotome`` on ``0032.rst``.

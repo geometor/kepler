@@ -1,0 +1,39 @@
+Folio 0326 (Page 234, Sig. Gg1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0325.rst``): Page 233 (sig. ``Gg1r``, catchword ``& inter``) — ends mid-clause ``constitutum,`` in *XLIII. Propositio.*
+- **Current Folio** (``0326.rst``): Page 234 (running header ``234   DE MOTIBUS PLANETARUM``, unsigned verso ``Gg1v``, catchword ``XLVII. Pro-`` [misnumbered to match ``XLVI. Corollarium.``]). Completes **XLIII. Propositio.** (proving that Mars's aphelion falls one comma above genuine ``f`` — dissonant against all motions of Venus and Earth in both *Molle* and *Durum* genera, falling halfway between ``f`` and ``f♯`` in *Durum* and forming the inconcinnous ``25:27`` with Earth's ``g`` and ``7:12``/``6:7`` with Earth's perihelion) and states **XLVI. [XLIV.] Corollarium.** (explaining why, as observed in Cap. V, the extreme motions of all six planets do not conform simultaneously to a single pure natural musical scale: the higher causes establishing pairwise, universal, and dual-genus harmonies necessarily introduce sub-concinnous discrepancies).
+- **Following Folio** (``0327.rst``): Page 235 (sig. ``Gg2r``) — restores the proposition numbering and opens with **XLV. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``P`` opens *XLVI. Corollarium.*)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Draft ``cap_09/la.rst``)**:
+  - Both paragraphs completing *XLIII. Propositio.* (lines 1–26) are set in **italics** in the 1619 print (the earlier draft dropped italic styling across p. 234), with upright Roman musical pitch letters ``f``, ``e``, ``e. f``, ``e``, ``f``, ``f♯``, ``g`` preserved faithfully.
+  - Line 1 prints ``ſit perfecta`` (``sit``, not ``fit`` as in the earlier draft).
+  - Line 4 prints ``Concordãtiam`` -> ``Concordantiam`` (earlier draft dropped ``n`` as ``Concordatiam``).
+  - Line 6 prints ``ab uni⁹ planetarum`` -> ``ab unius planetarum`` (with ``-us`` suspension ``⁹``; earlier draft misread this as truncated ``ab uni[co]``).
+  - Line 9 prints ``inter perihelium ♀ & aphelium ♂ ſit Semitonium & Comma,`` (Mars ``♂``, not Venus ``♀`` as corrupted in the earlier draft); all planetary glyphs ``♂`` (4x) and ``♀`` (4x) preserved verbatim.
+  - Line 25 prints ``vel 24, 28.`` (comma after ``24``, period after ``28.``); line 27 prints ``de Iove`` (with ``I``) alongside ``Jove`` (2x) on line 28.
+- **1619 Misnumbering Preserved & Annotated**:
+  - Heading prints ``XLVI. Corollarium.`` (for ``XLIV. Corollarium.``, between ``XLIII. Propositio.`` on p. 233 and ``XLV. Propositio.`` on p. 235), with matching catchword ``XLVII. Pro-``; preserved verbatim and annotated via ``[#f_0326_n1]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄`` -> ``per`` (3x), ``locũ`` -> ``locum``, ``itaq;`` -> ``itaque``, ``adulterinũ`` -> ``adulterinum``, ``eòq;`` -> ``eoque``, ``Concordãtiam`` -> ``Concordantiam``, ``neq;`` -> ``neque`` (3x), ``iḡr`` -> ``igitur`` (5x), ``n.`` -> ``enim`` (2x), ``a.`` -> ``autem`` (line 11), ``dictũ`` -> ``dictum``, ``deniq;`` -> ``denique``, ``præceſſiſſẽt`` -> ``praecessissent``, ``unaq;`` -> ``unaque``, ``tantũ`` -> ``tantum``, ``q̄dem`` -> ``quidem``.
+  - ``-us`` suspension ``⁹``: ``quadamten⁹`` -> ``quadamtenus``, ``huj⁹`` -> ``hujus``, ``uni⁹`` -> ``unius``, ``mot⁹`` -> ``motus`` (2x), ``ſyſtematib⁹`` -> ``systematibus``, ``op⁹`` -> ``opus``, ``expreſs⁹`` -> ``expressus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capital ``PAtet`` -> ``Patet``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ij`` -> ``ii``, ``perihelij`` -> ``perihelii``), and Latin grave/circumflex diacritics (``verò``, ``genuinâ``, ``eòq;``, ``planè``, ``à``, ``quàm``, ``cùm``, ``neceſſariò``, ``quòd``, ``ſuprà``, ``perfectiſſimè``, ``merè``, ``Quòd``, ``alterâ``, ``reliquâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-clause ``*& inter aphelium Martis,`` (continuing ``constitutum,`` from ``0325.rst``) and ends cleanly at the end of *XLVI. [XLIV.] Corollarium.* (catchword ``XLVII. Pro-``, followed by *XLV. Propositio.* on p. 235 / ``0327.rst``).

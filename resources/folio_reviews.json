@@ -1,4 +1,3952 @@
 {
+  "harmonices_mundi:0011": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0013": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0014": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0015": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0016": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0017": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0019": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0020": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0021": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0022": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0023": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0024": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0025": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0026": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0027": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0028": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0029": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0030": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0031": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0032": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0033": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0034": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0035": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0036": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0037": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0038": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0039": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0040": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0041": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0042": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0043": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0044": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0045": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0046": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0047": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0048": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0049": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0050": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0051": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0052": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0053": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0054": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0055": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0056": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0057": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0058": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0059": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0060": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0061": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0062": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0063": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0064": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0065": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0066": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0067": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0068": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0069": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0070": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0071": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0072": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0073": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0074": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0076": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0078": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0079": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0081": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0083": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0084": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0085": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0086": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0087": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0088": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0089": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0090": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0091": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0092": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0093": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0094": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0095": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0096": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0097": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0098": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0099": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0100": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0101": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0102": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0103": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0104": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0105": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0106": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0107": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0108": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0109": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0110": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0111": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0112": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0113": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0114": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0115": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0116": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0117": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0118": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0119": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0120": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0121": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0122": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0123": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0124": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0125": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0126": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0127": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0128": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0129": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0130": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0131": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0132": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0133": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0134": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0135": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0136": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0137": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0138": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0139": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0140": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0141": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0142": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0143": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0144": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0145": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0146": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0147": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0148": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0149": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0150": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0151": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0152": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0153": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0154": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0155": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0156": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0157": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0158": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0159": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0160": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0161": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0162": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0163": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0164": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0165": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0166": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0167": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0168": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0169": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0170": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0171": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0172": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0173": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0174": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0175": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0176": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0177": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0178": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0179": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0180": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0181": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0182": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0183": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0184": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0185": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0186": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0187": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0188": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0189": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0190": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0191": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0192": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0193": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0195": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0196": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0197": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0198": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0199": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0200": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0201": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0202": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0203": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0204": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0205": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0206": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0207": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0208": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0209": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0210": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0211": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0212": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0213": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0214": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0215": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0216": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0217": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0218": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0219": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0220": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0221": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0222": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0223": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0224": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0225": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0226": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0227": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0228": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0229": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0230": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0231": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0232": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0233": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0234": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0235": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0236": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0237": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0238": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0239": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0240": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0241": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0242": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0243": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0244": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0245": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0246": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0247": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0248": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0249": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0250": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0251": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0252": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0253": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0254": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0255": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0256": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0257": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0258": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0259": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0260": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0261": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0262": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0263": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0264": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0265": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0266": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0267": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0268": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0269": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0270": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0271": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0272": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0273": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0274": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0275": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0276": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0278": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0279": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0280": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0281": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0282": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0283": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0284": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0285": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0286": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0287": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0288": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0289": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0290": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0291": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0292": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0293": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0294": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0295": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0296": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0297": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0298": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0299": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0300": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0301": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0302": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0303": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0304": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0305": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0306": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0307": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0308": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0309": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0310": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0311": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0312": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0313": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0314": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0315": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0316": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0317": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0318": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0319": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0320": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0321": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0322": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0323": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0324": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0325": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0326": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0327": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0328": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0329": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0330": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0331": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0332": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0333": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0334": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0335": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0336": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0337": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0338": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0339": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0340": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0341": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0342": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0343": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0344": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0345": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0346": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
+  "harmonices_mundi:0347": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Visually transcribed and audited against 1619 Linz 300-DPI scan (Editio Princeps, Tampach/Plancus).",
+    "reviewer": "antigravity",
+    "status": "verified",
+    "updated_at": "2026-11-30T02:11:45.041824+00:00"
+  },
   "mysterium_cosmographicum:0006": {
     "checklist": {
       "graphics_verified": true,

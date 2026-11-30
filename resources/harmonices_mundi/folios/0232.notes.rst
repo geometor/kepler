@@ -1,0 +1,33 @@
+Folio 0232 (Page 142, Sig. S3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0231.rst``): Page 141 (sig. ``S3r``, catchword ``Hæc``) — states **Propositio VII** and expounds the two counter-objections favoring *Congruentia* in the central figure and *Scibilitas* in the circumferential figure.
+- **Current Folio** (``0232.rst``): Page 142 (running header ``142   DE CONFIGURATIONIBUS``, unsigned verso ``S3v``, catchword ``bus,``). Entirely set in italic type; refutes the first counter-objection (demonstrating that even in the central figure *Scibilitas* of the side precedes *Congruentia* of the whole figure, and that the soul's path to perceiving the central figure is longer than to the circumferential figure) and begins answering the second counter-objection. Ends mid-word ``ut ex duabus re-``.
+- **Following Folio** (``0233.rst``): Page 143 (sig. ``S4r``) — opens mid-word ``*bus, quarum altera alterius est causa...*`` (healing ``re-`` + ``bus`` as ``rebus``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Left margin, beside lines 24–26 (cued by an inline asterisk ``*`` after ``circūferentialis`` on line 25 and anchored via ``[#f_0232_m1]_``): ``Fol. 136.`` / ``Figura IV.`` / ``Figura III.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain italic text page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 25 prints an inline asterisk ``*`` between ``circūferentialis`` and ``anguli`` (``quia latera circūferentialis * anguli singula``) cuing the left-margin cross-reference ``Fol. 136. / Figura IV. / Figura III.``; replaced in running text by ``[#f_0232_m1]_`` and recorded in the footnote.
+  - Line 30 prints ``quâre percipietur`` as one word (with circumflex on ``â``, ablative *quā re*); normalized to ``quare``.
+  - Line 43 ends mid-word ``ut ex duabus re-`` (catchword ``bus,``), preserved with trailing hyphen inside italics so ``folio_assemble.py`` heals ``rebus`` across ``0232`` -> ``0233``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Nasal macrons: ``Circumferētiali`` -> ``Circumferentiali`` (line 14), ``circūferentialis`` -> ``circumferentialis`` (line 25), ``Congruētiâ`` -> ``Congruentia`` (line 42).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Initial italic ``v`` -> ``u``: ``vt`` -> ``ut`` (lines 5, 25, 33, 43).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``adversarij`` -> ``adversarii``, ``radij`` -> ``radii``), and Latin grave/circumflex diacritics (``eâdemque``, ``operâ``, ``Primùm``, ``priùs``, ``tantùm``, ``eâ``, ``quàm``, ``verò``, ``ergò``, ``hîc``, ``actù``, ``Ampliùs``, ``quâre``, ``mensurâ``, ``suâ``, ``primò``, ``figurâ``, ``quâ``, ``posteà``, ``verè``, ``Congruētiâ``) normalized.

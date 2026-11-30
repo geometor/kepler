@@ -1,0 +1,21 @@
+:folio: 0106
+:page: 16
+:signature: B4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 16)
+:language: la
+:kind: body
+:status: ok
+
+Veterum; qui Animam nunc Motum, nunc Harmoniam definientes, non tam absurde locuti sunt, quam inepte excepti: cum in rebus difficilibus, Mystici plerumque sensus lateant, sub verborum cortices reconditi. Timaei quidem Locrensis philosophia, quomodo composita sit anima ex proportionibus Harmonicis, de qua in praeambulo, refutata est ab Aristotele in eo sensu, ut sonant verba: non ausim tamen affirmare, nihil in iis pagellis latere, nisi quod sonant verba: imo negaturum puto neminem, quin is author hoc ad minimum teneat, quod hic astruo, Mentem esse, Animumque humanum, cuius seu iudicio seu instinctu, sensus auditus, proportiones suaves, hoc est consonas, ab insuavibus & disonis discernat: quippe qui hoc diligenter expendit, Proportiones esse Rationis Entia, ratione sola, non sensu, perceptibilia, & proportiones ceu formam, a re proportionata, ceu materia, distinguere, Mentis opus esse.
+
+Cum autem duas Figurarum Regularium proprietates explicaverimus, Demonstrabilitatem scientificam Laterum [#f_0106_m1]_ in singulis, & Congruentiam inter se totarum iunctarum, non eiusdem plane latitudinis utramque: de Demonstratione quidem Axiomata nostra sonant potissimum, quia haec magis familiaris est proportionibus motuum, ex quibus etiam soni existunt.
+
+Nam Congruentia inest figuris ut totae sunt; motus vero (quibus accidunt proportiones harmonicae) figurae, a qua derivantur, latera in rectum extendunt (cum plerique omnes ut rectilinei considerentur) & sic figuram suam, ut serpentes Matrem, perimunt & destruunt. Figura in quantum congrua, circulum integrum distinguit in partes: proportiones harmonicae circulum distinctum in rectum extendunt, distinctionis a figura factae actum delent. Sic consonantiae cum figuris demonstrabilibus in infinitum excurrunt; Figurae congruae Numero duodenario finiuntur. Denique distinctionem circuli quaelibet figura facit unicam; at partes in circulo constitutae duas semper faciunt cum Toto Consonantias.
+
+Etsi vero potior in hoc tertio libro, ratio erit demonstrationis scientificae laterum, quam Congruentiae figurarum totarum: [#f_0106_m2]_ haec tamen propter magnam cognationem in loco non erit negligenda. Primum enim Latina significatio vocis, Congruentia, si omnia excutias, idem sonat, quod Graeca vox Harmonia, de quibus hoc libro agemus: nisi quod usus voces has e rebus subiectis parumper distinxit: deinde Congruentia figurarum conciliat motibus, (de quibus hoc & quinto libro) aliquam Congruentiam. Tertio etsi non tam ad figuram totam respicimus, quam ad unum eius latus; quamque id partem rescindit, ea Consona est: at simul & hoc verum, quod non tam id consideremus, quanta pars circuli sit intercepta, quam, cuiusmodi figura id sit factum, demonstrabili & congrua, an contraria: Nam figura quaelibet, ex angulis suis, ex quibus libro II. Congruentiam sortiebatur, adepta est & demonstrationem, libro I. Non est igitur ab Harmoniis auferendus respectus Congruentiae figurarum.
+
+.. [#f_0106_m1] *Marginalis Kepleri (1619, Liber III p. 16)*: Ex figurarum Demonstratione scientifica.
+.. [#f_0106_m2] *Marginalis Kepleri (1619, Liber III p. 16)*: Et congruentia.

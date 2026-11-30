@@ -1,0 +1,37 @@
+Folio 0017 (Page [ded. 5], Sig. \*4r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0016.rst``): Fourth page of the *Epistola Dedicatoria* (sig. ``*3v``, catchword ``tibi``), ending mid-sentence ``devotis precibus, uti``.
+- **Current Folio** (``0017.rst``): Fifth and final unnumbered page of the *Epistola Dedicatoria* (running header ``DEDICATIO.``, unsigned recto ``*4r``, no catchword). Concludes the dedication to King James I with a prayer for ecclesiastical and political peace inspired by God's visible works, dated at Linz in Noricum on the bank of the Danube on the Ides of February (13 February) 1619, and signed by Johannes Kepler as Mathematician to Emperor Matthias and the Estates of the Archduchy of Upper Austria above the Enns (*SuprAnisanae*).
+- **Following Folio** (``0018.png``): Blank verso (``*4v``) of the *Epistola Dedicatoria*, followed by ``0019.rst`` (Liber I Title Page, p. 1).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None printed.
+- **Early Manuscript Emendation**: On line 3, an early reader struck out ``euerend.`` in the printer's slip ``Maieſt. Tuam Reuerend.`` and wrote ``egiam`` directly above the line to restore ``Regiam``.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 3 prints ``Maieſt. Tuam Reuerend.`` (with supralinear abbreviation bar), an obvious compositor's slip for ``Regiam`` corrected in early ink in this copy; preserved verbatim as ``Reverend.`` and annotated via ``[#f_regiam]_``.
+  - Line 14 prints ``Ididus Februariis`` for ``Idibus Februariis`` (13 February 1619); preserved verbatim as ``Ididus`` and annotated via ``[#f_idibus]_``.
+- **Subscription & Signature Formatting**:
+  - Three stepped right-aligned italic subscription lines preserved as an RST line block, followed by the Roman small-caps signature ``IOHANNES KEPPLERUS.`` (printed ``IOHANNES KEPPLERVS.``).
+  - Abbreviations retained verbatim: ``Maieſt.`` -> ``Maiest.``, ``Sereniß.`` -> ``Sereniss.`` (*Serenissimam*), ``Imp. Cæſ.`` -> ``Imp. Caes.`` (*Imperatoris Caesaris*), ``fideli.`` (*fidelium* / *fidelissimorum*).
+  - Camel-case compound ``SuprAnisanae`` (*Archiducatus Austriae supra Anisum*, Upper Austria above the Enns) preserved verbatim from the 1619 print.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``vſque`` -> ``usque``, ``euentum`` -> ``eventum``, ``vt`` -> ``ut``, ``deuotiſſimi`` -> ``devotissimi``, ``KEPPLERVS`` -> ``KEPPLERUS``.
+  - Long-s ``ſ``, italic ``ß``/``ſs``, e-caudata ``ę``, and ligatures ``æ``: ``æqui`` -> ``aequi``, ``Concordiæ`` -> ``Concordiae``, ``Eccleſiaſticæ`` -> ``Ecclesiasticae``, ``Politicæ`` -> ``Politicae``, ``ærę`` -> ``aerae``, ``Sereniß.`` -> ``Sereniss.``, ``ſubmißione`` -> ``submissione``, ``Cæſ.`` -> ``Caes.``, ``Matthiæ`` -> ``Matthiae``, ``Auſtriæ`` -> ``Austriae``, ``SuprAniſanæ`` -> ``SuprAnisanae``.
+  - Diacritics stripped: ``verò`` -> ``vero``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``excitetq;`` -> ``excitetque``.

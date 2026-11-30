@@ -1,0 +1,34 @@
+:folio: 0318
+:page: 226
+:signature: Ff1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 226)
+:language: la
+:kind: body
+:status: ok
+
+quippe in proportionibus, infra omnium concinnorum quantitatem descendentibus: absurdum non est, Deum vel istas, utcunque appareant tenues, esse secutum, cum nihil sine causa ordinaverit. Absurdius enim longe esset affirmare, Deum has quantitates, infra quidem praescriptum iis terminum Toni minoris, fortuito arripuisse. Nec sufficit dicere ; Tantas sumpsit, quia tantae placuerunt : in geometricis enim, libertati electionis subjectis, nihil Deo placuit sine causa geometrica qualicunque ; ut apparet in oris foliorum, in squamis piscium, in pellibus ferarum, earumque maculis & macularum ordine, & similibus.
+
+**XXVII. Propositio.**
+
+Telluris & Veneris motuum proportio Major, debuit esse Sexta dura, inter motus aphelios ; Minor, Sexta mollis, inter perihelios.
+
+*Oportuit enim distingui genera Harmoniarum, per Ax. XX. Id autem fieri aliter non potuit, quam per Sextas, per XXIII. Earum igitur unam 5. 8. cum acceperint Terra & ♀, proximi Planetae, & Icosiedrici, per XV : oportuit & alteram 3. 5. iis tribui. Non vero inter extremos, convergentes vel divergentes ; sed inter ejusdem plagae extremos, unam inter aphelios, alteram inter perihelios, per XXIV. Est praeterea & Harmonia 3. 5. cognata Icosiedro, quippe sectae utrumque Pentagonicae. Vid. ca. II*
+
+Ecce causam, cur praecisae Harmoniae inter horum duorum motus aphelios potius & perihelios inveniantur ; non vero inter convergentes, ut in superioribus.
+
+**XXIIX. Propositio.**
+
+Telluri propria motuum proportio competebat 14. 15. circiter : Veneri 35. 36 circiter.
+
+*Nam hi duo distinguere debuerunt genera Harmoniarum, per praemissam : ergo per XXVI, Tellus quidem ut superior, nancisci debuit intervallum 2916 : 3125. id est fere 14. 15. Venus vero, ut inferior, intervallum 243. 250. id est 35. 36. proxime.*
+
+Ecce causam, cur hi duo planetae tam parvas habeant Eccentricitates, & secundum eas, parva intervalla seu proportiones motuum extremorum proprias : cum tamen proxime illa superior Mars, & proxime hac inferior ☿, insignes, omniumque maximas habeant. Hoc vero verum esse, Astronomia confirmat ; nam Cap. IV. Terra plane 14. 15. habuit, Venus vero 34. 35. quod astronomica certitudo vix discernere in hoc Planeta poterit a 35. 36.
+
+**XXIX. Propositio.**
+
+Martis & Telluris Major motuum Harmonia, divergentium pura, non potuit esse ex majoribus, quam 5. 12.
+
+*Supra Pro. XVII. non erat minorum aliqua : nunc vero neque aliqua majorum est. Nam altera horum communis, seu Minor 2. 3. cum propria Martis, quae per XIV.*

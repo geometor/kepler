@@ -1,0 +1,28 @@
+:folio: 0239
+:page: 149
+:signature: T3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 149)
+:language: la
+:kind: body
+:status: ok
+
+*tiae alienae, illamque, quo minus continuari possit, ipse Decagonus impedit: Stella ejus esiam* [#f_0239_esiam]_ *hiulcam in mediis interceptis spaciis facit congruentiam. Octogonus vero & stella ejus, alternis juvant continuationem congruentiae, admixtis Quadratis; Congruentia fit diversiformis. Ita pene pares sunt hae quatuor in congruentia plana; praesertim cum areas utraeque figurae habeant ineffabiles. At in scibilitate multum praecellit secta Pentagonica. Primum si centrales figuras consideremus, quae sunt hic jam Pentagonus & Stella ejus, illarum quidem latera sub eandem speciem ineffabilium cadunt, cum lateribus Octogoni & stellae; existentia Elasson & Mizon: sin circumferentiales, quae hic sunt latera Decagoni & stellae ejus: illa non tantum sunt ex specie nobiliori Binominum & Apotomarum, cum Octogonicae lineae sint ex quarta specie, quae est Mizonum & Elassonum: sed acquirunt etiam omnia latera Pentagonica* [#f_0239_pentagonica]_ *sectae, nobilissimam proprietatem sectionis secundum extrema & medium; quae plane nihil attinet lineas Octogonicas.* [#f_0239_m1]_ *Quod si Octogonica secta nonnihil praepollere visa est in Congruentia; hic jam vicissim, multo fortius deprimitur a Pentagonica. Recte igitur utrasque, ut de praestantia contendentes, in unam classem redegi, praemissa tamen Pentagonica. Consulatur de his identidem liber I.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0239.g1.png
+      :alt: Archival 1619 woodcuts of Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149, fol. 0239)
+      :caption: Editio princeps (Lincii 1619, Lib. IV, p. 149, fol. 0239): Decagon/Pentagram and Octagon/Octagram aspect congruences.
+
+   .. picture:: 0239.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149, fol. 0239)
+      :caption: Vectorisatio calibrata (0239.g1.svg): Decagon/Pentagram and Octagon/Octagram aspect congruences.
+
+*Est & peculiaris praerogativa Biquintilis, prae Tridecili & Trioctili, etiamque Quincunce, quod stella Pentagonica, primaria sc. illius figura, aptissimum & Trigonici aemulum habet angulum: quia ut tres anguli Trigoni, sic etiam quinque anguli stellae Pentagonicae, junctim utrinque aequantur duobus rectis, ut sic latera angulos formantia, circuli arcus,*
+
+.. [#f_0239_esiam] *Nota diplomatica (1619, p. 149)*: The 1619 Linz print reads ``esiam`` (misprint with long-s ``ſ`` for ``t`` in ``etiam``); preserved verbatim.
+.. [#f_0239_pentagonica] *Nota diplomatica (1619, p. 149)*: The 1619 Linz print reads ``omnia latera Pentagonica sectæ`` (without the ``æ`` ligature on ``Pentagonica``, for ``Pentagonicae sectae``); preserved verbatim.
+.. [#f_0239_m1] *Marginalis (1619, p. 149)*: ⚼ (Kepler's custom cast Trioctilis/Sesquadrus aspect glyph printed in the right margin beside ``quæ planè nihil attinet lineas Octogonicas.``).

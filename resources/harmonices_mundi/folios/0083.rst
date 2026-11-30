@@ -1,0 +1,25 @@
+:folio: 0083
+:page: 59
+:signature: H1r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_25
+:title: Liber II Prop. XXV — Cosmic Elements & Polyhedral Hypothesis (p. 59)
+:language: la
+:kind: body
+:status: ok
+
+*drilaterum dividens corpus figurae in duo aequalia, sicut globum a duobus polis suspensum dividit maximus circulus: haec est quaedam imago mobilitatis, uti aër est elementorum mobilissimum & celeritate & varietate plagarum.* [#f_p59_octaedron]_
+
+*In Tetrahedro paucitas planorum signare videtur siccitatem ignis,* [#f_p59_tetraedron]_ *cum definitio sit siccorum, suis contineri terminis; in Icosaëdro vicissim multitudo planorum signare videtur humiditatem aquae,* [#f_p59_icosiedron]_ *cum definiatur humiditas, alienis contineri terminis: est quippe paucitas, propriorum, multitudo, adscitorum & alienorum indicium. Et aliter etiam, Trigonus planus, est Tetrahedri proprius, quia tota Tetraëdrica figura est trigonus solidus: idem vero Trigonus, est Icosaëdri non proprius, sed mutuatitius, quia Icosaëdri soliditas, Pentagoni similis est, non Trigoni. Rursum in Tetraëdri acumine ab una basi surgente, vis Ignis penetrativa & divisoria videtur adumbrata esse, in Icosaëdri obtuso & quinquelineari angulo, vis impletoria humorum, hoc est vis humectandi; in Tetraëdri parvitate & macilentia, natura ignis; in Icosaedri mole globiformi, natura aquae, & quaedam velut figura guttae: in Tetraedro plurimum est superficiei, minimum corporis; in Icosaedro moles corporea multo major quam superficies: quemadmodum in Igne forma praecellit, in Aqua materia.*
+
+*Dodecaedron vero relinquitur corpori coelesti, habens eundem planorum numerum, quem Zodiacus coelestis signorum; demonstraturque reliquarum figurarum capacissima: quemadmodum & coelum capit omnia.* [#f_p59_dodecaedron]_
+
+*Haec Analogia etsi plausibilis est, non quidem* :person:`Aristoteli <aristotle>` *(qui cum creatum esse Mundum negaret, vim in figuris quantitativis Archetypalem agnoscere non potuit, quippe quae sine Architecto nulla illis inest ad faciendum aliquid corporeum) sed mihi, Christianisque omnibus, qui fide tenemus, Mundum, cum antea non esset, a Deo creatum esse, in pondere mensura & numero, scilicet Ideis ipsi coaeternis: etsi inquam plausibilis est in genere haec analogia; tamen sic in specie informata, nulla necessitate continetur; & patitur instantias, non tantum ob quarundam proprietatum discrepantiam in eadem analogia; sed etiam ob majorem convenientiam Dodecaedri & Icosiedri cum Igne: denique quia de Elementorum numero & quiete Telluris, disputatio multo major est, quam de harum figurarum numero.*
+
+*Quod si hic substiterunt Pythagorei, non reprehendo in hac parte* :person:`Ramum <ramus>`, *non* :person:`Aristotelem <aristotle>`, *quod hanc analogiam disputationibus convulsam rejecerunt. At ego ante annos viginti quatuor, longe aliter haec quinque corpora in fabrica mundi indagavi; dixique in praeambulo libri I. mihi videri consentaneum, eandem doctrinam etiam veterum fuisse, sed occultatam more sectae. Cum enim habeat Astronomia Copernicana, seu veteris Aristarchi Samii Pythagorici, dispositionem Mundi mobilis talem, ut sint in eo sex Orbes seu curricula, circa corpus solis in centro immobile circumducta, magnisque & inter se inaequalibus intervallis dirempta, Saturni extimi, deinde Iovis, dein Martis, inde Telluris cum Luna, tum Veneris, denique Mercurii intimi: cumque figurarum harum quinque, propria & essentialis sit inscriptio in Sphaericam superficiem cum angulis, & circumscriptio circa sphaericam superficiem cum centris planorum: adeoque cuilibet figurae certum sit intervallum inter suos binos orbes: nihil plausibilius videri potuit, quam sex illorum coelestium orbium*
+
+.. [#f_p59_octaedron] *Marginalis (1619, p. 59)*: 5. Octaedron aeris Symbolum.
+.. [#f_p59_tetraedron] *Marginalis (1619, p. 59)*: 2. Tetraedron ignis symbolum.
+.. [#f_p59_icosiedron] *Marginalis (1619, p. 59)*: 4 Icosiedron Aquae Symbolum.
+.. [#f_p59_dodecaedron] *Marginalis (1619, p. 59)*: 3. Dodecaedron coeli Symbolum.

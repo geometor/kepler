@@ -1,0 +1,30 @@
+Folio 0289 (Page 197, Sig. Bb3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0288.rst``): Page 196 (unsigned verso ``Bb2v``) — closes cleanly ``prodierunt haec itinera.`` with catchword ``Arcus``.
+- **Current Folio** (``0289.rst``): Page 197 (running header ``HARMONICIS LIB. V.   197``, right-margin running chapter mark ``CAP. IV``, printed signature ``Bb 3`` = ``Bb3r``, catchword ``Omni-``). Continues **Liber V, Caput IV**, tabulating the daily eccentric arcs, mean solar distances, and true linear daily paths (*itinera diurna*) of all six planets—observing in the right margin that Saturn travels barely one-seventh as far per day as Mercury, vindicating :person:`Aristotle <aristotle>` (*De Caelo* II)—and then arguing on epistemological and physical grounds (absence of celestial sound; light requires a single physical vantage point for immediate perception/instinct) that cosmic harmonies cannot reside primarily in true linear daily paths.
+- **Following Folio** (``0290.rst``): Page 198 (unsigned verso ``Bb3v``) — opens ``Omnibus igitur in unum conspectum coactis``, turning decisively to apparent daily angular velocities as viewed from the body of the Sun.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at top right: ``CAP. IV``.
+- Right margin, beside the entire *Itinera diurna* table (anchored via ``[#f_0289_m1]_``): ``Ita Saturn⁹ vix ſeptimā partem cōficit, itineris Mercurialis fitque quod Ariſtoteles lib. II. de cœlo rationi consentaneum ceuſuit, ut ſemper is, q̄ Soli propior, majus ſpacium cōficiat, quā qui remotiot : quod in antiqua aſtronomia obtineri non poteſt.`` -> ``Ita Saturnus vix septimam partem conficit, itineris Mercurialis fitque quod Aristoteles lib. II. de coelo rationi consentaneum censuit, ut semper is, qui Soli propior, majus spacium conficiat, quam qui remotior : quod in antiqua astronomia obtineri non potest.`` (Note: 1619 print sets ``ceuſuit`` [turned ``n`` as ``u``] for ``censuit``, and ``remotiot`` [wrong sort ``t`` for ``r``] for ``remotior``; both emended in the marginal text and logged here.)
+
+Graphics & Tables
+-----------------
+
+- **Typeset Planetary Daily-Path Table**: Four-column ruled table at the top of p. 197 showing each planet's Aphelion/Perihelion daily eccentric arc (*Diurni Prim. Sec.*), mean distance (*Intervalla mediocria*), and linear daily path (*Itinera diurna.*); encoded as a ``.. list-table::``. Note that the leftmost column header is left blank in the 1619 print despite the preceding folio's catchword ``Arcus``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Marginal ``Saturn⁹`` -> ``Saturnus``, ``ſeptimā`` -> ``septimam``, ``cōficit`` -> ``conficit``, ``q̄`` -> ``qui``, ``cōficiat`` -> ``conficiat``, ``quā`` -> ``quam``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Aphelij`` -> ``Aphelii``, ``Perihelij`` -> ``Perihelii``, ``Mercurij`` -> ``Mercurii``, ``ijs`` -> ``iis``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``priùs``, ``à``, ``verò``, ``multò``, ``quàm``, ``cùm``, ``ſanè``, ``diligentiùs``, ``cauſâ``).
+  - Preserved Kepler's exact 1619 three-paragraph division below the table (retaining paragraph 3 ``Et sane ... consentaneum videtur.`` as a single continuous block).
+- **Cross-Folio Boundary**: Opens cleanly at the top table (continuing ``prodierunt haec itinera.`` from ``0288.rst``) and closes cleanly at the end of paragraph 3 ``consentaneum videtur.`` (catchword ``Omni-`` introducing ``Omnibus`` on ``0290.rst``).

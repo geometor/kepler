@@ -1,0 +1,39 @@
+Folio 0172 (Page 82, Sig. L1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0171.rst``): Page 81 (sig. ``L1r``, catchword ``in an-``) — ends mid-sentence ``atque sic Altum``.
+- **Current Folio** (``0172.rst``): Page 82 (running header ``82   DE PROPORTIONIBUS``, left margin ``CAP. XVI.``, unsigned verso ``L1v``, catchword ``Artu-``). Completes Section **I.** by contrasting the slow, wide leaps of the *Bassus* with the rapid, fine steps of the *Discantus*, then opens Section **II.** on musical dissonances: first, why dissonances arise only from concinnous (not unharmonizable ``ἀναρμόστῳ``) intervals; second, why semitone dissonances (``15:16`` and its octave compounds ``15:8``, ``15:4``, ``15:2``, ``15:32``, ``15:64``, ``15:1``) sound pleasant because the regular 15-gon (*Quindecangulum / Pentekaedecagonum*) is constructible via triangle and pentagon (Book I), whereas whole-tone dissonances (``8:9``, ``9:10`` and compounds) share the unconstructible nonagon and therefore sound harsh. Ends mid-sentence ``de quibus vide``.
+- **Following Folio** (``0173.rst``): Page 83 (sig. ``L2r``) — opens ``Artusium : oriuntur enim post Tonos``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 10–11 (anchored at ``Dissonantiam ;`` via ``[#f_dissonantiae]_``): ``Diſſonan-tiæ.`` -> ``Dissonantiae.``
+- Left margin, beside lines 19–27 (anchored at ``Secundo`` via ``[#f_artusius]_``): ``Vide Ioan-nis Mariæ Artuſij Bo-nonienſis lib. II. de ar-te compo-nendi, qui totus eſt de diſſo-nantijs.`` -> ``Vide Ioannis Mariae Artusii Bononiensis lib. II. de arte componendi, qui totus est de dissonantiis.``
+- Left margin, beside lines 27–31 (anchored at ``Cum enim`` via ``[#f_pentekaedecagoni]_``): ``Vis Pente-kædecagoni in delectu diſſonan-tiarum.`` -> ``Vis Pentekaedecagoni in delectu dissonantiarum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 26 prints ``ex penitissimis Geometriæ fundamendis`` (voicing slip for ``fundamentis``); preserved verbatim and annotated via ``[#f_fundamendis]_``.
+- **Scan Corrections Against Secondary Draft**:
+  - Line 12 prints ``ἀναρμόϛῳ`` using the 17th-century Greek stigma ligature ``ϛ`` (= ``στ``), giving ``ἀναρμόστῳ`` (*anharmonic / unfitted*, dative singular of ἀνάρμοστος)—correcting the earlier draft's misreading ``ἀναρμόζῳ``.
+  - Lines 41–42 print ``ad-`` / ``misceri`` (``admisceri``), correcting the earlier draft's truncated reading ``misceri``.
+  - Paragraphing verified directly against the 1619 scan: lines 10–47 form a single continuous paragraph under ``II.`` (neither ``Secundò`` on line 19 nor ``Cum enim`` on line 27 begins a new paragraph).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``magnoq;`` -> ``magnoque``, ``eoq;`` / ``eoq́;`` / ``eòq;`` -> ``eoque``, ``supervolitatq;`` -> ``supervolitatque``, ``celeri-q;`` -> ``celerique``, ``minimisq;`` -> ``minimisque``, ``quocunq;`` -> ``quocunque``, ``exq;`` -> ``exque``, ``similibusq;`` -> ``similibusque``.
+  - ``condimentũ`` -> ``condimentum``, ``Dissonantiã`` -> ``Dissonantiam``, ``nõ`` -> ``non``, ``admittũt`` -> ``admittunt``, ``cõflantur`` -> ``conflantur``.
+  - Standard abbreviation ``ſc.`` (*scilicet*) retained as ``sc.`` (line 32); ``cap: I.`` retained as printed (line 26).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``vt`` -> ``ut`` (line 35), ``vsu`` -> ``usu`` (line 41).
+  - ``ſpacij`` -> ``spacii``, ``ejuſdem`` -> ``eiusdem``, ``diſſonantijs`` -> ``dissonantiis``, ``majoribus`` -> ``maioribus``, ``jucunditate`` -> ``iucunditate``, ``conjuncta`` -> ``coniuncta``, ``Hujus`` -> ``Huius``, ``alijs`` -> ``aliis``, marginal ``Artuſij`` -> ``Artusii`` and ``diſſonantijs`` -> ``dissonantiis``.
+  - Latin diacritics stripped (``quòd``, ``Primùm``, ``verò``, ``cùm``, ``nullâ``, ``Secundò``, ``quodammodò``, ``creberrimè``, ``quàm``, ``immediatè``, ``propè``, ``Contrà``, ``omninò``, ``multòque``).

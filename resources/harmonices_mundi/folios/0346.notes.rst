@@ -1,0 +1,35 @@
+Folio 0346 (Page 254, Sig. Ii3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0345.rst``): Page 253 (sig. ``Ii3r``, catchword ``randas``) — breaks mid-word ``ad nume-``.
+- **Current Folio** (``0346.rst``): Page 254 (running header ``254   APPENDIX.``, unsigned verso ``Ii3v``, catchword ``Emen-``). Completes the *Appendix* with a detailed critique of Robert Fludd's two intersecting cosmic pyramids (material pyramid from Earth's great circle to the Empyrean apex, divided in 1:3:5 axial triangle or 1:7:19 volume units; light pyramid from the Trinity at the Empyrean base to the Earth apex), his four degrees of elemental darkness and tripartite subdivisions, and his arbitrary musical intervals; contrasts Fludd's private mental picture (*conceptus suus Mundi*) against Kepler's real astronomical planetary motions (*Mundus ipse*); and closes with ``Atque hic jam etiam Appendicis FINIS esto.``.
+- **Following Folio** (``0347.rst``): Page 255 (sig. ``Ii4r``) — opens ``EMENDANDA IN OPERE.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings & Printer's Slips Preserved & Annotated**:
+  - Line 5 prints ``quòd Elementari`` (for ``quot``); preserved verbatim and annotated via ``[#f_0346_n1]_``.
+  - Line 8 prints ``Empyreo venit unitas, Coelesti tres, Empyreo quinque unitates`` (repeating ``Empyreo`` instead of ``Elementari`` for the five-unit stratum of the axial triangle); preserved verbatim and annotated via ``[#f_0346_n2]_``.
+  - Line 39 prints ``confertàs`` (for ``conferta`` or ``confertae``); preserved verbatim and annotated via ``[#f_0346_n3]_``.
+  - Line 42 prints ``acuratissimâ`` with a single ``c``; preserved verbatim and annotated via ``[#f_0346_n4]_``.
+  - Renaissance ``ſpacij``/``ſpacii``/``ſpacijs`` -> ``spacii``/``spacia``/``spaciis`` preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``-que`` contractions: ``pyramidemq;`` -> ``pyramidemque``, ``quinq;`` -> ``quinque``, ``exq;`` -> ``exque``, ``jamq;`` -> ``jamque``, ``eòq;`` -> ``eoque``, ``ubiq;`` -> ``ubique``, ``eâsq;`` -> ``easque``, ``itaq;`` -> ``itaque``, ``Atq;`` -> ``Atque``.
+  - Standard scholarly abbreviations retained: ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``principijs`` -> ``principiis``, ``ſpacij`` -> ``spacii``, ``ſpacijs`` -> ``spaciis``, ``horarij`` -> ``horarii``, ``proprijs`` -> ``propriis``, ``Myſterijs`` -> ``Mysteriis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, diaeresis in ``aëri`` normalized, and Latin grave/circumflex diacritics (``verißimè``, ``divisâ``, ``quòd``, ``à``, ``quàm``, ``alterâ``, ``contrariâ``, ``cùm``, ``mixturâ``, ``verò``, ``cauſâ``, ``ſanè``, ``verò``, ``ſecundùm``, ``planè``, ``naturâ``, ``quâ``, ``illâ``, ``Aſtronomiâ``, ``omnino``/``omninò``, ``paulò``, ``ipsâ``, ``acuratißimâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``randas`` (healing ``nume-`` from ``0345.rst`` as ``numerandas``) and closes the *Appendix* cleanly with ``FINIS esto.`` (catchword ``Emen-`` leads into ``0347.rst``).

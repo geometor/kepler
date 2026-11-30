@@ -1,0 +1,39 @@
+Folio 0299 (Page 207, Sig. Cc4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0298.rst``): Page 206 (unsigned verso ``Cc3v``) — opens **Liber V, Caput VI** and closes mid-word ``media o-`` with catchword ``mnia``.
+- **Current Folio** (``0299.rst``): Page 207 (running header ``HARMONICIS LIB. V.   207``, right-margin running chapter mark ``CAP. VI`` at line 1, unsigned recto ``Cc4r``, catchword ``nuinus``). Concludes **Liber V, Caput VI** — presenting Kepler's celebrated engraved planetary songs plate (``0299.g1``, clearly positioned inside Caput VI directly after line 2 ``intermedia-`` and before ``rum. Venus fere manet...``), assigning musical modes (Tones I–VIII) to each planet, and bearing Kepler's famous marginal gloss on Earth's semitone song (``Tellus canit MI FA MI ... MIseriam & FAmem obtinere``) — then introduces ``.. unit-break:: harmonices_mundi/liber_v/cap_07`` and opens **Liber V, Caput VII** (*Harmonias universales omnium sex Planetarum, veluti communia Contrapuncta, quadriformia dari.*) with his solemn invocation to the Muse Urania (*Nunc opus, Uranie, sonitu majore*).
+- **Following Folio** (``0300.rst``): Page 208 (unsigned verso ``Cc4v``) — opens mid-word ``nuinus Archetypus fabricae Mundanae`` (healing ``ge-`` / ``nuinus``), calling upon modern polyphonic composers to judge the celestial counterpoint.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 1: ``CAP. VI``.
+- Right margin, beside lines 24–33 (anchored at ``Telluri darem Tertium vel Quartum :`` via ``[#f_0299_m1]_``): ``Tell⁹ canit MI FA MI ut vel ex ſyl-laba conji-cias, in hoc noſtro do-micilio MI-ſeriam & FAmem ob-tinere.`` -> ``Tellus canit MI FA MI ut vel ex syllaba conjicias, in hoc nostro domicilio MIseriam & FAmem obtinere.``
+
+Graphics & Plate Pair
+---------------------
+
+- **Plate Manifest** (``0299.json``): Extracted planetary-melodies woodcut plate ``0299.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0299.g1.svg``, embedded via ``.. container:: kepler-plate-pair`` squarely within **Caput VI** (well before ``CAPUT VII.``).
+  - Top row (4 staves): ``Saturnus`` (bass F-clef: ``G–A–♮–A–G``), ``Jupiter`` (bass F-clef with ``♭``: ``G–A–b–A–G``), ``Mars fere`` (tenor C-clef with ``♭``: ``f–g–a–b–c–b–a–g–f``), ``Terra`` (treble G-clef with ``♭`` on second note: ``g–a♭–g`` = *MI–FA–MI*).
+  - Bottom row (3 staves): ``Venus`` (treble G-clef: unison ``e–e–e``), ``Mercurius`` (alto/soprano C-clef: ascending tenth ``c–d–e–f–g–a–b–c–d–e`` and descending ``c–a–f–c``), ``Hic locum habet etiam ☽`` (treble G-clef: ``g–a–b–c–b–a–g``, the Moon's exact fourth ``3:4``).
+- **Display Drop-Cap ``N``**: Plain 2-line roman initial ``N`` followed by small-cap ``V`` in ``NVnc opus, Vranie`` opening Caput VII.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - ``.. unit-break:: harmonices_mundi/liber_v/cap_07`` inserted directly before ``CAPUT VII.`` (after all of Caput VI including plate ``0299.g1`` and the ``MI FA MI`` marginal note).
+- **Mid-Word Plate Placement Healed for Continuous Reading**:
+  - In the 1619 print, the musical-staves woodblock (``0299.g1``) sits physically between the hyphenated line break ``intermedia-`` (end of line 2) and ``rum.`` (start of line 3). In ``0299.rst``, the word is joined intact as ``intermediarum.`` immediately before ``.. container:: kepler-plate-pair``, with ``Venus fere manet...`` resuming below, matching the English track and eliminating an artificial mid-word split across the figure container.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Marginal ``Tell⁹`` -> ``Tellus``.
+- **Orthographic & Typographic Regularizations**:
+  - Display ``CAPVT VII.`` -> ``CAPUT VII.``, ``NVnc opus, Vranie`` -> ``Nunc opus, Uranie``.
+  - ``ſ`` -> ``s``, ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``potentiâ``, ``à``, ``ferè``, ``ergò``, ``quodammodò``, ``propiùs``, ``hîc``, ``eò``, ``tantùm``, ``ideò``, ``potiſſimùm``, ``verò``, ``promiſcuè``, ``planè``, ``quâ``).
+  - Blackletter ``h`` (B-natural) rendered as ``*♮*`` (``ascendit ad *♮*:``).
+  - Preserved 1619 punctuation ``sed ideo potissimum. quia`` and italic ``*Sexti*:`` verbatim.
+- **Cross-Folio Boundary**: Opens mid-word ``mnia (infinita in potentia)`` (healing ``o-`` from ``0298.rst``) and closes mid-word ``qua ge-`` (catchword ``nuinus``, continuing ``nuinus Archetypus`` on ``0300.rst``).

@@ -1,0 +1,33 @@
+Folio 0344 (Page 252, Sig. Ii2v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0343.rst``): Page 251 (sig. ``Ii2r``, catchword ``Medici``) — closes mid-phrase ``ut D. Roberti de Fluctibus``.
+- **Current Folio** (``0344.rst``): Page 252 (running header ``252   APPENDIX.``, unsigned verso ``Ii2v``, catchword ``varian-``). Compares Kepler's *Harmonices Mundi* with Robert Fludd's (*D. Roberti de Fluctibus* / *Roberti Flud.*) *Utriusque Cosmi Historia* (vol. I *De Macrocosmo*, Frankfurt 1617–1618): surveying the seven books of Fludd's *De Musica Mundana* (practical arts, notation, composition, and instruments vs. Kepler's theoretical/causal inquiry), contrasting Fludd's Hermetic/Paracelsian pictorial enigmas with Kepler's clear lettered mathematical diagrams, and beginning the methodological critique of Fludd's Books II and III.
+- **Following Folio** (``0345.rst``): Page 253 (sig. ``Ii3r``) — opens ``variantem...``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 5–10 (anchored at ``Igitur`` via ``[#f_0344_m1]_``): ``De Muſica Mundana D. Rober-ti Flud. Me-dici Oxo-nienſis.`` -> ``De Musica Mundana D. Roberti Flud. Medici Oxoniensis.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 1 prints ``ab hinc anno`` as two separate words; preserved verbatim.
+  - Marginal note spells the surname ``Flud.`` (with period), whereas p. 251 line 44 Latinizes it as ``de Fluctibus``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``-que`` contractions: ``ejuſq;`` -> ``ejusque``, ``deniq;`` -> ``denique``, ``plerorumq;`` -> ``plerorumque``, ``Adeòq;`` -> ``Adeoque``.
+  - Nasal macrons: ``tractatū`` -> ``tractatum``, ``cōplexus`` -> ``complexus``, ``conſonātiæ`` -> ``consonantiae``, ``demonſtrationes`` -> ``demonstrationes``.
+  - Standard scholarly abbreviations retained: ``D.``, ``lib.``, ``cap:``, ``cap.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``prodiit`` printed ``prodijt``, ``tertij`` -> ``tertii``, ``varijs`` -> ``variis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``verò``, ``certè``, ``expreſsè``, ``naturâ``, ``è``, ``à``, ``quàm``, ``plurimùm``, ``cùm``, ``Adeòque``) normalized.
+- **Cross-Folio Boundary**: Opens ``Medici Oxoniensis,`` (matching catchword ``Medici`` on ``0343.rst``) and breaks mid-clause ``ea confusa (propter`` (catchword ``varian-`` leads into ``0345.rst``).

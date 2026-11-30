@@ -1,0 +1,36 @@
+Folio 0311 (Page 219, Sig. Ee2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0310.rst``): Page 218 (sig. ``Ee1v``, catchword ``jor. Am-``) — ends mid-word ``erit igitur Ma-`` in *XII. Propositio.*
+- **Current Folio** (``0311.rst``): Page 219 (running header ``HARMONICIS LIBER V.   219``, signed ``Ee 2`` = ``Ee2r``, catchword ``XIV. Pro-``). Completes the proof of **XII. Propositio.** (arguing from the ratio of the octahedron's inscribed square) and proves **XIII. Propositio.** (Jupiter and Mars, separated by the Tetrahedron whose sphere ratio is triple, receive ``1:8`` *Trisdiapason* as major harmony and ``5:24`` — minor third plus two octaves — as minor harmony, since ``3^{3/2} ≈ 5.196``, i.e. ``1000:193``, selects ``1000:208`` = ``24:5`` over ``1000:333`` = ``10:3``).
+- **Following Folio** (``0312.rst``): Page 220 (sig. ``Ee2v``) — opens with **XIV. Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside lines 2–3: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- Note: The long marginal note ``Memineris Voces...`` placed on p. 219 in the earlier draft ``cap_09/la.rst`` is actually printed in the left margin of p. 218 (``0310.rst``).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-cap ``I`` opens *XIII. Propositio.*)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Preserved planetary glyphs printed on the 1619 scan: ``inter ♃ & ♂,`` (line 11) and ``aphelius ♂ motus est 1000, erit ♃ major`` (lines 42–43); the earlier draft expanded these to full Latin words.
+  - Line 5 prints ``per VII;`` (authorial/printer reference slip for Prop. ``VIII``); line 27 prints ``omnium minoris`` (for ``minorum``); line 41 prints ``intervallorum`` with no trailing colon before ``sesquialtera``; all preserved verbatim.
+  - Statement of *XIII. Propositio.* opens with Roman capital ``Iovis``; final line of proof prints italic swash ``Jovis``.
+  - All ratios and decimals verified: ``1. 4.``, ``1. 3.``, ``1. 8.``, ``5. 24.``, ``1. 2.``, ``1. 9.``, ``1. 10.``, ``6. 24,``, ``6. 20.``, ``3. 10.``, ``3. 4.``, ``12. 24``, ``1000. & 193``, ``1000,``, ``333.``, ``10. 3.``, ``1000. 333,``, ``24. 5.``, ``1000. 208.``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄portio`` -> ``proportio`` (2x), ``ſup̄are`` -> ``superare``, ``p̄fectum`` -> ``perfectum``, ``p̄pter`` -> ``propter``, ``ſcd̄m`` -> ``secundum``, ``deniq;`` -> ``denique``.
+  - Nasal macrons: ``unũ`` -> ``unum``, ``debebãtur`` -> ``debebantur``, ``omniũ`` -> ``omnium``, ``figuraliũ`` -> ``figuralium``, ``Harmõia`` -> ``Harmonia``, ``cæterarũ`` -> ``caeterarum``, ``ipſarũ`` -> ``ipsarum``, ``intervallorũ`` -> ``intervallorum`` (2x), ``perfectionẽ`` -> ``perfectionem``, ``quãdam`` -> ``quandam``, ``quorũ`` -> ``quorum``, ``convergẽtium`` -> ``convergentium``.
+  - ``-us`` suspension ``⁹``: ``ternari⁹`` -> ``ternarius``, ``ej⁹`` -> ``ejus``, ``negligim⁹`` -> ``negligimus``, ``leviſſim⁹`` -> ``levissimus``, ``grad⁹`` -> ``gradus``, ``apheli⁹`` -> ``aphelius``, ``mot⁹`` -> ``motus``, ``illi⁹`` -> ``illius``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``Ampliùs``, ``verò``, ``ergò``, ``cùm``, ``quòd``, ``quàm``, ``neceſſariò``, ``Trigonicâ``, ``Prætereà``, ``paulò``, ``multò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``*jor. Amplius`` (completing ``Ma-`` from ``0310.rst`` as ``Major.``) and ends cleanly at the end of *XIII. Propositio.* (catchword ``XIV. Pro-``).

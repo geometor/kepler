@@ -1,0 +1,43 @@
+Folio 0347 (Page 255, Sig. Ii4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0346.rst``): Page 254 (sig. ``Ii3v``, catchword ``Emen-``) — closes the *Appendix* with ``Atque hic jam etiam Appendicis FINIS esto.``.
+- **Current Folio** (``0347.rst``): Page 255 (centered page number ``255``, unsigned recto ``Ii4r``, blank verso ``0348``). Prints ``EMENDANDA IN OPERE.``, Kepler's extensive errata and addenda across Books I–V—including the sheet-numbering clarification for Books I–II, copperplate insertion instructions between fols. 52 & 55, two substantive *Quaestiones* (*I* and *II*) clarifying Book III fols. 33–35 on whether consonances have consonant parts or a common measure, a substantial addition on Book IV fol. 153 rejecting harmonic chord-residuum causality for astrological aspects, and targeted numerical/table/glyph corrections through Book V fol. 238—closing with ``Reliqua menda quae in nonnullis exemplaribus occurrent, lector seipso facile corriget.``.
+- **Following Folio** (``0348``): Blank rear flyleaf / verso.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initial ``I``**: Two-line tall Roman display capital ``I`` opening ``INitio scias``; not extracted into ``0347.json``.
+- **Planetary & Aspect Glyphs**:
+  - ``Fol. 147 in margine desint signa``: inserts Kepler's custom Quintilis (72°, five-terminal hooked cross) and Biquintilis (144°, pentagram) glyphs, annotated via ``[#f_0347_signa]_``.
+  - ``♂ Perihelius 38. 1.`` (correcting p. 198's ``3. 81.``) and ``deest signum ☿.`` (for p. 211's *Generis Duri* table) preserved with exact Unicode glyphs.
+- **Stacked Fraction Block**:
+  - ``Fol. 198`` correction prints two stacked horizontal-rule fractions side by side (``c 1. / f 8.`` and ``d 5. / e 24.``); transcribed inline and documented via ``[#f_0347_cyphras]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings & Printer's Slips Preserved & Annotated**:
+  - ``ptoportiones`` (for ``proportiones``, annotated via ``[#f_0347_n1]_``).
+  - ``illatum`` (for ``illarum``, annotated via ``[#f_0347_n2]_``).
+  - ``dissonatiae`` (for ``dissonantiae``, annotated via ``[#f_0347_n3]_``).
+  - ``pro duto`` (for ``pro duro``, annotated via ``[#f_0347_n4]_``).
+  - ``INitio`` (display ``I`` + small-cap ``N``), ``Nota corrigenda``, ``penimam`` / ``penima``, ``desint signa``, ``moven:``, ``insit divin.``, ``diuturni`` (quoting p. 198's table header), ``Mattis``/``Martis`` (p. 204), ``lin; 19.`` (semicolon), and ``Fol: 238. in margine politia.`` preserved verbatim.
+  - ``Fol. 49 scribe h. 79562.`` verified against ``0139.rst`` (p. 49 pitch row ``h.``, fixing ``39562.``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``-que`` contractions: ``quibusq;`` -> ``quibusque``, ``ejuſq;`` -> ``ejusque``.
+  - ``Habet n.`` -> ``Habet enim`` (``Quaestio II``).
+  - Nasal macrons: ``quantū`` -> ``quantum``, ``quodāmodò`` -> ``quodammodo``, ``penimâ`` -> ``penima``, ``tranſverſam`` -> ``transversam``, ``Diagrama`` -> ``Diagramma`` (``Diagram̄a``), ``p̄`` -> ``pro``.
+  - Standard scholarly abbreviations retained: ``Lib:``, ``lib.``, ``Fol.``, ``Fol:``, ``fol.``, ``Pag.``, ``lin.``, ``lin:``, ``l.``, ``antepenult:``, ``penult:``, ``ultim.``, ``ult:``, ``consectar.``, ``consect.``, ``Consec.``, ``Diagr.``, ``Prop:``, ``Prop.``, ``Propos:``, ``unit:``, ``com.``, ``moven:``, ``divin.``, ``rect.``, ``Aphel:``, ``&c.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``conſonantijs`` -> ``consonantiis``, ``ſpacijs`` -> ``spaciis``, ``Mercurij`` -> ``Mercurii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``ultimò``, ``ſpacio``, ``verò``, ``primò``, ``quòd``, ``mutuò``, ``penimâ``, ``è``, ``à``, ``multò``, ``facilè``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at ``EMENDANDA IN OPERE.`` (matching catchword ``Emen-`` on ``0346.rst``) and concludes the printed volume of *Harmonices Mundi* (1619).

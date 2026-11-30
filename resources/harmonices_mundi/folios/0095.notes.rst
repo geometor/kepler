@@ -1,0 +1,40 @@
+Folio 0095 (Liber III, Page 5, Sig. A3r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0094.rst``): Liber III, Page 4 (sig. ``A2v``, catchword ``Vel``), ending ``ut notum ex geometricis.``
+- **Current Folio** (``0095.rst``): Liber III, Page 5 (running header ``HARMONICIS LIB. III.   5``, signed ``A 3``, catchword ``(compo-``). Continues the *Excursus de Tetracty Pythagorico*: gives Kepler's second interpretation of the Tetractys (``1, 2, 3, 4``, summing to ``10`` and yielding the four Pythagorean consonances), then begins an extended italicized quotation from Joachim Camerarius's Greek commentary on the *Golden Verses of Pythagoras* concerning the Decad, the riddle *Imparia esse Paria*, and the great Tetractys of ``36`` (triangular base ``8``, square ``6 x 6``, oblongs ``4 x 9`` and ``3 x 12``, and ``6 + 8 + 9 + 12 = 35``).
+- **Following Folio** (``0096.rst``): Liber III, Page 6 (sig. ``A3v``) — opens ``*(compositum scilicet...``, continuing ``primum perfectum*`` across the page boundary.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 7–10 (anchored at ``10.`` via ``[#f_tetractys_10]_``): Typeset 4-row triangular array of ``10`` units (``1`` / ``1 1`` / ``1 1 1`` / ``1 1 1 1``).
+- Right margin, beside lines 22–43 (anchored at ``Numeri 36.`` via ``[#f_fig_36]_``): Four stacked typeset figurate arrays of ``36`` units:
+  1. 8-row triangular array (rows of 1 through 8 ``1``s = ``36``).
+  2. ``6 x 6`` square array of ``1``s (= ``36``).
+  3. Side-by-side oblong rectangles separated by a vertical rule: ``4 x 9`` on the left and ``3 x 12`` on the right (the final 3 rows of the ``3 x 12`` array extend into the bottom margin beside the catchword).
+  (Note: faint grey numerals visible in the upper-right margin beside lines 1–7 are ink show-through from the ``4 x 9`` array on page 6 verso.)
+
+Graphics & Ornaments
+--------------------
+
+- None. (All marginal figurate arrays are set in movable numerals ``1`` with a printer's rule between the two oblong rectangles.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 8 prints ``in quarto unitatas:`` (compositor's slip for ``unitates``); preserved verbatim and annotated via ``[#f_unitatas]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Numerorū`` -> ``Numerorum``, ``quā`` -> ``quam``, ``perfectū`` -> ``perfectum``.
+  - ``eſtq;`` -> ``estque``, ``ejuſq;`` -> ``eiusque`` (twice), ``uſq;`` -> ``usque``, ``undiquaq;`` -> ``undiquaque``, ``Itaq;`` -> ``Itaque``, ``utrinq;`` -> ``utrinque``, ``Deniq;`` -> ``Denique``, ``habetq;`` -> ``habetque``.
+  - ``quadrat⁹`` -> ``quadratus``.
+  - Standard abbreviation ``sc.`` (*scilicet*) preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``jam`` -> ``iam``, ``cujus`` -> ``cuius``, ``commentarijs`` -> ``commentariis``, ``quinarij`` -> ``quinarii``, ``ejusque`` -> ``eiusque``, ``hujus`` -> ``huius``, ``Numerj`` -> ``Numeri``, ``numerj`` -> ``numeri``, ``conjectis`` -> ``coniectis``, ``cuj`` -> ``cui``); vocalic ``v`` -> ``u`` (``vnus`` -> ``unus``, ``vnitate`` -> ``unitate``, ``vt`` -> ``ut``, ``vndiquaq;`` -> ``undiquaque``, ``vnam`` -> ``unam``, ``vnitas`` -> ``unitas``, ``vtrinq;`` -> ``utrinque``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized; grave/circumflex accents stripped (``verò``, ``Harmoniâ``, ``paulò``, ``rectiùs``, ``Primùm``, ``quòd``, ``pàri``, ``à``, ``maximè``, ``secundùm``).
+  - Authentic 1619 spelling ``Tetractyis`` (line 30) and ``Ioachimus`` preserved verbatim.
+- **Cross-Folio Continuity**: Ends mid-sentence inside the italicized Camerarius quotation at ``primum perfectum*`` (catchword ``(compo-``), joining ``*(compositum scilicet`` on ``0096.rst``.

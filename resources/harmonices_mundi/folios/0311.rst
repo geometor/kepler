@@ -1,0 +1,20 @@
+:folio: 0311
+:page: 219
+:signature: Ee2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 219)
+:language: la
+:kind: body
+:status: ok
+
+*jor. Amplius 1. 4. sic est cognata Octaedrico quadrangulo, cujus orbium proportio est Semidupla : sicut 1. 3. est cognata Cubo, ut cujus orbium proportio est Semitripla. Sicut enim 1. 3. est multiplex Semitriplae, ejus scilicet dupla ; sic etiam hic 1. 4. est multiplex Semiduplae, ejus scilicet bis dupla, hoc est quadrupla. Quare si 1. 3. debuit fieri major Harmonia Cubi, per VII; debet igitur etiam 1. 4. fieri major Harmonia Octaedri sui.*
+
+**XIII. Propositio.**
+
+Iovis & Martis extremis motibus debebantur Harmoniae, Major quidem 1. 8. Trisdiapason circiter , Minor vero 5. 24. Tertia minor supra Disdiapason.
+
+*Nam quia Cubus sortitus est 1. 2. & 1. 3. proportio vero orbium Tetraedri, quod est situm inter ♃ & ♂, nominata Tripla, est dupla proportionis orbium Cubi, nominatae Semitriplae : ergo conveniens erat, ut etiam Tetraedro accommodarentur proportiones motuum, duplae proportionum cubicarum. Sunt autem ipsarum quidem 1. 2. & 1. 3. duplae, Proportiones hae, 1. 4. & 1. 9. At 1. 9. non est Harmonica, & 1. 4. jam est absumpta in Octaedron. Vicinae igitur Harmoniae his proportionibus fuerunt sumendae, per Ax. I, Sunt vero primum ipsi 1. 9. vicinae, minor 1. 8. & major 1. 10. Inter has delectum facit cognatio cum Tetraedro, cui nihil est commune cum Pentagono, cum 1. 10. sit sectae pentagonicae : major vero Tetraedro cognatio est cum 1. 8. multis nominibus, quae require ex Cap. II. Amplius pro 1. 8. facit & hoc, quod quemadmodum 1. 3. est major Cubi, & 1. 4. major Octaedri, quia sunt proportionum inter orbes figurales, multiplices ; sic etiam 1. 8 fieri debuit major Tetraedri ; quia ut hujus corpus est inscripti sibi Octaedri duplum, ut dictum Cap. I: sic etiam proportionis hujus Tetraedricae terminus 8. est Octaedricae proportionis termini 4. duplus. Amplius sicut 1. 2. minor Cubi, est unum Diapason; & 1. 4 major Octaedri, est duo Diapason; sic jam 1. 8. major Tetraedri debuit fieri tria Diapason. Plura autem Diapason debebantur huic quam illis, quia cum Harmonia minor Tetraedrica necessario sit omnium minoris in caeteris figuris, maxima (quippe & orbium Tetraedricorum proportio est omnium figuralium maxima): Harmonia etiam major Tetraedrica debuit majores caeterarum superare numero ipsarum Diapason. Habet denique ternarius intervallorum Diapason familiaritatem cum Trigonica specie Tetraedri, habet perfectionem quandam, secundum illud, Omne trinum perfectum; cum etiam Octonarius, ejus terminus, sit primus Cubicorum numerorum quantitatis perfectae, trium sc. dimensionum.*
+
+*II. Ipsi 1. 4. seu 6. 24, vicinae sunt Harmoniae, major quidem 5. 24. minor vero 6. 20. seu 3. 10. Rursum autem 3. 10. est sectae Pentagonicae, cui cum Tetraedro nihil commune est. At 5. 24, propter numeros 3. 4. (quorum soboles sunt numeri 12. 24) familiaritatem habet cum Tetraedro. Nam alteros terminos minores, sc. 5. & 3. hic negligimus: quia eorum levissimus cognationis gradus est cum figuris, ut videre est cap. II. Praeterea orbium Tetraedri proportio Tripla est: tanta vero debet esse & convergentium intervallorum proportio circiter : per Ax. II. Atqui per cap. III. proportio motuum convergentium appropinquat eversae sesquialterae intervallorum sesquialtera vero Triplae, est inter 1000. & 193 circiter. Qualium igitur aphelius ♂ motus est 1000, erit ♃ major quam 193 paulo, minor quam 333. tertia illius pars, multo : Non igitur Harmonia 10. 3. hoc est 1000. 333, sed Harmonia 24. 5. hoc est 1000. 208. locum habet inter convergentes Jovis & Martis.*

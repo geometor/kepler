@@ -1,0 +1,34 @@
+:folio: 0071
+:page: 55
+:signature: G3r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/figura_aa
+:title: Liber II Figure Aa–Bb & Prop. XX (p. 55)
+:language: la
+:kind: body
+:status: ok
+
+*loca occupant singulae copulae ex binis Decagonis inter se commissis, quas mediat Decagonus unus: In quarta stant rursum integri Decagoni in angulis, mediantque binos angulos bini Decagoni, dispositi aequalibus intervallis: In quinta stant stellae cum singulis extremis radiis in singulis angulis, implent vero lineas bini Decagoni integri, & in medio, binae commissurae Decagonorum. Et sic consequenter, unaquaelibet forma quinquangula fert novi aliquid. Structura est laboriosissima & artificiosissima, visenda ad eandem literam Aa.*
+
+*Huc etiam refer stellam Decangulam, in cujus cavum angulum congruit angulus Pentagoni; & vicissim radii bini Trideciles, cum binis Pentagonicis congruunt & implent locum solidum. Haec forma recipit inaequales Pentagonos: & licet sit continuabilis, recipit tamen in medium vacuos Decagonos hiulcos. Forma est visenda litera Bb.*
+
+*Pentagonus unus in ternorum planorum copulam assumi non potest, nam ejus angulus habet sex quintas unius recti, per XXXIII. Lib: I. ergo angulis duobus reliquis relinquerentur 14 quintae, cuilibet 7 quintae; qualem nulla figura habet. Nec sumi possunt Hexagoni duo: nam residuum est etiam Hexagoni angulus & fit forma superius relata, cum nos hic quaeramus structuras ex duabus speciebus, non ex unicae speciei figuris. Per sequentes plurilateras figuras, quarum angulus major est Hexagonico, subtractis duobus angulis a 4 rectis, relinquitur pro reliquo minus, quam habet Hexagonicus: uno vero subtracto, minus relinquitur pro duobus reliquis, quam habent duo Hexagonici. Atqui de iis figuris, quae pauciores & minores habent angulos, quam Hexagonus, jam antea transactum nobis est, quae & quot esse possint, quando terni sternunt planitiem.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_20
+
+**XX. PROPOSITIO.**
+
+Ex planis angulis trium specierum, locus planus congrue impletur quater.
+
+*Hic non tolerantur tres pluresve trigonici; faciunt enim tres anguli Trigonici duos rectos; relinquitur minus, quam facit summa minimorum post illos, Tetragonici sc. & Pentagonici. Ob id neque duobus Trigonicis sociandi duo Tetragonici, aut majores, quia non relinqueretur satis spacii pro angulo figurae tertiae speciei.*
+
+*1\. Ergo si Trigonici sint duo, & Tetragonicus unus; sociabitur illis Dodecagonicus; non tamen continuatur Forma: vide literis Cc. Dd. Ee, tres formas, omnes ad primum casum pertinentes.*
+
+*Huc etiam stella Dodecagonica referatur, ut supra. Nam quatuor Trigonici, unus Tetragonicus & unus stellae radius implebunt locum. Ecce formas Ff. Gg. Hh.*
+
+*Trigonicis duobus si Pentagonicus unus jungatur, residuum erit incongruum, 32 decimae quintae; nullus enim angulus habet 16 decimas quintas. Sin unus addatur Hexagonicus trigonicis duobus; residuus etiam Hexagonicus erit, & forma erit una ex superioribus. Non poterunt igitur porro esse bini Trigoni.*
+
+*Ergo si sit Trigonicus unus, ei tres Tetragoni non addentur, nimium enim conflatur: nec spacii satis angulo tertiae speciei relinquitur.*
+
+*2\. Addantur uni Trigonico duo Tetragonici; in residuum ad quatuor rectos*

@@ -1,0 +1,34 @@
+Folio 0090 (Page 66, Sig. H4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0089.rst``): Page 65 (Sig. ``H4r``) — ends the first part of *XXIX. Consectarium* at ``imperfecte congruit.`` (catchword ``Quòd``).
+- **Current Folio** (``0090.rst``): Page 66 (running header ``66   De Figurarum Harmon:``, unsigned final verso ``H4v``, catchword ``JOH:`` anticipating the Book III title page ``IOHANNIS KEPPLERI HARMONICES MUNDI LIBER III.`` on ``0091.png``). Completes **XXIX. Consectarium** (re-ranking the 12 figures for planar congruence alone, classifying the incongruent figures—15-gon, 16-gon and larger powers of two, and the non-constructible heptagon class—and pointing ahead to Book IV's selection of astrological aspects), then splits via ``.. unit-break:: harmonices_mundi/liber_ii/consectarium_30`` into **XXX. Consectarium** (the fivefold comparison establishing the true distinction in scope and rank between Book I's *demonstratio* and Book II's *congruentia*, pointing ahead to Book III's origin and use of the musical semitone), followed by the centered colophon ``FINIS LIBRI II.`` and Johann Planck's historic printer's note explaining why Book III restarts signatures and page numbering at ``A`` / p. 1.
+- **Following Folio** (``0091.rst``): Liber III Title Page (restarted pagination p. 1, Sig. ``A1r``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/consectarium_29`` (matching ``structure_map.json`` and completing *XXIX. Consectarium* from ``0089.rst``).
+  - ``.. unit-break:: harmonices_mundi/liber_ii/consectarium_30`` before ``XXX. CONSECTARIUM.`` (carrying through ``FINIS LIBRI II.`` and the printer's colophon note).
+- **Newly Recovered Primary Text**:
+  - None of folio ``0090`` (p. 66) was captured in the earlier Liber II draft (which stopped mid-way through *XXIX. Consectarium* at the bottom of p. 65). Both the three concluding paragraphs of *XXIX. Consectarium* and the entirety of *XXX. Consectarium*, ``FINIS LIBRI II.``, and the printer's pagination note are here transcribed freshly from the 300-DPI 1619 Linz scan.
+- **1619 Readings Preserved**:
+  - Paragraph 2 prints ``per XXIII.`` (Kepler's cross-reference to the odd-sided solid-angle proposition rather than planar Prop. XVII cited on p. 56; preserved verbatim from 1619).
+  - Paragraph 3 prints ``in quarto spurio`` (masculine/neuter dative referring to the fourth, spurious 15-gon class, in contrast to feminine ``classibus``); preserved verbatim.
+  - Consectarium XXX preserves ``Hekkaedecagonus`` (16-gon, printed ``Hekkædecagonus``) and ``Pentekaedecagono`` (15-gon, printed ``Pentekædecagono``), as well as Kepler's unpunctuated series ``Octogonum, Decagonum Dodecagonum,``.
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 2: ``undiq;`` → ``undique``.
+  - Consectarium XXX: ``utriusq;`` → ``utriusque``.
+- **1619 Orthography & Typography**:
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``alijs`` → ``aliis`` [3×], ``semitonij`` → ``semitonii``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, two-line display capital (``EX`` → ``Ex``), and stripped early-modern grave/circumflex diacritics (``Quòd``, ``planè``, ``longè``, ``causâ``, ``suâ``, ``quàm``, ``verò``).
+  - Printer's colophon note (set in small upright Roman below ``FINIS LIBRI II.``) rendered in italic to distinguish editorial/printer's colophon apparatus from Kepler's theorem statement.
+- **Cross-Folio Continuity**: Opens with ``*Quod si solam consideremus Planitiem`` (matching catchword ``Quòd`` on p. 65) and terminates *Liber II* cleanly (catchword ``JOH:`` pointing to the Liber III title page on ``0091``).

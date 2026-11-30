@@ -1,0 +1,39 @@
+Folio 0187 (Page 97, Sig. N1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0186.rst``): Page 96 (sig. ``M4v``, catchword ``rem``) — ends with the cross-page dittography ``ad rem tamen, cuius imagine conscelerata ad``.
+- **Current Folio** (``0187.rst``): Page 97 (running header ``HARMONICIS. LIB. III.   97``, right margin ``POLITICA.``, printed signature ``N`` = ``N1r``, catchword ``4. Evi-``). Completes Section **XIX.** on intent vs. outcome and public deterrence, presents Section **XX.** (*Lex suffragiorum* — counting vs. weighing votes in the Roman Senate), and launches Section **XXI.** (*Commutativa iustitia* — reviewing Bodin's critique of :person:`Aristotle <aristotle>` across subcases ``1.`` public scandal, ``2.`` insolvent debtors and *Creditores*, and ``3.`` quadruple/quintuple *Restitutio furti*).
+- **Following Folio** (``0188.rst``): Page 98 (sig. ``N1v``) — opens ``4. Evidentior est harmonica ratio in pensatione damnorum``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 20–21 (anchored at ``suffragiorum,`` via ``[#f_lex_suffragiorum]_``): ``Lex ſuffra-giorum.`` -> ``Lex suffragiorum.``
+- Right margin, beside lines 27–28 (anchored at ``Arithmeticam aequalitatem.`` via ``[#f_commutativa_iustitia]_``): ``Commuta-tiva juſtitia`` -> ``Commutativa iustitia``
+- Right margin, beside line 34 (anchored at ``distribuuntur,`` via ``[#f_creditores]_``): ``Creditores.``
+- Right margin, beside lines 44–45 (anchored at ``sapit ;`` via ``[#f_restitutio_furti]_``): ``Reſtitutio furti:`` -> ``Restitutio furti:``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Page Dittography (Continued from p. 96)**:
+  - Line 1 begins ``rem tamen, cujus imagine consceleratâ poterat absterreri, non venit :``, repeating ``rem tamen, cuius imagine conscelerata`` from p. 96 line 47 (see ``0186.notes.rst``); preserved verbatim.
+- **Scan Correction Against Secondary Draft**:
+  - Line 2 prints ``hic geometricam æqualitatem observat`` (``aequalitatem``, NOT ``aequitatem`` as silently altered in the earlier draft); preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``trãsverſum`` -> ``transversum`` (line 6), ``viatorẽ`` -> ``viatorem`` (line 8), ``modicũ`` -> ``modicum`` (line 10), ``quidẽ`` -> ``quidem`` (line 11), ``philosophi-cãm`` -> ``philosophicam`` (lines 11–12, redundant tilde over ``a``), ``nõ`` -> ``non`` (line 24).
+  - Standard abbreviation ``ap.`` (*apud*, line 22) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` and e-caudata ``ę`` (`magnę prędę`, line 8) -> ``ae``/``oe``, ``Vt`` -> ``Ut`` (line 28).
+  - ``cujus`` -> ``cuius``, ``judicem`` / ``judicio`` -> ``iudicem`` / ``iudicio``, ``justitia`` -> ``iustitia``, ``injuriæ`` -> ``iniuriae`` (note ``iis``, ``eius``, ``cuiusque`` are already printed with ``i``).
+  - Preserved Keplerian spelling ``precium`` (line 47).
+  - Latin diacritics stripped (``consceleratâ``, ``contrà``, ``graviùs``, ``quàm``, ``cùm``, ``verò``, ``publicè``, ``omnimodâ``, ``illâ``, ``à``, ``vulgò``, ``geometricè``, ``hîc``, ``arithmeticâ``, ``suâ``, ``agricolâ``, ``Geometricâ``, ``dummodò``, ``merè``, ``geometricâ``, ``rectèque``, ``harmonicâ``, ``quòd``).
+  - Tagged all three occurrences of ``Aristoteles`` with ``:person:`Aristoteles <aristotle>```.

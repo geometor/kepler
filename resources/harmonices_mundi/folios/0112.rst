@@ -1,0 +1,29 @@
+:folio: 0112
+:page: 22
+:signature: C3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_02
+:title: Liber III cap_02 (p. 22)
+:language: la
+:kind: body
+:status: ok
+
+CAPUT II. De sectione Harmonica Chordae.
+========================================
+
+Hactenus Originem docuimus Harmonicarum proportionum, eamque duplicem, unam immediatam a figuris demonstrabilibus, iisdemque & congruis; alteram mediante proportione dupla, qua nititur consonantiarum identitas. Cum autem infinitae sint harmonicae proportiones, eaeque quoad nostram cognitionem adhuc rudes impolitae inconspicuae & innominatae, & coacervatae seu disiectae potius, ut aliqua rudium lapidum lignorumque copia; sequitur ut progrediamur ad eas poliendas, ad nomina ipsis indenda, denique ad pulcherrimum aedificium Systematis Harmonici, seu scalae Musicae ex iis extruendum: cuius constitutio non est arbitraria, ut quis cogitare possit, non inventum humanum tale quod mutari etiam possit, sed Ratio nobilissima, Naturalissimaque, adeo, ut Deus ipse Creator illam expresserit in contemperatione motuum coelestium. Coagmentantur autem Proportiones Harmonicae in unum Systema, per sectiones chordae harmonicas; quae quot sint numero, id hoc capite perquirendum erit.
+
+**DEFINITIO.**
+
+Cum tota chorda secatur in partes tales, quae & inter se, & cum tota singulae consonant: sectio Harmonica nobis dicetur. Medium vero sectionis huius, Musice (id est consone) proportionatae, est partium duarum aequalium una; vel si inaequales, earum Maior: extrema [#f_0112_m1]_ proportionis consonae sunt, Pars reliqua vel minor, & Chorda tota.
+
+*Observet Geometra Analogiam proportionis divinae, seu secundum Extrema & Medium: in qua Tota habet eandem proportionem ad partem Maiorem, quam & Maior habet ad Minorem. Quod enim in hac sectione Geometrica est Proportio eadem: id in nostra sectione Musica est Qualitas eadem, quae Consonantia, Concordantia, Congruentia, Harmonia dicitur. Cave tamen subsumpseris Consonantiam specie eandem, sicut illic Proportio est unica.*
+
+*Veteres huius sectionis non meminerunt hoc sensu, quia veras Consonantiarum causas nesciverunt: de ipsorum vero sectione chordae, agemus inferius.*
+
+**PROPOSITIO IX.**
+
+Sectio chordae in partes duas aequales, est Harmonica.
+
+.. [#f_0112_m1] *Schema marginale Kepleri (1619, Liber III p. 22)*: ``3. Tota`` | ``2. Pars Maior.`` (``Med:``) | ``1. Pars Minor.`` — with ``3. Tota`` and ``1. Pars Minor.`` braced below as ``Extrema``.

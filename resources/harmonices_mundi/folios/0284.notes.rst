@@ -1,0 +1,32 @@
+Folio 0284 (Page 192, Sig. Aa4v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0283.rst``): Page 191 (sig. ``Aa4r``, catchword ``est mi-``) — begins the proof of **Caput III, Proposition XIII**, ending mid-sentence ``Et CG ad DH, cum AE ad BF``.
+- **Current Folio** (``0284.rst``): Page 192 (running header ``192   DE MOTIBUS PLANETARUM``, unsigned verso ``Aa4v``, catchword ``quan-``). **Important Unit Boundary Verification**: Caput III does **not** end on p. 191 (``0283``); its final four paragraphs (lines 1–27, carrying left-margin rubric ``CAP. III.``) occupy the upper two-thirds of p. 192 — completing the general proof and worked numerical verification (``4, 5, 8, 9`` -> ``5400, 3456, 2025, 1600``) of **Proposition XIII** and its corollary on diverging extreme motions. Consequently ``0284.rst`` opens in ``harmonices_mundi/liber_v/cap_03_prop_08`` and places ``.. unit-break:: harmonices_mundi/liber_v/cap_04`` directly before **CAPUT IV** (*Quibus in rebus ad motus Planetarum pertinentibus, expressae sint a Creatore proportiones Harmonicae, & quomodo?*), which enumerates the five distinct planetary quantities (1. distances from the Sun, 2. periodic times, 3. daily eccentric arcs, 4. daily delays, 5. heliocentric apparent daily arcs).
+- **Following Folio** (``0285.rst``): Page 193 (sig. ``Bb1r``) — continues mid-sentence ``quando conversione facta`` (Caput IV), introduces the sixth quantity (true daily linear journeys), and prints the table of planetary periodic times and mean daily motions.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. III.`` (not anchored as footnote; confirms that the top of p. 192 belongs to Chapter III).
+
+Graphics & Ornaments
+--------------------
+
+- **Plain Large Initial ``I``**: Two-line-tall unornamented Roman capital ``I`` opening ``IGitur`` at the start of Caput IV.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan & ``cap_04/la.rst``**:
+  - Paragraph 3 preserves Kepler's term ``sesquipla`` (line 17, here equivalent to ``sesquialtera``) verbatim.
+  - Caput IV item ``3. Arcus eccentrici diurni.`` terminates with a period in 1619 (existing ``cap_04/la.rst`` set a comma).
+  - Caput IV line 5 prints tightly set ``arcusdiurni``; normalized to ``arcus diurni``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 12: ``defect⁹`` -> ``defectus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT`` -> ``CAPUT``, ``IGitur`` -> ``Igitur``; long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Aphelij`` -> ``Aphelii``, ``medij`` -> ``medii``, ``proprijs`` -> ``propriis``, ``ijs`` -> ``iis``, ``medijs`` -> ``mediis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Ergò``, ``verùm``, ``verò``, ``planè``, ``è``, ``ultrà``, ``quàm``, ``ideò``, ``tantò``, ``quantò``, ``multò``, ``ſeſquialterâ``, ``cùm``, ``à``, ``quomodò``, ``plurimùm``, ``minimùm``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence from ``0283.rst`` (``est minus dimidio``) to conclude Caput III, transitions to Caput IV via ``.. unit-break:: harmonices_mundi/liber_v/cap_04``, and ends mid-sentence ``minimum vero in extremitatibus,`` (catchword ``quan-``, continuing on ``0285.rst``: ``quando conversione facta``).

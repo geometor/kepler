@@ -1,0 +1,20 @@
+{
+  "folio": "0052",
+  "section": "liber_i_prop_45",
+  "title": "Harmonices Mundi — liber_i/prop_45 (fol. 0052)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0052.g1.png",
+      "svg_file": "0052.g1.svg",
+      "bbox": [
+        352,
+        672,
+        487,
+        494
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 34, fol. 0052): Inscribed polygons and non-constructible star chords."
+    }
+  ]
+}

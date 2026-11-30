@@ -1,0 +1,45 @@
+:folio: 0205
+:page: 115
+:signature: P2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 115)
+:language: la
+:kind: body
+:status: ok
+
+*de veniat rationibus (seu definitionibus) illa tanta certitudo, tantaque accuratio?
+Erit enim aut a sensilibus, aut ab ipsa anima, At impossibile, a sensilibus; multo
+namque major subtilitas & exactio inest Rationibus istis? Ab anima igitur, quae
+imperfectis perfectionem, minime accuratis, subtilitatem illam accuratam conciliet.*
+
+*Dic enim ubi inter sensilia inveniatur natura impartibilis (puncti) &
+latitudine carens, (ut linea) & profunditate, (ut superficies) aut ubi
+aequalitas linearum ex Centro, aut ubi Proportiones semper constantes laterum
+(materia mei libri I.) aut ubi angulorum rectitudines? Non equidem video,
+ut sunt commixta & confusa inter se omnia partibilia, nihil sincerum, ni-
+hil a contrario suo purum, omnia partibilia, & quae locis dissita, & quae unita.*
+*Quomodo igitur immobilibus ipsam durabilem essentiam ex mobilibus, aliasque
+aliter habentibus conciliabimus? Quicquid enim subsistentiam suam habet a
+motis essentiis; habere eam mutabilem concedunt ipsi. Et quomodo accuratis &
+certis speciebus a non accuratis impetrabimus accuratiam suam? Omne namque,
+quod causa est notionis semper mutabilis, ipsum multo magis est tale. Suppo-
+nendum ergo erit, Animam ipsam genitricem esse Mathematicarum specierum & Rationum.*
+*Atqui si illa* [#f_0205_vera_essentia]_ *continens in se, ut prima exempla seu Paradigmata, secundum essentiam ipsa subsistere facit, ut ita sint generationes* (Christianus subaudit, creatio rerum sensilium) *nihil aliud, quam propagationes specierum, quae in illa prius inerant* (rationes creandorum corporum mathematicas, Deo coaeternas fuisse, Deumque Animam & Mentem esse super excellenter; Animas vero humanas esse Dei creatoris imaniges, [#f_0205_imaniges]_ etiam in essentialibus suo modo, id sciunt Christiani) *tunc* :person:`Platoni <plato>` *consentiemus, haec dicentes, & vera Essentia Mathematum nobis inventa erit.*
+*Atqui si illa* [#f_0205_vera_essentia]_ *continens in se, ut prima exempla seu Paradigmata, secundum essentiam ipsa subsistere facit,*
+*ut ita sint generationes* (Christianus subaudit, creatio rerum sensilium) *nihil aliud, quam propagationes specierum, quae in illa prius inerant*
+(rationes creandorum corporum mathematicas, Deo coaeternas fuisse, Deumque Animam & Mentem esse super excellenter; Animas vero humanas esse Dei creatoris imaniges, [#f_0205_imaniges]_ etiam in essentialibus suo modo, id sciunt Christiani) *tunc* :person:`Platoni <plato>` *consentiemus, haec dicentes, & vera Essentia Mathematum nobis inventa erit.*
+*Sin autem Anima, cum non haberet, nec prius alicunde accepisset Rationes Mathematicas* (si cum non fuissent ipsi concreatae) *nihilominus admirabilem hunc ornatum immateriatum texit, pulcherrimam hanc speculationem enititur;*
+*quomodo ergo discernet sic genita, sintne subsistentia & constantia* (μόνιμα non γόνιμα lego) *an in ventos evanida, & spectra potius quam vera? Quibus normis usa veritatem eorum metietur?*
+*Imo quomodo, cum essentiam eorum non haberet, gignit tantam varietatem rationum? Nam hoc pacto fortuitam illorum subsistentiam faciemus, necque ad ullum scopum vel terminum tendentem.*
+*Sunt ergo Animae ipsius soboles, species Mathematicae, nec habet illa Rationes, quas constituit, a sensilibus; quin potius haec ab illis propagantur; suntque hi enixus ipsius, & haec puerperia, permanentium & perennium specierum, evidentia.*
+
+*Secundo si ab infra & a sensilibus* [#f_0205_species_non_collectas]_ *colligimus Rationes Mathematum (seu definitiones) quomodo non meliores erunt demonstrationes quas constituunt sensilia, demonstrationibus universaliorum & simpliciorum specierum?*
+*Dicimus enim, ad quaesitae rei investigationem, ubique principia & propositiones, esse demonstrationibus seu conclusionibus cognatas. Si igitur singularia universalibus, si sensilia ratiocinativis sunt causae, quomodo fieri potest, ut demonstrationis terminus ad magis universalia, non ad partialia referatur;*
+*utque intellectualium quam sensilium essentiam cognatiorem demonstrationibus probemus?* [#f_0205_allegationes]_ *Sic enim loquuntur; Non si quis demonstrat, Aequicrurum habere*
+
+.. [#f_0205_vera_essentia] *Marginalis Kepleri (1619, p. 115)*: Vera mathematicarum rerum essentia in Anima.
+.. [#f_0205_imaniges] *Nota diplomatica (1619, p. 115)*: The 1619 Linz print has the typographical transposition ``imaniges`` for ``imagines``; ``necq;`` in line 33 is expanded as ``necque``.
+.. [#f_0205_species_non_collectas] *Marginalis Kepleri (1619, p. 115)*: Mathematicas species non esse collectas in unum a singularibus quantis.
+.. [#f_0205_allegationes] *Marginalis Kepleri (1619, p. 115)*: Allegationes ex Aristotele.

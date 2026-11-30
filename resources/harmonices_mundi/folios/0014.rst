@@ -1,0 +1,14 @@
+:folio: 0014
+:page: [ded. 2]
+:signature: \*2v
+:book: Harmonices Mundi
+:section: 00_dedicatio
+:unit: harmonices_mundi/dedicatio
+:title: Dedicatio — To King James I of Great Britain (fol. 0014)
+:language: la
+:kind: frontmatter
+:status: ok
+
+vem Clausulam desituram. Quem vero Bonitatis Imperatoriae digniorem aestimatorem, Rege magno? quem operis de Coelorum Harmonia, :person:`Pythagoram <pythagoras>` redolentis & :person:`Platonem <plato>`, convenientiorem Patronum, Rege illo legissem, qui Platonicae sapientiae studium domesticis monumentis, quae subditorum veneratione etiam publica habemus, est testatus? qui Astronomiam :person:`Tychonis Brahei <brahe>`, cui opus hoc innititur, puer adhuc, ornamentis ingenii sui dignam censuit? qui denique vir factus, & regni gubernacula tractans, Astrologicam vanitatem publica censura notavit? quae sane, libro huius operis IV. detectis veris fundamentis effectuum sideralium, clarissime patescit: Ut nulli dubium esse possit, quin totius huius Operis, omniumque eius partium sis futurus intelligentissimus.
+
+Maior vero mihi causa dedicationis ex antiquo est ista. Cum primum ante annos paulo minus viginti materiam operis animo concepissem, titulumque nuncupassem, nondum cognitis Planetarum motibus propriis, in quibus tamen inesse Harmonias instinctus Naturae dictabat: Iam tunc ego patrocinium operis, si quando id succederet, absolutumque esset, Maiestati tuae destinavi; hocque veluti votum meum Legatis tuis ad aulam Imperatoriam semel atque iterum testatum feci. Causas de hoc Harmonicorum meorum patrocinio cogitandi, suppeditabat mihi Dissonantia illa multiplex in rebus humanis, manifesta quidem, ut non possit non offendere; ex concinnis tamen & articulatis intervallis conflata, quorum haec est natura, ut auditum in media discordantia, promissione successurae suavis concordiae demulceat, eiusdemque expectatione sustentet. Enimvero digna erat homine Christiano persuasio, Deum esse, qui omnem Melodiam vitae humanae moderatur, digna magnitudine Dei patientia, non offendi prolixitate dissonantiarum, nec spes abiicere; reputantem, non Dei

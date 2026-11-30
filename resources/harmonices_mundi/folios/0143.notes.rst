@@ -1,0 +1,36 @@
+Folio 0143 (Page 53, Sig. G3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0142.rst``): Page 52 (sig. ``G2v``) — explains clef letters and German tailed black-key names, ending mid-word ``dia-`` (catchword ``gram-``).
+- **Current Folio** (``0143.rst``): Page 53 (running header ``HARMONICIS LIB. III.   53``, shoulder heading ``CAP. IX.``, printed signature ``G 3`` [``G3r``], catchword ``b, & Pa-``). Warns that identical pitch-letter tails denote different intervals (``d–de`` is a semitone, while ``de–e`` is a diesis), notes the keyboard octave-letter doubling convention starting on ``b`` rather than ``A`` (*C..A, b..a, bb..aa, bbb..aaa*), defines *Systema* as the instrumental counterpart of *diagramma*, and maps the eight ancient Greek string names of :person:`Aristotle <aristotle>`'s time (*Hypate* through *Nete*) onto modern pitch letters *A* through *a*.
+- **Following Folio** (``0144.rst``): Page 54 (sig. ``G3v``) — continues mid-sentence ``*b.* & paramese *de.* ut fierent *h. e.*...`` (completing ``abbreviarentur Parhypate``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. IX.``
+- Right margin, beside paragraph 3 line 1 (anchored at ``in organo,`` via ``[#f_0143_m1]_``): ``Syſtema.`` -> ``Systema.``
+- Right margin, beside paragraph 4 lines 2–4 (anchored at ``nomina,`` via ``[#f_0143_m2]_``): ``Vetuſta no-mina chor-darum.`` -> ``Vetusta nomina chordarum.``
+
+Graphics & Ornaments
+--------------------
+
+- No figures, tables, or musical staves appear on this folio (tailed pitch letters *de, fe, ge* and German blackletter *h* appear inline in paragraphs 1 and 6).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Restorations from 1619 Scan**:
+  - Paragraph 1, line 4 prints ``& uſu mollienda.`` (feminine nominative gerundive agreeing with ``quae diversitas``); restored verbatim (secondary text previously misprinted ``molliendae``).
+  - Paragraph 1, line 5 clearly prints ``Deniq; inter *fe g, ge a, a b, h c, d de, ef.* ſunt Semitonia.`` (F#–G, G#–A, A–Bb, B–C, D–Eb, E–F); restored verbatim (secondary text previously garbled ``ge a, a b`` into ``g ge, a, ab``).
+  - Paragraph 7, line 1 prints ``non poterat aliter utriq;`` ("could not otherwise serve both"); restored verbatim (secondary text previously conflated this into ``alterutri``).
+- **Cross-Folio Hyphen Preserved**: Opens mid-word ``grammatis`` (expanded from 1619 ``gram̄atis``), completing ``dia-`` from ``0142.rst`` as ``diagrammatis``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``gram̄atis`` -> ``grammatis``, ``tamē`` -> ``tamen``, ``Deniq;`` -> ``Denique``, ``Itaq;`` -> ``Itaque``, ``dictaq;`` -> ``dictaque``, ``Cùmq;`` -> ``Cumque``, ``quā`` -> ``quam``, ``ſeptē`` -> ``septem``, ``utriq;`` -> ``utrique``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``Clavichordijs`` -> ``Clavichordiis``), and Latin grave/circumflex diacritics (``verò``, ``eâdem``, ``præcipuè``, ``quòd``, ``cùm``, ``à``, ``primò``, ``literâ``, ``octavâ``) normalized.
+  - Preserved Keplerian ``Cythara`` (paragraph 5, line 5) and ``hodiedum``.
+- **Cross-Folio Boundary**: Opens mid-word ``grammatis`` and ends mid-sentence ``Parhypate`` (catchword ``b, & Pa-``), joining ``*b.* & paramese`` on ``0144.rst``.

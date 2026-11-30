@@ -1,0 +1,34 @@
+Folio 0276 (Page 186, Sig. Aa1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0275.rst``): Page 185 (sig. ``Aa1r``, catchword ``Primùm``) — establishes the harmonic equivalence of the :person:`Copernican <copernicus>` and :person:`Tychonic <brahe>` hypotheses.
+- **Current Folio** (``0276.rst``): Page 186 (running header ``186   DE MOTIBUS PLANETARUM``, unsigned verso ``Aa1v``, catchword ``culum``). Presents **Axioms I–IV** of Chapter III: (I) all six primary planets orbit the Sun (the Moon alone orbiting Earth); (II) all orbits are eccentric, explained directly against the adjacent folding copperplate (``0278``: concentric aphelion/mean/perihelion circles ``AF, BE, CD``, elliptical orbit ``AD``, and Tycho's dotted solar circle ``GH``); (III) the sixfold planetary count derives from :person:`Euclid's <euclid>` five regular solids (*Mysterium Cosmographicum*, 1596); and (IV) after completing the exact orbital distances from :person:`Brahe's <brahe>` observations, Kepler candidly reports that the polyhedral insphere-to-circumsphere ratios come strikingly close to — yet do not exactly match — the true planetary intervals (Cube between Saturn and Jupiter, Tetrahedron between Jupiter and Mars, Octahedron between Venus and Mercury).
+- **Following Folios**: Bound immediately after p. 186 is the tipped-in folding copperplate leaf (blank verso ``0277.png``, skipped; engraved plate ``0278.rst``, labeled ``ad pag. 186``), followed by text page 187 (``0279.rst``, sig. ``Aa2r``), which opens ``circulum extimum`` (the 1619 compositor inadvertently repeated the syllable ``cir-`` after hyphenating ``cir-`` / catchword ``culum`` at the foot of p. 186).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP III.`` (omitting period after ``CAP``; not anchored as footnote).
+- Left margin, beside lines 1–6 (anchored after ``Primum`` via ``[#f_0276_m1]_``): ``I. Quorum corporum circumitiones conſtituant Harmonias.`` -> ``I. Quorum corporum circumitiones constituant Harmonias.``
+- Left margin, beside lines 10–14 (anchored after ``Secundo,`` via ``[#f_0276_m2]_``): ``II. Quæ diverſitas ſit in illorum corporum intervallis.`` -> ``II. Quae diversitas sit in illorum corporum intervallis.``
+- Left margin, beside lines 19–22 (anchored after ``Circulus GH`` via ``[#f_0276_m3]_``): ``Huc refer ſchema ♄ ♃ ♂ ☉ ♀ ☿.`` -> ``Huc refer schema ♄ ♃ ♂ ☉ ♀ ☿.`` (direct binder/reader pointer to folding copperplate ``0278``, preserving all six printed astronomical glyphs verbatim).
+- Left margin, beside lines 29–35 (anchored after ``Tertio`` via ``[#f_0276_m4]_``): ``III. Numerus corporum Harmonias facientium quam cauſam habeat`` -> ``III. Numerus corporum Harmonias facientium quam causam habeat`` (no terminal punctuation in 1619).
+- Left margin, beside lines 38–46 (anchored after ``Quarto,`` via ``[#f_0276_m5]_``): ``IV. Magnitudo Sphærarum, quas permeant illa corpora, quam cauſam habeat?`` -> ``IV. Magnitudo Sphaerarum, quas permeant illa corpora, quam causam habeat?``
+
+Graphics & Ornaments
+--------------------
+
+- None on p. 186 itself (the marginal note ``Huc refer schema ♄ ♃ ♂ ☉ ♀ ☿.`` refers directly to the adjacent tipped-in folding copperplate ``0278.rst``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Astronomical Symbols & Orthography Preserved**:
+  - Marginal planetary/solar glyph sequence ``♄ ♃ ♂ ☉ ♀ ☿.`` preserved verbatim in Unicode.
+  - Renaissance spelling ``spacii`` (1619 ``ſpacij``) and diaereses ``Tetraëdri``, ``Octaëdri``, ``Octaëdricorum`` preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``planetarij`` -> ``planetarii``, ``ſpacij`` -> ``spacii``, ``Mercurij`` -> ``Mercurii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``Primùm``, ``quòd``, ``exceptâ``, ``Lunâ``, ``juſtâ``, ``Secundò``, ``à``, ``oppoſitâ``, ``proximè``, ``verò``, ``unâ``, ``plagâ``, ``omninò``, ``hîc``, ``infimâ``, ``Tertiò``, ``eò``, ``quàm``, ``Quartò``, ``facilè``, ``planè``, ``perfectâ``, ``ferè``, ``profundiùs``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at paragraph start ``Primum igitur`` (following ``0275.rst`` catchword ``Primùm``) and ends mid-word ``infra Mercurii cir-`` (catchword ``culum``, continuing on ``0279.rst`` after the tipped-in plate ``0277``/``0278``).

@@ -1,0 +1,38 @@
+Folio 0128 (Page 38, Sig. E3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0127.rst``): Page 37 (sig. ``E3r``) — opens *Ordo concinnorum in perfectione, & appellationes.*, ending mid-sentence at the numeral period ``2. 3. & 3. 4.`` (catchword ``propter``).
+- **Current Folio** (``0128.rst``): Page 38 (running header ``38   De Proportionibus``, shoulder heading ``CAP: IV.``, unsigned verso ``E3v``, catchword ``Coepi-``). Ranks and names the four melodic steps (*concinna*) according to the geometric nobility of their parent consonances: *Tonus Major* / *perfectus* (``8:9``), *Tonus minor* / *parvus* (``9:10``, noting its neglect before :person:`Ptolemy <ptolemy>`), *Semitonium* (``15:16``), and *Diesis* (``24:25``, distinguishing its extraordinary chromatic role from regular melodic progression ``ἀγωγῇ``).
+- **Following Folio** (``0129.rst``): Page 39 (sig. ``E4r``) — opens a fresh paragraph ``Coepimus dicere de Intervallis tertiis``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP: IV.``
+- Left margin, beside paragraph 1 lines 1–3 (anchored at ``TONUM dicamus,`` via ``[#f_0128_m1]_``): ``Tonus Ma-jor quid?`` -> ``Tonus Major quid?``
+- Left margin, beside paragraph 2 lines 5–6 (anchored at ``Toni minoris`` via ``[#f_0128_m2]_``): ``Tonus mi-nor.`` -> ``Tonus minor.``
+- Left margin, beside paragraph 3 lines 5–7 (anchored at ``semitonium,`` via ``[#f_0128_m3]_``): ``Semitoni-um.`` -> ``Semitonium.``
+- Left margin, beside paragraph 5 line 4 (anchored at ``Diesin,`` via ``[#f_0128_m4]_``): ``Dieſis.`` -> ``Diesis.``
+
+Graphics & Ornaments
+--------------------
+
+- **Four Unextracted Left-Inset Musical Staves** (all 5-line bass F-clef staves embedded along the left margin beside each interval definition):
+  1. Paragraph 1 (lines 1–3): three bar-separated descending note pairs illustrating *Tonus Major* (``8:9``).
+  2. Paragraph 2 (lines 5–7): three bar-separated descending note pairs (bars 2–3 with flat and sharp) illustrating *Tonus minor* (``9:10``).
+  3. Paragraph 3 (lines 5–7): six bar-separated descending note pairs (with sharps and flats) illustrating *Semitonium* (``15:16``).
+  4. Paragraph 5 (lines 3–5): two bar-separated chromatic note pairs (sharp-flat / flat-sharp) illustrating *Diesis* (``24:25``).
+  Not extracted into ``0128.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Preserved**: Paragraph 5, line 13 prints ``ἀγωγῇ`` (smooth breathing on ``α``, circumflex and iota subscript on ``ῇ``); preserved verbatim.
+- **Expanded Contractions, Nasal Macrons & Suspension Glyphs (1619 Print)**:
+  - ``originē`` -> ``originem``, ``cōmunis`` -> ``communis``, ``iḡr`` -> ``igitur``, ``cōmuni`` -> ``communi``, ``diceturq;`` -> ``diceturque``, ``ipſū`` -> ``ipsum``, ``conciña`` -> ``concinna``, ``veterib⁹`` -> ``veteribus``, ``cantū`` -> ``cantum``, ``cant⁹`` -> ``cantus``, ``laboriſq;`` -> ``laborisque``, ``Itaq;`` -> ``Itaque``, ``eoq;`` -> ``eoque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alij`` -> ``alii``, ``ijs`` -> ``iis``), vocalic ``V`` -> ``U`` (``TO-NVM`` -> ``TONUM``, ``Vbi`` -> ``Ubi``), spaced ``oſcitan tia`` -> ``oscitantia``, and Latin grave/circumflex diacritics (``à``, ``verò``, ``ſuperiùs``, ``inferiùs``, ``ferè``, ``cùm``, ``uſitatâ``, ``muſicâ``, ``paulò``, ``penè``, ``extraordinariè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``propter figurarum Nobilitatem`` (continuing ``0127.rst``) and ends cleanly at paragraph end ``iis inservit.`` (catchword ``Coepi-``).

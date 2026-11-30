@@ -1,0 +1,40 @@
+Folio 0331 (Page 239, Sig. Gg4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0330.rst``): Page 238 (sig. ``Gg3v``, catchword ``Ad se-``) — closes the first calculation table of **XLVIII. Propositio.**
+- **Current Folio** (``0331.rst``): Page 239 (running header ``HARMONICIS LIB. V.   239``, unsigned recto ``Gg4r``, catchword ``ris; sic``). Carries out the second stage of Kepler's calculation in **XLVIII. Propositio.**, presenting the full braced table deriving each planet's mean diurnal motion in a common dimension from harmonic ratios and decimal arithmetic/geometric means (with Kepler's explicit caption explaining decimal-point notation: *Figurae ultra punctum pertinent ad praecisionem numeri in p. denariis*), and introduces the third stage (inverting the Harmonic Third Law via Christoph Clavius's table of squares and cubes appended to his *Geometria Practica*).
+- **Following Folio** (``0332.rst``): Page 240 (sig. ``Gg4v``) — opens mid-word ``ris; sic 1000 000 000 ad novam dimensionem.`` completing ``Tellu-`` / ``ris;``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Printed 8-Column Braced Calculation Table (Center of Page)**: Bounded above and below by full-width horizontal rules and divided by five vertical rules, with nested typographic braces (``{`` in col. 1 mapping inter-planetary harmonic ratios ``1:32``, ``1:2``, ``5:24``, ``2:3``, ``3:5``, ``5:8``, ``3:5``, ``1:4`` across specific aphelion/perihelion rows, and ``}`` in col. 3 grouping each planet's proper ratio). Transcribed as a ``.. list-table::`` with explicit aphelion/perihelion endpoints spelled out in col. 1.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - In row 2 (Jupiter), col. 7 (``Sua``), the 1619 table misplaces the decimal point and prints ``72.271.`` instead of ``7227.1.`` (``7244.9 - 17.8 = 7227.1``); preserved verbatim and annotated via ``[#f_0331_n1]_``.
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_09/la.rst``)**:
+  - Table caption prints abbreviated ``in p. denarijs`` (without terminal period), not expanded ``in partibus denariis.`` as in ``cap_09/la.rst``; preserved verbatim as ``in p. denariis``.
+  - The paragraph ``Inventa est ergo...`` is set entirely in italic type in 1619 (restoring italics dropped in ``cap_09/la.rst``).
+  - Line 31 prints the billion with triad spacing ``1000 000 000``; preserved verbatim.
+  - Planetary glyphs ``♄``, ``♃``, ``♂``, ``♀``, ``☿`` and ``T.`` (*Tellus*) preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``utri⁹q;`` -> ``utriusque``, ``cujusq;`` -> ``cujusque`` (lines 7, 10, 14, 25, 32), ``indeq;`` -> ``indeque``, ``idq;`` -> ``idque``, ``itaq;`` -> ``itaque``.
+  - ``p̄portione`` -> ``proportione``, ``p̄portiones`` -> ``proportiones``, ``p̄priæ`` -> ``propriae`` (line 6 & table header), ``p̄`` -> ``per`` (line 7).
+  - Nasal macrons: ``eorū`` -> ``eorum``, ``differētiæ`` -> ``differentiae`` (line 3 & table header ``Differētiæ``), ``motuū`` -> ``motuum`` (line 7 & table header), ``graduū`` -> ``graduum``, ``minutorū`` -> ``minutorum``, ``dimēsione`` -> ``dimensione``.
+  - ``-us`` suspension ``⁹``: ``mot⁹`` -> ``motus``, ``exquirim⁹`` -> ``exquirimus``, ``hacten⁹`` -> ``hactenus``.
+  - Standard scholarly abbreviations retained: ``p.`` (*partibus*), ``&c.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Medij`` -> ``Medii``, ``medij`` -> ``medii``, ``denarijs`` -> ``denariis``, ``Harmonijs`` -> ``Harmoniis``, ``Clavij`` -> ``Clavii``, ``ijs`` -> ``iis``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``quòd``, ``eâdem``, ``mensurâ``, ``è``, ``differentiâ``, ``ablatâ``, ``à``, ``propriâ``, ``facilè``, ``ergò``, ``quàm``, ``propinquè``, ``Inventâ``, ``suprà``, ``Astronomiâ``, ``quadratè``, ``cubicè``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at ``Ad secundum ex propositis`` and breaks mid-word at ``Tellu-`` (catchword ``ris; sic`` leads into ``0332.rst``).

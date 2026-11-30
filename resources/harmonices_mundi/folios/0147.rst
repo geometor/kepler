@@ -1,0 +1,57 @@
+:folio: 0147
+:page: 57
+:signature: H1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_10
+:title: Liber III cap_10 (p. 57)
+:language: la
+:kind: body
+:status: ok
+
+inventores Musices, non octo. Itaque videat Belga ille, qui pro sex septem fecit, *Bo, ce, di, ga, lo, ma, ni*, quod ex hoc augmento lucrum habeat ; Nam si censuit, voces usurpandas aequali numero cum chordis unius octavae, una minus ; ut octava propter identitatem repraesentaretur a prima syllaba *Bo* ; quid quaeso desiderat in literis *a. b. c. d. e. f. g.* jam dudum in hunc usum receptis?
+
+Cum igitur hoc modo sint natae sex syllabae, propter triplicem Tetrachordi formam : inde nata est doctrina Mutationum [#f_0147_mutatio]_, per scalam Musicalem modernam, quae doctrina solummodo circa syllabas has, literis superius explicatis aptandas, occupatur, ostenditque, superfluas syllabas *Sol, la*, aequipollere interdum primis *ut, re*, interdum succedentibus, *Re, mi*, ut possit interdum extra ordinem & sine mutatione, post *sol, la*, inferri *fa*. [#f_0147_staff1]_
+
+.. list-table::
+
+   * - 1\.
+     - 2\.
+     - 3\.
+     - 4\.
+     - 5\.
+     - 6\.
+     - 7\.
+     - 6\.
+   * - *Ut,*
+     - *re,*
+     - *mi,*
+     - *fa,*
+     - *sol,*
+     - *la,*
+     - *fa,*
+     - *la,*
+   * - *Ut,*
+     - *re,*
+     - *mi,*
+     - *ut,*
+     - *re,*
+     - *mi,*
+     - *fa,*
+     - *mi*
+
+Est vero & alia quaedam dissimilis similitudo Tetrachordorum, fundamentum assimilationis diversarum modulationum inter se concinentium ; quas Fugas & Phantasias solent appellare. Nam si sumas Tetrachorda contigua, nulloque intervallo a se invicem disjuncta, sicut tonus major supersit ad implendam octavam supra vel infra : occurret in certis quibusdam octavae Systematibus utrinque series eadem intervallorum elementarium, hoc est Semitoniorum Diesium & Limmatum ; & assumitur ad alteram tonus major, ut pro quarta efficiatur quinta, quartae alteri quodammodo similis ; & melodiae duae, altera prior tempore, intervallum Diapente superius, altera posteriori tempore, intervallum Diatessaron inferius percurrunt, posterior priorem insequens, & qua licet, illius typum, velut illius aemula quaedam, imitans. [#f_0147_fugue]_
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_11
+
+CAPUT XI.
+=========
+
+De Systematum compositione.
+---------------------------
+
+Etsi unius hominis vox plerunque intra unius octavae systema vertitur, plurium tamen Melodiarum concentus docet octavas plures contiguas ordinare. Veteres igitur numerorum affectionibus omnia definientes, Diapason epidiapente Numeris 1. 2. 3., systema perfectum definiverunt : nobis supra sectiones harmonicae singulae singula reddiderunt systemata, quorum erat maximum Disdiapason-epidiapente, numeris 1. 5. 6. Etsi nostris Componistis, ut vocant, limes
+
+.. [#f_0147_mutatio] *Marginalis Kepleri (1619, p. 57)*: Mutatio cantus.
+.. [#f_0147_staff1] *Nota diplomatica (1619, p. 57)*: To the right of the solmization table stands an unextracted 5-line bass-clef musical staff of eight ascending notes captioned above ``ut re mi fa mi`` and beneath ``ut re mi fa sol la fa la``.
+.. [#f_0147_fugue] *Nota diplomatica (1619, p. 57)*: Wrapped to the left of the closing lines of Cap. X stands an unextracted 5-line two-voice fugal staff above a nested brace diagram labeled ``Semito. / Limma } Tonus adjunctus.`` and ``Tetrachorda similia.`` grouping ``Superius`` (``Semito: / Diesis } T. minor``, ``Semitonium``, ``Semito: / Limma. } T. major``) and ``Inferius`` (``Semito: / Diesis } T. minor.``, ``Semitonium.``, ``Semito: / Limma. } T. major:``).

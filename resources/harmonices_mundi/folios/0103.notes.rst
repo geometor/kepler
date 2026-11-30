@@ -1,0 +1,37 @@
+Folio 0103 (Liber III, Page 13, Sig. B3r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0102.rst``): Liber III, Page 12 (sig. ``B2v``), ending mid-sentence in *Axioma VI* at ``Identicos, vox``.
+- **Current Folio** (``0103.rst``): Liber III, Page 13 (running header ``HARMONICIS LIB. III.   13``, signed ``B 3``, catchword ``dei``). Completes **Axioma VI** (with its pitch-letter example ``G``, ``g``, ``d``), states **Axioma VII** (transitivity of identical consonance), and delivers Kepler's celebrated Platonic-Christian metaphysical discourse on the axioms: geometry coeternal with God (*Deo coaeterna, inque Mente divina relucens*) as the divine archetype of creation, and created minds/souls recognizing harmonies both in *ESSE* and in *FIERI*.
+- **Following Folio** (``0104.rst``): Liber III, Page 14 (sig. ``B3v``) — opens ``Dei imagines, proportionibus iis:``, continuing ``Nec tantum gaudent Mentes,`` across the page boundary.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 17–20 (anchored at ``Axiomatibus,`` via ``[#f_causa_metaphysica]_``): ``Cauſa Har-moniarum Metaphyſi-ca.`` -> ``Causa Harmoniarum Metaphysica.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Readings Restored Against Earlier Transcripts**:
+  - Line 2 prints ``qualibuscunq;`` (``qualibuscunque``), not ``quibuscunque``.
+  - Line 37 prints ``harmonicae istae suis temporibus`` (including ``istae``, omitted in earlier transcripts).
+  - Line 38 closes the page mid-sentence with ``Nec tantum gaudent Mentes,`` (earlier transcripts erroneously shifted this opening clause onto page 14).
+  - Authentic 1619 single-consonant superlatives ``Pulcherimus`` and ``similimus`` (line 23) preserved verbatim.
+  - Upright Roman musical pitch letters ``G``, ``g``, ``d`` inside the italicized scholium to Axioma VI preserved faithfully.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``qualibuscunq;`` -> ``qualibuscunque``, ``qualitercunq;`` -> ``qualitercunque``, ``utriq;`` -> ``utrique``, ``utraq;`` -> ``utraque``, ``quinq;`` -> ``quinque``, ``Fideiq;`` -> ``Fideique``, ``adq;`` -> ``adque``, ``inq;`` -> ``inque``, ``deniq;`` -> ``denique``, ``adeòq;`` -> ``adeoque``, ``gaudentq;`` -> ``gaudentque``, ``ubicunq;`` -> ``ubicunque``, ``motuumq;`` -> ``motuumque``.
+  - ``diapaſō`` -> ``diapason``.
+  - Standard abbreviation ``Prop.`` preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``conſonantijs`` -> ``consonantiis``, ``diſſonantijs`` -> ``dissonantiis``, ``ſubjecto`` -> ``subiecto``, ``Conſonj`` -> ``Consoni``, ``hujus`` -> ``huius``, ``jam`` -> ``iam``, ``cujus`` -> ``cuius``, ``munijs`` -> ``muniis``, ``ijſdem`` -> ``iisdem``, ``ſubjectis`` -> ``subiectis``); vocalic ``v`` -> ``u`` (``vt`` -> ``ut``, ``vtraq;`` -> ``utraque``, ``vni`` -> ``uni``, ``Vſus`` -> ``Usus``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized (``coæterna`` -> ``coaeterna``); grave/circumflex accents stripped (``verò``, ``unâ``, ``Primò``, ``ergò``, ``aliquâ``, ``certâ``, ``eâdem``, ``alterâ``, ``Identicè``, ``hûc``, ``Cùm``, ``geometriâ``, ``nudâ``, ``Geometricâ``).
+- **Cross-Folio Continuity**: Ends mid-sentence ``Nec tantum gaudent Mentes,`` (catchword ``dei``), continuing ``Dei imagines,`` on ``0104.rst``.

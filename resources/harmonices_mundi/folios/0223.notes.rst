@@ -1,0 +1,32 @@
+Folio 0223 (Page 133, Sig. R3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0222.rst``): Page 132 (sig. ``R2v``, catchword ``CAP. V.``) — cleanly closes **Liber IV Caput IV**.
+- **Current Folio** (``0223.rst``): Page 133 (running header ``HARMONICIS LIB. IV.   133``, printed signature ``R 3`` = ``R3r``, catchword ``DEFI-``). Opens **Liber IV Caput V** (*De causis efficacium Configurationum; earumque Numero & ordine graduum.*) with **Definitio I** (defining *Configuratio* as the angle formed at Earth by the rays of two planets, or equivalently the zodiacal great-circle arc subtending it) and its three italicized scholia: (1) etymology of :person:`Ptolemy <ptolemy>`'s ``Σχηματισμοὺς`` and ``προσβλέψεις``, Arabic *Aspectus*, and German Fraktur *das Angesicht /* and *Gesichter /* (*Mascaras*); (2) locus of equal angles on the circular arc/torus through the two planets and Earth, and proof that the meteorological cause resides in Earth rather than in either planet; (3) why Earth behaves sensibly as a single point so all rays across Earth's surface and mountain caverns form one aspect.
+- **Following Folio** (``0224.rst``): Page 134 (sig. ``R3v``) — opens **DEFINITIO II.** (*Efficax configuratio dicitur;...*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside title: chapter rubric ``CAP. V.`` (not anchored as footnote). No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Drop-Cap ``C``**: Large 2-line Roman display initial ``C`` opening ``Configurationis vox sumitur`` in Definitio I (first line set in larger display Roman type). Not extracted into a JSON manifest.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Emended & Readings Verified Against Scan**:
+  - Chapter subtitle lines 2–3 print a line-break dittography ``De cauſis efficacium Configura- / rationum;`` (doubled ``ra``); emended cleanly to ``Configurationum;``.
+  - Scholium paragraph 1 preserves polytonic Greek ``Σχηματισμοὺς`` (with ``οὺ`` ligature) and ``προσβλέψεις`` (with ``πρ`` and ``ει`` ligatures), and breaks out of Latin italic to upright text for the German Fraktur phrases ``das Angesicht /`` and ``Gesichter /`` (retaining the 1619 Fraktur virgule ``/``).
+  - Scholium paragraph 2, line 29 prints ``ut de ſede cauſæ, moventis meteora,`` -> ``causae,`` (verified via zoom; secondary transcriptions misprinted nominative ``causa,``).
+- **Expanded Contractions (1619 Print)**:
+  - ``radijq;`` -> ``radiique`` (line 32).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radij`` -> ``radii``, ``ij`` -> ``ii``, ``radijq;`` -> ``radiique``), display ``V`` -> ``U`` (``CAPVT`` -> ``CAPUT``), diaeresis ``coëunt`` -> ``coeunt``, and Latin grave/circumflex diacritics (``à``, ``hîc``, ``Terrâ`` / ``terrâ``, ``Latinè``, ``quàm``, ``cùm``, ``mutuò``, ``ſecundùm``, ``quòd``, ``longè``, ``ferè``, ``ideò``, ``ipsâ``, ``fruſtrà``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly with **CAPUT V.** (matching catchword ``CAP. V.`` on ``0222.rst``) and closes **Definitio I** and its three scholia cleanly at ``aequales sunt.`` (catchword ``DEFI-`` anticipating ``DEFINITIO II.`` on ``0224.rst``).

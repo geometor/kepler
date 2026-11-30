@@ -1,0 +1,37 @@
+Folio 0089 (Page 65, Sig. H4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0088.rst``): Page 64 (Sig. ``H3v``) — ends hyphenated mid-word inside Prop. XXVIII at ``Nam unus Trigonicus, unus Tetragoni-`` (catchword ``cus &``).
+- **Current Folio** (``0089.rst``): Page 65 (running header ``Congruentia Lib. II.   65``, unsigned recto ``H4r``, catchword ``Quòd``). Concludes **Proposition XXVIII** with the final two Archimedean solids—XII. *truncum Cuboctaëdron* (No. 6) and XIII. *truncum Icosidodecaëdron* (No. 7)—and the Q.E.D. completeness proof (``stat omnis Archimedeorum familia intra num. 13.``), then transitions via ``.. unit-break:: harmonices_mundi/liber_ii/consectarium_29`` into **XXIX. Consectarium** (enumerating the 12 congruent figures—8 radical and 4 star polygons—and ranking their six degrees of solid-and-planar congruence).
+- **Following Folio** (``0090.rst``): Page 66 (Sig. ``H4v``) — completes *XXIX. Consectarium* (planar-only ranking, incongruent figures, and harmonic/aspect transition to Book IV) and presents **XXX. Consectarium**, ``FINIS LIBRI II.``, and the printer's pagination note on Book III.
+
+Printed Marginalia (1619)
+-------------------------
+
+Two right-margin labels in ``prop_28`` (preceding ``.. unit-break::``; logged here rather than as bottom RST footnotes because ``0089.rst`` splits via ``.. unit-break::``):
+
+- ``XII. Cub- / octaedron / truncum.`` (beside Solid XII).
+- ``XIII. Ico- / sidodeca- / edron trū- / cum.`` (expanded ``truncum.``, beside Solid XIII).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/prop_28`` (completing Solids XII–XIII and the completeness proof).
+  - ``.. unit-break:: harmonices_mundi/liber_ii/consectarium_29`` before ``XXIX. CONSECTARIUM.``
+- **Major Scan Correction Against Prior Draft**:
+  - Prop. XXVIII final paragraph prints ``superantur 4 recti: nec minus, si absit Tetragonicus, & socientur tres distinctarum figurarum parilaterarum majores.`` (the prior draft accidentally dropped ``minus,``, altering the clause's syntax); restored ``nec minus,`` verbatim from the 1619 scan.
+- **Emended 1619 Compositor's Slip**:
+  - Paragraph 2 (line 4) prints ``per eandem XXIX.`` immediately after citing ``per XXIV`` in line 1; emended to ``per eandem XXIV.`` (obvious Roman-numeral slip ``XXIX`` for ``XXIV``).
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 1: ``quicunq;`` → ``quicunque``.
+  - Consectarium XXIX, degree 4: ``magisq;`` → ``magisque``; degree 6: ``quoq;`` → ``quoque``; margin: ``trūcum`` → ``truncum``.
+- **1619 Orthography & Typography**:
+  - In *XXIX. Consectarium*, the twelve congruent figures are typeset in two parallel vertical columns (``1.``–``6.`` on the left, ``7.``–``12.`` on the right); rendered cleanly as a 1–12 enumerated list preserving exact 1619 punctuation (periods after ``2. Tetragonus.`` and ``12. Stella Dodecagonica.``).
+  - The sentence ``Gradus congruentiae distincti sunt. In primo sunt Trigonus & Te-`` begins in upright Roman and shifts to italic at ``tragonus, quia congruunt...``; preserved cleanly as upright introductory clause transitioning to italic commentary.
+  - Preserved diaereses in ``Icosihexaëdron``, ``Cuboctaëdron``/``Cuboctaëdro``, ``Icosidodecaëdron``.
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``alijs`` → ``aliis``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, two-line display capital (``FIgurae`` → ``Figurae``), and stripped early-modern grave/circumflex diacritics (``porrò``, ``solùm``, ``quòd``, ``causâ``, ``quàm``, ``suâ``, ``verò``, ``variè``, ``perfectè``, ``minimè``, ``Causâ``, ``imperfectè``).
+- **Cross-Folio Continuity**: Opens mid-word ``*cus & unus pentagonicus`` (healing ``Tetragoni-`` from ``0088.rst``) and closes the sixth degree of congruence at ``imperfecte congruit.*`` (catchword ``Quòd`` anticipating ``Quod si solam consideremus Planitiem`` on ``0090.rst``).

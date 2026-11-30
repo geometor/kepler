@@ -1,0 +1,37 @@
+:folio: 0066
+:page: 48
+:signature: F4v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/definitiones
+:title: Liber II Def. I–V (p. 48)
+:language: la
+:kind: body
+:status: ok
+
+quin in Creationis opus prorumperet, Deumque Creatorem efficeret corporum sub iisdem figuris conclusorum. De hac igitur figurarum Congruentia paucis agam; cum demonstrationes difficiles nequaquam sint, nec alio pene apparatu, quam ipsa figurarum pictura indigeant.
+
+De Figurarum Regularium Congruentia.
+------------------------------------
+
+**I. DEFINITIO.**
+
+Congruentia alia planitiei est, alia in solido. In Plano Congruentia est, cum anguli figurarum plurium singuli sic ad punctum unum concurrunt, ut nullus relinquatur hiatus.
+
+**II. DEFINITIO.**
+
+Haec perfecta dicitur, cum figurae cujusque concurrentis anguli omnes eadem specie concurrunt, ut ita omnes concursus inter se similes sint, & concursuum ordo in infinitum continuari possit.
+
+**III. DEFINITIO.**
+
+Perfectissima, cum etiam figurae concurrentes in plano sunt ejusdem speciei.
+
+**IV. DEFINITIO.**
+
+Imperfecta, cum major quidem figura undique similibus concursibus sepitur, neque tamen datur continuatio in infinitum, aut datur quidem, sed non sine admixtione diversarum concursus specierum. Imperfecta deterioris gradus, cum major figura non omnibus angulis simili specie concurrere apta est.
+
+**V. DEFINITIO.**
+
+Solida congruentia est, & figura solida, cum anguli singuli plurium planarum figurarum, angulum constituunt solidum, aptatisque figuris regularibus vel semiregularibus, nullus restat hiatus inter latera figurarum, obviantia sibi in opposita solidae figurae parte, qui non claudi possit figura speciei unius ex adhibitis, vel saltem Regularibus.
+
+*Nota, quod sit alia congruentia, non planarum figurarum ad figuram solidam formandam, sed ipsarum solidarum figurarum inter se, ad locum solidum circa unum punctum explendum: hujusmodi figurae corporeae sunt tantum*

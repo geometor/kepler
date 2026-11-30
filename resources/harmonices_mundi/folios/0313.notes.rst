@@ -1,0 +1,35 @@
+Folio 0313 (Page 221, Sig. Ee3r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0312.rst``): Page 220 (sig. ``Ee2v``, catchword ``majo``) — ends mid-clause ``minor 3. 5. quae ut`` in *XV. Propositio.*
+- **Current Folio** (``0313.rst``): Page 221 (running header ``HARMONICIS LIB. V.   221``, signed ``Ee`` [missing numeral ``3`` for ``Ee3r``], catchword ``propor-``). Completes **XV. Propositio.** (distributing ``5:8`` to Earth–Venus via the Icosahedron and ``2:3`` to Mars–Earth via the Dodecahedron, ruling out ``3:4`` by Prop. VII), proves **XVI. Propositio.** (the combined proper motion-ratios of Venus and Mercury equal roughly ``5:12``), and begins **XVII. Propositio.** (Mars–Earth's diverging harmony cannot be smaller than ``5:12`` = ``60:144``, since Mars's ``18:25`` plus the converging ``2:3`` already gives ``12:25`` = ``60:125`` before adding Earth's proper ratio).
+- **Following Folio** (``0314.rst``): Page 222 (sig. ``Ee3v``) — opens ``*proportione motuum,`` concluding *XVII. Propositio.* and opening the *Posteriores Rationes* (Axioms XVIII–XXI and Prop. XXII).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``V`` and ``H`` open *XVI. Propositio.* and *XVII. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Draft ``cap_09/la.rst``)**:
+  - Opens ``*major ex tribus,`` (completing ``quae ut`` at the end of p. 220 / ``0312.rst``).
+  - Printed signature at foot center reads ``Ee`` (omitting numeral ``3`` for leaf ``Ee3r``).
+  - Preserved Kepler's spelling ``Icosiedro`` / ``Icosiedron`` alongside ``Icosaedricae``, and ``Iovis:`` with capital ``I``.
+  - Preserved exact 1619 punctuation: ``1: 2.``, ``minorem. eo``, ``propter, similem`` (comma after ``propter``), ``3: 4:``, ``per. XII.``, ``Axioma IIII.``, ``12. 25, Sed``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Icoſiedrõ`` -> ``Icosiedron``, ``tamẽ`` -> ``tamen``, ``p̄pter`` -> ``propter``, ``p̄`` -> ``per`` (*XVII. Propositio.*), ``utriuſq;`` -> ``utriusque`` (3x).
+  - ``-us`` suspension ``⁹``: ``cuj⁹`` -> ``cujus``, ``ſuperiorib⁹`` -> ``superioribus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``VEneris`` -> ``Veneris``, ``HArmonia`` -> ``Harmonia``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii`` 4x, ``Harmonijs`` -> ``Harmoniis``), and Latin grave/circumflex diacritics (``verò``, ``eò``, ``quòd``, ``quàm``, ``cùm``, ``paulò``, ``illâ``, ``potiùs``, ``infrà``, ``perfectè``, ``propriâ``, ``Ergò``, ``proximè``, ``Harmoniâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-clause ``*major ex tribus,`` (continuing ``quae ut`` from ``0312.rst``) and ends mid-phrase ``duorum Planetarum`` (catchword ``propor-``, continuing ``proportione motuum,`` on p. 222 / ``0314.rst``).

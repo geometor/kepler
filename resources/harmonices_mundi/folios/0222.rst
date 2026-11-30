@@ -1,0 +1,23 @@
+:folio: 0222
+:page: 132
+:signature: R2v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_04
+:title: Liber IV cap_04 (p. 132)
+:language: la
+:kind: body
+:status: ok
+
+binae vel trinae consonarent, caeteris dissonantibus. Ita vere & proprie loquendo, ipsissimae harmonicae configurationes non sunt in tempore, sed in momentis indivisibilibus perficiuntur. Etsi verum juxta & hoc est, commotiones, quae ex hisce harmoniis in Animis existunt, non esse momentaneas; movent enim harmonicae configurationes, quatenus sunt in fieri, [#f_0222_m1]_ & in ipso momento quo perfectae fiunt, rursum remittit earum stimulus: opera vero Naturae, quae per hos stimulos sollicitantur, jam a conditionibus materiae mensuras accipiunt sui temporis, durantque saepe longe ultra momentum, quo perficitur radiatio. Sic machina aenea explosa, vi succensi pulveris pyrii ignescit, nec statim, consumpta materia ignis, a calore remittit. Sic corpus animalis, ut exemplum sit accommodatius, jactatum febrili paroxysmo; quamvis facultas animae vitalis, author inflammationis, a conatu suo remittat, quippe defuncta suo munere, & materia febrili vel colliquata, vel ejecta ex intimis sedibus, versus exteriora, non tamen statim omni calore liberatur; haeret enim is in materia corporis, carne, ossibus, nervis diu, quoad ipse quoque tractu temporis expiret.
+
+Sunt igitur hae Harmoniae ex earum numero, quas supra Cap. II. diximus [#f_0222_m2]_ non subjacere providentiae liberae, sed necessitate motuum misceri cum infinitis sui generis incongruis: quibus Deus mentes ordinavit, quae illas cum incidunt, agnoscerent. Atqui longe foelicior est Natura sublunaris in his, quam aures in cantu, dignoscendis. Auditus enim non valde delectatur Harmonia binarum vocum, si quinque aliae dissonantes obstrepant; Natura sublunaris, assueta perpetuis incongruis configurationibus, eas pro nullis habet, quia novi nihil animadvertit; in harmonicum vero angulum sic est intenta, ac si is solus esset. Sic cum Prognosticum aliquod millies errat, negligitur tamen hoc; at si semel scopum attingit, hoc memoria dignum censetur, hoc omnium sermonibus celebratur.
+
+Ex his igitur intelligi datur, Harmonias, in vocibus quidem arbitrio constitui consilioque canentis [#f_0222_m3]_: in angulis vero radiosis nullo naturae sublunaris consilio, sed mera necessitate geometrica motuum provenire. Nam quia duo Planetae separari debent; per totius semicirculi seu Graduum 180. longitudinem, fit necessario ut suis certis momentis, etiam particulis ejus harmonicis, scil. 30. 60. 90. 120. &c. graduum distent. Itaque harmoniae cantus quaeruntur intus a canente, harmoniae radiorum expectantur deforis a Natura sublunari, observantur cum incidunt, dinoscuntur a non harmonicis, (& sic ab illa suum ESSE accipiunt) excipiunturque & applicantur. Breviter, configurationes praecinunt, Natura sublunaris saltat ad leges hujus cantilenae.
+
+V\. Quintum discrimen est quodammodo annectendum primo [#f_0222_m4]_. Nec enim latitudine tantum differunt Harmoniae hujus & praecedentis libri, sed etiam ordine respectuum diversorum, quibus Figurae Geometricae gignunt utrumque genus Harmonicarum proportionum: tertio namque libro potior fuit respectus Scibilitatis, quarto isto potior erit Congruentiae. Sed de hoc quinto discrimine jam Cap. V. ex professo agemus, in explicatione Axiomatum.
+
+.. [#f_0222_m1] *Marginalis (1619, p. 132)*: Non tamen momentaneus earum effectus.
+.. [#f_0222_m2] *Marginalis (1619, p. 132)*: Fol. 124. Sunt mixtae incongruis inefficacibus
+.. [#f_0222_m3] *Marginalis (1619, p. 132)*: Sunt necessariae non procuratae.
+.. [#f_0222_m4] *Marginalis (1619, p. 132)*: Dissimilitudo in causarum ordine.

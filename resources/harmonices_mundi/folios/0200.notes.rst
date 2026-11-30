@@ -1,0 +1,41 @@
+Folio 0200 (Page 110, Sig. O3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0199.rst``): Page 109 (sig. ``O3r``, catchword ``partim``), ending mid-sentence ``Respondeo,``.
+- **Current Folio** (``0200.rst``): Page 110 (running header ``110   De Configurationibus``, marginal section label ``CAPUT I.`` at top left, unsigned verso ``O3v``, catchword ``ſeu o-``). Continues Kepler's answer to how external sensible terms enter the soul, distinguishing seven equivocal degrees of "passion" (*passio*) illustrated through water: (1) heating, (2) soaking/tasting, (3) tactile contact, (4) odor vapor, (5) audible sound species, (6) visual light rays, and (7) sensory impressions passing from the sense vestibules into the inner faculties. Ends mid-sentence ``ab sensuum vestibulis``.
+- **Following Folio** (``0201.rst``): Page 111 (unsigned recto ``O4r``) — opens ``seu orificiis, recipiuntur introrsum``, completing the seventh degree of passion and transitioning to the abstract vs. concrete status of sensible harmonies (start of the nine folios previously omitted from ``cap_01``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAPVT I.`` (section locator header; not footnoted).
+- Left margin, beside lines 11–13 (anchored at ``gradus passionum.`` via ``[#f_passionum_gradus]_``): ``Paſſionum æquivoca-rum gradus`` -> ``Passionum aequivocarum gradus`` (no terminal period in 1619).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Corrections Over Earlier Draft ``cap_01/la.rst``**:
+  - Line 4 prints ``ſpeciebus ſuis`` (not ``species suis``).
+  - Line 7 prints ``Harmoniæ ſenſibilis`` (not ``sensilis``).
+  - Line 10 prints ``æquivocè dictæ`` (not ``aequivoca dicta``).
+  - Recovered the bottom line of p. 110 (``jam hæ ſpecies ſenſiles ab ſenſuum veſtibulis``), which had been truncated off the earlier draft along with pp. 111–119, as well as the left-margin note ``Passionum aequivocarum gradus``.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 18 prints ``caleſit`` for ``calescit``; preserved verbatim and annotated via ``[#f_calesit]_``.
+  - Line 41 prints ``ulterùis`` for ``ulterius``; preserved verbatim and annotated via ``[#f_ulteruis]_``.
+  - Lines 47–48 print ``ſen-ſenſoria`` across the line wrap for ``sensoria``; preserved verbatim and annotated via ``[#f_sensensoria]_``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``cōparantur`` -> ``comparantur``, ``terminorū`` -> ``terminorum``, ``Eſſētia`` -> ``Essentia``, ``conſtituam⁹`` -> ``constituamus``, ``grad⁹`` -> ``gradus``, ``paſſionū`` -> ``passionum``, ``q̄a`` -> ``quia`` (line 19), ``n.`` -> ``enim`` (line 35), ``ſup̄ficie`` -> ``superficie``, ``ipſumq;`` -> ``ipsumque``, ``corp⁹ aq̄`` -> ``corpus aquae``, ``affecerūt`` -> ``affecerunt``, ``ſibiq;`` -> ``sibique``, ``p̄ſtrepant`` -> ``perstrepant``, ``itaq;`` -> ``itaque``.
+  - Standard abbreviations ``scil.`` (line 13) and ``sc.`` (line 44) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``radii`` / ``radij`` -> ``radii``, ``auditorij`` -> ``auditorii``, ``viſorij`` -> ``visorii``; ``A qua`` -> ``Aqua``.
+  - Long-s ``ſ`` and ligatures ``æ`` normalized; grave/acute/circumflex accents stripped (``cùm``, ``verò``, ``omninò``, ``eóque``, ``æquivocè``, ``Primùm``, ``cauſâ``, ``eíque``, ``digeritq́ue``, ``tantùm``, ``ideò``, ``à``, ``leniſſimè``, ``odoratuq́ue``, ``hîc``, ``recipiturq́ue``, ``Sextò``, ``Septimò``, ``poſtquàm``, ``adeò``, ``certè``, ``ablatâ illâ``, ``ſæpè``).
+  - Preserved 1619 internal variation between ``eius`` and ``ejus`` and ``obiecta`` (line 3).
+- **Cross-Folio Boundary**: Opens mid-sentence ``partim agendo`` (continuing ``Respondeo,`` from ``0199.rst``) and ends mid-sentence ``ab sensuum vestibulis`` (catchword ``ſeu o-``) for clean joining with ``0201.rst``.

@@ -1,0 +1,25 @@
+:folio: 0048
+:page: 30
+:signature: D3v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_42
+:title: Liber I Prop. XLII end & Prop. XLIII (p. 30)
+:language: la
+:kind: body
+:status: ok
+
+*minores sunt junctis potentiis DA, AB, rectangulo sub RA, AB bis, hoc est, rectangulo sub SA, AB semel. Atqui duo rectangula sub SA, AB, & sub SB, BA constituunt totum quadratum BA. Ablato ergo rectangulo sub SA, AB, relinquitur quadratum ipsius DA, & rectangulum sub SB, BA, junctaque aequantur quadrato DB. Cum vero BA semidiameter sit proportionaliter secta in S, & pars major AS: rectangulum igitur SB, BA est aequale quadrato SA. Ergo latus Pentagoni potest duo quadrata DA & AS; laterum scilicet Hexagoni & Decagoni.*
+
+*Quod attinet stellae Pentagonicae latus BF: illud est compositum ex BD, vel BQ, latere Pentagoni, & ex QF, ejus secti proportionaliter parte majori: per 8. Tredecimi: quod idem etiam probari potest ex triangulo quinquangulari FBH, ut supra.*
+
+*Cum igitur latus Pentagoni possit semidiametrum quae est Effabilis longitudine, & ejus sectae proportionaliter partem Majorem, ut in schemate praemisso semicirculari, PG potest PA, & AG, & ut PA est ad AG, sic sit PG latus Pentagoni ad latus suae stellae: sit vero ut PA ad AG, sic PG ad GX. Ergo GX est illud latus stellae, potestque & GA semidiametrum Circuli circa figuram Decangulam, & AX compositam ex PA & AG. Quare per ibi demonstrata GX est Mizon, GP Elasson. Singula igitur sunt in octavo gradu scientiae, ejusque secundo ordine. Quia vero junctae lineae PG, GX faciunt quadratorum summam Effabilem, sc. aequalem quadrato PX, quod est ipsius GA Effabilis quadrati quintuplum: eademque PG, GX rectangulum formant Meson; hoc nomine junctae PG, GX sunt in gradu scientiae sexto, de quo est XVIII. praemissa. Denique quia latus Pentagoni & latus stellae sunt ut sectionis divinae pars major & tota; ideo sunt etiam in gradu scientiae quarto, junctae invicem: vide XXIX. hujus. Consequitur autem has proprietates, ut sicut Pentagoni latus est Elasson, Stellae Mizon, sic etiam composita ex utroque sit iterum Mizon, & latus Pentagoni sit hujus compositae ut Mizonis, elementum minus; Latus vero stellae sit illius Elementum majus; & ut etiam differentia inter utrumque latus sit aliqua Elasson, scilicet DQ vel QF. per eandem XXIX. hujus.*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_43
+
+XLIII. Propositio.
+------------------
+
+Plana Decagoni & Pentagoni, cadunt in Gradus scientiae remotiores, ut & latus Icosigoni, & reliqua hujus classis figurarum.
+
+*Nam latus Pentagoni FH, ductum in AN facit duplum FAH quintae partis Areae Pentagonicae. Est vero FH Elasson, & AN est talis, quae potest Effabile AF, diminutum potentia Elassonis FN. Si autem quod est ab Elassone, auferatur ab eo, quod est ab Effabili, relinquitur nova species lineae, quae potest tale residuum. Rectanguli vero contenti sub tali linea nova & sub Elassone, species adhuc remotior erit; area vero Pentagoni erit ei commensurabilis, scilicet ut*

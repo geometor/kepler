@@ -1,0 +1,22 @@
+:folio: 0231
+:page: 141
+:signature: S3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 141)
+:language: la
+:kind: body
+:status: ok
+
+Hic figura figurae in uno & eodem aspectu fuit collata; in sequenti gemina, supposita eadem figura, opponetur ejus Congruitas Scibilitati.
+
+**Propositio VII.**
+
+In figura circumferentiali praestat Congruentia Scibilitati lateris; in centrali vicissim, praestat Scibilitas lateris, Congruentiae figurae.
+
+*Pertinet haec propositio ad consummationem rei, Prop. III. inchoatae. Etsi enim potior in IV. quam in III. est Congruentia, potior etiam libro III. fuit demonstrabilitas: haec tamen a constitutione Aspectuum non penitus est separanda: cum nulli Congruentiae sua desit scientifica determinatio, adeoque ab illa dependeat, cum lateris, tum praecipue areae comprehensae a figurae lateribus: ab angulis enim, in quibus residet aptitudo ad congruendum, arcessitur demonstratio.*
+
+*Quod igitur propositionem hanc ipsam attinet, videtur contrarium ejus verum esse, tam in uno, quam in altero. Nam quod figuram centralem attinet, ejus unus angulus per radios actu ipso est expressus; Circumferentialis nullus exprimitur angulus, sed tantum latus quadamtenus: Congruentia vero est angulorum: ergo videtur illa potissimum in Centrali spectanda. Nam si natura sublunaris percipit quantitatem anguli, quem duorum planetarum radii formant in terra, videtur etiam percipere posse ejus anguli aptitudinem, quam habet cum aliis, ad congruendum.*
+
+*Quod vicissim in circumferentiali potius sit spectanda Scibilitas lateris quam Congruentia figurae, id sic patere videtur. Scientia enim, qua scitur figura, ut libro primo demonstratum est, consistit in aequalitate, vel lateris, cum parte effabili diametri, vel quadrati de latere, cum parte effabili de quadrato diametri, vel areae Figurae, cum eadem; vel in alia connexione & determinatione sive lateris, sive ejus quadrati areaeve, ad diametrum vel ejus quadratum. Posito igitur, quod Natura sublunaris habeat sensum circuli Zodiaci, circuli nimirum sensibilis, foris stantis, quem ipsa examinet ad ideam circuli abstracti intellectualis, quam ipsa secum habet intus connatam seu concreatam: tunc sane sequitur, quod ordine naturae prius sentiat, quantus arcus Zodiaci sit a duobus planetis interstinctus, & quanta recta illi subtendatur, cujus qualitatis, sit ne effabilis longitudine, an sola potentia quadrati; anne cum alia quadam effabilem faciat summam quadratorum, & rectangulum effabile; in qua proprietate fundatur Effabilitas areae: haec inquam prius innotescere Naturae sublunari videntur ordine naturae, quia latus prius est figura, ex lateris multiplicatione descripta; postea demum, ubi tota figura fuerit in Zodiaco circulo, patescunt ejus anguli, eorumque quantitas, & an ii sint ex congruis, & an figura omnibus angulis concurrat ad eandem congruentiae speciem, & an continuabilis sit congruentia. Breviter congruentia est affectus angulorum, scibilitas laterum. Ubi ergo prius innotescit figurae angulus, quam latus; ibi priores & potiores videntur esse partes Congruentiae, quam Scibilitatis; ubi posterius, posteriores. At figurae ad centrum pertingentis prius innotescit angulus; figurae vero in superficie descriptae (per duos puta solos planetas) prius innotescit latus: recte ergo fieri videtur, si in figura centrali potior habeatur congruentiae ratio, in superficiali, potior scibilitatis.*

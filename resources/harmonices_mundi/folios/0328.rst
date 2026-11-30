@@ -1,0 +1,30 @@
+:folio: 0328
+:page: 236 [impr. 225]
+:signature: Gg2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 236 [impr. 225])
+:language: la
+:kind: body
+:status: ok
+
+*Venus vero & Mercurius, utpote genus Harmoniae non mutantes, non etiam requirebant perfectas inter utramque bigam, tam apheliorum quam periheliorum motuum: sed successit pro Harmonia perfecta apheliorum, ut quae fermentata jam fuit, Harmonia perfecta convergentium: ut sicut Venus inferiorum superior, propriam motuum proportionem habet minimam omnium per XXVIII. Mercurius, inferiorum inferior, proportionem propriam, maximam omnium sortitus est, per XXX: sic etiam propria Veneris, omnium propriarum esset imperfectissima, seu ab Harmoniis remotissima; propria vero ☿ omnium propriarum perfectissima, id est Harmonia absoluta, sine fermento; & sic tandem undique rationes essent oppositae.*
+
+Sic enim magnalia sapientiae suae decoravit is, qui est ante saeculum & usque in saeculum: nihil redundat, nihil deficit; nec locus est censurae cujusquam. Quam desiderabilia opera ejus, &c. omnia duplicia unum contra unum, nec ulli suum deest oppositum; uniuscujusque confirmavit (*rationibus optimis stabilivit*) bona (*Ornatum & decentiam*) & quis saturabitur videns gloriam eorum?
+
+XLVI. Axioma.
+-------------
+
+Solidarum figurarum interlocatio inter Orbes planetarios, si libera est, nec praecedentium causarum necessitatibus impedita, perfectione sequi debet analogiam inscriptionum & circumscriptionum geometricarum; adeoque & conditiones proportionis inscriptorum ad circumscriptos.
+
+*Nihil enim est magis consentaneum quam, ut inscriptio physica Geometricam, tanquam opus typum suum, exacte repraesentet.*
+
+XLVII. Propositio.
+------------------
+
+Si Figurarum inter Planetas inscriptio libera fuit, Tetraedron supra tangere debuit angulis orbem perihelium Jovis exacte, infra centris planorum, aphelium Martis exacte: Cubus vero & Octaedron, angulis in Orbem perihelium sui quaeque Planetae insistentes, centris planorum penetrare debuerunt orbem sui interioris; sic ut illa centra versentur intra Orbes, aphelium & perihelium: Dodecaedron contra & Icosiedron, angulis extra stringentes suorum Planetarum Orbes perihelios, centris planorum non plane attingere debuerunt aphelios orbes suorum interiorum: Echinus denique Dodecaedricus, stans angulis in perihelio orbe Martis, mediis punctis inversorum laterum, radios binos solidos interstinguentium, debuit venire proxime orbem aphelium Veneris.
+
+*Est enim Tetraedron figura media Primariarum, & ortu & situ in Mundo, aequaliter igitur, si nihil impediebat, sumovere debuit utramque regionem & ♃ & ♂. Cui quia Cubus sursum erat & exterius, Dodecaedro* [#f_0328_n1]_ *deorsum & interius: par erat ergo, ut & illorum inscriptio affectaret contrarietatem ejus, cujus Tetraedron tenebat medium, & altera illarum excessum faceret inscriptionis, altera defectum; altera sc. interiorem orbem quadamtenus penetraret, altera non attingeret. Et quia Octa-*
+
+.. [#f_0328_n1] *Nota diplomatica (1619, p. 236 [impr. 225])*: The 1619 Linz print omits the final ``n`` (or nasal macron) in ``Dodecaedro`` (for nominative ``Dodecaedron``); preserved verbatim.

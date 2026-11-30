@@ -1,0 +1,39 @@
+Folio 0234 (Page 144, Sig. S4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0233.rst``): Page 143 (sig. ``S4r``, catchword ``Si duo``) — concludes with **AXIOMA III**.
+- **Current Folio** (``0234.rst``): Page 144 (running header ``144   DE CONFIGURATIONIBUS``, unsigned verso ``S4v``, catchword ``primo``). Supplies the italicized scholium to **Axioma III**, states **Propositio IX** enumerating all twelve efficacious zodiacal aspects (in seven dual pairs with Kepler's printed aspect glyphs and cross-references to Figures I–XII), and introduces **Propositio X** (first degree of efficacy: Conjunction ``☌`` and Opposition ``☍``), ending mid-sentence ``ut libro``.
+- **Following Folio** (``0235.rst``): Page 145 (sig. ``T1r``) — opens ``*primo patuit. Ergo per Axioma III...*``, concluding **Propositio X** and proceeding to **Propositio XI** and **Propositio XII**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Left margin, beside the Diameter/Opposition woodcut (anchored at ``in Oppositione ☍`` via ``[#f_0234_m1]_``): ``Characte-`` / ``res usitati.`` followed directly below by the Opposition glyph ``☍`` (two circles joined by a diagonal bar, with the upper-right loop filled with ink — misrepresented as ``☌`` in secondary editions).
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initials**: Two-line roman capital ``C`` + small capital ``O`` (``COnfigurationes``) opening **Propositio IX**, and ``E`` + ``F`` (``EFficacitatis``) opening **Propositio X**.
+- **Unextracted Woodcut Diagram (Propositio X)**: Large circular woodcut set on the left beside the scholium to **Propositio X** (reusing the Figura I block from p. 135, fol. 0225): circle with central Earth dot and full oblique diameter extending past the circumference to two exterior 6-rayed planetary stars at unequal distances (180° Opposition). Not extracted into ``0234.json``; documented here without embedding non-existent graphic files.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Aspect Glyphs Verified Against Scan**:
+  - ``Oppositio ☍`` (U+260D), ``Quadratus □`` (U+25A1), ``Trinus △.`` (U+25B3), ``Sextilis ⚹`` (U+26B9, 6-rayed line star), ``Biquintilis ⛤`` (U+26E4, 5-pointed interlaced pentagram), ``Conjunctionis ☌`` (U+260C).
+  - ``Sesquadri ⚼``: 1619 custom double-looped hourglass/star-cross punch; normalized to ``⚼`` and documented via ``[#f_0234_sesquadri]_``.
+  - ``Semisexti ✳``: 1619 custom horizontally bisected multi-rayed starburst punch; normalized to ``✳`` and documented via ``[#f_0234_semisexti]_``.
+  - ``Quintilis``: 1619 inserts a custom five-terminal hooked-cross glyph (vertical stem with top crossbar and twin outward-curling bottom hooks) before the comma; omitted in secondary editions and annotated via ``[#f_0234_quintilis]_``.
+- **1619 Readings Verified Against Scan**:
+  - Line 2 prints ``magis erit tale, Sic autem intellige;`` (comma before capitalized ``Sic``; preserved verbatim).
+  - Line 14 prints ``& 150 Quinquuncis, Ex Dodecagono`` (no period after ``150``, spelling ``Quinquuncis``, capitalized ``Ex``; preserved verbatim).
+  - Line 38 prints ``scientiâ contineatur determinatione demonstrativâ`` (ablative ``scientia``; preserved verbatim).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-caps ``COnfigurationes`` -> ``Configurationes``, ``EFficacitatis`` -> ``Efficacitatis``.
+  - Initial italic ``v`` -> ``u``: ``vt libro`` -> ``ut libro`` (line 39).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``radij`` -> ``radii``), and Latin grave/circumflex diacritics (``quòd``, ``Quòd``, ``verò``, ``à``, ``cùm``, ``circumferentiâ``, ``certè``, ``scientiâ``, ``demonstrativâ``) normalized.
+- **Cross-Folio Boundary**: Ends mid-sentence ``*...ut libro*`` (catchword ``primo``), continuing cleanly onto ``0235.rst``.

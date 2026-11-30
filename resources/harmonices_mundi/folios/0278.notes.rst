@@ -1,0 +1,29 @@
+Folio 0278 (ad pag. 186, Folding Copperplate) — Transcription & Diplomatic Notes
+================================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folios**: Page 186 (``0276.rst``, sig. ``Aa1v``, marginal pointer ``Huc refer schema ♄ ♃ ♂ ☉ ♀ ☿.``), followed by the unprinted blank verso ``0277.png`` of this tipped-in folding copperplate leaf (classified ``blank`` in ``structure_map.json`` and skipped).
+- **Current Folio** (``0278.rst``): Unnumbered, unsigned tall vertical engraved copperplate labeled ``ad pag. 186``, scaled directly to :person:`Tycho Brahe's <brahe>` eccentric planetary intervals and referenced in Chapter III, Axiom II (p. 186). Shows the triple aphelion/mean/perihelion concentric bands of **Saturn** and **Jupiter** separated by **CUBUS** and **TETRAHEDRON**, down to the complete inner concentric system of **Mars** (triple bands labeled ``A, B, C`` at top and ``D, E, F`` at bottom, with the eccentric orbit ``AD`` tangent to outer ring ``AF`` at ``A`` and inner ring ``CD`` at ``D``), **DODECAHEDRON**, **TELLURIS ET LUNAE**, **ICOSIHEDRON**, **VENERIS** (three rings merged by copperplate narrowness, as noted on p. 186), **OCTOHEDRON**, **MERCURII**, and the central radiant **Sun**, intersected by the dotted circle ``GH`` inscribed *Tychoni Iter Solis*.
+- **Following Folio** (``0279.rst``): Page 187 (sig. ``Aa2r``) — continues Axiom IV on the polyhedral gaps and Kepler's *Echinus* (stellated dodecahedron), then opens Axiom V.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (engraved copperplate sheet bearing only engraved plate inscriptions and index letters ``A–H``).
+
+Graphics & Calibration
+----------------------
+
+- **Plate Manifest** (``0278.json``): Extracted plate ``0278.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0278.g1.svg``, embedded via ``.. container:: kepler-plate-pair``.
+- **Assigned Unit**: Routed to ``harmonices_mundi/liber_v/cap_03_prop_08`` in ``structure_map.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Engraved Inscriptions Verified Directly on ``0278.png``**:
+  - Top label: ``ad pag. 186`` (a faint modern/archival pencil mark above it is not part of the engraving).
+  - Outer arcs (descending radially toward the Sun): ``SATURNI orbis`` (bracketed ``Aphelius``, ``Medius``, ``Periheli⁹`` -> ``Perihelius``), ``CUBUS``, ``JOVIS orbis`` (bracketed ``Apheli⁹``, ``Medius``, ``Periheli⁹`` -> ``Aphelius``, ``Medius``, ``Perihelius``), ``TETRAHEDRON``.
+  - Inner full concentric circles: dotted solar circle ``G`` — ``Tÿchonj Iter Solis`` (-> ``Tychoni Iter Solis``) — ``H``; ``MAR-TIS`` with axis labels ``A, B, C`` (top) and ``D, E, F`` (bottom); ``DODECAHEDRON``; ``TELLURIS ET LUNÆ`` (-> ``TELLURIS ET LUNAE``); ``ICOSIHEDRON``; ``VENERIS``; ``OCTOHEDRON``; ``MERCURII``; central flaming solar disc.
+  - Note the copperplate's engraved ``-HEDRON`` spellings (``TETRAHEDRON``, ``DODECAHEDRON``, ``ICOSIHEDRON``, ``OCTOHEDRON``), contrasting with the letterpress ``-edron`` / ``-ëdron`` spellings in the surrounding text.

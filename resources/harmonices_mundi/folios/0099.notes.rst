@@ -1,0 +1,33 @@
+Folio 0099 (Liber III, Page 9, Sig. B1r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0098.rst``): Liber III, Page 8 (sig. ``A4v``, catchword ``um``), ending mid-word ``& iudicio auri-``.
+- **Current Folio** (``0099.rst``): Liber III, Page 9 (running header ``HARMONICIS LIB. III.   9``, signed ``B``, catchword ``CAPVT I.``). Completes ``aurium satisfacerent``, stating Kepler's central thesis that consonance arises not from discrete abstract numbers but from continuous geometric magnitudes whose constructible figures are *proprie scibiles* (intelligible to the Divine Archetype and human mind), and concludes the *Prooemium* with the complete table of contents (**CAPITA LIBRI III.**, Chapters I–XVI).
+- **Following Folio** (``0100.rst``): Liber III, Page 10 (sig. ``B1v``) — opens **CAPUT I.** (*De causis consonantiarum.*) and begins unit ``harmonices_mundi/liber_iii/cap_01``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Fleuron**: Tiny decorative type fleuron following ``Harmoniam`` at the end of *Caput XVI.* (standard compositor's ornament).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``interq;`` -> ``interque``, ``deniq;`` -> ``denique``, ``eòq;`` -> ``eoque``, ``quoq;`` -> ``quoque`` (twice), ``ubiq;`` -> ``ubique`` (twice), ``inq;`` -> ``inque``, ``totidemq;`` -> ``totidemque``, ``Literisq;`` -> ``Literisque``.
+  - ``cōſoni`` -> ``consoni``, ``Archetypū`` -> ``Archetypum``, ``Semitoniorū`` -> ``Semitoniorum``, ``Minimorū`` -> ``Minimorum``, ``Diapasō`` -> ``Diapason``, ``p̄`` -> ``per`` (*Caput V*).
+  - Original chapter-table abbreviations preserved verbatim: ``Caput. VIII.``, ``interval:``, ``Cap. XIII.``, ``Cap. XIV.``.
+- **Typography of *CAPITA LIBRI III.***:
+  - Chapter numbers are set in upright Roman and chapter descriptions in italics, except the solmization syllables ``Ut, re, mi, fa, sol, la.`` in *Caput X.*, which the 1619 print sets in upright Roman; preserved faithfully.
+  - *Cap. XIII.* and *Cap. XIV.* share a single printed line in 1619 to fit the page before signature ``B``; listed as distinct bullet items here.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``jam`` -> ``iam``, ``alijs`` -> ``aliis``, ``proprijs`` -> ``propriis``, ``majorum`` -> ``maiorum``, ``Conſonantijs`` -> ``Consonantiis``); vocalic ``v`` -> ``u`` (``vnius`` -> ``unius``).
+  - Long-s ``ſ`` and ligature ``æ`` normalized; Renaissance spelling ``negocio`` preserved verbatim; grave/circumflex accents stripped (``verò``, ``quàm``, ``Cùm``, ``à``, ``diſcretâ``, ``propriè``, ``impropriè``, ``Muſicâ``).

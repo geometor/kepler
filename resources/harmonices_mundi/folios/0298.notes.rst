@@ -1,0 +1,37 @@
+Folio 0298 (Page 206, Sig. Cc3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0297.rst``): Page 205 (sig. ``Cc3r``) — closes mid-word ``peri-`` with catchword ``helijs``.
+- **Current Folio** (``0298.rst``): Page 206 (running header ``206   DE MOTIBUS PLANETARUM``, left-margin running chapter mark ``CAP. V.`` at line 2, unsigned verso ``Cc3v``, catchword ``mnia``). Completes **Liber V, Caput V** (analyzing the perihelion tuning of Venus and deferring the causal proof of exact ratios and micro-discrepancies to Caput IX), then introduces ``.. unit-break:: harmonices_mundi/liber_v/cap_06`` and opens **Liber V, Caput VI** (*In Extremitatibus motuum Planetariorum expressos esse quodammodo Modos seu Tonos Musicos.*) with a plain 2-line roman drop-cap ``S``, stating that each planet continuously spans an interval between its aphelion and perihelion pitches without discrete leaps (*continua tensione*) and introducing the engraved planetary melodies on the facing page.
+- **Following Folio** (``0299.rst``): Page 207 (sig. ``Cc4r``) — opens mid-word ``mnia (infinita in potentia) permeantes actu:`` (healing ``o-`` / ``mnia``), presents the celebrated engraved planetary songs plate (``0299.g1``), completes Caput VI, and opens **Liber V, Caput VII**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at line 2: ``CAP. V.``
+- No substantive glosses in the outer margin.
+
+Graphics & Ornaments
+--------------------
+
+- **Display Drop-Cap ``S``**: Plain 2-line roman initial ``S`` opening ``Sequitur hoc ex antedictis`` in Caput VI.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - ``.. unit-break:: harmonices_mundi/liber_v/cap_06`` inserted directly before ``CAP. VI`` (matching ``structure_map.json`` where folio ``0298`` closes ``cap_05`` and ``0299`` opens in ``cap_06``). Note that the 1619 chapter display heading prints ``C A P. VI`` without a trailing period after ``VI``.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 7 prints ``12 pr.`` (unit slip of ``pr.`` for ``sec.``); preserved verbatim and annotated via ``[#f_0298_12pr]_``.
+  - Line 17 prints ``altiter`` for ``aliter``; preserved verbatim and annotated via ``[#f_0298_altiter]_``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - Line 19: ``q̄, apheli⁹`` (``q`` with superscript ``o`` = ``quo``, ``-us`` suspension ``⁹``) -> ``quo, aphelius``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``helijs`` -> ``heliis``, ``Mercurij`` -> ``Mercurii``, ``perihelij`` -> ``perihelii``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``verò``, ``ferè``, ``proximè``, ``extraordinariâ``, ``ſuâ``, ``cauſâ``, ``tantùm``, ``quodammodò``, ``articulatè``, ``continuâ``).
+  - Blackletter ``h`` (B-natural) rendered as ``*♮*`` (line 8 in Caput V; line 6 of Caput VI at ``at Jovi ♮,``).
+  - Preserved ``Cap; IX.`` (line 25) and planetary glyph ``♀`` verbatim.
+  - Preserved Kepler's single-paragraph opening of Caput VI (contrary to secondary editions that break a new paragraph before ``Vide singulos``).
+- **Cross-Folio Boundary**: Opens mid-word ``heliis vero Jovis`` (healing ``peri-`` from ``0297.rst``) and closes mid-word ``media o-`` (catchword ``mnia``, continuing ``mnia (infinita in potentia)`` on ``0299.rst``).

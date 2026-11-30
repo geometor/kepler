@@ -1,0 +1,25 @@
+:folio: 0228
+:page: 138
+:signature: S1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 138)
+:language: la
+:kind: body
+:status: ok
+
+*ciendorum, ibi major causae cognatio cum effectu, saltem probabiliter. Atqui ut Congruae figurae paucae sunt, ita etiam Aspectus pauci, quod experientia testatur: nisi enim pauci essent, magna esset confusio illorum, magna frequentia; ita ut singuli seorsim suis diebus observari non possent: at possunt observari, non sunt igitur infiniti numero:* [#f_0228_m1]_ *contra consonantiae possunt infinitae esse, augmentatione intervallorum per Diapason; ut scibiles figurae infinitae sunt.*
+
+*3. Ab Essentia Terminorum, in quibus consistunt proportiones hinc & inde. Motus, quorum affectio Soni, in FIERI considerantur, & quatenus tempus occupant; Radiationes magis in ESSE momentaneo. Sicut enim hoc momento est aliquod corpus, sic etiam hoc momento est aliqua radiatio: de Motu vero quod praeteriit, id non est amplius, quod sequitur, id nondum est, in momento nihil est.* [#f_0228_m2]_ *Congruentia vero magis videtur eorum esse quae SUNT, quam eorum quae FIUNT: Congruunt enim latera seu parietes domus, ut sit domus; non ut demum & perpetuo quidem, aedificetur. 4. A cognatione congruentiae ut causae, cum configurationibus. Sunt enim eae anguli: at congruentia quoque inest figuris, propter angulos.*
+
+Hactenus fuerunt inter se Oppositae, Consonantiae & Configurationes: in sequenti fiet oppositio alia in solis configurationibus, Congruentiae & Scibilitatis.
+
+**Propositio IV.**
+
+Ad configurationum Efficaciam plus potest Congruentia figurarum, quam Scibilitas.
+
+*Probatur a conditione Animae sublunaris, facultatumque etiam humanae animae, quae percipiunt aspectus. Hae igitur omnes sunt inferiores facultate discurrente & Intellectu: & cognatiores facultati sensitivae & praefectae operibus sensilibus: quin etiam instinctus illius, ut Cap. III. diximus, tanto est obtusior instinctu humano, quanto rudius est corpus Terrae, corpore hominis. Atqui etiam Congruentia est posterius aliquid Scibilitate, & quasi porrectum foras, in aliquod*
+
+.. [#f_0228_m1] *Marginalis (1619, p. 138)*: Figura VII.
+.. [#f_0228_m2] *Marginalis (1619, p. 138)*: Figura VIII.

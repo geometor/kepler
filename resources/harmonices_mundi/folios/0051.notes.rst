@@ -1,0 +1,31 @@
+Folio 0051 (Page 33, Sig. E1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0050.rst``): Page 32 (sig. ``D4v``) — ends mid-sentence ``Eodem modo probatur Scalenum BED habere angulos`` (catchword ``in pro-``).
+- **Current Folio** (``0051.rst``): Page 33 (running header ``DEMONSTRATIONE LIB. I.   33``, printed signature ``E`` = ``E1r``, catchword ``Nam``). Completes the angle ratios of scalene triangle ``BED`` (``1:2:4``), cites Campanus, Girolamo Cardano, and François Foix de Candale (*Candalla Flussas*), derives the two linked segment proportions along heptagon star-chord ``BF`` divided by trisectors ``EH`` and ``EG`` at ``I`` and ``K``, exposes why Cardano's *Proportio Reflexa* is indeterminate (the second proportion reduces tautologically to the first), and tabulates infinite integer solutions (superparticular from odd squares ``9, 25, 49, 81, 121`` and superpartient ``49, 64``).
+- **Following Folio** (``0052.rst``): Page 34 (sig. ``E1v``) — opens ``Nam ut 15. ad 9. sic 40. ad 24.``, verifying the final superpartient row ``(64, 40, 15, 9)``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin beside lines 24–27 (``Haec proportio... imposuitque Cardano``), anchored as ``[#f_0051_card]_``: ``Cardani p̄portio Heptagonica Reflexa.`` (expanded to ``Cardani proportio Heptagonica Reflexa.``).
+
+Graphics & Ornaments
+--------------------
+
+- None (numerical proportion table set with two horizontal rules at foot of page).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - Marginalia ``p̄portio`` → ``proportio``.
+- **Emended 1619 Printer's Typo**:
+  - Line 19: ``& EB eſt æqualis ipſis FB;`` → ``& EB est aequalis ipsi FB;`` (extraneous ``s`` on dative singular ``ipsi``; note also the earlier unvetted transcription misread ``coincidit`` on line 30 as ``coincipit``—the 1619 scan clearly prints ``coincidit``).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, Latin diacritics (``continuè``, ``duplâ``, ``Quòd``, ``quàm``, ``ſuprà``, ``ergò``, ``Eâdemque``, ``verò``, ``eâdem``, ``ſubtenſâ``, ``primùm``, ``utrâque``, ``cùm``, ``fruſtrà``) normalized.
+  - Note typographical transition: lines 1–2 conclude the italicized opening section from p. 32; paragraph 2 (``Quod si haec figura...``) shifts to Roman type.
+- **Cross-Folio Boundary**: Opens mid-sentence ``in proportione continue dupla.`` (joining ``habere angulos`` on ``0050.rst``) and concludes with the numerical proportion table (catchword ``Nam``).

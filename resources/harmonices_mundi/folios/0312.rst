@@ -1,0 +1,26 @@
+:folio: 0312
+:page: 220
+:signature: Ee2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 220)
+:language: la
+:kind: body
+:status: ok
+
+**XIV. Propositio.**
+
+Motuum Martis extremorum propria proportio debuit fieri major quam Diatessaron 3. 4. & circiter 18. 25.
+
+*Sint enim praecise jam Harmoniae 5. 24. & 1. 8. seu 3. 24. Iovi & Marti communiter attributae, Prop. XIII. Auffer minorem 5. 24. a majore 3. 24. restat 3. 5. summa propriarum utriusque. At Iovis solius propria, supra quidem pr. XI. inventa est 5. 6. Hanc igitur aufer a summa propriarum 3. 5. Hoc est, aufer 25. 30. ab 18. 30. restat Martis propria 18. 25, quae est major quam 18. 24 seu 3. 4. Fiet autem adhuc major, si per sequentes rationes, communis major 1. 8. augeatur.*
+
+**XV. Propositio.**
+
+Inter convergentes motus, Martis & Telluris, Telluris & Veneris, Veneris & Mercurii, dispertiendae fuerunt Harmoniae 2. 3. Diapente, 5. 8. Sexta mollis, 3. 5. Sexta dura ; eaeque hoc ipso ordine.
+
+*Nam Dodecaedron & Icosaedron, figurae inter Martem, Tellurem, & Venerem interlocatae, minimam habent proportionem nter* [#f_0312_n1]_ *suos orbes, circumscriptum & inscriptum : ergo illis ex possibilibus Harmoniis minimae debentur, quippe cognatae propter hoc, & ut Ax. II. locum habeat. Atqui Harmoniae omnium minimae, sc. 5. 6. & 4. 5. non sunt possibiles, per VI. Ergo debentur figuris dictis, Harmoniae proxime majores hisce, scilicet vel 3. 4. vel 2. 3. vel 5. 8. vel 3. 5.*
+
+*Rursum figura inter Venerem & Mercurium interlocata, scilicet Octaedron, proportionem habet eandem suorum orbium, quam Cubus : at cubo pro minori Harmonia, quae est inter motus convergentes, obvenit Diapason, per VII. ergo deberetur per analogiam etiam Octaedro tanta, sc. 1. 2. pro minori, si nihil diversitatis accederet. Accedit autem hoc diversitatis, quod Cubicorum quidem planetarum, Saturni sc. & Iovis singulorum propriae motuum proportiones junctae, efficiebant summam non majorem, quam 2. 3, hic vero Octaedricorum Planetarum, Veneris & Mercurii, singulorum propriae junctae facient summam majorem quam 2. 3. quod facile sic apparet. Esto enim, quod requireret analogia inter Cubum & Octaedron, si sola esset; sit inquam Minor Octaedrica, major quam sunt hic praescriptae ; adeoque sit plane tanta, quanta fuit cubica, scilicet 1. 2: erat vero Major 1. 4. per. XII. Ablata igitur hinc, quam modo posuimus, Minore 1. 2, manet adhuc 1. 2. pro summa propriarum Veneris & Mercurii ; atqui 1. 2. plus est quam summa 2. 3. propriarum Saturni & Iovis. Et vero majorem summam hanc, major sequitur eccentricitas, per Cap. III. majorem vero Eccentricitatem sequitur minor proportio motuum convergentium, per idem Cap. III. Quare fit accessione majoris Eccentricitatis ad analogiam inter Cubum & Octaedron, ut minor etiam requiratur convergentium Veneris & Mercurii proportio, quam 1. 2. Id etiam conveniens erat Axiomati I. ut Harmonia Diapason absumpta in Cubicos, conciliaretur Octaedricis alia proxima, & per priorem demonstrationem, minor quam 1. 2. Est autem hac proxime minor 3. 5. quae ut*
+
+.. [#f_0312_n1] *Nota diplomatica (1619, p. 220)*: The 1619 Linz print omits the initial ``i`` in ``nter`` (for ``inter``); preserved verbatim.

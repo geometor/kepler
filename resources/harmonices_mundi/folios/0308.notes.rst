@@ -1,0 +1,34 @@
+Folio 0308 (Page 216, Sig. Dd4v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0307.rst``): Page 215 (sig. ``Dd4r``, catchword ``IV. Ax.``) — ends *III. Propositio.*
+- **Current Folio** (``0308.rst``): Page 216 (running header ``216   DE MOTIBUS PLANETARUM``, unsigned verso ``Dd4v``, catchword ``VII. Pro-``). States **IV. Axioma** (all planets must possess eccentricity as well as latitude, weaving out a three-dimensional hollow orb around the Sun like a silkworm's cocoon), **V. Propositio.** (each adjacent planetary pair receives two distinct harmonies, for diverging and converging extreme motions), and **VI. Propositio.** (the two smallest harmonies ``4:5`` and ``5:6`` cannot occur between adjacent planets because even the tightest polyhedral sphere ratio, dodecahedron/icosahedron ``1000:795``, exceeds ``5:4`` = ``1000:800`` and ``6:5`` = ``1000:833+``).
+- **Following Folio** (``0309.rst``): Page 217 (sig. ``Ee1r``) — opens with **VII Propositio.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside *IV. Axioma* heading: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``P``, ``C``, ``H`` open *IV. Axioma*, *V. Propositio.*, and *VI. Propositio.* respectively.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Heading ``IV. Axioma`` has no terminal period, whereas ``V. Propositio.`` and ``VI. Propositio.`` carry periods; preserved verbatim.
+  - Proof of *IV. Axioma* sets ``ESSE``, ``FIERI``, and ``FIT`` in all-caps italics.
+  - Proof of *V. Propositio.* prints ``per IV`` (no period after ``IV``), ``per Ax. I.`` (period before lowercase ``etiamque``), and ``Cap. V.`` verbatim.
+  - Proof of *VI. Propositio.* prints ``1000. ad 800,``, ``1000 ad 833 +.``, ``1000 ad 795 &c:``, Renaissance ``spacia``, ``Iam vero``, ``Capitis III Numerum 13.`` (no period after ``III``), and ``4. 5 & 5. 6.`` (no period after the first ``5``); all preserved verbatim.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - *V. Propositio.* opening: ``CViq;`` -> ``Cuique`` (two-line drop-cap ``C`` + capital ``V`` + ``iq;``).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``CViq;`` -> ``Cuique``, ``HArmoniæ`` -> ``Harmoniae``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``minùs``, ``quàm``, ``ſecundùm``, ``à``, ``tantùm``, ``ergò``, ``ideò``, ``quantitativâ``, ``verò``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **IV. Axioma** and ends cleanly at the end of **VI. Propositio.** (catchword ``VII. Pro-``).

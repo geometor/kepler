@@ -1,0 +1,39 @@
+:folio: 0088
+:page: 64
+:signature: H3v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_28
+:title: Liber II Prop. XXVIII cont. (p. 64)
+:language: la
+:kind: body
+:status: ok
+
+*que imparilaterarum rejicitur, per XXIII. cum duobus Octogonicis, planum locum implet: cum majoribus etiam superat 4 rectos; nec assurgit ad solidum angulum formandum. Ita transactum est cum Tetragono, cum duae solae debent esse planorum species.*
+
+*Duo Pentagonici cum uno Hexagonico aut quocunque alio unico rejectitium quid inchoant, per XXIII, quod supra etiam de Trigonico & Tetragonico cum binis Pentagonicis usurpavimus. Insuper cum uno Decagonico planitiem sternunt, nec cum illo aut majoribus assurgunt in soliditatem.*
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0088.g1.png
+      :alt: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Woodcuts of truncated Archimedean solids numbered 1 through 7
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Corpora Archimedea truncata 1–7 (1. Cubus Truncus, 2. Truncum Tetraëdron, 3. Truncum Dodecaëdron, 4. Truncum Icosihedron, 5. Truncum Octaëdron, 6. Truncum Cuboctaëdron, 7. Truncum Icosidodecaëdron).
+
+   .. picture:: 0088.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Archimedea 1–7 (Lincii 1619, p. 64, fol. 0088)
+      :caption: Vectorisatio calibrata (0088.g1.svg): Corpora Archimedea truncata 1–7 (fol. 0088).
+
+*Unus ergo Pentagonicus cum duobus Hexagonicis minus facit 4 rectis; & congruunt duodecim Pentagoni cum viginti Hexagonis in unum Triacontakaedyhedron, quod appello Truncum Icosihedron.* [#f_p64_x]_ *Formam habes signatam numero 4. Nec plura expectanda a Pentagono. Nam unus Pentagonus cum duobus Heptagonicis jam superat 4. rectos.*
+
+*Hexagonicus cum duobus aliis implet planitiem, cum majoribus superat 4 rectos. Itaque hic finis est mixtorum ex duabus speciebus.*
+
+*Quod si trium specierum Plana concurrere possunt ad unum angulum solidum: Primum anguli duo plani, unus Tetragoni, alter Pentagoni superant 2 rectos; majores his, multo magis: tres vero Trigonorum trium, aequant 2 rectos: nequeunt igitur tres Trigonici admitti, ne summa omnium superet 4 rectos. Duo vero Trigonici cum uno Tetragonico & uno Pentagonico vel pro eo Hexagonico, aut quocunque majori, rejiciuntur, per pr. XXIII. quia Trigonus imparilatera figura cingi deberet Tetragono & Pentagono, vel pro eo Hexagono &c.*
+
+*Unus igitur Trigonicus cum duobus Tetragonicis & uno Pentagonico, minus efficiunt 4 rectis, & congruunt 20 Trigoni cum 30 Tetragonis & 12 Pentagonis, in unum Hexacontadyhedron, quod appello Rhombicosidodecaëdron, seu sectum Rhombum Icosidodecaëdricum.* [#f_p64_xi]_ *Pingitur num. 11. fol. antecedentis.*
+
+*Unus Trigonicus, duo Tetragonici, cum uno Hexagonico, aequant rectos quatuor; cum uno majori, superant; nec ad solidum assurgunt. Mittamus igitur duos Tetragonicos.*
+
+*Unus Trigonicus, unus Tetragonicus, & duo Pentagonici superant 4 rectos; multoque magis si bini majores plani anguli admiscerentur. Desinunt igitur misceri anguli plani quaterni ad formandum unum solidum: desinit ergo & Trigonus ingredi mixturam triplicem. Nam unus Trigonicus, unus Tetragoni-*
+
+.. [#f_p64_x] *Marginalis (1619, p. 64)*: X. Truncum Icosiedron.
+.. [#f_p64_xi] *Marginalis (1619, p. 64)*: XI. Rhombicosidodecaedron.

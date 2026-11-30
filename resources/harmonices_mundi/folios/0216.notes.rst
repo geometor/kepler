@@ -1,0 +1,41 @@
+Folio 0216 (Page 126, Sig. Q3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0215.rst``): Page 125 (sig. ``Q3r``, catchword ``Ioni``) — ends mid-sentence ``ad Molossum −−−, Choriambum −˘˘−,``.
+- **Current Folio** (``0216.rst``): Page 126 (running header ``126   DE CONFIGURATIONIBUS``, unsigned verso ``Q3v``, catchword ``tatis``). Continues **Liber IV Caput III**, completing the metrical proportions of classical poetic feet (with marginal scansion diagrams of the remaining 6-morae compound feet and the four *Epitriti*), discussing histrionic dance and architectural proportions, explaining why vocal music surpasses all other human arts in exactness (because the throat acts as an ever-ready rectilinear pipe), and demonstrating why harmonic proportions become far more evident through motion (*successione motuum*) than in static continuous quantities.
+- **Following Folio** (``0217.rst``): Page 127 (sig. ``Q4r``) — opens mid-word ``tatis, & non ductis,`` (completing ``non cogi-`` as ``non cogitatis,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, above line 1: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Left margin, beside lines 1–3 (anchored at ``Ionicos & compositos suos`` via ``[#f_0216_m1]_``): five stacked 4-syllable 6-morae prosodic foot patterns — ``−−˘˘`` (Ionicus a majore), ``˘˘−−`` (Ionicus a minore), ``−˘−˘`` (Ditrochaeus), ``˘−−˘`` (Antispastus), ``˘−˘−`` (Diiambus).
+- Left margin, beside lines 4–10 (anchored at ``Epitritos, h. e. Sesquitertios appellantes`` via ``[#f_0216_m2]_``): ``Vnde pedi- / bus −−−˘ / −−˘− / −˘−− / ˘−−− / nomen Epi- / triti.`` -> ``Unde pedibus −−−˘, −−˘−, −˘−−, ˘−−− nomen Epitriti.``
+- Left margin, beside lines 10–12 (anchored at ``histriones etiam motu pedum`` via ``[#f_0216_m3]_``): ``Harmoniæ / hiſtrioni- / cæ.`` -> ``Harmoniae histrionicae.``
+- Left margin, beside lines 12–13 (anchored at ``In Architectonica`` via ``[#f_0216_m4]_``): ``Architecto; / nicæ.`` -> ``Architectonicae.`` (smudged/stray semicolon in place of hyphen at line break).
+- Left margin, beside lines 15–18 (anchored at ``exactiores sunt sonorum proportiones`` via ``[#f_0216_m5]_``): ``Harmoniæ / ex humanis / ſolæ cantus / cur exactiſ- / ſimæ?`` -> ``Harmoniae ex humanis solae cantus cur exactissimae?``
+- Left margin, beside lines 24–29 (anchored at ``multo evidentiores per motum, quam sine motu`` via ``[#f_0216_m6]_``): ``Cur har- / moniæ in / quantitati- / bus quieſ- / centium / non inſint / evidenter.`` -> ``Cur harmoniae in quantitatibus quiescentium non insint evidenter.``
+- Left margin, beside lines 35–39 (anchored at ``motu quodam pertransitur`` via ``[#f_0216_m7]_``): ``Cur motu / potiſſimū / eniteſcant / proportio- / nes.`` -> ``Cur motu potissimum enitescant proportiones.``
+
+Graphics & Ornaments
+--------------------
+
+- None (marginal prosodic foot scansion symbols in left margin beside lines 1–9 are transcribed directly via Unicode ``−`` and ``˘`` in footnotes ``[#f_0216_m1]_`` and ``[#f_0216_m2]_``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Paragraph 2, line 5 prints ``h. e.`` (*hoc est*), preserved alongside ``sc.`` (line 34).
+  - Paragraph 2, line 14 prints ``eae quam proximae harmonicis inveniuntur.`` (feminine plural adjective ``proximae`` agreeing with ``eae``, not secondary adverb ``proxime``).
+  - Paragraph 3, line 41 prints ``adq; comprehendendum sensibus exporrigantur.`` -> ``adque comprehendendum sensibus exporrigantur.`` (preposition ``ad`` + enclitic ``-que`` governing the gerund ``comprehendendum``, restoring the 1619 reading obscured as ``atque comprehendendum`` in secondary editions).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``Adeóq;`` -> ``Adeoque``, ``Cùmq;`` -> ``Cumque``, ``quæcunq;`` -> ``quaecunque``, ``ijſq;`` -> ``iisque``, ``earumq;`` -> ``earumque``, ``adq;`` -> ``adque``.
+  - ``-us`` glyph ``⁹``: ``nominib⁹`` -> ``nominibus``, ``uni⁹`` -> ``unius``, ``ſpectatorib⁹`` -> ``spectatoribus``, ``omnib⁹`` -> ``omnibus``, ``reb⁹`` -> ``rebus``, ``quib⁹`` -> ``quibus``, ``ej⁹`` -> ``ejus``.
+  - Nasal macrons: ``Grāmatici`` -> ``Grammatici``, ``repræſentātur`` -> ``repraesentantur``, ``excedēte`` -> ``excedente``, ``porrectū`` -> ``porrectum``, ``incōmenſurabiles`` -> ``incommensurabiles``, ``tamē`` -> ``tamen``, marginal ``potiſſimū`` -> ``potissimum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``ijdem`` -> ``iidem``, ``ijſq;`` -> ``iisque``, ``præcordijs`` -> ``praecordiis``), marginal ``Vnde`` -> ``Unde``, and Latin grave/circumflex diacritics (``verò``, ``unâ``, ``lineâ``, ``tantùm``, ``minùs``, ``quàm``, ``plurimùm``, ``à``, ``impenſiùs``, ``maximè``, ``priùs``, ``potiùs``, ``rectilineâ``, ``expeditiſſimè``, ``ſecundùm``, ``multò``, ``rectâ``, ``totâ``, ``quinûm``, ``quòd``, ``motûs``, ``cùm``, ``mixturâ``, ``datâ``, ``antè``, ``pòst``, ``ductâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``Ionicos & compositos suos`` (continuing ``0215.rst``) and ends mid-word ``non cogi-`` (catchword ``tatis``), preserved with trailing hyphen so ``folio_assemble.py`` heals ``cogitatis`` across ``0216`` -> ``0217``.

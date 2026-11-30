@@ -1,0 +1,24 @@
+:folio: 0221
+:page: 131
+:signature: R2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_04
+:title: Liber IV cap_04 (p. 131)
+:language: la
+:kind: body
+:status: ok
+
+denti viscerum Telluris, ad illos potissimum dies, quibus Errantia sidera radiis suis harmonice configurantur in Terris, testatur de eo, quod jam praemisimus; se scilicet non minus instinctu quodam naturali valere ad percipiendum proportiones angulorum harmonicas, quam pollet facultatem [#f_0221_facultatem]_ naturali, vitalis nostrae simili, ad corpus Telluris, officinasque subterraneas in montanis, certis Harmoniarum temporibus calefaciendas exagitandasque; ut illae magnam vaporum nebularumque copiam exhalent, ex qua, per Antiperistases frigoris superni, omnis generis meteora conformantur.
+
+In Terrae enim corpore ponenda est haec anima: quia nec anguli harmonici radiorum in ulla alia parte mundi, quam in Terra existunt [#f_0221_m1]_; & opera Naturae, quae ad configurationes radiorum sequuntur, ex Terrae visceribus, montiumque cavernis ortum trahunt.
+
+IV\. Quartum discrimen consistit in modis, quibus Harmoniae diversae in suis insunt subjectis.
+
+Nam Libro III. cum in Cantu inessent; in illo toto inerant, toto [#f_0221_m2]_ scilicet tempore, quo durabat cantus. Et quamvis intervalla vocum, ut omnia quantitate participantia, continuam admittant divisionem; non erat tamen ibi transitus cantui a sono inferiori per intermedios infinitos, usque ad eum, qui primo consonus aut concinnus esset, sed cum saltu & silentio trajiciebantur intermedia omnia, omnis vero vocalis commoratio erat in sonis inter se concinnis. Eodem modo in Concentu, quamvis inter Diapason & Dihex intersint infinita intervalla, non fiebat tamen intensio vocum continua, per omnia intermedia, quoad ex Diapason fieret Sexta, sed saltu ferebantur voces a mera Diapason in meram Sextam, intermediis omnibus silentio transmissis. Et in organis quidem saltabatur ab una canna ad aliam, in tensis, ut Instrumento & Harpe, ab una chorda ad aliam, vel si multisonae chordae usurparentur, ut in Clavichordio, Pandura, Chely, Cythara, ab uno tactu, aut in fistulis, ab uno foramine ad aliud; in gutture humano ab uno circulo arteriae asperae ad alium. Non sic in Libro IV. Nam quas in eo considerabimus harmonias, illae ut dici ceptum capite praecedenti, non semper existunt inter binorum planetariorum radiorum angulum, & inter quatuor rectos; sed fit continua separatio planetarum, quibus quidem hoc datum est, sub Zodiaco circulo, per intervalla ἀνάρμοστα omnia, in harmonica, quorum extremum, duo recti, semicirculus, seu oppositio: indeque retrogrado ordines [#f_0221_ordines]_ per intervalla rursum inconcinna & dissona omnia, usque in conjunctionem: nullus hic saltus fit ex uno angulo harmonico in alium, verbi causa ex Trigono in Quadratum; sed transitus ab illo ad hunc continuus est, per intermedia omnia. Propterea tempus universum motuum coelestium occupant configurationes [#f_0221_m3]_ radiorum inconcinnae, dispungunt vero saltem certis momentis, configurationes binorum, aut interdum trinorum, aut etiam quaternorum, harmonicae: reliquis in incongruentia pergentibus; ut si septem cannae Organicae sonos totidem dissonos continua tensionis alteratione emitterent, fieretque tensionum obviatione mutua, ut interdum
+
+.. [#f_0221_facultatem] *Nota diplomatica (1619, p. 131)*: The 1619 Linz print reads ``facultatem naturali`` (accusative ``facultatem`` with ablative ``naturali``, printer's slip for ``facultate naturali``).
+.. [#f_0221_m1] *Marginalis (1619, p. 131)*: Vide Cap. VII.
+.. [#f_0221_m2] *Marginalis (1619, p. 131)*: Dissimilitudo harmoniarum harum & Musicarum, in continuitate.
+.. [#f_0221_ordines] *Nota diplomatica (1619, p. 131)*: The 1619 Linz print reads ``retrogrado ordines`` (printer's slip for ablative singular ``ordine``).
+.. [#f_0221_m3] *Marginalis (1619, p. 131)*: Sunt momentaneae.

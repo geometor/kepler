@@ -1,0 +1,25 @@
+:folio: 0019
+:page: 1
+:signature: A1r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:title: Liber I Title Page — De Figurarum Regularium Demonstratione
+:language: la
+:kind: frontmatter
+:status: ok
+
+IO. KEPLERI HARMONICES MUNDI LIBER I.
+=====================================
+
+DE FIGURARUM REGULARIUM, QUAE PROPORTIONES Harmonicas pariunt, ortu, classibus, ordine & differentiis, causa scientiae & Demonstrationis.
+
+:person:`PROCLUS DIADOCHUS <proclus>`
+*Libro I. Comment. in I. Euclidis.*
+
+   Πρὸς δὲ τὴν φυσικὴν θεωρίαν (ἡ μαθηματικὴ) τὰ μέγιστα συμβάλλεται, τήν τε τῶν λόγων εὐταξίαν ἀναφαίνουσα, καθ’ ἣν δεδημιούργηται τὸ ΠΑΝ, &c: καὶ τὰ ἁπλᾶ καὶ πρωτουργὰ στοιχεῖα, καὶ πάντῃ τῇ συμμετρίᾳ καὶ τῇ ἰσότητι συνεχόμενα δείξασα, δι’ ὧν καὶ ὁ πᾶς οὐρανὸς ἐτελειώθη, σχήματα τὰ προσήκοντα, κατὰ τὰς ἑαυτοῦ μερίδας ὑποδεξάμενος.
+
+*Cum S. C. Mtis. Privilegio ad annos XV.*
+
+| LINCII AUSTRIAE
+| Excudebat Johannes Plancus,
+| *ANNO M. DC. XIX.*

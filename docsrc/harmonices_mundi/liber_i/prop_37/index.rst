@@ -1,0 +1,23 @@
+:layout: book
+:canonical_id: I.Prop. XXXVII
+:order: 38
+:folio: harmonices_mundi:0042
+
+.. _hm-liber-i-prop_37-en:
+.. _hm-liber-i-prop_37:
+
+Proposition XXXVII: The Regular 16-Gon (Hekkaedecagon) and Its Stars
+====================================================================
+
+.. folio:: harmonices_mundi:0042
+   :page: p. 24
+
+**The side of a Hekkaedecagon (16-gon) has a Geometric construction from its angles, yet the knowledge of its side wanders farther off into degrees less noble than all the foregoing; and much more so the sides of its stars, namely the chords subtending three, five, and seven sixteenths.**
+
+Because twice eight is sixteen, this figure is therefore described through the side of the Octagon upon the very same foundations by which the Octagon was previously described through the side of the Tetragon.
+
+Let :math:`QO` be no longer the side of the Tetragon, but of the Octagon, and let :math:`QT, TO` now be sides of the 16-gon, and let :math:`QP` be the side of the Octagonal star: this was previously a Mizon, and therefore :math:`LM`, its half, was a Mizon. Wherefore the rectangle under the Expressible line :math:`ST` and the Mizon :math:`LM` is of an altogether new species, of which—among the degrees explained above as the nobler ones—no mention is made. Now when such a new plane is subtracted from that which is contained under :math:`LT, TS` (Expressible in length), it leaves again some remoter species, namely the rectangle under :math:`MT, TS`, equal to the square of :math:`TQ`, the side of the Hekkaedecagon. Much more is this true of polygons of still more angles in this Class, such as those of :math:`32, 64, 128` angles, etc.
+
+Since the matter stands thus with a single side—that is, the chord subtending one sixteenth—when its square is subtracted from the square of the diameter, it leaves the chord subtending seven sixteenths; therefore that chord too belongs to a remoter degree.
+
+Now three sixteenths have a chord derived from the chord subtending three eighths by bisection: they therefore stand in a remoter degree than it. And the square of the chord subtending three sixteenths, subtracted from the square of the diameter, leaves the square of the chord subtending five sixteenths; this chord therefore stands again in a remoter degree.

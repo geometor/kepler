@@ -1,0 +1,27 @@
+:folio: 0143
+:page: 53
+:signature: G3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_09
+:title: Liber III cap_09 (p. 53)
+:language: la
+:kind: body
+:status: ok
+
+grammatis exprimuntur. At inter *d de.* est semitonium ; sic ut hae duae literae, licet eaedem, non tamen adscribantur loco eidem, sed succedentibus. Diesis vero est inter *de, e.* & competunt hae diversae literae in locum eundem : quae diversitas concedenda est mori antiquo, & usu mollienda. Denique inter *fe g, ge a, a b, h c, d de, ef.* sunt Semitonia. Itaque cautio hic est adhibenda, ne per analogiam aliquam ex scriptura eadem, de intervalli identitate quicquam praesumamus.
+
+Illud etiam praecipue mirum, & condonandum similiter antiquo mori ; quod in nonnullis Clavichordiis & organis (in quibus continuantur octavae) cum propter identitatem consonantiae Diapason eaedem literae jure merito repetantur, non id tamen fit initio facto a prima *A*, sed a secunda *b.* Hic enim est ordo characterum. *C. D. E. F. G. A. b. c. d. e. f. g. a. bb. cc. dd. ee. ff. gg. aa. bbb. ccc. ddd. eee. fff. ggg. aaa. &c.*
+
+Porro quod est diagramma in charta, hoc est Systema in organo, [#f_0143_m1]_ series scilicet chordarum omnium, unum intervallum consonum dividentium : quod, ut Cap : V. dictum, primo omnium convenit intervallo diapason : ex eo majoribus omnibus, quanta illa quodlibet Instrumentum complectitur.
+
+Etsi vero non est instituti mei, multum immorari in Musica veterum, cum sit obscuritatis plena ; non censui tamen praetereunda nomina, [#f_0143_m2]_ quibus illi sonitus octo in unius octavae Systemate indigetarint ; nam denominatio ista cognationem habet cum literis, de quibus egimus hactenus.
+
+Igitur veteres :person:`Aristotelis <aristotle>` tempore sic numerarunt chordas, Hypate, Parhypate, Lichanos, Mese, Paramese, Trite, Paranete, Nete. Hypates vox erat gravissima, dictaque sic esse videtur a situ suo in instrumento tenso, cum ad ludendum applicatur : eundem enim situm hodiedum obtinet in Chely, Pandura & Cythara.
+
+Cumque affirmet :person:`Aristoteles <aristotle>`, inter Hypaten & Parhypaten interfuisse diesin (hoc est Platonicum semitonium, qui duobus tonis majoribus ablatis a Diatessaron, relinquebat 243. 256. quod appellavit Diesin) Ergo Hypate eadem erat, quam signamus litera *A.* Parhypate, quam litera *b.* signat. Ergo Lichanos (a digito indice sic dicta) est *c.* Mese vero est *d* : dictaque est hoc nomine, quod inter septem erat media, quo tempore septem solae erant chordae in Psalterio, & pro octava pulsabatur prima. Paramese habet literam *de.* vel *e:* hanc vetustiores omittebant, Trite literam *f*; dicta sic est, quod esset tertia in ordine ab acuto, sicut nos sextam dicimus a gravi *A.* Paranete signatur litera *g.* Et Nete quasi quae ultima tangatur a plectro deorsum tracto, redit ad literam *a.* Confirmat hanc distributionem & hoc, quod inter Neten & Mesen Diapente interfuisse dicitur.
+
+Tale autem Systema chordarum octo, non poterat aliter utrique generi cantus inservire, nisi vel tactu digiti abbreviarentur Parhypate
+
+.. [#f_0143_m1] *Marginalis (1619, p. 53)*: Systema.
+.. [#f_0143_m2] *Marginalis (1619, p. 53)*: Vetusta nomina chordarum.

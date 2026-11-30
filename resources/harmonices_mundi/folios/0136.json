@@ -1,0 +1,20 @@
+{
+  "folio": "0136",
+  "section": "liber_iii_cap_07",
+  "title": "Harmonices Mundi — liber_iii/cap_07 (fol. 0136)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0136.g1.png",
+      "svg_file": "0136.g1.svg",
+      "bbox": [
+        320,
+        256,
+        1498,
+        983
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720)."
+    }
+  ]
+}

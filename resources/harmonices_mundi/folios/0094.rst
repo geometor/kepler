@@ -1,0 +1,22 @@
+:folio: 0094
+:page: 4
+:signature: A2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 4)
+:language: la
+:kind: body
+:status: ok
+
+tervallum Toni, usitatissimum in omni cantu. Atqui numerus 8. est cubus de 2. & numerus 9. est quadratum de 3. Iam igitur hi erant in promptu numeri 1. 2. 3. 4. 8. 9. Cum autem eadem unitas sit & quadratum suum, & cubus; Binarius vero quadratum suum haberet 4. & cubum 8. Ternario etiam praeter quadratum 9. adiunxerunt cubum suum 27. [#f_timaeus_lambda]_ quod existimarent, ad cubos usque progrediendum esse, propterea, quod Mundus totus & vocalia omnia, non superficiebus constarent inanibus, sed solidis corporibus. Denique ex hoc initio tanta coaluit opinio Numerorum horum, propterea quod essent Primi, eorumque quadrati & cubi; ut Pythagorei totam Philosophiam ex iis censuerint concinnandam. Nam unitas repraesentabat ipsis Ideam & Mentem & Formam, quia ut unitas individua est, eademque manet & quadrate multiplicata & cubice; sic ideae quoque indivisibiles & universales essent & semper Idem. Itaque unitatem fecerunt symbolum Naturae Identitatis, Numeros vero caeteros, symbola Naturae Alteritatis. Binarius igitur alteritatem signabat & Materiam, quia divisionem ille admittit, ut & ista; & ut ille quadrate multiplicatus fit 4. cubice 8. qui sunt numeri distincti a 2; sic materia instabilis & multiformis esse potest. Aliter, Binarius etiam animam signabat, quod cum Mens immobilis sit, aut motu uniformi sc. circulari gaudeat: Anima contra multiplices motus a corpore excipiat, adque motus rectilineos, qui sunt in sextuplici differentia, magis familiariter se habeat. Denique Ternarius notabat illis corpus, compositum ex forma & Materia, sicut 3. compositus est ex 2. & 1. & quia corpora mundana tot habent dimensiones, quot Ternarius unitates.
+
+Neque tantum Symbola erant Numeri, trium principiorum, sed iam ipsa Anima componebatur [#f_anima_numerus]_ ipsis ex hisce numeris, eorumque proportionibus omnibus, & subdivisionibus proportionum in sesquialteras, sesquitertias & sesquioctavas: ut Anima, vinculum Mentis & Corporis, esset in sua essentia nihil nisi Harmonia, exque harmoniis composita. Ad hoc dogma duxit illos procul dubio, consideratio ista, quod Anima humana delectetur tantopere vocibus, quae aliquas proportiones harmonicas magnitudine sua formant & continent.
+
+Excursus de Tetracty Pythagorico.
+---------------------------------
+
+Ex principiis paulo antea expositis videtur eruendus esse ille Tetractys, fons perennis Animae humanae, per quem Pythagorei iurabant; mea opinione sic, quod inter trium cuborum 1. 8. & 27. binos, verbi causa inter 1. & 8. duo medii proportionales sunt. 2. & 4. Itaque numeri quatuor 1. 2. 4. 8. quorum summa 15. vel 1. 3. 9. 27. quorum summa 40. faciunt illum Tetractyn. Duos autem proportionales habent bini cubici, sicut bini plani unum proportionalem, ut notum ex geometricis.
+
+.. [#f_timaeus_lambda] *Tabula marginalis Kepleri (1619, Liber III p. 4)*: Marginal Pythagorean-Platonic number triangle beside lines 1–4: ``1.`` / ``2. 3.`` / ``4. 6. 9.`` / ``8. 12. 18. 27.``
+.. [#f_anima_numerus] *Marginalis Kepleri (1619, Liber III p. 4)*: Anima Pythagoreis est Numerus & Harmonia.

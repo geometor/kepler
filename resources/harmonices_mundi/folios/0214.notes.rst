@@ -1,0 +1,46 @@
+Folio 0214 (Page 124, Sig. Q2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0213.rst``): Page 123 (sig. ``Q2r``, catchword ``Res``) — opens **Liber IV Caput III** (*Quae sint Genera τῶν ἡρμοσμένων...*), ending ``de posteriori nunc porro agendum accuratius.``
+- **Current Folio** (``0214.rst``): Page 124 (running header ``124   DE CONFIGURATIONIBUS``, unsigned verso ``Q2v``, catchword ``toto``). Continues **Caput III** in one unbroken paragraph systematically enumerating seven candidate genera of harmonized things (the immaterial Soul, the number of planetary bodies, their sizes/volumes, their distances from the Sun/world-base, their true speeds through the aether, their apparent motions under the Zodiac, and their initial zodiacal configuration at creation), explaining why celestial motions—existing in continual *FIERI* rather than static *ESSE*—cannot exhibit constant harmonies at every instant.
+- **Following Folio** (``0215.rst``): Page 125 (sig. ``Q3r``) — continues mid-sentence ``toto circulo, vel recta...`` (completing ``Sicut enim non in``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. III.`` (not anchored as footnote).
+- Left margin, beside line 2 (anchored at ``est Anima`` via ``[#f_0214_m1]_``): ``1. In Anima``
+- Left margin, beside lines 7–9 (anchored at ``Numerus igitur`` via ``[#f_0214_m2]_``): ``2. An in Nu / mero Pla- / netarum.`` -> ``2. An in Numero Planetarum.``
+- Left margin, beside lines 15–17 (anchored at ``non suppeterent`` via ``[#f_0214_m3]_``): ``3. An in mo / libus corpo / rum.`` -> ``3. An in molibus corporum.``
+- Left margin, beside lines 23–24 (anchored at ``eorum intervalla`` via ``[#f_0214_m4]_``): ``4. An in in- / tervallis.`` -> ``4. An in intervallis.``
+- Left margin, beside lines 28–31 (anchored at ``causa suae essentiae`` via ``[#f_0214_m5]_``): ``5 An in mo / tuum cele- / ritate con- / stanter.`` -> ``5. An in motuum celeritate constanter.`` (period after ``5`` regularized to match items ``1.``–``4.``, ``6.``–``7.``).
+- Left margin, beside lines 34–38 (anchored at ``sub Zodiaco`` via ``[#f_0214_m6]_``): ``6. An in mo / tibus appa- / rentib⁹ sub / Zodiaco / constanter.`` -> ``6. An in motibus apparentibus sub Zodiaco constanter.``
+- Left margin, beside lines 38–42 (anchored at ``in principio motuum`` via ``[#f_0214_m7]_``): ``7. An in situ / eorum ini- / tiali appa- / rente, sub / Zodiaco.`` -> ``7. An in situ eorum initiali apparente, sub Zodiaco.``
+- Left margin, beside lines 43–45 (anchored at ``in altum & profundum`` via ``[#f_0214_m8]_``): ``In multis / non con- / stanter.`` -> ``In multis non constanter.``
+
+Graphics & Ornaments
+--------------------
+
+- None. Pure text page set as a single continuous block paragraph with 8 marginal rubrics.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan & Emendation**:
+  - Line 2 prints ``Imateriata`` (missing second ``m``; emended to ``Immateriata`` and noted via ``[#f_0214_imateriata]_``).
+  - Line 2 prints a narrow vertical lead-spacer work-up between ``reſpectu`` and ``quidem`` inside ``(reſpectu quidem corporis)``; secondary editions misread this work-up as ``respectuque``. Restored to the syntactically authentic ``(respectu quidem corporis)`` and documented in ``[#f_0214_imateriata]_``.
+  - Line 21 prints ``qui ut in continuo FIERI`` (``ut``, not secondary ``uti``).
+  - Line 22 prints ``Proportiones motuū in-constantes`` -> ``Proportiones motuum inconstantes`` (genitive plural ``motuum``, not secondary dative ``motui``).
+  - Line 25 prints ``h. e.`` (*hoc est*), preserved alongside ``sc.`` (*scilicet*, lines 4, 13).
+  - Line 42 prints ``in sua quilibet spacia seu itinera excurrerit.`` (singular ``excurrerit`` agreeing with ``quilibet``, not secondary plural ``excurrerint``).
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``atq;`` -> ``atque``, ``quæq;`` -> ``quaeque``, ``deniq;`` -> ``denique``, ``cujuſq;`` -> ``cujusque``, ``ipſiq;`` -> ``ipsique``, ``eaq;`` -> ``eaque``, ``Quæcunq;`` -> ``Quaecunque``, ``alijsq;`` -> ``aliisque``, ``undiquaq;`` -> ``undiquaque``.
+  - ``-us`` glyph ``⁹``: ``uſurpavim⁹`` -> ``usurpavimus``, ``quib⁹`` -> ``quibus``, ``Mot⁹`` / ``mot⁹`` -> ``Motus`` / ``motus``, ``pri⁹`` -> ``prius``, ``ſiderib⁹`` -> ``sideribus``, ``legib⁹`` -> ``legibus``, ``rationib⁹`` -> ``rationibus``, ``carcerib⁹`` -> ``carceribus``, ``quantitatib⁹`` -> ``quantitatibus``, marginal ``apparentib⁹`` -> ``apparentibus``.
+  - Nasal/syllabic macrons: ``participāt`` -> ``participant``, ``iḡr`` -> ``igitur``, ``corporū`` -> ``corporum``, ``ſuppeterēt`` -> ``suppeterent``, ``motuū`` -> ``motuum``, ``unq̄`` -> ``unquam``, ``q̄n`` -> ``quin``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ſpacij`` -> ``spacii``, ``Harmonijs`` -> ``Harmoniis``, ``ijs`` -> ``iis``, ``alijsq;`` -> ``aliisque``, ``ſuppetijſſent`` -> ``suppetiissent``, ``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``à``, ``priùs``, ``verò``, ``materiâ``, ``naturâ``, ``Harmoniâ``, ``adeò``, ``cauſâ``, ``tantùm``, ``merè``, ``mutuò``, ``cùm``, ``phyſicâ``, ``aliâs``, ``quàm``) normalized.
+  - Preserved Keplerian spellings ``spacii`` / ``spacium`` / ``spacia`` and small-caps/all-caps philosophical terms ``FIERI`` and ``ESSE``.
+- **Cross-Folio Boundary**: Opens with a new sentence ``Res igitur omnes`` (matching ``0213`` catchword ``Res``) and ends mid-sentence ``Sicut enim non in`` (catchword ``toto``), joining ``toto circulo,`` on ``0215.rst``.

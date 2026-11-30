@@ -1,0 +1,46 @@
+Folio 0258 (Page 168, Sig. X4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0257.rst``): Page 167 (sig. ``X4r``, catchword ``hiſce``) — ends mid-sentence ``per circulum; dat illa``.
+- **Current Folio** (``0258.rst``): Page 168 (running header ``168   DE CONFIGURATIONIBUS``, unsigned verso ``X4v``, catchword ``cum``). Critiques :person:`Proclus's <proclus>` example of pure lines in the soul (*imperfectarum enim quantitatum ESSE, est INESSE IN PERFECTIS*), contrasts abstracted mathematical genera with the Circle as an innate form and universal treasury of geometry and arithmetic (exemplified by Sines and John Napier's Logarithms), and turns to the human vital faculty (*facultas vitalis*), explaining its non-discursive grasp of musical and celestial harmonies (citing Julius Caesar Scaliger's chick-and-kite instinct) and how planetary aspects act as stimuli in war and epidemics through the soul rather than direct celestial influx. Ends mid-sentence ``philosophos nonnullos, ut``.
+- **Following Folio** (``0259.rst``): Page 169 (sig. ``Y1r``) — opens ``cum ineptiente vulgo ipsi insanire, quam mecum sapere mallent.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside lines 2–5 (anchored at ``Unum hoc`` via ``[#f_0258_m1]_``): ``Aliter in mēte Gene-ra Mathe-matica.`` -> ``Aliter in mente Genera Mathematica.``
+- Left margin, beside lines 11–13 (anchored at ``Scilicet`` via ``[#f_0258_m2]_``): ``Aliter Spe-cies & Circu lus.`` -> ``Aliter Species & Circulus.``
+- Left margin, beside lines 15–18 (omitted in earlier draft ``cap_07/la.rst``; anchored at ``doctrina Sinuum`` via ``[#f_0258_m3]_``): ``Siuus [turned n for Sinus] / Logarith, / mi Ill. L. B. / Neperi`` -> ``Sinus. Logarithmi Ill. L. B. Neperi`` (celebrating John Napier, *Illustrissimus Liber Baro Neperus*, inventor of logarithms; period added editorially between ``Sinus`` and ``Logarithmi`` where the 1619 note breaks to a new line, and no terminal period after ``Neperi`` as printed).
+- Left margin, beside lines 21–22 (anchored at ``Facultas`` via ``[#f_0258_m4]_``): ``De Vitali facultate.``
+- Left margin, beside lines 27–28 (anchored after ``gallinaceo`` via ``[#f_0258_m5]_``): ``Scaliger de Ideis.``
+- Left margin, beside lines 30–33 (anchored at ``Hinc`` via ``[#f_0258_m6]_``): ``Quid poſ-ſint aſtra in vitalem fa-cultatem.`` -> ``Quid possint astra in vitalem facultatem.``
+- Left margin, beside lines 38–41 (anchored at ``Itaque`` via ``[#f_0258_m7]_``): ``Quomodo tumultus bellici à cœ lo.`` -> ``Quomodo tumultus bellici a coelo.``
+- Left margin, beside lines 42–43 (anchored at ``In Epidemicis`` via ``[#f_0258_m8]_``): ``Quomodo lues.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Lines 5, 7, and 12 all print ``ſenſilibus`` (``sensilibus``, not ``sensibilibus`` as in the earlier draft).
+  - Line 5 prints ``Atq;`` (expanded to ``Atque``, not ``Atqui`` as in the earlier draft).
+  - Left margin beside lines 15–18 contains the important printed note ``Siuus [for Sinus] / Logarith-mi Ill. L. B. / Neperi`` referencing John Napier's logarithms, which was completely omitted in ``cap_07/la.rst`` and is restored here via ``[#f_0258_m3]_``.
+  - Line 33 prints ``celetiſmus`` (``celetismus``, Renaissance Latinization connected with Greek *κελητισμός* / variant of *celeusmus*; the earlier draft silently altered it to ``celeusmus``); preserved verbatim.
+  - Line 43 prints ``ſc.`` (``sc.``, not ``scilic.``).
+  - Small-cap emphasis preserved for ``ESSE, est INESSE IN PERFECTIS`` (line 10), ``GENERA`` (line 11), and ``SPECIERUM`` (line 13); line 1 prints ``Eꜱꜱᴇ`` with tall initial ``E`` and small caps ``SSE`` (rendered ``Esse``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``Atq;`` -> ``Atque`` (line 5), ``quantitati-b⁹`` -> ``quantitatibus`` (lines 7–8), ``deniq;`` -> ``denique`` (line 15), ``confecta-rū.`` -> ``confectarum.`` (lines 19–20), ``Veniam⁹`` -> ``Veniamus`` (line 20), ``impet⁹,`` -> ``impetus,`` (line 31), ``Itaq;`` -> ``Itaque`` (line 38), ``plerumq;`` -> ``plerumque`` (line 38).
+  - Margin: ``mēte`` -> ``mente``.
+  - Standard scholarly abbreviations retained: ``Ill. L. B.`` (margin), ``I. C.``, ``&c.``, ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``varij`` -> ``varii``, ``radijs`` -> ``radiis``, ``milvij`` -> ``milvii``, ``Mercurij`` -> ``Mercurii``), and Latin grave/circumflex diacritics (``hîc``, ``Ideò``, ``animâ`` / ``Animâ``, ``ſeipsâ``, ``minùs``, ``quàm``, ``à``, ``longè``, ``aliâ``, ``tantùm``, ``unquàm``, ``verò``, ``paulò``, ``ſuperiùs``, ``notâ``, ``quòd``, ``præcipuè``, ``militiâ``, ``graviùs``, ``Naturâ``, ``luctâ``, ``vulgò``) normalized.
+  - Renaissance spelling ``negocio`` / ``negocia`` (lines 17, 31) preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``hisce, dat & Harmoniis,`` (continuing ``dat illa`` from ``0257.rst``) and ends mid-sentence ``philosophos nonnullos, ut`` (catchword ``cum``), continuing into ``cum ineptiente vulgo`` on ``0259.rst``.

@@ -1,0 +1,34 @@
+Folio 0266 (Page 176, Sig. Y4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0265.rst``): Page 175 (sig. ``Y4r``, catchword ``Satis``) — concludes the medical doctrine of lunar critical days (*Crisium fundamentum*).
+- **Current Folio** (``0266.rst``): Page 176 (running header ``176   DE CONFIGURATIONIBUS``, unsigned verso ``Y4v``, catchword ``JOAN:`` pointing to the Liber V title page ``JOANNIS KEPLERI`` on p. 177 / fol. ``0267``). Closes **Caput VII** and all of **Liber IV** (*Finis Libri IV.*): clarifies that Kepler's physical-harmonic observations on the soul are offered not to displace classical Greek, Arabic, and Latin commentators on :person:`Plato <plato>` and :person:`Aristotle <aristotle>` (Plotinus, Themistius, Simplicius, Porphyry, Alexander, Averroes, Boethius, and Julius Caesar Scaliger) but as an empirical supplement (*veluti experimenta*) for future metaphysicians to synthesize, ending with a tapered inverted-pyramid (*cul-de-lampe*) prayer to the Triune God, Creator of Visibles and Invisibles.
+- **Following Folio** (``0267.rst``): Page 177 (sig. ``Z1r``) — Liber V Title Page (*De Harmonia Perfectissima Motuum Coelestium*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 2: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- No other printed marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Inverted Pyramid (*Cul-de-Lampe*)**: Lines 18–24 taper symmetrically down to the centered final word ``precor.`` above the centered display explicit ``Finis Libri IV.``.
+- A faint stray non-textual mark (resembling a manuscript or furniture ``b``) appears to the left of ``precor.`` on line 24; excluded from transcription.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 9 prints ``I. C Scaligero`` (without period after ``C``); preserved verbatim.
+  - Line 11 prints ``nec dum`` as two words (``nec dum``, not ``necdum``); preserved verbatim.
+  - Centered explicit ``Finis Libri IV.`` set in large Roman display type in 1619; rendered in RST italics ``*Finis Libri IV.*`` consistent with ``0064.rst`` (*FINIS Libri I.*) and ``cap_07/la.rst``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``omni-buſq;`` -> ``omnibusque`` (lines 17–18), ``inq;`` -> ``inque`` (line 20), ``deniq;`` -> ``denique`` (line 21).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``Intelligentijs`` -> ``Intelligentiis``, ``ijs`` -> ``iis``), and Latin grave/circumflex diacritics (``universâ``, ``materiâ``, ``Porrò``, ``à``, ``liberrimâ``, ``cenſurâ``, ``minimè``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at paragraph start ``Satis in praesentia`` and closes **Liber IV** at ``*Finis Libri IV.*`` (catchword ``JOAN:`` leads to the Liber V Title Page on ``0267``).

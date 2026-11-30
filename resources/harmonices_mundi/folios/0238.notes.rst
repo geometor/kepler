@@ -1,0 +1,36 @@
+Folio 0238 (Page 148, Sig. T2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0237.rst``): Page 147 (sig. ``T2r``, catchword ``osten-``) — ends mid-sentence inside **Propositio XIII**: ``*...praecipuas esse partes Congruentiae, ut*``.
+- **Current Folio** (``0238.rst``): Page 148 (running header ``148   DE CONFIGURATIONIBUS``, unsigned verso ``T2v``, catchword ``tiæ alie-``). Completes the proof of **Propositio XIII**, introduces **Propositio XIV** (fifth and weakest degree: Decilis, Tridecilis, Octilis, and Trioctilis), cites :person:`Maestlinus <maestlin>` and :person:`Ptolemaei <ptolemy>`, and begins comparing pentagonal vs. decagonal/octagonal congruence beside the Decagon/Pentagram woodcut. Ends mid-word ``congruen-``.
+- **Following Folio** (``0239.rst``): Page 149 (sig. ``T3r``) — opens mid-word ``*tiae alienae, illamque...*`` (healing ``congruen-`` + ``tiae`` as ``congruentiae``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- No body marginalia on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initial ``Q``**: Two-line roman capital ``Q`` + small capital ``U`` (``QUintus``) opening **Propositio XIV**.
+- **Unextracted Woodcut Diagram (Propositio XIV)**: Circular woodcut set on the lower left beside the second paragraph of the **Propositio XIV** scholium (reusing Figura XII): circle with inscribed regular decagon (circumferential), small central pentagram (central), and two exterior 6-rayed stars at 36° (Decilis / Semiquintilis). Not extracted into ``0238.json``; documented here without embedding non-existent graphic files.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 19 prints ``Sesquiqintilem`` (missing ``u`` for ``Sesquiquintilem``); preserved verbatim and annotated via ``[#f_0238_sesquiq]_``.
+  - Lines 21–22 print a line-break dittography ``nimis calidè &`` / ``& inconsideratè``; preserved verbatim and annotated via ``[#f_0238_ditt]_``.
+- **1619 Readings Verified Against Scan**:
+  - Line 2 prints ``creare figuram solidam (quæ est...`` with no comma before the opening parenthesis.
+  - Line 36 prints ``quaque cum suæ speciei alijs`` (preserved as ``quaque``).
+  - Line 43 ends mid-word ``in societatem veniunt, congruen-`` (catchword ``tiæ alie-``), preserved with trailing hyphen inside italics so ``folio_assemble.py`` heals ``congruentiae`` across ``0238`` -> ``0239``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap ``QUintus`` -> ``Quintus``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``quàm``, ``præstantiâ``, ``divinâ``, ``secundùm``, ``tantùm``, ``Rectè``, ``primâ``, ``datâ``, ``nonnullâ``, ``calidè``, ``inconsideratè``, ``primùm``, ``parùm``, ``admodùm``, ``Cùm``, ``pulchrè``, ``verò``, ``suâ``, ``stellâ``) normalized.
+- **Entity Annotations**: Tagged ``:person:`Maestlinus <maestlin>``` and ``:person:`Ptolemaei <ptolemy>``` (registered in ``resources/persons.json``).

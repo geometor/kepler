@@ -1,0 +1,25 @@
+:folio: 0187
+:page: 97
+:signature: N1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 97)
+:language: la
+:kind: body
+:status: ok
+
+rem tamen, cuius imagine conscelerata poterat absterreri, non venit : hic geometricam aequalitatem observat : nec minus qui nudam persuasionem sceleris levius punit, quam in patratore scelus ipsum : & contra qui authorem & impulsorem gravius, quam ministrum, ut qui alienum scelus patravit : qui denique levius eum, quem vis magna libidinis vel irae transversum rapuit, quam qui quietior ab iis, omnia praemeditato animo peregit. Idem de eventuum varietate tenendum. Eandem poenam meretur, qui viatorem spoliat triobolo, si animo magnae praedae inhiavit, quam qui talentum eripuit : minorem contra, qui cum totum posset auferre pondus auri, modicum abstulit, quam qui crumenam eripuit, in qua pauculi asses. Has quidem Geometricas distinctiones Bodinus ad philosophicam criminum aestimationem refert ; poenas vero, quibus exempla publice statuuntur, ad publicam tranquillitatem pertinentes, omnimoda illa aequalitate eximit : ut ita crebrius in facta, quae in civium oculos incurrunt animadvertatur publice ; crebrius conatus a scopo aberrantes, quippe inconspicui vulgo, impuniti ; aut levius quam geometrice par erat, puniti transmittantur, ut crudelitatis minus penes iudicem reperiatur. Tot respectus boni publici Harmonicum quid sapiunt.
+
+XX. In iudicio inque consultationibus Arithmetica est ratio suffragiorum, [#f_lex_suffragiorum]_ si ea numerentur ; Geometrica, si ponderentur, seu gravitate ferentis, seu bonitate argumentorum : harmonica (Bodini sensu) mixtura fuit ap. Romanos, quorum Consulares sententiam oratione explicarunt, caeteri pedibus in eam ibant sententiam, quam probabant. Mihi quod necessitatis lege factum (non suffecisset enim tempus audiendis omnibus) id Harmonicae proportioni non videtur comparandum.
+
+XXI. In commutativa iustitia requirebat :person:`Aristoteles <aristotle>` Arithmeticam aequalitatem. [#f_commutativa_iustitia]_ Bodinus nec hic analogiam exulare dicit Geometricam. Etsi exempla confusa videntur. 1. Ut si quis publice scandalo dato etiam privatum laesit ; privato quidem seorsim satisfaciet aequalitate arithmetica, nec plus ei pro re sua restituetur ab homine nobili, quam ab agricola : exemplum vero pessimum aliter luet ille, aliter iste, proportione servata statuum Geometrica. Quo loco conciliatur :person:`Aristoteles <aristotle>` Bodino.
+
+2. Quod vero bona eius, qui non est solvendo, pro crediti cuiusque magnitudine distribuuntur, [#f_creditores]_ sine creditorum respectu, dummodo tempore & qualitate crediti pares fuerint, id equidem proportione fit mere geometrica ; quod ut non negavit :person:`Aristoteles <aristotle>`, ita omissum ab illo per incogitantiam videtur, recteque a Bodino suppletum. Etsi hoc fundatur aequalitate arithmetica soluti & crediti, si Bona sufficerent. Nec tamen vetatur penitus superior magistratus harmonica contemperatione uti, & creditores inopes aliquatenus & pro re nata, praeferre locupletioribus.
+
+3. Illud etiam harmonicum quippiam (sensu Bodini) sapit ; [#f_restitutio_furti]_ quod gentium quarundam more res furto ablatae non simplo pensantur, sed quadruplo, res aliae quintuplo ; aequaliter quidem ab omnibus, inaequaliter tamen diversae res, in quibus aestimatur geometrica ratione iniuriae diversa magnitudo, non nudum rei precium.
+
+.. [#f_lex_suffragiorum] *Marginalis Kepleri (1619, p. 97)*: Lex suffragiorum.
+.. [#f_commutativa_iustitia] *Marginalis Kepleri (1619, p. 97)*: Commutativa iustitia
+.. [#f_creditores] *Marginalis Kepleri (1619, p. 97)*: Creditores.
+.. [#f_restitutio_furti] *Marginalis Kepleri (1619, p. 97)*: Restitutio furti:

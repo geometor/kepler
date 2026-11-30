@@ -1,0 +1,31 @@
+:folio: 0024
+:page: 6
+:signature: A3v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prooemium
+:title: Liber I Prooemium end, Def. I–II (p. 6)
+:language: la
+:kind: body
+:status: ok
+
+ferrem, causas indicarem, cur quaedam divisionum membra ab :person:`Euclide <euclid>` fuerint omissa : tunc demum de figuris ipsis agendum fuit. Ubi quae fuerunt ab :person:`Euclide <euclid>` demonstrata clarissime; in iis simplici propositionum allegatione contentus fui : multa quae sunt ab :person:`Euclide <euclid>` demonstrata via alia, propter finem mihi propositum, scilicet propter comparationem figurarum scibilium & inscibilium, hic fuerunt repetenda, vel disiuncta coniungenda, vel ordo mutandus. Definitionum, Propositionum, Theorematum seriem continuo Numero sum complexus, ut in Dioptricis feci, propter allegationum commoditatem : in ipsis etiam lemmatibus non accuratus fui, nec nimium de vocabulis sollicitus, magis in res ipsas intentus : quippe qui non iam in Philosophia Geometram, sed in hac Geometriae parte Philosophum agam. Atque utinam de rebus Geometricis adhuc popularius, dummodo & clarius & palpabilius disserere potuissem. Sed spero, lectores aequos in utraque re, & quod Geometrica populariter trado, & quod materiae obscuritatem industria vincere non potui, meam operam boni consulturos. Quibus etiam hoc ad extremum do consilii; ut si Mathematicarum rerum penitus imperiti fuerint; transmissis enarrationibus meis, solas legant propositiones, a XXX usque ad finem; & fide propositionibus ipsis adhibita sine demonstratione, pergant ad libros caeteros, praesertim ad ultimum; ne difficultate Geometricarum argumentationum absterriti, fructu sese privent Harmonicae contemplationis iucundissimo. Nunc ad rem accedamus cum Deo.
+
+.. unit-break:: harmonices_mundi/liber_i/def_01
+
+De Figurarum Regularium demonstrationibus.
+==========================================
+
+I. Definitio.
+-------------
+
+Plana Figura regularis illa dicitur, quae omnia latera & omnes angulos, extrorsum versos, aequales habet.
+
+*Ut hic QPRO, latera QP, PR, RO, OQ, sunt aequalia, & anguli QPR, PRO, ROQ, OQP, aequales.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_02
+
+II. Definitio.
+--------------
+
+Earum quaedam sunt primae & radicales, quae suos ipsae terminos non excedunt, quibus proprie convenit posita definitio : quaedam sunt auctae, quae sua veluti latera excedunt, continuatis alicuius radicalis lateribus non contiguis, ad concursum : dicuntur Stellae,

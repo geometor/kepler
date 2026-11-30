@@ -1,0 +1,30 @@
+Folio 0052 (Page 34, Sig. E1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0051.rst``): Page 33 (sig. ``E1r``) — ends with the numerical table of superparticular and superpartient solutions to Cardano's Reflex Proportion (catchword ``Nam``).
+- **Current Folio** (``0052.rst``): Page 34 (running header ``34   DE FIGURARUM HARMON:``, unsigned verso ``E1v``, catchword ``latera``). Verifies the superpartient quadruple ``(64, 40, 15, 9)``, contrasts the pentagon's bisected 2:2:1 triangle ``BFK`` (two isosceles elements) against the heptagon's trisected 3:3:1 triangle (two isosceles + one scalene element ``IEK``), distinguishes material possibility (continuous indeterminate magnitude in the circle) from formal geometric impossibility, concludes that no regular heptagon has ever been knowingly constructed on purpose, and raises the anticipated objection from Algebra / Coss.
+- **Following Folio** (``0053.rst``): Page 35 (sig. ``E2r``) — opens ``latera. Verbi causa in Septangulo...``, introducing Jost Bürgi's Cossic derivation.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin below diagram ``0052.g1`` (beside ``triangula BEI, KEF, & unum scalenon IEK``), anchored as ``[#f_0052_sch]_``: ``In Schem. fol. 32.`` (cross-reference back to the heptagon figure on p. 32, fol. ``0050``).
+- Left margin beside the final paragraph (``Objiciat hic mihi... Algebram``), anchored as ``[#f_0052_alg]_``: ``Algebra``.
+
+Graphics & Ornaments
+--------------------
+
+- **``0052.g1``** (`0052.g1.png` + `0052.g1.svg`, registered in `0052.json`, bbox ``[352, 672, 487, 494]``): Regular pentagon and inscribed pentagram ``BDFHK`` with center ``A``, diameter ``BG``, and construction chords ``DL``, ``DI``, ``KA``, ``KS``, ``R``, ``S``, ``T`` (reusing the Liber I pentagon woodblock to contrast against the heptagon on p. 32). Embedded via ``.. container:: kepler-plate-pair``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - ``cõſtitutum`` → ``constitutum``, ``neq̃t`` → ``nequit``, ``ſequiturq́;`` → ``sequiturque``, ``qualicunq;`` → ``qualicunque``, ``ut n.`` → ``ut enim`` (standard Neo-Latin abbreviation ``n.`` for *enim*), ``ſubtẽdi`` → ``subtendi``.
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ij`` → ``ii`` (``principij`` → ``principii``, ``medijs`` → ``mediis``), Latin diacritics (``neceſſariò``, ``ſolâ``, ``datâ``, ``ipſâ``, ``materiâ``, ``quantitativâ``, ``cauſâ``, ``ſanè``, ``certò``, ``inveniaturvè``, ``unâ``, ``rectâ``, ``cùm``, ``Naturâ``, ``ſuâ``, ``à``, ``benè``, ``fortuitò``) normalized.
+  - Note: 1619 sets ``ſit ne`` with thin spacing; standardized to ``sitne``.
+- **Cross-Folio Boundary**: Opens fresh sentence ``Nam ut 15. ad 9.`` (following the table on ``0051.rst``) and ends mid-sentence ``omnis generis Polygonorum`` (catchword ``latera``), continuing directly into ``latera.`` on ``0053.rst``.

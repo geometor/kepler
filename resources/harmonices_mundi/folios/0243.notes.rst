@@ -1,0 +1,35 @@
+Folio 0243 (Page 153, Sig. V1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0242.rst``): Page 152 (sig. ``T4v``, catchword ``4. &``) — ends mid-sentence ``quare etiam cum``.
+- **Current Folio** (``0243.rst``): Page 153 (running header ``HARMONICIS LIB. IV.   153``, printed signature ``V`` = ``V1r``, catchword ``pe quod``). Completes the proof that the musical harmonic section of 8 into 3 and 5 combines three different polygons (Octagon, Pentagon, Decagon) in a way impossible on circular arcs, refutes the 1606 axiom that musical consonances cause astrological aspects, explains why the Dodecagon produces a valid Semisextile aspect despite 11/12 failing as a musical harmonic section, and begins the radical overthrow of the minor-concordance correspondence. Ends mid-word ``quip-``.
+- **Following Folio** (``0244.rst``): Page 154 (sig. ``V1v``) — opens mid-word ``pe quod non tantum est insufficiens...`` (healing ``quip-`` + ``pe`` as ``quippe``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. VI.`` (not anchored as footnote).
+- Right margin, beside lines 30–34 (anchored after ``circulo inscriptilibus:`` via ``[#f_0243_m1]_``): ``Qualis co-`` / ``gnatio Se-`` / ``ction. Har.`` / ``cum Aspe-`` / ``ctibus.`` -> ``Qualis cognatio Section. Har. cum Aspectibus.`` (omitted in secondary editions).
+- Right margin, beside lines 41–45 (anchored at the opening of the final paragraph ``Nam ut vera, mathematica...`` via ``[#f_0243_m2]_``): ``Non est ve-`` / ``rus sed opi-`` / ``nabilis tan-`` / ``tum respon-`` / ``sus Concor-`` / ``dantiarum`` / ``minorum`` / ``& Aspectu-`` / ``um.`` -> ``Non est verus sed opinabilis tantum responsus Concordantiarum minorum & Aspectuum.`` (omitted in secondary editions).
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page with an italicized self-quotation from the *Prolegomena Ephemeridum*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Lines 19–20 print ``non meri-tur ergo circulus Aspectum`` (``r`` for ``t`` in ``metitur``); preserved verbatim and annotated via ``[#f_0243_meritur]_``.
+  - Line 30 prints ``circulo inscriptilibus`` (haplography for ``inscriptibilibus``); preserved verbatim and annotated via ``[#f_0243_inscriptilibus]_``.
+- **1619 Readings Verified Against Scan**:
+  - Line 6 prints ``sc: ex Decagono.`` (colon after ``sc:``; preserved verbatim).
+  - Line 45 ends mid-word ``Axioma, quip-`` (catchword ``pe quod``), preserved with trailing hyphen so ``folio_assemble.py`` heals ``quippe`` across ``0243`` -> ``0244``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``-us`` suspension ``⁹``: ``Aspectib⁹,`` -> ``Aspectibus,`` (line 29).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``Consonantijs`` -> ``Consonantiis``), and Latin grave/circumflex diacritics (``continuè``, ``duplâ``, ``Contrà``, ``à``, ``tantùm``, ``verò``, ``aliâ``, ``figurâ``, ``anteà``, ``ideò``, ``primò``, ``quòd``, ``demonstrativè``, ``certè``, ``cùm``, ``Cùm``, ``ergò``, ``harmonicâ``, ``accuratè``, ``maximè``, ``adeò``, ``potissimùm``, ``ablatâ``, ``duodecimâ``, ``paulò``, ``pòst``, ``planè``) normalized.

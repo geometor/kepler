@@ -1,0 +1,38 @@
+Folio 0140 (Page 50 [impr. 47], Sig. G1v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0139.rst``): Page 49 (sig. ``G1r``) — compares Vincenzo Galilei's fretting table with exact just intonation, ending mid-sentence ``Harmoniae 2. ad 3.`` (catchword ``itemq;``).
+- **Current Folio** (``0140.rst``): Page 50 (**misprinted ``47``** in the 1619 Linz edition; running header ``47   De Proportionibus``, unsigned verso ``G1v``, catchword ``in``; listed as ``47bis`` in ``structure_map.json``). Concludes **Liber III Caput VIII** (``harmonices_mundi/liber_iii/cap_08``), completing the ear-and-reason refutation of mechanical temperament (acknowledging Vincenzo Galilei's practical keyboard usefulness while warning against its speculative harm), then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_09`` and opens **Caput IX** (*De Diagrammate, hoc est chordarum seu vocum denotatione moderna, per lineas & literas Alphabeti & Notas : deque Systemate.*), explaining lute tablature vs. staff lines and spaces, hexachord (*ut, re, mi, fa, sol, la*) and Belgian heptachord (*Bo, ce, di, ga, lo, ma, ni*) solmization, and why ten scale pitches must be mapped onto eight staff positions.
+- **Following Folio** (``0141.rst``): Page 51 (sig. ``G2r``) — continues mid-sentence ``indices; ab utroque vero genere...`` (completing ``octo sonorum``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside Cap. IX paragraph 1 line 3 (anchored at ``diagrammatis,`` via ``[#f_0140_m1]_``): ``Lineæ.`` -> ``Lineae.``
+- Left margin, beside Cap. IX paragraph 1 line 7 (anchored at ``intermediam.`` via ``[#f_0140_m2]_``): ``Chordæ.`` -> ``Chordae.``
+- Left margin, below the vertical staff diagram beside Cap. IX paragraph 3 line 1 (anchored at ``vel Notis peculiaribus,`` via ``[#f_0140_m3]_``): ``Notæ.`` -> ``Notae.``
+- Left margin, beside Cap. IX paragraph 3 lines 3–4 (anchored at ``utroque cantu,`` via ``[#f_0140_m4]_``): ``Literarum neceſſitas.`` -> ``Literarum necessitas.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Left-Margin Vertical 4-Line Staff Diagram** (between marginal labels ``Chordæ.`` and ``Notæ.``, beside Cap. IX paragraph 2): Four parallel vertical staff lines interleaved with Roman degree numerals ``I., II., III., IV., V., VI., VII., VIII.`` on alternating lines and spaces, illustrating how lines and interlinear spaces denote successive pitches in vocal staff notation. Not extracted into ``0140.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Pagination Misprint Verified**: Top-left page number clearly prints ``47`` instead of ``50`` (immediately between p. ``49`` [sig. ``G``] and p. ``51`` [sig. ``G 2``]). Recorded in ``:page: 50 [impr. 47]``.
+- **Unit Split (``cap_08`` -> ``cap_09``)**: Top two paragraphs conclude ``harmonices_mundi/liber_iii/cap_08``; ``.. unit-break:: harmonices_mundi/liber_iii/cap_09`` introduces ``CAPUT IX.``.
+- **Person Identification**: ``Vincentium Galilaeum`` is Vincenzo Galilei (not Galileo Galilei); intentionally left untagged against ``persons.json``.
+- **Preserved 1619 Spellings & Italics**:
+  - Preserved single-``l`` ``facilima`` (paragraph 1, line 6).
+  - Normalized 1619 ``queq;`` (paragraph 2, line 6, lacking ``ae`` ligature/caudata) to ``quaeque``.
+  - Restored 1619 italics on both solmization series: ``*ut, re, mi, fa, sol, la,*`` and ``*Bo, ce, di, ga, lo, ma, ni.*``.
+- **Expanded Contractions, Nasal Macrons & Suspension Glyphs (1619 Print)**:
+  - ``itemq;`` -> ``itemque``, ``deq;`` -> ``deque``, ``atq;`` -> ``atque``, ``uſq;`` -> ``usque``, ``Atq;`` -> ``Atque``, ``queq;`` -> ``quaeque``, ``diagrammatib⁹`` -> ``diagrammatibus``, ``etiā`` -> ``etiam``, ``deniq;`` -> ``denique``, ``utroq;`` -> ``utroque``, ``utriuſq;`` -> ``utriusque``, ``inq;`` -> ``inque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT IX.`` -> ``CAPUT IX.``, long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``Teſtudinarijs`` -> ``Testudinariis``, ``cantorijs`` / ``Cantorijs`` -> ``cantoriis`` / ``Cantoriis``), initial vocalic ``v`` -> ``u`` (``vt`` -> ``ut``), and Latin grave/circumflex diacritics (``certè``, ``eâdem``, ``penè``, ``verò``, ``imò``, ``verè``, ``imâ``, ``quàm``, ``humanâ``, ``Cùm``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``itemque 1. ad 3.`` (continuing ``0139.rst``) and ends mid-sentence ``octo sonorum`` (catchword ``in``), joining ``indices;`` on ``0141.rst``.

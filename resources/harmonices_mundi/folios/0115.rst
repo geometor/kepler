@@ -1,0 +1,36 @@
+:folio: 0115
+:page: 25
+:signature: D1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_02
+:title: Liber III cap_02 (p. 25)
+:language: la
+:kind: body
+:status: ok
+
+*5. ad totius 8. partem dimidiam 4. se habet ut totus circulus 5. ad Residuum 4. consonum; vel ad totius 8. Partem quartam 2. ut totus circulus 5. ad partem consonam 2. per Corollarium: consonabit igitur Residuum nostrum etiam cum Toto 8. per Prop: VII. Tres igitur & hic fiunt consonantiae, Ergo.*
+
+**PROPOSITIO XVI.**
+
+Si chorda secetur in duas partes Effabiles, interque illas & totam, hoc est inter tres terminos fuerit dissonantia una; oportet & alteram dissonantiam inter illos esse.
+
+*Nam causa dissonantiae erit, quod vel tota vel pars habeat numerum portionum illius divisionis, proprium figurae indemonstrabilis. Atqui talis Numerus neque maiori alicui Numero, qui proprius sit figurae demonstrabilis, consone sociatur, neque ulli minori se ipso, per Axioma III. & V. & Prop: V. & VII. Terminus igitur ille, qui constat numero tali Portionum, dissonat a duobus terminis reliquis, sectionis illius; & sic duae sunt dissonantiae simul.*
+
+Huic propositioni in geometria simile est hoc, quod si recta secetur in partes Effabiles, fueritque earum una incommensurabilis alicui Tertiae (non Toti ex utraque compositae ut hic): alteram quoque eidem Tertiae incommensurabilem oportet esse.
+
+Aut, si recta secetur in partes inter se incommensurabiles: utraque erit Toti incommensurabilis.
+
+**PROPOSITIO XVII.**
+
+Si chorda sectetur in duas partes longitudine Effabiles, fuerintque inter illas & totam, hoc est, inter tres terminos, consonantiae duae; oportet & tertiam esse consonantiam.
+
+*Si enim duae consonantiae sunt, cum sint proportionum non plures quam tres: non poterunt igitur esse duae dissonantiae: si non duae dissonantiae, ergo nec una, per XVI. conversam: Ergo omnes tres proportiones erunt consonantes.*
+
+Sic in Geometria, si recta secetur in partes inter se commensurabiles, tota utrique partium erit commensurabilis.
+
+**PROPOSITIO XVIII.**
+
+Sectio chordae in partes duas longitudine Effabiles, in qua vel Tota vel Partium altera numerum portionum acquirit, proprium figurae indemonstrabilis, (quando quidem Numeri & Totius & Partium inter se Primi fuerint) non est Harmonica.
+
+*Demonstratur ut XVI. Fiunt enim ex tribus trium terminorum proportionibus ad minus duae dissonae, contra Definitionem praemissam.*

@@ -1,0 +1,23 @@
+:folio: 0255
+:page: 165
+:signature: X3r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 165)
+:language: la
+:kind: body
+:status: ok
+
+etiam confirmat: quod magno temporum omnium consensu constat, si novi quid in coelo existat, seu secundum ordinarium coeli cursum, [#f_0255_m1]_ ut sunt rariores congressus plurium siderum, ut Eclipses Luminarium insigniores, sive praeter naturam communem, ut Cometae aut stellae fixae novae: simul etiam Naturam sublunarem turbari non usitatis affectibus; ut sunt ingens & continua vis pluviarum, praeter modulum aspectuum, aut contraria siccitas & squalores, Terraeque motus comites; denique madores aeris insueti, qui catarrhos pestilentes aliasque lues epidemicas iis potissimum locis inferunt, unde expirant majori vi, aut quorsum crebrioribus ventis deferuntur.
+
+Ad eoque etiam aliquid simile Memoriae Animalium huic Animae inesse, monui in libro de stella nova, Cap. X. fol. 44. Nam haec est Natura rerum omnium, quae luci sunt cognatae, ut excitae a luce Solis, aut saltem diei, affectionem aliquam concipiant, ad certum tempus durabilem. Sic in oculis Spiritus visorii, lucis soboles, imbuti ab improvido conspectu Solis, quocunque aversis oculis, [#f_0255_m2]_ gerunt circumferuntque hanc imaginem, etiam inviti. Sic inter Chymistarum arcana est mirabile hoc & imprimis commemorabile experimentum, quod [#f_0255_m3]_ gemmas, ut nuper admodum rescivi a quodam αὐτόπτῃ, apparant, quae cum lateant in tenebris, ut alia lumine cassa; si quis tamen illas luci solius diei exponat, incenduntur ea ut candelae, splendoremque secum in tenebras etiam deferunt, lucentes ut oculi felium; qui brevi tempore iterum extinguitur. Tale quid accidit huic animae, quam luci & igni cognatam dixi, ut illa in plaga (punctum enim est illa, plagis distinctum, seu circulus Zodiacus potentialis) in qua congressi fuerunt superiores planetae, aut Eclipsis apparuit, concipiat characterem conjunctionis, durabilem in aliquod tempus; [#f_0255_m4]_ itaque quoties planetarum aliquis, praecipue Sol vel Luna, locum transit, ipsa vim suam talem exserat, qualem ad ipsam conjunctionis extimulationem exsereret. Totum hoc negocium, inquam, simile est memoriae animalium. Nam hominis semel visi speciem animo circumgesto, nec tamen eum praesentem semper habeo cogitationibus: at ubi rursum apparuerit ille aut [#f_0255_m5]_ similis aliquis, hic jam de novo elicitur & in actu cogitandi constituitur, species illa pristina, per reminiscentiam. Etsi nobilior in hoc est hominis memoria, quod rei memoratae non tantum ab occursu forinseco admoneor, sed etiam meipsum quoties volo admoneo: quia nimirum discurrendi facultas adest homini, quae deest huic Animae. Verum haec in contemplatione Animae humanae erunt evidentiora.
+
+Nunc una difficultas, supra etiam tacta, sed leviter, est dissolvenda, de modo & mediis receptionis. Nam quod nos homines sensilium species introrsum in Animam recipimus, res videtur expedita & plana; sunt enim in propatulo foramina pupillarum, per quas ingrediuntur; est oculus, speciei formator; est crystalinus humor, Penicilli [#f_0255_m6]_ radiosi temperator; est Retiformis optici nervi tunica, picturae rerum exteriorum exceptrix. Nihil tale apparet in corpore telluris, nullus hic oculus, quo Anima terrae videat radiationes Planetarum, eorumque angulos: quomodo igitur lucem sentiet sine visione, quomodo perci-
+
+.. [#f_0255_m1] *Marginalis Kepleri (1619, p. 165)*: Unde Cometis & Eclipsibus sui effectus.
+.. [#f_0255_m2] *Marginalis Kepleri (1619, p. 165)*: Fol. 110. 111.
+.. [#f_0255_m3] *Marginalis Kepleri (1619, p. 165)*: Lapis a die incensilis.
+.. [#f_0255_m4] *Marginalis Kepleri (1619, p. 165)*: Unde locis congressuum efficacia sua.
+.. [#f_0255_m5] *Marginalis Kepleri (1619, p. 165)*: Memoria Animae Terrae.
+.. [#f_0255_m6] *Marginalis Kepleri (1619, p. 165)*: Quomodo anima Terrae percipiat aspectum.

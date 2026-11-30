@@ -1,0 +1,92 @@
+:folio: 0177
+:page: 87
+:signature: L4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 87)
+:language: la
+:kind: body
+:status: ok
+
+Ut
+
+.. list-table::
+
+   * - 3.
+     - 9.
+     - 5.
+     - 10.
+     - 17.
+     - 38.
+   * - 9.
+     - 27.
+     - 15.
+     - 30.
+     - 51.
+     - 114.
+   * - —
+     - —
+     - —
+     - —
+     - —
+     - —
+   * - 12.
+     - 36.
+     - 20.
+     - 40.
+     - 68.
+     - 152.
+
+Nam sicut ad 3. additur triplum 9. sic ad 9. additur triplum 27. quod est tanto maius quam 9. quanto 9. est maius quam 3. & quanto 15. est maius quam 5. &c. Sicut ergo 3. ad 12. sic 9. ad 36. Et sicut 3. ad 9. sic 12. ad 36.
+
+Rursum haec proportio in hoc exemplo est disiuncta. Ergo proportio Geometrica coniuncta seu progressio est, quando initio facto ab aliquo numero, semper additur illi vel pars vel multiplex similis.
+
+.. list-table::
+
+   * - Ut
+     - 3
+     - 10
+     - 8
+   * -
+     - 9
+     - 30
+     - 4
+   * -
+     - —
+     - —
+     - —
+   * -
+     - 12
+     - 40
+     - 12
+   * -
+     - 36
+     - 120
+     - 6
+   * -
+     - —
+     - —
+     - —
+   * -
+     - 48
+     - 160
+     - 18
+   * -
+     - 144
+     - 480
+     - 9
+   * -
+     - —
+     - —
+     - —
+   * -
+     - 192
+     - 640
+     - 27
+
+Ad initialem additur triplum in duobus primis exemplis, dimidium in tertio : Rursumque ad eum qui hinc est natus, additur eadem multiplex vel pars. Ergo ut 8. ad 12. sic hic ipse 12. est porro ad 18. sic etiam 18. ad 27. Ubi 12. est medietas Geometrica inter 8. & 18. Sic 18 medium Geometricum seu proportionale est inter 12. 27. &c.
+
+Haec prius sunt cognoscenda, ut intelligatur, quid sit proportio Harmonica. Nam illa sic definitur a Bodino, quod *in ea Rationes aequalium & similium sint modice confusae*, id est rationes priores arithmeticae, & posteriores Geometricae.
+
+Porro haec definitio vera non est. 1. multi enim modi sunt etiam in numeris non harmonicis, quibus modis rationes aequalium & similium possint esse modice confusae : neque tamen hoc sufficit, ut sit proportio harmonica ; oportet enim accedere alias etiam numerorum habitudines, ex cap. I. II. III. petendas. 2. Multae vicissim sunt copulationes numerorum harmonicae, in quibus neque aequalium neque similium rationes continentur. 3. Quin etiam sunt harmonicae proportiones, in quibus est simplex Geometrica proportio, ut 1. 2. 4. etsi Identicae sunt, nec gratiam solae pariunt praecipuam : adeo ut Bodinus neget illas ex seipsis efficere concentum ullum, intellige figuratum : sunt vicissim aliae harmonicae proportiones in quibus est simplex Arithmetica proportio ut 1. 2. 3. sic 2. 3. 4. quas etiam Bodinus sui oblitus pro harmonicis agnoscit, etsi nihil habeant analogiae Geometricae admixtum. Sic 3. 4. 5. sic 4. 5. 6. sic 1. 3. 5. sic 2. 5. 8. &c. quas posteriores Bodinus perperam negat harmonicos efficere concentus, authoritate veterum contra sensum auditus insurgens.

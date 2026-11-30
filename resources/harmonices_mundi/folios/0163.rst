@@ -1,0 +1,41 @@
+:folio: 0163
+:page: 73
+:signature: K1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 73)
+:language: la
+:kind: body
+:status: ok
+
+Nihil manifestius quam hos duos Generis duri pertinere ad nostram speciem XI. & scribendos ex *e*, estque rursum vix ullum discrimen aliud quam altitudinis [#f_0163_altitudo]_, nisi haec illis velis accomodare sceleta seorsim. [#f_0163_staves34]_
+
+.. list-table::
+
+   * - Quintus vulgaris Lydius.
+     - Sextus vulgaris Hypolydius. [#f_0163_staff56]_
+   * - *Quinque libri Mosis*
+     - *Sex hydriae positae*
+
+Et hi similiter manifestissime scribendi sunt ex *f.* suntque generis mollis, distinguunturque altitudine vel sceletis hisce, ex nostra XIII. [#f_0163_sceleta56]_
+
+.. list-table::
+
+   * - Septimus vulgaris Mixolydius.
+     - Octavus vulgaris Hypomixolydius [#f_0163_staff78]_
+   * - *Septem artes liberales*
+     - *Et octo sunt partes.*
+
+Etsi apparet consilium inventorum, quod Primum & Secundum ex *d.* scribere voluerint, Tertium & Quartum ex *e.* Quintum & Sextum ex *f.* Septimum & Octavum ex *G.* certum tamen est ex iis quae supra disputavimus, etiam hos generis Duri cum Primo & Secundo ex eadem clavi *G.* scribi debere, quibus ex nostra specie II. competunt haec sceleta. [#f_0163_sceleta78]_
+
+Hac igitur applicatione vulgarium octo Tonorum ad meas species Octavae I. XI. XIII. II. ego multo evidentius discrimen ostendere possum inter hos Tonos, quam Musici nostri, quia comma contemnunt. Qui enim ex *G.* scribuntur, omnes quatuor habent consonantias legitimas, tertiae, quartae, quintae, & sextae cum prima. Qui vero ex *F.* & *e.* consonantiis utuntur adulterinis, infra quarta majori *e a.* & *f bb.* & quinta majori *e ♮♮.* & *f cc.*
+
+Quid igitur cum reliquis decem speciebus, inquies ? cum omnes usitati Toni redigantur ad quatuor ? Nimirum ad hoc serviunt, ut sciant Musici, si Systemata principalis Octavae ex *G* descriptae, temperemus ut natura suadet ; tunc nequaquam ita facile & varie transponi posse cantum sine mutatione sinceritatis suae, ut ipsi habent in usu. Liberum igitur illis est, vel rejicere omnes residuas 10., & cum iis etiam transpositiones suas : vel fateri, quod plures Formae Melodiarum, plures nempe Modi vel Toni possint existere, iique differentes ab his positis, alii
+
+.. [#f_0163_altitudo] *Marginalis Kepleri (1619, p. 73, anchored with ``*`` at ``altitudinis``)*: Triplex est altitudo Toni 1 absoluta & materialis quodammodo, ut in voce humana etiamque in Organis si ex G ascendat radix Systematis in g. ubi non mutatur forma Systematis : de hac jam nihil. 2. Formalis ipsius radicis cujusque Toni in Systemate naturali composito ex duobus diapason. Neque haec hoc loco intelligitur : importat enim mutationem Toni permutata Clavi radicali Systematis. 3. Iterum formalis, altitudo Melodiae respectu suae radicalis clavis, qua manente manet quidem Tonus idem, sed aliud quasi schema induit : ut si non ad Octavam radicis ascendat, sed infra sextam, quintam aut quartam se contineat, vel infra radicem sese crebro demittat, rediens tamen in fine ad radicem. Itaque sceleta ista non sic sunt intelligenda, quasi Melodia omnes ejus articulos vel notas hic pictas pervadat : sufficit si aliquas, aut si earum diapason inferiores Hos igitur sese sic demittentes infra radicem possemus cum antiquis appellare Plagios : caeteros Authentas.
+.. [#f_0163_staves34] *Nota diplomatica (1619, p. 73)*: Wrapped to the right of paragraph 1 stands an unextracted two-bar 5-line alto-clef musical staff depicting the two octave skeletons of Modes III and IV.
+.. [#f_0163_staff56] *Nota diplomatica (1619, p. 73)*: Between the headings and mnemonic captions (*Quinque libri Mosis* | *Sex hydriae positae*) stands an unextracted full-width 5-line musical staff notating the traditional modal formulas for Modes V and VI.
+.. [#f_0163_sceleta56] *Nota diplomatica (1619, p. 73)*: Wrapped to the right of paragraph 2 stands an unextracted three-bar 5-line alto-clef musical staff (with ``vel`` under the third bar) depicting the octave skeletons of Modes V and VI.
+.. [#f_0163_staff78] *Nota diplomatica (1619, p. 73)*: Between the headings and mnemonic captions (*Septem artes liberales* | *Et octo sunt partes.*) stands an unextracted full-width 5-line bass-clef musical staff notating the traditional modal formulas for Modes VII and VIII.
+.. [#f_0163_sceleta78] *Nota diplomatica (1619, p. 73)*: Wrapped to the right of paragraph 3 stands an unextracted two-bar 5-line bass-clef musical staff depicting the octave skeletons of Modes VII and VIII.

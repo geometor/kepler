@@ -1,0 +1,20 @@
+{
+  "folio": "0149",
+  "section": "liber_iii_cap_11",
+  "title": "Harmonices Mundi — liber_iii/cap_11 (fol. 0149)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0149.g1.png",
+      "svg_file": "0149.g1.svg",
+      "bbox": [
+        96,
+        448,
+        1498,
+        2424
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction."
+    }
+  ]
+}

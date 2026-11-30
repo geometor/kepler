@@ -1,0 +1,32 @@
+:folio: 0038
+:page: 20
+:signature: C2v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_29
+:title: Liber I Prop. XXIX end, Prop. XXX & Prop. XXXI (p. 20)
+:language: la
+:kind: body
+:status: ok
+
+dita PG, quae est ipsius GX, pars major in sectione divina: sic e contrario, PG Elasson hujus speciei, sectione proportionis divinae, dat PY minorem aliquam Elassona seipsa, sc. ipsius PG sectae partem majorem, vel ipsius GX sectae partem minorem GV: ut sicut maxima PGX cadit per sectionem divinam, in XG Mizona & GP Elassona, sic secunda Mizon GX, cadat in duas Elassonas XV, VG, aequales sc. ipsis GP, PY: atque ita duae Elassones componant unam Mizona; Mizon vero & Elasson aliam Majorem Mizona.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_30
+
+XXX. Propositio.
+----------------
+
+Classes Figurarum singulas singuli faciunt numeri laterum Primi; & reputantur in classes, quae habent Numerum laterum continue duplum numeri sui Primi.
+
+*Sequitur hoc ex defin. X. hujus. Nam si omnium figurarum, quae Numeros laterum habent unius alicujus continue duplos, eadem est forma demonstrationis propriae: omnium igitur illarum eadem est Classis, causa demonstrationis. Non mutat quippe bisectio genus vel classem, associata earum singulis; propter & simplicitatem & aequalitatem Partium, junctim: ex singulis enim prioris figurae arcubus facit partes binas tantum, easque aequales. At trisectione aut Quinisectione, aut sequentibus, non effugies, quin aut inaequales designes partes, si binae tantum esse debeant, aut multas, id est, plures duabus, si aequales. Ut in trisectione arcus 3. vel secatur in 2. 1. binas & inaequales, vel in 1. 1. 1. aequales sed multas.*
+
+*Antecedens vero sic probatur. Demonstratio petitur a numero laterum; per X. hujus; Jam Primi numeri non communicant aliqua parte numerosa, nam unitas qua communicant, divisionem non admittens, non est pars numerosa vel numerus. Ergo etiam demonstrationes per eos factae, non communicant inter se. Classes igitur singulorum Primorum distinctae sunt. Harum prima est, in qua sunt figurae (vel quasi) numeris laterum hisce: 2. 4. 8. 16. 32. & infinitae: Secunda habet 3. 6. 12. 24. 48. 96. & infinitas: Tertia habet 5. 10. 20. 40. 80. 160. 320. & infinitas. Aliae infinitae.*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_31
+
+XXXI. Propositio.
+-----------------
+
+Classes Figurarum singulas singuli faciunt Numeri, laterum duorum Primorum (excepto binario) minimi multiplices.
+
+*Sequitur hoc ex definitione XI. hujus. Nam si figura talis ad demonstrationem sui lateris non utitur numero suorum angulorum: est igitur diversa ejus demonstrationis forma a superioribus omnibus, quare etiam diversa classis. Exceptus vero fuit binarius a genesi novae classis, in Primum aliquem multiplicatus: quia bisectio anguli cum sit Geometrica, ipsa est, quae classes singulas ex aequo in infinitum prorogat: quod nisi esset, classes nullae essent, sed singulares tantum figurae. Harum prima est, 15. 30. 60. 120. 240. 480. &c. multiplicatis 3. in 5. Secunda 21. 42. 84. &c. multiplicatis 3. in 7. Sequuntur infinitae ut cum 5. in 7. ducitur. Hinc 35. 70. 140. &c.*

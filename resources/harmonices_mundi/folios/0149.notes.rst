@@ -1,0 +1,38 @@
+Folio 0149 (Page 59, Sig. H2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0148.rst``): Page 58 (sig. ``H1v``, catchword ``Corol-``) — closes the prose of Caput XI after the *Disdiapason* and Ptolemaic *Scala Musica* tables.
+- **Current Folio** (``0149.rst``): Page 59 (running header ``HARMONICIS LIB. III.   59``, right-margin running chapter mark ``CAP. XI.``, printed signature ``H 2`` = ``H2r``, catchword ``CAP. XII.``). Presents **Corollaria Arithmetica & Mechanica**, a full-page three-column ruled table setting out practical additive and fractional monochord divisions generating the pitches of the *Disdiapason* by repeated addition of ``135`` (*gggg*), ``192`` (*cccce*), and ``288`` (*fffe*) as well as 45-part, 48-part, and 5/9/3-part string subdivisions.
+- **Following Folio** (``0150.rst``): Page 60 (sig. ``H2v``) — opens **Liber III, Caput XII** (*De Consonantiis adulterinis.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 2: ``CAP. XI.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **``0149.g1``** (``0149.g1.png`` + ``0149.g1.svg``, registered in ``0149.json``, bbox ``[96, 448, 1498, 2424]``): Complete three-column ruled tabular layout of *Corollaria Arithmetica & Mechanica* showing each explicit repeated addition step (``+ 135.``, ``+ 192.``, ``+ 288.`` under horizontal sum bars) and the boxed fractional-division rules. Embedded via ``.. container:: kepler-plate-pair``, followed by the full searchable text transcription.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Column 2, row 8 prints ``ce   2536.`` (printer's slip for ``1536.``, since ``1344 + 192 = 1536`` and ``1536 + 192 = 1728``); preserved as ``2536. [#f_0149_2536]_``.
+  - Column 3, middle box prints double period ``partes 48..`` (normalized to ``48.``); bottom box prints lowercase ``pro ge.`` for the 2048 string (``Ge`` on p. 58), preserved verbatim as ``*ge*``.
+- **Restored 1619 Readings Relative to Legacy ``la.rst``**:
+  - Column 2 heading and first row clearly print ``ccccₑ`` (four ``c``s + subscript ``e`` = ``cccce``, i.e. three octaves above ``ce = 1536``, ``1536 / 8 = 192``), NOT ``ccccc``.
+  - Column 2 bottom box clearly prints ``18. ſunt ♮♮`` (double blackletter ``h`` = ``864 = 18/45 × 2160``), NOT ``bb`` (which is ``900``).
+  - Column 3 heading prints tightly kerned ``chordæ fffₑ`` (three ``f``s + subscript ``e`` = ``fffe``, ``1152 / 4 = 288``), matching ``Sit fffₑ 288.`` directly below; legacy ``la.rst`` misread both the tight kerning (``daefffe``) and the count of ``f``s (``ffffe``).
+- **Expanded Renaissance Contractions & Abbreviations (1619 Print)**:
+  - ``etiā`` -> ``etiam`` (col. 3), ``Deniq;`` -> ``Denique`` (col. 3), ``q,libet`` -> ``quodlibet`` (col. 3, bottom box).
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``v`` -> ``u``: ``vltimò`` -> ``ultimo``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``; Latin grave/circumflex diacritics stripped (``hîc``, ``vèl``, ``vltimò``).
+  - Blackletter ``h`` / ``hh`` rendered as ``♮`` / ``♮♮``; subscript-style ``e`` in ``ddₑ``, ``dₑ``, ``ccccₑ``, ``cccₑ``, ``ffₑ``, ``ccₑ``, ``fₑ``, ``cₑ``, ``fffₑ``, ``gₑ`` normalized to ``dde``, ``de``, ``cccce``, ``ccce``, ``ffe``, ``cce``, ``fe``, ``ce``, ``fffe``, ``ge``.
+  - Preserved ``pro inde`` as two words and Kepler's punctuation ``ut fiant. 45.`` verbatim.
+- **Cross-Folio Boundary**: Standalone full-page table closing **Caput XI** cleanly (catchword ``CAP. XII.``).

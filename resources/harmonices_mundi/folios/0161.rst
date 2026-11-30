@@ -1,0 +1,39 @@
+:folio: 0161
+:page: 71
+:signature: I4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 71)
+:language: la
+:kind: body
+:status: ok
+
+III\. Ut semitonium sit loco tertio, ut in Lydio fuisse credo, aequipollent vulgo ex speciebus nostris hae.
+
+.. list-table::
+
+   * - II\. In Octava *G.*
+     - *LS. SD. S. LS. SD. SL. S.* vel *S. LS.*
+     - Aequipollentia in imo diapente vera.
+   * - VII\. In Octava *c.*
+     - *LS. SD. S. LS. LS. SD. S.* vel *S. DS.*
+     -
+   * - V\. In Octava *A.*
+     - *SD. SL. S. SD. SL. SL. S.* vel *S. LS.*
+     - Aequipollentia minor.
+   * - X\. In Octava *d.*
+     - *SD. SL. S. LS. SD. SL. S.* vel *S. LS.*
+     -
+   * - XIII\. In Octava *e.*
+     - *SL. SL. S. SD. SL. S. SD.*
+     - Aequipollentia minima.
+   * - In Octava *f.*
+     - *LS. LS. S. DS. LS. S. DS.* vel *SD. S.*
+     -
+
+Possunt ergo secundum vulgi de Tono majori & minori sententiam, plurimae fieri transpositiones Melodiarum de literis in literas, mediantibus signis ♭ & ♯.
+
+Restat ut examinemus quaenam ex nostris XIV. speciebus Octavae per articulationem elementorum concinnorum possint fieri multiplices. Nam specierum discrimen quintuplex oritur a contiguitate Tonorum ; aut enim tres toni se invicem sequuntur deinceps, aut bini tantum. Quod si tres, oportet ut vel in medio octavae stent non naturaliter, utrinque habentes singulos tonos & singula semitonia : vel ut ad alterum Systematis extremum vergant, & tunc necessario in illo extremo est semitonium, propter leges 8. & 3. Sin autem bini tantum Toni se insequuntur, intercedentibus semitoniis, tunc semitonio locus in extremitatibus non est ; & duae tonorum bigae vel supra stant, vel infra, tertia mollis in extremo contrario, eaque inferius recta, habens semitonium supra ; superius inversa, Semitonium infra habens. [#f_0161_staves]_
+
+.. [#f_0161_staves] *Nota diplomatica (1619, p. 71)*: Wrapped to the right of the closing paragraph stand five unextracted 5-line bass-clef musical staves illustrating the fivefold articulation of contiguous tones, captioned beneath respectively: (1) ``Tertia minor. | Tres Toni. | Tertia minor.``; (2) ``Semiton: | Tres Toni. | Sem: | Tertia ma.``; (3) ``Semiton: | Tres Toni. | Sem: | Tertia ma.``; (4) ``Duo Toni. | Semito: | Duo Toni. | Tert. mi.``; (5) ``Tert: mi. | Duo T. | Semit. | Tert. ma.``.

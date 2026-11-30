@@ -1,0 +1,42 @@
+Folio 0270 (Page 180, Sig. Z2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0269.rst``): Page 179 (sig. ``Z2r``, catchword ``πη μέλ-``) — ends mid-sentence in the Greek invocation of :person:`Plato's <plato>` *Timaeus* (27c: ``ποιεῖσθαί``).
+- **Current Folio** (``0270.rst``): Page 180 (running header ``180   DE MOTIBUS PLANETARUM``, unsigned verso ``Z2v``, catchword ``ëdris``). Completes the Greek *Timaeus* invocation and Kepler's Latin rendering (``Enimvero Socrates...``), closing ``harmonices_mundi/liber_v/prooemium``. Then inserts ``.. unit-break:: harmonices_mundi/liber_v/cap_01`` before **CAPUT I** (*De quinque Figuris solidis regularibus*), reviewing the cosmic ordering of the five Platonic solids from *Mysterium Cosmographicum* (1596) and the *Epitome Astronomiae Copernicanae* (Book IV) alongside five scaled woodcut polyhedra in circumscribing circles (1. Cube, 2. Tetrahedron, 3. Dodecahedron, 4. Icosahedron, 5. Octahedron).
+- **Following Folio** (``0271.rst``): Page 181 (sig. ``Z3r``) — continues mid-word ``ëdris irregularibus`` (healing ``Tetra-`` from p. 180 as ``Tetraëdris``), presenting the secondary solids (Icosahedron 4, Octahedron 5) and the polyhedral "marriages" (*conjugia*) with geometric woodcuts.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside Caput I lines 3–18 (anchored at ``de quinque nimirum`` via ``[#f_0270_m1]_``): ``Circuli an-gulis circū-ſcripti ad-umbrant Sphærica, ſed illa pau-lò majora his circulis, ſunt conci-pienda, præ-terquam, in 5. ut ſci-licet verè omnes figu-ræ angulos ſtringant.`` -> ``Circuli angulis circumscripti adumbrant Sphaerica, sed illa paulo majora his circulis, sunt concipienda, praeterquam, in 5. ut scilicet vere omnes figurae angulos stringant.``
+- Left margin, beside Caput I lines 19–37, running alongside the Cube and Tetrahedron woodcuts (anchored at ``Ordinem`` via ``[#f_0270_m2]_``): ``Magnitu-dinis ratio in hoc ſche-mate hæc fuit obſer-vata, ut Sphæricum ipſius 5. poſ-ſit inſcribi in 4. hujus i-terū Sphæ-ricum in fi-gura 3. & hu-jus in 2. & hujus deni-q; ſphæricū in 1. Cubum tangens o-mnia ejus ſex plana in centris ſuis.`` -> ``Magnitudinis ratio in hoc schemate haec fuit observata, ut Sphaericum ipsius 5. possit inscribi in 4. hujus iterum Sphaericum in figura 3. & hujus in 2. & hujus denique sphaericum in 1. *Cubum* tangens omnia ejus sex plana in centris suis.`` (Note: ``1.`` in the marginal text is printed with serifs resembling ``I.``, matching ``1.`` inside the Cube woodcut.)
+
+Graphics & Ornaments (Unextracted Woodcuts)
+-------------------------------------------
+
+All five woodcut figures on ``0270.png`` are **unextracted** (no ``0270.json`` or ``0270.g*.png`` files exist; no ``.. picture::`` directives are embedded in ``0270.rst``):
+
+- **Woodcut 1 (Cube, labeled ``1.``)**: Large shaded orthographic cube inscribed within a circular ring (representing its circumsphere), positioned at left-center of the page below Caput I line 5.
+- **Woodcut 2 (Tetrahedron, labeled ``2.``)**: Shaded regular tetrahedron inscribed within a smaller circular ring at lower left below the Cube, scaled so its circumsphere fits inside the Cube's insphere.
+- **Woodcut 3 (Dodecahedron, labeled ``3.``)**: Small shaded regular dodecahedron in a circumscribing circle to the right of the upper Tetrahedron, scaled to fit inside the Tetrahedron's insphere.
+- **Woodcut 4 (Icosahedron, labeled ``4.``)**: Smaller shaded regular icosahedron in a circumscribing circle directly below Woodcut 3, scaled to fit inside the Dodecahedron's insphere.
+- **Woodcut 5 (Octahedron, labeled ``5.``)**: Smallest shaded regular octahedron in a circumscribing circle directly below Woodcut 4, scaled to fit inside the Icosahedron's insphere.
+- **Plain Large Initial ``Q``**: Two-line-tall unornamented Roman capital ``Q`` opening ``QVomodo`` at the start of Caput I.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Continuation (Plato, *Timaeus* 27c)**:
+  - Preserved verbatim from ``0270.png`` with 17th-century ligatures expanded (``ττ``/``μεν`` in ``παραλλάττομεν``, ``ου`` in ``θεούς``, ``ἐπικαλουμένους``, ``νοῦν``, ``επ`` in ``ἐπικαλουμένους``, ``σθ`` in ``εὔχεσθαι``, ``στ`` in ``μάλιστα``).
+  - Normalized rough breathing + circumflex on ``ὑμῖν``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``cōstituta`` -> ``constituta``.
+  - Marginalia: ``circū-ſcripti`` -> ``circumscripti``, ``iterū`` -> ``iterum``, ``deniq;`` -> ``denique``, ``ſphæricū`` -> ``sphaericum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``CAPVT`` -> ``CAPUT``, ``QVomodo`` -> ``Quomodo``.
+  - Renaissance spelling ``negocium`` (line 4) preserved verbatim; phonetic diaereses ``Tetraëdron``, ``Dodecaëdron``, ``Tetraëdri`` preserved verbatim.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``cùm``, ``planè``, ``primùm``, ``maximè``, ``à``, ``alterâ``, ``ipsâ``, ``formâ``, marginal ``paulò``, ``verè``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence in Greek from ``0269.rst`` (``πη μέλλοντας``) and ends mid-word ``ex Tetra-`` (catchword ``ëdris``, healing across ``0271.rst`` as ``Tetraëdris``).

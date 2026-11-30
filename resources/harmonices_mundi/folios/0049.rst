@@ -1,0 +1,25 @@
+:folio: 0049
+:page: 31
+:signature: D4r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_43
+:title: Liber I Prop. XLIII end & Prop. XLIV (15-gon) (p. 31)
+:language: la
+:kind: body
+:status: ok
+
+*quinque ad duas, quare & ipsa erit speciei adeo remotae. Sic latus Decagoni FG, ductum in suam Perpendicularem ex centro, facit duplum FAG partis decimae de Plano Decagonico, id est unam quintam. Est vero FG Apotome quarta; & perpendicularis ex centro in illam, potest ejus quarta parte minus quam semidiameter. At si quod est ab Apotoma, auferatur ab eo, quod est ab Effabili, linea quae residuum potest, fit novae speciei, ultra recensitas; & si talis linea cum Apotoma faciat rectangulum, illud erit speciei adhuc remotioris, & cum eo etiam quintuplum ejus, sc. Area Decagoni.*
+
+*Denique cum semilatus Decagoni sit Apotome quarta; potentia vero Apotomes extensa secundum Diametrum, (Effabilem longitudine) faciat latitudinem, Apotomen primam, scilicet sagittam decimae partis Circuli: Latus certe Icosigoni potest & semilatus Decagoni, Apotomen quartam, & hanc sagittam, Apotomen primam. Planum vero compositum ex Apotomis diversarum specierum, eoque incommensurabilibus, poterit nulla linea prius recensitarum; sed aliqua plane novae speciei: eoque & ignobilioris.*
+
+*Quanto magis id obtinebit in Tessaracontagono & caeteris hujus classis?*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_44
+
+XLIV. Propositio.
+-----------------
+
+Pentekaedecagoni, ejusque stellarum latera, puta subtensae duabus, vel quatuor, vel septem quindecimis, Geometricam quidem descriptionem habent, sed non extra circulum; & in circulo quoque non ex angulis, eoque impropriam, & scientiam heterogeneam, gradus remotioris, quam omnia antecedentia. Triacontagonus & reliquae hujus classis sunt adhuc remotiores.
+
+*Describitur enim ex se prioribus figuris, quas oportet habere numerum laterum alium quam subduplum, quia 15. est impar, non habens partem dimidiam numericam: scilicet ex Trigono BCD & Pentagono BIFHK, ab eodem B puncto inceptis. Nam si tertiam BC auferas a duabus quintis BIF, id est 5. decimasquintas a 6 decimisquintis, manet CF, 1 decimaquinta. Connexis ergo C. F. angulis, linea CF erit latus. Hic ad actum descriptionis non accerso quantitatem anguli, aut numerum Angulorum figurae propositae; nec secundum hunc numerum formo aliquod triangulum, ut in figuris superioribus factum. At nec potest aliter describi. Ergo etiam scientia ejus est remota & vilis. Cum enim latus Pentagoni FH, sit lateri Trigonico CD parallelum, propterea quod utraque figura imparilatera ab eodem B puncto est incepta: ducatur igitur ex F. perpendicularis in L, & ex B, diameter per centrum A, secans lineas in E. N. G. Ergo latus CF potest quantum & CL & FL junctae; sed CL est excessus ipsius CE Effabilis Potentia, super FN, hoc est super LE, Elassona: est igitur CL speciei plane Novae. Vicissim AN est linea quae potest residuum de Effabili plano, cum ab eo fuerit ablatum planum Elassonis: est igitur novae speciei. Sed EN est residuum hu-*

@@ -1,0 +1,14 @@
+:folio: 0015
+:page: [ded. 3]
+:signature: \*3r
+:book: Harmonices Mundi
+:section: 00_dedicatio
+:unit: harmonices_mundi/dedicatio
+:title: Dedicatio — To King James I of Great Britain (fol. 0015)
+:language: la
+:kind: frontmatter
+:status: ok
+
+providentiam lente agere, sed nostrum singulorum aevi spacium velociter avolare. Docebar equidem sacris oraculis, omnia a Deo certis & salutaribus usibus esse destinata: etiam dissona ista, ad elucidandam & commendandam Consonantiae suavitatem. Cur autem a tua potissimum Harpe Davidica, Rex Inclyte, principium aliquod expectare consonantiae restaurandae, desideria mea me iuberent: etsi non est huius loci fusius explicare, ne prudentum monita contemnere videar: hanc tamen, toto dudum ab orbe confessam partem gloriae, rerum abs Te gestarum, attingere nemo prohibeat: quod Angliae regnum, haereditate & consensu populi adeptus, brevi illi commune cum Regno Scotiae, Magnae Britanniae nomen dedisti; ex utraque provincia Regnum & Harmoniam unam (nam quid aliud est regnum, quam Harmonia) contemperasti, discordiam haereditariam Nationum infensissimarum foelicissime sustulisti; memoriam crebrarum & cruentissimarum cladium, quibus ceu notis quibusdam, series seculorum erat interstincta, penitus extinxisti. Hoc domesticum tuum opus, omen (inter caetera ponderosiora) non infidum mihi continere videbatur, fore ut etiam foris, Rex inter Reges, Fidei Defensor inter Christi fideles, maius aliquod & praestantius, etiamque durabilius opus perficeres: quod quidem & votis meis tacitis, & ominatione publica, libro de stella nova, quae veluti Carbunculus arderet (notus Scotiae versiculus) sum prosecutus. Itaque velut iam confecto quod optabam & augurabar, Harmostae tam laudabili, meas aliquando Mundanas Harmonias accinere tanto firmius mihi proponebam.
+
+Vellem hic, Dissonantiam publicam, Vocum trifariam obstrepentium, paulo mihi mitiorem esse, ut audiri publice ex animi mei sententia possem: qua in re visus fuerit adspirare votis eventus? quae vulnera capitis, qui-

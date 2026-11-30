@@ -1,0 +1,28 @@
+:folio: 0224
+:page: 134
+:signature: R3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 134)
+:language: la
+:kind: body
+:status: ok
+
+**DEFINITIO II.**
+
+Efficax configuratio dicitur; cum binorum Planetarum radii talem faciunt angulum, qui sit aptus ad stimulandam Naturam sublunarem, facultatesque inferiores Animantum, ut circa opus quaeque suum fiat operosior, sub tempus configurationis.
+
+*Tribuitur efficacia configurationi, quae formaliter Ens rationis est, sed non efficacia in rem ipsam immediata, quasi pluvia & similia ex ipso coelo, scilic. a planetis configuratis delaberentur, quae vulgi stulta persuasio est; sed mediata & objectiva. Nam sicut objecta movent sensus, sonus auditum non oculos, & color visum non auditum: sic etiam hic, certa qualitas Relationis hujus, quae configuratio dicitur, movet non sensus corporis, sed facultatem animalem, Rationis ex instinctu capacem sine discursu. Facit igitur hoc Configuratio, vi non propria, sed vi Animae, quae pati dicitur, cum revera potius agat, ipsa in seipsam. Postea anima seu Natura sublunaris, sic mota seu stimulata ab aspectu, suique admonita, se ipsam exsuscitat ad eliciendam ex terrae visceribus materiam omnis generis tempestatum. Si nulla esset in Terra Anima, quam dicimus Naturam sublunarem; planetae ipsi neque per se, neque per commodum aspectum quicquam in Terram possent. Absurdum enim est cogitatu & joci lususque poetici simile, quod ex coitu binorum radiorum harmonico, velut ex maris & foeminae concubitu, concipiatur vapor, materia venti vel pluviae: quasi vero, ut semen est de substantia parentum, sic humor & caetera quae ex terra expirant, sit de substantia vel Harmoniae, quae est relatio, vel Anguli, quae est qualitativa quantitas, vel Lucis adeo ipsius, quae qualitas est, nequaquam vero substantia. Quemadmodum vero ex nihilo nihil fieri dicimus; Sic etiam ex immateriato aliquo, naturaliter, materiatum nihil educi potest. Vide plura Cap. VII.*
+
+**Axioma I.**
+
+Arcus circuli Zodiaci, quem rescindit latus figurae vel stellae congruae & scibilis, metitur angulum Configurationis efficacis.
+
+**Axioma II.**
+
+Angulus figurae vel stellae scibilis & congruae, est modulus anguli Configurationis efficacis.
+
+*Duobus Axiomatibus totum negocium nititur; quae ideo duo feci, quia duo sunt modi probabiles, quibus Animae & Naturae sublunares in notitiam Configurationum, quae sunt quovis tempore, venire possunt.*
+
+*Aut enim figuram illam percipiunt, cujus latus de circulo Zodiaco rescindit arcum, Configurationis seu anguli radiosi mensuram; aut figuram illam, cujus elementum fit ille ipse configurationis angulus. Quas inter figuras quodnam sit discrimen, quae vicissim cognatio, ex hisce Schematibus hinc ordine se mutuo*

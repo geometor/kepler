@@ -1,0 +1,38 @@
+Folio 0199 (Page 109, Sig. O3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0198.rst``): Page 108 (sig. ``O2v``, catchword ``figu-``), ending mid-word ``Harmonia con-``.
+- **Current Folio** (``0199.rst``): Page 109 (running header ``HARMONICIS LIB. IV.   109``, marginal section label ``CAPUT I`` at top right, signed recto ``O 3``, catchword ``partim``). Opens mid-word ``figurationum?`` (healing ``con-`` -> ``configurationum?``). Places Harmony in the Aristotelian category of Relation (*ens rationis*) parallel to Number (citing :person:`Aristotle <aristotle>` on the numbering Soul), proving that sensible Harmony requires a comparing Soul, and then introduces the third requisite: the inward reception of sensible terms into the soul. Ends mid-sentence ``Respondeo,``.
+- **Following Folio** (``0200.rst``): Page 110 (unsigned verso ``O3v``) — opens ``partim agendo, partim patiendo;``, detailing the seven degrees of passion by which sensible species enter the soul.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: ``CAPVT I`` (section locator header; not footnoted).
+- Right margin, beside lines 6–8 (anchored at ``Deinde,`` via ``[#f_harmonia_accidit]_``): ``Harmonia ſenſilibus accidit.`` -> ``Harmonia sensilibus accidit.``
+- Right margin, beside lines 19–22 (anchored at ``sublata Anima numerante,`` via ``[#f_requiri_animam]_``): ``Ad eſſe Harmoniæ requiri Animam.`` -> ``Ad esse Harmoniae requiri Animam.``
+- Right margin, beside lines 34–38 (anchored at the end of ``Videndum nunc...`` via ``[#f_requiri_receptionem]_``): ``Ad eſſe Harmoniæ ſenſilis requiri receptionē externorū in Animam.`` -> ``Ad esse Harmoniae sensilis requiri receptionem externorum in Animam.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Corrections Over Earlier Draft ``cap_01/la.rst``**:
+  - Line 32 prints ``Animam eſſe comparantem:`` (correcting ``comparentem`` in the earlier draft).
+  - Restored ``Respondeo,`` to the bottom line of p. 109 (it stood at the start of ``0200`` in the earlier draft).
+  - Recovered all three printed right-margin notes omitted from the earlier draft.
+- **Line-End Punctuation**:
+  - Line 37 ends ``poſſunt adunari`` flush against the right margin without visible period before ``Non poſſūt``; period supplied (``adunari.``) for clean sentence demarcation.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``q̄`` -> ``quo`` (line 3: ``de q̄ hic loquimur``) and ``quae`` (line 29: ``q̄ in proportione``), ``poteſtq;`` -> ``potestque``, ``plurib⁹`` -> ``pluribus``, ``defectū`` -> ``defectum``, ``deq;`` -> ``deque``, ``p̄ter`` -> ``praeter``, ``ejuſq;`` -> ``ejusque``, ``poſsūt`` -> ``possunt``; marginal ``receptionē`` -> ``receptionem``, ``externorū`` -> ``externorum``.
+  - Standard abbreviations ``sc.`` (line 23) and ``sc:`` (line 34) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ij`` -> ``ii`` (``nonne ii manent``), small-caps ``Eꜱꜱᴇ`` -> ``ESSE``, long-s ``ſ`` and ligatures ``æ`` normalized, accents stripped (``benè``, ``ſecundùm``, ``Tertiò``, ``à``, ``ſublatâ Animâ``, ``hîc``, ``quàm``, ``præterquàm``, ``multò maximè``, ``hâc``, ``verò``, ``pluriumvè``, ``eſſentiâ``, ``ergò``).
+- **Cross-Folio Boundary**: Opens mid-word ``figurationum?`` (healing ``con-`` from ``0198.rst``) and ends mid-sentence ``Respondeo,`` (catchword ``partim``) for clean joining with ``0200.rst``.

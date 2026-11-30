@@ -1,0 +1,42 @@
+:folio: 0069
+:page: 51
+:signature: G2r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_16
+:title: Liber II Prop. XVI–XIX (p. 51)
+:language: la
+:kind: body
+:status: ok
+
+*tunc adductis duobus lateribus circa hiatum, & excluso hiatu, necesse est, assurgere angulum & solidari. In figura H typi aenei Fol. sequ. 53, sunt picti tres Pentagoni in planitiem strati & hiantes.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_17
+
+**XVII. PROPOSITIO.**
+
+Figura imparilatera, cujus aptantur lateribus, figurae duarum specierum, non potest aequali forma omnibus angulis concurrere vel in plano vel in solido.
+
+*Nam fit in uno ipsius angulorum, ut ejusdem speciei figurae utrinque stent, quod in caeteris angulis non fit. Hujus rei causa vide figuram C, typi aenei seq.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_18
+
+**XVIII. PROPOSITIO.**
+
+Planum locum perfectissime explent, Plana ejusdem figurae tantum Tria, Trigoni seni, Tetragoni quaterni, Hexagoni terni.
+
+*Nam per XXXIII primi hujus, Trigoni angulus est 2 tertiae unius recti, sex ergo anguli senum Trigonorum, sunt 12 tertiae, id est, 4 integri. Vide D.*
+
+*Sic Tetragoni angulus est unus rectus, quatuor ergo quaternorum Tetragonorum anguli, faciunt quatuor rectos. Vide E. Sic Hexagoni angulus est octo sextae unius recti; tres ergo trium figurarum, faciunt 24 sextas, id est, 4 rectos, vide F. At Pentagoni angulus est minor Hexagonico; tres ergo sunt minores 4 rectis; tres ergo hiant. Idem est major Tetragonico: quatuor ergo Pentagonici sunt majores 4 rectis, ergo non capiuntur in uno loco plano, per XVI hujus. Hac de causa vide H, cum quarto Pentagono punctis signato. Sic Heptagoni, & omnium majorum figurarum, angulus major est Hexagonico; tres ergo Heptagonici superant 4 rectos. Vide I, ubi duorum Heptagonorum partes in plano tegunt locum eundem.*
+
+*Huc refer Rhombos, constantes ex binis Trigonis Regularibus singulos. Congruunt enim perfectissime, ut Regulares Hexagoni, etsi ipsi sunt figurae semiregularis. Vide hanc congruentiam in schemate seq. ex aere, Litera G.*
+
+*Huc etiam refer stellas ex Dodecagono sexangulas, exsectis senis radiis: apud literam K: venit enim in locum exsecti radii, cavus angulus, recto aequalis. Igitur tres Tetragonici & tres talium stellarum radii, implent locum. Nam Hexagonus dividitur in talem stellam & sex dimidios Tetragonos.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_19
+
+**XIX. PROPOSITIO.**
+
+Ex planis duarum figurarum impletur locus planus sexies; bis ex quinque, semel ex quatuor, ter ex tribus angulis.
+
+*Sena enim plana coire non possunt, ut eorum unius angulus sit major Trigonico: quia primi Trigonici quantitas est duae tertiae unius recti; itaque hoc sexies sumptum facit 12 tertias, seu 4 rectos. Uno igitur horum 6 majori existente, ut sc. sit fi-*

@@ -1,0 +1,38 @@
+Folio 0212 (Page 122, Sig. Q1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0211.rst``): Page 121 (sig. ``Q1r``, catchword ``radio-``), ending mid-sentence ``characterem confluentiae``.
+- **Current Folio** (``0212.rst``): Page 122 (running header ``122   DE CONFIGURATIONIBUS``, marginal section label ``CAP. II.`` at top left, unsigned verso ``Q1v``, catchword ``Nunc``). Opens ``radiorum coelestium``, closes the nativity remark with a cross-reference to Chapter VII, explains the sensory and non-sensory media by which the lower soul faculties perceive harmonies, and characterizes this instinctive perception as dim, confused, and inseparable from its sensible subject—illustrating it through Stoic involuntary passions, natural love and hatred, physiognomic instinct, and the *fascinum aspectus*, as well as musical hearing's inability to separate pure proportion from sound. Ends ``ut iam statim pluribus explicabo.`` (catchword ``Nunc``).
+- **Following Folio** (``0213.rst``): Page 123 (sig. ``Q2r``) — opens ``Nunc enim ad energeticas Facultates venio``, continuing **Caput II**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAP. II.`` (section locator header; not footnoted).
+- Left margin, beside lines 3–6 (anchored after ``media`` via ``[#f_0212_media_quibus]_``): ``Media quibus Anima percipit Harmonias`` (printed with a tiny ink speck/apostrophe after ``Media`` and no trailing period).
+- Left margin, beside lines 16–18 (anchored after ``perceptio`` via ``[#f_0212_qualis_perceptio]_``): ``Qualis perceptio?``
+- Left margin, beside lines 21–23 (anchored after ``Amoris naturalis,`` via ``[#f_0212_amoris_instinctus]_``): ``Amoris instinctus.``
+- Left margin, beside lines 29–32 (anchored after ``Physiognomonicus;`` via ``[#f_0212_physiognomicus]_``): ``Physiognomicus instinctus.``
+- Left margin, beside lines 35–36 (anchored after ``irrepit,`` via ``[#f_0212_fascinum_aspectus]_``): ``Fascinum Aspectus.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings & Abbreviations Preserved & Annotated**:
+  - Line 6 prints ``quæ & ipſa`` (for ``ipsae``); preserved as ``ipsa`` and annotated via ``[#f_0212_ipsa]_``.
+  - Lines 6 and 45 print ``ſc.`` (abbreviation for ``scilicet``); line 41 prints ``n.`` (abbreviation for ``enim``); preserved verbatim.
+  - Line 20 omits punctuation after ``voluntatem`` before ``talis``; preserved verbatim.
+  - Lines 22 and 34 print ``comẽſu`` / ``comẽſus`` with a single ``m`` (for ``commensu`` / ``commensus``); preserved as ``comensu`` / ``comensus`` and annotated via ``[#f_0212_comensu]_``.
+  - Line 26 prints ``nubilispuela`` -> ``nubilis puella`` (word space restored; note ``ll`` ligature in ``puella``).
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``facultatib⁹`` -> ``facultatibus``, ``formantib⁹`` -> ``formantibus``, ``eiq;`` -> ``eique``, ``præterq;`` -> ``praeterque``, ``volũtatem`` -> ``voluntatem``, ``animadvertim⁹`` -> ``animadvertimus``, ``qualitatib⁹`` -> ``qualitatibus``, ``utraq;`` -> ``utraque``, ``Adeòq;`` -> ``Adeoque``, ``quodãmodò`` -> ``quodammodo``, ``motusq;`` -> ``motusque``, ``quantumq;`` -> ``quantumque``, ``neq;`` -> ``neque``, ``cogitam⁹`` -> ``cogitamus``, ``distinguũt`` -> ``distinguunt``, ``Harmoniarũ`` -> ``Harmoniarum``, ``int⁹`` -> ``intus``, ``ej⁹`` -> ``ejus``, ``cujusq;`` -> ``cujusque``, ``sonorũ`` -> ``sonorum``, ``concordãtium`` -> ``concordantium``, ``omniũ`` -> ``omnium``, ``eòq;`` -> ``eoque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ``/``œ`` -> ``ae``/``oe`` (``cœlestium`` -> ``coelestium``), ``ij`` -> ``ii`` (``Odij`` -> ``Odii``, ``litigijs`` -> ``litigiis``, ``ijs`` -> ``iis``), ``obiectum`` -> ``objectum``, grave/circumflex accents stripped (``Porrò``, ``quàm``, ``fortè``, ``aliâ``, ``eâdem``, ``animâ``, ``à``, ``cùm``, ``suâ``, ``mirificè``, ``minimè``, ``verò``, ``Adeò``, ``auditâ``, ``jucundâ``, ``cantilenâ``, ``planè``, ``tantùm``, ``quàm``, ``proximè``).

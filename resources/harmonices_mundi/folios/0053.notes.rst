@@ -1,0 +1,36 @@
+Folio 0053 (Page 35, Sig. E2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0052.rst``): Page 34 (sig. ``E1v``) — ends mid-sentence ``determinari posse omnis generis Polygonorum`` (catchword ``latera``).
+- **Current Folio** (``0053.rst``): Page 35 (running header ``DEMONSTRATIONE LIB. I.   35``, printed signature ``E 2`` = ``E2r``, catchword ``utitur``). Presents Jost Bürgi's Cossic (algebraic) derivation of the regular heptagon chord polynomial by applying Ptolemy's cyclic-quadrilateral theorem iteratively to ``BEDC``, ``DBHE``, and ``DB, EG`` on the fol. 32 diagram, yielding high-degree equations in ``1j`` (:math:`x = BC`) and beginning Bürgi's general 7-fold arc-division chord method (computing the 4-part chord :math:`\sqrt{16x^2 - 20x^4 + 8x^6 - x^8}`).
+- **Following Folio** (``0054.rst``): Page 36 (sig. ``E2v``) — continues mid-sentence ``utitur Diagonali in novo quadrilatero...``, deriving Bürgi's canonical sextic ``7 - 14ij + 7iiij - 1vj = 0`` (:math:`y^6 - 7y^4 + 14y^2 - 7 = 0`).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin beside top paragraph (``Verbi causa in Septangulo... Byrgius``), anchored as ``[#f_0053_cossa]_``: ``Coſſa Byrgij. In ſchemat. fol. 32. præmiſſo.`` (expanded to ``Cossa Byrgii. In schemate fol. 32. praemisso.``).
+- Right margin beside paragraph 2 (``CO dimidiam subtensae CH, & OB sagittam``), anchored as ``[#f_0053_o]_``: ``Pone O ad ſectionem mutuam CH & BP.`` (instructing the reader to mark point ``O`` at the intersection of chord ``CH`` and diameter ``BP`` on the fol. 32 heptagon diagram).
+
+Graphics & Ornaments
+--------------------
+
+- None (custom 1619 woodcut/metal Cossic power glyphs printed inline on line 7: *Radix*, *Zensus*, *Cubus*, *Zensizensus*, *Sursolidum*).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preserved Cossic Notation**:
+  - Line 7 prints the five German Cossic power symbols verbatim, represented in Unicode as ``1ℛ`` (*Radix*, :math:`x`), ``ʒ`` (*Zensus*, :math:`x^2`), ``ℭ`` (*Cubus*, :math:`x^3`), ``ʒʒ`` (*Zensizensus*, :math:`x^4`), and ``ß`` (*Sursolidum*, :math:`x^5`).
+  - Bürgi's Roman-numeral positional exponent notation (*apices*) ``j, ij, iij, iiij, v, vj, vij, viij, x, xij`` (representing :math:`x^1` through :math:`x^{12}`) is preserved verbatim without collapsing ``ij`` → ``ii`` inside algebraic terms.
+  - 1619 italic double-bar minus signs (``--``) and Roman minus bar (``-``) normalized uniformly to Unicode minus ``−``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``quocunq;`` → ``quocunque``, ``Rurſumq́;`` → ``Rursumque``, ``quadrm`` / ``q̃dm`` → ``quadratum``, ``q̃do`` → ``quadrato``, ``ſc.`` → ``scilicet``, ``q̃od`` → ``quod``, ``p`` (crossed stem) → ``per``, ``ej9`` → ``ejus``, ``n.`` → ``enim``, ``eumq;`` → ``eumque``, ``igŕ`` → ``igitur``, ``partib9`` → ``partibus``, ``eamq;`` → ``eamque``, ``Jamq;`` → ``Jamque``; marginal ``ſchemat.`` → ``schemate``.
+- **Emended 1619 Printer's Arithmetic Errors**:
+  - Paragraph 3 (lines 14–16): 1619 print swaps divisors ``2`` and ``4``, setting ``prodibit BO. 1ij divisum per 4`` and ``restat 4ij -- 1iiij divisum per 2``; emended to ``divisum per 2`` and ``divisum per 4`` (confirmed immediately by the next step ``quadratum 1iiij divisum per 4`` and ``quadratum ipsius CH 16ij − 4iiij divisum per 4``).
+  - Displayed equation line 28: 1619 print sets ``Ergò etiam 63 ij + 11 x cum 28 iiij + 42 viij + 1 xij.``—the compositor divided only the leading term ``63 vj`` → ``63 ij`` by :math:`x^4` and inadvertently copied the remaining four terms verbatim from line 27. Emended to the mathematically intended reduced equation ``63ij + 11vj cum 28 + 42iiij + 1viij`` (parallel to the division by :math:`x^2` five lines below).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, normal-word ``ij`` → ``ii`` (``Landgravij`` → ``Landgravii``, ``Byrgij`` → ``Byrgii``, ``potentijs`` → ``potentiis``, ``ijs`` → ``iis``), Latin diacritics (``cauſâ``, ``Primò``, ``quâ``, ``infinitâ``, ``divisâ``, ``perpetuò``, ``à``, ``quòd``, ``cùm``, ``Cùm``, ``ergò``, ``priùs``, ``Ergò``, ``tantummodò``, ``coſſicè``, ``eâdem``, ``ſuprà``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``latera.`` (completing ``Polygonorum`` from ``0052.rst``) and ends mid-sentence ``Jamque hac`` (catchword ``utitur``), joining ``utitur Diagonali`` on ``0054.rst``.

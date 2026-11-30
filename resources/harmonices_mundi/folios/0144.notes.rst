@@ -1,0 +1,46 @@
+Folio 0144 (Page 54, Sig. G3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0143.rst``): Page 53 (sig. ``G3r``) — maps the eight ancient Greek string names of :person:`Aristotle <aristotle>`'s time onto modern pitch letters, ending mid-sentence ``abbreviarentur Parhypate`` (catchword ``b, & Pa-``).
+- **Current Folio** (``0144.rst``): Page 54 (running header ``54   De Proportionibus``, shoulder heading ``CAP. IX.``, unsigned verso ``G3v``, catchword ``CAPUT X.``). Concludes **Liber III Caput IX**, tracing the distinction of fixed (*stabiles*) vs. movable (*mobiles*) pitches, the Greek *diesis* (``διέσεως``), and the *Proslambanomenos* (*Gammut*, ``Γ``), and proving against empirical organists' equal-tone transposition (*ἀτεχνίαν Empiricorum* vs. *Naturae ἀκρίβειαν*) that the natural just-intonation octave system must begin strictly on ``G`` (rejecting transpositions onto ``D`` and ``c``, illustrated in the closing musical staff).
+- **Following Folio** (``0145.rst``): Page 55 (sig. ``G4r``) — opens **Caput X** (*De Tetrachordis & usu syllabarum, Ut, re, mi, fa, sol, la.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. IX.``
+- Left margin, beside paragraph 1 lines 1–4 (anchored at ``in stabiles & mobiles,`` via ``[#f_0144_m1]_``): ``Qui veteri-bus ſtabiles phthongi, & qui mobi-les?`` -> ``Qui veteribus stabiles phthongi, & qui mobiles?``
+- Left margin, beside paragraph 2 lines 2–3 (anchored at ``Proslambanomenos`` via ``[#f_0144_m2]_``): ``Proſlamba-nomenos.`` -> ``Proslambanomenos.``
+- Left margin, beside paragraph 5 lines 3–5 (anchored at ``tribuendam literam *G.*`` via ``[#f_0144_m3]_``): ``Syſtema na-turale a G. incipere.`` -> ``Systema naturale a *G.* incipere.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Bottom Musical Staff Block** (full-width 5-line musical staff beneath paragraph 7, split into three bars with captions above):
+  1. ``Syſtema naturale.`` (bass F-clef): ascending scale from ``G`` displaying the combined hard/soft natural octave pitches with flats and sharps.
+  2. ``Tranſpoſitio rejecta.`` (clef on line 2): ascending scale transposed to ``D`` (rejected because ``d–de`` is a semitone rather than a limma).
+  3. ``Tranſpoſitio alia rejecta:`` (hollow C-clef on line 2): ascending scale transposed to ``c`` (rejected because ``ge–a`` is a semitone rather than a diesis).
+  Not extracted into ``0144.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Critical Restorations from 1619 Scan**:
+  - Paragraph 6, line 6 clearly prints ``biſecant in duos tonos uſuales, inter ſeſe æquales ?`` ("bisect into two customary tones, equal to one another"); restored verbatim (secondary text previously misread ``usuales`` as ``aequales``).
+  - Paragraph 7, line 1 clearly prints ``At neq; à *D.* Syſtema naturale incipere poteſt.``; restored ``naturale`` (omitted in secondary text).
+- **Polytonic Greek Preserved**:
+  - Paragraph 1, line 3: ``διέσεως``
+  - Paragraph 2, line 5: ``Γ``
+  - Paragraph 6, lines 7–8: ``ἀτεχνίαν`` and ``ἀκρίβειαν``
+- **Emended 1619 Printer's Typo**:
+  - Paragraph 5, line 3 prints ``ſolet apellare,`` (single ``p``); emended to ``appellare``.
+- **Person Identification**: ``Galilaeus`` (paragraph 6, line 7) is Vincenzo Galilei (not Galileo Galilei); intentionally untagged against ``persons.json``.
+- **Expanded Contractions, Nasal Macrons & Suspension Glyphs (1619 Print)**:
+  - ``ipſaq;`` -> ``ipsaque``, ``eiq;`` -> ``eique``, ``quidē`` -> ``quidem``, ``ſpectam⁹`` -> ``spectamus``, ``Empiricorū`` -> ``Empiricorum``, ``neq;`` -> ``neque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` and e-caudata ``ę`` -> ``ae`` (``quę`` -> ``quae``), ``ij`` -> ``ii`` (``ijs`` -> ``iis``), and Latin grave/circumflex diacritics (``à``, ``ipſâ``, ``græcâ``, ``literâ``, ``ordinariè``, ``præcisè``, ``verò``, ``quòminus``) normalized.
+  - Preserved ``Iam`` (paragraph 4, line 1), capitalized ``Transponere`` (paragraph 6, line 4), and German blackletter ``h`` pitch letters as ``*h.*``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``*b.* & paramese`` (continuing ``0143.rst``) and concludes Caput IX cleanly after the three-bar musical staff (catchword ``CAPUT X.``).

@@ -1,0 +1,31 @@
+Folio 0124 (Page 34, Sig. E1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0123.rst``): Page 33 (sig. ``E1r``) — states that consonant intervals (outside the octave doubling series) are incommensurable, ending mid-word ``incommensu-`` (catchword ``rabilia;``).
+- **Current Folio** (``0124.rst``): Page 34 (running header ``34   De Proportionibus``, shoulder heading ``Cap. IV.``, unsigned verso ``E1v``, catchword ``bet igi-``). Demonstrates that only successive octaves (``1:2``, ``1:4``) are commensurable consonances (whereas ``1:9`` and ``4:9`` are dissonant, and ``1:4`` vs. ``2:3`` are incommensurable), argues that consonances are naturally prior to melodic steps (*concinna*), distinguishes natural generation from quantitative dissection (*compositio*), and explains that consonance is a qualitative (geometrically figured) relation rather than a bare magnitude.
+- **Following Folio** (``0125.rst``): Page 35 (sig. ``E2r``) — opens mid-word ``bet igitur Intervallum`` (completing ``Non ha-`` as ``Non habet``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``Cap. IV.``
+- No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- No figures, tables, or musical staves appear on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphens Preserved**: Opens mid-word ``rabilia,`` (note comma in 1619 line 1 vs. semicolon in catchword of ``0123``), completing ``incommensu-`` from ``0123.rst`` as ``incommensurabilia,``. Ends mid-word ``Non ha-`` (catchword ``bet igi-``), joining ``bet igitur`` on ``0125.rst``.
+- **Preserved Neo-Latin Orthography**: Retained 1619 ``caussa`` (paragraph 3, line 7) and ``caussam`` (paragraph 5, line 2) alongside ``causas``/``causis``, and two-word ``aliquam multis`` (paragraph 4, lines 6–7).
+- **Expanded Contractions & Suspension Glyphs (1619 Print)**:
+  - ``neq;`` -> ``neque``, ``Itaq;`` -> ``Itaque``, ``quantitatib⁹`` -> ``quantitatibus``, ``earumq;`` -> ``earumque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``), initial vocalic ``V`` -> ``U`` (``Vbi`` -> ``Ubi``), and Latin grave/acute/circumflex diacritics (``ergò``, ``continuè``, ``verò``, ``ſeſquialterâ``, ``conſonâ``, ``ſanè``, ``quàm``, ``Naturâ``, ``cùm``, ``priús``, ``cauſsâ``, ``à``, ``quodammodò``, ``eâ``, ``planè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``rabilia,`` and ends mid-word ``Non ha-``.

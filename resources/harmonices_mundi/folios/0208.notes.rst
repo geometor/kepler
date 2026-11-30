@@ -1,0 +1,34 @@
+Folio 0208 (Page 118, Sig. P3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0207.rst``): Page 117 (sig. ``P3r``, catchword ``rint``), ending mid-word ``accepe-``.
+- **Current Folio** (``0208.rst``): Page 118 (running header ``118   DE CONFIGURATIONIBUS``, marginal section label ``CAP. I.`` at top left, unsigned verso ``P3v``, catchword ``Quaeras``). Opens mid-word ``rint`` (healing ``accepe-`` -> ``acceperint``), dismisses Bodin's Platonic numbers and climacteric years except insofar as they count astronomical configurations, concurs with :person:`Proclus <proclus>` regarding continuous quantities despite his torrential prose, and advances Kepler's own Book I argument: because the specific difference of figures cutting off harmonic arcs is knowability (*scibilitas*), and equality/knowability cannot exist without an active Mind, both the intellectual circle and its harmonic parts must actually subsist within the soul as an innate archetype. Ends ``Circulum, ejusque Partem.`` (catchword ``Quaeras``).
+- **Following Folio** (``0209.rst``): Page 119 (sig. ``P4r``) — opens ``Quaeras``, introducing the objection/inquiry on how innate mathematical ideas come to be in the mind.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: ``CAP. I.`` (section locator header; not footnoted).
+- Left margin, beside lines 2–3 (anchored after ``Climactericis`` via ``[#f_0208_climactericis]_``): ``Climactericis.``
+- Left margin, beside lines 16–20 (anchored after ``Sonorum & Radiorum,`` via ``[#f_0208_termini_harmoniarum]_``): ``Termini Harmoniarum insensilium, quantitates abstractae.`` (printed with ``inſen- | ſilium, quã- | titates ab- | ſtractæ.``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings & Contractions Preserved & Annotated**:
+  - Line 1 prints ``Rerump.`` (abbreviation for ``Rerumpublicarum``); preserved verbatim.
+  - Line 9 prints ``sibipsi`` (single ``i``); preserved verbatim.
+  - Line 32 prints ``munissimum.`` (for ``munitissimum.``); preserved and annotated via ``[#f_0208_munissimum]_``.
+  - Line 41 prints ``oportes`` (for ``oportet``); preserved and annotated via ``[#f_0208_oportes]_``.
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``revolvimurq;`` -> ``revolvimurque``, marginal ``quã-titates`` -> ``quantitates``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ``/``œ`` -> ``ae``/``oe`` (``cœca`` -> ``coeca``), ``ij`` -> ``ii`` (``angustijs`` -> ``angustiis``, ``ijs`` -> ``iis``), grave/circumflex accents stripped (``obscurè``, ``omnind``/``omninò`` -> ``omnino``, ``copiâ``, ``quàm``, ``quòd``, ``primùm``, ``propriè``, ``tantùm``, ``cùm``, ``benè``, ``antiquitùs``, ``Harmoniâ``, ``anteà``, ``longè``, ``verò``, ``suprà``, ``verè``, ``Nequè``, ``adeòque``, ``Energiâ``).

@@ -1,0 +1,27 @@
+:folio: 0142
+:page: 52
+:signature: G2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_09
+:title: Liber III cap_09 (p. 52)
+:language: la
+:kind: body
+:status: ok
+
+Scalae Musicae notaverit, ubi ponebatur. An verius, prius ex litera *C.* scalae effigiem factam, postea ex hujus effigiei crebro usu, scalam dici ceptam, quod proprie diagramma erat ?
+
+Cum vero locus non est literae *C.* in linea (quia olim ut plurimum lineae erant tantum quatuor.) tunc locus est literae *F.* [#f_0142_m1]_ in linearum una : quae scribitur in caeteris vocibus altioribus genuina sua nota, in Basso semicirculo recurvo cum duobus juxta punctis : quod signum puto inter initia, priusquam detorqueretur, fuisse graecum γ gamma minusculum, sic ut duo puncta addita significent Digamma, quia nostrum *F.* est Graecorum duplex Γ. Nam a Graecis defluxisse hanc rationem signandi sonos Systematis per literas Alphabeti, fidem facit Vincentius Galilaeus, prolatis Graecarum Cantilenarum exemplis antiquissimis. Et in confesso est, etiam simplex Graecum Γ, in latina nostra Musica locum invenisse ; ut jam dicetur.
+
+Haec igitur *F*, est altera signata clavis: signantur autem ambae juxta invicem, ubi commodi loci pro utraque occurrunt. Tertia est *G*, [#f_0142_m2]_ quae in vocibus altioribus exprimitur, cum ei locus est in linea. Signatur ex antiquo more etiam in ima linea diagrammatis. Nam scala Musica hodie incipit a voce Γ *ut*, seu *Gammut*, quae indicat *G* phthongum gravissimum: ut ita Digamma & Gamma, sint idem quod *F. & G.*
+
+Sed & *b.* [#f_0142_m3]_ in molliscantus diagrammate pingitur insuper, ad discriminandum genus cantus, sive in lineam competat, sive in intervallum : significat ejus praesentia cantum mollem, absentia durum. At non hoc tantum, verum etiam in aliis lineis vel intervallis, quae non sunt Clavi *b.* tributa, reperitur nihilominus, & abusu quodam repetitur litera *b.* pro signo semitonii seu *Syllabae FA.*
+
+Contra quando extraordinarie Semitonium statuitur loco toni, & Syllaba *Mi*, loco *Syllabae Fa*, tunc notae praemittitur litera *h.* [#f_0142_m4]_ aut signum ab ea derivatum. Nam veteres procul dubio sic pingebant ♮ ; at pro eo nos ♯ vel ※ ; quod Galilaeus idem lectori dicere velle existimat, quod olim Graeca vox diaschisma ; satis enim evidenter fissuram exprimit, & indicat nobis abscissiones semitoniorum, de quibus egimus capite praecedenti VIII.
+
+In Manubriis Tensorum Organorum non committimus hanc ambiguitatem cum litera *b.* loco sc. non suo. Nam primo omnes Claves seu manubria sonorum illorum, qui constituuntur abscissis semitoniis a tono, & qui augent numerum octonarium Systematis octavae ; & eminentia sunt, seu extantia supra manubria principalia plana ; & nigra colore ; deinde cuilibet nigrae Clavi inscribitur litera vicinae Clavis, sed caudata, ad distinctionem ; (excepto *h.* loco cujus *b.* simplex nigra clavi ponitur) & cauda significat vocem altiorem, ut *f. fe. g. ge. b. h. c. ce. d. de.* sed inter *f fe. g ge. c ce.* est limma, & inter *b h.* diesis, inter easdem sc. literas, sicut etiam earum binae voces in uno solo loco dia-
+
+.. [#f_0142_m1] *Marginalis (1619, p. 52)*: De litera f. (accompanied by a miniature 5-line bass F-clef woodcut in the margin).
+.. [#f_0142_m2] *Marginalis (1619, p. 52)*: De litera g.
+.. [#f_0142_m3] *Marginalis (1619, p. 52)*: De litera b.
+.. [#f_0142_m4] *Marginalis (1619, p. 52)*: De litera h.

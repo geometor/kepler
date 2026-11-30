@@ -1,0 +1,38 @@
+Folio 0302 (Page 210, Sig. Dd1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0301.rst``): Page 209 (sig. ``Dd1r``) — closes cleanly ``Mercurius quatuor.`` with catchword ``Secun-``.
+- **Current Folio** (``0302.rst``): Page 210 (running header ``210   DE MOTIBUS PLANETARUM``, unsigned verso ``Dd1v``, catchword ``prout``). Continues **Liber V, Caput VII**, presenting the second universal six-planet harmonic skeleton (*Harmoniae Planetarum omnium seu universales Generis Mollis*, Earth–Venus ``5:8`` minor sixth) in both forms via engraved plate ``0302.g1`` and its paired captions, then summarizing the astronomical conclusion that four universal six-planet chords occur in both major (*Durum*) and minor (*Molle*) genera—excluding only Mars's aphelion (``fe``) and Jupiter's perihelion (``d``) because of Venus's narrow pitch range (``de``/``e``)—and introducing the famous gendered metaphor of Earth and Venus as husband and wife distinguishing hard/masculine and soft/feminine harmonies.
+- **Following Folio** (``0303.rst``): Page 211 (sig. ``Dd2r``) — opens mid-sentence ``prout alter conjugum alteri fuerit gratificatus,``, continuing the Earth–Venus marriage metaphor and presenting the five-planet harmonies excluding Venus.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (even the running ``CAP. VII.`` is omitted on this verso).
+
+Graphics & Plate Pair
+---------------------
+
+- **Plate Manifest** (``0302.json``): Extracted framed musical-score and numerical-bounds plate ``0302.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0302.g1.svg``, embedded via ``.. container:: kepler-plate-pair``.
+  - Heading: *Harmoniae Planetarum omnium seu universales Generis Mollis.*
+  - Left panel (*Ut ♮ [pro b] concordet.*): Stacked flat-signature staves from ``♄ G`` (``3. 51`` — 1619 misprint for ``1. 51`` — to ``1. 55``) and ``♄ b`` (``2. 13``), ``Jup. b j`` (``4. 55`` in *Acutissima*), ``♂ g iij`` (``29. 38``–``30. 31``) & ``b iiij`` (``35. 35``–``36. 37``), ``Ter. g iiij`` (``59. 16``–``61. 1``), ``Venus de v`` (``94. 50``–``97. 37``), to ``☿ de vj`` (``189. 40``–``195. 14``), ``g vj`` (``237. 4``–``244. 4``), ``b vij`` (``284. 32``–``292. 56``), ``de vij`` (``379. 20``).
+  - Right panel (*Ut c concordet.*): Stacked flat-signature staves from ``Saturn. G`` (``1 51``–``1. 55``), ``Jup. c j`` (``4. 56``–``5. 5``), ``Mars g iij`` (``29. 38``–``30. 31``), ``Ter. g iiij`` (``59. 16``–``61. 1``), ``Venus de v`` (``94. 50``–``97. 37``), to ``☿ c vj`` (``162. 43`` in *Acutissima*), ``de vj`` (``189. 40``–``195. 14``), ``g vj`` (``237. 4``–``244. 4``), ``c vij`` (``316. 5``–``325. 26``), ``de vij`` (``379. 20``).
+  - Note: Both bottom commentary captions (*Rursum hic...* and *Et hic extriris...*) are transcribed in full below ``.. container:: kepler-plate-pair`` in ``0302.rst`` (completing words slightly clipped at the right crop edge of ``0302.g1.png``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 1 opens lowercase ``ſecundum`` (matching the ``Secun-`` catchword on p. 209); preserved verbatim and annotated via ``[#f_0302_secundum]_``.
+  - Left plate subheading prints ``Ut ♮ concordet.`` (blackletter ``♮`` instead of ``b`` for *Genus Molle*); preserved and annotated via ``[#f_0302_b]_``.
+  - Left plate numeral for ``♄ G`` *Gravissima* prints ``3. 51`` for ``1. 51`` (printed correctly as ``1 51`` in the right panel).
+  - Plate bottom captions print ``Satutnus`` (for ``Saturnus``), ``Jupirer`` (for ``Jupiter``), and ``extriris`` (for ``extrusis``); all three preserved verbatim and annotated via ``[#f_0302_satutnus]_``, ``[#f_0302_jupirer]_``, and ``[#f_0302_extriris]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``igr`` -> ``igitur`` (lines 1, 6, and paragraph 2 line 1), ``distinguūt`` -> ``distinguunt`` (final line); plate label ``Ven⁹`` -> ``Venus``.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``, ``intermedijs`` -> ``intermediis``), ``æ``/``œ`` -> ``ae``/``oe`` (including ``fœminæ`` -> ``foeminae``, ``fœmininas`` -> ``foemininas``); Latin grave/acute/circumflex accents stripped (``altissimâ``, ``ferè``, ``hîc``, ``proximè``, ``omninò``, ``præterquàm``, ``cùm``, ``perpetuò``).
+  - Planetary glyph ``♀`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens cleanly with ``secundum igitur sceleton erit`` and closes mid-sentence ``mollesque & foemininas :`` (catchword ``prout``, continuing ``prout alter conjugum`` on ``0303.rst``).

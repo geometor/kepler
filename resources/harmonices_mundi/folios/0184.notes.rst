@@ -1,0 +1,38 @@
+Folio 0184 (Page 94, Sig. M3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0183.rst``): Page 93 (sig. ``M3r``, catchword ``pœna-``) — ends mid-sentence ``legum materiae, imprimis``.
+- **Current Folio** (``0184.rst``): Page 94 (running header ``94   DE PROPORTIONIBUS``, left margin ``DIGRESSIO.``, unsigned verso ``M3v``, catchword ``qui ve``). Completes Section **IX.** distinguishing the three modes of governing within any commonwealth (using harmonic commutations ``1:3:9 -> 1:3:8`` and ``3:5:7 -> 3:5:8``), then presents Section **X.** (*Mulctae* — monetary fines), Section **XI.** (*Leges sumptuariae* — sumptuary dress laws), Section **XII.** (*Poenae* — differential corporal vs. dishonor punishments, where Bodin opposes :person:`Aristotle <aristotle>`), and opens Section **XIII.** (*Satisfactio* — penalties scaled to the dignity of the injured party). Ends mid-sentence ``qui Principem Civitatis,``.
+- **Following Folio** (``0185.rst``): Page 95 (sig. ``M4r``) — opens ``qui ve unum e Collegio Electorum occidit,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside line 14 (anchored at ``mulctis pecuniariis,`` via ``[#f_mulctae]_``): ``Mulctæ.`` -> ``Mulctae.``
+- Left margin, beside lines 25–26 (anchored at ``proportione Geometrica ;`` via ``[#f_leges_sumptuariae]_``): ``Leges ſum-ptuariæ.`` -> ``Leges sumptuariae.``
+- Left margin, beside line 36 (anchored at ``de poenis sint,`` via ``[#f_poenae]_``): ``Pœnæ.`` -> ``Poenae.``
+- Left margin, beside line 46 (anchored at ``eodem temperamento ;`` via ``[#f_satisfactio]_``): ``Satisfactio.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 32 prints ``paritm arbitrio Moderatorum permittitur`` (transposition misprint for ``partim``); preserved verbatim and annotated via ``[#f_paritm]_``.
+- **Punctuation & Orthography Verified Against 1619 Scan**:
+  - Preserved exact 1619 punctuation in ``temperamentum, id erit proportionis`` (line 21) and ``Mihi harmonicum non, est cum affectetur`` (line 34).
+  - Preserved Keplerian spelling ``preciosior`` (line 26).
+- **Expanded Nasal Macrons (1619 Print)**:
+  - ``sũma`` -> ``summa`` (line 7), ``amittẽs`` -> ``amittens`` (line 39).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``Vt`` -> ``Ut`` (line 11).
+  - ``uniuscujusque`` -> ``uniuscuiusque``, ``ijs`` -> ``iis``, ``judicat`` -> ``iudicat``, ``major`` -> ``maior``, ``rejicit`` -> ``reiicit`` (note ``pecuniariis``, ``cuiusque``, ``subiecta``, ``coniunctione``, and ``præmiis`` are already printed with ``i``/``ii``).
+  - Latin diacritics stripped (``verò``, ``à``, ``plurimùm``, ``temerè``, ``hîc``, ``facilè``, ``unâ``, ``cùm``, ``perfectè``, ``ferè``, ``graviùs``, ``Geometricâ``, ``observatâ``, ``quàm``, ``publicè``, ``Graviùs``).
+  - Tagged ``Aristotelem`` with ``:person:`Aristotelem <aristotle>```.

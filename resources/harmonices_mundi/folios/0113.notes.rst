@@ -1,0 +1,36 @@
+Folio 0113 (Liber III, Page 23, Sig. C4r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0112.rst``): Liber III, Page 22 (sig. ``C3v``, catchword ``Nam``), ending with the enunciation of **PROPOSITIO IX.**
+- **Current Folio** (``0113.rst``): Liber III, Page 23 (running header ``HARMONICIS LIB. III.   23``, unsigned recto ``C4r``, catchword ``PROP.``). Presents the italicized proof of **PROPOSITIO IX.** (1:1:2 bisection), followed by **PROPOSITIO X.** (1:2:3, double ratio), **PROPOSITIO XI.** (1:3:4, triple ratio), and **PROPOSITIO XII.** (1:4:5, quadruple ratio), each accompanied by inset musical notation staves and proportional string diagrams.
+- **Following Folio** (``0114.rst``): Liber III, Page 24 (sig. ``C4v``) — opens with **PROPOSITIO XIII.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside Prop. IX proof lines 1–6 (anchored at ``Chorda secta est harmonice.`` via ``[#f_0113_m1]_``): ``Notæ ex Muſica no-ſtra uſitatâ, anticipan-dæ ex ſe-quentibus cauſâ cap-tus facilio-ris.`` -> ``Notae ex Musica nostra usitata, anticipandae ex sequentibus causa captus facilioris.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Inset Musical Staves & Monochord String Diagrams** (four inset diagrams along the right side of the page, not extracted into ``0113.json``):
+  - **Prop. IX (1:1:2)**: 5-line bass F-clef staff with two upper semibreves labeled ``1`` and ``1`` (octave above) and lower note, set above a horizontal divided string diagram (``2`` above ``1`` + ``1``).
+  - **Prop. X (1:2:3)**: Double staff (ladder C-clef + bass F-clef) with notes labeled ``1.``, ``2.``, ``3``, paired with vertical divided string lines in the right margin (``3`` vs. ``2`` + ``1``).
+  - **Prop. XI (1:3:4)**: Double staff (ladder C-clef + bass F-clef) with notes labeled ``1.``, ``3.``, ``4.``, paired with vertical divided string lines in the right margin (``4`` vs. ``3`` + ``1``).
+  - **Prop. XII (1:4:5)**: Double staff (ladder C-clef + bass F-clef) with notes labeled ``1.``, ``4.``, ``5.``, paired with vertical divided string lines in the right margin (``5`` vs. ``4`` + ``1``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Readings Restored Against Secondary Transcripts**:
+  - Prop. X proof, line 4 prints ``quare & ipſa Tota parti minori conſona eſt, per Ax. V.`` (``ipsa`` was omitted in ``cap_02/la.rst``).
+  - Prop. XI proof, paragraph 2 prints ``cum tota chorda.`` (period, not comma).
+  - Prop. XII proof prints ``quadrupla 4. per Pr. IV.`` (period after ``IV``, not comma).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``unaquaq;`` -> ``unaquaque``, ``Deniq;`` -> ``Denique``, ``iḡr`` -> ``igitur``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``hujus`` -> ``huius``, ``major`` -> ``maior``, ``ejus`` -> ``eius``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens with the italicized proof of **PROPOSITIO IX.** (matching catchword ``Nam`` on ``0112.rst``) and closes **PROPOSITIO XII.** cleanly; catchword ``PROP.`` introduces **PROPOSITIO XIII.** on ``0114.rst``.

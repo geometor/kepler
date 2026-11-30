@@ -1,0 +1,19 @@
+:folio: 0288
+:page: 196
+:signature: Bb2v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 196)
+:language: la
+:kind: body
+:status: ok
+
+abundans, at inter divergentia destituimur Harmonica proportione : minor enim est quam Hemidiapason (si ita licet loqui) hoc est, minor quam semidupla. Denique inter Veneris & Mercurii divergentia, paulo minus interest composita ex Diapason & tertia minore ; inter convergentia est Diapente abundans, paulo plus.
+
+Etsi igitur unum intervallum paulo longius abit ab Harmonicis : fuit tamen hic successus invitamentum ad progrediendum ulterius. Erant autem hae meae ratiocinationes. [#f_0288_m1]_ Primum intervalla haec, in quantum sunt longitudines sine motu, non apte ad Harmonica examinantur, quia Harmoniis magis familiare subjectum est Motus, causa celeritatis & tarditatis. Deinde, in iisdem, in quantum sunt diametri Orbium, credibile est, potiorem esse habitam rationem Corporum regularium quinque, ex analogia : [#f_0288_m2]_ quia quae ratio est corporum Geometricorum solidorum, ad coelestes orbes, undiquaque vel clausos coelesti materia, ut vult antiquitas, vel claudendos successive plurimarum gyrationum agglomeratione : eadem est & Planarum figurarum, circulo inscriptilium (quae figurae Harmonias gignunt) ad circulos coelestes motuum ; caeteraque spacia, in quibus fiunt motus. Ergo si quaerimus Harmonias, quaeramus eas non in his intervallis, ut sunt semidiametri Orbium ; sed in illis, ut sunt mensurae motuum, hoc est, in ipsis potius motibus. Sane intervalla non alia possunt accipi, pro semidiametris Orbium, quam Mediocria ; nos vero hic de Extremis agimus intervallis. Non agimus igitur de intervallis respectu suorum orbium, sed respectu motuum.
+
+His igitur de causis cum ad motuum extremorum comparationem transivissem ; primum manserunt magnitudine eaedem motuum proportiones, quae prius erant intervallorum, tantummodo eversae ; quare etiam inter motus inventae sunt proportiones aliquae, ut prius, inconcinnae, & ab Harmoniis alienae. Id vero rursum ratus sum merito mihi evenire ; quippe qui comparem inter se arcus Eccentrici, qui neque sint expressi & numerati mensura magnitudinis ejusdem, sed numerentur gradibus & minutis, quae sunt in planetis diversis magnitudinis diversae ; neque etiam faciant apparentiam ullibi tantam, quantum dicit numerus cujusque ; nisi tantum in centro Eccentrici cujusque, quod nullo corpore est suffultum, ac proinde etiam incredibile est, sensum vel instinctum naturalem in illo mundi loco ullum esse, apparentiae hujus capacem ; imo & impossibile, siquidem comparabam diversorum planetarum arcus Eccentricos, causa suae apparentiae in centris suis, quae diversi obtinent diversa : comparatae vero diversae apparentes magnitudines, in uno debebant Mundi loco sic apparere ; ut id quod facultatem habet comparandi illa, sit in illo communis apparentiae loco praesens. Aut igitur removendam ex animo censui apparentiam horum arcuum eccentricorum, aut aliter informandam. Quod si removerem apparentiam, & mentem ad ipsa diurna Planetarum itinera attenderem ; vidi utendum esse praecepto illo, quod superiori capite Numero IX. tradidi. Multiplicatis igitur arcubus Eccentricorum diurnis in Orbium intervalla Mediocria, prodierunt haec itinera.
+
+.. [#f_0288_m1] *Marginalis Kepleri (1619, p. 196)*: Quibus gradibus ad veras harmonias coelestes perventum.
+.. [#f_0288_m2] *Marginalis Kepleri (1619, p. 196)*: Analogia inter convexum orbem & circularem lineam eadem, quae inter solidas figuras & harmonias: eadem etiam inter corpus & motum corporis.

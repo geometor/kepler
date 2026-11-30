@@ -1,0 +1,61 @@
+:folio: 0295
+:page: 203
+:signature: Cc2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_05
+:title: Liber V cap_05 (p. 203)
+:language: la
+:kind: body
+:status: ok
+
+Age vero videamus, an quod jam ratiocinando collegimus, id reipsa sic inveniatur. Cautiones tamen aliquas praemittamus, quo minus impingamus in progressu. Primum superfluitates illas, vel defectus, semitonio minores, in praesens dissimulare oportet ; nam quas illae causas habeant, postea videbimus. Deinde duplicatione vel contraria bisectione continua motuum, redigemus omnia intra Systema unius Octavae, propter Identisonantiam omnium Diapason.
+
+Igitur Numeri, quibus systematis Octavae Loca seu Claves omnes exprimuntur, capite octavo Libri tertii, folio 47. in tabella expositi sunt : quos numeros scilicet intellige de binarum chordarum longitudine. Per consequens igitur, celeritates motuum, erunt inter se in proportionibus eversis.
+
+Comparentur nunc motus Planetarum in partibus continue subduplis. Est igitur
+
+.. list-table::
+   :header-rows: 1
+
+   * - *Motus*
+     - *Prim.*
+     - *Sec.*
+   * - Perihelii ☿ septimum subdupla, seu 128\ *va*
+     - 3.
+     - 0.
+   * - Aphelii ☿ sextum subdupla, seu 64\ *ta*
+     - 2.
+     - 34. -
+   * - Perihelii ♀ quintum subdupla, seu 32\ *da*
+     - 3.
+     - 3. +
+   * - Aphelii Veneris quintum subdupla, seu 32\ *da*
+     - 2
+     - 58. -
+   * - Perihelii Terrae quintum subdupla, seu 32\ *da*
+     - 1.
+     - 55. -
+   * - Aphelii Terrae quintum subdupla, seu 32\ *da*
+     - 1.
+     - 47. -
+   * - Perihelii Martis quartum subdupla, seu 16\ *da*
+     - 2.
+     - 23. -
+   * - Aphelii Martis tertium subdupla, seu 8\ *va*
+     - 3.
+     - 17. -
+   * - Perihelii Jovis subdupla
+     - 2.
+     - 45.
+   * - Aphelii Iovis subdupla,
+     - 2.
+     - 15.
+   * - Perihelius Saturni
+     - 2.
+     - 15.
+   * - Aphelius Saturni
+     - 1.
+     - 46.
+
+Signet jam Saturni tardissimi motus aphelius, id est, tardissimus, locum Systematis gravissimum *G.* numero 1 *prim.* 46 *secund.* Eundem igitur signabit & Telluris aphelius, sed quinque Diapason altius, quia ejus numerus est 1 *prim.* 47 *secund.* & quis ausit in Saturni aphelio motu de uno Secundo contendere ? Esto tamen ; differentia non erit major, quam 106. 107, quod est commate minus. Hujus 1 *pr.* 47 *sec.* quartam partem 27 *sec.* si addideris, conficietur 2 *pr.* 14 *sec.* cum Saturni perihelius habeat 2 *pr.* 15 *sec* ; Jovis aphelius similiter, sed altius uno Diapason. Igitur hi duo motus signant Clavem *♮*, vel paulo admodum altiores fiunt. Sume de 1 *pr.* 47 *sec.* tertiam 36 *sec.* - & adde toti, procreabis 2 *pr.* 23 *sec.* - pro Clave *c:* & ecce perihelium Martis, ejusdem magnitudinis, sed per quatuor Diapason altius. Eidem 1 *prim.* 47 *secund.* adde & dimidium 54 *sec.* -, confiet 2 *pr.* 41 *sec.* -, pro Clave *d:* & ecce hic praesto perihelium Iovis, sed uno Diapason altius : numerum enim proximum obtinet, sc. 2 *pr.* 45 *sec.* Si duas tertias addideris, sc. 1 *pr.* 11 *sec.* + : proveniunt 2 *pr.* 58. *sec.* -. Et ecce aphelium Veneris 2 *pr.* 58 *sec.* -. Signat igitur hic locum seu Clavem *e*, sed per quinque Diapason altius : nec multum superat perihelius Mercurii, habens 3 *pr.* 0 *sec.* sed 7. intervallis Diapason superius. Denique divide duplum ipsius 1 *pr.* 47 *sec.* sc. 3 *pr.* 34 *sec.* in novem,

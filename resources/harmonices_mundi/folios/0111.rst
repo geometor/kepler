@@ -1,0 +1,46 @@
+:folio: 0111
+:page: 21
+:signature: C3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 21)
+:language: la
+:kind: body
+:status: ok
+
+*Totus ad quamcunque partem consonam: dissonantque a Parte tali, quae proportionem ad illam habuerint, quam circulus ad quamcunque partem dissonam: idque per Axioma V.*
+
+*Ergo talia Residua consonant & Toti circulo; contraria dissonant a toto circulo.*
+
+*Haec prop: est propter sequentem P. VIII.*
+
+**PROPOSITIO VIII.**
+
+Ad abscissam vero Partem si proportionem eandem habuerit Residuum, quam Totus circulus ad Partem quamcunque consonam; consonat etiam cum abscissa, sicut priori propositione cum Toto consonabat: sin eam, quam Totus ad aliquam dissonam Partem; dissonabit & ab abscissa parte & a Toto.
+
+*Primum membrum nititur Axiomate V. ut & posterioris membri particula una, quod Residuum dissonet a Parte abscissa. Quod vero tale Residuum dissonet etiam a Toto, sic probatur.*
+
+*Capit enim id, in dicta proportione, locum totius circuli per figuram indemonstrabilem divisi: quare etsi Residuum tale, est minus toto circulo, cuius est Residuum; at maius tamen est semicirculo, ex definitione Residui: Quod si maius est semicirculo suo: quarta igitur circuli sui pars, quippe dimidia semicirculi, minor est Residui huius dimidio. Quare ut Residuum ad circuli sui quartam: sic erit aliquis circulus divisus a figura indemonstrabili, ad aliquam suam partem divisionis illius. At dissonat totus talis circulus a tali sua parte per Ax: III. Dissonabit igitur & dictum Residuum, a circuli sui quarta, per Ax: V. Dissonabit igitur etiam a toto suo circulo, per Prop: VII.*
+
+**Corollarium ad has propositiones.**
+
+Sunt ergo
+
+================ ================ ================ ================ ===============
+Consonae Partes. Consona Residua. Dissonae Partes. Dissona Residua. Respectu Totius
+================ ================ ================ ================ ===============
+1.               1.               --               --               2.
+1.               2.               --               --               3.
+1.               3.               --               --               4.
+1. 2.            3. 4.            --               --               5.
+1.               5.               --               --               6.
+1. 3.            5.               --               7.               8.
+1. 3.            --               --               7. 9.            10.
+1. 5.            --               --               7. 11.           12.
+1. 3. 5.         --               7.               9. 11. 13. 15.   16.
+1. 3.            --               7. 9.            11. 13. 17. 19.  20.
+1. 5.            --               7. 11.           13. 17. 19. 23.  24.
+================ ================ ================ ================ ===============
+
+Et caetera.

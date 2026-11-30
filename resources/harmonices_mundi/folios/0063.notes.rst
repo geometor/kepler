@@ -1,0 +1,34 @@
+Folio 0063 (Page 45, Sig. F3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0062.rst``): Page 44 (sig. ``F2v``) — ends mid-sentence ``ad faciendas trisectionis administras`` (catchword ``lineas``).
+- **Current Folio** (``0063.rst``): Page 45 (running header ``DEMONSTRATIONE LIB. I.   45``, printed lowercase signature ``f 3`` = ``F3r``, catchword ``distin-``). Concludes **Proposition XLVII** (citing Kepler's own copy of Campanus's Euclid at fol. 586 and refuting Giordano Bruno of Nola's approximate nonagon construction by proving that Bruno's arc ``AN`` has :math:`\sin(\text{arc } AN) = \sqrt{3/7} \approx 0.65465`, corresponding to :math:`\approx 40.89^\circ` rather than :math:`40^\circ`, and cannot be *effabilis potentia* of rank belonging only to squares and triangles); presents the complete **Corollary XLVIII** (``.. unit-break:: harmonices_mundi/liber_i/cor_48``) fixing the four classes of knowable regular polygons (three proper families headed by 2/4, 3, and 5; one improper family headed by 15); and opens **Proposition XLIX** (``.. unit-break:: harmonices_mundi/liber_i/prop_49``) on the structural interplay between the dyadic class and the ternary/quinary classes.
+- **Following Folio** (``0064.rst``): Page 46 (sig. ``F3v``) — continues mid-sentence ``distinguantur,`` (completing ``contra se``), completes Proposition XLIX (showing why only two genera of demonstrations exist—character 12 and character 20), and closes Book I with *L. Comparatio Figurarum* and ``FINIS Libri I.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin beside the Giordano Bruno nonagon woodcut (lines 6–8, Prop. XLVII), anchored as ``[#f_0063_bruno]_``: ``Jordani Bruni Nonangulum.`` (1619 breaks across lines as ``Jordani Brũ / ni Nonan- / gulum.``).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Woodcut (Giordano Bruno's Nonagon Diagram, upper right beside lines 6–15)**: Circle with center ``L`` and inscribed regular hexagon ``A B C D E F`` enclosed within rectangle ``G H K I`` formed by extending opposite sides ``BC`` and ``EF`` to meet tangents ``GH`` (at ``A``) and ``IK`` (at ``D``); diagonal ``IH`` through ``L`` intersects the circle at ``M`` (lower left) and ``N`` (upper right), with faint interior mark ``O`` near ``LH`` for perpendicular ``AO``. Not yet extracted as a ``0063.g1.{png,svg}`` pair; no ``.. picture::`` directive is emitted in ``0063.rst``.
+- Ornamental 2-line Roman drop-cap ``S`` in ``SEquitur`` at ``XLVIII. Corollarium.`` and 2-line Roman drop-cap ``C`` in ``CVm`` at ``XLIX. Propositio.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Splits (``prop_47`` → ``cor_48`` → ``prop_49``)**:
+  - Lines 1–24 close ``harmonices_mundi/liber_i/prop_47`` (including marginalia ``[#f_0063_bruno]_``).
+  - ``.. unit-break:: harmonices_mundi/liber_i/cor_48`` precedes ``XLVIII. Corollarium.`` (contained entirely on p. 45).
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_49`` precedes ``XLIX. Propositio.`` (enunciation left unbolded here because it breaks mid-sentence across the folio turn into ``0064.rst``).
+- **Expanded Abbreviations (1619 Print)**:
+  - ``utrinq́;`` → ``utrinque``, ``ſcil.`` → ``scilicet``, ``quib9`` → ``quibus``.
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ij`` → ``ii`` (``ſemidiagonij`` → ``semidiagonii``, ``ijs`` → ``iis``), Latin diacritics (``ductâ``, ``quòd``, ``cùm``, ``ergò``, ``potentiâ``, ``Demiſsâ``, ``unâ``, ``ſedecimâ``, ``quàm``, ``primâ``, ``ſecundâ``, ``tertiâ``, ``verò``, ``quâ``, ``propriâ``) normalized.
+  - Preserved Greek accusatives ``Helica``, ``Conchoidea``, Kepler's ``diagono`` / ``diagonio`` (``diagonio IH``), and ``3 sedecimas`` (accusative parallel to ``12 septimas ... tres vicesimas octavas``).
+- **Cross-Folio Boundary**: Opens mid-sentence ``lineas, Hyperbolam,`` (completing ``administras`` from ``0062.rst``) and ends mid-sentence ``figurationibus contra se`` (catchword ``distin-``), continuing directly into ``distinguantur`` on ``0064.rst``.

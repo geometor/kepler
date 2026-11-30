@@ -1,0 +1,111 @@
+:folio: 0176
+:page: 86
+:signature: L3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 86)
+:language: la
+:kind: body
+:status: ok
+
+De tribus Medietatibus
+----------------------
+
+Digressio Politica.
+
+*Folio 29. linea 9. paragraphus sequens loco suo exclusus est, quod operae folia exemplaris incaute distribuissent.* (quippe 7. 10.) [#f_bodinus_repub]_
+
+Neque tamen ob id reprehendendi sunt authores, qui proportiones huiusmodi titulo Harmonicarum, in Remp. recipiunt. Nam etsi paucae ex sic formatis, meras Harmonias definiunt, reliquae omnes ab Harmoniis alienae sunt : omnes tamen huius definitionis hoc habent, quod contemperatae sunt ex ambabus proportionibus, Arithmetica & Geometrica : ex qua contemperatione inest illis haec in Rep. aptitudo. Vicissim vero in Rep. si qua vis est Harmonicarum, ut Harmonicae ; neque nostrae medietates Harmonicae sperni poterunt, quas laxiori definitione sic trado :
+
+*Quod sit omne id, quod intercedit inter duas voces consonantes, consonans & ipsum cum illarum utraque.* [#f_medietas_harmonica]_ In sectionibus igitur &c.
+
+*Hactenus omissa. Cum autem Bodini meminissem in margine, iamque finito libro tertio, & addito superiori paragrapho, satis operatum esse Mathematicis speculationibus censuissem ; finita hac spinosa materia, placuit ex ipso Bodino praecipua disputationis huius politicae capita transcribere, verbis & ordine ut plurimum ex meo loci illius captu conformatis : ut & lucis aliquid afferrem loco per se obscuro, quippe Bodinus ex Mathematicis disciplinis non satis ad hanc speculationem praesidii attulit : & ut taedium morosarum demonstrationum Mathematicarum, quibus totus liber constat, interpositione popularis iucundae materiae lenirem, ususque eius non nullius in cognoscenda Rep. gustum exhiberem. Incipiam autem ab explicatione rei Mathematicae fusiori, adque lectoris non Mathematici captum accommodatiori.*
+
+Quando numeris aliquot, non attenta eorum magnitudine, adduntur aequalia, tunc est proportio Arithmetica. Ut
+
+.. list-table::
+
+   * -
+     - 3.
+     - 9.
+     - 5.
+     - 10.
+     - 17.
+     - 38.
+   * - Adde
+     - 3.
+     - 3.
+     - 3.
+     - 3.
+     - 3.
+     - 3.
+   * -
+     - —
+     - —
+     - —
+     - —
+     - —
+     - —
+   * -
+     - 6.
+     - 12.
+     - 8.
+     - 13.
+     - 20.
+     - 41.
+
+*Quantum enim 6. maior est quam 3. tantum (totidem sc. unitatibus) 12. est maior quam 9.*
+
+Haec proportio in hoc exemplo est disiuncta. Ergo proportio coniuncta vel progessio [#f_progessio]_ arithmetica est, quando initio facto ab aliquo numero quocunque, adduntur illi aequalia continue.
+
+.. list-table::
+
+   * - Ut
+     - 3
+     - vel
+     - 38
+   * -
+     - 3
+     -
+     - 3
+   * -
+     - —
+     -
+     - —
+   * -
+     - 6
+     -
+     - 41
+   * -
+     - 3
+     -
+     - 3
+   * -
+     - —
+     -
+     - —
+   * -
+     - 9
+     -
+     - 44
+   * -
+     - 3
+     -
+     - 3
+   * -
+     - —
+     -
+     - —
+   * -
+     - 12
+     -
+     - 47
+
+Cum ergo inter 3. 6. 9. 12. item inter 38. 41. 44. 47. sit progressio continua arithmetica ; fit ut trium talium numerorum deinceps locatorum medius appelletur Arithmetica medietas ; ut inter 6. 12. Medietas est 9. inter 38. 44. Medietas Arithmetica est 41.
+
+Quando vero numeris aliquot, attenta eorum magnitudine adduntur similia, tunc est proportio Geometrica.
+
+.. [#f_bodinus_repub] *Marginalis Kepleri (1619, p. 86)*: Vide locum pulcherrimum in Bodino de Repub:
+.. [#f_medietas_harmonica] *Marginalis Kepleri (1619, p. 86)*: Medietas Harmonica quid vere sit.
+.. [#f_progessio] *Nota diplomatica (1619, p. 86)*: The 1619 Linz print omits the second ``r`` in ``progessio`` for ``progressio``.

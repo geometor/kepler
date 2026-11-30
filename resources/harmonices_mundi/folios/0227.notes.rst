@@ -1,0 +1,34 @@
+Folio 0227 (Page 137, Sig. S1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0226.rst``): Page 136 (sig. ``R4v``, catchword ``laribus,``) — ends mid-word inside **Propositio II**: ``Maior est Radiationum cognatio cum figuris Regu-``.
+- **Current Folio** (``0227.rst``): Page 137 (running header ``HARMONICIS LIB. IV.   137``, printed signature ``S`` = ``S1r``, catchword ``cien-``). Completes **Propositio II** and presents its two italicized proofs (from both the circumferential and central reciprocal figures), accompanied by the unextracted woodcuts **Figura V** (Octagon / 45° Octile) and **Figura VI** (Octagram / 135° Trioctile); then states **Propositio III** (*Congruentia figurarum plus potest in constituendis Configurationibus efficacibus, quam in Consonantiis.*) and gives proof argument ``1.`` and the opening of argument ``2.``.
+- **Following Folio** (``0228.rst``): Page 138 (sig. ``S1v``) — opens mid-word ``*ciendorum, ibi major causae cognatio cum effectu,*`` (completing ``Numerus effi-`` as ``Numerus efficiendorum,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- Right margin, beside line 8 (anchored at ``considerari potest.`` via ``[#f_0227_m1]_``): ``Figura V.`` (referring to the upper woodcut on the left).
+- Right margin, beside line 24 (anchored at ``ex schematibus hisce.`` via ``[#f_0227_m2]_``): ``Figura VI.`` (referring to the lower woodcut on the left).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut ``Figura V.``** (upper left inset beside Prop. II proof 1): Circle with inscribed regular octagon (45° Octile / *Sequadrus*), central Earth dot, two exterior planetary star rays at 45°, and a small 8-pointed star (octagram ``{8/3}``) centered at Earth so one 45° star point occupies the central angle (reciprocal pair *Octogonus* ↔ *Stella Octangula*). Not extracted into a JSON manifest.
+- **Unextracted Woodcut ``Figura VI.``** (lower left inset beside Prop. II proof 2): Circle with inscribed regular 8-pointed star / octagram ``{8/3}`` (135° Trioctile / *Sesquadrus*), central Earth dot, two exterior planetary star rays at 135°, and a small regular octagon nestled in the 135° central angle (reciprocal pair *Stella Octangula* ↔ *Octogonus*). Not extracted into a JSON manifest.
+- **Unextracted Drop-Cap ``C``**: Large 2-line Roman display initial ``C`` opening **Propositio III** (``COngruentia``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Bottom line of Prop. III proof argument ``2.`` breaks mid-word ``Numerus effi-`` (catchword ``cien-``); secondary transcriptions shifted ``efficiendorum`` wholly to p. 138. Preserved with trailing hyphen ``effi-`` so ``folio_assemble.py`` heals ``efficiendorum`` across ``0227`` -> ``0228``.
+- **Expanded Contractions (1619 Print)**:
+  - ``eaq;`` -> ``eaque`` (line 14).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Conſonantijs`` / ``conſonantijs`` -> ``Consonantiis`` / ``consonantiis``, ``radij`` -> ``radii``), display/initial ``V`` -> ``U`` (``Vſurpavimus`` -> ``Usurpavimus``, ``Vbi`` -> ``Ubi``), and Latin grave/circumflex diacritics (``quàm``, ``primùm``, ``à``, ``ergò``, ``Contrà``, ``verò``, ``ſecundò``, ``harmonicè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``laribus, quam erat Consonantiarum.`` (completing ``Regu-`` from ``0226.rst`` as ``Regularibus,``) and ends mid-word ``*...Numerus effi-*`` (catchword ``cien-``), joining ``*ciendorum,...*`` on ``0228.rst``.

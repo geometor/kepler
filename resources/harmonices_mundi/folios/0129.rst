@@ -1,0 +1,48 @@
+:folio: 0129
+:page: 39
+:signature: E4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_04
+:title: Liber III cap_04 (p. 39)
+:language: la
+:kind: body
+:status: ok
+
+Coepimus dicere de Intervallis tertiis ; primum enim ex iis 24. 25. seu diesis, idem fuit etiam concinnorum ultimum. Sequuntur nunc etiam reliquorum appellationes. Nam 128. 135. quod oritur ex 15. 16. et 8. 9. potest appellari diesis major & irregularis ; [#f_0129_m1]_ quod ut supra dictum paulo admodum (sc. quantitate 2025. 2048.) est minus intervallo concinno semitonii & vix ab illo dignoscitur. Estque hoc nomine inter concinna, quia dieseos legitimae vicem sustinet : praesertim in mutatione cantus. Est enim genesis ejus non tam naturalis, quam usu necessaria, ut undiquaque sint in promptu semitonia & dieses, propter varia condimenta cantus. Qua de causa, cum a Tono majori rescindatur semit: legitimum, hoc restante intervallo, possumus illud etiam appellare Graeca voce Limma seu Residuum.
+
+Denique inter Concinna 8. 9. & 9. 10. intercedens differentia 80. 81. potest a nobis dici Comma, [#f_0129_m2]_ latine segmentum seu concisio : Veteres enim Diesin suam in 4. partes concidebant, indeque Commata illas appellabant, existimantes hoc esse commune Elementum consonorum omnium : hoc vero intervallum est parte quarta de nostra diesi paulo majus, minus parte tertia. Nam 24. 25. est 72. 75. vel 96. 100. Ergo pars tertia esset 74. 75. pars quarta 96. 97. circ: est vero 80. 81. inter utrumque. Nos propiori numero possemus illud definire octavam partem toni majoris, sc. 8. 9. Quod etiam sic patet. Hic dividitur Tonus major 8. 9. in diesin 72. 75. semit: 75. 80. & comma 80. 81. comma vero fuit modo pars circiter tertia dieseos: igitur commata circiter 4. aequiparantur dimidio Toni; octo, toti Tono, proxime quidem, non omnimode. Hoc igitur intervallum inter concinna illa plane non est, quae deinceps canuntur, ob parvitatem auditu vix perceptibilem, nedum humano cantu per se seorsim, binis deinceps vocibus expressilem. At non ideo desinit esse concinnum ut 11. 12. & similia : quia comparamus etiam illa, quae locis & tempore sunt dissita. Duplex vero semitonium [#f_0129_m3]_ ideo statuendum est, quia in divisione Tonorum deinceps ordinatorum, bina aliquando semitonia locantur deinceps ; iisque in unum conflatis interdum pro tono utuntur, qui varietatem affectant & insolentiam, ad exprimendos graves animorum motus.
+
+.. list-table:: Divisio Toni majoris 8. 9. in diesin, semitonium & comma
+   :widths: 20 25 25 30
+
+   * - 8\.
+     - 72\.
+     -
+     - 24\.
+   * -
+     - 75\.
+     - 15\.
+     - 25\.
+   * -
+     - 80\.
+     - 16\.
+     -
+   * - 9\.
+     - 81\.
+     -
+     -
+
+Nota quod inter semitonium 15. 16. & Diesin 24. 25. est 125. 128. fere 42. 43. seu comma duplex. [#f_0129_m4]_ Cui si addideris Comma 80. 81. fit 625. 648. fere 27. 28. seu comma triplex. [#f_0129_m5]_ Idem vero 80. 81. ablatum a diesi 24. 25. relinquit 243. 250. [#f_0129_m6]_ quod est quamproxime 35. 36. Idem comma ablatum a semitonio 15. 16. relinquit Limma Platonicum 243. 256. [#f_0129_m7]_ quod est fere 19. 20. additum vero ad 15. 16. facit 25. 27. [#f_0129_m8]_ quod est inter 12. 13. et 13. 14. Sic duo Toni majores 8. 9. faciunt additi 64. 81. quo intervallo ablato a 3. 4. constituit :person:`Plato <plato>` Limma suum. Hoc vero 243. 256. ut limmate ablato a Tono majori, restabat :person:`Platoni <plato>` 2048. 2187. quod ille Apotomen appellavit, [#f_0129_m9]_ estque majus commate 80. 81. uno quam Limma nostrum 128. 135. & superat semitonium 15. 16. parum admodum.
+
+Haec quamvis sint inusitata intervalla ; fiet tamen infra lib: V. aliquorum mentio.
+
+.. [#f_0129_m1] *Marginalis (1619, p. 39)*: Diesis major seu Limma.
+.. [#f_0129_m2] *Marginalis (1619, p. 39)*: Comma.
+.. [#f_0129_m3] *Marginalis (1619, p. 39)*: Semit: duplex.
+.. [#f_0129_m4] *Marginalis (1619, p. 39)*: Comma duplex.
+.. [#f_0129_m5] *Marginalis (1619, p. 39)*: Triplex.
+.. [#f_0129_m6] *Marginalis (1619, p. 39)*: Diesis diminuta.
+.. [#f_0129_m7] *Marginalis (1619, p. 39)*: Limma Platonicum.
+.. [#f_0129_m8] *Marginalis (1619, p. 39)*: Semit: auctum.
+.. [#f_0129_m9] *Marginalis (1619, p. 39)*: Apotome Platonis.

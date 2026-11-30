@@ -1,0 +1,36 @@
+Folio 0336 (Page 244, Sig. Hh2v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0335.rst``): Page 243 (sig. ``Hh2r``, catchword ``CAPUT``) — closes **Caput IX** with Kepler's thanksgiving prayer (*O qui lumine Naturae...*).
+- **Current Folio** (``0336.rst``): Page 244 (running header ``244   DE MOTIBUS PLANETARUM``, unsigned verso ``Hh2v``, catchword ``lum ex``). Opens **CAPUT X. Epilogus de Sole, coniecturalis.**, passing from the celestial chorus of the six planets to the Sun as *Choragus Apollo*, inquiring what sensory or intellectual faculty within the Sun perceives the harmonic angles of planetary arcs, naming the Sun the *CURIA*, *Palatium*, and *Praetorium* of nature's realm, and citing the Pythagorean *Jovis EXCUBIAE* (``ΔΙΟΣ ΦΥΛΑΚΗΝ``) reported by :person:`Aristotle <aristotle>`.
+- **Following Folio** (``0337.rst``): Page 245 (sig. ``Hh3r``) — opens mid-word ``lum ex Psalmo sic redderet,`` completing ``versicu-`` / ``lum``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (not even a ``CAP. X.`` marginal rubric on this chapter-opening page).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initial ``A``**: Two-line tall Roman display capital ``A`` opening ``A Musica caelesti``; not extracted into ``0336.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Chapter heading prints ``CAPVT X.`` (classical epigraphic ``V`` normalized to ``U`` -> ``CAPUT X.``); subtitle prints ``Epilogus de Sole, coniecturalis.`` (with ``i``, preserved).
+  - Line 1 prints ``cælefti`` -> ``caelesti``; ``a Musis`` lacks a grave accent (unlike ``à Planetis``).
+  - Line 11 prints ``quâ libr. IV`` (without period after ``IV``); preserved verbatim.
+  - Line 19 prints ``nos ejus`` tightly joined without word space (``noſejus``); transcribed as ``nos ejus`` and noted here.
+  - Line 36 prints Greek capitals ``ΔΙῸΣ ΦΥ- / ΛΑΚΉΝ`` with 17th-century post-posed grave/acute marks after ``Ο`` and ``Η``; transcribed cleanly as ``ΔΙΟΣ ΦΥΛΑΚΗΝ``.
+  - Display capitals ``CURIAM`` (line 28) and ``EXCUBIAS`` (line 36) preserved verbatim.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Mū-dum`` -> ``Mundum`` (lines 22–23).
+  - Standard scholarly abbreviation retained: ``libr.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``à``, ``Cùm``, ``verò``, ``cùm``, ``frustrà``, ``aliquâ``, ``certè``, ``quâ``, ``terrâ``, ``quâcunque``, ``portâ``, ``certè``, ``Mundanâ``, ``provinciâ``, ``eò``, ``operâ``, ``potissimâ``, ``cùm``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **CAPUT X.** and breaks mid-word at ``versicu-`` (catchword ``lum ex`` leads into ``0337.rst``).

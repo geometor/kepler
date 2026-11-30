@@ -1,0 +1,42 @@
+Folio 0330 (Page 238, Sig. Gg3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0329.rst``): Page 237 [impr. 231] (sig. ``Gg3r``, catchword ``nalis``) — ends mid-word ``medio loco proportio-`` in the concluding remark of **XLVII. Propositio.**
+- **Current Folio** (``0330.rst``): Page 238 (running header ``238   DE MOTIBUS PLANETARUM``, unsigned verso ``Gg3v``, catchword ``Ad se-``). Closes **XLVII. Propositio.**; states **XLVIII. Propositio.** demonstrating that the harmonic polity of extreme motions overrides free polyhedral inscription in the smallest differences; lays out the three-stage calculation of planetary distances from harmonic speed ratios; and presents the first calculation table deriving each planet's own orbital semidiameter and eccentricity from square roots of its extreme-motion ratio.
+- **Following Folio** (``0331.rst``): Page 239 (sig. ``Gg4r``) — opens ``Ad secundum ex propositis`` with the second calculation table (mean diurnal motions in a common dimension).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- Left margin, beside lines 1–3 (anchored at ``Echinus`` via ``[#f_0330_m1]_``): ``Echini ſpe-ciem vide lib V. fol. 182. ubi P. P ſolidi an-guli O O. media in-verſa latera`` -> ``Echini speciem vide lib V. fol. 182. ubi P. P solidi anguli O O. media inversa latera`` (no terminal period in 1619).
+- Left margin, beside lines 18–23 (anchored at ``Erunt`` via ``[#f_0330_m2]_``): ``Calculus intervallo-rum Plane-tariorum ex Harmo-nica poli-ticâ emer-gentium.`` -> ``Calculus intervallorum Planetariorum ex Harmonica politica emergentium.`` (note ``politica`` with ``c`` in 1619 print, vs. ``politia`` in ``cap_09/la.rst``).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Display Initial ``I``**: Two-line tall Roman display capital ``I`` opening ``INscriptio Figurarum``; not extracted into ``0330.json``.
+- **Printed 6-Column Calculation Table (Bottom of Page)**: Typeset with vertical dividing rules across six columns (``Planetis.`` through ``In dimensione semidiametri Orbis 100000``), pairing stacked numerator/denominator ratios and roots for each of the six planets; transcribed as a ``.. list-table::`` with stacked pairs rendered as ``a / b``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 17 prints ``nec atneà`` (letter transposition for ``antea``); preserved verbatim and annotated via ``[#f_0330_n1]_``.
+  - Table column 3 header prints ``Radi-ees`` and ``multiplieium.`` (``e`` sorts mispicked for ``c`` in ``Radices`` and ``multiplicium.``), and row 6 col. 1 prints ``Mereurio`` (for ``Mercurio``); preserved verbatim and annotated via ``[#f_0330_n2]_``, ``[#f_0330_n3]_``, and ``[#f_0330_n4]_``.
+  - Table row 6 col. 4 prints ``80624`` for the arithmetic mean of ``63250`` and ``98000`` (exact ``80625``, which Kepler uses in the table on p. 240 / fol. ``0332``); preserved verbatim and annotated via ``[#f_0330_n5]_``.
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_09/la.rst``)**:
+  - All four proof paragraphs (``Nam per Ax.``, ``Deinde, ut``, ``Erunt autem``, ``Quod primum attinet``) are set entirely in italics in 1619 (restoring italics dropped on paragraphs 2–3 in ``cap_09/la.rst``).
+  - Line 2 prints ``ut pote`` as two words; preserved verbatim.
+  - Line 10 prints ``Ax. XIIX. XX`` (no period after ``XX``); preserved verbatim.
+  - Marginal note 2 prints ``ex Harmonica politicâ emergentium.`` (``politica``, not ``politia``).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``cujusq;`` -> ``cujusque`` (lines 7, 18, 20), ``motibusq;`` -> ``motibusque``, ``suisq;`` -> ``suisque``, ``eorumq;`` -> ``eorumque``.
+  - ``p̄`` -> ``per`` (line 10).
+  - Standard scholarly abbreviations retained: ``Ax.``, ``Cap.``, ``lib``, ``fol.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``INscriptio`` -> ``Inscriptio``, long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Harmonijs`` -> ``Harmoniis``, ``proprijs`` -> ``propriis``, ``ijs`` -> ``iis``, ``ijsdem`` -> ``iisdem``, ``medij`` -> ``medii``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``immediatè``, ``priùs``, ``perfectâ``, ``à``, ``novâ``, ``formâ``, ``atneà``, ``tentatâ``, ``Primùm``, ``propriâ``, ``Secundò``, ``eâdem``, ``Tertiò``, ``patefactâ``, ``unâ``, ``Quòd``, ``quòd``, ``Cùm``, ``ergò``, ``Ergò``, marginal ``politicâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``nalis`` (healing ``proportio-`` from ``0329.rst`` as ``proportionalis``) and ends cleanly at the bottom of the first calculation table (catchword ``Ad se-`` leads to ``Ad secundum`` on ``0331.rst``).

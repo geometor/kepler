@@ -1,0 +1,32 @@
+Folio 0067 (Page 49, Sig. G1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0066.rst``): Page 48 (Sig. ``F4v``) — ends mid-sentence inside the Def. V italic *Nota* at ``hujusmodi figurae corporeae sunt tantum`` (catchword ``duae,``).
+- **Current Folio** (``0067.rst``): Page 49 (running header ``Congruentia Lib. II.   49``, signed with swash italic ``G`` = ``G1r``, catchword ``XI. De-``). Completes the *Nota* on three-dimensional space-filling solids (cube and rhombic dodecahedron, invoking the hexagonal rhombic-based geometry of bee cells) and presents **Definitions VI–X** (most perfect solid congruence, wholly regular vs. semi-regular rhombic solids, perfect congruence of lower degree, and imperfect prisms/antiprisms classes A and B).
+- **Following Folio** (``0068.rst``): Page 50 (Sig. ``G1v``) — opens with **Definitions XI–XIII** and transitions into **Propositions XIV–XVI**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin beside the bee-cell passage in the Def. V *Nota*: ``Apum Ge- / ometria / in cellulis / sexangulis / in fundo / Rhombi- / cis.`` → anchored as ``[#f_apum_geometria]_``.
+- Right margin beside the Def. X *Nota* (``Classes istae duae...``): ``A. B. folio / 53. seq.`` → anchored as ``[#f_ab_fol53]_``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - Def. V *Nota*, line 2: ``undiq;`` → ``undique``.
+  - Def. VI, line 1: ``solidaq;`` → ``solidaque``.
+  - Def. VII, line 1: ``habetq;`` → ``habetque``.
+  - Def. VIII, line 4: ``q̄`` → ``quam``; ``superficieb⁹`` → ``superficiebus``.
+  - Def. VIII, line 5: ``Regulariū.`` → ``Regularium.``
+  - Def. IX, line 2: ``tamē`` → ``tamen``; line 4: ``sc.`` (*scilicet*) retained as standard Neo-Latin abbreviation.
+  - Def. X *Nota*, line 5: ``utrinq́;`` → ``utrinque``; line 6: ``p̄-fectissimam`` → ``perfectissimam``.
+- **1619 Orthography & Grammatical Quirks Preserved**:
+  - Def. X *Nota*, line 7 prints ``cetera omnes imperfecta sunt.`` (mixing neuter ``cetera``/``imperfecta`` with feminine ``omnes`` [sc. *congruentiae*], and spelling ``cetera`` without ``ae`` in contrast to ``caeteris`` two lines earlier); preserved faithfully from the 1619 scan.
+  - Normalized long ``ſ`` → ``s``, italic ``ß`` → ``ss`` (``poßent`` → ``possent``), ``ij`` → ``ii`` (``congruentijs`` → ``congruentiis``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae`` (``ædificium`` → ``aedificium``, ``HÆc`` → ``Haec``, ``sphæricâ`` → ``sphaerica``, ``æquivocè`` → ``aequivoce``, ``cæteris`` → ``caeteris``, ``planæ`` → ``planae``, ``solidæ`` → ``solidae``, ``ære`` → ``aere``), two-line display capitals (``PErfectissima`` → ``Perfectissima``, ``HÆc`` → ``Haec``, ``VEl`` → ``Vel``, ``PErfecta`` → ``Perfecta``, ``IMperfecta`` → ``Imperfecta``), and stripped early-modern grave/circumflex diacritics (``verò``, ``à``, ``cùm``, ``eâdem``, ``sphæricâ``, ``quàm``, ``æquivocè``, ``unâ``, ``minùs``).
+- **Note on ``structure_map.json`` Title**: ``structure_map.json`` summarizes folio ``0067`` as ``Liber II Def. V–XIII (p. 49)``; visually verified scan ``0067.png`` actually covers Def. V (*Nota*) through Def. X, while Defs. XI–XIII open folio ``0068`` (p. 50).
+- **Cross-Folio Continuity**: Opens mid-sentence inside the Def. V italic *Nota* with ``*duae, Cubus & Rhombus Dodecahedricus.`` (matching catchword ``duae,`` on p. 48); closes Def. X *Nota* at ``imperfecta sunt.*`` (catchword ``XI. De-`` anticipating ``XI. DEFINITIO.`` on ``0068.rst``).

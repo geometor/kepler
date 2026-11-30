@@ -1,0 +1,27 @@
+:folio: 0227
+:page: 137
+:signature: S1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 137)
+:language: la
+:kind: body
+:status: ok
+
+laribus, quam erat Consonantiarum.
+
+*Probatur primum a circumferentiali figura. Nam ubi circulus integer, ibi & figura regularis integra: sed magis est circulus integer in dimetiendis radiationum angulis, per I. ergo & figura respectu radiationum magis ut integra considerari potest.* [#f_0227_m1]_ *Contra in Consonantiis, ut circulus ejusque partes in rectum poterant extendi, salvis consonantiis, sic etiam omnia figurae latera in eandem & unam rectam extendi poterant, eaque cum uno figurae latere rectilineo facere Consonantiam. Hoc vero pacto, uti circulus, sic etiam figura rectilinea, suam figurationem amittit, ut figura amplius non sit.*
+
+*Probatur secundo a centrali figura. Anguli sunt figurarum elementa; jam duo radii faciunt angulum in centro, qui aliquoties repetitus consummat figuram, ut apparet ex schematibus hisce.* [#f_0227_m2]_ *Id autem non fiebat in ortu Consonantiarum; nullus enim ibi fuit respectus anguli in centro. Magis igitur familiares sunt figurae Aspectibus, quam Consonantiis.*
+
+**Propositio III.**
+
+Congruentia figurarum plus potest in constituendis Configurationibus efficacibus, quam in Consonantiis.
+
+*Argumenta hujus rei multa suppetunt. 1. Congruentia est proprietas figurae, quatenus figura tota est, speciemque habet: atqui figura quatenus hanc speciem tota habet, primum ipsa per se magis est cognata configurationibus, quam Consonantiis, per Pr. II. deinde dividit circulum ut totum harmonice, circulus vero etiam magis est configurationibus cognatus, quam consonantiis, per Pr. I. Quare utroque, & privato figurae nomine, & communi figurae & circuli, Congruentiae quoque figurarum, in configurationibus quam in consonantiis, vis est major.*
+
+*2. A numero figurarum. Usurpavimus enim hoc, per Axiomata praemissa, figuras esse efficaces per suas proprietates. Ubi ergo magis respondet Numerus effi-*
+
+.. [#f_0227_m1] *Marginalis (1619, p. 137)*: Figura V.
+.. [#f_0227_m2] *Marginalis (1619, p. 137)*: Figura VI.

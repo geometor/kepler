@@ -1,0 +1,36 @@
+:folio: 0072
+:page: 56
+:signature: G3v
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_20
+:title: Liber II Prop. XX — Three-Species Planar Tilings (p. 56)
+:language: la
+:kind: body
+:status: ok
+
+*congruet Hexagonicus; forma duplex, Literis Ii continuabilis, Kk non continuabilis sine mixtura. Estque hic casus secundus.*
+
+*Trigonicus unus cum Pentagonicis duobus non jungitur, restat enim hiatus 14 quindecimarum unius recti, alienus a Regularibus figuris: nec cum Pentagonico uno; rursum enim restant 32 quindecimae, cum nulla regularis figura habeat 16 quindecimas: nec cum Hexagonico uno; faciunt enim 2. rectos, cum nullus solus angulus fiat tantus; dimidium vero hujus sit quantitas Tetragonici, de quo jam est actum: nec cum Heptagonico vel Octogonico, vel Enneagonico, singulis; restarent enim pro angulo tertiae speciei figurarum, vel 40 Unevicesimae, vel 11 sextae, vel 16 nonae, quales nulla Regularis figura habet.*
+
+*Ergo Trigonicus unus cum Decagonico uno compositus, relinquit hiatum 26 quindecimas, quantus est Pentekaedecagonicus. Hic est quidem congruentia, sed inchoata saltem. Nam Pentekaedecagonus est imparilatera; quare per XVII. miscentur diversae concursuum species, in ejusdem figurae angulis. Decagonus quidem pari numero laterum, praecingi posset alternis Trigono & Pentekaedecagono, sed statim duo tales Pentekaedecagoni in se mutuo incurrunt, seque impediunt.*
+
+*Ulterius Trigonicus cum Hendecagonico non potest jungi, relinquuntur enim 56 Tresettricesimae, qualem angulum nulla figura Regularis habet.*
+
+*Denique Trigonicus cum Dodecagonico relinquit hiatum Dodecagonicum, de qua forma jam est dictum.*
+
+*Si Trigonicus majoribus jungeretur, minor fieret hiatus, cum de minoribus jam sit actum. Et sic transactum est cum Trigonico, inter tres species admittendo.*
+
+*Tetragonici anguli plures uno, ablati a 4 rectis, non relinquunt satis spacii pro duarum specierum duobus angulis, quippe qui juncti majores fierent duobus rectis.*
+
+*3\. Tetragonicus unus, junctus uni Pentagonico, relinquit hiatum pro Icosigonico. Sociatur igitur Icosigonus omnibus angulis, congruitque legitime: at non continuatur hic ordo versus exteriora. Est ergo congruentia imperfecta. En figuram litera Ll. Hic tertius est casus.*
+
+*4\. Tetragonicus Hexagonico junctus, hiatum relinquit pro Dodecagonico. Ecce figuram litera Mm: Hic quartus & ultimus est casus.*
+
+*Huc refer stellam Dodecagonicam, quam implent duodecim Trigoni: ut sic quatuor hic anguli concurrant ad implendam soliditatem, duo Trigonici, Tetragonicus, Hexagonicus, & radius stellae. Ecce figuram litera Nn.*
+
+*Tetragonicus Heptagonico additus, relinquit hiatum 11 septimas, qualem angulum nulla habet figura Regularis. Additus Octogonico, relinquit hiatum Octogonicum: de qua forma supra. Transactum igitur est cum Tetragonico.*
+
+*Pentagonicus cum Hexagonico, relinquit hiatum 22 quindecimas: cum Heptagonico, 48 tricesimas quintas: Cum Octogonico, 13 decimas, cum nullius regularis figurae tantus sit angulus: & jam hiatus incipit esse minor angulo Octogonico, qui est 15 decimae. Atqui nos jam illas absolvimus, quae sunt minorum angulorum. Transactum igitur est cum Pentagonico.*
+
+*Hexagonicus triplex implet locum planum, ergo non potest misceri cum duobus se majoribus. Et sic transactum est cum mistione trium figurarum.*

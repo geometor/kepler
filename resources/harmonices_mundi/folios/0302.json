@@ -1,0 +1,20 @@
+{
+  "folio": "0302",
+  "section": "liber_v_cap_07",
+  "title": "Harmonices Mundi — liber_v/cap_07 (fol. 0302)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0302.g1.png",
+      "svg_file": "0302.g1.svg",
+      "bbox": [
+        272,
+        480,
+        1422,
+        1597
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. V, p. 210, fol. 0302): Universal six-planet harmonies of the Genus Molle (Minor mode)."
+    }
+  ]
+}

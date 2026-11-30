@@ -1,0 +1,31 @@
+Folio 0094 (Liber III, Page 4, Sig. A2v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0093.rst``): Liber III, Page 3 (sig. ``A2r``, catchword ``tervallum``), ending mid-word ``in-``.
+- **Current Folio** (``0094.rst``): Liber III, Page 4 (running header ``4   DE PROPORTIONIBUS``, unsigned verso ``A2v``, catchword ``Vel``). Completes ``intervallum Toni``, expounds the Pythagorean-Platonic symbolic philosophy of the Timaeus numbers ``1, 2, 3, 4, 8, 9, 27`` (Unity = Mind/Identity, Dyad = Matter/Alterity/Soul, Triad = Body, Soul as Harmony), and opens the **Excursus de Tetracty Pythagorico** interpreting the *Tetractys* via two mean proportionals between consecutive cubes (``1, 2, 4, 8`` and ``1, 3, 9, 27``).
+- **Following Folio** (``0095.rst``): Liber III, Page 5 (sig. ``A3r``) — opens new paragraph ``Vel fuerit Tetractys iste 1. 2. 3. 4.``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 1–4 (anchored at ``27.`` via ``[#f_timaeus_lambda]_``): Four-row triangular number array (Platonic Lambda / Crantor triangle): ``1.`` / ``2. 3.`` / ``4. 6. 9.`` / ``8. 12. 18. 27.``
+- Left margin, beside lines 26–29 (anchored at ``Anima componebatur`` via ``[#f_anima_numerus]_``): ``Anima Py-thagoreis eſt Numer⁹ & Harmo-nia.`` -> ``Anima Pythagoreis est Numerus & Harmonia.``
+
+Graphics & Ornaments
+--------------------
+
+- None. (The marginal triangular array ``1 / 2 3 / 4 6 9 / 8 12 18 27`` is typeset in movable numerals, not a woodcut.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``cubū`` -> ``cubum``, ``uſq;`` -> ``usque``, ``Deniq;`` -> ``Denique`` (twice; note no trailing semicolon), ``eorumq;`` -> ``eorumque`` (twice), ``eademq;`` -> ``eademque``, ``quoq;`` -> ``quoque``, ``Itaq;`` -> ``Itaque`` (twice), ``adq;`` -> ``adque``, ``Neq;`` -> ``Neque``, ``exq;`` -> ``exque``, marginal ``Numer⁹`` -> ``Numerus``.
+  - Standard abbreviation ``sc.`` (*scilicet*) preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``adjunxerunt`` -> ``adiunxerunt``, ``ijs`` -> ``iis``, ``jam`` -> ``iam``, ``harmonijs`` -> ``harmoniis``, ``jurabant`` -> ``iurabant``, ``medij`` -> ``medii``).
+  - Long-s ``ſ`` and ligature ``æ`` normalized; grave/circumflex accents stripped (``Cùm``, ``verò``, ``quòd``, ``proptereà``, ``quadratè``, ``cubicè``, ``à``, ``contrà``, ``meâ``).
+  - Punctuation preserved verbatim from 1619 (including ``sunt. 2. & 4.`` on line 38).

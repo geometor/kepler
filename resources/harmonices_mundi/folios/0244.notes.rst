@@ -1,0 +1,37 @@
+Folio 0244 (Page 154, Sig. V1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0243.rst``): Page 153 (sig. ``V1r``, catchword ``pe quod``) — ends mid-word inside **Caput VI**: ``planè evertendum est Axioma, quip-``.
+- **Current Folio** (``0244.rst``): Page 154 (running header ``154   DE CONFIGURATIONIBUS``, unsigned verso ``V1v``, catchword ``quartis``). Opens mid-word ``pe quod non tantum est insufficiens...`` (healing ``quippe``), proves that astrological aspects correspond to *major* (compound) rather than minor consonances and thus cannot be bounded by musical correspondence, explains why Geometry is the common motherland of both Music and Meteorology under distinct civic laws, and launches Kepler's celebrated Roman patrician/plebeian marriage allegory for musical harmonic sections. Ends mid-parenthesis ``Nam ex hac matre (tribus``.
+- **Following Folio** (``0245.rst``): Page 155 (sig. ``V2r``) — opens ``quartis) per generationem musicam...``, completing the allegory and applying it to Semisextus, Octilis/Sesquadrus, and Decilis/Tridecilis.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left, beside line 1: chapter rubric ``CAP. VI.`` (not anchored as footnote).
+- Left margin, beside lines 15–21 (anchored at ``In hac igitur correspondentia`` via ``[#f_0244_m1]_``): ``3. Verus re-`` / ``sponsus ma-`` / ``jorū cōcor-`` / ``dantiarum`` / ``cum Aspe-`` / ``ctibus, non`` / ``format nu-`` / ``merum eo-`` / ``rum.`` -> ``3. Verus responsus majorum concordantiarum cum Aspectibus, non format numerum eorum.`` (omitted in secondary editions).
+- Left margin, beside lines 24–36 (anchored at ``Quid igitur est illud`` via ``[#f_0244_m2]_``): ``Hinc corri-`` / ``ge Libro de`` / ``stella nova,`` / ``cap. IX. fol.`` / ``38 & 40. qp̄`` / ``pe ex hoc li`` / ``bro, quem`` / ``ibi fol. 41.`` / ``vides pro-`` / ``missum.`` / ``Hinc etiam`` / ``supple in`` / ``meo Tertio`` / ``interveniẽ-`` / ``te numerū`` / ``LIX. sub fi-`` / ``nem.`` -> ``Hinc corrige Libro de stella nova, cap. IX. fol. 38 & 40. quippe ex hoc libro, quem ibi fol. 41. vides promissum. Hinc etiam supple in meo Tertio interveniente numerum LIX. sub finem.`` (self-correction to *De Stella Nova* and *Tertius Interveniens*, omitted in secondary editions).
+- Left margin, beside lines 37–41 (anchored at ``Aspectus intra circulum`` via ``[#f_0244_m3]_``): ``4. Præcipua`` / ``causa ad for`` / ``mandos as-`` / ``pectus, est`` / ``Congruen-`` / ``tia Figura-`` / ``rum.`` -> ``4. Praecipua causa ad formandos aspectus, est Congruentia Figurarum.`` (omitted in secondary editions).
+
+Graphics & Ornaments
+--------------------
+
+- None. Plain roman text page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 14 ends Paragraph 1 with a colon ``ad Totum:`` (preserved verbatim).
+  - Line 45 prints a colon after ``(parti sc. Quartæ circuli):`` (vs. semicolon in secondary editions); preserved verbatim.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, lines 44, 45) retained as ``sc.``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Enclitic ``-q;`` -> ``-que``: ``uniuscujusq;.`` -> ``uniuscujusque.`` (line 5), ``utrinq;`` -> ``utrinque`` (line 14).
+  - Nasal macrons: ``Diatessarō,`` -> ``Diatessaron,`` (line 9), marginal ``majorū`` -> ``majorum``, ``cōcordantiarum`` -> ``concordantiarum``, ``interveniẽ-te`` -> ``interveniente``, ``numerū`` -> ``numerum``.
+  - Renaissance ``quippe`` contraction in margin: ``qp̄`` / ``pe`` -> ``quippe``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``concordantijs`` -> ``concordantiis``, ``socijs`` -> ``sociis``, ``ijsdem`` -> ``iisdem``, ``alijs`` -> ``aliis``, ``Matrimonijs`` -> ``Matrimoniis``), and Latin grave/circumflex diacritics (``è``, ``propriè``, ``præterquàm``, ``Nimirùm``, ``verò``, ``causâ``, ``Disdiapasôn``, ``Tertiâ``, ``durâ``, ``Diapasôn``, ``cùm``, ``solâ``, ``Trisdiapasôn``, ``ulteriùs``, ``tantùm``, ``Musicâ``, ``à``, ``Geometriâ``, ``minùs``, ``quàm``, ``hîc``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``pe quod non tantum...`` healing ``quip-`` from ``0243.rst``; ends mid-parenthesis ``Nam ex hac matre (tribus`` (catchword ``quartis``).

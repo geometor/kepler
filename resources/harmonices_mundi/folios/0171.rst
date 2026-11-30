@@ -1,0 +1,22 @@
+:folio: 0171
+:page: 81
+:signature: L1r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 81)
+:language: la
+:kind: body
+:status: ok
+
+vocis Melodiam ; a quo principio dependent omnia definitionis membra, quae deinceps explicabo.
+
+I. Primum igitur hic illud circa pluralitatem vocum occurrit adnotandum, quod Artifices vel maxime consentaneum Naturae constituerunt, ut quamvis saepe concinant voces bene multae : omnes tamen [#f_voces_quatuor]_ quatuor solummodo nominibus appellentur, ad numerum perfectae harmonicae mediationis in uno perfecto systemate diapason. Discantum enim nominant, vocem acutissimam, Altum, quae illi proxima, Tenorem e gravibus superiorem, Bassum infimam. Nam inter duas Diapason sonantes voces, duae solum intersunt medietates harmonice simul consonantes cum extremis identisonis, ut capite III. explicatum.
+
+Quamquam origo vocabulorum istorum Italica, videtur ad Systema compositum magis respicere, ut in eo partes oppositas teneant Altus & Bassus, non ille quidem altissimus existens ; sed quia hae duae crebro (licet non in fine) faciunt diapason, illa quidem superior & acutior, haec inferior & gravior. Sic Tenori, vocabuli origo dat Ideam & modulationem cantus simplicem, Discanto nomen dedisse videtur perpetua volubilitas & divagatio a plaga, Tenori per diapason opposita. Itaque si comparemus partes Cantus Cap. XIII. ex :person:`Euclide <euclid>` allatas, etsi omnes illae sunt Vocum omnium ; Tenor tamen potissimum in Ἀγωγῇ occupatur, Discantus in Πλοκῇ, Altus in Τονῇ, Bassus in saltu per intervalla harmonica ; omnium vero quatuor communis est Πεττεία, insignior tamen in Alto.
+
+Hae proprietates quatuor vocum ex ipsa rerum Natura desumptae sunt. Nam quia per definitionem traditam, concentus perpetuo mutandus est ex alio in alium ; necesse fuit id fieri sic, ut intermediarum una, comparatione ad caeteras, in angusto Systematis spacio obversaretur. Nam si omnibus laxa ex aequo sit libertas, necesse est id consequi, ut inferior crebro superioris oberret spacium & vicissim ; fietque insana confusio, & irrita reddetur distinctio Vocum quatuor. Has vero angustias mediarum potius una debuit occupare, (Altus vel Tenor) quam extremae, Discantus vel Bassus.
+
+Nam si tale quid in extremis factum esset ; omnis intervallorum variatio in unam solam plagam versura fuit, puta vel in acutum vel in Grave. Melius igitur erat, Concentum ex aliqua intermedia voce, velut uno partium ipsius termino, in angusto loco figi seu alligari ; variationem vero intervallorum, ab ea partim sursum tendere, partim deorsum. Non debuit vero mediarum vocum, quae est inferior, coarctari ; quia Idea cantus, Tenori, mediarum inferiori, adscripta, debet & libera esse, & per mediam totius Systematis quantitatem incedere, ut sint voces circumstantes, nihil aliud quam illius colores & ornamenta seu Emblemata. Inferiora vero intervalla semper maiora sunt superioribus cognominibus. Ut igitur Tenor medium quantitatis locum haberet, oportuit illum esse inferiorem ex mediis ; atque sic Altum
+
+.. [#f_voces_quatuor] *Marginalis Kepleri (1619, p. 81)*: Discantus. Altus. Tenor. Bassus.

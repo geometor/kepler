@@ -1,0 +1,21 @@
+:folio: 0260
+:page: 170
+:signature: Y1v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_07
+:title: Liber IV cap_07 (p. 170)
+:language: la
+:kind: body
+:status: ok
+
+averat trinum Saturni, Sol & Venus juncti defluebant ab isto, applicabant ad illum, utrobique Sextilibus, defluebant & a quadrato Martis, ad quem Mercurius proxime applicabat; Luna ad ejusdem trinum ibat, oculo Tauri proxima, etiam in latitudine: oriebatur autem 25. Geminorum, culminabat 22. Aquarii. Triplicem configurationem ejus diei partilem, Sextilem Saturni & Solis, Sextilem Jovis & Veneris, Quadratum Mercurii & Martis prodebat aurae mutatio; nam post gelu dierum aliquot, eo ipso die tepor ortus, glaciem solvit, pluvias dedit.
+
+Neque [#f_0260_m1]_ tamen hoc uno exemplo omnes Astrologorum aphorismos defensos & confirmatos volo; neque coelo transcribo rerum humanarum gubernacula, immane quantum adhuc abest philosophica haec observatio ab illa stultitia, seu malis insaniam dicere. Nam ut hujus exempli vestigia premam; novi foeminam iisdem pene natam aspectibus, inquietissimo sane ingenio, sed quo non tantum nihil proficit in literis (non mirum hoc est in foemina); sed etiam totum turbat municipium suum, sibique author est miseriae deplorandae. Primum [#f_0260_m2]_ itaque accessit aspectibus Planetarum, imaginatio diuturna matris praegnantis, cui socrus, avia mea medicinae popularis, a patre etiam excercitae, studiosa, erat admirationi; accessit secundo quod vir natus sum non foemina; quod sexus discrimen frustra quaerunt Astrologi in coelo: Tertio corporis temperaturam a matre traho, studiis magis aptam, quam aliis vitae generibus: Quarto res erat parentibus non ampla, gleba sc. aberat, cui adnascerer, adhaeresceremque: Quinto aderant Scholae, aderant exempla liberalitatis Magistratuum in pueros studiis aptos.
+
+Hic [#f_0260_m3]_ intersere, rursum ex Genesi, Planetarum discrimina in qualitatibus. Nam si Anima lux quaedam est; discernet etiam Martis ruborem a Jovis candore, Saturnique livore: itaque fatendum est, magnum auxilium ex Marte, non tantum, ut prius, ad industriam; sed etiam ad acrimoniam ingenii, quae consistit in vi ignea; videasque praecipuos Philosophiae naturalis, & Medicinae peritos, sub aspectus idoneos Martis cum Sole Mercurioque nasci: quia nimirum majus requiritur acumen, major solertia ad eruenda Naturae arcana, quam ad reliqua vitae negocia, studiaque iis deservientia. Largiar etiam amplius aliquid; ex Jove esse in coeli Medium elevato, quod magis delector Geometria in Physicis rebus expressa, quam abstracta illa, & Saturni siccitatem prae se ferente; magis inquam Physica, quam Geometria: et quod Luna gibba in clara frontis Taurinae constellatione, impleat Animae Phantasticam facultatem imaginibus: quarum tamen multas Naturae rerum consentaneas reipsa expertus sum, velut ex :person:`Procli <proclus>` \* [#f_0260_m4]_ Paradigmatibus delapsas. At si jam de eventu studiorum meorum loquar, quid quaeso porro invenio in coelo, quod ad illum vel leviter alludat? Philosophiae partes non contemnendas a me, vel de novo erutas, vel emendatas, vel plane perfectas esse, fatentur periti: at mea hic sidera fuere, non Mercurius orientalis in angulo septimae, in quadrato Martis: sed :person:`Copernicus <copernicus>`, sed :person:`Tycho Braheus <brahe>`, sine cujus Observationum libris omnia, quae nunc a me sunt in clarissima luce collocata, sepulta jacerent in tenebris: non Saturnus domus Mercurii, sed Caesares Augusti, Rudolphus & Matthias, Domini mei: non Planetarum hospitium, Capricornus Saturni, sed Austria superior Caesaris domus, ejus-
+
+.. [#f_0260_m1] *Marginalis Kepleri (1619, p. 170)*: Exceptio contra Astrologiam.
+.. [#f_0260_m2] *Marginalis Kepleri (1619, p. 170)*: Quae efficiuntur a circumstantiis rerum sublunarium, non sunt adscribenda sideribus
+.. [#f_0260_m3] *Marginalis Kepleri (1619, p. 170)*: Animi qualitates cum planetarum qualitatibus consentiunt plurimum.
+.. [#f_0260_m4] *Marginalis Kepleri (1619, p. 170)*: \* Stipem hic aliquam Satyricis nostris. Nam, ut apparet, egestas ipsos premit, qui jocum meum unum hujus similem ex libro de stella nova, jam aliquoties intra XII. annorum curriculum ruminarunt.

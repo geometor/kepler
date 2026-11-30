@@ -1,0 +1,29 @@
+:folio: 0174
+:page: 84
+:signature: L2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 84)
+:language: la
+:kind: body
+:status: ok
+
+iores & perfectas consonantias, & plerumque (praesertim in fine) ad Identisonantiam.
+
+IV. Rursum sicut in Cantilenis simplicibus earum linguarum, quae Rhythmo constant & longitudine vel brevitate syllabarum, brevium quidem ratio habetur non magna ; longas vero syllabas, & fines versuum, ad loca primo sono consona dirigimus : sic etiam in concentu, sunt consonantiae, minores dictae & imperfectae, [#f_imperfectae]_ quas cursim pervolitamus : sunt & perfectae, ad quas tendimus, quae ideo dictae sunt Clausulae. [#f_clausulae]_
+
+V. Amplius sicut ipsae Consonantiae singulae seorsim consideratae, [#f_perfectae_non_deinceps]_ sunt eo nomine gratae, quod non plane identice sonant, sed figuratae sunt quodammodo & diversisonae, & latitudinem aliquam qualitativam occupantes in auditu, naturam trahentes a figuris planis regularibus, a quibus & oriuntur : sic iam Concentus Harmonicus, seu sequela plurium Harmoniarum perpetua, sine earum varietate gratiam omnem perdit.
+
+Ex hac explicatione definitionis, causae tradi possunt legum, [#f_cur_duo_diapente]_ quas observant Componistae in coaptandis concordantiis. Nam quaeri potest, Quae sit causa naturalis, cur licitum sibi putent, Tertias & Sextas naturales aliquot ordinare deinceps ; Quartas & Quintas & Octavas & similes, ex speciebus singulis aliquot, non admittant deinceps?
+
+Respondeo, causam hanc esse, quod Tertiae vel Sextae se mutuo consequentes altitudine, sint plerumque revera diversae, una maior, altera minor : & quamvis interdum duae Tertiae minores proxime consequantur invicem ; sunt tamen minimae consonantiae & imperfectae. Canat enim primus *Ut Re Mi Fa*, secundus iisdem Temporis articulis *Mi Fa Sol La.* quatuor se mutuo consequuntur Tertiae ; quarum prima *Ut Mi*, est maior ; secunda *Re, Fa*, & tertia *Mi, Sol*, sunt minores ; quarta *Fa La*, rursum est Maior. E contrario, Quartae omnes habentur vulgo pro intervallis magnitudinis eiusdem ; ut & Quintae, & multo maxime Octavae. Itaque si hae perfectae concordantiae plures eiusdem speciei ordinarentur deinceps, altitudine differentes, Cantus consonantiis varius non esset.
+
+Sed alia praecipua causa impedit, Quintas aliquot ordine in altum cani, quae non impedit cani Octavas : de quo quaerendum sibi putavit :person:`Aristoteles <aristotle>` in problematibus : Cur modulentur Octavas, (verbi causa, Mares cum Foeminis, Viri cum Pueris) Quintas & Quartas non modulentur? Causa igitur haec est, Quod cum duae Tertiae faciant consonantiam Diapente, duae Octavae, consonantiam Disdiapason : contra duae Quintae faciunt Nonam, duae Quartae Septimam, intervalla dissona. Vox ergo illic per consonantias Octavas & Tertias decurrens aequaliter, manet in Tono seu modo, observans eandem speciem Octavae : hic si per aequalia decurrat, modum vel Tonum mutat insigniter, quod est contra definitionem.
+
+VI. Circa delectum concordantiarum aliqua etiam sunt notanda ; primo quod in genere magna intervalla magnos animi motus exprimant ; (ut in illis Orlandicis, *Ubi est Abel*, & *Tristis est Anima mea*) parva & alta, laeta ; humilia & parva, tristia.
+
+.. [#f_imperfectae] *Marginalis Kepleri (1619, p. 84)*: Imperfectae consonantiae.
+.. [#f_clausulae] *Marginalis Kepleri (1619, p. 84)*: Clausulae.
+.. [#f_perfectae_non_deinceps] *Marginalis Kepleri (1619, p. 84)*: Perfectae non deinceps locandae.
+.. [#f_cur_duo_diapente] *Marginalis Kepleri (1619, p. 84)*: Cur duo diapente &c. deinceps.

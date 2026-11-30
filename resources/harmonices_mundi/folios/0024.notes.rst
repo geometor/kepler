@@ -1,0 +1,35 @@
+Folio 0024 (Page 6, Sig. A3v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0023.rst``): Page 5 (sig. ``A3r``, catchword ``ferrem``), ending mid-word ``in lucem pro-``.
+- **Current Folio** (``0024.rst``): Page 6 (running header ``6   De Figurarum Harmon.``, unsigned verso ``A3v``, catchword ``Ut hic``). Closes the **Liber I Prooemium** (explaining Kepler's continuous proposition numbering modeled on his *Dioptrice* and advising non-mathematician readers to skip ahead to Prop. XXX), then transitions via an ornamental band to the treatise proper (*De Figurarum Regularium demonstrationibus*): **Definitio I** (regular plane figures, with ``.. unit-break:: harmonices_mundi/liber_i/def_01``) and **Definitio II** (primary/radical vs. augmented star figures, with ``.. unit-break:: harmonices_mundi/liber_i/def_02``).
+- **Following Folio** (``0025.rst``): Page 7 (sig. ``A4r``) — opens ``Ut hic ABCDE``, continuing Definitio II with the pentagon and pentagram examples.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Divider Band**: Full-width ornamental fleuron band composed of printer's arabesques separating the *Prooemium* from ``De Figurarum Regularium demonstrationibus.``.
+- **Unextracted 1619 Woodcut Diagram (Right Margin, beside Def. I)**: Square ``QPRO`` inscribed inside a circle (vertices top-left ``Q``, top-right ``P``, bottom-right ``R``, bottom-left ``O``; interior midpoint/center labels ``M``, ``L``, ``N`` horizontally across the interior of the square). Not yet extracted into ``0024.json`` / ``0024.g1.png``; therefore no ``.. picture::`` block is embedded in ``0024.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Breaks**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_01`` inserted directly before the section banner ``De Figurarum Regularium demonstrationibus.`` and ``I. Definitio.`` (both leading headings are stripped cleanly when assembling ``def_01/la.rst``).
+  - ``.. unit-break:: harmonices_mundi/liber_i/def_02`` inserted directly before ``II. Definitio.``.
+- **Display Initials & Italics**:
+  - Two-line Roman initials ``P`` + ``Lana`` and ``E`` + ``Arum`` normalized to ``Plana`` and ``Earum``.
+  - Italic example sentence under Def. I (*Ut hic QPRO...*) preserved in italics.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` and ``ij`` -> ``ii``: ``ijs`` -> ``iis``, ``disjuncta conjungenda`` -> ``disiuncta coniungenda``, ``jam`` -> ``iam``, ``consilij`` -> ``consilii``, ``jucundissimo`` -> ``iucundissimo``, ``alicujus`` -> ``alicuius``.
+  - Long-s ``ſ`` and ligatures ``æ`` normalized; grave/circumflex accents stripped (``clariſſimè``, ``viâ aliâ``, ``hîc``, ``populariùs``, ``clariùs``, ``palpabiliùs``, ``utrâque``, ``quòd``, ``induſtriâ``, ``à``, ``adhibitâ``, ``propriè``).
+  - Renaissance spelling ``caeteros`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-word ``ferrem`` (healing ``pro-`` from ``0023.rst`` -> ``proferrem``) and ends Def. II with a comma ``dicuntur Stellae,`` (catchword ``Ut hic``), continuing into the italic pentagon/pentagram examples on ``0025.rst``.

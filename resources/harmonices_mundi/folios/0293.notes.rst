@@ -1,0 +1,33 @@
+Folio 0293 (Page 201, Sig. Cc1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0292.rst``): Page 200 [impr. ``100``] (unsigned verso ``Bb4v``) — closes mid-sentence ``creabis 5. 8. plus`` with catchword ``137. 138``.
+- **Current Folio** (``0293.rst``): Page 201 (running header ``HARMONICIS LIB. V.   201``, right-margin running chapter mark ``CAP. IV.``, printed signature ``Cc`` = ``Cc1r``, catchword ``cognita,``). Continues **Liber V, Caput IV**, finishing the same-side (*ejusdem plagae*) ratios for Earth–Venus and Venus–Mercury, summarizing the complete inventory of exact planetary harmonies compatible with Tycho Brahe's observations, adding four structural remarks (including the five-octave interval between Saturn's and Earth's aphelia), and introducing the crucial distinction between single-planet monody (*Choralis Musica*) and simultaneous multi-planet polyphony (*Figurata Musica*).
+- **Following Folio** (``0294.rst``): Page 202 (unsigned verso ``Cc1v``) — opens ``cognita, ad cantum plurium vocum``, completing Caput IV and opening **Liber V, Caput V**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 1: ``CAP. IV.``
+- No substantive glosses in the outer margin.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Primary Witness Restoration (1619 Print vs. Secondary Editions)**:
+  - Line 37 explicitly reads ``existere non possunt, hae vero omnino possunt : quia idem Planeta``; secondary editions (including earlier ``docsrc/cap_04/la.rst``) omitted the clause ``, hae vero omnino possunt`` by homoeoteleuton (``possunt ... possunt``). Restored verbatim from the 1619 scan.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``tantūdem`` -> ``tantundem`` (line 28).
+  - Standard scholarly abbreviations ``prim.``, ``secund.``, ``pr.``, ``sec.`` retained in italics as printed.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Mercurij`` -> ``Mercurii``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``quàm``, ``proximè``, ``ferè``, ``Tertiâ``, ``adeò``, ``ſubtiliſſimè``, ``ſolùm``, ``cùm``, ``tantâ``, ``tertiò``, ``quartò``, ``Porrò``, ``omninò``, ``Adeòque``).
+  - Preserved ``12 pr. 12 sec. +`` (line 6) verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``137. 138. inter perihelias.`` (continuing ``creabis 5. 8. plus`` from ``0292.rst``) and closes mid-sentence ``& quae sola Veteribus fuit`` (catchword ``cognita,`` introducing ``cognita, ad cantum`` on ``0294.rst``).

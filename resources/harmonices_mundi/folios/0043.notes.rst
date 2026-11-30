@@ -1,0 +1,38 @@
+Folio 0043 (Page 25, Sig. D1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0042.rst``): Page 24 — states the enunciation of **Prop. XXXVIII** (catchword ``Trigo-``).
+- **Current Folio** (``0043.rst``): Page 25 (running header ``DEMONSTRATIONE. LIB: I.   25``, printed lowercase signature ``d`` = ``D1r``, catchword ``tenſæ``). Presents the complete demonstration and woodcut of **Prop. XXXVIII** (hexagon side = radius, 2nd degree; triangle side squared = 3/4 diameter squared, 3rd degree; hexagon area is *Meson* and double the triangle's area), then opens **XXXIX. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_39`` (dodecagon and 12-pointed star ``{12/5}``).
+- **Following Folio** (``0044.rst``): Page 26 — opens ``tensae quinque duodecimis partibus...``, healing ``sub-`` into ``subtensae``, and presents the woodcut and proof of **Prop. XXXIX**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio.
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Upper-right woodcut (beside Prop. XXXVIII demonstration, ll. 4–12)**:
+  - **Geometry**: Circle centered at ``A``, inscribed regular hexagon ``BHCGDF`` (solid edges), inscribed equilateral triangle ``BCD`` (dashed edges ``BC``, ``CD``, ``DB``), vertical diameter ``BG`` passing through ``A`` and cutting ``CD`` perpendicularly at ``E``, and radius ``AC`` bounding equilateral central triangle ``CAG``.
+  - **Printed labels**: Exterior vertices counter-clockwise from top: ``B``, ``H``, ``C``, ``G``, ``D``, ``F``. Interior labels along vertical diameter: ``A`` (center), ``E`` (midpoint of ``CD``).
+  - **Status**: Unextracted 1619 woodcut (no ``0043.g1.png`` / ``0043.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_39`` splits the folio cleanly between ``prop_38`` and ``prop_39``.
+  - Signature at bottom center is printed as lowercase ``d`` (collation ``D1r``).
+  - Prop. XXXIX enunciation opens with normal Roman ``Latera`` (no enlarged drop-cap).
+- **1619 Print Readings & Emendations**:
+  - Line 1 prints ``facilima`` (single ``l``, preserved).
+  - Line 21 prints ``connnectit`` with triple ``n``; regularized to ``connectit``.
+  - Line 27 prints ``quadratum lateris Tetragonici BC`` (a 1619 authorial/printer slip for ``Trigonici``, since ``BC`` is the side of the equilateral triangle ``BCD``); preserved diplomatically as ``Tetragonici`` in ``0043.rst`` and rendered accurately as "side of the triangle BC" in English.
+- **Expanded Abbreviations & Regularizations**:
+  - ``tertijs`` → ``tertiis`` (l. 14), ``uni'`` → ``unius`` (l. 14), ``tertiarū`` → ``tertiarum`` (ll. 14, 15), ``unicuiq;`` → ``unicuique`` (l. 16), ``igr`` (macron) → ``igitur`` (l. 19), ``lat'`` → ``latus`` (l. 20), ``dimidiū`` → ``dimidium`` (l. 20), ``Tertij`` → ``Tertii`` (l. 24), ``ejusq;`` → ``ejusque`` (l. 25), ``anguliq;`` → ``angulique`` (l. 31), ``aequaliū`` → ``aequalium`` (l. 38), ``triangulorū`` → ``triangulorum`` (l. 40), ``coëuntia`` → ``coeuntia`` (ll. 9, 22).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``Cùm``, ``ergò``, ``à``, ``summâ``, ``verò``, ``minùs``, ``quàm``, ``Ergò``, ``ablatâ``, ``quartâ``, ``ideò``, ``solâ``, ``potentiâ``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``seu sub-`` (catchword ``tenſæ``), joining ``tensae quinque`` on ``0044.rst`` as ``subtensae quinque``.

@@ -1,0 +1,19 @@
+:folio: 0183
+:page: 93
+:signature: M3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 93)
+:language: la
+:kind: body
+:status: ok
+
+proportionis. Et consonant duo proportionis termini non causa situs, in quo prius est & posterius, sed quatenus simul pulsantur eodem tempore duae chordae ; nec mutatur haec concordantia, mutato situ characterum in scriptura aut in Testudine eversa. Proportioni vero, quae est inter tres vel plures terminos, accidit concordantia secundario, propter singulares terminorum bigas : in quibus etsi mutari potest mutato situ, Analogia, id nempe, quod in illis est de Geometrica proportione admixtum ; nequit tamen simul mutari qualitas Harmonica. Quare quod disputat Bodinus, quatuor ista, Legem, Legis actionem, Aequitatem, Magistratum, comparari quatuor numeris, Harmonica proportione colligatis ; & quemadmodum transpositis numeris pereat concentus, ita si Processus forenses & exsecutio potiores habeantur Legibus, si Magistratus prior aequitate, civitatis harmoniam turbari : id quidem nulla ratione ad id quod in proportionibus est Harmonicum, sed simpliciter ad ipsarum proportionum naturam, qua Geometricam qua Arithmeticam, est referendum, hoc est, ad id proportionis genus, quod ex utraque temperatum, Veteres persuasione quadam infirma, Harmonicum appellarunt. Commune enim hoc est omnibus Analogiis sive simplicibus, sive mixtis, contra quam tradit Bodinus, ut vel mutentur in species alias, transpositis terminis, vel plane destruantur. Sed ad rem redeo.
+
+Si merum arbitrium habet Magistratus gubernandi sine legibus, [#f_legum_necessitas]_ neque legem observat Naturae, neque boni & innocentis viri officio fungitur : non magistratus erit, sed Tyrannus. Cumque bonorum Principum numerus oppido parvus existat, non est consultum Reipublicae, sese huic periculo committere, quoties renovatur magistratus. Etsi vero contingat illi bonus quandoque magistratus, diuturnus tamen esse status iste nequit : at nec salutaris Reipub: quia ut bonus sit Moderator, prudens satis non semper erit, qui quid aequum sit, sine legum norma videat ; & ut ipse videat sequaturque, quod rectum, cives tamen calumniabuntur etiam optima ; nisi leges sint, quibus ille facta sua tueri ad populum possit : Cives legum disciplina sunt erudiendi, poenarum imagine, quae legibus praescribuntur, a malefactis absterrendi. Legibus igitur carere Resp. nequit.
+
+Vicissim leges, Graeco vocabulo Νόμοι, distributivam iustitiae partem signant ; quae in statu populari sequitur arithmeticam aequalitatem. [#f_aequitatisque]_ Quod si omnia ad legum rigorem examinentur, iniuria fiet plurimis. Leges enim de factis statuunt, nulla circumstantiarum varietate definitis ; facta vero singula circumstantiis suis descripta sunt, quibus vel mitigantur, vel aggravantur : quarum cum sit varietas : nullis unquam legibus illae comprehendi possunt. Neutra igitur ratio per se sola tuetur Resp. sed miscendas docet Bodinus, ut & leges sint, sed paucae, quia legum multitudo seges est uberrima litium ; & multa Magistratus arbitrio reserventur, non facta tantum singularia, sed etiam integrae nonnullae factorum species, certaeque aliae legum materiae, imprimis
+
+.. [#f_legum_necessitas] *Marginalis Kepleri (1619, p. 93)*: Legum necessitas.
+.. [#f_aequitatisque] *Marginalis Kepleri (1619, p. 93)*: Aequitatisque.

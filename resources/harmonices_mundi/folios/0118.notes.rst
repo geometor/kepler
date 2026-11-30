@@ -1,0 +1,34 @@
+Folio 0118 (Page 28, Sig. D2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0117.rst``): Page 27 (sig. ``D2r``) — concludes the autobiographical account of the seven harmonic string sections (citing *Mysterium Cosmographicum* Cap. XII and :person:`Ptolemy <ptolemy>`'s *Harmonics*), ending mid-sentence ``contra Sophistarum obtrectationes,`` (catchword ``fidem``).
+- **Current Folio** (``0118.rst``): Page 28 (running header ``28   De Proportionibus``, unsigned verso ``D2v``, catchword ``toties``). Concludes **Liber III Caput II** (``harmonices_mundi/liber_iii/cap_02``), defending the reliability of the ear against the ancients' erroneous rationalism, then introduces ``.. unit-break:: harmonices_mundi/liber_iii/cap_03`` and opens **Caput III** (*De medietatibus Harmonicis, & Trinitate concordantium sonorum.*). Critiques the traditional definition of harmonic proportion (``3, 4, 6``), gives an italicized algorithm for constructing the ancients' musical mean (exemplified with ``3:5`` yielding ``24, 30, 40`` -> ``12, 15, 20``), and begins refuting its universal validity.
+- **Following Folio** (``0119.rst``): Page 29 (sig. ``D3r``) — continues mid-sentence ``toties proveniunt etiam ex hac operatione...`` (completing ``determinat,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside Cap. II closing lines 1–5 (anchored at ``sectionum numero`` via ``[#f_0118_m1]_``): ``Auditus ſin-cero teſti-monio con-ſtat hic ſep-tenarius.`` -> ``Auditus sincero testimonio constat hic septenarius.``
+- Left margin, beside Cap. III paragraph 2 lines 1–7 (anchored at ``Modus est talis.`` via ``[#f_0118_m2]_``): ``Modus con-ſtituendi quamcum-q; Medieta-tem Muſicā ex ſententia veterum.`` -> ``Modus constituendi quamcumque Medietatem Musicam ex sententia veterum.``
+- Left margin, beside Cap. III paragraph 3 lines 3–4 (anchored at ``per idem Coroll:`` via ``[#f_0118_m3]_``): ``Elenchus hujusmodi.`` -> ``Elenchus hujusmodi.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Inset Musical Staff** (left inset beside Cap. III paragraph 1, lines 3–6, illustrating ``3. 4. 6.``): 5-line musical staff with bass F-clef on the top line, left-edge numerals ``2`` and ``3``, three descending diamond-shaped semibreve notes on lines/spaces labeled ``3.``, ``4.``, ``6.`` at the right edge (representing the octave ``3:6`` divided into fourth ``3:4`` and fifth ``4:6``). Not extracted into ``0118.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``cap_02`` -> ``cap_03``)**: Top 13 lines finish ``harmonices_mundi/liber_iii/cap_02``; ``.. unit-break:: harmonices_mundi/liber_iii/cap_03`` introduces ``CAPUT III.``.
+- **Restored Italicized Algorithm & Correlative ``&``**: The entire algorithmic rule from ``Propositis duobus numeris...`` through ``In minimis inter se Primis 12. 15. 20.`` is set in italic in 1619 (restored here). Line 4 of paragraph 2 clearly prints ``proportionem & Ex-tremorum (...) & differentiarum`` (correlative ``& ... & ...``); the first ``&`` was previously omitted in secondary transcriptions and is restored from the 1619 scan.
+- **Emended 1619 Printer's Typo**:
+  - Cap. III, paragraph 1, line 2 prints ``tribus Nnmeris`` (turned ``u`` set as ``n``); emended to ``tribus Numeris``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``ſectionū`` -> ``sectionum``, ``Muſicā`` -> ``Musicam``, ``alijsq;`` -> ``aliisque``, ``earumq;`` -> ``earumque``, ``proq;`` -> ``proque``, ``quamcumq;`` -> ``quamcumque``, ``utriuſq;`` -> ``utriusque``, ``utrumq;`` -> ``utrumque``, ``iḡr`` -> ``igitur``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alijsq;`` -> ``aliisque``), initial vocalic ``v`` -> ``u`` (``vt`` -> ``ut``, ``vtriuſq;`` -> ``utriusque``, ``vtrumq;`` -> ``utrumque``), and Latin grave/circumflex diacritics (``adeò``, ``cùm``, ``hîc``, ``fecêre``, ``planè``, ``verò``, ``infrà``, ``experientiâ``, ``certiſſimâ``, ``crebrò``, ``Harmonicâ``, ``doctrinâ``, ``è``, ``muſicè``, ``ſententiâ``, ``à``, ``mutuò``, ``verè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``fidem auribus`` (continuing ``0117.rst``) and ends mid-sentence ``determinat,`` (catchword ``toties``), joining ``toties proveniunt`` on ``0119.rst``.

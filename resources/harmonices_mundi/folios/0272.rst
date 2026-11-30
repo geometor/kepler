@@ -1,0 +1,35 @@
+:folio: 0272
+:page: 182
+:signature: Z3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_01
+:title: Liber V Caput I end (Stellated Solid) & Caput II start (p. 182)
+:language: la
+:kind: body
+:status: ok
+
+nem deteriorem: sunt enim in Geometria, ut libro primo dictum, ineffabilia multa, quae non ideo participant & *divina* proportione. Quid autem sit divina proportio (sectoria potius dicenda) ex libro primo petendum est. Aliis enim proportionibus suppetunt sui quatuor termini, & *Continuae* terni, *divina* requirit etiam singularem terminorum habitudinem, praeterquam proportionis ipsius, ut scilicet duo termini minores, ut *partes*, constituant majorem, ut *totum*.
+
+Huic igitur Conjugio Dodecaëdrico quantum decessit ex eo, quod proportione utitur *ineffabili*; tantum ex eo vicissim accedit; quod ineffabilis proficit in *divinam*.
+
+Habet hoc conjugium & stellam solidam, cujus genesis est ex continuatione quinorum planorum Dodecaëdri, ad concursum omnium in puncto unico: vide genesin ejus libro II.
+
+Ultimo notanda est proportio Orbium eis Cumscriptorum [#f_0272_n1]_ ad Inscriptos, qui [#f_0272_n2]_ est in Tetraëdro effabilis, ut 100000 ad 33333 vel ut 3. ad 1. in Cubico conjugio ineffabilis, inscripti tamen semidiameter potentia effabilis, radix de tertia parte potentiae diametri, scilicet ut 100000 ad 57735: in Dodecaëdrico conjugio plane ineffabilis, ut 100000 ad 79465; in stella, ut 100000 ad 52573. dimidium latus Icosaëdri, seu dimidium distantiae duorum radiorum.
+
+.. unit-break:: harmonices_mundi/liber_v/cap_02
+
+CAP. II.
+========
+
+De cognatione Proportionum Harmonicarum, cum quinque Figuris Regularibus.
+-------------------------------------------------------------------------
+
+Varia & multiplex est haec cognatio: Sunt tamen quatuor potissimum gradus. Nam aut desumitur indicium cognationis ab externa solum specie, quam habent figurae: aut cum ipsa lateris constructione nascuntur proportiones eaedem, quae & harmonicae; aut resultant ex figuris jam constructis, singulis vel junctis; aut denique vel aequales vel vicinae sunt proportionibus orbium Figurae.
+
+Primo gradu Proportiones, quarum character seu major terminus est 3. familiaritatem habent cum plano Tetraëdri, Octaëdri, Icosaëdri Triangulari; quarum vero major terminus 4; cum Quadrato plano Cubi; quarum 5. cum Quinquangulo plano Dodecaëdri.
+
+Potest haec similitudo plani etiam extendi ad minorem proportionis terminum; ut ubicunque ternarius juxta unum ex continue duplis invenitur, illa proportio habeatur familiaris tribus figuris primo no-
+
+.. [#f_0272_n1] *Nota diplomatica (1619, p. 182)*: The 1619 Linz print reads ``Cumſcriptorū`` (dropping ``ir``, misprint for ``Circumscriptorum``); preserved verbatim.
+.. [#f_0272_n2] *Nota diplomatica (1619, p. 182)*: The 1619 Linz print reads masculine ``qui`` (referring to feminine ``proportio``; expected ``quae``); preserved verbatim.

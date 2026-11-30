@@ -1,0 +1,37 @@
+Folio 0049 (Page 31, Sig. D4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0048.rst``): Page 30 [impr. 50] — ends mid-sentence in italic ``*...scilicet ut*`` (catchword ``5. ad``; p. 31 spells out ``quinque ad duas``).
+- **Current Folio** (``0049.rst``): Page 31 (running header ``DEMONSTRATIONE. LIB. I.   31``, unsigned fourth leaf ``D4r``, catchword ``jus no-``). Completes **Prop. XLIII** (areas of pentagon and decagon, side of 20-gon / *icosigon* and 40-gon / *tessaracontagon*), then opens **XLIV. Propositio.** via ``.. unit-break:: harmonices_mundi/liber_i/prop_44`` (*Quindecagon / Pentekaedecagon*, 15-gon and its stars ``2/15``, ``4/15``, ``7/15``, constructed as the difference of inscribed pentagon and equilateral triangle), accompanied by a right-column woodcut.
+- **Following Folio** (``0050.rst``): Page 32 — opens italic ``*jus novae, post ablatam Effabilem longitudine AE...*`` (healing ``hu-`` into ``hujus``) and completes the final 13 lines of **Prop. XLIV** (with left marginal note ``M repone medio loco inter I. C.``) before **XLV. Propositio.** (*Unconstructibility of the Heptagon*) begins mid-page! Note that ``0050.rst`` MUST start in ``harmonices_mundi/liber_i/prop_44`` and insert ``.. unit-break:: harmonices_mundi/liber_i/prop_45`` right before ``XLV. Propositio.``
+
+Printed Marginalia (1619)
+-------------------------
+
+- None on this folio. (Note: the marginal correction ``M repone medio loco inter I. C.`` pertaining to the woodcut on folio ``0049`` is printed on the following verso, folio ``0050``, p. 32.)
+
+Archival Woodcut Diagrams (Unextracted)
+---------------------------------------
+
+- **Mid-right woodcut (beside Prop. XLIV demonstration, ll. 26–35)**:
+  - **Geometry**: Circle centered at ``A``, inscribed equilateral triangle ``BCD`` (dashed edges ``BC``, ``CD``, ``DB``), inscribed regular pentagon ``BIFHK`` (solid edges ``BI``, ``IF``, ``FH``, ``HK``, ``KB``, sharing vertex ``B``), vertical dashed diameter ``BG`` passing through ``A``, ``E`` (midpoint of ``CD``), and ``N`` (midpoint of ``FH``), perpendicular ``FL`` from ``F`` to ``CD`` at ``L``, and 15-gon side chord ``CF``.
+  - **Printed labels**: Exterior around circumference clockwise from top: ``B``, ``K``, ``D``, ``H``, ``G``, ``F``, ``C``, ``M`` (printed on arc ``IC``; Kepler's marginal note on p. 32 instructs moving ``M`` to the midpoint between ``I`` and ``C``), ``I``. Interior labels: ``A`` (center on ``BG``), ``E`` (intersection of ``BG`` and ``CD``), ``N`` (intersection of ``BG`` and ``FH``), ``L`` (foot of perpendicular from ``F`` to ``CD``).
+  - **Status**: Unextracted 1619 woodcut (no ``0049.g1.png`` / ``0049.json`` manifest yet).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary & Typography**:
+  - ``.. unit-break:: harmonices_mundi/liber_i/prop_44`` splits the folio cleanly between ``prop_43`` and ``prop_44``.
+  - ``XLIV. Propositio.`` opens with drop-cap ``P`` + ``EnteKædecagoni`` → ``Pentekaedecagoni``; enunciation in Roman, demonstration in italic.
+- **1619 Print Readings & Faint Type**:
+  - Line 1 catches ``5. ad`` from folio ``0048`` as spelled-out ``quinque ad duas``.
+  - Line 12 has faintly inked ``o`` and ``n`` in ``Apotomen quartam`` (visually resembling ``Apot me``); transcribed ``Apotomen``.
+  - Line 38 has faintly inked ``e`` in ``per centrum A``; transcribed ``per``.
+- **Expanded Abbreviations & Regularizations**:
+  - ``eoq;`` → ``eoque`` (ll. 14, 15).
+  - Long ``ſ`` → ``s``, ``æ`` → ``ae``, Latin diacritics stripped (``adeò``, ``verò``, ``quartâ``, ``quàm``, ``Apotomâ``, ``cùm``, ``certè``, ``priùs``, ``planè``, ``Quantò``, ``à``, ``ergò``, ``secundùm``, ``Ergò``, ``Cùm``, ``proptereà``, ``quòd``, ``Potentiâ``).
+- **Cross-Folio Hyphenation**: Ends mid-word in italic ``*Sed EN est residuum hu-*`` (catchword ``jus no-``), joining ``*jus novae...*`` at the top of ``0050.rst`` as ``*Sed EN est residuum hujus novae...*``.

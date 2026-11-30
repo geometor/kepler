@@ -1,0 +1,24 @@
+:folio: 0232
+:page: 142
+:signature: S3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 142)
+:language: la
+:kind: body
+:status: ok
+
+*Haec igitur in contrarium nostrae propositioni allata, sunt nobis dissolvenda; eademque opera, veris argumentis roborandus ordo proprietatum, Congruentiae & Scibilitatis.*
+
+*Primum igitur etsi verum est, de figura centrali formari per duorum Planetarum radios unum angulum; non tamen inde sequitur, ut mens percipiens quantitatem anguli, percipiat naturae ordine prius, figurae, cujus futurus est angulus, Congruentiam. Causa patet, quia Congruentia in quantum est unius anguli, ejusque aequalium aliquot, in unum locum planum, nimis est generalis: sunt enim infinitae angulorum sic congruentium formae, tanto semper plures numero, quanto singuli sunt minores. Non est igitur haec illa Congruentia, de qua nos disputamus libro II. quae angulis non seorsim accidit, sed figuris integris, propter angulos, nec figuris singulis, sed pluribus inter se junctis.*
+
+*Itaque non tantum dissolvitur sed etiam retorquetur objectio; quod enim illa de Circumferentiali usurpaverat, possumus nos aequo jure de Centrali usurpare, Congruentiam, quae nobis hic est proposita, in ea posteriorem esse Scibilitate, quare potiores esse oportere hujus quam illius partes, concessu quidem adversarii. Prius enim figuram oportet fieri, quam tota congruere possit. Jam vero nisi latus figurae scibile sit, figura fieri non potest. Nam etsi verum est, dato uno figurae angulo, quem radii duorum planetarum formant in centro, dari numerum omnium, & per illos, figurae totius aptitudinem ad congruendum, nec in hanc demonstrationem ingredi lateris naturam: at non datur ille unus figurae angulus, id est, non agnoscitur pro angulo figurae congruae, nisi per latus scibile. Prius ergo (ordine naturae) Anima scit latus, quam agnoscat, sibi dari angulum congruum.*
+
+*Quod si comparemus hic figuram utramque, minus equidem datur latus vel area figurae centralis, ipso radiationis actu, quam latus figurae circumferentialis: hoc enim semper determinant radii ipsi, illa non semper, sed in quibusdam tantum figuris; ut in Trigono, quia latera circumferentialis* [#f_0232_m1]_ *anguli singula, subtendunt arcum aequalem intercepto. Remotior igitur est figura centralis ab actu sciendi, quam circumferentialis; remotior igitur etiam Congruentiae notificatio: objectio vero nitebatur contrario, quasi Congruentia Centralis esset propior notitiae, quam Congruentia Circumferentialis.*
+
+*Amplius, si anguli quantitas percipitur, quare percipietur, nisi mensura sua, id est, arcu circuli illius, qui ex anguli propositi puncto, quod terra est, describitur? non vero primo circuli illius, qui figurae centrali circumscribitur, per terram transiens. Quare in perceptione quantitatis anguli de figura centrali, oportet ut Anima potentiam illam exserat, qua circulus est, non illam, qua exile punctum est, ad quod pertingit angulus. Atqui eodem typo circularis suae essentiae percipit etiam circumferentialis figurae latus, ejusque arcum, idque primo: postea demum, duplicato hoc arcu, emergit etiam arcus circuli minoris, qui figurae centrali circumscribitur, per prioris centrum ductus; qui arcus servit inscriptioni centralis figurae in circulum. Nam ordo qui est in ratiocinatione, idem etiam in instinctu est. Rursum igitur demonstratur via ad perceptionem figurae centralis, longior, & sic etiam ad ejus Congruentiam. Quare seipsam evertit objectio, quae praepollentiam collocabat in perceptione priori.*
+
+*Ad rationes pro altero membro sic respondendum: vere quidem etiam in circumferentiali figura priorem esse Scibilitatem lateris, Congruentia figurae totius, ob argumenta dicta, quae hic etiam valent. At non sequitur, ut ex duabus re-*
+
+.. [#f_0232_m1] *Marginalis (1619, p. 142)*: Fol. 136. / Figura IV. / Figura III. (cued by an inline asterisk ``*`` after ``circumferentialis``).

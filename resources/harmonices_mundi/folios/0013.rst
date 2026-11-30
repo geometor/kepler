@@ -1,0 +1,19 @@
+:folio: 0013
+:page: [ded. 1]
+:signature: \*2r
+:book: Harmonices Mundi
+:section: 00_dedicatio
+:unit: harmonices_mundi/dedicatio
+:title: Dedicatio — To King James I of Great Britain (fol. 0013)
+:language: la
+:kind: frontmatter
+:status: ok
+
+AD Serenissimum & Potentissimum Principem & Dominum D. IACOBUM
+==============================================================
+
+AD Serenissimum & Potentissimum Principem & Dominum D. IACOBUM, Magnae Britanniae, Franciae, Hiberniae Regem, Fidei Defensorem, &c. *Dominum meum Clementissimum.*
+
+CUR hos ego libros Harmonices inter homines vulgandos, ex Imperatoris Augustissimi, Domini mei aula, ex eius Regnis & Provinciis haereditariis Austriacis, ex ipsa denique Germania, trans mare ablegarem, tuoque, Rex Inclyte, conspectui serenissimo sisterem: causas habui partim praesentes, partim antiquas.
+
+Primum enim hoc non alienum a meo munere putavi; ut quia Caesaris in re Mathematica stipendia mereo, demonstrarem igitur etiam exteris, quantam gereret providentiam, Princeps Reip. Christianae, divinissimorum studiorum: ut intelligeretur ex cursu non interturbato Pacis ornamentorum per has provincias, famam intestini belli sinistram, cum ipsa re proculdubio brevi extinctum iri: Dissonantiamque hanc paulo duriorem, ut in Pathetica Melodia, iam iamque in sua-

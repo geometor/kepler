@@ -1,0 +1,33 @@
+:folio: 0229
+:page: 139
+:signature: S2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 139)
+:language: la
+:kind: body
+:status: ok
+
+*opus, quod habet Ideam operum sensilium. Par igitur est credi, facultates has animales Congruentia potius, quam Scibilitate figurarum moveri afficique.*
+
+Opponebantur Congruitas & Scientia, in eodem genere Configurationum. Jam opponentur figurae duae inter se, primum causa solius Congruentiae, postea causa Configurationum.
+
+**Propositio V.**
+
+Congruentia est proprietas magis figurae Circumferentialis, quam Centralis.
+
+*Habet enim potiorem locum in illa figura, quae potest fieri tota, ratione loci a quo denominatur; quia congruentia est figurarum totarum, ut ex libro II. apparet. At de Centrali non plus uno angulo in centro stare potest, per def. 1. In circumferentia vero potest esse tota Circumferentialis: ergo.*
+
+**Propositio VI.**
+
+Ex duabus figuris, quas sibi vindicat Aspectus quisque, potior est Circumferentialis Centrali.
+
+*Est enim Congruentia potior in hoc negotio Scibilitate, per IV. At illa potior est in figura circumferentiali, per V. Quare in quo id quod praepollet, plus inest, id ipsum etiam praepollere facit, circumferentialem scilicet figuram.* [#f_0229_m1]_
+
+*Idem etiam sic probatur ex intimis Animae proprietatibus, Cap. III. tactis. Cum enim Anima sit, quae Configurationum Harmoniis suum conciliat Esse formale; certe quo discrimine anima vel circulus est, vel punctum, centrum circuli; eodem discrimine etiam familiares illi erunt figurae, Circumferentialis, & Centralis.*
+
+*Etsi vero omnis Anima circuli quandam Ideam gerit, abstracti quidem illius non tantum a materia, sed etiam a magnitudine quodammodo, ut dictum Cap. III. eoque circulus & centrum hic fere coincidunt, ipsaque vel circulus potentialis, vel punctum plagis distinctum, & sic quodammodo qualitativum dici potest:* [#f_0229_m2]_ *tamen discrimen hoc videtur observandum, quod aliae facultates animae potius ut circulus considerandae sunt, aliae potius ut punctum. Quemadmodum enim circulus sine centro cogitari nequit, omne*
+
+.. [#f_0229_m1] *Marginalis (1619, p. 139)*: Figura IX.
+.. [#f_0229_m2] *Marginalis (1619, p. 139)*: Figura X.

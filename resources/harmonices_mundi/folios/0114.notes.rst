@@ -1,0 +1,36 @@
+Folio 0114 (Liber III, Page 24, Sig. C4v) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0113.rst``): Liber III, Page 23 (sig. ``C4r``, catchword ``PROP.``), closing with **PROPOSITIO XII.**
+- **Current Folio** (``0114.rst``): Liber III, Page 24 (running header ``24   De Proportionibus``, unsigned verso ``C4v``, catchword ``5. ad``). Presents **PROPOSITIO XIII.** (1:5:6, quintuple ratio), **PROPOSITIO XIV.** (2:3:5, sesquialtera ratio), and opens **PROPOSITIO XV.** (3:5:8, superbipartiens tertias), each accompanied by left-inset musical staves and vertical proportional string lines.
+- **Following Folio** (``0115.rst``): Liber III, Page 25 (sig. ``D1r``) — opens ``*5. ad totius 8...*`` (completing **PROPOSITIO XV.**).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Inset Musical Staves & Monochord String Diagrams** (along the left side of the page, not extracted into ``0114.json``):
+  - **Prop. XIII (1:5:6)**: Double staff with C/G-clef + bass F-clef, flat (``b``) signatures, and notes labeled ``1.``, ``5.``, ``6.``; vertical divided string lines at far left (``6`` vs. ``1`` + ``5``).
+  - **Prop. XIV (2:3:5)**: Double staff with ladder C-clef + bass F-clef and notes labeled ``2.``, ``3.``, and lowest note (``5``); vertical divided string lines at far left (``5`` vs. ``2`` + ``3``).
+  - **Prop. XV (3:5:8, partial)**: Vertical divided string lines begin at bottom left beside Prop. XV (continued on ``0115.rst``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Key 1619 Paragraphing Restored Against Secondary Transcripts**:
+  - Prop. XIII proof runs as a single undivided italic paragraph in 1619 (no paragraph break before ``Et quia Residuum 5.`` as inserted in ``cap_02/la.rst``).
+  - Prop. XIV proof runs as a single undivided italic paragraph in 1619 (``cap_02/la.rst`` erroneously split the paragraph mid-sentence at the end of the inset wrap before ``vel cum consoni``).
+- **Half-Fraction Notation (``∫`` = *semis*)**:
+  - Prop. XIII proof prints ``1 ∫.`` using the long-s *semis* symbol; normalized to ``1 1/2.``.
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``iḡr`` -> ``igitur``, ``ejuſq;`` -> ``eiusque``, ``Deniq;`` -> ``Denique``, ``p̄`` -> ``per``, ``ſc.`` -> ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``hujus`` -> ``huius``, ``alicujus`` -> ``alicuius``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary**: Opens **PROPOSITIO XIII.** cleanly and ends mid-sentence ``Denique quia Residuum*`` (catchword ``5. ad``), continuing the italicized proof of Prop. XV on ``0115.rst``.

@@ -1,0 +1,35 @@
+Folio 0185 (Page 95, Sig. M4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0184.rst``): Page 94 (sig. ``M3v``, catchword ``qui ve``) — ends mid-sentence ``qui Principem Civitatis,``.
+- **Current Folio** (``0185.rst``): Page 95 (running header ``HARMONICIS LIB. III.   95``, right margin ``POLITICA.``, unsigned fourth recto ``M4r``, catchword ``mes,``). Completes Section **XIII.** on homicide penalties and the public good (*salus Reip.* compared to the sweet four-voice harmony ``15 : 20 : 24 : 30``, whose differences ``5, 4, 6`` are neither arithmetic nor geometric), then presents Section **XIV.** (*Aestimatio mulctae* — adjusting ancient monetary fines to present wealth) and opens Section **XV.** (*Poena furti* — Bodin's critique of blanket hanging for theft). Ends mid-word ``quos occasio, fa-``.
+- **Following Folio** (``0186.rst``): Page 96 (sig. ``M4v``) — opens ``mes, liberorum studium,`` (healing ``fa-`` + ``mes,`` -> ``fames,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 25–26 (anchored at ``interpretatione ;`` via ``[#f_aestimatio_mulctae]_``): ``Æſtimatio mulctæ.`` -> ``Aestimatio mulctae.``
+- Right margin, beside line 36 (anchored at ``suspendio punit,`` via ``[#f_poena_furti]_``): ``Pœna furti.`` -> ``Poena furti.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**:
+  - Line 45 breaks ``fames`` across the page boundary as ``quos occasio, fa-`` (catchword ``mes,``); preserved as ``fa-`` so ``folio_assemble.py`` heals ``fa-`` + ``mes,`` into ``fames,``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``Neq;`` / ``neq;`` -> ``Neque`` / ``neque`` (lines 11, 29).
+  - ``augeãtur`` -> ``augeantur`` (line 37), ``fuerũt`` -> ``fuerunt`` (line 38), ``puniãtur`` -> ``puniantur`` (line 38).
+  - Standard abbreviations ``reip.`` (line 12) and ``Reip.`` (line 18) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` and e-caudata ``ę`` (`quę`, line 12) -> ``ae``/``oe``, ``Vt`` -> ``Ut`` (line 17).
+  - ``injuriæ`` -> ``iniuriae``, ``judicis`` / ``judex`` / ``judices`` / ``judicij`` -> ``iudicis`` / ``iudex`` / ``iudices`` / ``iudicii``, ``jubeatur`` -> ``iubeatur``, ``jam`` -> ``iam``, ``plebejos`` -> ``plebeios`` (note ``homicidii``, ``sicarii``, ``circumstantiis``, and ``eiusdem`` are already printed with ``i``/``ii``).
+  - Preserved Kepler's spellings ``Inprimis`` (line 7), ``mulctis`` (line 26) vs. ``multae`` (line 27, without ``c``), and two-word spacing ``qui ve`` (line 1) and ``de est`` (line 44).
+  - Latin diacritics stripped (``è``, ``quàm``, ``quòd``, ``prætereà``, ``malitiosâ``, ``à``).

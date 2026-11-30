@@ -1,0 +1,57 @@
+:folio: 0073
+:page: 57
+:signature: G4r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_21
+:title: Liber II Prop. XXI, Ax. XXII, Prop. XXIII–XXV (p. 57)
+:language: la
+:kind: body
+:status: ok
+
+**XXI. PROPOSITIO.**
+
+Quatuor vel plurium specierum figurae planae, non congruunt angulis singulis ad implendum locum solidum.
+
+*Minimi enim anguli quatuor sunt hi, Trigonicus, Tetragonicus, Pentagonicus, Hexagonicus. At horum primus & ultimus aequant duos rectos, secundus est rectus, Tertius vero superat rectum una parte quinta unius recti. Sunt igitur juncti majores quatuor rectis: quare per XVI, non congruunt. Multo magis igitur superabuntur quatuor recti a majoribus angulis.*
+
+.. unit-break:: harmonices_mundi/liber_ii/axioma_22
+
+**XXII. AXIOMA.**
+
+Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_23
+
+**XXIII. PROPOSITIO.**
+
+Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coeuntes, non formant regulare aliquod solidum.
+
+*Nam per XVIII, anguli solidi fiunt difformes, contra def. a V in X.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_24
+
+**XXIV. PROPOSITIO.**
+
+Tres anguli plani, trium distinctarum specie figurarum, unius imparilaterae, coeuntes, non absolvunt figuram solidam perfectam.
+
+*Rursum enim per XVII. solidi fiunt diversiformes, quod est contra definitiones.*
+
+.. unit-break:: harmonices_mundi/liber_ii/prop_25
+
+**XXV. PROPOSITIO.**
+
+Congruentiae Figurarum planarum ad solidam figuram formandam, perfectissimae & regulares, sunt quinque.
+
+*Est scholion ad ultimam ultimi* :person:`Euclidis <euclid>`. *Nam per XV hujus, incipimus a ternis angulis, & per XVI. desinimus in senis Trigonicis, in quaternis Tetragonicis, & in ternis Hexagonicis, quia per XVII.* [#f_p57_xvii]_ *hi aequant 4 rectos.*
+
+*Tres igitur Trigoni, singulis angulis congruentes, minus quam 4, id est, duos angulos planos rectos efficiunt; coaptatis igitur tribus trigonis, hiatus impletur quarto Trigono. Hinc Tetrahedron, vel Pyramis.* [#f_p57_num2]_
+
+*Quatuor Trigoni, singulis angulis congruentes, efficiunt 8 tertias, quod minus est quam 12 tertiae, seu 4 recti; fitque junctis trigonorum lateribus Pyramis, basi quadrilatera hiante: cui ex adverso alia talis Pyramis simili hiatu congruit, ad figuram undique claudendam. Hinc Octaëdron.* [#f_p57_oo]_
+
+*Quinque Trigoni, singulis angulis congruentes, efficiunt 10 tertias, quod est minus quam 12 tertiae, fitque aptatis denis & denis lateribus ad angulum communem, Pyramis basi quinquelatera, cujus anguli ad basin, ut & ipsi fiant quinqueplani,* [#f_p57_pp]_ *oportet binis in ea basi planis, alios ternos angulos planos, & sic decem illis alios quindecim congruere, totidemque porrigi altrorsum: quae summa triginta planorum, est decem Trigonorum; ex quibus in medio Zona vel co-*
+
+.. [#f_p57_xvii] *Erratum 1619 (p. 57)*: Editio princeps imprimit ``per XVII.`` pro ``per XVIII.`` (quae de senis Trigonicis, quaternis Tetragonicis, et ternis Hexagonicis agit).
+.. [#f_p57_num2] *Marginalis (1619, p. 57)*: Num: 2. fig. sequentis.
+.. [#f_p57_oo] *Marginalis (1619, p. 57)*: Oo. & Nu. 5. fol. seq.
+.. [#f_p57_pp] *Marginalis (1619, p. 57)*: Pp. & nu: 4. fol. seq.

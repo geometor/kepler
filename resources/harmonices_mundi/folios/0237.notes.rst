@@ -1,0 +1,39 @@
+Folio 0237 (Page 147, Sig. T2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0236.rst``): Page 146 (sig. ``T1v``, catchword ``Propo-``) — concludes **Propositio XII**.
+- **Current Folio** (``0237.rst``): Page 147 (running header ``HARMONICIS LIB. IV.   147``, printed signature ``T 2`` = ``T2r``, catchword ``osten-``). States **Propositio XIII** (fourth degree of efficacy: Quintilis, Biquintilis, and Quincunx) and sets forth its italicized proof beside three stacked aspect woodcuts, contrasting the solid congruence of the Pentagon and Pentagram with the infinite planar continuability of the Dodecagram, and evaluating central-figure side knowability. Ends mid-sentence ``praecipuas esse partes Congruentiae, ut``.
+- **Following Folio** (``0238.rst``): Page 148 (sig. ``T2v``) — opens ``*ostendimus pr. IV. majus igitur est...*``, completing **Propositio XIII** and introducing **Propositio XIV**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right, beside line 1: chapter rubric ``CAP. V.`` (not anchored as footnote).
+- No body marginalia or marginal aspect glyphs on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initial ``Q``**: Two-line roman capital ``Q`` + small capital ``U`` (``QUartus``) opening **Propositio XIII**.
+- **Three Unextracted Woodcut Diagrams (Propositio XIII)**: Stacked vertically along the left column, none extracted into ``0237.json`` (documented here without embedding non-existent graphic files):
+  1. **Upper woodcut** (reusing Figura IX): Circle with inscribed regular pentagon (circumferential), small central decagram (10-pointed star, central), and two exterior 6-rayed stars at 72° (Quintilis).
+  2. **Middle woodcut** (reusing Figura XI): Circle with inscribed regular pentagram (circumferential), small central decagon (central), and two exterior 6-rayed stars at 144° (Biquintilis).
+  3. **Lower woodcut** (reusing Figura VIII): Circle with inscribed regular dodecagram / 12-pointed star (circumferential), tiny heavily inked central dodecagon (central), and two exterior stars at 150° (Quincunx).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 17 prints a semicolon ``congruentiâ planâ; quam habet`` (vs. comma in secondary editions); preserved verbatim.
+  - Line 30 prints ``in classe sequenti; Nam libro I.`` (semicolon before capitalized ``Nam``).
+  - Line 39 prints ``mißâ`` with eszett ligature ``ß`` -> ``missa``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - Nasal macron: ``totarū`` -> ``totarum`` (line 5).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap ``QUartus`` -> ``Quartus``.
+  - Initial italic ``v`` -> ``u``: ``vt`` -> ``ut`` (line 45).
+  - Long-s ``ſ`` -> ``s``, eszett ``ß`` -> ``ss``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``mutuò``, ``quòd``, ``penè``, ``congruentiâ``, ``planâ``, ``cùm``, ``longè``, ``mixturâ``, ``hîc``, ``potissimùm``, ``causâ``, ``verò``, ``mißâ``, ``figurâ``, ``potiùs``, ``quàm``) normalized.
+- **Cross-Folio Boundary**: Ends mid-sentence ``*...praecipuas esse partes Congruentiae, ut*`` (catchword ``osten-``), continuing cleanly onto ``0238.rst``.

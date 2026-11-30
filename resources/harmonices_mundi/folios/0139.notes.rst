@@ -1,0 +1,36 @@
+Folio 0139 (Page 49, Sig. G1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0138.rst``): Page 48 (sig. ``F4v``) — introduces Vincenzo Galilei's 18:17 lute-fretting division on ``100000``, ending mid-sentence ``Haec`` (catchword ``tamen``).
+- **Current Folio** (``0139.rst``): Page 49 (running header ``HARMONICIS LIB. III.   49``, shoulder heading ``CAP. VIII.``, printed signature ``G`` [``G1r``], catchword ``itemq;``). Explains why lute string elasticity and plucking dynamics mask small tuning errors, tabulates Vincenzo Galilei's 13 fretting numbers alongside Kepler's exact just-intonation ratios (*Ratio Galilaei* vs. *Vera ratio hactenus demonstrata*), and constructs an ingenious symmetry-and-unison experimental proof demonstrating that the ear sharpened by Reason confirms exact ``100000:50000`` (``2:1``) and ``100000:66667`` (``3:2``) against ``50363`` and ``67025``.
+- **Following Folio** (``0140.rst``): Page 50 (misprinted ``47``, sig. ``G1v``) — continues mid-sentence ``itemque 1. ad 3. sequitur...`` (following ``Harmoniae 2. ad 3.``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): ``CAP. VIII.``
+- No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **Left-Side Comparative Numerical Table** (beside the upper prose block, flanked vertically by ``Numerorum formâ eâdem expreſſa.``): 13 rows (*G.* through *g.*, using German blackletter ``h.`` in row 5) comparing ``Ratio Gallilæi.`` against ``Vera ratio hactenus de monſtrata``; transcribed in full as a structured RST table in ``0139.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Numerical Misprints Preserved & Annotated**:
+  - Table row ``h.`` prints ``39562.`` for ``79562.`` (``84242 × 17/18 = 79561.89``); preserved verbatim and annotated via ``[#f_0139_39562]_``.
+  - Table row ``c.`` prints ``75242.`` for ``75142.`` (``79562 × 17/18 = 75141.89``; confirmed by the next row ``70967 ≈ 75142 × 17/18``); preserved verbatim and annotated via ``[#f_0139_75242]_``.
+- **Emended 1619 Printer's Typos**:
+  - Table column 1 header prints ``Ratio Gal-lilæi.`` (doubled ``l``); normalized to ``Ratio Galilaei.``.
+  - Table column 2 header prints ``hactenus de / monſtrata`` (missing hyphen at line break); normalized to ``hactenus demonstrata``.
+- **Layout Adaptation for Clean Cross-Folio Assembly**: In the 1619 print, the comparative table floats to the left of the opening prose from ``tamen mechanica`` through ``ut ego affirmo.``, where ``At si auditus`` continues inline after ``pro scientia Musici.``. Here ``tamen mechanica ... pro scientia Musici.`` is placed first so ``folio_assemble.py`` cleanly joins ``Haec`` (end of ``0138.rst``) with ``tamen``, followed immediately by the table and then ``At si auditus...``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``utcunq;`` -> ``utcunque``, ``earū`` -> ``earum``, ``anguſtū`` -> ``angustum``, ``inq;`` -> ``inque``, ``eandē`` -> ``eandem``, ``etiā`` -> ``etiam``, ``neq;`` -> ``neque``, ``duplū`` -> ``duplum``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``proptereà``, ``quòd``, ``juxtà``, ``quodammodò``, ``cùm``, ``à``, ``chordâ``, ``formâ``, ``eâdem``, ``ſanè``, ``quomodò``, ``omninò``, ``ergò``, ``aliâ``, ``quàm``, ``Harmoniâ``, ``primò``, ``verè``, ``exactè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``tamen mechanica`` (continuing ``Haec`` from ``0138.rst``) and ends mid-sentence at the numeral period ``Harmoniae 2. ad 3.`` (catchword ``itemq;``), continuing directly with ``itemque 1. ad 3.`` on ``0140.rst``.

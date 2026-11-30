@@ -205,6 +205,9 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
             "sec_03",
             "sec_04",
         ),
+        docsrc_dir / "harmonices_mundi": (
+            "dedicatio",
+        ),
         docsrc_dir / "harmonices_mundi" / "liber_i": (
             "prooemium",
             "def_01",
@@ -217,8 +220,14 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
             "prop_23",
             "prop_24",
             "def_25",
+            "def_26",
+            "prop_27",
+            "prop_28",
             "prop_29",
-            "prop_45",
+            *(f"prop_{i:02d}" for i in range(30, 48)),
+            "cor_48",
+            "prop_49",
+            "comparatio_50",
         ),
         docsrc_dir / "harmonices_mundi" / "liber_ii": (
             "definitiones",
@@ -232,6 +241,8 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
             "prop_26",
             "prop_27",
             "prop_28",
+            "consectarium_29",
+            "consectarium_30",
         ),
         docsrc_dir / "harmonices_mundi" / "liber_iii": (
             "prooemium",
@@ -242,8 +253,12 @@ def test_bilingual_codex_tracks_and_picture_directives() -> None:
             *(f"cap_{i:02d}" for i in range(1, 8)),
         ),
         docsrc_dir / "harmonices_mundi" / "liber_v": (
+            "prooemium",
+            "cap_01",
+            "cap_02",
             "cap_03_prop_08",
-            *(f"cap_{i:02d}" for i in range(4, 10)),
+            *(f"cap_{i:02d}" for i in range(4, 11)),
+            "appendix",
         ),
         docsrc_dir: (
             "epistola_1597",

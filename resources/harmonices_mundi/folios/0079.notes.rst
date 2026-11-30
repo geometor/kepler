@@ -1,0 +1,26 @@
+Folio 0079 (Tab. Bb–Ll, Copperplate III) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0078.rst``): Copperplate II (``Y``, ``Z``, ``Aa``).
+- **Current Folio** (``0079.rst``): Unnumbered, unsigned engraved copperplate leaf (*Tabula aenea III*, designated for ``fol. 54``, bound in the scanned copy after ``0078``). Contains ten engraved planar-tiling diagrams bearing double-letter labels ``Bb`` through ``Ll``: the decagonal star tiling ``Bb`` (closing Prop. XIX, p. 55) and the three-species planar tilings of Prop. XX Cases 1–3 (``Cc``, ``Dd``, ``Ee``, ``Ff``, ``Gg``, ``Hh``, ``Ii``, ``Kk``, ``Ll``).
+- **Following Folio** (``0080.png``): Blank verso separating Copperplate III from Copperplate IV (``0081.rst``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- None (engraved copperplate sheet bearing only the engraved figure labels ``Bb``, ``Cc``, ``Dd``, ``Ee``, ``Ff``, ``Gg``, ``Hh``, ``Ii``, ``Kk``, and ``Ll``).
+
+Graphics & Calibration
+----------------------
+
+- **Plate Manifest** (``0079.json``): Extracted plate ``0079.g1.png`` paired with calibrated ``.euclid-graphic`` vectorization ``0079.g1.svg``, embedded via ``.. container:: kepler-plate-pair``. (Note: the existing ``0079.json`` caption summarizes the range as ``Cc–Pp``; visual verification of ``0079.png`` confirms the actual engraved figures are ``Bb``–``Ll``, while ``Mm``–``Pp`` appear on ``0081.png``.)
+- **Assigned Unit**: Routed to ``harmonices_mundi/liber_ii/prop_20`` in ``structure_map.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Engraved Labels Verified**: All ten double-letter engraved labels ``Bb``, ``Cc``, ``Dd``, ``Ee``, ``Ff``, ``Gg``, ``Hh``, ``Ii``, ``Kk``, ``Ll`` visually verified directly on ``0079.png`` (note ``Hh`` is nested inside the central dodecagonal star cavity of ``Ee``).
+- **Editorial Key**: Concise Latin index lines map each engraved label to its exact proposition and case in *Harmonices Mundi* Liber II (pp. 55–56).

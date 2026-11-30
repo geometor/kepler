@@ -1,0 +1,30 @@
+Folio 0169 (Page 79, Sig. K4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0168.rst``): Page 78 (sig. ``K3v``, catchword ``E contra-``) — introduces section ``IX.`` and the pure consonances of Modes I, VII, and VIII on *G*.
+- **Current Folio** (``0169.rst``): Page 79 (running header ``HARMONICIS LIB. III.   79``, right-margin running chapter mark ``CAP: XV:``, unsigned recto ``K4r``, catchword ``Et``). Contrasts the adulterine consonances of Modes V–VI (abundant fourth evoking devotion, admiration, hope) and Modes III–IV (inverted fourth plus fermentation intensifying grief), proposes Species ``III`` on *A* for bittersweet joy (*jucundae tristitiae*), correlates the three positions of the *Diatessaron* (lowest, highest like the ancient ``Νόμος ὄρθιος``, and middle) with humility, elevation, and moderation, and in section ``X.`` maps specific emotions across all eight Ecclesiastical Modes.
+- **Following Folio** (``0170.rst``): Page 80 (sig. ``K4v``) — opens ``Et jam tempus est,``, closing **Caput XV** and opening **Caput XVI** (*Quid sit Cantus per Harmoniam, seu figuratus.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 1: ``CAP: XV:`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``augetq;`` -> ``augetque``, ``eòq;`` -> ``eoque``, ``Tonorū`` -> ``Tonorum``, ``deniq;`` -> ``denique``, ``redactū`` -> ``redactum``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``conſonantijs`` -> ``consonantiis``, ``ſemitonij`` -> ``semitonii``, ``ij`` -> ``ii``, ``Deſiderijs`` -> ``Desideriis``, ``Conſonantijs`` -> ``Consonantiis``, ``ijs`` -> ``iis``); Latin grave/circumflex diacritics stripped (``infrà``, ``quàm``, ``verò``, ``Quòd``, ``cùm``, ``Cùm``, ``potiſſimùm``, ``eòq;``, ``cauſa eâdem``, ``ſuprà``, ``ſuperiùs``, ``frequentiùs``, ``Crebrò``, ``certè``, ``ſanè``, ``ſecundùm``).
+  - Preserved Keplerian spellings ``mollicie``, ``lacrumas``, and Greek-inflected genitive plural ``sceletôn`` verbatim; normalized spacing glitches ``Tetra chordi`` -> ``Tetrachordi`` and ``A nimi`` -> ``Animi``.
+  - Polytonic Greek ``ὄρθιον``, ``τονὴ & πεττεία``, and ``Νόμος ὄρθιος`` (printed with ``ος`` ligatures) preserved verbatim.
+- **Cross-Folio Boundary**: Opens cleanly with ``E contrario,`` and closes cleanly at the end of section ``X.`` (``dolorem magnum, &c.``, catchword ``Et`` leading into ``Et jam tempus est,`` on ``0170.rst``).

@@ -1,0 +1,33 @@
+Folio 0117 (Liber III, Page 27, Sig. D2r) — Transcription & Diplomatic Notes
+============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0116.rst``): Liber III, Page 26 (sig. ``D1v``, catchword ``pra pro``), ending mid-word ``unitas scilicet su-`` in *Corollaria* II.
+- **Current Folio** (``0117.rst``): Liber III, Page 27 (running header ``HARMONICIS LIB. III.   27``, signed ``D 2``, catchword ``fidem``). Completes *Corollaria* II (together with its right-inset branching Stern–Brocot-like fraction tree terminating at the non-constructible sums ``7, 11, 9, 7, 7, 11, 13``), then relates Kepler's personal discovery history from *Mysterium Cosmographicum* Cap. XII (1596) through his receipt of :person:`Ptolemy <ptolemy>`'s *Harmonics* and Porphyry's commentary in manuscript from Bavarian Chancellor Johann Georg Herwart von Hohenburg, explains his four chief theoretical hurdles (including adding Prop. V last of all when preparing the fair copy), and begins defending the testimony of the ear.
+- **Following Folio** (``0118.rst``): Liber III, Page 28 (sig. ``D2v``) — opens ``fidem auribus derogare...`` (completing ``contra Sophistarum obtrectationes,``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside paragraph 1 lines 4–7 (anchored at ``ex penitissimis Geometriae fontibus erui.`` via ``[#f_0117_m1]_``): ``Cauſæ ſepte-narij hujus ſucceſſivè inventæ.`` -> ``Causae septenarii huius successive inventae.``
+- Right margin, beside paragraph 1 lines 17–20 (anchored at ``expositione Porphyrii,`` via ``[#f_0117_m2]_``): ``Ignoratæ a Ptolemæo & Porphy-rio.`` -> ``Ignoratae a Ptolemaeo & Porphyrio.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Inset Fraction-Propagation Tree** (top right, labeled ``CAp. II.``, anchored via ``[#f_0117_arbor]_``, not extracted into ``0117.json``): Binary branching brace tree starting from ``1/1`` -> upper ``1/2`` and lower ``1/2 Idem.``, with upper ``1/2`` generating the seven harmonic section denominators:
+  - ``1/3`` -> ``1/4`` -> ``1/5`` -> ``1/6`` (sum ``7``) and ``5/6`` (sum ``11``); and ``4/5`` (sum ``9``)
+  - ``1/3`` -> ``3/4`` (sum ``7``)
+  - ``2/3`` -> ``2/5`` (sum ``7``) and ``3/5`` -> ``3/8`` (sum ``11``) and ``5/8`` (sum ``13``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Word Join (Start)**: Opens mid-word ``pra pro numeratore``, completing ``unitas scilicet su-`` from ``0116.rst`` as ``supra``.
+- **Expanded Renaissance Contractions & Typography (1619 Print)**:
+  - ``uterq;`` -> ``uterque``, ``utriufq;`` -> ``utriusque``, ``utrinq;`` -> ``utrinque``, ``eouſq;`` -> ``eousque``, ``ſectionib9`` -> ``sectionibus`` (``-us`` ligature), ``quinq;`` -> ``quinque``, ``adeóq;`` -> ``adeoque``, ``Numeriq;`` -> ``Numerique``, ``eóq;`` -> ``eoque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``majores`` -> ``maiores``, ``hujus`` -> ``huius``, ``Porphyrij`` -> ``Porphyrii``, ``Jo: Geörgij Heervvardi Cancellarij Bavarici`` -> ``Io: Georgii Heervvardi Cancellarii Bavarici`` [retaining ``vv`` and ``Io:``], ``ijs`` -> ``iis``, ``ſeptenarij`` -> ``septenarii``, ``cujus`` -> ``cuius``, ``jam`` -> ``iam``, ``Myſterij`` -> ``Mysterii``), ``ſ`` -> ``s``, ``æ`` -> ``ae``, and grave/circumflex diacritics stripped.
+- **Cross-Folio Boundary (End)**: Ends mid-sentence ``contra Sophistarum obtrectationes,`` (catchword ``fidem``), continuing directly onto ``0118.rst``.

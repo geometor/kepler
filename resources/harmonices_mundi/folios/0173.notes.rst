@@ -1,0 +1,44 @@
+Folio 0173 (Page 83, Sig. L2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0172.rst``): Page 82 (sig. ``L1v``, catchword ``Artu-``) — ends mid-sentence ``de quibus vide``.
+- **Current Folio** (``0173.rst``): Page 83 (running header ``HARMONICIS LIB. III.   83``, right margin ``CAP. XVI.``, printed signature ``L 2`` = ``L2r``, catchword ``jores``). Completes the reference to Artusi on harsh dissonances, then explains **syncopation** and **cadences** (*Cadentiae*) as the third law of dissonance, describes passing-tone dissonances (*Dissonantiae vulgares*) with a two-staff musical illustration (*Alternatio consonantiarum*), and opens Section **III.** analogizing harmonic progression from imperfect concordances/dissonances toward perfect consonances to simple melodic motion from the root. Ends mid-word ``tendit ad ma-``.
+- **Following Folio** (``0174.rst``): Page 84 (sig. ``L2v``) — opens ``iores & perfectas consonantias`` (healing ``ma-`` + ``iores`` -> ``maiores``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 5 (anchored at ``Syncopae`` via ``[#f_syncopatio]_``): ``Syncopatio``
+- Right margin, beside line 21 (anchored at ``Cadentiarum,`` via ``[#f_cadentiae]_``): ``Cadentiæ.`` -> ``Cadentiae.``
+- Right margin, beside lines 28–30 (anchored at ``dissonantiae creberrimae,`` via ``[#f_dissonantiae_vulgares]_``): ``Diſſonan-tiæ vulga-res.`` -> ``Dissonantiae vulgares.``
+- Right margin, beside the upper musical staff alongside lines 37–40 (anchored at ``Ecce.`` via ``[#f_alternatio]_``): ``Alternatio conſonantiarum.`` -> ``Alternatio consonantiarum.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted 1619 Typeset Musical Example (right inset beside lines 37–45, ``III. Huius igitur...``)**:
+  - Two stacked 5-line musical staves illustrating passing-tone dissonance in a 2:1 (duple) mensural tactus:
+
+    - **Upper staff (Discantus)**: Treble ``G``-clef with flat signature, showing two descending 5-note groups (each four black stem-down minims/crotchets followed by a hollow white stem-up minim, 10 notes total).
+    - **Interlinear analytical labels printed between the staves**: ``c. im. c. diſ. cõ. c. im. c. diſ. con.`` (= ``c. im. c. dis. con. c. im. c. dis. con.``, abbreviating *consonans, imperfecte, consonans, dissonans, consonans*).
+    - **Lower staff (Bassus)**: Bass ``F``-clef on the fourth line, showing six hollow white stem-down minims (three repeated notes on the upper pitch followed by three repeated notes a step lower).
+
+  - This musical diagram is not yet extracted into ``0173.json`` / ``0173.g<k>.png``; therefore no ``.. picture::`` directive is embedded in ``0173.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**:
+  - Line 47 breaks the word ``majores`` across the page boundary as ``tendit ad ma-`` (catchword ``jores``); preserved as ``ma-`` so ``folio_assemble.py`` heals ``ma-`` + ``iores`` into ``maiores``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``minusq;`` -> ``minusque``, ``plærumq;`` -> ``plaerumque``, ``indeq;`` -> ``indeque``, ``inq;`` -> ``inque`` (lines 20, 45), ``plerumq;`` -> ``plerumque``, ``dissonetq;`` -> ``dissonetque``, ``quinq;`` -> ``quinque``.
+  - ``sequẽtis`` -> ``sequentis``, ``diapẽte`` -> ``diapente``, ``dissonãtia`` -> ``dissonantia``, ``variã-tur`` -> ``variantur`` (and interlinear musical caption ``cõ.`` -> ``con.``).
+  - Standard abbreviations ``ſc.`` (line 2) and ``ſc:`` (line 16) retained as printed.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` and e-caudata ``ę`` (`magnę`, line 9) -> ``ae``.
+  - ``Majorem`` -> ``Maiorem``, ``diſſonantijs`` -> ``dissonantiis``, ``Opſonijs`` -> ``Opsoniis``, ``concordantijs`` -> ``concordantiis``, ``Hujus`` -> ``Huius``, ``ijs`` -> ``iis``.
+  - Preserved Kepler's orthographic alternation between ``plaerumque`` (line 16, printed ``plærumq;``) and ``plerumque`` (line 20, printed ``plerumq;``).
+  - Latin diacritics stripped (``à``, ``Tertiò``, ``cùm``, ``quàm``, ``Ordinariè``, ``eâ``, ``hîc``, ``causâ``, ``ipsâ``, ``priusquàm``, ``ordinariè``, ``crebrò``, ``harmonicè``, ``ferè``, ``vulgò``).

@@ -1,0 +1,39 @@
+:folio: 0162
+:page: 72
+:signature: I4v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 72)
+:language: la
+:kind: body
+:status: ok
+
+Hoc pacto in nostris XIV. speciebus reperiuntur interspersae aliae X. quaternis primis locis coincidentes cum prioribus, aut etiam quinis ; ubi vero incipiunt differre, praemissa est particula, *vel*,
+
+Quod si jam accesserit ultima causa, discriminans Tonos, scilicet τονὴ & πεττεία : triplicabitur Numerus, & fient 72. species. Omne enim sceleton Octavae ex omnibus 24, habet & tertiam & quartam concordantem cum prima, & quintam & sextam. Si ergo hae partes cantus potissimum circa quartam & sextam occupentur, tunc statuunt in imo loco Diatessaron : Sin circa tertiam & sextam, Diatessaron est [#f_0162_staff1]_ in medio, sin denique circa tertiam & quintam, Diatessaron est loco supremo.
+
+Haec autem non ideo dico, quod necessaria sit tam minuta concisio, cum sciam, plerumque misceri ternas formas in uno cantu : sed ut ex hoc numero possit judicium ferri de discriminibus Tonorum, quae Moderni tradunt ; quae partim talia sunt, ut mihi videantur illorum tot statui posse, quot sunt omnino cantiones, caetera unius Toni. At si observamus haec principia, numerus Tonorum utcunque magnus, finitus tamen est. In summa, Toni realibus distincti metis & discriminibus, non respectu altitudinis vocis in Organo, sed in ipsa etiam humana voce, quae principium naturalis Systematis a quacunque voce alta vel profunda facere potest ; sunt vel 3. tantum, vel 14, vel 24, vel 72.
+
+Cum his principiis meis sic ego concilio Tonos octo vulgares quos Ecclesiasticos dicunt ; erantque veteribus, opinione quorundam,
+
+.. list-table::
+
+   * - I\. Dorius
+     - I\. Hypodorius [#f_0162_hypod]_
+   * - *Adam primus Homo.*
+     - *Noe secundus.*
+
+Hae sunt duae species Cantus mollis, ex specie octavae, quae est mihi Prima inter XIV. Nec video aliam differentiam, quam in altitudine mera, quam primus habet majorem, secundus minorem : nisi velis illos per causam ultimam distinguere, quod primus quidem observet hoc sceleton, secundus hoc. [#f_0162_sceleta12]_
+
+.. list-table::
+
+   * - Tertius vulgaris Phrygius
+     - Quartus vulgaris Hypophrygius. [#f_0162_staff3]_
+   * - *Tertius Abraham.*
+     - *Quatuor Evangelista.*
+
+.. [#f_0162_staff1] *Nota diplomatica (1619, p. 72)*: Here a full-width unextracted 5-line bass-clef musical staff with flat signature divides paragraph 2, illustrating the three skeletal placements of the *Diatessaron* (lowest, middle, and highest within the octave).
+.. [#f_0162_hypod] *Nota diplomatica (1619, p. 72)*: Between the headings (note 1619 prints ``I. Hypodorius`` for ``II. Hypodorius``) and the mnemonic Latin captions (*Adam primus Homo.* | *Noe secundus.*) stands an unextracted full-width 5-line musical staff notating the traditional modal formulas for Modes I and II.
+.. [#f_0162_sceleta12] *Nota diplomatica (1619, p. 72)*: Flanking the last three lines of this paragraph on left and right stand two small unextracted 5-line bass-clef musical staves depicting the octave skeletons of Modes I and II respectively.
+.. [#f_0162_staff3] *Nota diplomatica (1619, p. 72)*: Between the headings and mnemonic captions (*Tertius Abraham.* | *Quatuor Evangelista.*, singular in 1619) stands an unextracted full-width 5-line alto-clef musical staff notating the traditional modal formulas for Modes III and IV.

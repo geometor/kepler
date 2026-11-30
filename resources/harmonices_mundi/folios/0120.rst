@@ -1,0 +1,55 @@
+:folio: 0120
+:page: 30
+:signature: D3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_03
+:title: Liber III cap_03 (p. 30)
+:language: la
+:kind: body
+:status: ok
+
+.. list-table:: Ordo Proportionum Consonarum minimarum in una dupla & Fasciculus binarum Medietatum Harmonicarum inter chordas Proportionis duplae
+   :header-rows: 1
+   :widths: 20 20 20 40
+
+   * - Locus Termini minoris seu acutissimi
+     - Medius locus
+     - Locus Termini majoris, seu gravissimi
+     - Fasciculus binarum Medietatum
+   * - 3/4
+     - 4/5
+     - 5/6
+     - 3\. 4. 5. 6.
+   * - 4/5
+     - 5/6
+     - 3/4
+     - 4\. 5. 6. 8.
+   * - 5/6
+     - 3/4
+     - 4/5
+     - 5\. 6. 8. 10.
+   * - 5/6
+     - 4/5
+     - 3/4
+     - 10\. 12. 15. 20.
+   * - 4/5
+     - 3/4
+     - 5/6
+     - 12\. 15. 20. 24.
+   * - 3/4
+     - 5/6
+     - 4/5
+     - 15\. 20. 24. 30.
+
+Ex his vero sex bigis medietatum harmonicarum, una sola, in numeris 10. 12. 15. 20. patitur definitionem veterum. Nam 12. est medium (illorum sensu) Musicum inter 10. & 15. sic 15. est medium Musicum inter 12. & 20. Excessus enim sunt 2. 3. 5. Ut vero extremi unius trigae 10. ad 15. sic 2. ad 3. Et ut extremi alterius trigae 12. ad 20. sic 3. ad 5.
+
+Cum ergo Chordae proportionis duplae consonent identice; [#f_0120_m1]_ inter illas vero non possint esse una vice plures quam duae medietates, consonantes & inter se & cum duplis ipsis: hinc orta est famosa illa Musicorum observatio, qui trinis vocibus omnes harmonias absolvi mirantur. Nam quotcunque voces praeterea accumulentur, singulae in trium unam redeunt per duplae proportionis consonantiam identicam.
+
+Quamvis enim existat una consonantia ex omnibus istis chordarum magnitudinibus 3. 4. 5. 6. 8. 10. 12. 16. 20. 24. at quicquid est post 3. 4. 5. chordarum, omne id in unam harum redit per identisonum : ut 6. in 3. & 8. in 4. & 10. in 5: sic 12. in 6. & 3: sic 16. in 8. & 4: sic 20. in 10. & 5: sic 24. in 12. 6. & 3.
+
+Causam hujus rei frustra petunt aliunde, alii ex trina dimensione quantitatis perfectae, seu corporis ; ut quod patet in longum, latum & profundum : alii ex numeri ternarii perfectione : alii ab ipsa adoranda Trinitate, in Divinitate.
+
+Frustra, inquam, omnes: Nam neque solida quantitas hoc negotium ingreditur, cum ortum harmonicarum proportionum ex figuris planis docuerimus, & longissime diversa sit, causa scientiae: solida quantitas, a plana ; quippe illa duabus mediis proportionalibus utitur, quas
+
+.. [#f_0120_m1] *Marginalis (1619, p. 30)*: De Trinitate concordantiarum.

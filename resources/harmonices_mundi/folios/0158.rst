@@ -1,0 +1,44 @@
+:folio: 0158
+:page: 68
+:signature: I2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 68)
+:language: la
+:kind: body
+:status: ok
+
+Vides, ex duodecim discriminibus altitudinum Octavae nullam esse quae cum altera conveniat in elementorum ordine.
+
+Videamus nunc, quot hinc existant species Systematum Octavae [#f_0158_ortus14]_ si prima differentia Octavarum, quae est Generis, admisceatur ; hoc est, an omnium Ordinum 12. minima 12. intervalla possint concinne contrahi in septem unius Octavae usualia intervalla, distincta locis octonis, & quot modis quilibet.
+
+Ubi nota quod *LS.* vel *SL.* sit nota Toni Majoris, *DS*, vel *SD.* Nota toni Minoris, *S.* nota semitonii : & procedent nostrae descriptiones a Gravi ad Acutum, seu ab infra ad superiora.
+
+Certum est igitur, in Octava *G.* duas existere species pro duplici situ semitonii in altero vel tertio loco ab imo.
+
+Prima Mollis Generis.
+*LS. S. DS. LS. S. SD. LS.* vel *SD. S. LS.* [#f_0158_staves12]_
+
+Altera, Duri Generis.
+*LS. SD. S. LS. SD. SL. S.* vel *S. LS.*
+
+At in *Ge.* ut & in *Ce.* cum duo semitonia non componant unum concinnum, nec deinceps canantur ἐμμελῶς ; imum ergo semitonium stat solum ; per leges 9. & 2. prioris Capitis. Esset ergo distributio
+
+Vel talis *S. SD. SL. S. SD. SL. SL.* inconcinna ex lege 3.
+
+Vel in *Ge.* quidem talis *S. SD. SL. SS. DS.* &c. & haec inconcinna ex lege 9. Nulla igitur species Octavae concinna ex *Ge* incipit.
+
+In octava *A.* pro triplici situ inferioris semitonii possibili, tribus etiam modis contrahentur elementa in Tonos : vel enim sic *S. DS. LS. S. DS.* &c. quod coincidit cum eo quod jam est rejectum ; vel sic, ut hinc nascatur
+
+III\. Tertia. *S. DS. LS. SD. S. LS. LS.* [#f_0158_staves35]_
+
+IV\. Quarta. *SD. S. LS. SD. S. LS. LS.*
+
+V\. Quinta. *SD. SL. S. SD. SL. SL. S.*
+
+V\. In Octava *b.* unica potest esse Elementorum contractio, quae coincidit cum quinta forma, nec datur alia, sc. *DS. LS. S. DS. LS. LS. S*, quia semitonium non nisi tertium ab infra locum habere potest.
+
+.. [#f_0158_ortus14] *Marginalis Kepleri (1619, p. 68)*: Ortus 14. Systematum octavae differentium specierum.
+.. [#f_0158_staves12] *Nota diplomatica (1619, p. 68)*: To the right of *Prima Mollis Generis* and *Altera, Duri Generis* stand two unextracted 5-line bass-clef musical staves illustrating each scale and its upper variant (labeled ``vel`` between the staves).
+.. [#f_0158_staves35] *Nota diplomatica (1619, p. 68)*: To the left of Species ``III.`` (*Tertia*), ``IV.`` (*Quarta*), ``V.`` (*Quinta*), and the coinciding *Octava b* entry (also marked ``V.``) stand four unextracted 5-line bass-clef musical staves notating each ascending octave scale.

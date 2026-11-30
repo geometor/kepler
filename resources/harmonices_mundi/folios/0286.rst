@@ -1,0 +1,75 @@
+:folio: 0286
+:page: 194
+:signature: Bb1v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 194)
+:language: la
+:kind: body
+:status: ok
+
+In his igitur periodicis temporibus harmonicae proportiones nullae sunt, quod facile apparet, si periodi majores continue bisecentur, minores continue duplicentur, ut dissimulatis Diapason intervallis, ea quae sunt intra unum Diapason, exquirere possimus.
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - *Saturni*
+     - *Iovis*
+     - *Martis*
+     - *Telluris.*
+     - *Veneris.*
+     - *Mercurii*
+     -
+   * -
+     - 10759. 12
+     -
+     -
+     -
+     -
+     -
+     -
+   * - *di-*
+     - 5379. 36
+     - 4332. 37
+     -
+     -
+     -
+     - 87. 58
+     -
+   * - *mi-*
+     - 2689. 48
+     - 2166. 19
+     -
+     -
+     - 224. 42
+     - 175. 56
+     - *Du-*
+   * - *di-*
+     - 1344. 54
+     - 1083. 10
+     - 686. 59
+     - 355. 15 [#f_0286_n1]_
+     - 449. 24
+     - 351. 52
+     - *pla.*
+   * - *a*
+     - 672. 27
+     - 541. 35
+     -
+     -
+     -
+     -
+     -
+
+Omnes ultimi, ut vides, abhorrent a proportionibus harmonicis, videnturque similes ineffabilibus. Capiat enim numerus dierum Martis 687. mensuram 120, quae est divisionis Chordae; venient in hac mensura Saturno, pro parte sedecima, paulo plus quam 117; Jovi pro parte octava, minus quam 95; Telluri minus quam 64; Veneri pro duplo, plus quam 78; Mercurii quadruplo, 61 plus. Atqui hi numeri cum 120. non faciunt ullam proportionem harmonicam, sed eorum vicini, 60. 75. 80. 96. Ita qualium Saturnus habet 120; Jupiter habet fere 97; Tellus supra 65. Venus plusquam 80; Mercurius minus quam 63. Et qualium Jupiter habet 120; Terra habet minus quam 81; Venus minus quam 100; Mercurius minus quam 78. Qualium item Venus habet 120: Terra habet minus quam 98. Mereurius [#f_0286_n2]_ plus quam 94. Qualium denique Terra habet 120; Mercurius habet minus quam 116. Quod si valuisset hic libera proportionum electio: omnino perfectae Harmoniae, non vero excedentes & deficientes sumptae fuissent. Non deprehenditur igitur Creator Deus inter has morarum summas collectas in Tempora periodica, voluisse introducere proportiones harmonicas.
+
+Ac cum [#f_0286_m1]_ sit conjectura probabilissima (quippe nixa demonstrationibus Geometricis, & doctrina de causis motuum Planetariorum, tradita in commentariis Martis,) Planetarum moles corporum, esse in proportione periodicorum Temporum, sic ut Saturni globus sit trigecuplo circiter major, globo Telluris, Jupiter duodecuplo, Mars minus duplo, Terra globi Veneris sesquialtero major, Mercurialis globi quadruplo major: non erunt igitur neque hae proportiones corporum harmonicae.
+
+Cum autem Deus nihil sine Geometrica pulchritudine constituerit, quod non ab alio priore, quadam necessitatis lege sit nexum; facile colligimus, temporibus periodicis suas venire prolixitates, adeoque & Corporibus mobilibus suas moles, ab aliquo, quod est in Archetypo prius; ad quod exprimendum, istae, ut videntur improportionatae moles & periodi, sunt in hunc modulum aptatae. At collectas esse dixi Periodos ex Moris, longissimis, mediocribus, & tardissimis: oportet igitur vel in his Moris, vel si quid est iis prius in Mente Opificis, inveniri concinniates [#f_0286_n3]_ Geometricas. Morarum vero proportiones nexae sunt ab arcuum
+
+.. [#f_0286_n1] *Nota diplomatica (1619, p. 194)*: The 1619 Linz table misprints the Earth's period as ``355. 15`` (for ``365. 15``, printed correctly on p. 193 / fol. ``0285``); preserved verbatim.
+.. [#f_0286_n2] *Nota diplomatica (1619, p. 194)*: The 1619 Linz print reads ``Mereurius`` (``e`` for ``c``, misprint for ``Mercurius``); preserved verbatim.
+.. [#f_0286_m1] *Marginalis Kepleri (1619, p. 194)*: Proportio inter se globorum Planetariorum
+.. [#f_0286_n3] *Nota diplomatica (1619, p. 194)*: The 1619 Linz print omits ``t`` across the line break ``conciñi-`` / ``ates`` (for ``concinnitates``); preserved verbatim as ``concinniates``.

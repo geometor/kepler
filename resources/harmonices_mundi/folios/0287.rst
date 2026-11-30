@@ -1,0 +1,49 @@
+:folio: 0287
+:page: 195
+:signature: Bb2r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 195)
+:language: la
+:kind: body
+:status: ok
+
+diurnorum proportionibus ; quia arcus proportionem eversam habent proportionis Morarum. Rursum, & Morarum & Intervallorum unius alicujus Planetae proportiones, diximus esse easdem. Quod igitur attinet Planetas singulos, una & eadem erit consideratio trium horum, Arcuum, Morarum in Arcubus aequalibus, & Remotionis arcuum a Sole, seu Intervallorum. Et quia jam variabilia sunt haec omnia in Planetis : dubium nullum esse potest, quin si quid fuerint sortita pulchritudinis Geometricae, certo summi Opificis consilio ; id suis Extremis acceperint, ut Apheliis & Periheliis intervallis ; non ita Mediis interjectis. Nam datis extremorum intervallorum proportionibus, jam non opus est consilio, ut intermediae proportiones certo aptentur numero ; sequuntur enim ultro, necessitate motus planetarii ab uno Extremo, per intermedia omnia, ad Extremum alterum.
+
+Igitur extrema intervalla sunt ista, per accuratissimas :person:`Tychonis Brahei <brahe>` observationes, methodo in Commentariis Martis tradita, exquisita, pertinacissimo septendecim annorum studio.
+
+.. list-table:: Comparata Intervalla cum Harmonicis
+   :header-rows: 1
+
+   * - *Binorum* (*Converg* / *Diverg:*) [#f_0287_conv_div]_
+     - *Planeta & Extrema*
+     - *Singulorum proportiones*
+   * - a/d = 2/1 ; b/c = 5/3
+     - *Saturni Aphel.* 10052. a ; *Perihelium* 8968. b
+     - *Plus tono minore* 10000/9000 ; *Minus tono majore.* 10000/8935 [#f_0287_8935]_
+   * - c/f = 4/1 ; d/e = 3/1
+     - *Iovis Aphelium* 5451. c ; *Perihelium* 4949. d
+     - *Nulla concinna proportio sed fere* 11/10 *Inconcinna vel dim. de harmonica* 6/5
+   * - e/h = 5/3 ; f/g = 27/20
+     - *Martis Aphelium* 1665. e ; *Perihelium* 1382. f
+     - Hic 1665/1388 *esset Harmonica* 6/5 *&* 1665/1332 *esset* 5/4
+   * - g/k = 2/1 *semis sc.* 1000/7071 [#f_0287_1000]_ ; h/i = 27/20
+     - *Terrae Aphelium* 1018. g ; *Ferihelium* [#f_0287_ferihelium]_ 982. h
+     - Hic 1020/980 *esset diesis* 25/24 *non possidet ergo diesin*
+   * - i/m = 12/5 ; k/l = 243/160
+     - *Veneris Aphel.* 729. i ; *Perihelium* 719. k
+     - *Minus quam sesquicomma plus quam tertia pars diesios.*
+   * - —
+     - *Saturni* [#f_0287_saturni]_ *Aphel.* 470. l ; *Perihelium* 307. m
+     - *Plus quam diapente abundans* 243/160 *minus quam Harmonica* 8/5.
+
+Nullius igitur Planetae unius intervalla Extrema ad Harmonias alludunt, praeter Martis & Mercurii.
+
+At si diversorum Planetarum intervalla extrema inter se compares : jam affulgere incipit aliqua lux Harmonices. Nam Extrema ♄ & ♃ divergentia, faciunt paulo plus quam Diapason ; Convergentia, medium inter Sextas majorem & minorem. Sic Extrema ♃ & ♂ Divergentia complectuntur fere Disdiapason, Convergentia fere Diapente cum diapason. Telluris vero & ♂, Divergentia, plus aliquanto sunt complexa, quam Sextam majorem, Convergentia Diatessaron abundans. In sequenti copula Telluris & ♀ rursum inter Convergentia est idem diatessaron
+
+.. [#f_0287_conv_div] *Nota diplomatica (1619, p. 195)*: The 1619 Linz table prints the subheaders ``Converg`` and ``Diverg:`` transposed over the pairwise ratios: the left subcolumn (``a/d 2/1``, ``c/f 4/1``, ``e/h 5/3``, ``g/k semis 2/1``, ``i/m 12/5``) gives the **divergent** aphelion-to-perihelion ratios, while the right subcolumn (``b/c 5/3``, ``d/e 3/1``, ``f/g 27/20``, ``h/i 27/20``, ``k/l 243/160``) gives the **convergent** perihelion-to-aphelion ratios, as confirmed by Kepler's prose immediately below the table.
+.. [#f_0287_8935] *Nota diplomatica (1619, p. 195)*: The 1619 Linz print gives ``10000/8935`` (for a major tone 9:8, the exact denominator would be ``8889``, while Saturn's ratio ``8968/10052`` corresponds to ``8922/10000``); preserved verbatim.
+.. [#f_0287_1000] *Nota diplomatica (1619, p. 195)*: The 1619 Linz print omits one trailing zero in the numerator, printing ``1000/7071`` for ``10000/7071`` (:math:`\approx \sqrt{2}`); preserved verbatim.
+.. [#f_0287_ferihelium] *Nota diplomatica (1619, p. 195)*: The 1619 Linz print sets ``Ferihelium`` (wrong italic sort ``F`` for ``P``, for ``Perihelium``) beside Earth's ``982. h``; preserved verbatim.
+.. [#f_0287_saturni] *Nota diplomatica (1619, p. 195)*: The 1619 Linz print misprints ``Saturni Aphel. 470. l`` for ``Mercurii Aphel. 470. l``; preserved verbatim.

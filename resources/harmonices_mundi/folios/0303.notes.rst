@@ -1,0 +1,36 @@
+Folio 0303 (Page 211, Sig. Dd2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0302.rst``): Page 210 (unsigned verso ``Dd1v``) — closes mid-sentence ``mollesque & foemininas :`` with catchword ``prout``.
+- **Current Folio** (``0303.rst``): Page 211 (running header ``HARMONICIS LIBER V.   211``, right-margin running chapter mark ``CAP. VII`` at line 1, printed signature ``Dd 2`` = ``Dd2r``, catchword ``Quatuor``). Continues **Liber V, Caput VII**, completing the gendered Earth–Venus allegory (hard/masculine vs. soft/feminine chords), and then silencing "interfering Venus" (*oblocutricem ♀*) to tabulate the five-planet harmonies (*Harmoniae Planetarum quinque, dissimulata Venere*) in both *Generis Duri* and *Generis Mollis* forms—showing how Jupiter's perihelion (``d``) is now admitted, while Earth's aphelion (``g``) still excludes Mars's aphelion (``fe``).
+- **Following Folio** (``0304.rst``): Page 212 [misprinted ``213``] (unsigned verso ``Dd2v``) — opens ``Quatuor vero Planetarum``, displaying the four-planet harmony admitting Mars's aphelion and closing Caput VII with Kepler's celebrated reflection on celestial counterpoint.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right-margin running chapter header at line 1: ``CAP. VII``.
+- No substantive glosses in the outer margin.
+
+Graphics & Musical-Score Box
+----------------------------
+
+- **Unextracted Framed Musical-Score & Velocity Box** (*Harmoniae Planetarum quinque, dissimulata Venere*, center of page, splitting ``adhuc quidem Tel-`` / ``lus oberrat``): Large two-panel ruled woodcut musical-score diagram (*Generis Duri* on left, *Generis Mollis* with flat ``♭`` signatures on right) stacking all planetary octaves from ``♄ G`` up to ``☿ d vii.`` with diamond semibreves and printed velocity bounds (*In Tensione Gravissima* and *Acutissima*), notable for printing a **solid black diamond note** on Venus's line labeled ``Venus hic obstrepit e v`` (left) and ``Venus obstrepit. e v`` (right) to mark Venus's dissonance when excluded. Not extracted into ``0303.json``; transcribed structurally as a ``.. list-table::`` with both printed bottom captions (*Hic in gravissima tensione...* and *Hic non toleratur...*) in ``0303.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Mid-Word Table Placement Preserved**:
+  - In the 1619 print, the framed five-planet diagram splits the word ``Tel-`` (end of line 10 above the frame) / ``lus`` (start of line 1 below the frame); preserved verbatim around the ``.. list-table::`` and its two captions.
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Left panel (*Generis Duri*) prints ``7. 3`` for Earth's ``57. 3`` (missing leading ``5``); preserved verbatim and annotated via ``[#f_0303_7_3]_``.
+  - Right panel (*Generis Mollis*) prints roman ``h vii.`` beside Mercury's flat-marked ``b♭`` note; preserved verbatim and annotated via ``[#f_0303_h]_``. Note also left panel omits the ``☿`` glyph before Mercury's top rows and sets ``b`` (for ``♮``) beside ``♄`` ``2. 13.``, while right panel sets ``28. 31.`` for Mars ``g iii`` (vs. ``28. 32.`` on the left).
+- **Expanded Renaissance Contractions (1619 Print)**:
+  - ``op̄a`` -> ``opera`` (line 2), ``quinq;`` -> ``quinque`` (line 9).
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``aphelijs`` -> ``apheliis``, ``aphelij`` -> ``aphelii``, ``Martij`` -> ``Martii``, and roman octave numerals ``iij``/``iiij``/``vj``/``vij`` -> ``iii``/``iiii``/``vi``/``vii``), ``æ`` -> ``ae``; Latin grave/acute/circumflex accents stripped (``ſemotâ``, ``detruſâ``, ``blandè``, ``cauſâ``, ``diſſimulatâ``, ``Hîc``, ``proximè``, ``ſuâ``, ``eâ``, ``verò``, ``dimidiâ``).
+  - Blackletter ``h`` (B-natural) rendered as ``♮``.
+  - Planetary glyphs ``♄ ♃ ♂ ♀ ☿`` preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-sentence ``prout alter conjugum`` (continuing ``foemininas :`` from ``0302.rst``) and closes cleanly ``circiter dimidia Diesi.`` (catchword ``Quatuor`` introducing ``Quatuor vero Planetarum`` on ``0304.rst``).

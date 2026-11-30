@@ -1,0 +1,33 @@
+Folio 0290 (Page 198, Sig. Bb3v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0289.rst``): Page 197 (sig. ``Bb3r``) — closes cleanly ``consentaneum videtur.`` with catchword ``Omni-``.
+- **Current Folio** (``0290.rst``): Page 198 (running header ``198   HARMONICIS LIB. V.``, left-margin running chapter mark ``CAP. IV``, unsigned verso ``Bb3v``, catchword ``scrupu-``). Pivotal folio of **Liber V, Caput IV**, announcing Kepler's breakthrough: celestial harmonies reside in the **apparent daily angular motions** (*Apparentes arcus diurni*) as viewed from the body of the Sun itself—the sole common center and source of planetary motion—and presenting the celebrated heliocentric angular-velocity table (``a``–``m``) with both pairwise (*Harmonia binorum*) and single-planet (*Harmoniae singulorum propriae*) harmonic ratios, followed by a note on Mercury's large eccentricity.
+- **Following Folio** (``0291.rst``): Page 199 (sig. ``Bb4r``) — opens mid-sentence ``scrupulis ; ergo etiam Aphelius & Perihelius minores elicientur.``, completing the Mercury note and analyzing the harmonic intervals of single planets, the Moon, and adjacent pairs.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left-margin running chapter header at top left: ``CAP. IV``.
+- No substantive glosses in the outer margin.
+
+Graphics & Tables
+-----------------
+
+- **Typeset Heliocentric Apparent Daily Motion Table** (*Apparentes diurni*): Three-zone table spanning lines 16–36 pairing the six planets' apparent daily angular motions (``a``–``m`` in arcminutes and arcseconds, *Prim. Sec.*, labeled with planetary glyphs ``♄ ♃ ♂ ♀ ☿`` and ``Tel.``) with staggered pairwise ratios (*Harmonia binorum*, subcolumns *Diver.* and *Conv.*) on the left and single-planet ratios (*Harmoniae singulorum propriae*) on the right; encoded as a ``.. list-table::``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Pairwise divergent ratio ``c/f`` (Jupiter aphelion to Mars perihelion) prints inverted ``8/1`` for ``1/8``; preserved verbatim and annotated via ``[#f_0290_8_1]_``.
+  - Mars's perihelion apparent daily motion prints ``3. 81. f.`` for ``38. 1. f.`` (given correctly as ``38. 1.`` in the right-hand column); preserved verbatim and annotated via ``[#f_0290_381]_``.
+  - Table right-column heading prints ``Harmonę`` (missing ``i`` before e-caudata ``ę``, for ``Harmoniae``); regularized to ``Harmoniae`` and recorded here.
+- **Orthographic & Typographic Regularizations**:
+  - ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``Semitonij`` -> ``Semitonii``, ``Mercurij`` -> ``Mercurii``, ``Aphelij`` -> ``Aphelii``, ``perihelij`` -> ``perihelii``), ``æ``/``œ`` -> ``ae``/``oe``; Latin grave/acute/circumflex accents stripped (``rectè``, ``quàm``, ``à``, ``unâ``, ``rectâ``, ``quòd``, ``duplicatâ``).
+  - Preserved 1619 spelling ``aetheriam`` (line 2, regularized to ``aetheream`` in secondary editions) and lowercase ``solis`` (line 8).
+  - Planetary glyphs ``♄``, ``♃``, ``♂``, ``♀``, ``☿`` preserved verbatim in the table.
+- **Cross-Folio Boundary**: Opens cleanly ``Omnibus igitur in unum conspectum coactis`` and closes mid-sentence ``sed minor, circiter 5.`` (catchword ``scrupu-`` introducing ``scrupulis ;`` on ``0291.rst``).

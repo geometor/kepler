@@ -1,0 +1,80 @@
+:folio: 0331
+:page: 239
+:signature: Gg4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 239)
+:language: la
+:kind: body
+:status: ok
+
+*Ad secundum ex propositis rursum opus habemus capitis III, numero XII. ubi ostensum, quod numerus, qui exprimit motum medium in proportione extremorum, sit minor Medio eorum arithmetico, minor etiam geometrico, semisse differentiae Medii utriusque. Et quia omnes motus medios exquirimus in dimensione eadem; quare omnes proportiones, hactenus stabilitae inter binos & binos, omnes etiam singulorum propriae, explicentur in mensura communis minimi dividui. Tunc quaerantur Media, arithmeticum per dimidiationem differentiae extremorum cujusque motuum, geometricum, per multiplicationem extremi unius in alterum, & extractionem radicis e facto: tunc semissi de mediorum differentia ablata a geometrico Medio, constituetur numerus Motus medii, in dimensione cujusque extremorum motuum propria; quae facile per regulam proportionum transmutatur in communem.*
+
+.. list-table::
+   :header-rows: 1
+
+   * - Proportiones Harmonicae Binorum.
+     - Numeri motuum extremorum
+     - singulorum propriae.
+     - Media singulorum continuata: Arithmeticum
+     - Media singulorum continuata: Geometricum seu radix.
+     - Differentiae semisses.
+     - Numerus motus medii in dimensione Sua
+     - Numerus motus medii in dimensione Communi
+   * - 1 : 32 (♄ aphel. – T. aphel.); 1 : 2 (♄ perih. – ♃ aphel.)
+     - ♄. 139968. / ♄. 177147.
+     - 64 / 81
+     - 72.50.
+     - 72.00.
+     - 25.
+     - 71.75.
+     - 156917.
+   * - 5 : 24 (♃ perih. – ♂ aphel.)
+     - ♃. 354294. / ♃. 432000.
+     - 6561 / 8000
+     - 7280.5.
+     - 7244.9.
+     - 178.
+     - 72.271. [#f_0331_n1]_
+     - 390263.
+   * - 2 : 3 (♂ perih. – T. aphel.)
+     - ♂. 2073600. / ♂. 2985984.
+     - 25 / 36
+     - 30.50.
+     - 30.00.
+     - 25.
+     - 29.75.
+     - 2467584.
+   * - 3 : 5 (T. aphel. – ♀ aphel.); 5 : 8 (T. perih. – ♀ perih.)
+     - T. 4478976. / T. 4800000.
+     - 2916 / 3125
+     - 3020.500.
+     - 3018.692.
+     - 904.
+     - 3017.788.
+     - 4635322.
+   * - 3 : 5 (♀ perih. – ☿ aphel.); 1 : 4 (♀ perih. – ☿ perih.)
+     - ♀. 7464960. / ♀. 7680000.
+     - 243 / 250
+     - 246.500.
+     - 246.475.
+     - 125.
+     - 246.4625.
+     - 7571328.
+   * - —
+     - ☿. 12800000. / ☿. 30720000.
+     - 5 / 12
+     - 8.500.
+     - 7.746.
+     - 377.
+     - 7.369.
+     - 18864680.
+
+Figurae ultra punctum pertinent ad praecisionem numeri in p. denariis
+
+*Inventa est ergo ex praescriptis Harmoniis, proportio Mediorum diurnorum motuum, quae scilicet est inter cujusque graduum & minutorum &c. numeros inter se comparatos: quae quam propinque accedat ad Astronomiam, facile est explorare.*
+
+*Tertium caput propositorum indiget capitis III. numero VIII. Inventa enim proportione diurnorum mediorum motuum in singulis Planetis, datur invenire & proportionem Orbium. Est enim proportio mediorum motuum, proportionis Orbium eversa sesquialtera. Atqui etiam proportio Cubicorum numerorum est sesquialtera proportionis Quadratorum ad easdem Radices adscriptorum in Tabula Clavii, quam subjunxit suae Geometriae Practicae. Quare si quaerantur numeri nostri motuum mediorum (decurtati, ubi opus erit, aequali numero cyphrarum) inter Cubicos illius Tabulae, exhibebunt ad sinistram sub titulo Quadratorum, numeros proportionis Orbium: tunc Eccentricitates supra singulis adscriptae in dimensione cujusque semidiametrorum propria, facile per regulam proportionum transponentur in dimensionem omnibus communem, ut iis additis ad semidiametros orbium, indeque ablatis, constituantur intervalla singulorum a Sole, extrema. Dabimus autem semidiametro Orbis Telluris dimensionem rotundam 100000, ut moris est in Astronomia: idque hoc consilio, quia hic numerus seu quadrate multiplicatus seu cubice, semper constat meris cyphris; itaque etiam motum medium Telluris efferemus numero 1000 000 000; per regulam proportionum facientes, ut numerum motus medii cujusque planetae ad numerum motus medii Tellu-*
+
+.. [#f_0331_n1] *Nota diplomatica (1619, p. 239)*: The 1619 Linz table misplaces the decimal separator in Jupiter's own-dimension mean motion, printing ``72.271.`` instead of ``7227.1.`` (``7244.9 - 17.8 = 7227.1``); preserved verbatim.

@@ -1,0 +1,39 @@
+Folio 0249 (Page 159, Sig. V4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0248.rst``): Page 158 (sig. ``V3v``, catchword ``neta-``) — ends mid-word ``si radii binorum Pla-``.
+- **Current Folio** (``0249.rst``): Page 159 (running header ``HARMONICIS LIB IV   159``, unsigned recto ``V4r``, catchword ``inter-``). Completes the sentence opening ``netarum faciant angulum 60. graduum, quam si 59. aut 61.``, then recounts Kepler's study of Giovanni Pico della Mirandola's *Disputationes adversus astrologiam divinatricem* (Books I–XIV), defending the reality of planetary aspects as *entia rationis* perceived by a rational or instinctive sublunary faculty through the analogy with musical consonances transmitted by :person:`Ptolemy <ptolemy>` and Girolamo Cardano. Ends mid-sentence ``At inter configurationes,``.
+- **Following Folio** (``0250.rst``): Page 160 (sig. ``V4v``) — opens ``interque sonorum intervalla, plures sunt metae``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 6–21 (keyed by asterisk at ``sed*`` via ``[#f_0249_m1]_``): ``* Cave am-biguitatem / Ad Effectus Meteoros generali-ter concur-runt Aſpectus inter cauſas: at aliq̄ longam partem anni, ejuſq; qua-litatem continuam & generalem Aſpect⁹ quotidiani non cauſantur, ſed agunt in dies tantū ſingulos, in quos inci-dunt. Vide infra.`` -> ``* Cave ambiguitatem. Ad Effectus Meteoros generaliter concurrunt Aspectus inter causas: at aliquam longam partem anni, ejusque qualitatem continuam & generalem Aspectus quotidiani non causantur, sed agunt in dies tantum singulos, in quos incidunt. Vide infra.`` (period added editorially after ``ambiguitatem`` where the 1619 note breaks to a new line).
+- Right margin, beside lines 23–26 (anchored at ``Aspectus enim forma`` via ``[#f_0249_m2]_``): ``Conſidera-tio cauſæ Tempeſta-tum.`` -> ``Consideratio causae Tempestatum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 1 begins mid-word ``netarum`` (completing ``Pla-`` at the bottom of p. 158 / fol. ``0248``); the earlier draft shifted ``Planetarum`` entirely onto p. 159.
+  - Line 2 prints ``Jo: Pici Mirandulæ`` with a colon abbreviation (``Jo:`` rather than ``Jo.``).
+  - The marginal note ``* Cave ambiguitatem`` and ``Ad Effectus Meteoros ... Vide infra.`` appear in 1619 as one continuous right-margin scholium keyed to ``sed*`` (lines 6–21), rather than two separate marginalia.
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Line 7 prints ``troſpiciebam`` (misprint for ``prospiciebam`` or ``perspiciebam``); preserved verbatim and annotated via ``[#f_0249_n1]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``Aſpectib⁹.`` -> ``Aspectibus.`` (line 10).
+  - Margin: ``aliq̄`` -> ``aliquam``, ``ejuſq;`` -> ``ejusque``, ``Aſpect⁹`` -> ``Aspectus``, ``tantū`` -> ``tantum``.
+  - Standard scholarly abbreviations retained: ``Jo:``, ``sc.`` (*scilicet*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``ingenij`` -> ``ingenii``, ``ijs`` -> ``iis``, ``alijſque`` -> ``aliisque``, ``Concordantijs`` -> ``Concordantiis``, ``radij`` -> ``radii``), initial ``Vt`` -> ``Ut`` (line 25), diaeresis ``aëris`` / ``aërem`` -> ``aeris`` / ``aerem``, and Latin grave/circumflex diacritics (``quàm``, ``cuiquè``, ``tantùm``, ``penitiùs``, ``anteà``, ``Cùm``, ``unâ``, ``verò``, ``potiùs``, ``hîc``, ``primùm``, ``diligentiùs``, ``promiſcuâ``, ``imò``, ``priùs``, ``à``, ``temerè``, ``quâ``, ``analogiâ``, ``plurimùm``, ``ſanè``, ``causâ``, ``contrà``, ``ſeſquiſextâ``, ``ſeptuplâ``, ``ſecundùm``) normalized.
+  - Renaissance spelling ``negocio`` (line 37) preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-word ``netarum`` (healing ``Pla-`` from ``0248.rst`` as ``Planetarum``) and ends mid-sentence ``At inter configurationes,`` (catchword ``inter-``), continuing into ``interque sonorum intervalla`` on ``0250.rst``.

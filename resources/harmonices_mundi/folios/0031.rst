@@ -1,0 +1,41 @@
+:folio: 0031
+:page: 13
+:signature: b3r
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_21
+:title: Liber I Prop. XXI, Def. XXII, Prop. XXIII–XXIV (p. 13)
+:language: la
+:kind: body
+:status: ok
+
+*per definitiones ante 20. decimi Eucl. Quae vero Mesae commensurabilis, est Mese per 24. eiusdem. Et quae cuique ex iam secuturis Ineffabilibus post Mesas, commensurabilis, eiusdem cum illa speciei est, per 66. 67. 68. 69. 70. 103. 104. 105. 106. 107. Et sic est etiam cum aliis speciebus remotioribus, ab Euclide non commemoratis, quae gradus remotiores faciunt. Ac etsi cum iis non ita esset, id tamen ad nos nihil pertinet. Aut enim recidunt in unam speciem, quas iam constituemus ex incommensurabilibus ; & sic non augent numerum : aut faciunt species ignobiliores vel sui vel alterius generis ; & sic non sunt huius loci, ubi gradus struimus, praemissis proximos nobilitate.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_22
+
+XXII. Definitio.
+----------------
+
+Transmissis igitur iis, quae sunt longitudine commensurabiles, accedamus ad eas, quae sola potentia sunt commensurabiles. Igitur si componantur tales duae Effabiles; fit BINOMINIS: sin abstrahantur, ex relicto fit Apotome : utriusque sex sunt species subordinatae P. 48. 85. libri decimi.
+
+Sin autem tales duae Mesae componantur, aut Effabile formantes Rectangulum, aut Meson : fiunt compositione BIMEDIALES, abstractione, MESES APOTOMAE, illic PRIORES, hic POSTERIORES cognominatae.
+
+Hic coniungere non licet Effabilem cum MESE : sunt enim tales duae simpliciter incommensurabiles, de quo genere iam in sequenti agendum est.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_23
+
+XXIII. Propositio.
+------------------
+
+Restant igitur plane inter se incommensurabiles. Ex iis vero aliquae bigae requisitos effectus praestare non possunt ; ut sunt binae Mesae, item una MESE cum una Effabili.
+
+*Illae quidem propter bigae ignobilitatem, istae vero propter suas discrepantes Naturas. Vide 71. 108. 109. decimi Eucl. Nulla igitur species compositionis hinc potest arcessi : restantque nobis Ignobiliores tantum, exclusis & Effabilibus & Mesis.*
+
+.. unit-break:: harmonices_mundi/liber_i/prop_24
+
+XXIV. Propositio.
+-----------------
+
+Ex biga vero prima talium plane incommensurabilium, scilic. quae sunt in praemissa XVII. scibiles gradu quinto, componendo abstrahendove rursum nascitur Effabilis; suntque necessario BINOMINIS & APOTOME, vide 112. 113. 114. Decimi :person:`Euclidis <euclid>`. Ut si & summa quadratorum Binominis & Apotomes, & commune Rectangulum illis est Effabile, oportet Nomina singula unius, Nominibus singulis alterius esse commensurabilia, quod non fit in omnibus BINOMINIBUS & APOTOMIS.
+
+*Quod Binae tales lineae, duos requisitos effectus praestantes, necessario fiant*

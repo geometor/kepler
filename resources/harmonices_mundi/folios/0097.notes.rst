@@ -1,0 +1,38 @@
+Folio 0097 (Liber III, Page 7, Sig. A4r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0096.rst``): Liber III, Page 6 (sig. ``A3v``, catchword ``Quater``), ending ``non est possibile.*``.
+- **Current Folio** (``0097.rst``): Liber III, Page 7 (running header ``HARMONICES LIB. III.   7``, unsigned ``A4r``, catchword ``mam``). Concludes Camerarius's italicized extract on the Quaternarius and Decad, compares the Pythagorean Tetractys and Ogdoad with the Hermetic dialogue of Hermes Trismegistus and Tatius (*Pimander* / *Corpus Hermeticum*, noting parallels with Moses and John 3), and resumes Kepler's historical critique of Pythagorean numerical tyranny up to :person:`Claudius Ptolemy <ptolemy>`.
+- **Following Folio** (``0098.rst``): Liber III, Page 8 (sig. ``A4v``) — opens mid-word ``mam pro semitonio``, completing ``sesquiquindeci-`` as ``sesquiquindecimam``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 6–9 (anchored at ``Hermes Trismegistus`` via ``[#f_hermes_num]_``): ``Hermetis Triſmegiſti de Numeris philoſophia.`` -> ``Hermetis Trismegisti de Numeris philosophia.``
+- Right margin, beside line 27 (anchored at ``Regeneratione;`` via ``[#f_ioan3]_``): ``Ioan. 3.``
+- Right margin, beside lines 35–38 (anchored at ``Pythagoraei;`` via ``[#f_error_pythag]_``): ``Error Py-thagoræorū circa Nume-rumHarmo-niarum.`` -> ``Error Pythagoraeorum circa Numerum Harmoniarum.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slips Preserved & Annotated**:
+  - Line 11 prints ``Rationalem verè facultatem`` (``verè`` for ``verò``); preserved verbatim as ``vere`` and annotated via ``[#f_vere]_``.
+  - Line 18 prints ``planetis teptem`` (foul-case ``t`` for long-s ``ſ`` in ``septem``); preserved verbatim and annotated via ``[#f_teptem]_``.
+- **Inline Italic Emphasis Preserved**: Lines 20–21 set Hermetic terms *Silentii*, *Mentis*, *Veritatisque*, *Antrum*, *Fundus* in italics (followed by upright Roman ``Penetrale, Crater Animarum``); preserved faithfully from the 1619 print.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``pleraq;`` -> ``pleraque``, ``rurſumq;`` -> ``rursumque``, ``uſq;`` -> ``usque`` (twice), ``Veritatisq;`` -> ``Veritatisque``, ``cultumq;`` -> ``cultumque``, ``cæremoniaſq;`` -> ``caeremoniasque``, ``varijſq;`` -> ``variisque``, ``Stetitq;`` -> ``Stetitque``, ``recepitq;`` -> ``recepitque``.
+  - ``Theologiā`` -> ``Theologiam``, marginal ``Pythagoræorū`` -> ``Pythagoraeorum``.
+  - ``-us`` suspension glyph ``⁹``: ``corp⁹`` -> ``corpus``, ``ſuperſtitionib⁹`` -> ``superstitionibus``.
+  - Standard abbreviation ``sc.`` (*scilicet*) preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``ejus`` -> ``eius``, ``cujus`` -> ``cuius``, ``vitijs`` -> ``vitiis``, ``cuj`` -> ``cui``, ``ſubjicit`` -> ``subiicit``, ``Pythagoræj`` -> ``Pythagoraei``, ``quaternarij`` -> ``quaternarii``, ``Silentij`` -> ``Silentii``, ``varijſq;`` -> ``variisque``, ``cæremonijs`` -> ``caeremoniis``, ``philoſophandj`` -> ``philosophandi``, ``jam`` -> ``iam``, ``judicio`` -> ``iudicio``, ``indicijs`` -> ``indiciis``, ``minorj`` -> ``minori``); vocalic ``v`` -> ``u`` (``vt`` -> ``ut``, ``vltoribus`` -> ``ultoribus``, ``vnitatem`` -> ``unitatem``).
+  - Long-s ``ſ`` and ligature ``æ`` normalized; grave/circumflex accents stripped (``verò``, ``ſecundùm``, ``cùm``, ``adhûc``, ``ſanè``, ``ſuprà``).
+- **Cross-Folio Hyphenation**: Ends mid-word ``& sesquiquindeci-`` (catchword ``mam``), joining ``mam pro semitonio`` on ``0098.rst`` as ``sesquiquindecimam``.

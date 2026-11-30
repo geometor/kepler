@@ -1,0 +1,77 @@
+:folio: 0137
+:page: 47
+:signature: F4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_08
+:title: Liber III cap_08 (p. 47)
+:language: la
+:kind: body
+:status: ok
+
+Praecipua vero est hujus abscissionis necessitas in supremo intervallo, quod capite praecedenti tonum majorem fecimus, quia cantus durus semitonio in summo, vel tono majore promiscue & pro re nata utitur, crebrius tamen illo & pene solenniter, eo quod sicut septima ordinaria facit cum quarta Epitriton seu Diatessaron 3. 4. : (sc. 40. [#f_0137_40]_ cum 540. capitis superioris) : sic etiam haec VII. extraordinaria, diapente perfectum seu 2. 3. cum III. facere amet, quia III. est propria generis duri, sc. 576. ut argutior hoc pacto cantus fiat. Et vero 2. 3. de 576. est 384. quod cum VIII. scilicet cum 360. facit 16. 15.
+
+*Cape hoc Exemplum in Notis ex anticipato. Etsi haud contenderim si quis affirmaverit, hujus melodiae proprietatem sic rectius exprimi.*
+
+Sed de hac re infra ex professo.
+
+Itaque fiunt in una octava in universum chordae tredecim, his numeris seu terminis minimis : quibus interposui intervalla omnia minima secundum naturalem ordinem in pleno & perfecto Systemate organico.
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0137.g1.png
+      :alt: Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
+      :caption: Editio princeps (Lincii 1619, Lib. III, p. 47, fol. 0137): Systema tredecim chordarum (1080–2160) cum intervallis minimis in notis usitatis.
+
+   .. picture:: 0137.g1.svg
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Thirteen-pitch Just-Intonation octave scale (1080–2160, fol. 0137).
+      :caption: Vectorisatio calibrata (0137.g1.svg): Systema tredecim chordarum (1080–2160) in notis usitatis.
+
+.. list-table:: Systema tredecim chordarum (1080–2160)
+   :header-rows: 1
+   :widths: 18 32 50
+
+   * - Positio
+     - *Longitudines chordarum.*
+     - *Intervalla concinna vel quasi.*
+   * - Supra.
+     - 1080
+     - Semitonium. (1080 : 1152 = 15 : 16)
+   * -
+     - 1152
+     - Limma. (1152 : 1215 = 128 : 135)
+   * -
+     - 1215
+     - Semitonium. (1215 : 1296 = 15 : 16)
+   * -
+     - 1296
+     - Diesis. (1296 : 1350 = 24 : 25)
+   * -
+     - 1350
+     - Semitonium. (1350 : 1440 = 15 : 16)
+   * -
+     - 1440
+     - Semitonium. (1440 : 1536 = 15 : 16)
+   * -
+     - 1536
+     - Limma. (1536 : 1620 = 128 : 135)
+   * -
+     - 1620
+     - Semitonium. (1620 : 1728 = 15 : 16)
+   * -
+     - 1728
+     - Diesis. (1728 : 1800 = 24 : 25)
+   * -
+     - 1800
+     - Semitonium. (1800 : 1920 = 15 : 16)
+   * -
+     - 1920
+     - Semitonium. (1920 : 2048 = 15 : 16)
+   * -
+     - 2048
+     - Limma. (2048 : 2160 = 128 : 135)
+   * - Infra.
+     - 2160
+     -
+
+.. [#f_0137_40] *Nota diplomatica (1619, p. 47)*: The 1619 Linz print drops the final digit ``5``, printing ``40.`` for ``405.`` (since ``405 : 540 = 3 : 4``, as given in the Cap. VII table on p. 46).

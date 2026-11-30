@@ -1,0 +1,22 @@
+:folio: 0056
+:page: 38
+:signature: E3v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/prop_45
+:title: Liber I Prop. XLV cont. — Fifth Objection & Metaphysics of Non-Entities (p. 38)
+:language: la
+:kind: body
+:status: ok
+
+linquatur : haec contra ratio, ut loco secundo dictum, praeter numeros non assumit alia praesidia, sed diametrum varie semper dividit in multas Myriadas Myriadum, ut exactior fiat ratio; at sic nunquam fit exactissima; & breviter : Hoc non est scire rem ipsam, sed saltem aliquid proxime majus vel minus; potestque semper posterior aliquis computator approximare magis; pervenire ad punctum ipsum, nulli unquam datur. Talia nimirum sunt omnia, quae latent in sola possibilitate materiae quantitativae; neque formationem habent scibilem, qua in actum quandoque scibilitatis humanae constituantur.
+
+Quinto, ut in specie de septangulo, figurisque hujus generis consequentibus agamus, cum per eas ordine suo sese consequentes, proportionalitas continua extendatur cum ipso numero laterum : ergo si maxime innotesceret ultima, ut in septangulo, proportionalium septima; non tamen per eam haberi possent intermediae. Nam inter duas, quae non habent proportionem inter se, quam duo numeri proportionalitatis continuatae, ut cubicae, sursolidae, &c: nequeunt Geometrice constitui continue proportionales intermediae quotcunque, sed solum una vel tres vel septem vel quindecim &c. duae vero vel quatuor quinque, sex, octo, novem, &c. constitui tunc non possunt in plano; cum hic de planis figuris agamus.
+
+Jam vero inter semidiametrum 1 & septimam proportionalem 1vij proportionis septangularis, sunt mediae proportionales sex, & est 1 ad 1vij non ut numerus, ad numerum proportionis continuae aeque longae; non est scilicet proportio semidiametri ad latus septanguli secundum duos numeros, hoc est, non Effabilis est. Nam si esset Effabilis, caderet in species prius explicatas, classium priorum, & septem anguli non essent septem, sed tres vel quatuor, quod contradictionem involvit. Ex angulis enim primarum figurarum erat laterum proportio. Oporteret igitur uno actu omnes sex medias proportionales constitui, inter scilicet 1 & 1vij. Vicissim si daretur 1vj quantitate; tunc inter 1. & 1vj quinque mediae caderent. Quod si tunc 1 ad 1vj esset ut cubicus numerus, ad cubicum, tunc primo constitui possent uno actu 1ij & 1iiij deinde inter 1. 1ij. 1iiij. 1vj. tribus actibus tres mediae proportionales. Sin autem 1v. daretur quantitate, rursum omnes quatuor intermediae uno actu constitui deberent; quod fieri non posset, nisi in proportione Effabili, ut prius. Caetera secundum haec subintelligantur.
+
+Concludimus igitur, Analyses istas Cossicas, alienas esse a praesenti contemplatione; nec ullum constituere gradum scientiae, cum iis comparabilem, quos explicavimus in superioribus.
+
+Illud autem obiter monendi sunt Metaphysici, occasione hujus cossae; considerent, si quid hinc transsumere possint ad explicationem illius Axiomatis, cum *Non Entis nullae dicuntur esse conditiones, nullae proprietates*. Nam hic quidem versamur nos in Entibus scientialibus; & pronunciamus recte, quod latus Septanguli sit ex *Non Entibus*; puta scientialibus; Cum enim sit impossibilis ejus formalis descriptio; neque igitur sciri potest a mente humana, cum scientiae possibilitatem praecedat descriptionis possibilitas : neque scitur a Mente Omniscia [#f_0056_blaspheme]_ actu sim-
+
+.. [#f_0056_blaspheme] *Marginalis (1619, pp. 38–39)*: Haec ne blaspheme dicta putentur, omitti posse censuit amicorum unus, Mathematicum peritissimus. Atque nihil est vulgatius apud Theologos quam impossibilia esse, quae contradictionem involvunt : & Dei scientiam ad talia impossibilia se non extendere, praesertim cum hae formales rerum Geometricarum rationes nihil sint aliud, quam ipsa Essentia Dei; quia quicquid in Deo est ab aeterno, id una individua est essentia divina : esset igitur seipsum quodammodo alium scire, quam est; si quae sunt incommunicabilia, sciret ut communicabilia. Et quae haec adulatio, propter imperitos librum non lecturos, defraudare caeteros.

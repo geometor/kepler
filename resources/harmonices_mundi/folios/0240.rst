@@ -1,0 +1,37 @@
+:folio: 0240
+:page: 149bis
+:signature: T3v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 end & cap_06 start (p. 149bis [p. 150])
+:language: la
+:kind: body
+:status: ok
+
+*quaeque suos, intercipiant; non vero bina & bina, portionem aliquam circuli communiter: quod in stella octo, decem, duodecim radiorum, ob Paris numeri conditionem, inque caeteris figuris primigeniis, ob anguli magnitudinem fieri non potest.*
+
+*Excussi omnes loculos, ut argumentis idoneis fidem facerem, ne nimius fiat numerus aspectuum, confusionem in experiundo pariturus: intra Quadratum igitur & Quintilem Biquintilemque subsistendum esse, nec ad eorum derivatos quatuor, ultimi gradus, utpote imbecillissimos progrediendum; licet hos quoque prima propositio admittat. Si tamen ista non satisfaciunt, & si tanta est primae Propositionis dignitas, ut intercessio omnis sublata sit: age, cuique per me liberum esto, respicere ad hos etiam Aspectus, praesertim iis temporibus, quibus caeteri omnes defuerint. Par enim est, super his quoque audiri testificantem experientiam; ut quae & caeteris primam fidem fecit, ante rationes.*
+
+**Propositio XV.**
+
+Sunt aliquae configurationes, quae inter efficaces & non efficaces ambigunt: nimirum Arcus Graduum 24. ex Pentekaedecagono, & Gr. 18. ex Icosigono.
+
+*Nam scibiles sunt figurae, sed illa improprie, haec* [#f_0240_haec]_ *remoto gradu, ut libro I. demonstratum. Et congruae sunt, sed illa non omnibus angulis aequaliter, in eadem forma Ccongruentiae:* [#f_0240_ccongruentiae]_ *haec omnibus quidem angulis, sed Congruentia plane non continuabili: quod ostensum Libro II. Rudimentum igitur quoddam est Efficacitatis, & veluti conatus; at effectus vel nullus vel imperfectus.*
+
+Multas habent hae figurae stellas, illa quidem quinque, quarum latera subtendunt arcus circuli hos, Gr. 48. Gr. 96. Gr. 112. Gr. 156. Gr. 168. haec vero quatuor, quarum latera subtendunt arcus circuli Gr. 54. Gr. 126. Gr. 162. Gr. 171. At cum hae stellae cavos habeant angulos, in quos non recipiuntur anguli alii congrui (sic ut in cavos angulos Pentagonicae & Decagonicae recipiuntur anguli Pentagonici, in Octogonicae, angulus Tetragoni, in Dodecagonicae angulus Trigoni; [#f_0240_paren]_ restat igitur iis sola acutorum, quos Radios dicimus, Congruentia: sunt igitur viliores ipsis suis primigeniis [#f_0240_noperiod]_
+
+.. unit-break:: harmonices_mundi/liber_iv/cap_06
+
+CAPUT VI.
+=========
+
+Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero & causis ejus.
+------------------------------------------------------------------------------
+
+Quibus Occasionibus detectae sint Configurationes efficaces, auctusque earum Numerus: non est hujus loci commemorare, pertinet enim hoc ad Astrologiam; egique de ea re ante annos 12. in libro de stella nova & Trigono igneo, cap. VIII. IX. X. ubi non tantum discrimen ingens ostendi inter Aspectus & inter caetera
+
+.. [#f_0240_haec] *Nota diplomatica (1619, p. 149bis)*: Both here (line 17) and two lines below (line 19), the 1619 Linz print clearly reads feminine nominative ``hæc`` (parallel to ``illa``), misprinted as ``hac`` in secondary editions.
+.. [#f_0240_ccongruentiae] *Nota diplomatica (1619, p. 149bis)*: The 1619 Linz print contains the double-initial misprint ``Ccongruentiæ`` (for ``Congruentiae``); preserved verbatim.
+.. [#f_0240_paren] *Nota diplomatica (1619, p. 149bis)*: The 1619 Linz print opens a parenthesis at ``(sic ut in cavos angulos...`` without printing a closing parenthesis after ``angulus Trigoni ;``; preserved verbatim.
+.. [#f_0240_noperiod] *Nota diplomatica (1619, p. 149bis)*: The 1619 Linz print omits the terminal full stop after ``primigenijs`` at the end of Caput V; preserved verbatim.

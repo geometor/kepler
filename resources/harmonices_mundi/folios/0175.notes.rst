@@ -1,0 +1,36 @@
+Folio 0175 (Page 85, Sig. L3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0174.rst``): Page 84 (sig. ``L2v``, catchword ``Deinde``) — opens Section **VI.** on the expressive choice of concordances.
+- **Current Folio** (``0175.rst``): Page 85 (running header ``HARMONICIS LIB. III.   85``, right margin ``CAP. XVI.``, printed signature ``L 3`` = ``L3r``, catchword ``DI-``). Completes Section **VI.** on cadential ascent across the semitone and Vincenzo Galilei's question why compound consonances (e.g., ``1:3`` over ``2:3``) are sweeter than simple ones—explaining it via his Book I constructibility degrees of the cut-off *Part* vs. the *Residuum*—and closes the musical treatise proper with Kepler's famous methodological declaration (*Scopus totius huius operis*): that he writes as an astronomer preparing the harmonic apparatus for Book V on celestial orbits, eccentricities, and apsidal motions, referring practical composers to Giovanni Maria Artusi and his late friend Seth Calvisius.
+- **Following Folio** (``0176.rst``): Page 86 (sig. ``L3v``) — opens the appended **De tribus Medietatibus. Digressio Politica.**
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside lines 11–13 (anchored at ``& sic consequenter ;`` via ``[#f_magna_intervalla]_``): ``Cur magna intervalla jucundiora`` -> ``Cur magna intervalla iucundiora``
+- Right margin, beside lines 31–33 (anchored at ``illustrandam,`` via ``[#f_scopus_operis]_``): ``Scopus to-tius hujus operis.`` -> ``Scopus totius huius operis.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Person Tagging Precision**:
+  - ``Galilaeus`` (line 10) refers to Vincenzo Galilei (introduced on p. 80 as *Vincentius Galilaeus in opere Musices Italico*), NOT Galileo Galilei (``persons.json`` key ``galileo``), and is therefore deliberately left untagged.
+- **Bibliographic Catchword Note**:
+  - Bottom-right catchword prints ``DI-``, anticipating ``Digressio Politica.`` on p. 86 even though the main display heading ``De tribus Medietatibus`` was set immediately above it.
+- **Expanded Renaissance Contractions & Suspensions (1619 Print)**:
+  - ``huj9`` -> ``huius`` (line 14), ``deniq;`` -> ``denique`` (line 38), ``quinq;`` -> ``quinque`` (line 39), ``totoq;`` -> ``totoque`` (line 40), ``Eccentricitatumq;`` -> ``Eccentricitatumque`` (line 41), ``exq;`` -> ``exque`` (line 43).
+  - Standard abbreviation ``ſc.`` (*scilicet*) retained as ``sc.`` (line 20).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe`` (``cœlestium`` -> ``coelestium``).
+  - ``ſemitonij`` -> ``semitonii``, ``ijs`` -> ``iis``, ``jucundiùs`` / ``jucundior`` / ``jucundiores`` -> ``iucundius`` / ``iucundior`` / ``iucundiores``, ``principijs`` -> ``principiis``, ``ejus`` -> ``eius``, ``cujus`` -> ``cuius``, ``Artuſij`` -> ``Artusii``, ``Calviſij`` -> ``Calvisii``, marginal ``jucundiora`` -> ``iucundiora`` and ``hujus`` -> ``huius``.
+  - Preserved Kepler's spelling ``plerunque`` (line 1, with ``n`` as printed).
+  - Latin diacritics stripped (``cùm``, ``maximè``, ``quòd``, ``proximè``, ``Tertiò``, ``aliâ``, ``verò``, ``Ergò``, ``immediatè``, ``quàm``, ``Priùs``, ``posteriùs``, ``imperfectiùs``, ``geometricè``, ``astronomicè``, ``metaphysicè``, ``musicè``, ``physicè``, ``Musicâ``, ``rectiùs``).

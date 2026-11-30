@@ -1,0 +1,36 @@
+Folio 0157 (Page 67, Sig. I2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0156.rst``): Page 66 (sig. ``I1v``, catchword ``ralis``), ending with the cross-page hyphenated word ``Loca Systematis natu-``.
+- **Current Folio** (``0157.rst``): Page 67 (running header ``HARMONICIS LIB. III.   67``, right-margin running chapter mark ``CAP. XIV.``, printed signature ``I 2`` = ``I2r``, catchword ``Vides``). Completes Kepler's exposition of the three mode-differentiating principles (pitch-root placement in the natural double-octave system starting from *G* or :person:`Ptolemy's <ptolemy>` *C*, and selection of harmonic means / tetrachord positions) and introduces the ``12 x 12`` cyclic interval matrix (*Rete intervallorum in Systematibus*, ``0157.g1``) displaying the 12 minimal intervals (*S*, *D*, *L*) rotated across all 12 pitch-roots from *G* through *fe*.
+- **Following Folio** (``0158.rst``): Page 68 (sig. ``I2v``) — opens ``Vides, ex duodecim discriminibus altitudinum Octavae``, deriving the first five legitimate octave species (*G*, *A*, *b*) and ruling out *Ge*.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 2: ``CAP. XIV.`` (running chapter marker, logged here rather than as a body footnote).
+- Rotated right-hand legend alongside the ``12 x 12`` matrix: ``Nota S esse Semitonium. / D. Diesin / L. Limma.`` (transcribed directly beneath the matrix table in ``0157.rst``).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Double Musical Staff (right of lines 10–16)**: 10-line double staff (C-clef above F-clef) displaying the two double-octave pitch-range choices (*G* root vs. Ptolemaic *C* root). Not registered in ``0157.json``; documented via ``[#f_0157_staff]_``.
+- **``0157.g1``** (``0157.g1.png`` + ``0157.g1.svg``, registered in ``0157.json``, bbox ``[112, 1776, 1707, 1001]``): The ``12 x 12`` *Rete intervallorum in Systematibus* matrix headed ``I.``–``XII. Ordines``, bounded right by ``Supra.`` (top) and ``Infra.`` (bottom), and footed by pitch roots ``G | Ge | A | b | ♮ | c | ce | d | de | e | f | fe``. Embedded via ``.. container:: kepler-plate-pair``, accompanied by a complete cell-verified ``.. list-table::`` transcription.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Paragraph 3, line 4 prints ``ut cum Ariſtroxeno`` (intrusive ``r`` for ``Aristoxeno``); preserved as ``Aristroxeno [#f_0157_aristoxeno]_``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``atq;`` -> ``atque``, ``Neq;`` -> ``Neque``, ``utrinq;`` -> ``utrinque``, ``deniq;`` -> ``denique``, ``unumquemq;`` -> ``unumquemque``.
+  - ``duarū`` -> ``duarum``.
+- **Orthographic & Greek Regularizations (1619 Print -> Normalized Latin/Greek)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ſemitonij`` -> ``semitonii``); Latin grave/circumflex diacritics stripped (``neceſſariò``, ``à``, ``abſolutè``, ``cùm``, ``altè``, ``infrà``, ``ſuprà``, ``Tertiò``, ``cauſâ``, ``ideò``, ``ſecundùm``, ``altiùs``, ``utrùm``).
+  - Blackletter ``h`` in column V of the matrix footer rendered as ``♮``; subscript-style ``Gₑ``, ``cₑ``, ``dₑ``, ``fₑ`` normalized to ``Ge``, ``ce``, ``de``, ``fe``.
+  - Polytonic Greek ``τονὴ & πεττεία`` preserved verbatim.
+  - Tagged :person:`Ptolemaeo <ptolemy>` (twice) against ``persons.json``.
+- **Cross-Folio Boundary**: Opens mid-word ``ralis diversa,`` (healing ``natu-`` from ``0156.rst`` -> ``naturalis``) and closes cleanly after the ``12 x 12`` matrix (catchword ``Vides``).

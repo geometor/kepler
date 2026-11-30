@@ -1,0 +1,39 @@
+:folio: 0067
+:page: 49
+:signature: G1r
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/definitiones
+:title: Liber II Def. V–X (p. 49)
+:language: la
+:kind: body
+:status: ok
+
+*duae, Cubus & Rhombus Dodecahedricus. Nam octo anguli Cubi concurrunt ad unum punctum, & unum undique locum explent. Rhombus vero habet duo genera angulorum, trilineares obtusos octo, & quadrilineares acutos sex. Igitur obtusi quatuor, congruunt ad locum explendum, acuti vero sex: quale struunt aedificium Apes* [#f_apum_geometria]_, *cellis contiguis, ut unam circumstent a fundo tres adversis fundis, a lateribus sex; & possent etiam anterius tres aliae circumstare ad figuram absolvendam, nisi fores oportuisset esse patentes. De hac vero solidarum figurarum congruentia nos hic non agimus.*
+
+**VI. DEFINITIO.**
+
+Perfectissima solida Congruentia, solidaque figura est, cum etiam Plana congruentia sunt ejusdem figurae omnia.
+
+**VII. DEFINITIO.**
+
+Haec vel est regularis tota, cum Plana sunt regularia; habetque omnes angulos in eadem sphaerica superficie, & inter se similes.
+
+**VIII. DEFINITIO.**
+
+Vel est semiregularis, cum Plana sunt semiregularia (vide libr. I. def. III.) habetque angulos solidos numero linearum distinctos & dissimiles; non tamen plurium, quam duorum generum; nec in pluribus quam duabus sphaericis superficiebus, uno centro descriptis, ordinatos: & singulorum generum angulos tot numero, quot habet una Regularium.
+
+*Non obstat, Congruentiam hanc solidam, perfectissimam dici: nam quae planis ejus inest imperfectio, solidationi non debet adscribi, sed ei accidit. Dicitur tamen aequivoce perfectissima, haec semiregularis.*
+
+**IX. DEFINITIO.**
+
+Perfecta inferioris gradus est, cum Plana regularia, & anguli omnes in eadem superficie sphaerica, & inter se similes sunt: sed Plana tamen diversarum specierum, singularum quidem tot numero, quot sunt in una perfectissimarum figurarum, sc. non minus quam 4, quot ad minimum Planitiebus solida figura terminatur.
+
+**X. DEFINITIO.**
+
+Imperfecta congruentia seu figura est, cum caeteris manentibus, major figura non saepius quam semel aut bis invenitur.
+
+*Fit enim figura illic parti quam toti, hic planae quam solidae similior; cum omnis solida ad minimum 4. superficiebus terminetur. Ut in typis ex aere sequentibus ad literas A. B.* [#f_ab_fol53]_ *ubi major figura est Heptagonus. Classes istae duae, cum ipsorum majoris figurae laterum numero excurrunt in infinitum; initio facto a Trigono utrinque, quod in classe A, est ex perfectissimis regularibus congruentiis; transitu vero facto per tetragonum; & tunc in classe B, incidimus iterum in unam perfectissimam regularem congruentiam: cetera omnes imperfecta sunt.*
+
+.. [#f_apum_geometria] *Marginalis (1619, p. 49)*: Apum Geometria in cellulis sexangulis in fundo Rhombicis.
+.. [#f_ab_fol53] *Marginalis (1619, p. 49)*: A. B. folio 53. seq.

@@ -1,0 +1,32 @@
+:folio: 0213
+:page: 123
+:signature: Q2r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_02
+:title: Liber IV cap_02 end & cap_03 start (p. 123)
+:language: la
+:kind: body
+:status: ok
+
+Nunc enim ad energeticas Facultates venio; quae circa proportiones Harmonicas occupantur. Est enim haec quoque duplex: nam aut in seipsa est operosa, aut in rebus extra se, utrinque assimilans opera sua proportionibus, aut inducens has in illa. Et illa quidem passivae similis est, ista citra controversiam in agendo exercetur, illa igitur inferiorum Animae facultatum rursum est soboles, ista superiorum: illa Naturae viribus subest; haec voluntati hominis. Illa sane motu pollet alterationis, quam corpori suo inferat, ut omnino facultati subsit vitali. Quod enim delectamur Harmoniis sonorum [#f_0213_m1]_, speciem passionis habet, quippe delinitionis demulsionisque, unde etiam a Philosophis a patiendo Sympathia dicitur animorum cum Cantu; est tamen revera operatio animae, naturali motu agentis in seipsam, seseque exuscitantis: ad quod illa non consilio, nec voluntate, sed instinctu naturali fertur: habetque jam ab ipso ortu connexas & in unum quasi conflatas Ideas, & Harmoniarum in sonos incorporatarum, & affectionum animi respondentium: ut non aliter ipsi sit implantata Idea Harmoniae, quam quatenus laetificat, estque delectabilium aliquid, & quatenus est Ideae motus conformis implexa. Hoc opinor :person:`Proclum <proclus>` supra voluisse; cum affirmaret, Paradigmata rerum Mathematicarum (& sic etiam, multoque magis Harmoniarum) inesse in Mente intellectualiter [#f_0213_g1]_, in Anima vero vitaliter [#f_0213_g2]_: sic enim inerunt etiam in facultate auditus sonore, in vitali sublunarium radiose & operative; sc. non sunt ipsa Paradigmata pura interna, sed Icones illorum, foras derivati.
+
+Quod vero non tantum delectamur Harmonia cantus, sed etiam digitorum, oris, pedum, corporisque motus accommodamus: id jam praestamus facultate animali, juncta voluntate. At cum etiam vocem ad Harmonias intelligibiles accommodamus [#f_0213_m2]_; meditantes concinnum cantum, antea non auditum: hic supremis infimisque omnibus facultatibus utimur: supremis quidem, quod & volumus, & consilio utimur; inferioribus vero, quod possumus, & quod etiam sine intellectione proportionum, solas Ideas intervallorum, natura inplantatas, cantu exprimimus, inconcinnis omnibus exclusis, per sola intervalla concinna divagantes.
+
+Hactenus igitur explicatas, facultates harmonicas essentialis illa Harmonia [#f_0213_m3]_, DEUS ipse, expiravit creando, ut qui est οὐσία ἐνεργείᾳ, inspiravitque hanc particulam suae imaginis, in Animas omnino omnes, secundum magis tamen & minus, qua inculcatione finem impono, & huic capiti.
+
+.. unit-break:: harmonices_mundi/liber_iv/cap_03
+
+CAPUT III.
+==========
+
+Quae sint Genera τῶν ἡρμοσμένων, hoc est, rerum seu sensilium seu immateriatarum; in quibus expressae sunt Harmoniae, sive a Deo, sive ab homine, & quomodo?
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Distinctas esse quaestiones facile patet 1. cui insint Harmoniae tanquam Agenti, Formanti, seu Opifici. 2. Cui insint tanquam operi formato. De priori egimus hactenus: de posteriori nunc porro agendum accuratius.
+
+.. [#f_0213_m1] *Marginalis (1619, p. 123)*: Quid secundum Harmonias patiatur Animus.
+.. [#f_0213_g1] *Marginalis (1619, p. 123, \*)*: νοερῶς,
+.. [#f_0213_g2] *Marginalis (1619, p. 123, †)*: ζωτικῶς
+.. [#f_0213_m2] *Marginalis (1619, p. 123)*: Ut Animi agant secundum rationes harmonias.
+.. [#f_0213_m3] *Marginalis (1619, p. 123)*: Unde Animis insint facultates Harmonicae.

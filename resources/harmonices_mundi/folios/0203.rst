@@ -1,0 +1,30 @@
+:folio: 0203
+:page: 113
+:signature: P1r
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_01
+:title: Liber IV cap_01 (p. 113)
+:language: la
+:kind: body
+:status: ok
+
+niae Archetypicae, duo ex parte terminorum, Materiale, ut analogice loquar, Circulus, & pars ejus ; Formale, rescissio partis per figuram demonstrativam ; & unum ex parte ipsius relationis terminorum, scilicet Efficiens (quodammodo) Mens.
+
+Cumque proportio omnis, & sic etiam haec partis circuli ad totum, sit in praedicamento Relationis, jam haec certa & descripta proportionis forma, habet se ut qualitas quartae speciei. Est enim Harmonia, Relatio quodammodo qualitativa [#f_relatio_qualitativa]_ seu figurata, quippe a figuris regularibus formata.
+
+Quod si prius ad Essentiam Harmoniae sensilis pertinuit, ut sensilia per speciem influerent in animam: quanto magis etiam hic necesse est, ut quos diximus Harmoniae secretae terminos, Circulum & Arcum eius; ii sint in mente ipsa intus: sive id quis per species intro receptas factum esse dicat, sive cum ipsa Mente perennaverint, ante omnem receptionem intus praesentes ; de quo jam porro nobis omnibus ingenii viribus erit dispiciendum.
+
+Cum autem ad hunc locum jam devenerimus ; non equidem sine luculenta injuria tam lectoris, philosophiae cupidi, quam Veterum, qui hanc philosophiae partem ante nos triverunt, ipsorum placita de rebus iisdem dissimulare possumus, quantum quidem nobis de iis constiterit. Unum tantum praemittendum censeo ; distinguendum esse inter species ipsas mathematicas, [#f_species_in_anima]_ Circulum, & Arcum ejus; interque comparationem eorum : & hoc ideo; quia si species ipsae, ceu termini, collocandae sunt intus in anima sine receptione; multo magis Harmonia, quae est inter illas partes, in mente collocanda erit, ut non habeat essentiam suam extra illam, quippe cum eius essentia consistat in actione aliqua mentis circa species illas. Et circulus quidem cum arcubus sic sunt in Anima, ut citra controversiam sint etiam in sensilibus: at Harmonia, quae est inter circulum ejusque partem ; quoad formale suum, nullo modo est extra animam; ut supra patuit exemplo Numeri. Jam veterum argumenta sunt praeripue [#f_praeripue]_ de speciebus ipsis, re simpliciori; Harmonia vero res est magis composita.
+
+Et hoc est discriminis inter :person:`Aristotelem <aristotle>`, :person:`Platonem <plato>`, :person:`Proclum <proclus>`, ex una parte, interque :person:`Ptolemaeum <ptolemy>` ex altera. Illi enim de ESSE specierum disputant, :person:`Ptolemaeus <ptolemy>` de ESSE Harmoniae. Sed :person:`Ptolemaei <ptolemy>` Textum nos in Appendicem totius Operis rejiciemus ; ne nobis, quod initio capitis huius verebamur, turbas concitet; Illos vero, qui appositissime ad praesentem speculationem loquuntur, jam audiemus.
+
+Et :person:`Platonis <plato>` quidem de rebus Mathematicis sententia haec erat, [#f_platonis_dogma]_ Mentem humanam omnes & species seu figuras, & axiomata, & conclusiones de rebus, seipsa edoctam esse; cum vero videtur erudiri, id nihil aliud esse, quam admoneri per diagrammata sensilia, rerum earum, quas secum ipsa sciat. Id singulari artificio repraesentat in dialogis, introducto puero, qui rogatus a magistro, respondet omnia ad votum.
+
+:person:`Aristoteles <aristotle>` contra in Metaphysicis, commentum hoc appellat, [#f_aristotelis_dogma]_ λόγον πλασματώδη, πρὸς τὴν ὑπόθεσιν βεβιασμένον: Nec enim haec Mathematica seorsim a sensilibus usquam subsistere : nec
+
+.. [#f_relatio_qualitativa] *Marginalis Kepleri (1619, p. 113)*: Harmonia est Relatio qualitativa.
+.. [#f_species_in_anima] *Marginalis Kepleri (1619, p. 113)*: Quomodo Genera & Species rerum Mathematicarum insint in Anima.
+.. [#f_praeripue] *Nota diplomatica (1619, p. 113)*: The 1619 Linz print contains the letter substitution ``praeripue`` (``præripuè``) for ``praecipue``.
+.. [#f_platonis_dogma] *Marginalis Kepleri (1619, p. 113)*: Platonis dogma de subsistentia Mathematicarum rerum.
+.. [#f_aristotelis_dogma] *Marginalis Kepleri (1619, p. 113)*: Aristotelis dogma contrarium.

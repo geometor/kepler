@@ -11,3 +11,7 @@ Definition VIII: Summary
 ========================
 
 Defines Kepler's constructibility boundary—equivalent in modern Galois theory to :math:`\deg_{\mathbb{Q}}(s_n/D) = 2^k`—and hosts the synoptic comparison plate contrasting the Euclidean pentagon (:math:`n=5`) with the cubic heptagon (:math:`n=7`).
+
+.. picture:: /_static/figures/fig06_scibilia_pentagon_vs_heptagon.svg
+   :alt: Constructible Euclidean Pentagon and Decagon versus Non-Constructible Regular Heptagon
+   :caption: Calibrated editorial schematic: Constructible Euclidean pentagon and decagon versus non-constructible regular heptagon.

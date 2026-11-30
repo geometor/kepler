@@ -1,0 +1,24 @@
+:folio: 0076
+:page: Tab. A–X (ad p. 53)
+:signature: Tab. I
+:book: Harmonices Mundi — Liber II
+:section: 02_liber_ii
+:unit: harmonices_mundi/liber_ii/prop_19
+:title: Liber II Copperplate I — Planar Congruences A–X
+:language: la
+:kind: body
+:status: ok
+
+.. container:: kepler-plate-pair
+
+   .. picture:: 0076.g1.png
+      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I — Congruentiae planae et semisolidae A–X
+      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I (ad fol. 53) — Figurae A–K (supra) et L–X (infra).
+
+   .. picture:: 0076.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabula aenea I — Congruentiae planae A–X (Lincii 1619, fol. 0076)
+      :caption: Vectorisatio calibrata (0076.g1.svg): Tabula aenea I — Figurae A–X (fol. 0076).
+
+| **TABULA AENEA I (ad fol. 53): A–K, L–X**
+| *A.* Heptagonum antiprisma (Def. X, XIII). *B.* Heptagonum prisma (Def. X, XIII). *C.* Pentagonus imparilaterus duabus speciebus cinctus (Prop. XVII). *D.* Trigoni seni (Prop. XVIII). *E.* Tetragoni quaterni (Prop. XVIII). *F.* Hexagoni terni (Prop. XVIII). *G.* Rhombi ex binis Trigonis (Prop. XVIII). *H.* Tres Pentagoni hiantes cum quarto punctis signato (Prop. XVI, XVIII). *I.* Tres Heptagoni se invicem tegentes (Prop. XVIII). *K.* Stellae sexangulae ex Dodecagono cum Tetragonis (Prop. XVIII).
+| *L.* Quatuor Trigoni et Hexagonus (Prop. XIX.1). *M, N, O.* Tres Trigoni et duo Tetragoni (Prop. XIX.2). *P, R.* Bini Trigoni et bini Hexagoni (Prop. XIX.3). *S.* Trigonus et duo Dodecagoni (Prop. XIX.4). *T.* Stella Dodecangula cum Trigonis (Prop. XIX.4). *V.* Tetragonus et duo Octogoni (Prop. XIX.5). *X.* Stella Octogonica cum Tetragonis (Prop. XIX.5).

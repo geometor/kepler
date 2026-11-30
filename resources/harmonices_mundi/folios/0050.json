@@ -1,0 +1,20 @@
+{
+  "folio": "0050",
+  "section": "liber_i_prop_45",
+  "title": "Harmonices Mundi — liber_i/prop_45 (fol. 0050)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0050.g1.png",
+      "svg_file": "0050.g1.svg",
+      "bbox": [
+        352,
+        1536,
+        487,
+        488
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 32, fol. 0050): Regular heptagon BCDEFGH and chord diagonals."
+    }
+  ]
+}

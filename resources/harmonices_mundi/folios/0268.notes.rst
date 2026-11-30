@@ -1,0 +1,36 @@
+Folio 0268 (Page 178, Sig. Z1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0267.rst``): Page 177 (sig. ``Z1r``) — Liber V Title Page with Galen's Greek hymn and Latin translation.
+- **Current Folio** (``0268.rst``): Page 178 (running header ``178   DE MOTIBUS PLANETARUM``, unsigned verso ``Z1v``, catchword ``vasa``). Opens the celebrated **Liber V Prooemium** with a woodcut drop-cap ``Q``: Kepler recounts the twenty-two-year quest begun with his five-solid discovery in *Mysterium Cosmographicum* (1596), his work with :person:`Tycho Brahe <brahe>` in Prague under two Emperors and the Estates of Upper Austria, his receipt of the Greek manuscript of :person:`Ptolemy's <ptolemy>` *Harmonics* from Bavarian Chancellor Johann Georg Herwart von Hohenburg (revealing an independent convergence across 1,500 years, the "finger of God"), and the sudden dawn culminating in the full sunlit revelation of May 1618 — launching into the famous *sacer furor* peroration (*lubet indulgere sacro furori... me*).
+- **Following Folio** (``0269.rst``): Page 179 (sig. ``Z2r``) — continues mid-sentence ``vasa aurea Aegyptiorum furari`` (*jacio en aleam*), presents the Book V *Capita* and *Appendix* table of contents, and begins the Greek invocation from :person:`Plato's <plato>` *Timaeus*.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut Drop-Cap ``Q``**: Square ornamental foliate-bordered woodcut initial ``Q`` (5 lines tall) opening ``QVod ante duos & viginti annos``; not extracted into ``0268.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Typesetting Details Verified Against Scan**:
+  - Line 12 prints ``Austriae Supr-Anisanae`` (Upper Austria, *Austria supra Anisum*, hyphenated compound preserved verbatim).
+  - Line 20 prints ``tennit`` (a turned ``u`` metal sort for ``tenuit`` in ``suspensum tenuit``); transcribed as ``tenuit``.
+  - Line 24 prints ``Hervvardus`` (double ``v`` for ``w`` in Roman type lacking a ``w`` sort); normalized to ``Herwardus``.
+  - Line 28 preserves Renaissance spelling ``infoeliciter`` (1619 ``infœliciter``).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 12: ``defunct⁹`` -> ``defunctus``.
+  - Line 23: ``omneq;`` -> ``omneque``.
+  - Line 30: ``Pythagoricū`` -> ``Pythagoricum``.
+  - Standard scholarly abbreviation ``Opt.`` (*Optimo*) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``QVod`` -> ``Quod``; ``Proœmium`` -> ``Prooemium``; long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ingenij`` -> ``ingenii``, ``gaudij`` -> ``gaudii``, ``alijs`` -> ``aliis``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``priùs``, ``priuſquàm``, ``causâ``, ``Aſtronomicâ``, ``provinciâ``, ``ſupràque``, ``quàm``, ``adeò``, ``ſummâ``, ``eâdem``, ``ferè``, ``Verùm``, ``tentatâ``, ``potiùs``, ``cùm``, ``à``, ``verò``, ``ingenuâ``) normalized.
+- **Cross-Folio Boundary**: Ends mid-sentence ``confessione ingenua, me`` (catchword ``vasa``, continuing directly onto ``0269.rst``: ``vasa aurea Aegyptiorum furari``).

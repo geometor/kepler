@@ -1,0 +1,39 @@
+:folio: 0030
+:page: 12
+:signature: b2v
+:book: Harmonices Mundi — Liber I
+:section: 01_liber_i
+:unit: harmonices_mundi/liber_i/def_18
+:title: Liber I Def. XVIII–XX & Prop. XXI (p. 12)
+:language: la
+:kind: body
+:status: ok
+
+Hic Rectangulum binarum metimur quidem plano quadrato diametri, at non etiam summam quadratorum: nam ei solum invenimus duas lineas, Rectangulum ei aequale formantes, quarum quadrata metiamur quadrato diametri.
+
+.. unit-break:: harmonices_mundi/liber_i/def_19
+
+XIX. Definitio.
+---------------
+
+Septimus adhuc ignobilior scientiae gradus est, cum duarum inter se incommensurabilium neuter effectus est effabilis, nec summa quadratorum, nec commune Rectangulum; sed tamen adhuc utrumque Meson.
+
+*Hisce sunt effectu similes, duae Mesae potentia sola commensurabiles, quarum una sit ad alteram, ut una earum, quas inter MESE vere est Media proportionalis, commensurabilium sc: sola potentia, ad tertiam aliquam, sola potentia commensurabilem, per 29. Decimi Eucl.*
+
+*Has tres bigas, duplici genere Planorum distinctas, Euclides ob id potissimum docet invenire, quia faciunt ad compositionem & constitutionem specierum sequentium.*
+
+.. unit-break:: harmonices_mundi/liber_i/def_20
+
+XX. Definitio.
+--------------
+
+Ergo scientiae Gradus Octavus ex praemissis interpositis derivatur, estque linearum iterum singularium, sed quae compositione duorum nominum, sc. duarum copulatarum ex praecedentibus copulis, vel abstractione unius, Epharmozusae dictae, ab altera socia, constituuntur, novam speciem facientes. Ut sic in his sciamus seu mensuremus non integras lineas, non integrarum quadrata, non bina unuscuiusque Nomina, sed eorum iuncta quadrata & commune Rectangulum, ut praecedentibus XVIII. XIX. Et quamvis totidem scientiae gradus numerare possemus, quot sunt futurae species, quarum semper prior est posteriore nobilior : quia tamen quaelibet compositio vel abstractio ad suum gradum respicit, nec ipso compositionis vel abstractionis opere constituitur ulla diversitas, sed omnes se habent ex aequo ad suas Nominum seu Elementorum bigas : ideo unum solum earum gradum faciemus : sed species eius sciamus nobilitate distinctas.
+
+.. unit-break:: harmonices_mundi/liber_i/prop_21
+
+XXI. Propositio.
+----------------
+
+Sciendum est autem, ex duabus inter se longitudine commensurabilibus nihil fieri, quod hic in censum venire debeat : sive Effabiles illae fuerint, sive Mesae, sive Ignobiliores.
+
+*Nam si commensurabiles longitudine, tota etiam ex iis composita, erit partibus commensurabilis. Atqui qua Effabili commensuratur, Effabilis est:*

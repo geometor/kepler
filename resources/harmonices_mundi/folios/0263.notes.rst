@@ -1,0 +1,44 @@
+Folio 0263 (Page 173, Sig. Y3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0262.rst``): Page 172 (sig. ``Y2v``, catchword ``eſſet``) — ends mid-sentence ``adeo ut alteri eorum ludus``.
+- **Current Folio** (``0263.rst``): Page 173 (running header ``HARMONICIS LIB. IV.   173``, printed signature ``Y 3`` = ``Y3r``, catchword ``ria in``). Concludes the account of the two men killed fortuitously (one by lightning, one by a stray hunter's bullet); distinguishes divine providence and human sin from the readable stars; proposes as a conjecture (citing Daniel IX) that natal constellations may naturally impede guardian angels against the aerial hosts (``πανδημεὶ``) while angels still send occult warnings (such as those preceding the recent mountain landslide in Rhaetia / Piuro, 1618); and returns to the essence of the vital faculty, asking how the fetus lives in the womb prior to birth and answering that it is illuminated by the maternal vital flame through the umbilical vein and artery. Ends mid-word ``quae arte-``.
+- **Following Folio** (``0264.rst``): Page 174 (sig. ``Y3v``) — opens ``teria in cor foetus inseritur,`` (a 1619 cross-page dittography of ``-te-`` for ``arteria``, annotated on ``0264.rst``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Right margin, beside lines 5–8 (anchored after ``genios, quod`` via ``[#f_0263_m1]_``): ``Sæpe pecca ta cauſæ fortuito-rum.`` -> ``Saepe peccata causae fortuitorum.``
+- Right margin, beside lines 18–20 (anchored at ``Sed`` via ``[#f_0263_m2]_``): ``Facta homi num non ex cœlo.`` -> ``Facta hominum non ex coelo.``
+- Right margin, beside lines 23–26 (anchored at ``Itaque`` via ``[#f_0263_m3]_``): ``An genio negocij q̄d cum geneſi clientis?`` -> ``An genio negocii quid cum genesi clientis?``
+- Right margin, beside lines 35–36 (anchored after ``justae`` via ``[#f_0263_m4]_``): ``Geniorum monitiones`` (no terminal period in 1619).
+- Right margin, beside lines 42–45 (anchored at ``Quaeri`` via ``[#f_0263_m5]_``): ``Quod ſit vi tæ hominis in utero principium & quale?`` -> ``Quod sit vitae hominis in utero principium & quale?``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 1 begins ``eſſet, ſaltu`` (with comma after ``esset,``; the earlier draft placed ``esset`` at the end of p. 172 without comma).
+  - Right margin lines 23–26 print ``An genio negocij q̄d cum geneſi clientis?`` (``cum genesi clientis?``, "with the nativity of his client"); the earlier draft misread ``geneſi`` as ``genio``.
+  - Line 30 prints a colon after ``Nati:`` (not semicolon).
+  - Line 41 prints ``Redeundum nunc nobis eſt`` — the pronoun ``nobis`` was omitted in ``cap_07/la.rst`` and is restored here directly from the 1619 scan.
+  - Line 46 prints ``flam̄ulæ`` (expanded to ``flammulae`` with double ``m``; the earlier draft missed the macron and printed ``flamulae``).
+  - Line 47 ends mid-word ``quæ arte-`` (catchword ``ria in``), whereas p. 174 / fol. ``0264`` opens ``teria in cor fœtus`` (a 1619 cross-page dittography of ``-te-`` for ``arteria``). Preserved verbatim across both folios and annotated on ``0264.rst``.
+- **Italic Proverb**: Line 32 sets ``*Nulla calamitas sola*`` in italic type; preserved in RST italics.
+- **Polytonic Greek Preserved Verbatim**:
+  - Line 29: ``πανδημεὶ`` (adverb, "with the whole host / en masse").
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``p̄`` -> ``per`` (line 1), ``hominē,`` -> ``hominem,`` (line 5), ``multumq;`` -> ``multumque`` (line 8), ``com̄iſeratione`` -> ``commiseratione`` (line 8), ``illiq;`` -> ``illique`` (line 14), ``Itaq;`` -> ``Itaque`` (line 23), ``Provinciarū`` -> ``Provinciarum`` (line 25), ``ſingulorū`` -> ``singulorum`` (line 27), ``hominū`` -> ``hominum`` (line 27), ``cōmodè`` -> ``commode`` (line 28), ``atq;`` -> ``atque`` (line 31), ``plerumq;`` -> ``plerumque`` (line 34), ``n.`` -> ``enim`` (line 42), ``demū`` -> ``demum`` (lines 43, 44), ``fœt⁹`` -> ``foetus`` (line 43), ``vitalē`` -> ``vitalem`` (line 44), ``utrū`` -> ``utrum`` (line 44), ``facultatē`` -> ``facultatem`` (line 45), ``flam̄ulæ`` -> ``flammulae`` (line 46).
+  - Margin: ``q̄d`` -> ``quid`` (with crossbar through ``q`` descender).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``genij`` -> ``genii``, ``radijs`` -> ``radiis``, marginal ``negocij`` -> ``negocii``), diaeresis ``aëris`` -> ``aeris``, comma-shaped line-end hyphen ``re,/rum`` -> ``rerum`` (lines 23–24), and Latin grave/circumflex diacritics (``à``, ``cùm``, ``quî``, ``quòd``, ``fortuitò``, ``quâ``, ``patriâ``, ``imò``, ``priùs``, ``figurâ``, ``multò``, ``publicè``, ``minùs``, ``cōmodè``, ``verò``, ``Sanè``, ``Omninò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-sentence ``esset, saltu per praecipitia`` (continuing ``alteri eorum ludus`` from ``0262.rst``) and ends mid-word ``quae arte-`` (catchword ``ria in``), joining ``teria in cor foetus`` (1619 dittography) on ``0264.rst``.

@@ -1,0 +1,36 @@
+Folio 0163 (Page 73, Sig. K1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0162.rst``): Page 72 (sig. ``I4v``, catchword ``Nihil``) — introduces Modes I–IV of the eight Ecclesiastical Modes.
+- **Current Folio** (``0163.rst``): Page 73 (running header ``HARMONICIS LIB. III.   73``, right-margin running chapter mark misprinted ``CAP. XV.`` for ``CAP. XIV.``, printed signature ``K`` = ``K1r``, catchword ``magis``). Completes the reconciliation of the eight Ecclesiastical Modes (*Phrygius/Hypophrygius* -> Species ``XI``, *Lydius/Hypolydius* -> Species ``XIII``, *Mixolydius/Hypomixolydius* -> Species ``II``), appends an extensive right-margin scholium distinguishing three senses of modal *altitudo* (and defining *Plagii* vs. *Authentae*), shows why modes on *G* enjoy four pure consonances while modes on *F* and *e* rely on adulterine fourths and fifths, and explains the significance of the remaining ten octave species.
+- **Following Folio** (``0164.rst``): Page 74 (sig. ``K1v``) — opens ``magis alii minus ;``, concluding **Caput XIV** with Kepler's auditory defense of the comma and opening **Caput XV** (*Qui Modi vel Toni, quibus serviant Affectibus.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 1: ``CAP. XV.`` (1619 printer's slip for running chapter marker ``CAP. XIV.``, logged here rather than as a body footnote).
+- Right margin, running lines 2–48 (explicitly anchored with printed ``*`` before ``altitudinis`` in paragraph 1, line 4; transcribed in ``[#f_0163_altitudo]_``): long 3-part scholium defining the three senses of modal *altitudo* (*1 absoluta & materialis*, *2. Formalis ipsius radicis*, *3. Iterum formalis, altitudo Melodiae respectu suae radicalis clavis*, distinguishing *Plagios* from *Authentas*).
+
+Graphics & Ornaments
+--------------------
+
+- **Five Unextracted 5-Line Musical Staves**: None are registered in a ``0163.json`` manifest; all are documented via footnotes without referencing non-existent ``.g*.png`` files:
+  1. Right of paragraph 1: two-bar alto-clef skeleton staff for Modes III–IV.
+  2. Full-width G-clef staff (with flat) for Modes V (*Quintus vulgaris Lydius*) and VI (*Sextus vulgaris Hypolydius*).
+  3. Right of paragraph 2: three-bar alto-clef skeleton staff (with flat and ``vel`` beneath the 3rd bar) for Modes V–VI.
+  4. Full-width bass-clef staff for Modes VII (*Septimus vulgaris Mixolydius*) and VIII (*Octavus vulgaris Hypomixolydius*).
+  5. Right of paragraph 3: two-bar bass-clef skeleton staff for Modes VII–VIII.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body text: ``eſtq;`` -> ``estque``, ``Quinq;`` -> ``Quinque``, ``ſuntq;`` -> ``suntque``, ``diſtinguunturq;`` -> ``distinguunturque``, ``ijq;`` -> ``iique``.
+  - Right-margin scholium: ``quodā-modo`` -> ``quodammodo``, ``etiamq;`` -> ``etiamque``, ``aſcēdat`` -> ``ascendat``, ``Sy-ſtēatis`` -> ``Systematis``, ``cujuſ-q;`` -> ``cujusque``, ``Neq;`` -> ``Neque``, ``Iterū`` -> ``Iterum``, ``quartā`` -> ``quartam``, ``ta-mē`` -> ``tamen``, ``Itaq;`` -> ``Itaque``, ``igr.`` -> ``igitur``, ``demittē-tes`` -> ``demittentes``; tight kerning ``poſſemuscum`` -> ``possemus cum``.
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``conſonantijs`` -> ``consonantiis``, ``ijq;`` -> ``iique``, ``alij`` -> ``alii``); Latin grave/circumflex diacritics stripped (``quàm``, ``manifeſtiſſimè``, ``quòd``, ``noſtrâ``, ``multò``, ``primâ``, ``verò``, ``infrà``, ``quartâ``, ``cùm``, ``nequaquàm``, ``facilè``, ``variè``, marginal ``permutatâ``, ``quâ``).
+  - Blackletter ``hh`` in ``e ♮♮.`` rendered as ``♮♮``; preserved Kepler's single-``m`` spelling ``accomodare`` verbatim.
+- **Cross-Folio Boundary**: Opens cleanly with ``Nihil manifestius`` and ends mid-sentence ``ab his positis, alii`` (catchword ``magis``), joining ``magis alii minus ;`` on ``0164.rst``.

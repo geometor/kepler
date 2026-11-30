@@ -1,0 +1,50 @@
+:folio: 0285
+:page: 193
+:signature: Bb1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_04
+:title: Liber V cap_04 (p. 193)
+:language: la
+:kind: body
+:status: ok
+
+quando conversione facta ab earum una, revertuntur ad oppositam; ut cum est Planeta humilimus & Soli vicinissimus, eoque in uno gradu Eccentrici moratur quam minimum, & vicissim in una die maximum arcum Eccentrici diurnum conficit, & velocissimus ex Sole apparet: tunc illius motus manet aliquandiu in hoc vigore, sine sensibili variatione: donec superato perihelio planeta paulatim inceperit a Sole discedere in linea recta longius; tunc simul & in gradibus Eccentrici moratur diutius: aut si unius diei motum consideres, sequenti quoque die proficit minus, multoque etiam tardior ex Sole apparet: donec summae Apsidi appropinquaverit, faciens intervallum a Sole maximum; tunc enim & diutissime omnium moratur in uno gradu Eccentrici; aut contra, in una die minimum ejus arcum conficit, multoque etiam minorem & totius ambitus sui minimam facit apparentiam.
+
+Denique haec omnia sunt vel unius alicujus Planetae per diversa tempora; vel sunt in planetis diversis; sic ut supposita temporis infinitate, omnes affectiones circuitus unius planetae, cum omnibus affectionibus circuitus alterius planetae, eodem temporis momento concurrere & comparari possint: & tunc integri quidem Eccentrici, inter se comparati, proportionem habent eandem, quam ipsorum semidiametri, seu intervalla mediocria; arcus vero Eccentricorum duorum, aequaliter vel eodem numero denominati, habent tamen inaequales veras longitudines in proportione totorum Eccentricorum. Verbi causa, gradus unus in *Sphaera* Saturni duplo fere major est, quam gradus unus in Sphaera Jovis. Et vicissim, arcus diurni Eccentricorum expressi numeris astronomicis, non exhibent proportionem verorum itinerum, quae globi in una die conficiunt per auram aetheream, quia singulae unitates denotant in ampliori circulo Planetae superioris, itineris particulam majorem, in angustiori vero circulo inferioris, particulam minorem. Ut sic haec iam accedat considerationis pars sexta, de Itineribus binorum Planetarum diurnis.
+
+Primum igitur sumamus secundum ex positis; Tempora scilicet periodica Planetarum: quae continent summas collectas ex omnibus Moris omnium Graduum totius ambitus, longis, mediocribus, parvis. Et deprehensum est ab antiquo ad nos usque, quod Planetae circa solem reditus suos absolvant, ut sequitur in Tabella.
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - *Diebus*
+     - *Diei scrupulis.*
+     - *Ergo diurni medii (Min. Sec. Tert.)*
+   * - *Saturnus*
+     - *18769.* [#f_0285_n1]_
+     - *12*
+     - *2. 0. 27.*
+   * - *Iupiter*
+     - *4332.*
+     - *37*
+     - *4. 59. 8.*
+   * - *Mars*
+     - *686.*
+     - *59*
+     - *31. 26. 31.*
+   * - *Tellus cum Luna*
+     - *365.*
+     - *15*
+     - *59. 8. 11.*
+   * - *Venus*
+     - *224.*
+     - *42*
+     - *96. 7. 39.*
+   * - *Mercurius*
+     - *87.*
+     - *58*
+     - *245. 32. 25.*
+
+.. [#f_0285_n1] *Nota diplomatica (1619, p. 193)*: The 1619 Linz print misprints Saturn's periodic time in days as ``18769.`` (for ``10759.``, printed correctly in the immediately following bisection table on p. 194 / fol. ``0286``); preserved verbatim.

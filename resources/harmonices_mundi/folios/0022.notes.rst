@@ -1,0 +1,36 @@
+Folio 0022 (Page 4, Sig. A2v) — Transcription & Diplomatic Notes
+================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0021.rst``): Page 3 (sig. ``A2r``, catchword ``dicen-``), ending mid-sentence ``invehitur, magna``.
+- **Current Folio** (``0022.rst``): Page 4 (running header ``4   De Figurarum Harmon.``, unsigned verso ``A2v``, catchword ``tem``). Continues the *Liber I Prooemium*: compares Lazarus Schonerus's reception of *Mysterium Cosmographicum* with Ramus's rejection of Proclus, proposes a mystical-Copernican reinterpretation of the Pythagorean elemental assignment of the five Platonic solids (Cube = Saturn, Octahedron = Mercury, Tetrahedron = Mars/*Pyrois*, Icosahedron = Venus/``Ἀφροδίτη``, Dodecahedron = Earth/*Mundus*), and opens Kepler's response to :person:`Willebrord Snellius's <snellius>` dismissal of Euclid Book X in his preface to Ludolph van Ceulen's *Problemata*.
+- **Following Folio** (``0023.rst``): Page 5 (sig. ``A3r``) — opens mid-word ``templationum``, completing ``con-`` as ``contemplationum``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside lines 1–5 (anchored at ``Schonerus`` via ``[#f_schoneri_sententia]_``): ``Lazari Schoneri ſentētia de quinq; figuris ſolidis`` -> ``Lazari Schoneri sententia de quinque figuris solidis``
+- Left margin, beside lines 12–16 (anchored at ``Pythagorici`` via ``[#f_pythagoreorum_mystica]_``): ``Pythagoreorum de qn̄q; figuris Myſtica interpretatio`` -> ``Pythagoreorum de quinque figuris Mystica interpretatio``
+- Left margin, beside lines 43–47 (anchored at ``Snellium`` via ``[#f_snellii_sententia]_``): ``Willebrordi Snellij de Binominalibus ſententia:`` -> ``Willebrordi Snellii de Binominalibus sententia:``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek**: Line 34 prints ``Ἀφροδίτη`` (with ``ρο`` ligature); preserved verbatim as ``Ἀφροδίτη``.
+- **Diaereses Preserved**: Authentic vocalic diaereses ``Aëri``, ``Aër``, ``Octaëdron``, ``Octaëdro``, ``Tetraëdron``, ``Icosaëdron``, ``Icosaëdro``, ``Dodecaëdron`` preserved verbatim from 1619.
+- **Italic Quotation**: Snellius's verdict *ad usum inutilem esse divisionem illam ineffabilium in tredecim species.* preserved in italics as printed.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``namq;`` -> ``namque``, ``quinq;`` -> ``quinque`` (and marginal ``qn̄q;`` -> ``quinque``), ``attribuerūt`` -> ``attribuerunt``, ``tardiſſimū`` -> ``tardissimum``, marginal ``ſentētia`` -> ``sententia``.
+  - Standard abbreviation ``ap.`` (*apud*, line 25) preserved verbatim.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``j`` -> ``i`` (``judicium`` -> ``iudicium``, ``subjectum`` -> ``subiectum``, ``alijs`` -> ``aliis``, ``quinarij`` -> ``quinarii``, ``cujus`` -> ``cuius``, ``Jove`` -> ``Iove``, ``ejus`` -> ``eius``, ``subjecti`` -> ``subiecti``, ``Mysterijs`` -> ``Mysteriis``, marginal ``Snellij`` -> ``Snellii``).
+  - Long-s ``ſ`` and ligatures ``æ``/``œ`` normalized; ``Ludolphi à Côllen`` regularized to ``Ludolphi a Collen`` (1619 prints circumflex ``Côllen`` for Ludolph van Ceulen); grave/circumflex accents stripped.
+  - Renaissance spellings preserved: ``foelicior``, ``caeteros``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``& si nullus con-`` (catchword ``tem``), joining ``templationum`` on ``0023.rst`` as ``contemplationum``.

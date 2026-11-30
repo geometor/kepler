@@ -1,0 +1,42 @@
+Folio 0339 (Page 247, Sig. Hh4r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0338.rst``): Page 246 (sig. ``Hh3v``, catchword ``aut``) — ends mid-clause ``adorandosve``.
+- **Current Folio** (``0339.rst``): Page 247 (running header ``HARMONICIS LIBER V.   247``, unsigned recto ``Hh4r``, catchword ``Nam``). Draws an epistemological analogy between the six revolving planets and discursive reasoning (``τῆς διανοίας``, ``τοῦ διανοητικοῦ``) versus the stationary rotating Sun (confirmed by sunspots, *maculae Solis*) and simple intuitive intellect (``τὸν νοῦν``, ``τὸ νοερὸν``); cites *De Stella Nova* ch. 24, *Astronomia Nova* (*commentariis de motu Martis*), Book IV fol. 117, and *Astronomiae Pars Optica* ch. 9; and dreams (emulating Plato's *Atlantis* and Cicero's *Dream of Scipio*) of discursive minds inhabiting the planetary globes while simple intellect (``πῦρ νοερὸν seu Νοῦν``) dwells in the Sun.
+- **Following Folio** (``0340.rst``): Page 248 (sig. ``Hh4v``) — opens ``Nam`` and concludes **Caput X** and the five books of *Harmonices Mundi* with the closing hymn and colophon.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: chapter rubric ``CAP. X.`` (not anchored as footnote).
+- Right margin, beside lines 3–8 (anchored after ``corde Mundi`` via ``[#f_0339_m1]_``): ``Vide Libri mei de ſtella nova caput XXIV de Anima Mundi & nonnullis ej⁹ munijs:`` -> ``Vide Libri mei de stella nova caput XXIV de Anima Mundi & nonnullis ejus muniis:``
+- Right margin, beside lines 11–13 (anchored after ``Solis gyrationem`` via ``[#f_0339_m2]_``): ``De qua teſtantur maculæ Solis`` -> ``De qua testantur maculae Solis`` (no terminal period in 1619).
+- Right margin, beside lines 14–18 (anchored at ``Nam`` via ``[#f_0339_m3]_``): ``Demonſtratum hoc in cōmentarijs de motu Martis.`` -> ``Demonstratum hoc in commentariis de motu Martis.``
+- Right margin, beside lines 18–19 (anchored at ``Adeoque`` via ``[#f_0339_m4]_``): ``Vid. fol. 117 lib. IV.``
+- Right margin, beside lines 21–24 (anchored at ``Ex adverso`` via ``[#f_0339_m5]_``): ``Vide Opticam Aſtronomiæ partem CAP. IX.`` -> ``Vide Opticam Astronomiae partem CAP. IX.``
+- Right margin, beside lines 36–43 (anchored after ``somniare incipiat:`` via ``[#f_0339_m6]_``): ``Liceat & fabulando Platonis Atlanticā, & ſomniando Ciceronis Scipionem imitari,`` -> ``Liceat & fabulando Platonis Atlanticam, & somniando Ciceronis Scipionem imitari,`` (ending with a comma in 1619).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Verified Against Scan**:
+  - ``τῆς διανοίας`` & ``τὸν νοῦν`` (line 9), ``ἀμετάθετον`` (line 12), ``τοῦ διανοητικοῦ`` & ``τὸ νοερὸν`` (line 13, using 17th-century ``-ου`` ligatures), ``πῦρ νοερὸν`` (line 42), ``Νοῦν`` (line 43).
+- **1619 Readings Verified Against Scan**:
+  - Line 12 prints Renaissance spelling ``spacio`` (and line 25 ``spaciorum``); preserved verbatim.
+  - Line 26 prints ``Harmonias istas: illi`` with faint colon/semicolon; transcribed as ``istas; illi``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``p̄sertim`` -> ``praesertim``, ``Adeòq;`` -> ``Adeoque``, ``nunq̄`` -> ``nunquam``, ``iḡr`` -> ``igitur``, ``cujusq;`` -> ``cujusque``, ``q̄dem`` -> ``quidem``, ``utiq;`` -> ``utique``.
+  - Nasal macrons: ``succedētes`` -> ``succedentes``; marginal ``cōmentarijs`` -> ``commentariis``, ``Atlanticā`` -> ``Atlanticam``.
+  - ``-us`` suspension ``⁹``: ``mentib⁹`` -> ``mentibus``, ``Procl⁹`` -> ``Proclus``, marginal ``ej⁹`` -> ``ejus``.
+  - Standard scholarly abbreviations retained: ``sc.``, marginal ``Vid.``, ``fol.``, ``lib.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis``, ``ij`` -> ``ii``, marginal ``munijs`` -> ``muniis``, ``commentarijs`` -> ``commentariis``), ligature ``æ`` -> ``ae``, and Latin grave/circumflex diacritics (``porrò``, ``Humanâ``, ``liberè``, ``Quòd``, ``ineptè``, ``quòd``, ``adeò``, ``seipsâ``, ``Adeòque``, ``eò``, ``à``, ``suprà``, ``cùm``, ``Harmoniâ``, ``suavissimâ``, ``verò``) normalized.
+- **Cross-Folio Boundary**: Opens mid-clause ``aut Theurgicis superstitionibus`` and ends cleanly at paragraph end ``quicumque ille sit.`` (catchword ``Nam`` leads into ``0340.rst``).

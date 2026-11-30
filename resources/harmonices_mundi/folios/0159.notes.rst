@@ -1,0 +1,36 @@
+Folio 0159 (Page 69, Sig. I3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0158.rst``): Page 68 (sig. ``I2v``, catchword ``In``) — derives octave species ``I``–``V`` (*G*, *A*, *b*) and excludes *Ge*.
+- **Current Folio** (``0159.rst``): Page 69 (running header ``HARMONICIS LIB. III.   69``, right-margin running chapter mark ``CAP. XIV.``, unsigned recto ``I3r``, catchword ``Deniq;``). Continues the systematic derivation of legitimate octave species from the *Rete intervallorum*: Species ``VI`` (*♮* and coinciding *C*), ``VII`` (*C*), ``VIII`` (*ce* and *d*), ``IX``–``X`` (*d*), ruling out *de* by Law VIII of Caput XIII, and deriving Species ``XI``–``XIII`` (*e* and coinciding biform *f*).
+- **Following Folio** (``0160.rst``): Page 70 (sig. ``I3v``) — opens ``Denique in Octava fe``, completing Species ``XIV`` and grouping all 14 species into the three traditional modal orders.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, beside line 2: ``CAP. XIV.`` (running chapter marker, logged here rather than as a body footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **Ten Unextracted 5-Line Musical Staves (Two Vertical Blocks on Left)**: None are registered in a ``0159.json`` manifest; all are documented via ``[#f_0159_staves1]_`` and ``[#f_0159_staves2]_`` without referencing non-existent ``.g*.png`` files:
+  - Upper block (6 bass-clef staves): ``VI.`` (*♮*), ``VI.`` (*C* with flat), ``VII.`` (*C*), ``VIII.`` (*d* with flat), ``IX.`` (*d* natural), ``X.`` (*d* with sharps).
+  - Lower block (4 bass-clef staves): ``XI.`` (*e* natural), ``XII.`` (*e* with sharps), ``XIII.`` (*e* with four sharps), ``XIII.`` (*f* with flat + barline + ``vel`` upper variant).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended 1619 Printer's Slip**:
+  - Line 1 prints ``Iu Octava ♮`` (turned ``n`` printed as ``u``); emended to ``In``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``cū`` -> ``cum`` (Species VI *Octava C*), ``ſemitoniū`` -> ``semitonium`` (*Octava de*).
+  - Standard abbreviations ``prioris C.`` (*prioris Capitis*) and ``sc:`` preserved verbatim.
+- **Orthographic & Musical Regularizations (1619 Print -> Normalized Latin)**:
+  - Vocalic ``V`` -> ``U``: ``Vndecima`` -> ``Undecima``.
+  - Long-s ``ſ`` -> ``s``, ligature ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ſemitonij`` -> ``semitonii``); Latin grave/circumflex diacritics stripped (``unâ``, ``paulò``, ``anteà``).
+  - Blackletter ``h`` on line 1 rendered as ``♮``; subscript-style ``cₑ`` / ``dₑ`` normalized to ``*ce*`` / ``*de*``.
+  - Interval strings in Species ``VIII.`` and ``XIII.`` (where 1619 mixed Roman/small-caps and italic letter sorts due to type-case depletion) uniformly italicized for clarity while preserving every letter verbatim; repeated Roman numerals ``VI.`` and ``XIII.`` preserved as printed.
+- **Cross-Folio Boundary**: Opens cleanly with ``In Octava ♮`` and closes cleanly after *Octava f* (catchword ``Deniq;`` introducing ``Denique in Octava fe`` on ``0160.rst``).

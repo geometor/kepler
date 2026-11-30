@@ -1,0 +1,36 @@
+Folio 0060 (Page 42, Sig. F1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0059.rst``): Page 41 [impr. 43] (sig. ``F1r``) — ends complete sentence ``Hoc quidem processu venitur paulatim prope subtensam Graduum 16.`` (catchword ``At si``).
+- **Current Folio** (``0060.rst``): Page 42 (running header ``42   DE FIGURARUM HARMON:``, unsigned verso ``F1v``, catchword ``Tri-``). Demonstrates that the identical Cossic trisection cubic yields chords not only for :math:`16^\circ` (:math:`48^\circ/3`) but also for :math:`104^\circ` (:math:`312^\circ/3`, shared with :math:`256^\circ`) and :math:`136^\circ` (:math:`408^\circ/3`, shared with :math:`224^\circ` = :math:`672^\circ/3`), proves why no general algebraic art can separate specific arc-divisions without begging the question from regular polygons, and introduces the counter-objection from Pappus (*Synagoge* IV.31 via hyperbola, IV.35 via quadratrix and spiral/helix) and Christoph Clavius (*Geometria Practica* VIII.25 via the conchoid of Nicomedes), quoting Pappus's own classical trichotomy of problems into *Plana*, *Solida*, and *Linearia*.
+- **Following Folio** (``0061.rst``): Page 43 (sig. ``F2r``) — opens ``Trisectionis modus est talis.``, detailing Pappus's hyperbola trisection and critiquing solid/linear motion postulates (including Viète and the Belgian geometers).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin beside ``Verum hic adversarius... Pappus Alexandrinus`` (lines 29–34), anchored as ``[#f_0060_pappus]_``: ``Pappi & Clavij ſectiones arcuum omnifariæ.`` (regularized to ``Pappi & Clavii sectiones arcuum omnifariae.``).
+- Left margin beside ``Primum ipse Pappus in praeambulo`` (lines 39–40), anchored as ``[#f_0060_trisect]_``: ``Pappi triſectio anguli.`` (regularized to ``Pappi trisectio anguli.``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations (1619 Print)**:
+  - ``ſc:`` → ``scilicet``, ``eâq́;`` → ``eaque``.
+- **Emended 1619 Printer's Typos**:
+  - Line 32: ``Per Quadraticem`` → ``Per Quadratricem`` (dropped ``r``; compare ``Quadratrix`` on p. 43, fol. ``0061``).
+  - Line 33: ``Geometria Practicæ lib. XIII. propoſit. 25.`` → ``Geometriae Practicae lib. VIII. proposit. 25.`` (dropped ``e`` in ``Geometriae`` and ``X`` misprinted for ``V`` in book number—Clavius's *Geometria Practica* has only eight books, and Book VIII Prop. 25 presents the conchoid multisection; compare Kepler's own correct ``lib. VIII. prop. 30`` on p. 39, fol. ``0057``).
+  - Line 34: ``Conchoidea Nicomedis,`` → ``Conchoidea Nicomedis.`` (paragraph-ending comma replaced with period).
+  - Line 40: ``(qæ generaliori ... Geomeometrica,`` → ``(quae generaliori ... Geometrica,`` (dropped ``u`` in ``quae`` and dittography ``Geomeometrica``).
+  - Line 44: ``coarguit antiquas Geometras`` → ``coarguit antiquos Geometras`` (feminine ``-as`` for masculine ``-os``).
+- **Orthographic Regularizations (1619 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``, ligatures ``æ`` → ``ae``, ``ij`` → ``ii`` (``differentijs`` → ``differentiis``, marginal ``Clavij`` → ``Clavii``), Latin diacritics (``cubicè``, ``omninò``, ``ferè``, ``verò``, ``quâ``, ``quæſitâ``, ``continuè``, ``arcûs``, ``omnivariâ``, ``ſuprà``, ``ipſâ``, ``Cùm``, ``naturâ``, ``efficiendâ``, ``à``, ``Verùm``, ``hîc``, ``quòd``, ``Datâ``, ``quâcunque``, ``Primùm``, ``cùm``, ``fruſtrà``) normalized.
+  - Preserved Keplerian spelling ``authorum`` and Greek accusatives ``Hyperbolam``, ``Helicen``, ``Conchoidea``.
+- **Cross-Folio Boundary**: Opens fresh paragraph ``At si majorem constituas`` (matching catchword ``At si`` on ``0059.rst``) and ends complete paragraph ``per lineas figuratas.`` (catchword ``Tri-``, anticipating ``Trisectionis`` on ``0061.rst``).

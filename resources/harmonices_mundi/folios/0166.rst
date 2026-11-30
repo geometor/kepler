@@ -1,0 +1,24 @@
+:folio: 0166
+:page: 76
+:signature: K2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_15
+:title: Liber III cap_15 (p. 76)
+:language: la
+:kind: body
+:status: ok
+
+demissionem & pusillanimitatem. Hoc quidam tribuunt descensui infra radicem per diatessaron ; hujusque formae tonos appellant plagios, seu plagales suorum Authentorum.
+
+V\. Inter generalia elementa referenda est potissimum etiam celeritas & tarditas rhythmi, seu tactus ; quarum illa irae, motui, pugnis, hilaritati apta est ; haec affectionibus, quibus per quietem fruimur, moerori, amori, desiderio, voluptati ex potiundo.
+
+VI\. Adde & modum, hoc est Rhythmum ipsum : alia enim tripli dicti, alia dupli est vis ; quam forte multam trahit ex imitatione saltantium chorearum : quarum motuum in iis alternata varietas cum omnibus nota sit, admonet statim audientes, eos velut in rem praesentem adducens. Triplus igitur turbulentus & actuosus est, duplus quietior, pacatior, modestior. Sed de Rhythmis eorumque signis, nihil hoc libro ; quare missos eos faciamus.
+
+VII\. Veniendum nunc est ad illa, quibus proprie Tonos discriminari diximus ; quorum praecipuum est, diversitas generum Cantus. Atque hic seges disputationum copiosissima succrescit, quodnam ex tribus veterum generibus [#f_0166_enharmonio]_ cui fuerit affectui tributum ; quam nos intactam praeteribimus ; cum nec naturalis sit distributio cantus in genera numero tria, nec veteres sibi constent in hac materia. Mihi de naturalibus duobus cantus generibus sermo erit, Duri scilicet & Mollis ; quae voces quos affectus cieant, ipsae produnt. Nam ut foemina ad patiendum potissimum facta est, mas ad agendum, praesertim in generationis negocio ; sic Molle genus passionibus animi foemineis, Durum actionibus virilibus accommodatur ; quarum rerum discrimina ex sequentibus magis elucescent.
+
+VIII\. Non enim Genera tantum cantus, sed etiam Toni in universum situ semitonii differebant. Hic semitonii situs animat afficitque tam Genus quam Modum seu Tonum : aliter tamen de hoc situ disputandum est, respectu generum, aliter respectu tonorum omnium. Genera enim diximus oriri primum omnium in Octava principali, quae a *G* incipit, in qua semitonii situs loco penimo format Genus molle, loco antepenultimo, genus durum : illic imo loco est tertia mollis, hic dura. Quae est igitur hujus situs connexio cum affectionibus ? aut quid commune tertiae minori cum foeminis, cum passionibus, cum mollitie ; quid item Tertiae durae cum virilitate, duritie, actionibus, efficacia ?
+
+Primum igitur memineris, Tertiam duram ortam esse ex Pentagono ; pentagonum uti sectione secundum Extrema & Medium, quae proportionem formant divinam. In hac vero proportione pulchra inest Generationis idea. Nam sicut pater gignit filium, filius alium, quisque sibi similem : sic etiam in illa sectione, cum pars major additur toti, continuatur proportio, capitque composita locum Totius, & quae prius erat tota, locum partis majoris. Quae ratio etsi numeris exprimi nequit, datur tamen aliqua series numerorum, quae continue propius ad verum accedit, in qua serie, ipsa differentia numerorum a terminis genuinis (qui sunt non numerabiles sed ineffabiles) admirabili vicissitudine mares foeminas progignit, membris sexus indicibus distinctas. Ut si pars major sit primo 2. minor 1. totum 3. Hic non est plane 1. ad 2. ut 2. ad 3. differentia enim est unitas, quo minus rectangulum extremorum 1. 3. aequet quadratum
+
+.. [#f_0166_enharmonio] *Marginalis Kepleri (1619, p. 76)*: De Enharmonio scribit :person:`Aristoteles <aristotle>`, eo impleri animos furore divino : contra magistratus spartanorum, quod effaeminatum hoc & fucatum genus cantus haberetur, authorem eius recipiendi notatum ignominia urbe pepulerunt.

@@ -1,0 +1,22 @@
+:folio: 0152
+:page: 62
+:signature: H3v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_13
+:title: Liber III cap_13 (p. 62)
+:language: la
+:kind: body
+:status: ok
+
+Πλοκὴν, quae quid sint, voces ipsae indicant. Ἀγωγὴ enim est traductio vocis a proposita radice ad locum usque radici consonum, aut ab uno consono, ad alium vel illi vel primae radici consonum. Τονὴ est commoratio in loco vel primo vel illi consono, vel etiam priori consono, licet primo non sit consonus. Πλοκὴ, implicatio, est species quaedam vel color ἀγωγῆς, ut πεττεία, lusitatio, τονῆς ; & ut Ἀγωγὴ ad Τονὴν, sic πλοκὴ ad πεττείαν ; quia ἀγωγὴ quasi directe transit, πλοκὴ vagatur in transitu circa ἀγωγὴν, ut canis, circa viatorem.
+
+Itaque ἀγωγὴ est motus veluti directus, πλοκὴ motus varius : τονὴ vero est quasi terminus motus, seu quies in loco Systematis petito : πεττεία est multi termini minutiorum motuum, & veluti quietes. In exemplo nostro, Syllabae [*demit Oves Christus in ;*] perpetua quaedam sunt τονὴ, duabus solis Syllabis exceptis : at Syllabae [*cens rec li peccat,*] exprimunt πεττείαν. Quod si in hac cantilena ligaturas respicias Syllabarum, [*laud an patr tor*] easque ut bisonas consideres, tunc in ea ἀγωγὴ mera & pura nulla erit. At si perpendas, rusticano more factum, ut ex sono qui productius erat canendus, factus sit bisonus assurgens in fine ; & si syllabis hisce simplicem sonum productum, qui est ligaturae primus, restituas ; invenies puram ἀγωγὴν in his [*Pascali laudes*] item, [*immolent*] item [*Christiani*] item [*Innocens patri*] & brevis in [*catores*] πλοκὴ vero mera, licet non naturalis, est in exemplo Turcico.
+
+Quemadmodum igitur se habet sceleton ad corpus apud anatomicos, sic se habent in uno Systemate Octavae, soni consoni & inter se & cum radice vel basi octavae, ad ipsam melodiam seu cantum. Sicut enim caro implet sinus ossium, eaque vestit ad decorem ; sic hae partes recensitae, implent sceleton octavae, praesertim ἀγωγὴ & πεττεία, pererrantes loca dissona, inter consonos sonos interjecta, conformant & quasi corporant Melodiam.
+
+II\. Cum cantus definitur sic, Quod exordiatur a certo quodam sono, qui basis sit Systematis octavae ; id non semper de actu est intelligendum ; cum enim delectet varietas, & serviat emphasi : sepissime velut ex abrupto incipit melodia a clavi vel loco alio : potestate tamen subintelligitur principium quodpiam certum positum, quod ex toto Melodiae tractu undique enitescit ; ut in hoc vetustissimo Germanico [#f_0152_germanico]_, facile intelligitur, etsi actu a *d.* fiat initium ; radicem tamen esse *G.*
+
+III\. Similem habet exceptionem, quod cantus regularis dicitur cum sua τονῇ vel πεττείᾳ collimare ad loca consona radici Octavae. Nam frequenter hae partes in medio longioris melodiae tractu, versantur cir-
+
+.. [#f_0152_germanico] *Nota diplomatica (1619, p. 62)*: Wrapped to the left of lines 2–4 of section II stands an unextracted 5-line bass-clef musical staff with flat signature notating the opening phrase of the ancient German Easter hymn *Christ ist erstanden* (beginning on *d* and resolving to *G*).

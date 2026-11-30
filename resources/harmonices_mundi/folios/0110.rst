@@ -1,0 +1,30 @@
+:folio: 0110
+:page: 20
+:signature: C2v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_01
+:title: Liber III cap_01 (p. 20)
+:language: la
+:kind: body
+:status: ok
+
+**PROPOSITIO V.**
+
+Etsi latera Stellarum demonstrabilia caetera, propter demonstrabilitatem, eodem iure consonas Toti partes in Circulo determinant, quo iure id faciunt figurae illarum radicales, ut est in Axiote [#f_0110_axiote]_ primo: excipiuntur tamen illa, quae partem circuli absecant constantem numero (partium quas fecit figura radicalis) proprio alicuius figurae indemonstrabilis; quando Partis & Totius numeri fuerint inter se Primi.
+
+*Prima huius propositionis pars est axioma; quod ne nimium generale fieret, per secundam propositionis partem restringendum fuit. Demonstratur autem sic. Esto namque circulus divisus a figura demonstrabili, verbi causa ab Icosigono: Esto iam stella Icosigonica, cuius latus subtendat novem vicesimas ab Icosigono factas; sic ut 9. & 20. sint inter se Primi. Cum ergo Pars absecta sit de circulo: illa minor sane erit quam Totum: at poterit esse maior, quam totius dimidium vel quarta vel octava; idque eo usque dividendo, quoad aliqua totius pars continue subdupla, fuerit minor dimidio huius, de qua agimus, Partis: ut quia in exemplo nostro Totum est 20. pars, de qua agimus, 9. sumatur totius dimidium 10. iterumque dimidium huius 5. & tertio 2 1/2. octava Totius. Haec iam est minor quam dimidium ipsius 9. Habet ergo se pars nostra 9. ad octavam totius circuli 2 1/2., ut circulus divisus figura indemonstrabili ad aliquam suae divisionis partem, sc. ut 18. ad 5: quinque autem octodecimas, Axiomatis III Corollarium pronunciavit dissonare a toto 18. Quare per Axioma V, nostrae divisionis pars 9. dissonabit ab Octava circuli (divisionis nostrae partibus 2 1/2): dissonabit ergo per Prop. IV. pars nostra 9. etiam a toto circulo 20. quamvis eius subtensa sit demonstrabilis; sed remotissimo gradu, etiamque stella eius ex incongruis est.*
+
+**PROPOSITIO VI.**
+
+Residua circulorum vel chordarum, post abscissas Partes consonas Toti, si sunt partis suae consonantis continue dupla, consonant & cum parte abscissa, & cum toto circulo vel chorda.
+
+*Cum abscissa per Prop. I. cum toto per Prop. IV.*
+
+**PROPOSITIO VII.**
+
+Si tale Residuum habuerit eandem proportionem ad circuli vel chordae dimidium vel quartam partem, quam Totus circulus habet ad aliam aliquam Partem sui consonam; consonabit etiam cum Toto circulo; si ut ad portionem dissonam, dissonabit.
+
+*Circulus enim totus, eiusque dimidium, & pars Quarta, sunt in proportione continue dupla: quare (per Pr. IV) quae residua Parti tali circuli consonant, consonant & toti; & quae ab illa dissonant, etiam ab hoc dissonabunt. At consonant Parti tali Residua illa, quae proportionem eandem habuerint ad illam, quam*
+
+.. [#f_0110_axiote] *Nota diplomatica (1619, Liber III p. 20)*: The 1619 Linz print contains the compositor's slip ``Axio-te`` (missing ``ma``) for ``Axiomate``.

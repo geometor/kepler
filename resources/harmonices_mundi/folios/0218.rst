@@ -1,0 +1,30 @@
+:folio: 0218
+:page: 128
+:signature: Q4v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_03
+:title: Liber IV cap_03 end & cap_04 start (p. 128)
+:language: la
+:kind: body
+:status: ok
+
+corporis, etiam remotis, ad sedem sensus communis. Fit igitur, ut quia homo crebra sensione asperae suae arteriae in motu constitutae, combibit [#f_0218_m1]_ ideam quandam conformationis corporum quomodolibet sonantium, idem tanto facilius agnoscat, & dijudicet quasi, conformationes corporum extra se, motorum, eoque motu sonitus emittentium, eosque inter se comparatos ad leges harmonicarum proportionum examinet.
+
+.. unit-break:: harmonices_mundi/liber_iv/cap_04
+
+CAPUT IV.
+=========
+
+Quid discriminis sit inter Harmonias Quarto, & inter illas tertio libro consideratas.
+-------------------------------------------------------------------------------------
+
+Quanti res momenti sit ad bene philosophandum, distinguere rerum fines; inter se cognata conferre, ne pro iisdem habeantur; opposita committere, ut illustrentur; id nihil attinet longiori sermone praefari. Quare operae precium fuerit, omnia quae hactenus ad hoc utilia, vel sparsim vel obscurius vel obiter dicta sunt, sub unum aspectum proponere, & sicubi opus est, amplius illustrare, adque praescriptum capitis lemma ex professo accommodare. Quintuplex igitur discrimen est inter huius & praecedentis libri contemplationes harmonicas, Unum in re ipsa Harmonica, causa suae amplitudinis, Alterum in Terminis ejus sensilibus, Tertium in causa, quae conciliat Harmoniae suam essentiam, Quartum in modo inessendi, Quintum in ordine causarum quae formant Terminos proportionis harmonicae.
+
+I\. Quod rem ipsam attinet, quae Harmonica proportio dicitur; illae [#f_0218_m2]_ libro tertio primum ortae a sectionibus circuli per figuras regulares planas demonstrabiles, mox ad rectas lineas translatae, interque se commissae & conjugatae, copiam non mediocrem harmonicarum partium, (ut sunt Sectiones harmonicae, Toni, Genera, Modi, Systemata & similia) interque eas admirabilem quandam politiam progenuerunt; atque illa pene tota suppellex, quantaquanta est, etiam infra libro V. erit perscrutanda & adhibenda; at nunc hoc libro quarto ab iisdem quidem Circuli sectionibus initio facto, non tamen ad rectas lineas progressuri sumus; sed intra circuli metas toto disputationis ambitu consistemus: causa dicta est Cap. praecedenti, diceturque amplius infra cap. VI. ubi & de cognatione, & de effectu hujus discriminis agemus pluribus.
+
+II\. Quantum ad Terminos harmoniarum istarum seu subjectum earum sensile [#f_0218_m3]_, illud libro III. erant Soni acumine & gravitate differentes: itaque & sub motus genus referebantur, & figurati quodammodo motus erant; Hoc quarto vero libro non sunt voces, ut in praeambulo dictum, non aliqui motus, inter quos quis agnoscat harmonias; sed insunt illae in angulis, quos bini planetae, radiis lucidis emissis, formant in terra, quatenus talis angulus cum angulis rectis quatuor, unum punctum concur-
+
+.. [#f_0218_m1] *Marginalis (1619, p. 128)*: Quomodo mens hominis ex sono quantitatem sonantium dijudicet.
+.. [#f_0218_m2] *Marginalis (1619, p. 128)*: Harmoniae angustiores hoc libro.
+.. [#f_0218_m3] *Marginalis (1619, p. 128)*: Harmoniae istae sunt angulorum.

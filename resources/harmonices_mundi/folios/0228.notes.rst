@@ -1,0 +1,34 @@
+Folio 0228 (Page 138, Sig. S1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0227.rst``): Page 137 (sig. ``S1r``, catchword ``cien-``) — ends mid-word ``*Numerus effi-*``.
+- **Current Folio** (``0228.rst``): Page 138 (running header ``138   DE CONFIGURATIONIBUS``, unsigned verso ``S1v``, catchword ``opus``; no top-left ``CAP. V.`` rubric printed on this verso). Completes **Propositio III** proof arguments ``2.`` (finitude of congruent figures and aspects vs. infinity of consonances), ``3.`` (*ESSE* / *SUNT* of momentary radiation vs. *FIERI* / *FIUNT* of musical motion), and ``4.`` (congruence inheres in angles), accompanied by unextracted woodcuts **Figura VII** (Dodecagon / 30° Semisextile) and **Figura VIII** (Dodecagram / 150° Quincunx); inserts a Roman transition paragraph; and states **Propositio IV** (*Ad configurationum Efficaciam plus potest Congruentia figurarum, quam Scibilitas.*), beginning its italicized proof from the sensible orientation of the sublunary Earth-Soul.
+- **Following Folio** (``0229.rst``): Page 139 (sig. ``S2r``) — continues mid-sentence ``*opus, quod habet Ideam operum sensibilium.*`` (completing ``in aliquod``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, beside upper woodcut (anchored at ``non sunt igitur infiniti numero:`` via ``[#f_0228_m1]_``): ``Figura VII.``
+- Left margin, beside lower woodcut (anchored at ``in momento nihil est.`` via ``[#f_0228_m2]_``): ``Figura VIII.`` (initial ``F`` lightly inked/clipped at left margin).
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Woodcut ``Figura VII.``** (upper left inset beside Prop. III proof 2–3): Circle with inscribed regular dodecagon (30° Semisextile), central Earth dot, two exterior planetary star rays at 30° (upper star partially broken in the 1619 block), and a small 12-pointed star (dodecagram ``{12/5}``) with one 30° vertex meeting Earth at the center (reciprocal pair *Dodecagonus* ↔ *Stella Duodecangula*). Not extracted into a JSON manifest.
+- **Unextracted Woodcut ``Figura VIII.``** (lower left inset beside Prop. III proof 3–4 & Roman transition): Circle with inscribed regular 12-pointed star / dodecagram ``{12/5}`` (150° Quincunx), central Earth dot (heavily inked), two exterior planetary star rays at 150°, and a small regular dodecagon placed in the central 150° angle (reciprocal pair *Stella Duodecangula* ↔ *Dodecagonus*). Not extracted into a JSON manifest.
+- **Unextracted Drop-Cap ``A``**: Large 2-line Roman display initial ``A`` opening **Propositio IV** (``AD``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Philosophical terms set in italic capitals ``FIERI``, ``ESSE``, ``SUNT`` (printed ``SVNT``), ``FIUNT`` preserved in uppercase.
+  - Transition paragraph ``Hactenus fuerunt inter se Oppositae,...`` is set in upright Roman type (contrasting with the surrounding italicized proofs).
+- **Expanded Contractions (1619 Print)**:
+  - ``quoq;`` -> ``quoque`` (line 28).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``præterijt`` -> ``praeteriit``), display ``V`` -> ``U`` (``SVNT`` -> ``SUNT``), and Latin grave/circumflex diacritics (``contrà``, ``verò``, ``quàm``, ``perpetuò``, ``à``, ``foràs``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``*ciendorum, ibi major causae cognatio*`` (completing ``effi-`` from ``0227.rst`` as ``efficiendorum``) and ends mid-sentence ``*...in aliquod*`` (catchword ``opus``), joining ``*opus, quod habet...*`` on ``0229.rst``.

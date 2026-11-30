@@ -1,0 +1,42 @@
+Folio 0260 (Page 170, Sig. Y1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0259.rst``): Page 169 (sig. ``Y1r``, catchword ``averat``) — ends mid-word ``quatuor gradibus super-``.
+- **Current Folio** (``0260.rst``): Page 170 (running header ``170   DE CONFIGURATIONIBUS``, unsigned verso ``Y1v``, catchword ``demq;``). Gives Kepler's celebrated autobiographical analysis of his own natal chart (December 27, 1571: Ascendant 25° Gemini, Midheaven 22° Aquarius, three partile aspects confirmed by the day's thaw and rain); cautions against astrological determinism by contrasting a woman born under nearly identical aspects and listing five sublunary circumstances (maternal imagination, male sex, maternal bodily temperament, parental lack of land, and public schools/scholarships); discusses qualitative planetary color influences (Mars, Jupiter, Saturn, gibbous Moon near Aldebaran / *oculus Tauri*); and declares that his true "stars" were :person:`Copernicus <copernicus>`, :person:`Tycho Brahe <brahe>`, Emperors Rudolph II and Matthias, and Upper Austria. Ends mid-word ``Caesaris domus, ejus-``.
+- **Following Folio** (``0261.rst``): Page 171 (sig. ``Y2r``) — opens mid-word ``demque Procerum petenti mihi prompta liberalitas,``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. VII.`` (not anchored as footnote).
+- Left margin, beside lines 9–11 (anchored at ``Neque`` via ``[#f_0260_m1]_``): ``Exceptio contra A-ſtrologiam.`` -> ``Exceptio contra Astrologiam.``
+- Left margin, beside lines 15–20 (anchored at ``Primum`` via ``[#f_0260_m2]_``): ``Quæ effi-ciuntur à circumſtan tijs rerum ſublunariū, non ſunt adſcriben-da ſideribus`` -> ``Quae efficiuntur a circumstantiis rerum sublunarium, non sunt adscribenda sideribus`` (no terminal period in 1619).
+- Left margin, beside lines 25–29 (anchored at ``Hic`` via ``[#f_0260_m3]_``): ``Animi qua-litates cum planetarum qualitatib⁹ conſentiūt plurimùm.`` -> ``Animi qualitates cum planetarum qualitatibus consentiunt plurimum.``
+- Left margin, beside lines 35–48 (keyed by asterisk at ``Procli * Paradigmatibus`` via ``[#f_0260_m4]_``): ``* Stipem hic aliq̄ Sa-tyricis no-ſtris. Nam, ut apparet, egeſtas ip-ſos premit, qui jocum meum unū hujus ſimi-lem ex li-bro de ſtel-lâ novâ, jam aliquoties intra XII. an norum cur-riculum ru-minarunt.`` -> ``* Stipem hic aliquam Satyricis nostris. Nam, ut apparet, egestas ipsos premit, qui jocum meum unum hujus similem ex libro de stella nova, jam aliquoties intra XII. annorum curriculum ruminarunt.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Earlier Draft ``cap_07/la.rst``)**:
+  - Line 11 prints ``im̄ane quantum`` (expanded to ``immane quantum``, classical idiom "how immensely far"); the earlier draft misread the nasal macron as ``inane``.
+  - Line 17 prints ``cui ſocrus, avia mea medicinæ popularis`` (no comma after ``avia mea``) and line 18 prints ``excercitæ`` (with ``xc``, preserved verbatim rather than silently leveled to ``exercitae``).
+  - Line 22 prints ``ſc.`` (``sc.``, not ``scilic.``).
+  - Line 35 prints ``Saturni ſiccitatē præ ſe ferente`` (expanded to accusative ``siccitatem``, governed by ``prae se ferente``; the earlier draft missed the macron and printed ablative ``siccitate``).
+  - Left margin line 36 prints ``Stipem hic aliq̄`` (expanded to feminine accusative ``aliquam``, agreeing with ``Stipem``; the earlier draft misread it as ``aliqui``).
+  - Line 48 ends mid-word ``Cæſaris dom⁹, ejuſ-`` (catchword ``demq;``); preserved with trailing hyphen so ``folio_assemble.py`` heals ``ejusdemque`` cleanly across ``0260`` -> ``0261``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Body: ``utrobiq;`` -> ``utrobique`` (line 2), ``Aſtrologorū`` -> ``Astrologorum`` (line 9), ``neq;`` -> ``neque`` (line 10), ``rerū`` -> ``rerum`` (line 10), ``im̄ane`` -> ``immane`` (line 11), ``aſpectib⁹`` -> ``aspectibus`` (line 16), ``Planetarū,`` -> ``Planetarum,`` (line 17), ``ſex⁹`` -> ``sexus`` (line 19), ``qualitatib⁹.`` -> ``qualitatibus.`` (lines 25–26), ``ruborē`` -> ``ruborem`` (line 26), ``Saturniq;`` -> ``Saturnique`` (line 27), ``itaq;`` -> ``itaque`` (line 27), ``acrimoniā`` -> ``acrimoniam`` (line 28), ``videaſq;`` -> ``videasque`` (line 29), ``ſtudiaq;`` -> ``studiaque`` (line 32), ``ſiccitatē`` -> ``siccitatem`` (line 35), ``expert⁹`` -> ``expertus`` (line 38), ``jacerēt`` -> ``jacerent`` (line 46), ``dom⁹`` -> ``domus`` (lines 46, 48), ``Capricorn⁹`` -> ``Capricornus`` (line 48).
+  - Margin: ``ſublunariū,`` -> ``sublunarium,``, ``qualitatib⁹`` -> ``qualitatibus``, ``conſentiūt`` -> ``consentiunt``, ``aliq̄`` -> ``aliquam``, ``unū`` -> ``unum``.
+  - Standard scholarly abbreviation retained: ``sc.`` (*scilicet*).
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, ``ij`` -> ``ii`` (``Aquarij`` -> ``Aquarii``, ``Mercurij`` -> ``Mercurii``, ``ijſdem`` -> ``iisdem``, ``ſtudijs`` -> ``studiis``, ``alijs`` -> ``aliis``, ``ingenij`` -> ``ingenii``, ``ijs`` -> ``iis``, marginal ``circumſtantijs`` -> ``circumstantiis``), and Latin grave/circumflex/acute diacritics (``à``, ``proximè``, ``penè``, ``ſanè``, ``Primùm``, ``ſecundò``, ``quòd``, ``fruſtrà``, ``Tertiò``, ``quàm``, ``Quartò``, ``Quintò``, ``tantùm``, ``priús``, ``nimirùm``, ``Geometriâ``, ``expreſsâ``, ``abſtractâ``, ``illâ``, ``Phyſicâ``, ``clarâ``, ``reipsâ``, ``porrò``, ``planè``, ``clariſſimâ``, marginal ``plurimùm``, ``ſtellâ``, ``novâ``) normalized.
+  - Renaissance spelling ``negocia`` (line 32) preserved verbatim.
+- **Cross-Folio Boundary**: Opens mid-word ``averat`` (healing ``super-`` from ``0259.rst`` as ``superaverat``) and ends mid-word ``Caesaris domus, ejus-`` (catchword ``demq;``), continuing into ``demque Procerum`` on ``0261.rst``.

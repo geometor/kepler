@@ -1,0 +1,35 @@
+Folio 0135 (Page 45, Sig. F3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0134.rst``): Page 44 (sig. ``F2v``) — concludes Caput VI and opens Caput VII, ending mid-word ``Dia-`` (catchword ``tessa-``).
+- **Current Folio** (``0135.rst``): Page 45 (running header ``HARMONICIS LIB. III.   45``, misprinted shoulder heading ``CAP. VI.`` for ``CAP. VII.``, printed signature ``F 3`` [``F3r``], catchword ``In cantu``). Proves by invariance of the second and seventh pitches across both genera that the major tone ``8:9`` must occupy both the bottom step (I–II) and the top step (VII–VIII) of the octave—explicitly opposing :person:`Ptolemy <ptolemy>`, Zarlino, and Vincenzo Galilei—and tabulates the complete eight-pitch just-intonation scale *Systema Octavae — In cantu molli* (string lengths ``72..144`` / ``360..720``).
+- **Following Folio** (``0136.rst``): Page 46 (sig. ``F3v``) — opens with the matching *In cantu duro* scale plate (``0136.g1``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin, top (running chapter indicator): misprinted as ``CAP. VI.`` (for ``CAP. VII.``).
+- No body marginalia appear on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Vertical Musical Staff inside Table ``Systema Octavae — In cantu molli.``** (column 2, labeled ``In Notis:``): 5-line bass F-clef staff oriented vertically from top (``VIII.``) to bottom (``I.``) with flat ``b``, displaying the eight pitches of the soft octave alongside vertical ratio annotations (``8:9``, ``9:10``, ``15:16``, ``8:9``, ``9:10``, ``15:16``, ``8:9``). Not extracted into ``0135.json``; numerical columns transcribed in full as a structured RST table in ``0135.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Printer's Slip Preserved & Annotated**:
+  - Paragraph 2, line 9 prints ``altera tonum mainrem, pro duro.`` Preserved verbatim and annotated via ``[#f_0135_mainrem]_``: the logical structure of the *reductio* (if ``8:9`` is NOT placed at the bottom, then *cantus mollis* must place ``15:16`` and *cantus durus* must place ``Tonus minor`` ``9:10`` at the bottom) proves the intended word is ``minorem`` (not ``majorem``).
+- **Battered Letter / Minor Typographical Notes**:
+  - Paragraph 3, line 3: final ``s`` of ``graves`` is lightly inked/battered (resembling ``grave;``); transcribed as ``graves``.
+  - Shoulder heading prints ``CAP. VI.`` instead of ``CAP. VII.``.
+- **Person Tagging**: Tagged ``:person:`Ptolemaei <ptolemy>```. Left ``Zarlini`` (Gioseffo Zarlino) and ``Galilaei`` (Vincenzo Galilei, not Galileo Galilei) untagged as neither is in ``persons.json``.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``cujuſq;`` -> ``cujusque``, ``utroq;`` -> ``utroque``, ``ubicunq;`` -> ``ubicunque``, ``chordarū.`` -> ``chordarum.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``alijs`` -> ``aliis``), and Latin grave/circumflex diacritics (``contrà``, ``maximâ``, ``ſecundò``, ``quòd``, ``Eâdem``, ``traditâ``, ``ergò``, ``à``, ``unâ``, ``planè``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``tessaron`` (completing ``Dia-`` from ``0134.rst`` as ``Diatessaron``) and ends cleanly after the *In cantu molli* table (catchword ``In cantu``).

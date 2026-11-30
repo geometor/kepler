@@ -1,0 +1,40 @@
+Folio 0132 (Page 42, Sig. F1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0131.rst``): Page 41 (sig. ``F1r``) — derives *Sextae*, *Tertiae*, *mollis*/*dura*, and introduces the overlapping construction of the octave, ending ``in hunc modum:`` (catchword ``Prima``).
+- **Current Folio** (``0132.rst``): Page 42 (running header ``42   De Proportionibus``, shoulder heading ``CAP. V.``, unsigned verso ``F1v``, catchword ``CAPVT VI.``). Concludes **Liber III Caput V**, displaying the overlapping alignment of Quinta (1–5) and Quarta (5–8) to explain *Octava* / ``Διὰ πασῶν``, refuting Pythagorean cubic numerology for 8 (asking why the 27th voice does not repeat), defining *Systema* and compound intervals (``Δὶς διὰ πασῶν``, ``Διὰ πέντε ἐπὶ διὰ πασῶν``), and proving that the *Diesis* is excluded from the principal scale steps of the octave because admitting it would drag in the illegitimate *Limma*.
+- **Following Folio** (``0133.rst``): Page 43 (sig. ``F2r``) — opens **Caput VI** (*De cantus generibus, Duro & Molli.*).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Left margin, top (running chapter indicator): ``CAP. V.``
+- Left margin, beside paragraph 1 lines 2–4 (anchored at ``obtinuit.`` via ``[#f_0132_m1]_``): ``Quid octa-va ſeu Dia-paſon.`` -> ``Quid octava seu Diapason.``
+- Left margin, beside paragraph 2/3 transition (anchored at ``Systematis nomen`` via ``[#f_0132_m2]_``): ``Quid Syſte-ma?`` -> ``Quid Systema?``
+- Left margin, beside paragraph 4 line 1 (anchored at ``Δὶς διὰ πασῶν,`` via ``[#f_0132_m3]_``): ``Disdiapaſō.`` -> ``Disdiapason.``
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Musical Staff** (centered below paragraph 1, 5-line bass F-clef staff divided into three bars titled ``Diapente.`` | ``Diatessaron`` | ``Systemadiapason``): Shows the 5-note descending fifth, the 4-note descending fourth, and their 8-note combined descending octave scale. Not extracted into ``0132.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Polytonic Greek Preserved**:
+  - Paragraph 1: ``Διὰ πασῶν``
+  - Paragraph 4: ``Δὶς διὰ πασῶν`` and ``Διὰ πέντε ἐπὶ διὰ πασῶν``
+- **Emended 1619 Printer's Typo**:
+  - Paragraph 5, line 10 prints ``qnod tantùm à diſſonis oritur.`` (turned ``u`` printed as ``n``); emended to ``quod``.
+- **Preserved 1619 Readings**:
+  - Paragraph 2, line 2 prints ``inque idem redeat?`` (question mark retained).
+  - Paragraph 3, line 4 prints ``Cap IX.`` (without period after ``Cap``).
+  - Paragraph 4, line 5 prints ``Diapasonepidiapente`` as a single word.
+- **Expanded Contractions & Nasal Macrons (1619 Print)**:
+  - ``Atq;`` -> ``Atque``, ``indeq;`` -> ``indeque``, ``inq;`` -> ``inque``, ``Disdiapaſō.`` -> ``Disdiapason.``, ``quantitaſq;`` -> ``quantitasque``, ``n.`` -> ``enim``, ``ijſq;`` -> ``iisque``, ``interq;`` -> ``interque``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``principij`` -> ``principii``, ``ijs`` -> ``iis``, ``ijſq;`` -> ``iisque``), and Latin grave/acute/circumflex diacritics (``verè``, ``eôdem``, ``adeò``, ``propriè``, ``primò``, ``Græcè``, ``verò``, ``ejusvè``, ``concinnorúm``, ``maximè``, ``ideò``, ``tantùm``, ``à``) normalized.
+- **Cross-Folio Boundary**: Opens with the overlap table announced at the end of ``0131.rst`` and concludes Caput V cleanly at ``intervalla non erit.`` (catchword ``CAPVT VI.``).

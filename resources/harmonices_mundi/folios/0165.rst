@@ -1,0 +1,26 @@
+:folio: 0165
+:page: 75
+:signature: K2r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_15
+:title: Liber III cap_15 (p. 75)
+:language: la
+:kind: body
+:status: ok
+
+loco materiae subjicienda illi affectuum diversitati, quam hic quaerimus.
+
+Cum autem omnes partes Cantus concinni & naturalis comparatae sint ad ciendos affectus, imitatione sonorum, quos edunt animalia, ad testificanda sua desideria : hinc patet, variam & multiplicem esse hanc disputationem ; adeoque infinitae similem ; quae cum meos lacertos superet, rectius transmitteretur universa Empiricis, hoc est, Musicis practicis : quippe qui sine praeceptionibus, solo naturae ductu, admirabilium Melodiarum subinde authores existunt : quod ipsis longe est facilius, quam ut, quid sit cantus, & in quo consistat, aut quomodo factus sit, oratione longa & diserta eloquantur.
+
+Cum enim, ut Oratio prosa, Carmine, sic voces & gestus Animantum Cantu repraesententur & veluti depingantur : certe ut Poëtice, sic etiam Musica cantus componendi facultas, usu & exercitatione sola, si fuerit ingenium etiam Natura factum ad hoc, est addiscenda.
+
+Quia tamen pars est honestissimarum Animi recreationum, indagare rerum causas, aut ab aliis repertas comminus intueri : adeo quidem ut etiam :person:`Aristoteles <aristotle>` Problematum suorum partem non minimam contemplationibus dederit Harmonicis ; conandum etiam hic est aliquid, proferendique Philosophiae fines, & Methodi legibus adhibitis coercenda illa disputationis infinitas, adque generalia capita revocanda ; ut per singularia postmodum de similibus idem possit esse judicium.
+
+I\. Cantus ipsius, affectuumque qui cantus species sequuntur, proportionalia sunt elementa, totidem fere numero utrinque : Nam etiam voces ipsae Partium Cantus, ἀγωγὴ, τονὴ, πεττεία, πλοκὴ, ad affectus alludunt certos. Prima simplicitati servit, ultima luxuriae ; illa corpori similis est, haec coloribus ; Tones aequalitas attentionem movet ; Pettia, seu lusitatio ad delectationem & recreationem est comparata. Haec sunt generalia per omnes Modos Musicos.
+
+II\. De Agôge hoc peculiare monet Galilaeus, duas ejus esse differentias, unam sursum, alteram deorsum, quarum illa laetitiae serviat, haec moestitiae & fletui. Causa est naturalis : infra enim vox gravis motu tardo editur, supra vox acuta motu concitato : cum ergo vox descendit, quieti appropinquat ; cum ascendit, in motu proficit, propterea in chorali cantu plerumque in imo desinimus : illic igitur vox languescit, hic viget. Atqui etiam in moerore languet mens omnesque functiones, in hilaritate vivit & actuosa est.
+
+III\. Est etiam saltus vis magna ; qui est veluti potentialis Agoge : habet enim temeritatem, motum, audaciam, est militaris, virilis, impudens, si creber sit, praesertim per diapente, cujus figura, Trigonus, acutis constat angulis ; totumque circulum tribus lineis absumit. Contra saltus per sextam mollem unicus ascendens, sequente Agoge deorsum, magnitudinem doloris exprimit, aptus ejulatibus, ob similitudinem vocis : ut in *In Me transierunt* Orlandi.
+
+IV\. Multum etiam inter est, quantam altitudinem in Octavae systemate ab ima radice cantus potissima pars occupet : Nam si totam Octavam percurrat, aut excedat, animosus cantus est ; sin Diatessaron solum, modestus & jucundus ; Diapente mediocritatem habet ; Tertia mollis

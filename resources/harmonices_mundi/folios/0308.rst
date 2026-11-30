@@ -1,0 +1,28 @@
+:folio: 0308
+:page: 216
+:signature: Dd4v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 216)
+:language: la
+:kind: body
+:status: ok
+
+**IV. Axioma**
+
+Planetae omnes debent habere suas Eccentricitates, non minus quam latitudinis motum, & secundum eas, etiam distantias a Sole, fonte motus, diversas.
+
+*Sicut essentia motus consistit non in ESSE, sed in FIERI, sic etiam species seu figura regionis, quam Planeta quilibet motu permeat, non FIT statim ab initio solida, sed successu temporis acquirit demum suam non longitudinem tantum, sed etiam latitudinem & profunditatem, perfecto dimensionum ternario; fitque sic paulatim connexione & accumulatione plurimarum circulationum, ut repraesentetur species orbis concavi, idem cum Sole centrum habentis; sicut ex fili serici plurimis inter se connexis & conglomeratis circulis struitur aedicula Bombyci.*
+
+**V. Propositio.**
+
+Cuique bigae vicinorum Planetarum fuerunt attribuendae duae Harmoniae diversae.
+
+*Nam per IV quilibet planeta habet distantiam a Sole longissimam, & brevissimam; quare per Cap. III. hujus; habebit & motum tardissimum & celerrimum. Duae ergo sunt primariae comparationes extremorum motuum, una Divergentium in duobus planetis, altera Convergentium. Diversae autem inter se, ut sint, necesse est; quia major erit proportio divergentium, minor convergentium. Sed & per diversas Planetarum bigas, oportuit esse Harmonias diversas; ut haec varietas ad exornationem Mundi proficeret; per Ax. I. etiamque ideo, quia intervallorum inter binos, sunt proportiones diversae, per III. At cuique proportioni orbium, certae respondent proportiones Harmonicae, cognatione quantitativa, ut hujus libri Cap. V. demonstratum.*
+
+**VI. Propositio.**
+
+Harmoniae duae minimae 4. 5. & 5. 6. locum non habent inter planetas binos.
+
+*Est enim 5. ad 4. ut 1000. ad 800, & 6. ad 5. ut 1000 ad 833 +. At orbes circumscripti Dodecaedro & Icosaedro, majorem habent proportionem ad inscriptos, scilicet eam quam 1000 ad 795 &c: & hae duae proportiones indicant intervalla inter Orbes Planetarios proximos inter se, seu spacia minima : in caeteris enim figuris regularibus orbes distant longius a se invicem. Iam vero proportio motuum adhuc major est, proportionibus intervallorum, nisi ingens sit proportio Eccentricitatum ad Orbes, per Capitis III Numerum 13. Ergo proportio motuum minima, major est quam sunt 4. 5 & 5. 6. Igitur hae Harmoniae a figuris quidem regularibus impeditae, locum inter planetas nullum sortiuntur.*

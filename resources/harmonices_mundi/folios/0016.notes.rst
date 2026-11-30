@@ -1,0 +1,33 @@
+Folio 0016 (Page [ded. 4], Sig. \*3v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0015.rst``): Third page of the *Epistola Dedicatoria* (sig. ``*3r``, catchword ``bus``), ending mid-word ``qui-``.
+- **Current Folio** (``0016.rst``): Fourth unnumbered page of the *Epistola Dedicatoria* (running header ``DEDICATIO.``, unsigned verso ``*3v``, catchword ``tibi``). Opens mid-word ``bus Harmoniis tentata`` (completing ``quibus``). Uses an extended surgical metaphor for the still-swollen cross-shaped wound (*vulnus decussatum ... cruciforme*) of European religious divisions, trusting that the Supreme Physician employs harsh caustics (*erodentibus*) through public calamities only to clear dead flesh before applying soothing and healing remedies (*lenientibus ... consolidantibus*), and expressing gratitude that King James I has remained flourishing throughout the twenty years of the treatise's composition.
+- **Following Folio** (``0017.rst``): Fifth and final page of the *Epistola Dedicatoria* (sig. ``*4r``) — opens ``tibi & vitam & Maiestatem Regiam``, completing the sentence ``devotis precibus, uti``.
+
+Printed Marginalia (1619)
+-------------------------
+
+- None printed.
+- **Early Manuscript Marginalia (Cropped)**: Beside line 13 (where ``ſimul & multa adiicit,`` is underlined in ink), an early reader wrote a cropped emendation in the outer left margin (``...at, multa / ...ret,`` — partially trimmed at the leaf edge; its ink produces the faint show-through visible on the recto ``0015.png``). Preserved printed text verbatim as ``multa simul & multa adiicit,``.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``vt`` -> ``ut``, ``noua`` -> ``nova``, ``viuis`` -> ``vivis``, ``priuato`` -> ``privato``, ``conniuente`` -> ``connivente``, ``expediuit`` -> ``expedivit``, ``monſtrauit`` -> ``monstravit``, ``vtitur`` -> ``utitur``, ``vtetur`` -> ``utetur``, ``reuertar`` -> ``revertar``, ``deſtinaueram`` -> ``destinaveram``, ``vſque`` -> ``usque``, ``deuotis`` -> ``devotis``, ``vti`` -> ``uti``.
+  - Long-s ``ſ``, e-caudata ``ę``, and ligatures ``æ``/``œ``: ``operæ`` -> ``operae``, ``fœlicioriq;`` -> ``foeliciorique``, ``ægro`` -> ``aegro``, ``quæ`` -> ``quae``, ``ſuæ`` -> ``suae``, ``extinctæ`` -> ``extinctae``, ``viuę`` -> ``vivae``, ``hæc`` -> ``haec``, ``fœlicitas`` -> ``foelicitas``, ``quærendo`` -> ``quaerendo``, ``cætera`` -> ``caetera``, ``Concordiæ`` -> ``Concordiae``.
+  - Diacritics stripped: ``à`` -> ``a``, ``quòd`` -> ``quod``, ``fruſtrà`` -> ``frustra``, ``verò`` -> ``vero``, ``conſumptâ carne putridâ & ferâ`` -> ``consumpta carne putrida & fera``, ``longiſſimè`` -> ``longissime``.
+  - Renaissance spellings preserved: ``precium``, ``foeliciorique``, ``foelicitas``, ``charitatis``, ``caetera``, ``authore``.
+- **Expanded Abbreviations (1619 Print)**:
+  - ``fœlicioriq;`` -> ``foeliciorique``.
+  - Nasal macron ``etiã`` (line 32) -> ``etiam``.
+- **Cross-Folio Boundary**: Opens mid-word ``bus`` (healing ``qui-`` from ``0015.rst`` -> ``quibus``) and ends mid-sentence ``devotis precibus, uti`` (continuing into ``tibi & vitam`` on ``0017.rst``).

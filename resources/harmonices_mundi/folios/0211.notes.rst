@@ -1,0 +1,35 @@
+Folio 0211 (Page 121, Sig. Q1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0210.rst``): Page 120 (sig. ``P4v``, catchword ``pro-``), ending mid-sentence ``Hactenus igitur de``.
+- **Current Folio** (``0211.rst``): Page 121 (running header ``HARMONICIS LIB. IV.   121``, marginal section label ``CAPVT II.`` at top right, printed signature ``Q`` = ``Q1r``, catchword ``radio-``). Opens ``de proportionibus egimus`` (with catchword-turn dittography of ``de`` from p. 120), distinguishes the inventive (higher/rational) and recognitive (lower/vital/instinctive) mental faculties regarding harmonic proportions, explains :person:`Proclus's <proclus>` *awakening as from sleep* via innate ideas (analogous to leaf and seed-cell numbers in plants), extends the possibility of recognizing stellar-ray proportions to vegetative souls, and connects innate harmonic instinct both to divine creation and to the soul's kinship with the circle (confirmed by astrological nativities / *Geneses*). Ends mid-sentence ``characterem confluentiae`` (catchword ``radio-``).
+- **Following Folio** (``0212.rst``): Page 122 (sig. ``Q1v``) — opens ``radiorum coelestium``, continuing the discussion of astrological nativities and the lower soul's perception of harmonies.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top right margin, beside line 1: ``CAPVT II.`` (section locator header; not footnoted).
+- Right margin, beside lines 3–6 (anchored after ``facultas`` via ``[#f_0211_quot_facultates]_``): ``Quot facultates Animae circa Harmonias occupentur?`` (printed with ``occupẽtur?``).
+- Right margin, beside lines 18–20 (anchored after ``oblatas?`` via ``[#f_0211_animis_connasci]_``): ``Animis connasci rationes harmonicas.``
+- Right margin, beside lines 42–44 (anchored after ``cap. I.`` via ``[#f_0211_animam_esse]_``): ``Animam esse quodammodo circulum.``
+- Right margin, beside lines 45–47 (anchored after ``confirmant`` via ``[#f_0211_fundamentum]_``): ``Fundamentum influxuum Genethliacorum`` (no trailing period in 1619 print).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings & Abbreviations Preserved & Annotated**:
+  - Line 1 prints ``de proportionibus``, repeating ``de`` from the bottom of p. 120; preserved verbatim and annotated via ``[#f_0211_de_dittography]_``.
+  - Line 13 prints ``scil.`` (abbreviation for ``scilicet``); preserved verbatim.
+  - Line 15 prints ``methodove ad hoc utitur;`` (note that ``cap_02/la.rst`` omits ``ad``).
+- **Expanded Renaissance Contractions & Macrons (1619 Print)**:
+  - ``artesq;`` -> ``artesque``, ``agnoscitq;`` -> ``agnoscitque``, ``ijsq;`` -> ``iisque``, ``Plantisq;`` -> ``Plantisque``, ``secumq;`` -> ``secumque``, ``legemq;`` -> ``legemque``, ``cùmq;`` -> ``cumque``, ``ejusq;`` -> ``ejusque``, ``cellularũ`` -> ``cellularum``, marginal ``occupẽtur?`` -> ``occupentur?``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - ``ſ`` -> ``s``, ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``ijsdem`` -> ``iisdem``, ``alijs`` -> ``aliis``, ``ijs`` -> ``iis``, ``proprijs`` -> ``propriis``), grave/circumflex accents stripped (``hîc``, ``proximè``, ``eòque``, ``pulchrè``, ``è``, ``antè``, ``eâ``, ``Quomodò``, ``intrò``, ``omninò``, ``suprà``, ``adeò``, ``secundùm``, ``cùm``).

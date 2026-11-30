@@ -1,0 +1,42 @@
+Folio 0085 (Page 61, Sig. H2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0084.rst``): Page 60 (Sig. ``H1v``) — closes Prop. XXVI cleanly at ``si perfici posset.`` (catchword ``XXVII.``).
+- **Current Folio** (``0085.rst``): Page 61 (running header ``Congruentia Lib. II.   61``, signed with swash italic ``H 2`` = ``H2r``, catchword ``Cùm``). Presents **Proposition XXVII** in full (proving that exactly two isohedral rhombic solids exist—the 12-faced Rhombic Dodecahedron and the 30-faced Rhombic Triacontahedron, illustrated by woodcut ``0085.g1``—with the Cube as limiting case), then splits via ``.. unit-break:: harmonices_mundi/liber_ii/prop_28`` to state the enunciation of **Proposition XXVIII** (the 13 Archimedean solids).
+- **Following Folio** (``0086.rst``): Page 62 (Sig. ``H2v``) — opens the demonstration of Proposition XXVIII (``Cum enim misceantur...``) and classifies Archimedean solids Nos. 1–4 (woodcuts ``8.``–``13.``).
+
+Printed Marginalia (1619)
+-------------------------
+
+- Right margin in ``prop_27`` (preceding ``.. unit-break::``; logged here rather than as bottom RST footnotes because ``0085.rst`` splits via ``.. unit-break::``):
+  - ``Vu & hic / figura mi- / nor.`` (beside Rhombic Dodecahedron paragraph).
+  - ``De hac e- / tiam supra / fol 49. in / Def. V.`` (beside the woodcut pair).
+  - ``Xx. & hic / figura ma- / jor.`` (beside Rhombic Triacontahedron paragraph).
+  - ``G. fol. 53.`` (beside ``ut in figura G.``).
+- Right margin in ``prop_28`` (trailing segment of ``0085.rst``):
+  - ``XIII. Ar- / chimedêa`` → anchored cleanly as bottom RST footnote ``[#f_p61_archimedes]_``.
+
+Graphics & Calibration
+----------------------
+
+- **Woodcut Plate Manifest** (``0085.json``): Cropped woodcut pair ``0085.g1.png`` (``bbox: [112, 1040, 745, 390]``) paired with calibrated ``.euclid-graphic`` vectorization ``0085.g1.svg``, embedded via ``.. container:: kepler-plate-pair`` showing the Rhombic Dodecahedron (left, *figura minor*) and Rhombic Triacontahedron (right, *figura major*).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary (``.. unit-break::``)**:
+  - Opens in ``harmonices_mundi/liber_ii/prop_27``.
+  - ``.. unit-break:: harmonices_mundi/liber_ii/prop_28`` before ``XXVIII. PROPOSITIO.``
+- **1619 Readings Verified**:
+  - Paragraph 2 prints ``Diagonorum`` (without second ``i``, in contrast to ``Diagoniorum`` in paragraph 1); preserved verbatim from the 1619 scan.
+  - Paragraph 3 prints ``coëunt`` (normalized ``coeunt``), ``VIII``, and ``ut Rhombicorum.``
+- **Expanded Abbreviations (1619 Print)**:
+  - Paragraph 1: ``recipiuntq;`` → ``recipiuntque``.
+  - Paragraph 2: ``utramq;`` → ``utramque``.
+- **1619 Orthography & Typography**:
+  - Preserved diaeresis in ``Triacontaëdricum``.
+  - Normalized long ``ſ`` → ``s``, ``ij`` → ``ii`` (``alijs`` → ``aliis``), ``u/v`` (``vt`` → ``ut``), ligatures ``æ`` → ``ae``, two-line display capitals (``COngruunt``, ``PErfectae``), and stripped early-modern grave/circumflex diacritics (``perfectissimè``, ``tantùm``, ``suprà``, ``infrà``, ``cùm``, ``verò``, ``ergò``, ``solùm``, ``longissimè``, ``eâdem``, ``sphærâ``, ``Prætereà``, ``à``, ``quàm``, ``figurâ``, ``quâ``, ``Archimedêa``).
+- **Cross-Folio Continuity**: Closes with the Prop. XXVIII enunciation (catchword ``Cùm`` anticipating ``Cum enim misceantur`` on ``0086.rst``).

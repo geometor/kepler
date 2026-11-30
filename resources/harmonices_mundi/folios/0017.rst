@@ -1,0 +1,22 @@
+:folio: 0017
+:page: [ded. 5]
+:signature: \*4r
+:book: Harmonices Mundi
+:section: 00_dedicatio
+:unit: harmonices_mundi/dedicatio
+:title: Dedicatio — To King James I of Great Britain (fol. 0017)
+:language: la
+:kind: frontmatter
+:status: ok
+
+tibi & vitam & Maiestatem Regiam, usque ad optatum illum eventum incolumem tueatur.
+
+Interim Maiest. Tuam Reverend. [#f_regiam]_ supplex rogo, ut & hoc opus Harmonices, Nomini suo dedicatum sereno vultu aspiciat, & hanc mei devotissimi affectus in Se, significationem aequi bonique consulat: contemplatione vero Operum Dei Regium oblectet animum, quantum per necessarias Regni occupationes licebit: & exemplis Concordiae resplendescentis ex operibus Dei visibilibus, studium in se Concordiae & Pacis Ecclesiasticae & Politicae confirmet excitetque: denique me meaque studia Regio suo patrocinio clementissimo dignetur. Dabam Lentiis Noricis ad Ripam Danubii, Ididus [#f_idibus]_ Februariis, Anno aerae Occidentis M. DC. XIX.
+
+| *Sereniss. Maiest. Tuam Regiam*
+| *Omni cum submissione venerans*
+| *Imp. Caes. Matthiae, eiusque fideli. Ordinum Archiducatus Austriae SuprAnisanae Mathematicus*
+| IOHANNES KEPPLERUS.
+
+.. [#f_regiam] *Nota diplomatica (1619, fol. 0017)*: The 1619 Linz print contains the compositor's slip ``Reuerend.`` (abbreviated with a supralinear bar); in this witness an early ink hand has struck through ``euerend.`` and interlined ``egiam`` to restore ``Regiam`` (*Maiestatem Tuam Regiam*).
+.. [#f_idibus] *Nota diplomatica (1619, fol. 0017)*: The 1619 Linz print reads ``Ididus`` (compositor's misprint for ``Idibus``, i.e., the Ides of February, 13 February 1619).

@@ -1,0 +1,26 @@
+:folio: 0169
+:page: 79
+:signature: K4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_15
+:title: Liber III cap_15 (p. 79)
+:language: la
+:kind: body
+:status: ok
+
+E contrario, Quintus & Sextus, Tertius & quartus consonantiis infra utuntur adulterinis & auctis, ille Diatessaron, hic Diapente : quae res vim illis conciliat moestitiae & affectuum ab humana temperatione discedentium.
+
+Nam in Quinto & Sexto, Diatessaron quidem est ὄρθιον, naturali situ semitonii in summo, non minus quam in Septimo & Octavo ; at duo majores toni sunt infimo loco, post eos semitonium ; ex quibus conflatur Diatessaron commate abundans.
+
+Quare magnitudinem etiam ii modi promovent affectus, ut Devotionem, Admirationem, Amplificationem, Dolorem ; rursum Spem, Fiduciam, quasi elevationem mentis supra sortem praesentem.
+
+In Tertio vero & Quarto, praeter ipsius Diatessaron formam inversam, accedit etiam haec consonantiarum fermentatio, augetque tristitiam & languores animi.
+
+Quod si licet analogiam prosequi ultra tonos usitatos, ad speciem III. ex meis, cantus mollis, ex *A* descriptam ; quia illa semitonium quidem infra, Diatessaron vero perfectum habet : hanc igitur ego jucundae tristitiae accommodarem : ut cum nobis placemus in mollicie animi, in Amoribus & Desideriis ; aut cum lacrumas gaudium exprimit.
+
+Haec de Consonantiis ratione sui : nunc ratione loci in systemate, quid efficiant, videamus.
+
+Cum igitur τονὴ & πεττεία circa quartam & sextam chordas potissimum occupantur, sic ut appareat, Diatessaron loco imo ab iis statui ; quia hoc est Tetrachordi intervallum, quod omnes tres concinnorum species est complexum, eoque praecipuum est in hac Tonorum animatione : tunc haec forma cantum ad humilitatem invitat ; ex causa eadem quam supra No IV. usurpavi. Sin occupentur hae partes cantus circa tertiam & quintam, statuentes Diatessaron superius ; excitatur etiam & elevatur cantus, praesertim si ad octavam excurrat : qualis fuisse videtur Νόμος ὄρθιος veterum : Si denique circa tertiam & sextam ; ut Diatessaron redactum sit in medium, quod in Primo & Secundo frequentius fit, quam in Septimo & Octavo ; medius etiam promovebitur affectus. Crebro autem inter se permiscentur hae sceletôn articulationes, ut in diversis partibus cantus sint diversae, pro varietate textus, & ingenio artificis, textum cantu pingentis.
+
+X\. Quod si verum est, quod quidam imparis numeri Tonos I. III. V. VII. faciunt altiores ; paris II. IV. VI. VIII. humiliores, etiam respectu radicis Octavae : certe altitudo respondet excitationi Animi, profunditas demissioni : tunc sane distribuere poterimus quatuor classium affectus in classes octo, secundum tonos totidem : ut habeat Septimus iram, violentiam, fortitudinem ; Octavus hilaritatem, alacritatem, voluptatem acutam : Tertius dolorem acutum, desiderium ; Quartus fletum, amorem, Primus festivitatem, nuptias, comessationes ; Secundus modestam hilaritatem, colloquia, narrationes ; Quintus Panegyres, exclamationes, fiduciam, spem ; Sextus devotionem, dolorem magnum, &c.

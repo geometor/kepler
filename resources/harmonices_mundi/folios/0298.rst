@@ -1,0 +1,27 @@
+:folio: 0298
+:page: 206
+:signature: Cc3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_05
+:title: Liber V cap_05 end & cap_06 start (p. 206)
+:language: la
+:kind: body
+:status: ok
+
+heliis vero Jovis, Veneris, & fere Saturni ; quadamtenus vero etiam Telluris ; & proculdubio etiam Mercurii. Nam esto, ut jam non aphelius Veneris, sed perihelius 3 *pr.* 3 *sec.* locum *e* capiat ; ei proxime accedit etiam perihelius Mercurii 3 *pr.* 0 *sec.* per Disdiapason, per finem capitis IV. Hujus vero perihelii ♀, 3 *pr.* 3 *sec.* pars decima, 18 *sec.* ablata, relinquit 2 *pr.* 45 *sec.* perihelium Jovis, obtinentem locum *d*: & pars quindecima 12 *pr.* [#f_0298_12pr]_ addita, cumulat 3 *pr.* 15 *sec.* aphelium Martis fere, obtinentem locum *f.* & sic in *♮*, sequentur eandem fere tensionem etiam perihelius Saturni & aphelius Jovis. At pars octava 23 *sec.* sumpta quinquies, dat 1 *pr.* 55 *sec.* qui est perihelius Telluris ; qui etsi in eandem cum praemissis scalam non quadrat : ut quae non ordinat intervallum 5. 8. infra *e*, nec 24. 25. supra *G.* tamen si jam perihelius Veneris, & sic etiam aphelius Mercurii, extra ordinem pro *e*, capiant locum *de*, tunc hic perihelius Telluris capiet locum *G* ; & consentiet etiam aphelius Mercurii ; quia pars tertia 1 *pr.* 1 *sec.* de 3 *pr.* 3 *sec.* sumpta quinquies, fit 5 *pr.* 5 *sec.* cujus dimidium 2 *pr.* 32 *sec* +. proxime accedit ad aphelium Mercurii, qui in hac extraordinaria accommodatione obtinebit locum *c.* Sunt igitur hi omnes inter se quidem tensionis ejusdem : altiter [#f_0298_altiter]_ tamen Scalam dividit Veneris perihelius ; cum tribus (vel quinque) prioribus, eodem sc. genere Harmonico, quo, aphelius ejusdem, in tensione sua, puta genere Duro : aliter etiam ejusdem Veneris perihelius cum duobus posterioribus, eandem dividit ; puta, non in Concinna alia, sed saltem in diversum Concinnorum ordinem ; qui scilicet proprius est generis Mollis.
+
+Sufficit autem, hoc capite, quid in causa versetur, ob oculos posuisse : quare vero unumquodque sic fuerit factum, & quae causae non tantum conspirationum, sed etiam dissidentiae per minima ; id luculentissimis demonstrationibus patefiet Cap; IX.
+
+.. unit-break:: harmonices_mundi/liber_v/cap_06
+
+CAP. VI
+=======
+
+In Extremitatibus motuum Planetariorum expressos esse quodammodo Modos seu Tonos Musicos.
+-----------------------------------------------------------------------------------------
+
+Sequitur hoc ex antedictis, nec opus est multis verbis, singuli enim planetae singula quodammodo signant loca systematis, motu perihelio, quatenus datum est singulis, percurrere certum aliquod intervallum in Scala Musica, certis ejus Clavibus, seu locis Systematis comprehensum ; cujusque ab illa Clave seu loco inceptum, qui capite praecedenti contigit illius motui aphelio, Saturno quidem & Terrae *G*, at Jovi *♮*, quae in *G* altius transponi potest, Marti *fe*, Veneri *e* ; Mercurio *A*, in altiori Systemate. Vide singulos in Notis usitatis. Non formant quidem intermedios locos, quos hic vides notis impletos, articulate, sicut extremos : quia ab uno extremo, non saltibus & intervallis, sed continua tensione nituntur ad oppositum, media o-
+
+.. [#f_0298_12pr] *Nota diplomatica (1619, p. 206)*: The 1619 Linz print reads ``12 pr.`` (unit slip of ``pr.`` for ``sec.``, since 1/15 of ``3'3"`` is ``12.2"``); preserved verbatim.
+.. [#f_0298_altiter] *Nota diplomatica (1619, p. 206)*: The 1619 Linz print contains the typographical slip ``altiter`` for ``aliter`` (printed correctly as ``aliter`` three lines below); preserved verbatim.

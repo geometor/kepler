@@ -1,0 +1,23 @@
+:folio: 0238
+:page: 148
+:signature: T2v
+:book: Harmonices Mundi — Liber IV
+:section: 04_liber_iv
+:unit: harmonices_mundi/liber_iv/cap_05
+:title: Liber IV cap_05 (p. 148)
+:language: la
+:kind: body
+:status: ok
+
+*ostendimus pr. IV. majus igitur est, & plus ad efficacitatem potest, creare figuram solidam (quae est veluti idea quaedam mathematica efficacitatis physicae) quam latus habere perfectiori gradu scibile. Latus quidem Dodecagoni hoc pacto confert aspectum suum in eandem classem cum subtensis decimae parti circuli, tribusque decimis: quia contendunt inter se praestantia scibilitatis. Nam sicut sociantur inter se duae illae subtensae, fitque minor majoris pars, in proportione divina sectionis secundum extrema & medium: sic etiam latus Dodecagoni & latus ejus stellae sociantur, & hoc etiam respectu sectionis & compositionis alicujus, non tamen proportionalis. Et haec quidem biga posterior cadit in primam speciem Ineffabilium, quae complectitur Binomines & Apotomas; at vicissim illa prior biga acquirit novam proprietatem sectionis secundum extrema & medium: ut videre est lib. I. Quare non tantum pensantur hi gradus, sed etiam praecellit nonnihil Decanguli latus. Recte igitur factum, quod Aspectum Quincuncem seu Gr. 150. cum Quintili Gr. 72. & Biquintili 144. eodem gradu locavi, prima tamen sede his data.*
+
+**Propositio XIV.**
+
+Quintus, ultimus & imbecillissimus aspectuum Gradus est Decilis & Tridecilis, Octilis & Trioctilis.
+
+*Quintum locum feci Decili & Tridecili (* :person:`Maestlinus <maestlin>` *Semiquintilem, & Sesquiqintilem* [#f_0238_sesquiq]_ *appellat) quos in Ephemeridibus hactenus omisi: quibus associavi Octilem & Trioctilem seu Sequadrum, & Sesquadrum; quos Calendariographi ex mea quidem suggestione & nonnulla* :person:`Ptolemaei <ptolemy>` *authoritate, sed nimis calide & &* [#f_0238_ditt]_ *inconsiderate arripuerunt. Probandum igitur est utrumque, primum imbecilliores esse hos quatuor, Quintili & Biquintili; deinde, Decilem & Tridecilem, fortiores Octili & Trioctili, parum admodum.*
+
+*Cum igitur Propositiones nostrae praecipuum ad Efficaciam momentum collocent in congruentia figurae praecipuae, hoc est circumferentialis: manifestum est, Pentagonum & stellam ejus, congruere cum suae quamque speciei figuris, ad solidum perfectum formandum, ut jam modo dictum; congruere etiam inter se pulchre ad planum sternendum. Decagonus vicissim & Octogonus cum stellis suis, quaque cum suae speciei aliis, in solido congruere non possunt. Congruunt quidem, Decagonus & Octogonus, sed cum aliis non omnibus sui generis; stellae vero inchoant aliquam congruentiam in solido, at non absolvunt: etiam in plano ignobilior est earum congruentia, quia nec mutuas tradunt operas, quaevis figura cum sua stella solitaria, ut Pentagonus cum sua: sed cum illis suis stellis, & Octogonus cum Tetragono, in societatem veniunt, congruen-*
+
+.. [#f_0238_sesquiq] *Nota diplomatica (1619, p. 148)*: The 1619 Linz print omits the second ``u`` in ``Sesquiqintilem`` (misprint for ``Sesquiquintilem``); preserved verbatim.
+.. [#f_0238_ditt] *Nota diplomatica (1619, p. 148)*: The 1619 Linz print repeats the ampersand across the break between lines 21 and 22 (``nimis calidè &`` / ``& inconsideratè``); preserved verbatim.

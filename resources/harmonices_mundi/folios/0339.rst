@@ -1,0 +1,33 @@
+:folio: 0339
+:page: 247
+:signature: Hh4r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_10
+:title: Liber V Caput X — Epilogus de Sole (p. 247)
+:language: la
+:kind: body
+:status: ok
+
+aut Theurgicis superstitionibus ad mutuum commercium exciendos proponimus: hoc diligenter caventes, jam porro qualis Mens quaeque sit, praesertim si qua in corde Mundi [#f_0339_m1]_ vices animae mundi gerens, Naturae rerum arctius est alligata, (aut si etiam aliquae creaturae intelligentes, Naturae diversae ab Humana, globum sic animatum forsitan inhabitant, inhabitabuntve) naturalibus etiam rationibus inquirimus libere. Quod si licet analogiae filo ducente, labyrinthos mysteriorum Naturae permeare: non inepte quis, opinor, sic fuerit argumentatus, quod quae est habitudo sex orbium ad commune illorum, totiusque adeo mundi centrum; eadem sit & τῆς διανοίας ad τὸν νοῦν ; ut hae facultates ab :person:`Aristotele <aristotle>`, :person:`Platone <plato>`, :person:`Proclo <proclus>` & caeteris distinguuntur : & rursum, quod quae habitudo revolutionum localium, Planetarum singulorum circa Solem, ad Solis gyrationem [#f_0339_m2]_ ἀμετάθετον in spacio totius systematis medio; eadem sit etiam habitudo τοῦ διανοητικοῦ ad τὸ νοερὸν ; discursuum ratiocinationis multiplicium, ad intellectionem mentalem simplicissimam. Nam [#f_0339_m3]_ uti Sol in seipsum revolutus, per emissam ex se speciem, movet Planetas omnes : sic etiam mens, ut philosophi docent, seipsam intelligens, inque seipsa omnia, ratiocinationes ciet, suamque simplicitatem in illas diducens & explicans, omnia facit intelligi.
+Adeoque [#f_0339_m4]_ connexa sunt inter se & colligata, motus Planetarum circa solem in eorum centro, & discursus ratiocinationum :
+ut nisi Tellus, domicilium nostrum, annuum circulum, medium inter orbes caeteros, metaretur, locum ex loco, stationem ex statione permutans;
+nunquam humana ratiocinatio ad verissima Planetarum intervalla, & ad caetera ab iis dependentia fuerit enisura, nunquam Astronomiam constitutura.
+Ex adverso [#f_0339_m5]_ quietem Solis in centro mundi, pulchro responsu consequitur intellectionis simplicitas;
+eo quod hactenus nobis usurpatum semper fuit, solares illas Harmonias motuum, neque plagarum diversitate, neque spaciorum Mundi amplitudine definiri.
+Nimirum si qua mens ex Sole prospicit Harmonias istas; illi desunt adminicula motus & stationum diversarum sedis suae, ex quibus nectat ratiocinationes & discursus intervallis planetarum dimetiendis necessarios.
+Comparat igitur diurnos cujusque Planetae motus, non ut ii sunt in suis orbitis; sed uti per angulos ad centrum Solis allabuntur.
+Itaque si cognitionem habet magnitudinis sphaerarum : hanc illi oportet a priori inesse, sine ratiocinationum labore :
+quod quidem quadamtenus & de humanis mentibus, & de natura sublunari verum esse, supra ex :person:`Platone <plato>` & :person:`Proclo <proclus>` patuit.
+
+Quae cum ita sint: non equidem mirum fuerit, si quis ex hoc :person:`Pythagorae <pythagoras>` cratere, quem :person:`Proclus <proclus>` in ipso statim primo versu Hymni propinat, haustu liberaliori assumpto concalefactus, si Harmonia chori Planetarum suavissima in soporem datus, somniare incipiat: [#f_0339_m6]_
+Per globos quidem reliquos de loco in locum succedentes circa Solem, disseminatas esse discursivas seu Ratiocinativas facultates;
+quarum praestantissima utique & absolutissima illa censeri debet, quae est in illorum globorum medio, humana sc. in Tellure :
+in Sole vero Intellectum simplicem, πῦρ νοερὸν seu Νοῦν habitare, omnis Harmoniae fontem, quicumque ille sit.
+
+.. [#f_0339_m1] *Marginalis Kepleri (1619, p. 247)*: Vide Libri mei de stella nova caput XXIV de Anima Mundi & nonnullis ejus muniis:
+.. [#f_0339_m2] *Marginalis Kepleri (1619, p. 247)*: De qua testantur maculae Solis
+.. [#f_0339_m3] *Marginalis Kepleri (1619, p. 247)*: Demonstratum hoc in commentariis de motu Martis.
+.. [#f_0339_m4] *Marginalis Kepleri (1619, p. 247)*: Vid. fol. 117 lib. IV.
+.. [#f_0339_m5] *Marginalis Kepleri (1619, p. 247)*: Vide Opticam Astronomiae partem CAP. IX.
+.. [#f_0339_m6] *Marginalis Kepleri (1619, p. 247)*: Liceat & fabulando Platonis Atlanticam, & somniando Ciceronis Scipionem imitari,

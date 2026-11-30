@@ -1,0 +1,34 @@
+Folio 0233 (Page 143, Sig. S4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0232.rst``): Page 142 (sig. ``S3v``, catchword ``bus,``) — ends mid-word inside the italicized scholium to **Propositio VII**: ``*...At non sequitur, ut ex duabus re-*``.
+- **Current Folio** (``0233.rst``): Page 143 (running header ``HARMONICIS LIB. IV.   143``, unsigned recto ``S4r``, catchword ``Si duo``). Opens mid-word ``*bus, quarum altera...*`` (healing ``rebus``), completes Kepler's own arguments for **Propositio VII**, presents **Propositio VIII** (excluding incongruent figures from astrological efficacy) with its proof and roman-type corollary explaining why aspects are few though knowable figures are infinite, and states **AXIOMA III** (higher degrees of congruence and knowability yield more efficacious aspects).
+- **Following Folio** (``0234.rst``): Page 144 (sig. ``S4v``) — opens ``*Si duo prima axiomata sunt consentanea vero...*``, presenting the scholium to **Axioma III**, **Propositio IX**, and **Propositio X**.
+
+Printed Marginalia (1619)
+-------------------------
+
+- No ``CAP. V.`` rubric printed in the top right margin of this page.
+- Right margin, beside lines 6–7 (anchored at ``sunt ista:`` via ``[#f_0233_m1]_``): ``Priùs Prop.`` / ``VI.`` (syntactically omitted from the body line ``enim usurpavimus ex centrum esse`` = *[Prius] enim usurpavimus ex [Prop. VI.] centrum esse*).
+
+Graphics & Ornaments
+--------------------
+
+- **Plain 2-line Display Initials ``A``**: Two-line roman capital ``A`` + small capital ``R`` (``ARcus``) opening both **Propositio VIII** and **AXIOMA III**; no woodcuts or diagrams on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan**:
+  - Line 6–7 prints ``sunt ista : enim usurpavimus ex centrum esse`` while placing ``Priùs Prop. VI.`` in the right margin; preserved verbatim and annotated via ``[#f_0233_m1]_``.
+  - Line 16 prints ``operum sensilium`` (Kepler's standard form ``sensilis``, not ``sensibilis``); line 24 prints ``negocio``.
+  - Line 30 prints ``per Prop: III. IV. & VII.`` (colon after ``Prop:``).
+  - Lines 36–37 (``En causam, cur cùm figuræ scibiles sint infinitæ...``) are set in **roman** (not italic) type in the 1619 print; restored as roman text here.
+  - Standard scholarly abbreviation ``ſc.`` (*scilicet*, line 10) retained as ``sc.``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-caps ``ARcus`` -> ``Arcus`` (Propositio VIII and Axioma III).
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``porrò``, ``fortiùs``, ``sæpè``, ``quàm``, ``verò``, ``cùm``, ``potiùs``, ``quòd``, ``paulò``, ``antè``, ``Contrà``, ``circumferentiâ``, ``figurâ``, ``eâdem``, ``adeòque``, ``à``, ``incongruâ``, ``illâ``) normalized.
+- **Cross-Folio Boundary**: Opens mid-word ``*bus, quarum altera...*`` continuing ``re-`` from ``0232.rst``; ends cleanly at the end of **AXIOMA III** (catchword ``Si duo``).

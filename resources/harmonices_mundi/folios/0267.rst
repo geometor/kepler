@@ -1,0 +1,33 @@
+:folio: 0267
+:page: 177
+:signature: Z1r
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:title: Liber V Title Page — De Harmonia Perfectissima Motuum Coelestium
+:language: la
+:kind: frontmatter
+:status: ok
+
+IO. KEPLERI HARMONICES MUNDI LIBER V.
+=====================================
+
+DE HARMONIA PERFECTISSIMA MOTUUM COELESTIUM, ortuque ex iisdem Eccentricitatum, Semidiametrorumque & Temporum periodicorum.
+
+*Ad normam doctrinae astronomicae hodiernae emendatissimae, Hypothesesque* :person:`Copernici <copernicus>`, *sed &* :person:`Tychonis Brahei <brahe>`: *quarum alterutrae hodie,* :person:`Ptolemaicis <ptolemy>` *antiquatis, ut verissimae, publice recipiuntur.*
+
+GALENUS DE USU PARTIUM LIBRO III,
+
+   Ἱερὸν λόγον ἐγὼ, τοῦ δημιουργήσαντος ἡμᾶς ὕμνον ἀληθινὸν συντίθημι, καὶ νομίζω, τοῦτ’ εἶναι τὴν εὐσέβειαν, οὐχὶ εἰ ταύρων ἑκατόμβας αὐτῷ παμπόλλας καταθύσαιμι, καὶ τὰ ἄλλα μυρία μύρα θυμιάσαιμι, καὶ κασίας· ἀλλ’ εἰ γνοίην μὲν αὐτὸς, ἔπειτα δὲ καὶ τοῖς ἄλλοις ἐξηγησαίμην, οἷος μέν ἐστι τὴν σοφίαν, οἷος τε τὴν δύναμιν, ὁποῖος δὲ τὴν χρηστότητα. τὸ γὰρ κοσμεῖν ἐθέλειν ἅπαντα τὸν ἐνδεχόμενον κόσμον, καὶ μηδενὶ φθονεῖν τῶν ἀγαθῶν, τῆς τελειοτάτης χρηστότητος ἐγὼ δεῖγμα τίθεμαι: καὶ ταύτῃ μὲν ὡς ἀγαθὸς ἡμῖν ὑμνείσθω, τὸ δ’ ὡς ἂν μάλιστα κοσμηθείη, πᾶν ἐξευρεῖν, ἄκρας σοφίας, τὸ δὲ καὶ δρᾶσαι πάνθ’ ὅσα προείλετο, δυνάμεως ἀηττήτου.
+
+*Id est:*
+
+   Sacrum sermonem, hymnum Deo Conditori verissimum ordior, pietatem hane [#f_0267_n1]_ esse ratus, non ut he catombas [#f_0267_n2]_ illi Taurorum plurimas immolem, odores innumeros adoleam & Casiam: sed ut primum Ipse discam, post & caeteros doceam, & quantus ille sit sapientia, quantus potentia, & qualis bonitate. Velle enim omnia, quanto posset ornatu, decorare, nec ulli Bona sua invidere; id ego Bonitatis consummatissimae documentum statuo; hactenusque ut Bonum celebro: Omnia vero invenire, quibus quam maxime exornarentur, eminentissimae Sapientiae; Omnia denique, quae statuerat, in opus producere, Potentiae insuperabilis.
+
+*Cum S. C. M. Privilegio ad annos XV.*
+
+| LINCII AUSTRIAE
+| Excudebat Johannes Plancus,
+| ANNO M. DC. XIX.
+
+.. [#f_0267_n1] *Nota diplomatica (1619, p. 177)*: The 1619 Linz print has the literal misprint ``hane`` for ``hanc`` (*pietatem hanc esse ratus*); preserved verbatim.
+.. [#f_0267_n2] *Nota diplomatica (1619, p. 177)*: The 1619 Linz print inserts a space within ``he catombas`` (for ``hecatombas``); preserved verbatim.

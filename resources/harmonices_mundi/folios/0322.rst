@@ -1,0 +1,26 @@
+:folio: 0322
+:page: 230
+:signature: Ff3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_09
+:title: Liber V cap_09 (p. 230)
+:language: la
+:kind: body
+:status: ok
+
+**XXXVI Propositio**
+
+Iovis motus perihelius cum perihelio Veneris in unam Scalam Musicam, at non etiam in eandem Harmoniam conspirare debuit ; multoque minus hoc cum perihelio Telluris.
+
+*Nam quia Iupiter debebatur generi Molli potissimum, per praemissam ; illi vero familiares sunt motus perihelii, per XXX : Iupiter igitur perihelio suo designare debuit Scalam generis Mollis, ejus scilicet certum locum seu phthongum. Sed & perihelii Veneris & Telluris eandem Scalam designant, per XXVII. Ergo cum horum periheliis, Iovis perihelius in eandem tensionem sociandus fuit. Non vero cum Veneris perihelio potuit constituere Harmoniam. Nam quia per VIII. cum aphelio Saturni facere debuit 1. 3. circiter, id est, clavem* d *systematis illius, in quo Saturni aphelius faciebat clavem* G, *Veneris vero aphelius clavem* e ; *igitur appropinquavit clavi* e *intra spacium Harmoniae minimae : Nam illa est 5. 6. at inter* d. e. *est intervallum multo minus, scilicet 9. 10. Tonus. Ac etsi in tensione perihelia, Venus elevatur a* d *tensionis apheliae ; at elevatio haec est minor Diesi, per XXVIII. Diesis vero (eaque minus aliquid) juncta Tono minori, nondum aequant intervallum Harmoniae minimae 5. 6: Non potuit igitur perihelius Iovis cum aphelio Saturni praeter propter 1. 3. tueri, & simul concordare cum Venere. Sed nec cum Tellure. Nam si perihelius Iovis ad perihelii Veneris scalam accommodatus fuerit in eandem tensionem, sic ut infra quantitatem concinni minimi tueatur intervallum cum aphelio Saturni 1. 3, distans scilicet a perihelio Veneris Tono minore sc 9 10. seu 36. 40. (praeter aliqua Diapason) versus Gravia : Telluris equidem perihelius ab eodem perihelio Veneris distat per 5. 8. id est per 25. 40. Itaque distabunt perihelii Telluris & Iovis per 25. 36. praeter Diapason aliquot. Id vero Harmonicum non est : quippe duplum ipsius 5. 6. seu Diapente, diminutum una Diesi.*
+
+**XXXVII. Propositio.**
+
+Ad summam propriarum Harmoniarum Saturni & Jovis 2. 3. & ad communem iis majorem 1. 3. accedere oportuit intervallum, aequale intervallo Veneris.
+
+*Nam Venus aphelio motu proprie designationem adjuvat generis Duri, perihelio generis Mollis, per XXVII. & XXXIII. Sed Saturnus aphelio conspirare debuit etiam ad genus Durum, & sic ad aphelium Veneris, per XXXV. Iupiter vero perihelio ad perihelium Veneris, per praemissam. Quantum igitur Venus facit intervallum ab aphelio in perihelium, tantum etiam accedere necesse est motui Iovis illi, qui cum aphelio Saturni facit 1. 3. ad perihelium Iovis ipsissimum. Sed convergentium Iovis & Saturni Harmonia est praecise 1. 2. per VIII. Ablato igitur intervallo 1. 2. ab eo quod plus est quam 1. 3. relinquitur aliquid, quod tantundem plus est quam 2. 3. pro summa propriarum utriusque proportionum.*
+
+Supra prop. XXXIII. [#f_0322_n1]_ erat propria Veneriorum motuum propor-
+
+.. [#f_0322_n1] *Nota diplomatica (1619, p. 230)*: The 1619 Linz print reads ``prop. XXXIII.`` (authorial/printer's slip for ``prop. XXIIX.`` [Prop. 28], which established Venus's proper ratio ``243:250``); preserved verbatim.

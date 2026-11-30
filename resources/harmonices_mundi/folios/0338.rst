@@ -1,0 +1,19 @@
+:folio: 0338
+:page: 246
+:signature: Hh3v
+:book: Harmonices Mundi — Liber V
+:section: 05_liber_v
+:unit: harmonices_mundi/liber_v/cap_10
+:title: Liber V Caput X — Epilogus de Sole (p. 246)
+:language: la
+:kind: body
+:status: ok
+
+secundum illud ; Terra erat rudis indigestaque moles; & tenebrae super faciem abyssi; &, Divisit Deus lucem a tenebris, aquas ab aquis, mare ab arida: &; Omnia per ipsum Verbum facta sunt. Quis [#f_0338_m1]_ nisi Jesus Nazarenus, Dei filius, ψυχῶν ἀναγωγεὺς ; pastor animarum, cui offerenda ἱκεσίη πολυδάκρυος, ut nos purget a peccatis, exque sordibus eruat τῆς γενέθλης, (quasi peccati originalis fomitem fateretur) & a poenis malisque custodiat, πρηυνῶν [#f_0338_n1]_ θοὸν ὄμμα δίκης : scilicet iram Patris? & quae alia velut ex Hymno Zachariae deprompta legimus, Ἀχλὺν ἀποσκεδάσας ὀλεσίμβροτον ἰολόχευτον ; ut sc. animabus versantibus in tenebris & umbra mortis, det φάος ἄγνον & ὄλβον ἀσυφέλικτον [#f_0338_n2]_ ἀπ’ εὐσεβίης ἐρατεινῆς ; id enim est, servire Deo in sanctitate & justitia omnibus diebus nostris.
+
+Haec igitur & similia seponamus nos jam, adque doctrinam Ecclesiae Catholicae, cujus sunt propria, remittamus: Cujus vero causa potissimum facta est mentio Hymni, id videamus. Eundem [#f_0338_m2]_ enim Solem, qui Ὕψοθεν ἁρμονίης ῥύμα πλούσιον ἐξοχετεύει, eundem de cujus prosapia oriundus Phoebus, κιθάρῃ ὑπο θέσκελα μέλπων Εὐνάζει μέγα κῦμα βαρυφλοίσβοιο γενέθλης, & cujus chori consors est Paean, Πλήσας ἁρμονίης παναπήμονος εὐρέα κόσμον. eundem inquam primo statim Hymni versiculo salutat Πυρὸς νοεροῦ βασιλέα. Quo exordio simul indicat, quid Pythagorei sub Ignis vocabulo intellexerint; (ut mirum sit, discipulum a magistris in Centri loco, quod ipsi Soli dabant, dissentire) : simul totum Hymnum a corpore Solis, ejusque qualitate luce, sensilibus, ad intellectualia transfert; & illi suo Πυρὶ νοερῷ (igni forte Stoicorum artifici) illi :person:`Platonis <plato>` sui creato Deo, Menti principi seu Αὐτόνῳ, sedem regiam in corpore Solis assignavit ; Creaturam & eum, per quem omnia creata sunt, confundens in unum. At nos Christiani, melius distinguere docti, Logon illum aeternum & increatum, qui erat πρὸς τὸν θεόν, & qui nullis sedibus continetur, quamvis sit intra omnia, nullis excluditur, quamvis ipse extra omnia, scimus carnem ex utero gloriosissimae Virginis Mariae in unitatem Personae suscepisse ; & consummato carnis ministerio, coelos, in quibus & pater coelestis, excellenti quodammodo prae caeteris Mundi partibus, per gloriam scilicet & majestatem habitare agnoscitur, sedem regiam occupasse, etiamque suis fidelibus in illa domo patris sui mansiones esse pollicitum: de caetero super illa sede curiosius aliquid inquirere, sensusque vel rationes naturales ad id indagandum arcessere, quod oculus non vidit, auris non audivit, & in cor hominis non ascendit, supervacuum existimamus : Mentem vero creatam, quantaecumque sit illa praestantiae, Creatori suo merito subjicimus; nec Deos Intelligentias cum :person:`Aristotele <aristotle>` & philosophis gentilibus, nec Spirituum Planetariorum exercitus innumerabiles cum Magis introducimus, adorandosve
+
+.. [#f_0338_m1] *Marginalis Kepleri (1619, p. 246)*: An igitur Hymnus iste, pars erat Μητρωακῆς ;
+.. [#f_0338_n1] *Nota diplomatica (1619, p. 246)*: The 1619 Linz print sets ``πρηυνῶν`` (for Proclus's ``πρηΰνων``); preserved verbatim.
+.. [#f_0338_n2] *Nota diplomatica (1619, p. 246)*: The 1619 Linz print sets ``ἄγνον`` (for ``ἁγνὸν``) and omits ``τ`` in ``ἀσυφέλικτον`` (for ``ἀστυφέλικτον``); preserved verbatim.
+.. [#f_0338_m2] *Marginalis Kepleri (1619, p. 246)*: Sic etiam Orpheus. κόσμου τὸν ἐναρμόνιον δρόμον ἕλκων.

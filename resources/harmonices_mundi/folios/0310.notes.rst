@@ -1,0 +1,37 @@
+Folio 0310 (Page 218, Sig. Ee1v) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0309.rst``): Page 217 (sig. ``Ee1r``, catchword ``IX. Pro-``) — ends *VIII. Propositio.*
+- **Current Folio** (``0310.rst``): Page 218 (running header ``218   DE MOTIBUS PLANETARUM``, unsigned verso ``Ee1v``, catchword ``jor. Am-``). Establishes **IX. Propositio.** (Saturn and Jupiter's combined individual motion-ratios equal roughly a fifth ``2:3``), **X. Axioma.** (priority of the higher planet to the prior, nobler, or larger proper ratio), **XI. Propositio.** (harmonic division of ``2:3`` assigns major third ``4:5`` to Saturn and minor third ``5:6`` to Jupiter), and **XII. Propositio.** (Venus and Mercury, separated by the Octahedron, receive ``1:4`` *Disdiapason* as their major/diverging harmony — continuing onto p. 219).
+- **Following Folio** (``0311.rst``): Page 219 (sig. ``Ee2r``) — opens mid-word ``jor. Amplius``, completing *XII. Propositio.* and moving to *XIII. Propositio.*
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside *IX. Propositio.* heading: chapter rubric ``CAP. IX.`` (not anchored as footnote).
+- Left margin, beside lines 24–38 of *XII. Propositio.* (anchored after ``sc. illius dupla;`` via ``[#f_0310_m1]_``): ``Memineris Voces, Du-pla, Tripla, Semitripla &c. inter-dum dare nomen p̄-portionib⁹ ſingulis, ab-ſolutè con-ſideratis ut ſunt aliqua Quantitas. interdum verò expri-mere pro-portionem comparata rum inter ſe binarum Proportio-num.`` -> ``Memineris Voces, Dupla, Tripla, Semitripla &c. interdum dare nomen proportionibus singulis, absolute consideratis ut sunt aliqua Quantitas. interdum vero exprimere proportionem comparatarum inter se binarum Proportionum.`` (Note: the earlier draft ``cap_09/la.rst`` misplaced this marginal note onto p. 219 / fol. ``0311``.)
+
+Graphics & Ornaments
+--------------------
+
+- None. (Two-line plain Roman drop-caps ``S``, ``C``, ``P``, ``V`` open *IX–XII*.)
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Readings Verified Against Scan (Major Corrections Over Draft ``cap_09/la.rst``)**:
+  - Preserved all planetary glyphs printed on the 1619 scan: ``perihelii ♄,`` (*IX*), ``Planetae ♄ dedit`` (*XI*), ``in Mundo ♄ quidem & ♃``, ``☿ vero & ♀``, ``Debetur igitur ♀ & ☿``, ``debebatur ♀ & ☿.``, ``penetrat aliquatenus ☿,`` (*XII*); the earlier draft expanded all of these into Latin words.
+  - Proof of *XII. Propositio.*, line 18 prints ``sic etiam in Mundo ♄ quidem & ♃`` (the words ``in Mundo`` were omitted in the earlier draft).
+  - Heading ``X. Axioma.`` prints a terminal period (unlike *I*, *II*, and *IV*).
+  - Marginal note ``Memineris Voces...`` stands in the left margin of p. 218 (lines 24–38), not p. 219, and prints a period after ``Quantitas.`` before lowercase ``interdum``.
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - ``n.`` -> ``enim`` (*IX*), ``p̄ihelius`` -> ``perihelius``, ``ſup̄iorum`` -> ``superiorum``, ``p̄pter`` -> ``propter``, marginal ``p̄-portionib⁹`` -> ``proportionibus``, ``iḡr`` -> ``igitur`` (4x), ``ej⁹q;`` -> ``ejusque``, ``illiq;`` -> ``illique``.
+  - Nasal macrons: ``Planetarũ`` -> ``Planetarum``, ``principiũ`` -> ``principium`` (2x), ``illorũ`` -> ``illorum``, ``figurarũ`` -> ``figurarum``, ``figurã`` -> ``figuram``, ``binorũ`` -> ``binorum``, ``proportionẽ`` -> ``proportionem``.
+  - ``-us`` suspension ``⁹``: ``apheli⁹`` -> ``aphelius``, ``dupl⁹`` -> ``duplus``, ``Cub⁹`` -> ``Cubus`` (2x), ``huj⁹`` -> ``hujus``, ``conſiderat⁹`` -> ``consideratus``, ``illi⁹`` -> ``illius``, ``extim⁹`` -> ``extimus``, ``ſit⁹`` -> ``situs``, ``intim⁹`` -> ``intimus``.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Drop-cap second capitals ``SAturni`` -> ``Saturni``, ``PRoportio`` -> ``Proportio``, ``VEneri`` -> ``Veneri``.
+  - Long-s ``ſ`` -> ``s``, ligatures ``æ`` -> ``ae``, ``ij`` -> ``ii`` (``aphelij`` -> ``aphelii`` 2x, ``perihelij`` -> ``perihelii``, ``Harmonijs`` -> ``Harmoniis`` 2x), and Latin grave/circumflex diacritics (``ablatâ``, ``naturâ``, ``verò``, ``harmonicè``, ``quàm``, ``geometricè``, ``ſivè``, ``extrà``, ``intrà``, ``Porrò``, ``eâdem``, ``ſectâ``, ``Tetragonicâ``, ``illâ``, ``continuè``, ``duplâ``, ``Ergò``, ``Cùm``, ``quòd``, ``ſeſquialterâ``, ``planè``, ``juſtâ``, ``quantò``) normalized.
+- **Cross-Folio Boundary**: Opens cleanly at **IX. Propositio.** and ends mid-word ``erit igitur Ma-`` (catchword ``jor. Am-``, completing as ``Major.`` on p. 219 / ``0311.rst``).

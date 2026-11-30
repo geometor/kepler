@@ -1,0 +1,30 @@
+:folio: 0095
+:page: 5
+:signature: A3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/prooemium
+:title: Liber III Prooemium (p. 5)
+:language: la
+:kind: body
+:status: ok
+
+Vel fuerit Tetractys iste 1. 2. 3. 4. 1. illud principium Numerorum; 2. Numerorum & Parium primus; 3. compositorum & Imparium primus; ducto iam 1. in 3. fit rectangulum 3. ut ex impari: ducto vero 2. in se ipsum, fit quadratum 4. ut ex pari, cuius etiam in factura longitudinem & latitudinem decet esse pares, sicut in illius rectangulo inaequales. Summa igitur ex 1. 2. 3. 4. est 10. [#f_tetractys_10]_ & anima humana solet ad 10. numerare. Et sicut sunt 4. Numeri, totidem sc. quot erant in quarto unitatas [#f_unitatas]_: sic etiam per eos, quatuor species harmoniarum existunt: inter 1. 2. Diapason, ut & inter 2. 4. & inter 1. 4. Disdiapason, quae sunt pro una; inter 1. 3. Diapason Epidiapente, quam habebant pro maxima systematis Harmonia, estque hic secunda; tertia inter 2. 3. Diapente; & quarta inter 3. 4. Diatessaron. Nec plures agnoscebant ipsi Harmonias.
+
+Haec ex mea mente. At de eodem Tetracty paulo aliter Ioachimus Camerarius, nec paulo rectius; nisi ipsum fefellit multiplex lectio veterum authorum: qui, in Graecis commentariis ad aurea :person:`Pythagorae <pythagoras>` Carmina, sic scribit. *Primum illi singulariter Denarium Numeri vocabulo designarunt. Quo sensu Plato in Phaedone dixit; quod Numeris emissis universus sit impar. Describantur enim duo numerorum ordines ab unitate ad denarium alternis; erit unus ordo Imparium alter Parium, in hunc modum*
+
+| 1. 3. 5. 7. 9. *(Summa 25. impar, quadratus quinarii,*
+| 2. 4. 6. 8. 10. *quot sc. erant impares.)*
+
+*Vel omissa unitate, ut principio, & Denario ut singulariter dicto Numero, sic*
+
+| 2. 4. 6. 8.
+| 3. 5. 7. 9. *(Summa 24. par.)*
+
+*Hoc illud aenigma; Imparia esse Paria. Singuli enim ex 3. 5. 7. 9. sunt impares, at omnes sunt pari numero quatuor (Et Summa 24. par.)*
+
+*Igitur Denarius peculiariter Numerus a Pythagoreis dictus, habet hoc proprium, quod colligitur ex unitate, eiusque continuis multiplicibus usque ad quaternarium. Fit enim Triangulum numerale aequilaterum, cuius basis est Quaternarius; vertex, unitas. Ex eo Pythagorici numerum omnem appellaverunt Tetractyn. Duplicatis enim primae Tetractyis lateribus, fit altera Tetractys Pythagorica, Numeri 36.* [#f_fig_36]_ *celebratissima & undiquaque utilissima penes ipsos, Trigonus sc. numericus, cuius basis est Octonarius. Itaque in multis demonstrationibus usi sunt numero 36. maxime in Harmonicis. Nam in figurarum huius Numeri dispositionibus inveniuntur hi numeri 12. 9. 8. 6. quibus numeris omnes Harmonicas Consonantias secundum proportiones Intervallorum comprehensas esse demonstrarunt. Est enim Numerus 36. quadratus, eiusque latus 6. Est Trigonicus, cuius latus 8. est Oblongus Rectangulus, cuius longitudo 9. & altera eius longitudo 12. (Novem enim quater, & duodecim ter faciunt utrinque 36.) Denique coniectis his 6. 8. 9. 12. in unam summam, existit Numerus 35. Harmonia dictus a Pythagoricis: cui unitas addita rursum absolvit Numerum 36. Amplius numerorum qui ex antecedentibus ordine naturali sunt collecti (id est ex trigonicis 1. 3. 6. 10. 15. 21. 28.) 36. primus (& solus intra 1225) est quadratus, habetque latus 6. primum perfectum*
+
+.. [#f_tetractys_10] *Diagramma marginale (1619, Liber III p. 5)*: Right margin beside lines 7–10 displays the 4-row triangular *Tetractys* of ``10`` units (``1`` / ``1 1`` / ``1 1 1`` / ``1 1 1 1``).
+.. [#f_unitatas] *Nota diplomatica (1619, Liber III p. 5)*: The 1619 Linz print contains the compositor's slip ``unitatas`` for ``unitates`` (*quot erant in quarto unitates*).
+.. [#f_fig_36] *Diagrammata marginalia (1619, Liber III p. 5)*: Right margin beside lines 22–43 displays four typeset figurate arrays of ``36`` units: an 8-row equilateral triangle (base ``8``, sum ``36``), a ``6 x 6`` square (``36``), and two side-by-side oblong rectangles separated by a vertical rule—``4 x 9`` (left) and ``3 x 12`` (right).

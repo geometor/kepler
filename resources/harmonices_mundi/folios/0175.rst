@@ -1,0 +1,19 @@
+:folio: 0175
+:page: 85
+:signature: L3r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_16
+:title: Liber III cap_16 (p. 85)
+:language: la
+:kind: body
+:status: ok
+
+Deinde cum cantus harmonicus plerunque desinat in Identisonantiam : ut igitur magnum, pro hypothesi textus, intervallum in fine complectamur ; oportet non Bassum tantum descendere, sed etiam Discantum, contra naturam finiendi cantum, ascendere, imitatione fistularum & chordarum Pandurae. Atque tunc vel maxime enitescit vis semitonii, priori capite explicata ; quod naturalis & ordinarius finis cantionis per ascensum, amat in fine superare semitonium, in iis quidem Tonis, qui non habent semitonium proxime supra radicem suae Octavae.
+
+Tertio quaestione dignum censuit Galilaeus, cur Diapente epi diapason iucundius sonet, quam Diapente simplex, & sic consequenter ; [#f_magna_intervalla]_ semper una Harmonia sit iucundior alia. Causas, quas ipse attulit, non est operae examinare, cum obscurae & incertae sint. Ex meis vero principiis causae huius rei apparent clarissimae. Nam quia per Axioma II. capitis primi, gradus scientiae, quibus differunt inter se latera figurarum, transplantantur etiam in ipsas proportiones, figurarum soboles : consentaneum equidem est, ut etiam illi gradus, quibus distant & Partis circuli, & Residui demonstratio, discriminent suavitatem & Partis & Residui. Ergo quae Harmoniae existunt immediate per ipsam sectionem circuli, quae sc. sunt inter Totum & Partem rescissam, perfectiores & iucundiores sunt iis, quae sunt inter Residuum & Totum, quae demum derivantur ex prioribus, per admixtionem Identisonantiarum ex bisectione vel duplicatione Chordarum. Sic 1. 3. primas tenet, est igitur iucundior, quam 2. 3. & 1. 6. quam 5. 6. & 1. 5. quam 4. 5. & 1. 4. quam 3. 4. & 2. 5. quam 3. 5. & 3. 8. quam 5. 8. Prius enim Pars fit consona, per se ipsam, non propter Residuum ; posterius, & sic imperfectius, Residuum demonstratur esse consonum, scilicet propter Partem sociam vel alienam.
+
+Reliquas artis Compositoriae Regulas, Artificibus ipsis relinquo comprobandas ; aut rationem earum reddendam. Mihi enim quae huc usque disputavi, abunde sufficiunt, cum ad naturam Cantus illustrandam, [#f_scopus_operis]_ primis saltem & generalibus eius fundamentis in Natura monstratis, tum maxime ad speculationes libri V. sequentis : cuius Libri materia mihi unicus in toto opere finis est propositus. Astronomus enim ego sicut de figuris regularibus disputo, non tam geometrice (nisi ubi illa adhuc incompleta visa est) quam astronomice & metaphysice ; sic etiam de cantus proportionibus scribo non tam musice quam geometrice, physice, denique ut prius, astronomice & metaphysice ; quia sicut corporibus quinque regularibus ex Geometria, sic etiam Proportionibus, totoque apparatu Harmonico ex Musica, opus habeo ad explicandas causas proportionis Orbium coelestium, Eccentricitatumque & motuum in Apsidibus. Artem vero componendi cantus, quae praxis est Musica, nequaquam profiteor ; quam ex Artusii supra dicti, exque Sethi Calvisii, amici quondam mei libris, de arte compositoria Cantus editis, rectius qui volet petet : quos ipsos tamen, non quod optimos putem, sed quia alios non vidi, nomino.
+
+.. [#f_magna_intervalla] *Marginalis Kepleri (1619, p. 85)*: Cur magna intervalla iucundiora
+.. [#f_scopus_operis] *Marginalis Kepleri (1619, p. 85)*: Scopus totius huius operis.

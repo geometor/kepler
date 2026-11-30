@@ -1,0 +1,20 @@
+{
+  "folio": "0157",
+  "section": "liber_iii_cap_14",
+  "title": "Harmonices Mundi — liber_iii/cap_14 (fol. 0157)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0157.g1.png",
+      "svg_file": "0157.g1.svg",
+      "bbox": [
+        112,
+        1776,
+        1707,
+        1001
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+Folio 0274 (Page 184, Sig. Z4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0273.rst``): Page 183 (sig. ``Z4r``, catchword ``æquali-``) — ends mid-sentence ``Tetraëdron``.
+- **Current Folio** (``0274.rst``): Page 184 (running header ``184   DE MOTIBUS PLANETARUM``, unsigned verso ``Z4v``, catchword ``moven-``). Completes **CAP. II** (finishing the third-degree face/vertex/edge and volume ratios, and presenting the fourth and most proper degree of kinship: comparing insphere-to-circumsphere orbital ratios of the Tetrahedron ``1:3``, Cubic marriage ``1:√3`` [approximated by ``1:2`` and ``3:5``], and Dodecahedral marriage ``~4:5`` [approximated by ``4:5, 5:6, 3:4, 5:8``], along with their duplicate and triplicate power analogies ``(4/5)³ = 64/125 ≈ 1/2`` and ``(3/4)³ = 27/64 ≈ 1/3``). Inserts ``.. unit-break:: harmonices_mundi/liber_v/cap_03_prop_08`` before **CAP. III** (*Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium*), opening with a sweeping dismissal of ancient :person:`Ptolemaic <ptolemy>` hypotheses as expounded in Georg Peurbach's *Theoricae Novae Planetarum*.
+- **Following Folio** (``0275.rst``): Page 185 (sig. ``Aa1r``) — continues mid-word ``movendas ab hac consideratione`` (healing ``re-`` as ``removendas``) and establishes the observational equivalence of :person:`Copernicus <copernicus>` and :person:`Tycho Brahe <brahe>` for celestial harmonics.
+
+Printed Marginalia (1619)
+-------------------------
+
+- Top left margin, beside line 1: chapter rubric ``CAP. II.`` (not anchored as footnote).
+
+Graphics & Ornaments
+--------------------
+
+- **Plain Large Initial ``I``**: Two-line-tall unornamented Roman capital ``I`` opening ``Initio`` at the start of Cap. III.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1619 Typesetting Details Verified Against Scan**:
+  - Unlike pp. 180–183, the 1619 print omits diaereses on all polyhedral names throughout p. 184 (``Dodecaedricum``, ``Tetraedron``, ``Octaedron``, ``Dodecaedron``, ``Icosaedron``, ``Tetraedrum``, ``Octaedrum``, ``Cuboctaedricae``); preserved verbatim.
+  - Preserves minor 1619 punctuation quirks: ``vel. 2. 3,`` (line 3) and ``vel 2, 3;`` (line 4).
+- **Expanded Renaissance Contractions & Nasal Macrons (1619 Print)**:
+  - Line 8: ``inſcriptū`` -> ``inscriptum``.
+  - Standard abbreviation ``sc.`` (*scilicet*) retained.
+- **Orthographic Regularizations (1619 Print -> Normalized Latin)**:
+  - Long-s ``ſ`` -> ``s``, ``ij`` -> ``ii`` (``ijs`` -> ``iis`` twice, ``Theorijs`` -> ``Theoriis``, ``Purbachij`` -> ``Purbachii``), ligatures ``æ``/``œ`` -> ``ae``/``oe``, and Latin grave/circumflex diacritics (``verò``, ``Geometricâ``, ``quòd``, ``ſolâ``, ``potentiâ``, ``paulò``, ``quàm``, ``proximè``, ``Quòd``, ``analogiâ``, ``ferè``) normalized.
+- **Cross-Folio Boundary**: Continues mid-sentence from ``0273.rst`` (``aequalitatis proportionem``) and ends mid-word ``penitus esse re-`` (catchword ``moven-``, healing across ``0275.rst`` ``movendas`` as ``removendas``).

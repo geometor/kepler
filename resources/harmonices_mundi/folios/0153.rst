@@ -1,0 +1,21 @@
+:folio: 0153
+:page: 63 [impr. 73]
+:signature: H4r
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_13
+:title: Liber III cap_13 (p. 63 [impr. 73])
+:language: la
+:kind: body
+:status: ok
+
+ca loca dissona a prima radice ; sed id fit varietatis causa ; estque perinde, ac si priori melodiae nova melodia misceretur, cujus in dissono illo novum quoddam figeretur initium, aut novum signaretur Octavae sceleton. Est velut excursus in Oratione seu digressio : itaque non commoramur in talibus, sed cito revertimur velut ad principale sceleton. Et quamdiu circa dissona versatur τονὴ & πεττεία ; intelligimus, cantum nondum finiri ; Nam in ipso vero fine redeundum est non tantum ad consona, regulariter quidem, sed etiam ad ipsam propriae octavae radicem. Ab hac articulatione cantus, & affectatione consonantiarum, veteres etiam simplicem cantum, Harmoniam dixisse videntur : non secus atque decens & aptus membrorum responsus, quae formae anima est, harmonia diceretur, quasi pulchritudo : fuit enim & faeminae nomen Harmonia.
+
+IV\. Quod Ἀγωγὴν attinet, ea rursum varia est ; non semper enim actu omnia loca interjecta transit, sed saepe transsilit aliqua, saltuque [#f_0153_saltus]_ fertur ab una ad consonantem illi ; estque tunc sola potestate ἀγωγὴ ; & fere mera πεττεία vel τονὴ ; qui mos est frequentissimus nostrorum Tubicinum, cum classicum aut incentivum equestre modulantur ; tunc enim fere nihil nisi sceleton octavae auditur. Cogita an hujus generis fuerit ille veterum Νόμος ὄρθιος.
+
+V\. Cum Concinnus cantus constet suis Elementis, quae sunt intervalla concinna, primum illa sunt definienda accuratius.
+
+Duplici namque sensu dicuntur intervalla concinna vel inconcinna [#f_0153_inconcinna]_. Primum enim intervalla seorsim singula, respectu ortus sui, concinna vel inconcinna dicuntur, illa quidem, quae natura admittit in divisionibus intervallorum consonorum, haec vero, quae ex comparationibus Consonantiarum non resultant, aliena prorsus ab Harmonice, ut explicatum Cap. IV. Deinde respectu ipsius Cantus seu Melodiae, discrimen hoc est inter ipsa etiam Musica, seu primo sensu Concinna intervalla, quod quaedam ex iis, junctim considerata, quamvis Natura sint concinna, sc: orta ex comparatione & abstractione harmoniarum, usu tamen a Melodiis certo respectu pro inconcinnis rejiciantur. Illum sensum praesupponunt & respiciunt τονὴ & πεττεία ; hunc vero potissimum Ἀγωγὴ, tam actualis, quam desultoria. Haec igitur inconcinna fiunt, rursum duobus nominibus : vel enim respectu Generis, aut sceleti Octavae, quod ea plane in illo non usurpentur, neque forment illud ; aut si alio disponantur ordine, quam supra Capite VII. natura docuit ; ut si quis vellet tria semitonia deinceps ordinare ; semitonium quidem, primo sensu concinnum est, at hic ordo semitoniorum concinnus non est, hoc secundo sensu. Ita Diesis Natura concinna, est tamen vel in duro Genere cantus, vel in Molli, seorsim inconcinna : Vel denique non canuntur deinceps, nec licita sunt saltui vocis Melodicae, nec Ἀγωγῇ convenientia.
+
+.. [#f_0153_saltus] *Marginalis Kepleri (1619, p. 63 [impr. 73])*: Saltus.
+.. [#f_0153_inconcinna] *Marginalis Kepleri (1619, p. 63 [impr. 73])*: Inconcinna quotuplicia.

@@ -1,0 +1,30 @@
+:folio: 0164
+:page: 74
+:signature: K1v
+:book: Harmonices Mundi — Liber III
+:section: 03_liber_iii
+:unit: harmonices_mundi/liber_iii/cap_14
+:title: Liber III cap_14 (p. 74)
+:language: la
+:kind: body
+:status: ok
+
+magis alii minus ; pro ut aequipollentias ad marginem supra vides annotatas. Nam si superiorum unius Octavae intervallorum rationem habemus nullam ; dantur sane transpositiones aliquot a *G.* in *c.* & ab *A.* in *d.* & aliae.
+
+Quaeras ultimo, quid impediat illas transpositiones, toties jam a me rejectas ? Videntur enim aures illas non impedire, cum in confesso sit, Commatis excessum in intervallis, quae disjuncta sunt locis Systematis, ab auribus non dijudicari. Esto enim systema quam optime tensum, ad naturae leges hactenus explicatas, pulsentur *G a.* & *a ♮.* rogenturque omnes homines, quotquot audiunt, utrum intervallorum horum sit majus, nescire se dicent ; nec prius discernent, quam conjuncta fuerint intervalla loco eodem Octavae ; hoc est, ubi spacio chordae per circinum dispuncto, pars octogesima prima chordae intersepiatur, & sic duae longitudines 80. & 81. pulsatae momentis proximis, inter se fuerint comparatae ?
+
+Respondeo, etsi auditus non distinguit, pulsatis tribus solis chordis Octavae (duorum intervallorum terminis) at pulsatis omnibus unius Octavae chordis, sic tandem distinguit Octavam *G.* primogenitam & naturalem, ab Octavis aliarum clavium. Insunt enim in omnibus Octavae speciebus, eadem intervalla Concinna septem ; quae semel expressa pulsatione chordarum, statim haerent in memoria de propinquo ; ut facile pateat auditui, quo loco Octavae naturalis quilibet Tonus incipiat. Hoc pacto Commatis sensus erit implicitus in distinctione Octavarum. Quemadmodum enim Auditus Consonantias ipsas, & Concinna omnia intervalla, probat ab effectu, licet non numeret longitudines chordarum, quae causam praebent concordantiarum : sic idem auditus advertit etiam affectum commatis 80. 81. etsi id non numeret, adeoque nec actuali discreta sensione capiat seorsim.
+
+.. unit-break:: harmonices_mundi/liber_iii/cap_15
+
+CAPUT XV.
+=========
+
+Qui Modi vel Toni, quibus serviant Affectibus.
+----------------------------------------------
+
+Hactenus de principiis, ex quibus Toni constant, & contra se distinguuntur : jam pauca dicam de effectu, consentanea quidem meis principiis.
+
+Primum admonendus est lector, non hic agi de dispositionum animi differentia, quae efficiunt, ut homo potius canat, quam ut oratione plana & sedata utatur : neque de iis, quae hinc cantum, inde simplicem orationem consequuntur in auditore. Nam ut alacritas animi est, quae omnem omnino cantum in canente praecedit, eique veluti dictat Melodiam ; sic etiam omne genus Cantionum concinnarum voluptas audientium consequitur.
+
+Separanda est nobis haec generalis dispositio Animi, seu potius,
