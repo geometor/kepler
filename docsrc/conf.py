@@ -49,6 +49,20 @@ if "geometor.kepler.sphinx_ext" not in extensions:  # noqa: F405
 register_latin_book_track()
 configure_local_intersphinx(intersphinx_mapping, _PROJECT_ROOT)  # noqa: F405
 
+card_sites = {
+    name: f"https://geometor.github.io/{name}"
+    for name in (
+        "catalog",
+        "cusa",
+        "durer",
+        "euclid",
+        "pacioli",
+        "pappus",
+        "proclus",
+        "thompson",
+    )
+}
+
 html_static_path = ["_static"]
 html_css_files = [
     *globals().get("html_css_files", []),
