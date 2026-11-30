@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XXIII
 :order: 24
 :folio: harmonices_mundi:0031
+:folios: harmonices_mundi:0031
 
 .. _hm-liber-i-prop_23-en:
 .. _hm-liber-i-prop_23:
 
 Proposition XXIII: Exclusion of Unqualified Incommensurables
 ============================================================
-
-.. folio:: harmonices_mundi:0031
-   :page: p. 13
 
 **There remain, therefore, lines utterly incommensurable with one another. Yet among these, certain pairs cannot produce the required effects; such are two Mesae, and likewise one MESE with one Expressible.**
 

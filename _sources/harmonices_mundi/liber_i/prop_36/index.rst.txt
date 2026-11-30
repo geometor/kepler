@@ -2,6 +2,7 @@
 :canonical_id: I.Prop. XXXVI
 :order: 37
 :folio: harmonices_mundi:0040
+:folios: harmonices_mundi:0040, harmonices_mundi:0041, harmonices_mundi:0042
 
 .. _hm-liber-i-prop_36-en:
 .. _hm-liber-i-prop_36:
@@ -9,13 +10,7 @@
 Proposition XXXVI: The Regular Octagon and Star Octagram
 ========================================================
 
-.. folio:: harmonices_mundi:0040
-   :page: p. 22
-
 **The side of an Octagon has a Geometric construction from its Angles, and no less also the side of the Octagonal star—that is, the chord subtending three eighth parts of the circle; taken singly they stand in the eighth degree of knowledge, the former being an Elasson and the latter a Mizon; taken together, however, they stand in the sixth degree and in a certain singular proportion.**
-
-.. folio:: harmonices_mundi:0041
-   :page: p. 23
 
 **Finally, its Area is Ineffable, inasmuch as it is a Meson.**
 
@@ -32,8 +27,5 @@ Their Elements in this diagram are :math:`PA` the greater and :math:`AT` the les
 And as the Mizon :math:`PX` is to the greater Element :math:`PA`, so is the Elasson :math:`TQ` to the lesser Element :math:`TA`; and conversely, as the greater element :math:`PA` is to the lesser :math:`AT`, so is the Mizon :math:`PX` to the Elasson :math:`TQ`: as the greater part is to the lesser, so is the whole to the difference.
 
 Furthermore, these sides :math:`SQ, QT` are not only themselves a Mizon and an Elasson, but are also such lines from which other such lines arise by adding or subtracting. For first, they are incommensurable with one another; secondly, the squares of :math:`TQ, QS` joined together equal the expressible square of :math:`TS`; thirdly, the Rectangle under :math:`TQ, QS` is a Meson, for it is equal to the Rectangle under :math:`QM` (the half-side of the Tetragon, expressible in power only) and :math:`TS` (expressible in length)—for which reason, taken together, they also stand in the sixth degree of knowledge. Wherefore by Euclid X.39, compounded into one line :math:`TQS`, they become a Mizon; and by Euclid X.76, when :math:`TQ` (that is, :math:`QZ`) is taken away from :math:`QS`, it leaves :math:`ZS`, an Elasson. Thus it can happen that an Elasson and a Mizon of one pair become the Elements of another pair, and an Elasson taken away from its Mizon leaves an Elasson of another.
-
-.. folio:: harmonices_mundi:0042
-   :page: p. 24
 
 As for the area of the Octagon, it consists of eight such triangles as :math:`LQT`. Yet the Rectangle :math:`QTRS` consists of four such triangles, and is therefore half of the Area; and it is a Meson, as was proved a little earlier; therefore its double as well—namely the Area of the Octagon—is a Meson, by the porism to Euclid X.24. Hence Clavius (*Geometria Practica*, Book VIII, Prop. 31) demonstrates that its area is the mean proportional between the area of the inscribed Tetragon and the area of the circumscribed Tetragon, which stand to one another as :math:`1` to :math:`2`—which determination of definite quantity entails the same quality of *Meson*.

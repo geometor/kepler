@@ -321,7 +321,7 @@
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
       "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1.png",
       "image_alt": "The Harmony of the World",
-      "media_style": "inverted-plate",
+      "media_style": "dark-plate",
       "facets": {
         "author": "Johannes Kepler",
         "year": "1619",
@@ -4373,8 +4373,8 @@
       "description": "Proposition XLV. The Heptagon, and all figures derived from it that have a number of sides being one of the Primes (so called), and their stars, and indeed all classes derived from them, lack a Geometrical description outside the circle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1_300w_71361589.webp",
-      "image_alt": "Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's regular heptagon BCDEFGH and triangle BEF",
       "facets": {
         "languages": [
           "English",
@@ -4396,8 +4396,8 @@
       "description": "Heptagonus & figurae ab eo omnes, quae numerum laterum ex Primis (sic dictis) unum habent, earumque stellae, totaeque adeo classes ab iis derivatae, extra circulum descriptione Geometrica carent : in circulo, etsi laterum quantitas est…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1_300w_71361589.webp",
-      "image_alt": "Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32, fol. 0050)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32, fol. 0050)",
       "facets": {
         "languages": [
           "English",
@@ -4418,8 +4418,8 @@
       "description": "Let \\zeta = e^{2\\pi i / 7} satisfy the cyclotomic equation 1 + \\zeta + \\zeta^2 + \\zeta^3 + \\zeta^4 + \\zeta^5 + \\zeta^6 = 0. Dividing through by \\zeta^3 and setting x = \\zeta + \\zeta^{-1} = 2\\cos(2\\pi/7) yields the irreducible cubic:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1_300w_71361589.webp",
-      "image_alt": "Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's regular heptagon BCDEFGH and triangle BEF",
       "facets": {
         "languages": [
           "English",
@@ -4440,8 +4440,8 @@
       "description": "Proposition XLV (pp. 32–40, folios 0050–0058) is the dramatic centerpiece of Harmonices Mundi Book I. Kepler demonstrates why the regular heptagon—and every prime-sided polygon beyond the pentagon—is geometrically unknowable and therefore…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1_300w_71361589.webp",
-      "image_alt": "Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_i/prop_45/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's regular heptagon BCDEFGH and triangle BEF",
       "facets": {
         "languages": [
           "English",
@@ -5076,7 +5076,7 @@
       "description": "(From Proposition XIX, on letters Z and Aa)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/figura_aa/0078.g1_300w_9f6c341d.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/figura_aa/0078.g1_300w_52688096.webp",
       "image_alt": "Archival 1619 copperplate Plates Y, Z, and Aa showing Kepler's fivefold pentagonal and decagonal star congruence",
       "facets": {
         "languages": [
@@ -5099,7 +5099,7 @@
       "description": "6. Dimissis jam in ternis coaptandis, Trigonico & Tetragonico, si ad Pentagonicum veniamus, eorum possunt sumi duo, quia superant juncti 2. rectos: & congruit in locum reliquum Decagonicus unus: coronatur enim Decagonus Pentagonis decem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/figura_aa/0078.g1_300w_9f6c341d.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/figura_aa/0078.g1_300w_52688096.webp",
       "image_alt": "Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa",
       "facets": {
         "languages": [
@@ -5121,7 +5121,7 @@
       "description": "In Harmonices Mundi Book II (pp. 59–61, engraved Figura Aa), after noting that 5.5.10 fails as a uniform tiling, Kepler refused to abandon fivefold symmetry. Allowing decagons, fused twin-pentagons, regular pentagons, and star pentagrams…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/figura_aa/0078.g1_300w_9f6c341d.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/figura_aa/0078.g1_300w_52688096.webp",
       "image_alt": "Archival 1619 copperplate Plates Y, Z, and Aa showing Kepler's fivefold pentagonal and decagonal star congruence",
       "facets": {
         "languages": [
@@ -5165,7 +5165,7 @@
       "description": "Book II of The Harmony of the World: Architectonic Congruence of Regular Figures, complete classification of the 11 uniform Archimedean planar tilings, Figure Aa star congruence, and the 13 Archimedean solids.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_f6234d0e.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_97632f82.webp",
       "image_alt": "Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)",
       "labels": [
         "unit-4-harmonices-liber-ii",
@@ -5608,7 +5608,7 @@
       "description": "Proposition XIX.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_f6234d0e.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_97632f82.webp",
       "image_alt": "Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)",
       "facets": {
         "languages": [
@@ -5633,7 +5633,7 @@
       "description": "XIX. PROPOSITIO.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_f6234d0e.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_97632f82.webp",
       "image_alt": "Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I — Congruentiae planae et semisolidae A–X",
       "facets": {
         "languages": [
@@ -5656,7 +5656,7 @@
       "description": "Spans pp. 52–55 (folios 0070–0071) and embeds both 0076.g1.png and fig07_archimedean_planar_tilings.svg. Legacy bundle anchors hm-liber-ii-prop_01_20 are preserved here.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_f6234d0e.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_19/0076.g1_300w_97632f82.webp",
       "image_alt": "Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)",
       "facets": {
         "languages": [
@@ -5702,7 +5702,7 @@
       "description": "From plane angles of three species, a plane place is congruently filled in four ways.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_bdcd00ff.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_1dfca79e.webp",
       "image_alt": "Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II, fol. 0079)",
       "facets": {
         "languages": [
@@ -5725,7 +5725,7 @@
       "description": "Ex planis angulis trium specierum, locus planus congrue impletur quater.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_bdcd00ff.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_1dfca79e.webp",
       "image_alt": "Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III — Congruentiae planae Bb–Ll",
       "facets": {
         "languages": [
@@ -5747,7 +5747,7 @@
       "description": "Spans folio 0071 (p. 55) and 0072 (p. 56), closing Kepler’s planar tessellation classification before Proposition XXI turns to four-species impossibility.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_bdcd00ff.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_1dfca79e.webp",
       "image_alt": "Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II, fol. 0079)",
       "facets": {
         "languages": [
@@ -5769,7 +5769,7 @@
       "description": "Completes Kepler’s historic proof that eleven and strictly eleven uniform vertex-transitive tilings of the Euclidean plane exist, pairing the extended copperplate foldout scan 0079.g1.png.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_bdcd00ff.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_20/0079.g1_300w_1dfca79e.webp",
       "image_alt": "Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II, fol. 0079)",
       "facets": {
         "languages": [
@@ -6046,7 +6046,7 @@
       "description": "Proposition XXV.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0081.g1_300w_2bf17ae2.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0081.g1_300w_0fe7ee65.webp",
       "image_alt": "Archival 1619 copperplate of the Five Elemental Platonic Solids (Harmonices Mundi Book II, Plates Oo–Rr)",
       "facets": {
         "languages": [
@@ -6071,7 +6071,7 @@
       "description": "XXV. PROPOSITIO.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0074.g1_300w_2807e6b7.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0074.g1_300w_58b3710a.webp",
       "image_alt": "Archival 1619 woodcuts of the five regular Platonic solids inscribed in spheres (Harmonices Mundi Lib. II, p. 58, fol. 0074)",
       "facets": {
         "languages": [
@@ -6094,7 +6094,7 @@
       "description": "Primary Witness: Johannes Kepler, Harmonices Mundi Libri V, Liber II, Propositio XXV (Linz: Tampach/Plancus, 1619, pp. 57–60; ed. Ch. Frisch, Vol. V, pp. 137–140).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0081.g1_300w_2bf17ae2.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0081.g1_300w_0fe7ee65.webp",
       "image_alt": "Archival 1619 copperplate of the Five Elemental Platonic Solids (Harmonices Mundi Book II, Plates Oo–Rr)",
       "facets": {
         "languages": [
@@ -6117,7 +6117,7 @@
       "description": "Because the plane angles meeting at any convex polyhedral vertex must sum strictly to less than 360^\\circ, only five regular vertex configurations exist: \\{3,3\\} (Tetrahedron, 180^\\circ), \\{3,4\\} (Octahedron, 240^\\circ), \\{3,5\\}…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0081.g1_300w_2bf17ae2.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_25/0081.g1_300w_0fe7ee65.webp",
       "image_alt": "Archival 1619 copperplate of the Five Elemental Platonic Solids (Harmonices Mundi Book II, Plates Oo–Rr)",
       "facets": {
         "languages": [
@@ -6140,7 +6140,7 @@
       "description": "Proposition XXVI.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_f88fcb36.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_976fd71f.webp",
       "image_alt": "Archival 1619 copperplate Plates Ss and Tt showing the Small and Great Stellated Dodecahedra",
       "facets": {
         "languages": [
@@ -6163,7 +6163,7 @@
       "description": "XXVI. PROPOSITIO.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_f88fcb36.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_976fd71f.webp",
       "image_alt": "Editio princeps (Lincii 1619, Lib. II, fol. 0081): Duo corpora regularia stellata (Ss, Tt) et duae congruentiae semisolidae",
       "facets": {
         "languages": [
@@ -6185,7 +6185,7 @@
       "description": "Primary Witness: Johannes Kepler, Harmonices Mundi Libri V, Liber II, Propositio XXVI (Linz: Tampach/Plancus, 1619, p. 60; ed. Ch. Frisch, Vol. V, p. 140).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_f88fcb36.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_976fd71f.webp",
       "image_alt": "Archival 1619 copperplate Plates Ss and Tt showing the Small and Great Stellated Dodecahedra",
       "facets": {
         "languages": [
@@ -6207,7 +6207,7 @@
       "description": "Extending regular solid congruence to star-pentagram faces \\{5/2\\}, Kepler discovers the first two regular non-convex polyhedra (later completed to four Kepler–Poinsot solids by Louis Poinsot in 1809):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_f88fcb36.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_26/0081.g2_300w_976fd71f.webp",
       "image_alt": "Archival 1619 copperplate Plates Ss and Tt showing the Small and Great Stellated Dodecahedra",
       "facets": {
         "languages": [
@@ -6229,7 +6229,7 @@
       "description": "Proposition XXVII.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0081.g3_300w_532cb402.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0081.g3_300w_62ec8c8c.webp",
       "image_alt": "Archival 1619 copperplate Plates Vv and Xx showing the Rhombic Dodecahedron and Golden Rhombic Triacontahedron",
       "facets": {
         "languages": [
@@ -6252,7 +6252,7 @@
       "description": "XXVII. PROPOSITIO.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0085.g1_300w_63855930.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0085.g1_300w_953b21f8.webp",
       "image_alt": "Editio princeps (Lincii 1619, Lib. II, p. 61, fol. 0085): Woodcuts of the Rhombic Dodecahedron (left) and Rhombic Triacontahedron (right)",
       "facets": {
         "languages": [
@@ -6274,7 +6274,7 @@
       "description": "Primary Witness: Johannes Kepler, Harmonices Mundi Libri V, Liber II, Propositio XXVII (Linz: Tampach/Plancus, 1619, p. 61; ed. Ch. Frisch, Vol. V, p. 141).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0081.g3_300w_532cb402.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0081.g3_300w_62ec8c8c.webp",
       "image_alt": "Archival 1619 copperplate Plates Vv and Xx showing the Rhombic Dodecahedron and Golden Rhombic Triacontahedron",
       "facets": {
         "languages": [
@@ -6296,7 +6296,7 @@
       "description": "Kepler proves that exactly two convex isohedral polyhedra are bounded by congruent non-square rhombi:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0081.g3_300w_532cb402.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_27/0081.g3_300w_62ec8c8c.webp",
       "image_alt": "Archival 1619 copperplate Plates Vv and Xx showing the Rhombic Dodecahedron and Golden Rhombic Triacontahedron",
       "facets": {
         "languages": [
@@ -6318,7 +6318,7 @@
       "description": "Proposition XXVIII.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_f9db5763.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_0c3255cd.webp",
       "image_alt": "Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)",
       "facets": {
         "languages": [
@@ -6341,7 +6341,7 @@
       "description": "XXVIII. PROPOSITIO.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_f9db5763.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_0c3255cd.webp",
       "image_alt": "Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Woodcuts of Archimedean solids numbered 8 through 13",
       "facets": {
         "languages": [
@@ -6363,7 +6363,7 @@
       "description": "Primary Witness: Johannes Kepler, Harmonices Mundi Libri V, Liber II, Propositio XXVIII & Consectarium XXIX (Linz: Tampach/Plancus, 1619, pp. 61–65; ed. Ch. Frisch, Vol. V, pp. 141–144).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_f9db5763.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_0c3255cd.webp",
       "image_alt": "Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)",
       "facets": {
         "languages": [
@@ -6385,7 +6385,7 @@
       "description": "By separating regular prisms (4.4.n) and antiprisms (3.3.3.n) into two infinite families, Kepler delivered the first complete modern proof that exactly 13 convex vertex-transitive semi-regular solids exist, enumerating all 13…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_f9db5763.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_ii/prop_28/0086.g1_300w_0c3255cd.webp",
       "image_alt": "Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)",
       "facets": {
         "languages": [
@@ -6847,7 +6847,7 @@
       "description": "On the Hard and Soft Genera of Song.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_18938ff3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_66770d84.webp",
       "image_alt": "Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)",
       "facets": {
         "languages": [
@@ -6870,7 +6870,7 @@
       "description": "De figurarum generibus dictum est lib. primo, Prop. XLIX. quas cum etiam chordae sectiones ipsae imitentur, per Axioma II. hujus ; sequitur igitur, ut quia sectio proportionis continue duplae, & sectio Trigonica, ejusque continue duplae…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_18938ff3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_66770d84.webp",
       "image_alt": "Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.",
       "facets": {
         "languages": [
@@ -6892,7 +6892,7 @@
       "description": "Folios 0133–0134 (pp. 43–44) establish the exact numerical division of Genus Molle (12:15:16:18:20:24) and Genus Durum (30:36:40:45:48:60), illustrated on archival plate 0133.g1.png and later applied to planetary velocities in Book V…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_18938ff3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_66770d84.webp",
       "image_alt": "Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)",
       "facets": {
         "languages": [
@@ -6914,7 +6914,7 @@
       "description": "Derives the two fundamental musical genera—Genus Molle (Minor, 12:15:16:18:20:24) and Genus Durum (Major, 30:36:40:45:48:60)—directly from Book I’s dichotomy between expressible polygons (Triangle and Square) and the inexpressible-sided…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_18938ff3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_66770d84.webp",
       "image_alt": "Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)",
       "facets": {
         "languages": [
@@ -6936,7 +6936,7 @@
       "description": "On the complete division of one octave in both genera of song, and on the natural order of all melodic intervals.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_2eda5afd.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_194b22b9.webp",
       "image_alt": "Archival 1619 table In cantu duro showing pitches I–VIII, staff notation, string lengths 360–720, and upper/lower fourths (Harmonices Mundi Book III, p. 46)",
       "facets": {
         "languages": [
@@ -6959,7 +6959,7 @@
       "description": "Igitur hactenus Natura ipsa ostendit, in cantu molli, tertium ab infra concinnum, esse Tonum minorem 9. 10. quartum, Tonum majorem 8. 9. quintum, semitonium 15. 16. in cantu vero duro, tertium ab infra 15. 16. quartum 8. 9. quintum 9. 10.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_2eda5afd.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_194b22b9.webp",
       "image_alt": "Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).",
       "facets": {
         "languages": [
@@ -6981,7 +6981,7 @@
       "description": "Spans folios 0134–0136 (pp. 44–46); primary scale table extracted as 0136.g1.png.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_2eda5afd.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_194b22b9.webp",
       "image_alt": "Archival 1619 table In cantu duro showing pitches I–VIII, staff notation, string lengths 360–720, and upper/lower fourths (Harmonices Mundi Book III, p. 46)",
       "facets": {
         "languages": [
@@ -7003,7 +7003,7 @@
       "description": "Joining two natural fourths (Quartae)—an upper tetrachord and a lower tetrachord separated by the central tone—Kepler constructs the complete eight-note diatonic octave scale (360, 405, 432, 480, 540, 576, 640, 720 in Cantus durus and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_2eda5afd.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_07/0136.g1_300w_194b22b9.webp",
       "image_alt": "Archival 1619 table In cantu duro showing pitches I–VIII, staff notation, string lengths 360–720, and upper/lower fourths (Harmonices Mundi Book III, p. 46)",
       "facets": {
         "languages": [
@@ -7025,7 +7025,7 @@
       "description": "On the number and order of the smallest intervals of one octave.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_5a4620df.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_0a5c1b75.webp",
       "image_alt": "Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)",
       "facets": {
         "languages": [
@@ -7048,7 +7048,7 @@
       "description": "Intervalla imum & summum, ut & quartum, natura hoc, illa naturae imitatione, facta sunt Toni majores : a quibus rursum imitatione naturae, quae tonum minorem secat in semitonium & diesin, abscinduntur itidem semitonia 15. 16. propter…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_5a4620df.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_0a5c1b75.webp",
       "image_alt": "Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.",
       "facets": {
         "languages": [
@@ -7070,7 +7070,7 @@
       "description": "Note printer pagination quirk in the 1619 Linz edition: page number 47 appears twice (on both 0137 and 0140). Plate 0137.g1.png is verified on 0137.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_5a4620df.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_0a5c1b75.webp",
       "image_alt": "Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)",
       "facets": {
         "languages": [
@@ -7092,7 +7092,7 @@
       "description": "Constructs the 13-pitch microtonal tuning lattice 1080..2160 partitioned into 7\\,\\text{Semitones} + 3\\,\\text{Limmas} + 2\\,\\text{Dieses}, forming the exact acoustic framework used in Book V.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_5a4620df.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_08/0137.g1_300w_0a5c1b75.webp",
       "image_alt": "Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)",
       "facets": {
         "languages": [
@@ -7199,7 +7199,7 @@
       "description": "On Tetrachords and the use of the syllables Ut, re, mi, fa, sol, la.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_b2342240.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_7726523f.webp",
       "image_alt": "Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55)",
       "facets": {
         "languages": [
@@ -7222,7 +7222,7 @@
       "description": "Veteribus usitatum erat, Systema octavae distinguere in duo Tetrachorda, idque diversimode pro diversa intentione Musicorum. Vel enim conjuncta erant, Synemmena dicta, uno sono intermedio statuto, qui & cum gravissimo intra 1, & cum…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_b2342240.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_7726523f.webp",
       "image_alt": "Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55, fol. 0145)",
       "facets": {
         "languages": [
@@ -7244,7 +7244,7 @@
       "description": "Folio 0145–0147 (pp. 55–57). Explains the mi–fa semitone marker crucial to Earth’s lament in Book V.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_b2342240.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_7726523f.webp",
       "image_alt": "Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55)",
       "facets": {
         "languages": [
@@ -7266,7 +7266,7 @@
       "description": "Reviewing Greek conjunct (Synemmena) and disjunct (Diezeugmena) tetrachords alongside Guido of Arezzo’s six-syllable hexachord (Ut, re, mi, fa, sol, la) and Erycius Puteanus’s seven-syllable Belgian solmization (Bo, ce, di, ga, lo, ma…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_b2342240.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_10/0145.g1_300w_7726523f.webp",
       "image_alt": "Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55)",
       "facets": {
         "languages": [
@@ -7288,7 +7288,7 @@
       "description": "On the composition of Systems.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_a51746d1.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_85fa0054.webp",
       "image_alt": "Archival 1619 three-column monochord arithmetic table Corollaria Arithmetica & Mechanica (Harmonices Mundi Book III, p. 59)",
       "facets": {
         "languages": [
@@ -7311,7 +7311,7 @@
       "description": "Etsi unius hominis vox plerunque intra unius octavae systema vertitur, plurium tamen Melodiarum concentus docet octavas plures contiguas ordinare. Veteres igitur numerorum affectionibus omnia definientes, Diapason epidiapente Numeris 1.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_a51746d1.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_85fa0054.webp",
       "image_alt": "Archival 1619 three-column monochord arithmetic division table (Harmonices Mundi Book III, p. 59, fol. 0149)",
       "facets": {
         "languages": [
@@ -7333,7 +7333,7 @@
       "description": "Folio 0148–0150 (pp. 58–60).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_a51746d1.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_85fa0054.webp",
       "image_alt": "Archival 1619 three-column monochord arithmetic table Corollaria Arithmetica & Mechanica (Harmonices Mundi Book III, p. 59)",
       "facets": {
         "languages": [
@@ -7355,7 +7355,7 @@
       "description": "Extends the one-octave tuning across the multi-octave Great System (Disdiapason), mapping Kepler’s scale (G = 2160 to gg = 540) onto Ptolemy’s Greek nomenclature (Proslambanomenos to Nete Hyperbolaeon), and on folio 0149 (Corollaria…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_a51746d1.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_11/0149.g1_300w_85fa0054.webp",
       "image_alt": "Archival 1619 three-column monochord arithmetic table Corollaria Arithmetica & Mechanica (Harmonices Mundi Book III, p. 59)",
       "facets": {
         "languages": [
@@ -7462,7 +7462,7 @@
       "description": "What is naturally concinnous and apt song.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_91eb1b1b.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_a021a634.webp",
       "image_alt": "Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)",
       "facets": {
         "languages": [
@@ -7485,7 +7485,7 @@
       "description": "Nihil dicemus de stridulo illo more canendi, quo solent uti Turcae & Ungari pro classico suo : brutorum potius animantum voces inconditas, quam humanam Naturam imitati.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_91eb1b1b.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_a021a634.webp",
       "image_alt": "Archival 1619 musical notation of Victimae paschali laudes (Harmonices Mundi Book III, p. 61, fol. 0151)",
       "facets": {
         "languages": [
@@ -7507,7 +7507,7 @@
       "description": "Spans folios 0151–0155 (pp. 61–65), containing Kepler’s eyewitness musical ethnography from Prague.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_91eb1b1b.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_a021a634.webp",
       "image_alt": "Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)",
       "facets": {
         "languages": [
@@ -7529,7 +7529,7 @@
       "description": "Defines what makes a melody naturally apt and concinnous (cantus naturaliter concinnus) to human ears—as opposed to the non-harmonic intervals Kepler overheard from a Turkish envoy’s priest at prayer in Prague. Anchoring melody on the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_91eb1b1b.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_13/0151.g1_300w_a021a634.webp",
       "image_alt": "Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)",
       "facets": {
         "languages": [
@@ -7551,7 +7551,7 @@
       "description": "On the Modes of Melodies, which they call Tones.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_f78c7a0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_3b7cec17.webp",
       "image_alt": "Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)",
       "facets": {
         "languages": [
@@ -7574,7 +7574,7 @@
       "description": "De modis dicturus primum hodiernos admoneo Musicos, quos illi Modos appellare solent, sc: proportionem tactus duplam, triplam & similes, (quales Modos forte fecerunt olim tibiis, in comoediis Romanorum) de iis mihi praeterquam quod jam…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_f78c7a0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_3b7cec17.webp",
       "image_alt": "Archival 1619 12x12 modal rotation matrix Rete intervallorum in Systematibus (Harmonices Mundi Book III, p. 67, fol. 0157)",
       "facets": {
         "languages": [
@@ -7596,7 +7596,7 @@
       "description": "Spans folios 0156–0164 (pp. 66–74); although marginal CAP. XV. appears early on 0163 (p. 73), Chapter XIV concludes at the top of 0164 (p. 74).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_f78c7a0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_3b7cec17.webp",
       "image_alt": "Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)",
       "facets": {
         "languages": [
@@ -7618,7 +7618,7 @@
       "description": "Kepler derives fourteen concinnous octave species from the 12x12 Rete intervallorum (0157.g1.png), expands them to 24 and 72 by harmonic means, and reconciles the eight ecclesiastical tones with exact intervals.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_f78c7a0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_14/0157.g1_300w_3b7cec17.webp",
       "image_alt": "Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)",
       "facets": {
         "languages": [
@@ -7810,7 +7810,7 @@
       "description": "Book III of The Harmony of the World: Geometric derivation of 5-limit Just Intonation from constructible polygons, Genus Durum & Molle scales, the 13-pitch octave (1080–2160), twelve modes, and polyphonic counterpoint.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_18938ff3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iii/cap_06/0133.g1_300w_66770d84.webp",
       "image_alt": "Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)",
       "labels": [
         "harmonices-mundi-liber-iii",
@@ -8267,8 +8267,8 @@
       "description": "On the causes of efficacious Configurations, and on their Number and order of degrees.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1_300w_25d23a78.webp",
-      "image_alt": "Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1.svg",
+      "image_alt": "Calibrated interactive vectorization: Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
       "facets": {
         "languages": [
           "English",
@@ -8290,8 +8290,8 @@
       "description": "Configurationis vox sumitur pro binorum radiorum, cujusque a Planeta suo descendentis, angulo illo, quo angulo radii hic in Terra (quae puncti rationem habet) coeunt: vel quod eodem redit, sumitur pro arcu circuli magni, in Zodiaco…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1_300w_25d23a78.webp",
-      "image_alt": "Archival 1619 woodcut of Figura I (Diameter / Opposition 180°) and Figura II (Square 90° reciprocally inscribed) (Harmonices Mundi IV.5, p. 135, fol. 0225)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1.svg",
+      "image_alt": "Calibrated interactive vectorization (.euclid-graphic): Figura I (Opposition 180°) and Figura II (Quartile 90°) (Harmonices Mundi IV.5, p. 135, fol. 0225)",
       "facets": {
         "languages": [
           "English",
@@ -8312,8 +8312,8 @@
       "description": "Spans folios 0223–0240 (pp. 133–149bis; printer printed page number 149 twice on 0239 and 0240).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1_300w_25d23a78.webp",
-      "image_alt": "Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1.svg",
+      "image_alt": "Calibrated interactive vectorization: Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
       "facets": {
         "languages": [
           "English",
@@ -8334,8 +8334,8 @@
       "description": "In the geometric heart of Book IV, Kepler applies both Scibilitas (Book I) and Congruentia (Book II) to explain why precisely eight celestial aspects are efficacious—Opposition (180^\\circ), Trine (120^\\circ), Square (90^\\circ), Sextile…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1_300w_25d23a78.webp",
-      "image_alt": "Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1.svg",
+      "image_alt": "Calibrated interactive vectorization: Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
       "facets": {
         "languages": [
           "English",
@@ -8526,8 +8526,8 @@
       "description": "Book IV of The Harmony of the World: Essence of sensible and intellectual harmony, faculties of the World Soul, and geometric derivation of efficacious celestial aspects from polygon congruences.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1_300w_25d23a78.webp",
-      "image_alt": "Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_iv/cap_05/0225.g1.svg",
+      "image_alt": "Calibrated interactive vectorization: Archival 1619 woodcuts Figura I and Figura II illustrating Opposition and Square aspects in circular congruence (Harmonices Mundi Book IV, p. 135)",
       "labels": [
         "harmonices-mundi-liber-iv",
         "hm-liber-iv"
@@ -8895,10 +8895,10 @@
       "title": "Chapter III: Summary of Astronomical Doctrine & The Harmonic Third Law (Prop. VIII)",
       "url": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/",
       "kicker": "GEOMETOR • kepler",
-      "description": "At the outset let readers know this: the ancient astronomical Hypotheses of Ptolemy, as expounded in the Theoricae of Peurbach and other writers of Epitomes, must be altogether",
+      "description": "At the outset let readers know this: the ancient astronomical Hypotheses of Ptolemy, as expounded in the Theoricae of Peurbach and other writers of Epitomes, must be altogether removed from this consideration and cast out of the mind; for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_c1ba7894.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_b9fd78f1.webp",
       "image_alt": "Archival 1619 copperplate showing the five regular solids inscribed in planetary spheres (Harmonices Mundi Book V, ad pag. 186)",
       "facets": {
         "languages": [
@@ -8921,7 +8921,7 @@
       "description": "Initio sciant hoc lectores, Hypotheses astronomicas antiquas Ptolemaei, quemadmodum illae sunt explicatae in Theoriis Purbachii, caeterisque Epitomarum scriptoribus, penitus esse removendas ab hac consideratione, exque animo ejiciendas…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_c1ba7894.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_b9fd78f1.webp",
       "image_alt": "Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.",
       "facets": {
         "languages": [
@@ -8943,7 +8943,7 @@
       "description": "Kepler’s Third Law (T_1 / T_2)^2 = (a_1 / a_2)^3 (Book V, Ch. III, Prop. VIII) became the decisive quantitative touchstone from which Isaac Newton deduced in Principia (1687, Book I, Props. IV & XI) that a centripetal force holding…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_c1ba7894.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_b9fd78f1.webp",
       "image_alt": "Archival 1619 copperplate showing the five regular solids inscribed in planetary spheres (Harmonices Mundi Book V, ad pag. 186)",
       "facets": {
         "languages": [
@@ -9072,7 +9072,7 @@
       "description": "CHAPTER V. That in the Proportions of the apparent Planetary motions (as if to spectators from the Sun) are expressed the Places of the System, or Keys of the Musical Scale, and the kinds of song, Hard and Soft.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_4f0169d3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_17155205.webp",
       "image_alt": "Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)",
       "facets": {
         "languages": [
@@ -9095,7 +9095,7 @@
       "description": "Quod igitur inter hos duodecim terminos seu Motus, Planetarum sex, solem circumcurrentium, sursum deorsum, & quaquaversum stent proportiones Harmonicae, aut talibus intra insensilem partem Concinni minimi proximae, probatum est hactenus…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_4f0169d3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_17155205.webp",
       "image_alt": "Archival 1619 woodcut comparing planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205, fol. 0297)",
       "facets": {
         "languages": [
@@ -9117,7 +9117,7 @@
       "description": "Folio 0297 (p. 205) adapts the 13-pitch monochord proportions of Book III Chapter VI & VIII directly to Tycho Brahe’s orbital angular velocities.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_4f0169d3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_17155205.webp",
       "image_alt": "Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)",
       "facets": {
         "languages": [
@@ -9139,7 +9139,7 @@
       "description": "Demonstrates how the Sun’s view of planetary speeds maps the six planets’ aphelion and perihelion angular velocities onto Book III’s Just-Intonation diatonic lattice, partitioning the octave into the complete eight-note scales of Cantus…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_4f0169d3.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_05/0297.g1_300w_17155205.webp",
       "image_alt": "Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)",
       "facets": {
         "languages": [
@@ -9161,7 +9161,7 @@
       "description": "Chapter VI. That musical Modes or Tones are expressed in a certain manner in the extremes of the planetary motions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_0a437717.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_8ef5a491.webp",
       "image_alt": "Archival 1619 music engraving of the six planetary melodies Saturnus, Iupiter, Mars, Tellus, Venus, Mercurius and Luna (Harmonices Mundi Book V, p. 207)",
       "facets": {
         "languages": [
@@ -9186,7 +9186,7 @@
       "description": "Sequitur hoc ex antedictis, nec opus est multis verbis, singuli enim planetae singula quodammodo signant loca systematis, motu perihelio, quatenus datum est singulis, percurrere certum aliquod intervallum in Scala Musica, certis ejus…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_0a437717.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_8ef5a491.webp",
       "image_alt": "Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207, fol. 0299)",
       "facets": {
         "languages": [
@@ -9209,7 +9209,7 @@
       "description": "Legacy anchors hm-cap_04_09 are preserved on this chapter. All interactive studio voices, MIDI exports, and cathedral-organ audio assets derive directly from exact sp.Rational frequencies anchored at G_2 = 98\\text{ Hz} in 5-limit Just…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_0a437717.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_8ef5a491.webp",
       "image_alt": "Archival 1619 music engraving of the six planetary melodies Saturnus, Iupiter, Mars, Tellus, Venus, Mercurius and Luna (Harmonices Mundi Book V, p. 207)",
       "facets": {
         "languages": [
@@ -9232,7 +9232,7 @@
       "description": "In Chapter VI, Kepler assigns each individual planet its own continuous melody (harmonia motuum extremorum), gliding without leaps between its minimum daily angular velocity at aphelion and its maximum daily angular velocity at…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_0a437717.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1_300w_8ef5a491.webp",
       "image_alt": "Archival 1619 music engraving of the six planetary melodies Saturnus, Iupiter, Mars, Tellus, Venus, Mercurius and Luna (Harmonices Mundi Book V, p. 207)",
       "facets": {
         "languages": [
@@ -9255,7 +9255,7 @@
       "description": "Chapter VII. That universal harmonies of all six Planets exist, as common four-voice counterpoints, in fourfold form.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_37beee0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_697f86fd.webp",
       "image_alt": "Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Duri (Harmonices Mundi Book V, p. 209)",
       "facets": {
         "languages": [
@@ -9278,7 +9278,7 @@
       "description": "Nunc opus, Uranie, sonitu majore : dum per scalam Harmonicam coelestium motuum, ad altiora conscendo ; qua genuinus Archetypus fabricae Mundanae reconditus asservatur. Sequimini Musici moderni, remque vestris artibus, antiquitati non…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_37beee0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_697f86fd.webp",
       "image_alt": "Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Durum (Ut ♮ concordet and Ut c concordet) (Harmonices Mundi V.7, p. 209, fol. 0301)",
       "facets": {
         "languages": [
@@ -9300,7 +9300,7 @@
       "description": "Folio span runs from the bottom of 0299 (p. 207) through 0304 (p. 212, misprinted 213 in the 1619 edition), centered on the full-page musical plates 0301.g1.png (p. 209) and 0302.g1.png (p. 210), plus the five-planet and four-planet…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_37beee0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_697f86fd.webp",
       "image_alt": "Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Duri (Harmonices Mundi Book V, p. 209)",
       "facets": {
         "languages": [
@@ -9322,7 +9322,7 @@
       "description": "In Chapter VII, Kepler asks whether all six planets can ever simultaneously strike a single six-part chord—a cosmological alignment so rare that it points to the beginning of Time and Creation itself. Starting from the narrowest intervals…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_37beee0a.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_07/0301.g1_300w_697f86fd.webp",
       "image_alt": "Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Duri (Harmonices Mundi Book V, p. 209)",
       "facets": {
         "languages": [
@@ -9599,7 +9599,7 @@
       "description": "Book V of The Harmony of the World: planetary aphelion/perihelion consonances, engraved planetary melodies, the Four Universal Creation Chords, and Kepler’s Harmonic Third Law ((T1/T2)^2 = (a1/a2)^3).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_c1ba7894.webp",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_03_prop_08/0278.g1_300w_b9fd78f1.webp",
       "image_alt": "Archival 1619 copperplate showing the five regular solids inscribed in planetary spheres (Harmonices Mundi Book V, ad pag. 186)",
       "labels": [
         "unit-5-harmonices-liber-v",
@@ -9856,6 +9856,21 @@
         ]
       }
     },
+    "log/26.334-091500/index": {
+      "id": "log/26.334-091500/index",
+      "docname": "log/26.334-091500/index",
+      "type": "log",
+      "title": "Inverted Renaissance Art Plates, Polyhedra 3D Vectors & Footer Folio Navigation (v0.3.1)",
+      "url": "https://geometor.github.io/kepler/log/26.334-091500/",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Upgraded all three Johannes Kepler Book Codices (Mysterium Cosmographicum 1596, Strena seu de Nive Sexangula 1611, and Harmonices Mundi Libri V 1619) to photon-platform/publish v0.9.0 + v0.10.0 standards:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Inverted Renaissance Art Plates, Polyhedra 3D Vectors & Footer Folio Navigation (v0.3.1)",
+      "facets": {
+        "date": "2026-11-30"
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -9990,7 +10005,7 @@
       "description": "By what reasons the hypotheses of Copernicus are rendered agreeable; and an explanation of the hypotheses of Copernicus.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_7d9f52a1.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_8face89a.webp",
       "image_alt": "Archival 1596 folding plate Tabella I showing Copernican heliocentric planetary orbs and prosthaphaeresis angles",
       "facets": {
         "languages": [
@@ -10013,7 +10028,7 @@
       "description": "QUIBUS rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_7d9f52a1.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_8face89a.webp",
       "image_alt": "Tabella I (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Ordo sphaerarum coelestium mobilium secundum sententiam Copernici",
       "facets": {
         "languages": [
@@ -10035,7 +10050,7 @@
       "description": "Anti-Instrumentalism: Kepler’s refutation of the ex falso quodlibet reading (made famous by Andreas Osiander’s anonymous preface to Copernicus’s 1543 De revolutionibus) marks a decisive watershed in the philosophy of science. Even Tycho…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_7d9f52a1.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_8face89a.webp",
       "image_alt": "Archival 1596 folding plate Tabella I showing Copernican heliocentric planetary orbs and prosthaphaeresis angles",
       "facets": {
         "languages": [
@@ -10057,7 +10072,7 @@
       "description": "Chapter I is Kepler’s foundational manifesto of astronomical realism. Before unfolding the polyhedral secret of the cosmos, he establishes why the heliocentric hypotheses of Nicolaus Copernicus (De revolutionibus, 1543) deserve full…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_7d9f52a1.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_01/0026.g1_300w_8face89a.webp",
       "image_alt": "Archival 1596 folding plate Tabella I showing Copernican heliocentric planetary orbs and prosthaphaeresis angles",
       "facets": {
         "languages": [
@@ -10079,7 +10094,7 @@
       "description": "First outline of the demonstration.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_c03bdf6b.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_94f1e9ad.webp",
       "image_alt": "Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs",
       "facets": {
         "languages": [
@@ -10102,7 +10117,7 @@
       "description": "Primaria demonstrationis delineatio.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_c03bdf6b.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_94f1e9ad.webp",
       "image_alt": "Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Folding copperplate of the five nested Platonic solids between the six planetary orbs",
       "facets": {
         "languages": [
@@ -10124,7 +10139,7 @@
       "description": "Theological Geometry: Kepler’s theological geometry draws explicitly on Nicholas of Cusa’s De Docta Ignorantia (1440), where the infinite sphere is a symbol of the divine essence. For Kepler, the central Sun represents God the Father, the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_c03bdf6b.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_94f1e9ad.webp",
       "image_alt": "Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs",
       "facets": {
         "languages": [
@@ -10146,7 +10161,7 @@
       "description": "In Chapter II, Kepler invokes Nicholas of Cusa to establish the fundamental cosmological polarity between the spherical universe (Curvum, likeness of God) and interior polyhedral boundaries (Rectum, likeness of creatures). Setting aside…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_c03bdf6b.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1_300w_94f1e9ad.webp",
       "image_alt": "Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs",
       "facets": {
         "languages": [
@@ -10848,8 +10863,8 @@
       "description": "In these chapters I shall have the physicists hostile against me, because I have deduced the natural properties of the planets from immaterial things and mathematical figures, and furthermore dare to investigate even the origins of the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1_300w_edee39b6.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's four unrolled equatorial zodiacal belts (p. 38)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1.svg",
+      "image_alt": "Calibrated vectorization of Kepler's four unrolled equatorial zodiacal belts",
       "facets": {
         "languages": [
           "English",
@@ -10871,8 +10886,8 @@
       "description": "De situ corporum, & origine Zodiaci.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1_300w_edee39b6.webp",
-      "image_alt": "Archival 1596 woodcuts of the four unrolled equatorial zodiac belts of the Dodecahedron, Icosahedron, and Octahedron equator (p. 38, fol. 0048)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1.svg",
+      "image_alt": "Calibrated vectorization (.euclid-graphic): Four unrolled equatorial zodiac belts (Cap. XI, p. 38, fol. 0048)",
       "facets": {
         "languages": [
           "English",
@@ -10893,8 +10908,8 @@
       "description": "Folio 0048 (p. 38) preserves four crisp 1596 horizontal strip woodcuts showing the antiprismatic equatorial ribbons of the Dodecahedron and Icosahedron superposed over the Octahedron’s central equator (both in-phase and shifted by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1_300w_edee39b6.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's four unrolled equatorial zodiacal belts (p. 38)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1.svg",
+      "image_alt": "Calibrated vectorization of Kepler's four unrolled equatorial zodiacal belts",
       "facets": {
         "languages": [
           "English",
@@ -10915,8 +10930,8 @@
       "description": "Aligning the five solids along a shared polar axis (face centers of primaries with opposite vertices of secondaries) places the 10-edge equatorial zig-zags of the Dodecahedron and Icosahedron symmetrically along the Octahedron’s…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1_300w_edee39b6.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's four unrolled equatorial zodiacal belts (p. 38)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_11/0048.g1.svg",
+      "image_alt": "Calibrated vectorization of Kepler's four unrolled equatorial zodiacal belts",
       "facets": {
         "languages": [
           "English",
@@ -10937,7 +10952,7 @@
       "description": "Many have taken the division of the Zodiac into twelve fixed signs for a human invention—such a one, indeed, as has no natural reality underlying it. For they suppose that these portions (moria) do not differ in natural powers or…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_af4c8347.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_749abda6.webp",
       "image_alt": "Archival 1596 musical monochord and zodiacal aspect diagram (p. 40)",
       "facets": {
         "languages": [
@@ -10960,7 +10975,7 @@
       "description": "Divisio Zodiaci, & aspectus.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_af4c8347.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_749abda6.webp",
       "image_alt": "Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40, fol. 0050)",
       "facets": {
         "languages": [
@@ -10982,7 +10997,7 @@
       "description": "Primary Witness: Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596, Caput XII, pp. 38–43; Editio altera cum notis authoris, Frankfurt, 1621; ed. Ch. Frisch, Vol. I, pp. 138–143).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_af4c8347.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_749abda6.webp",
       "image_alt": "Archival 1596 musical monochord and zodiacal aspect diagram (p. 40)",
       "facets": {
         "languages": [
@@ -11004,7 +11019,7 @@
       "description": "The 120-fold & 12-fold Zodiac: Sectioning the five Platonic solids produces squares (Cube, Octahedron), triangles (Tetrahedron), and decagons (Dodecahedron, Icosahedron), whose inscribed arcs share a common unit of \\frac{1}{120} of the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_af4c8347.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_12/0050.g1_300w_749abda6.webp",
       "image_alt": "Archival 1596 musical monochord and zodiacal aspect diagram (p. 40)",
       "facets": {
         "languages": [
@@ -11026,8 +11041,8 @@
       "description": "Hitherto nothing has been said except certain agreeing signs and plausible indications (eikota) of our proposed Theorem. Let us now pass to the astronomical distances (apostemata) of the orbs and geometrical demonstrations: unless these…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1_300w_1ab0c4e7.webp",
-      "image_alt": "Archival 1596 woodcut of the insphere radius right triangle HIO (p. 44)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of the insphere radius right triangle HO^2 = HI^2 + IO^2",
       "facets": {
         "languages": [
           "English",
@@ -11049,8 +11064,8 @@
       "description": "De computandis orbibus qui corporibus inscribuntur, & circumscribuntur.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1_300w_1ab0c4e7.webp",
-      "image_alt": "Schema trianguli rectanguli HIO cum basi HGL (Tubingae 1596, p. 44, fol. 0054)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1.svg",
+      "image_alt": "Schema vectoriale trianguli rectanguli HIO et basis HGL",
       "facets": {
         "languages": [
           "English",
@@ -11071,8 +11086,8 @@
       "description": "Primary Witness: Johannes Kepler, Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596, Caput XIII, pp. 44–47; Editio altera cum notis authoris, Frankfurt, 1621; ed. Ch. Frisch, Vol. I, pp. 143–146).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1_300w_1ab0c4e7.webp",
-      "image_alt": "Archival 1596 woodcut of the insphere radius right triangle HIO (p. 44)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of the insphere radius right triangle HO^2 = HI^2 + IO^2",
       "facets": {
         "languages": [
           "English",
@@ -11093,8 +11108,8 @@
       "description": "Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius R_{\\text{out}} = 1000, using the Pythagorean right triangle HO^2 - HI^2 = OI^2 ([I.47]) and Euclidean edge constructions…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1_300w_1ab0c4e7.webp",
-      "image_alt": "Archival 1596 woodcut of the insphere radius right triangle HIO (p. 44)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/0054.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of the insphere radius right triangle HO^2 = HI^2 + IO^2",
       "facets": {
         "languages": [
           "English",
@@ -11115,7 +11130,7 @@
       "description": "The principal aim of this little book, and the astronomical proof that these five bodies lie between the orbs.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_14/0059.g1_300w_2b473e53.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_14/0059.g1_300w_16aa82bd.webp",
       "image_alt": "Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)",
       "facets": {
         "languages": [
@@ -11138,7 +11153,7 @@
       "description": "Primarius scopus libelli, & quod haec quinque corpora sint inter orbes, Astronomica probatio.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_14/0059.g1_300w_2b473e53.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_14/0059.g1_300w_16aa82bd.webp",
       "image_alt": "Tabella IIII (Tubingae 1596, ad cap. 14, p. 49, fol. 0059): Vera amplitudo orbium coelestium et interstitiorum",
       "facets": {
         "languages": [
@@ -11160,7 +11175,7 @@
       "description": "Tabella IIII vs. “Tabula QUINTA”: On p. 49 (folio 0060), the printed marginal note reads Huc pertinet Tabula QUINTA, whereas the folding copperplate/woodcut plate bound opposite p. 49 (folio 0059) is engraved TABELLA IIII (Ad cap. 14…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_14/0059.g1_300w_2b473e53.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_14/0059.g1_300w_16aa82bd.webp",
       "image_alt": "Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)",
       "facets": {
         "languages": [
@@ -11204,7 +11219,7 @@
       "description": "Correction of distances, and diversity of prosthaphaereses.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_dd273922.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_3f078a23.webp",
       "image_alt": "Tabella V (Tübingen 1596, fol. 0062): Positions of the centers of the eccentric spheres",
       "facets": {
         "languages": [
@@ -11227,7 +11242,7 @@
       "description": "Correctio distantiarum & diversitas prosthaphaereseon.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_dd273922.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_3f078a23.webp",
       "image_alt": "Tabella V (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Positus centrorum eccentricarum sphaerarum mundi",
       "facets": {
         "languages": [
@@ -11249,7 +11264,7 @@
       "description": "Tabella V (0062, explicitly captioned Ad cap. 15. Pag. 51) marks a landmark breakthrough in physical astronomy: Copernicus had referenced planetary eccentricities to the mean sun (the empty center of Earth’s orbit, point B), whereas…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_dd273922.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_3f078a23.webp",
       "image_alt": "Tabella V (Tübingen 1596, fol. 0062): Positions of the centers of the eccentric spheres",
       "facets": {
         "languages": [
@@ -11271,7 +11286,7 @@
       "description": "Kepler translates the five-solid radial gaps into directly observable heliocentric parallax angles (prosthaphaereses), mapping every planetary eccentric center for both AD 140 and AD 1525 on folding plate Tabella V (0062). Including the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_dd273922.webp",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_15/0062.g1_300w_3f078a23.webp",
       "image_alt": "Tabella V (Tübingen 1596, fol. 0062): Positions of the centers of the eccentric spheres",
       "facets": {
         "languages": [
@@ -11378,8 +11393,8 @@
       "description": "Another warning concerning Mercury.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1_300w_bf31b1f9.webp",
-      "image_alt": "Archival 1596 woodcut of the Octahedron equatorial square XSHQ and inscribed sphere circle (p. 56)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's Octahedron equatorial square XSHQ and excess segment PQ",
       "facets": {
         "languages": [
           "English",
@@ -11401,8 +11416,8 @@
       "description": "Aliud de Mercurio monitum.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1_300w_bf31b1f9.webp",
-      "image_alt": "Schema Octaedri quadrati XSHQ et circuli inscripti (Tubingae 1596, p. 56, fol. 0068)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1.svg",
+      "image_alt": "Schema vectoriale Octaedri quadrati XSHQ et excessus PQ",
       "facets": {
         "languages": [
           "English",
@@ -11423,8 +11438,8 @@
       "description": "Folio 0068 (p. 56) presents one of the finest geometric woodcuts in the 1596 editio princeps. Taking unit circumradius OX = OH = 1 (so the octahedral edge is \\sqrt{2}), the cross-section QXSH passing through two opposite vertices X, H and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1_300w_bf31b1f9.webp",
-      "image_alt": "Archival 1596 woodcut of the Octahedron equatorial square XSHQ and inscribed sphere circle (p. 56)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's Octahedron equatorial square XSHQ and excess segment PQ",
       "facets": {
         "languages": [
           "English",
@@ -11445,8 +11460,8 @@
       "description": "Kepler justifies his celebrated special case for Mercury using the Octahedron cross-section diagram Q-X-S-H (p. 56): unlike every other Platonic solid, an Octahedron oriented vertex-to-vertex has an unobstructed equatorial square whose…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1_300w_bf31b1f9.webp",
-      "image_alt": "Archival 1596 woodcut of the Octahedron equatorial square XSHQ and inscribed sphere circle (p. 56)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_17/0068.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's Octahedron equatorial square XSHQ and excess segment PQ",
       "facets": {
         "languages": [
           "English",
@@ -11807,8 +11822,8 @@
       "description": "Why a planet moves uniformly upon the center of the equant.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1_300w_ce48b6de.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's solar anima motrix and bisected equant diagram A-B-C-D (p. 78)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D",
       "facets": {
         "languages": [
           "English",
@@ -11830,8 +11845,8 @@
       "description": "Planeta cur super aequantis centro aequaliter moveatur.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1_300w_ce48b6de.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's solar anima motrix and bisected equant diagram A-B-C-D (p. 78)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D",
       "facets": {
         "languages": [
           "English",
@@ -11852,8 +11867,8 @@
       "description": "Folio 0090 (p. 78) is arguably the single most prophetic page in the entire Mysterium Cosmographicum. Notice three historic milestones converging on one page: (1) Kepler praises Tycho Brahe by name for dissolving solid celestial spheres…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1_300w_ce48b6de.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's solar anima motrix and bisected equant diagram A-B-C-D (p. 78)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D",
       "facets": {
         "languages": [
           "English",
@@ -11874,8 +11889,8 @@
       "description": "Applying his solar anima motrix inside a single eccentric orbit (p. 78 diagram), Kepler proves that a planet slowed at aphelion and accelerated at perihelion by an inverse-distance solar force mimics uniform angular motion about Ptolemy’s…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1_300w_ce48b6de.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's solar anima motrix and bisected equant diagram A-B-C-D (p. 78)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_22/0090.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D",
       "facets": {
         "languages": [
           "English",
@@ -12070,7 +12085,7 @@
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
       "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1.png",
       "image_alt": "The Cosmographic Mystery",
-      "media_style": "inverted-plate",
+      "media_style": "dark-plate",
       "facets": {
         "author": "Johannes Kepler",
         "year": "1596",
@@ -12098,8 +12113,8 @@
       "description": "It is my purpose, Reader, to demonstrate in this little book that the Most Good and Great Creator, in creating this mobile World and arranging the heavens, looked to those five regular bodies celebrated from Pythagoras and Plato down to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/praefatio/0014.g1_300w_6f3d70a0.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's sine-quadrant planetary distance hypothesis (p. 7, fol. 0014)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/praefatio/0014.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's sine-quadrant diagram ACBD (p. 7, fol. 0014)",
       "facets": {
         "languages": [
           "English",
@@ -12122,8 +12137,8 @@
       "description": "PROPOSITUM EST MIHI, Lector, hoc libello demonstrare, quod Creator Optimus maximus, in creatione Mundi huius mobilis, & dispositione Coelorum, ad illa quinque regularia corpora, inde a Pythagora & Platone, ad nos usque, celebratissima…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/praefatio/0014.g1_300w_6f3d70a0.webp",
-      "image_alt": "Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/praefatio/0014.g1.svg",
+      "image_alt": "Vectorisatio calibrata (.euclid-graphic): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).",
       "facets": {
         "languages": [
           "English",
@@ -12145,8 +12160,8 @@
       "description": "Published at Tübingen in 1596 under the editorial care of Michael Mästlin—who appended Georg Joachim Rheticus’s Narratio Prima (1540) and computed independent Copernican orbital tables—Mysterium Cosmographicum was the first avowedly…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/praefatio/0014.g1_300w_6f3d70a0.webp",
-      "image_alt": "Archival 1596 woodcut of Kepler's sine-quadrant planetary distance hypothesis (p. 7, fol. 0014)",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/praefatio/0014.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of Kepler's sine-quadrant diagram ACBD (p. 7, fol. 0014)",
       "facets": {
         "languages": [
           "English",
@@ -13066,9 +13081,9 @@
       "description": "A playful New Year’s gift to Johannes Matthäus Wacker von Wackenfels that founded mathematical crystallography.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1.png",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1.png",
       "image_alt": "Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula",
-      "media_style": "inverted-plate",
+      "media_style": "dark-plate",
       "facets": {
         "author": "Johannes Kepler",
         "year": "1611",
@@ -13095,7 +13110,7 @@
       "description": "To the Illustrious Imperial Aulic Councilor of His Sacred Imperial Majesty, Lord Johann Matthäus Wackher von Wackenfels, Knight of the Golden Spur, etc., Patron of Men of Letters and Philosophers, my gracious Lord.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_01/0025.g1_300w_0fc0bcb5.webp",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_01/0025.g1_300w_2c68240a.webp",
       "image_alt": "Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)",
       "facets": {
         "languages": [
@@ -13119,7 +13134,7 @@
       "description": "Ad Illustrem S. C. Maiest. Consiliarium Imperialem Aulicum, D. Ioannem Matthaeum Wackherium a Wackhenfels, Equitem Auratum, &c. Literatorum & Philosophorum Maecenatem Dominum meum beneficum.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_01/0025.g1_300w_0fc0bcb5.webp",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_01/0025.g1_300w_2c68240a.webp",
       "image_alt": "Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)",
       "facets": {
         "languages": [
@@ -13142,7 +13157,7 @@
       "description": "Composed at Imperial Prague in late 1610 as a playful humanist gift for Privy Councillor J. M. Wackher von Wackenfels, Strena stands in the Renaissance tradition of paradoxical encomia (Praise of Nothing). Yet within twenty-four quarto…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_01/0025.g1_300w_0fc0bcb5.webp",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_01/0025.g1_300w_2c68240a.webp",
       "image_alt": "Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)",
       "facets": {
         "languages": [
@@ -13277,8 +13292,8 @@
       "description": "For if you gather equal loose pellets upon the same horizontal plane and press them into a narrow space so that they touch one another mutually, they unite either in a triangular shape or in a quadrangular one; in the former, six surround…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1_300w_3e7bf35e.webp",
-      "image_alt": "Archival 1611 woodcut of square order (A) and triangular order (B) planar sphere packing (p. 9)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1.svg",
+      "image_alt": "Calibrated vectorization of planar sphere packing diagrams A and B",
       "facets": {
         "languages": [
           "English",
@@ -13300,8 +13315,8 @@
       "description": "Nam si errantes in eodem plano horizontali globulos aequales coegeris in angustum, ut se mutuo contingant; aut triangulari forma coeunt, aut quadrangulari; ibi sex unum circumstant, hic quatuor: utrinque eadem est ratio contactus per…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1_300w_3e7bf35e.webp",
-      "image_alt": "Archival 1611 woodcut of square order (A) and triangular order (B) planar sphere packing (p. 9)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1.svg",
+      "image_alt": "Calibrated vectorization of planar sphere packing orders A and B (1611 woodcut)",
       "facets": {
         "languages": [
           "English",
@@ -13322,8 +13337,8 @@
       "description": "A remarkable geometric subtlety appears in Strena §§11–12: Kepler describes two ways of stacking horizontal sphere layers so that each interior sphere touches twelve neighbors:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1_300w_3e7bf35e.webp",
-      "image_alt": "Archival 1611 woodcut of square order (A) and triangular order (B) planar sphere packing (p. 9)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1.svg",
+      "image_alt": "Calibrated vectorization of planar sphere packing diagrams A and B",
       "facets": {
         "languages": [
           "English",
@@ -13344,8 +13359,8 @@
       "description": "Distinguishing simple cubic packing (kissing number 6, density \\frac{\\pi}{6} \\approx 0.52360) from face-centered cubic / hexagonal pyramidal close-packing (kissing number 12, tetrahedral layer height \\sqrt{2/3}\\,d), Kepler asserted…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1_300w_3e7bf35e.webp",
-      "image_alt": "Archival 1611 woodcut of square order (A) and triangular order (B) planar sphere packing (p. 9)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_03/0031.g1.svg",
+      "image_alt": "Calibrated vectorization of planar sphere packing diagrams A and B",
       "facets": {
         "languages": [
           "English",
@@ -13366,8 +13381,8 @@
       "description": "On the other hand, if one asks why virtually all trees and shrubs—or certainly most of them—unfold their blossoms in a pentagonal form, that is, with a fivefold number of petals, which blossom in apples and pears is followed by the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_04/0037.g1_300w_0bc48e1f.webp",
-      "image_alt": "Archival 1611 woodcut of the 3x3 cubic vapor-sphere contact lattice with orthogonal diameters (p. 15)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_04/0037.g1.svg",
+      "image_alt": "Calibrated vectorization of the 3x3 cubic vapor-sphere contact lattice",
       "facets": {
         "languages": [
           "English",
@@ -13389,8 +13404,8 @@
       "description": "Contra si quaeratur, cur omnes adeo arbores & frutices, (aut certe pleraeque) florem explicent forma quinquangulari, numero scilicet foliorum quinario, quem florem in pomis & pyris sequitur fructus dispositio, in eodem vel cognato numero…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_04/0037.g1_300w_0bc48e1f.webp",
-      "image_alt": "Archival 1611 woodcut of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters (p. 15)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_04/0037.g1.svg",
+      "image_alt": "Calibrated vectorization of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters",
       "facets": {
         "languages": [
           "English",
@@ -13411,8 +13426,8 @@
       "description": "In fol. 0034 (p. 12), Kepler is the first mathematician to formulate the integer recurrence 1, 1, 2, 3, 5, 8, 13, 21\\dots explicitly as an algebraic approximation to the continuous ratio of Euclid Book II.11 and VI.30 ([II.11], [XIII.5]).…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_04/0037.g1_300w_0bc48e1f.webp",
-      "image_alt": "Archival 1611 woodcut of the 3x3 cubic vapor-sphere contact lattice with orthogonal diameters (p. 15)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/sec_04/0037.g1.svg",
+      "image_alt": "Calibrated vectorization of the 3x3 cubic vapor-sphere contact lattice",
       "facets": {
         "languages": [
           "English",
@@ -13455,7 +13470,7 @@
       "description": "Written as a witty 24-page New Year’s gift (Strena) in Prague for his patron Johannes Matthäus Wacker von Wackenfels and printed in Frankfurt in 1611, Strena seu de Nive Sexangula founds mathematical crystallography, formulates the Kepler…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1_300w_8d3dd7a2.webp",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1_300w_7a2e81fa.webp",
       "image_alt": "Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula",
       "facets": {
         "languages": [
@@ -13478,7 +13493,7 @@
       "description": "Sectio I — Ad Illustrem D. Ioannem Matthaeum Wackherium a Wackenfels: Latin · English · Summary · Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1_300w_8d3dd7a2.webp",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1_300w_7a2e81fa.webp",
       "image_alt": "Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula",
       "facets": {
         "author": "Ioannes Keplerus",

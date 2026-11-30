@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XIV
 :order: 2
 :folio: harmonices_mundi:0068
+:folios: harmonices_mundi:0068
 
 .. _hm-liber-ii-prop_14-en:
 .. _hm-liber-ii-prop_14:
 
 Proposition XIV: At Least Three Plane Angles Meet in Planar Congruence
 ======================================================================
-
-.. folio:: harmonices_mundi:0068
-   :page: p. 50
 
 **Proposition XIV.**
 

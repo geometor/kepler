@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. IX
 :order: 10
 :folio: harmonices_mundi:0140
+:folios: harmonices_mundi:0140, harmonices_mundi:0141, harmonices_mundi:0142, harmonices_mundi:0143, harmonices_mundi:0144
 
 .. _hm-liber-iii-cap_09-en:
 .. _hm-liber-iii-cap_09:
 
 Chapter IX: Staves, Clefs, Note Shapes, and the Musical Scale
 =============================================================
-
-.. folio:: harmonices_mundi:0140
-   :page: p. 47bis
 
 **Chapter IX.**
 
@@ -20,12 +18,7 @@ This matter is not without dispute; yet I follow necessary reasons. The musician
 
 In this manner four transverse lines with three spaces denote seven strings, and five lines with four spaces denote nine strings. Next, they express the voices of the melodious System either by special notes, each in its own place on the diagram—which notes at the same time indicate the measure of time—or by the first seven letters of the alphabet, or finally by the six syllables *ut, re, mi, fa, sol, la*, or, as the Belgians do today, by these seven: *Bo, ce, di, ga, lo, ma, ni*.
 
-For since there are two genera of song, hard and soft, whose difference when begun from one common lowest voice is that the third and sixth in hard song are one diesis higher than in soft, the third and sixth strings cannot remain fixed in both kinds of song, but must either be doubled in instruments and organs—as was done in numbers at the end of Chapter VII—or varied by stopping, as I believe was done of old on the lyre and panpipes. The same must be said of the diagram and the human voice. For since a single diagram is made for octaves of both genera rising from the same root, and in it there are only eight places, serving as indices of eight sounds,
-
-.. folio:: harmonices_mundi:0141
-   :page: p. 51
-
-while from both genera of song ten principal strings are heaped together into one octave, by Chapter VII, and thirteen of every variety, by Chapter VIII: it comes about that two sounds differing by a diesis or a limma are drawn in the same place on the diagram, whether that be a line or an interlinear space; because dieses and limmata are not sung in succession like tones and semitones—for which reason I also refused, with some writers, to call them minor semitones. For this reason, therefore, certain signs had to be prefixed to the lines and spaces, the images of strings, from which hard song might be distinguished from soft, and the place of the semitone—whether the ordinary one or the others cut off from major tones—might be established. There is also another more hidden necessity, not from the diversity of the genera, but in any song whatever, from the inequality of the major and minor tones, so that they may be distinguished against one another on diagrams. For the syllables *Ut, Re, Mi* must necessarily be general and applicable equally to a major and to a minor tone; hence, however much these names satisfy those learning to sing and practical organists, to theorists they give no satisfaction at all. From this office, then, these letters, when prefixed to diagrams, are wont to be called *Claves* [clefs/keys], because without them no entrance into the diagram lies open to the singer.
+For since there are two genera of song, hard and soft, whose difference when begun from one common lowest voice is that the third and sixth in hard song are one diesis higher than in soft, the third and sixth strings cannot remain fixed in both kinds of song, but must either be doubled in instruments and organs—as was done in numbers at the end of Chapter VII—or varied by stopping, as I believe was done of old on the lyre and panpipes. The same must be said of the diagram and the human voice. For since a single diagram is made for octaves of both genera rising from the same root, and in it there are only eight places, serving as indices of eight sounds, while from both genera of song ten principal strings are heaped together into one octave, by Chapter VII, and thirteen of every variety, by Chapter VIII: it comes about that two sounds differing by a diesis or a limma are drawn in the same place on the diagram, whether that be a line or an interlinear space; because dieses and limmata are not sung in succession like tones and semitones—for which reason I also refused, with some writers, to call them minor semitones. For this reason, therefore, certain signs had to be prefixed to the lines and spaces, the images of strings, from which hard song might be distinguished from soft, and the place of the semitone—whether the ordinary one or the others cut off from major tones—might be established. There is also another more hidden necessity, not from the diversity of the genera, but in any song whatever, from the inequality of the major and minor tones, so that they may be distinguished against one another on diagrams. For the syllables *Ut, Re, Mi* must necessarily be general and applicable equally to a major and to a minor tone; hence, however much these names satisfy those learning to sing and practical organists, to theorists they give no satisfaction at all. From this office, then, these letters, when prefixed to diagrams, are wont to be called *Claves* [clefs/keys], because without them no entrance into the diagram lies open to the singer.
 
 The same letters are also applied to musical organs: for they are inscribed on the handles of the jacks in stringed instruments, or of the valves in wind instruments, from which inscription those handles are by a private right called *Claves* [keys], and the row itself, or System of all the handles, *Claviarium*, *das Clavier*, and a kind of instrument *Clavichordium* [clavichord], because the strings are struck by keys—that is, handles pressed down outside while jacks leap up inside.
 
@@ -35,12 +28,7 @@ Concerning these letters, some pleasant observations come to us. First, not all 
 
 Second, the letter *C* has a far different sign, such as is pictured here at the side: I think this sign arose from a distortion of the old writing of the letter *C*. For because scribes used broad nibs of reed pens, most notes in rapid writing were made square, nor could a round *C* be drawn with those pens; therefore they made *C* out of three little strokes, one thin in place of the hollow, and two thick in place of the horns, drawing the pen sideways thus *[square C]*. Soon the thin little stroke, as the pen hurried on, was mostly made longer and protruding on both sides beyond the horns, thus *[C with closed horns]*. And so that the horns might be bounded, they drew little lines parallel to the first, thus *[C clef]*. And so at last out of two such little lines one was made, similar and parallel to the first; and the whole sign became such as *[double C clef]*, which, like the notes themselves upon the lines, becomes hollow through the gap of the pen, thus *[hollow C clef]*.
 
-Yet this also occurs to me: whether this sign may not have arisen from the use of the word *Scala Musica* [musical scale], since it bears the likeness of a ladder [*scala*], as if marking the beginning
-
-.. folio:: harmonices_mundi:0142
-   :page: p. 52
-
-of the musical scale wherever it was placed. Or is it truer that first the figure of a ladder was made from the letter *C*, and afterward from the frequent use of this figure what was properly a diagram began to be called a scale?
+Yet this also occurs to me: whether this sign may not have arisen from the use of the word *Scala Musica* [musical scale], since it bears the likeness of a ladder [*scala*], as if marking the beginning of the musical scale wherever it was placed. Or is it truer that first the figure of a ladder was made from the letter *C*, and afterward from the frequent use of this figure what was properly a diagram began to be called a scale?
 
 When, however, there is no place for the letter *C* on a line (since formerly there were for the most part only four lines), then there is a place for the letter *F* on one of the lines; this is written in the higher voices with its genuine mark, and in the Bass by a curved semicircle with two dots beside it: which sign I think was originally, before it was distorted, the Greek minuscule gamma :math:`\gamma`, so that the two added dots signify a Digamma, because our *F* is the double :math:`\Gamma` of the Greeks. For Vincenzo Galilei bears witness, bringing forward the most ancient examples of Greek melodies, that this method of marking the sounds of the System by letters of the alphabet flowed down from the Greeks. And it is acknowledged that the simple Greek :math:`\Gamma` also found a place in our Latin music, as will shortly be told.
 
@@ -51,9 +39,6 @@ Moreover, *b* is drawn in addition on the diagram of soft song to distinguish th
 On the contrary, when extraordinarily a semitone is set in place of a tone, and the syllable *Mi* in place of the syllable *Fa*, then before the note is placed the letter *♮*, or a sign derived from it. For the ancients doubtless drew *♮* thus, whereas for it we draw *♯* or *※*, which Galilei thinks wishes to say to the reader the same thing as the ancient Greek word *diaschisma* [διασχίσμα]; for it clearly enough expresses a splitting, and indicates to us the cuttings off of semitones, of which we treated in the preceding Chapter VIII.
 
 On the keyboards of stringed instruments we do not commit this ambiguity with the letter *b* out of its proper place. For first, all keys or handles of those sounds which are constituted by cutting off semitones from a tone, and which increase the eightfold number of the octave System, are raised—that is, standing above the principal flat handles—and black in color; second, upon each black key is inscribed the letter of the neighboring key, but with a tail for distinction (except *♮*, in place of which a simple black *b* key is put), and the tail signifies a higher voice, as *f, f♯, g, g♯, b, ♮, c, c♯, d, d♯*; yet between *f* and *f♯*, *g* and *g♯*, *c* and *c♯* is a limma, and between *b* and *♮* a diesis—that is, between the same letters, just as their two voices are also expressed in a single place on the diagram.
-
-.. folio:: harmonices_mundi:0143
-   :page: p. 53
 
 Between *d* and *de*, however, is a semitone; so that these two letters, although the same, are nevertheless not ascribed to the same place, but to successive ones. A diesis, however, is between *de* and *e*, and these different letters fall into the same place: which diversity must be granted to ancient custom and to the usage of softening [*molliendæ*]. Finally, between *fe* and *g*, *g* and *ge*, *a* and *ab*, *♮* and *c*, *d* and *de*, *e* and *f*, are semitones. Therefore caution must be exercised here, lest by some analogy from the same writing we presume anything concerning the identity of an interval.
 
@@ -67,12 +52,7 @@ Thus the ancients in the time of Aristotle numbered the strings as follows: *Hyp
 
 And since Aristotle affirms that between *Hypate* and *Parhypate* there intervened a *diesis* (that is, the Platonic semitone, which, when two major tones were subtracted from a fourth, left :math:`243 : 256`, which he called a *diesis*), therefore *Hypate* was the same string that we mark with the letter *A*, and *Parhypate* is that which the letter *b* marks. Therefore *Lichanos* (so called from the index finger) is *c*. *Mese*, however, is *d*; and it was called by this name because it was the middle among seven, at the time when there were only seven strings on the psaltery and the first was plucked in place of the octave. *Paramese* has the letter *de* or *e*; the more ancient omitted this one. *Trite* has the letter *f*; it was so called because it was third in order from the highest, just as we call it the sixth from the low *A*. *Paranete* is marked with the letter *g*. And *Nete*, as if it were the last to be touched by the plectrum drawn downward, returns to the letter *a*. This distribution is also confirmed by the fact that a fifth is said to have intervened between *Nete* and *Mese*.
 
-Such a System of eight strings, however, could not serve either genus of song unless either by the touch of a finger *Parhypate*
-
-.. folio:: harmonices_mundi:0144
-   :page: p. 54
-
-*b* and *Paramese* *de* were shortened so as to become *♮* and *e*, or were tightened by tuning pegs in hard song, or slackened in soft song. And on this occasion was born the distinction of pitches into fixed and movable [*stabiles & mobiles*], and the very name of *diesis* [διέσεως], from the slackening of movable strings.
+Such a System of eight strings, however, could not serve either genus of song unless either by the touch of a finger *Parhypate* *b* and *Paramese* *de* were shortened so as to become *♮* and *e*, or were tightened by tuning pegs in hard song, or slackened in soft song. And on this occasion was born the distinction of pitches into fixed and movable [*stabiles & mobiles*], and the very name of *diesis* [διέσεως], from the slackening of movable strings.
 
 In the composition of several octave Systems, the method of the ancients was more intricate; yet this must be observed, that they assumed one lower than *Hypate* itself, which for this very reason was called *Proslambanomenos*. A trace of this survives in the musical scale which our boys learn by heart, which assumes below the Latin letter *A* another letter signifying a lower sound, for it marks that extra-ordinary pitch with the Greek letter :math:`\Gamma`: for thus the scale begins, *Gammut, Are, &c.*
 

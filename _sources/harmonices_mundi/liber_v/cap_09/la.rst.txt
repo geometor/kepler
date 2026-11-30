@@ -3,23 +3,18 @@
 :canonical_id: V.Cap. IX
 :order: 9
 :folio: harmonices_mundi:0306
+:folios: harmonices_mundi:0306, harmonices_mundi:0307, harmonices_mundi:0308, harmonices_mundi:0309, harmonices_mundi:0310, harmonices_mundi:0311, harmonices_mundi:0312, harmonices_mundi:0313, harmonices_mundi:0314, harmonices_mundi:0315, harmonices_mundi:0316, harmonices_mundi:0317, harmonices_mundi:0318, harmonices_mundi:0319, harmonices_mundi:0320, harmonices_mundi:0321, harmonices_mundi:0322, harmonices_mundi:0323, harmonices_mundi:0324, harmonices_mundi:0325, harmonices_mundi:0326, harmonices_mundi:0327, harmonices_mundi:0328, harmonices_mundi:0329, harmonices_mundi:0330, harmonices_mundi:0331, harmonices_mundi:0332, harmonices_mundi:0333, harmonices_mundi:0334, harmonices_mundi:0335
 
 .. _hm-cap_09-la:
 
 Caput IX — Ortus Eccentricitatum ex Procuratione Harmoniarum
 ============================================================
 
-.. folio:: harmonices_mundi:0306
-   :page: p. 214
-
 .. rst-class:: latin-source
 
 Cum igitur videamus, Harmonias universales omnium sex Planetarum non temere posse evenire, praesertim per extremitates motuum, quas vidimus omnes concurrere ad universales Harmonias, exceptis duabus, quae ad proximas universalibus concurrebant : cum multo minus temere possit accidere, ut omnia loca systematis Octavae, constituta libro tertio per sectiones Harmonicas, signentur extremitatibus motuum Planetariorum ; omnium vero minime, ut subtilissimum negocium distinctionis Harmoniarum coelestium in duo genera, durum & molle, casu proveniat, sine cura singulari Opificis : sequitur igitur ut Creator, sapientiae omnis fons, approbator Ordinis perpetuus, scaturigo Geometriae & Harmonices aeterna & superessentialis, ut hic inquam coelestium Opifex ipsissimus, Harmonicas proportiones, ortas ex figuris planis regularibus, adjunxerit ad solidas quinque figuras regulares, exque utraque classe, unum perfectissimum Archetypum coelorum conformaverit ; in quo, sicut per solidas quinque figuras, Ideae relucerent orbium, quibus sex stellae vehuntur : sic etiam per planarum figurarum soboles, Harmonias (libro tertio ex iis deductas), Eccentricitatum in singulis orbibus mensurae, ad motus corporum proportionandos, continerentur : exque his duabus rebus contemperatio una fieret, & majores Orbium proportiones, minoribus Eccentricitatum, ad Harmonias procurandas necessariarum, nonnihil concederent ; & vicissim, ex proportionibus Harmonicis, illae potissimum Planetis accommodarentur, quae cum solida quaque figura cognationem majorem haberent ; qua id per Harmonias fieri potuit : eaque tandem ratione & proportiones Orbium, & singulorum Eccentricitates, ex Archetypo simul enascerentur, ex Orbium vero amplitudine & mole corporum, periodica Tempora singulorum resultarent.
 
 Quam methodum, dum per usitatam Geometris stoecheiosin in lucem Intellectus humani proferre nitor : faveat Author ipse Coelorum, Pater Intellectuum, Largitor sensuum mortalium, ipse immortalis & superbenedictus ; impediatque, ne quid indignum ipsius Majestate, de hoc opere suo, nostrae mentis tenebrae proferant ; efficiatque, ut perfectionem ipsius operum, sanctitate vitae, ad quam Ecclesiam suam in terris elegit, & sanguine filii sui a peccatis mundavit, ope Spiritus sui sancti, nos Dei imitatores aemulemur ; procul habentes omnes dissonantias inimicitiarum, omnes contentiones, aemulationes, iras, rixas, dissensiones, sectas, invidiam, provocationes, irritationes per dicteria, caeteraque carnis opera ; quod mecum omnes, qui spiritum Christi habent, non optabunt tantum, sed & factis exprimere ; vocationemque suam certam facere studebunt, spretis omnibus omnium partium pravis moribus, obtentu Zeli, aut amoris veritatis, aut singularis eruditionis, modestiaeve erga contentiosos praeceptores, aliove quocunque specioso praetextu velatis & fucatis. Pater sancte, serva nos in consonantia dilectionis mutuae, ut simus unum, sicut & tu cum filio tuo, Domino nostro, & Spiritu sancto unum es, & sicut omnia opera tua, per suavissima consonantiarum vincula, unum fecisti: & ut ex reducta gentis tuae concordia, sic aedificetur corpus Ecclesiae tuae in his terris, sicuti tu ex Harmoniis coelum ipsum extruxisti.
-
-.. folio:: harmonices_mundi:0307
-   :page: p. 215
 
 *Rationes priores.*
 
@@ -39,9 +34,6 @@ Inter Tellurem & Martem, eandemque & Venerem intervalla, debuerunt esse proporti
 
 *Nam per II. quae figurae minimam faciunt orbium geometricorum proportionem, iisdem Planetae respondentes in situ, debent itidem minimam facere ; mediocrem vero ii, qui figuris mediocris proportionis respondent, & maximam ii, qui figurae maximae proportionis. Sed quo ordine est inter figuras Dodecaedron & Icosaedron; eodem est inter planetarum bigas, una Martis & Telluris, altera Telluris & Veneris : & quo ordine Cubus & Octaedron ; eodem biga ♄ ♃ & biga ♀ ☿ ; quo denique ordine Tetraedron, eodem & biga Iovis & Martis, vide Cap. III. Ergo minima erit inter orbes Planetarios primo dictos proportio : inter vero Saturni Jovisque, fere aequalis ei, quae inter Veneris Mercuriique ; denique maxima inter Iovis & Martis orbes.*
 
-.. folio:: harmonices_mundi:0308
-   :page: p. 216
-
 **IV. Axioma**
 
 Planetae omnes debent habere suas Eccentricitates, non minus quam latitudinis motum, & secundum eas, etiam distantias a Sole, fonte motus, diversas.
@@ -60,9 +52,6 @@ Harmoniae duae minimae 4. 5. & 5. 6. locum non habent inter planetas binos.
 
 *Est enim 5. ad 4. ut 1000. ad 800, & 6. ad 5. ut 1000 ad 833 +. At orbes circumscripti Dodecaedro & Icosaedro, majorem habent proportionem ad inscriptos, scilicet eam quam 1000 ad 795 &c: & hae duae proportiones indicant intervalla inter Orbes Planetarios proximos inter se, seu spacia minima : in caeteris enim figuris regularibus orbes distant longius a se invicem. Iam vero proportio motuum adhuc major est, proportionibus intervallorum, nisi ingens sit proportio Eccentricitatum ad Orbes, per Capitis III Numerum 13. Ergo proportio motuum minima, major est quam sunt 4. 5 & 5. 6. Igitur hae Harmoniae a figuris quidem regularibus impeditae, locum inter planetas nullum sortiuntur.*
 
-.. folio:: harmonices_mundi:0309
-   :page: p. 217
-
 **VII Propositio.**
 
 Harmonia Diatessaron inter convergentes motus binorum Planetarum locum nullum habere potest, nisi sint illis propriae extremorum proportiones junctae plus quam Diapente.
@@ -76,9 +65,6 @@ Harmonia Diatessaron inter convergentes motus binorum Planetarum locum nullum ha
 Saturno & Iovi debebantur Harmoniae 1. 2. & 1. 3. id est Diapason & Diapente epi Diapason.
 
 *Nam ipsi sunt primi & supremi ex Planetis, & nacti sunt figuram primam Cubum, per cap. I. hujus : & hae Harmoniae sunt primae ordine naturae & sunt capita primarum familiarum figuralium, Bisectoriae seu Tetragonicae, & Trigonicae, per dicta lib. I. Quod vero caput est, Diapason 1. 2, est proxime major proportione orbium Cubi Semitripla; quare apta est ut fiat minor proportio motuum planetarum cubicorum. per cap. III. Num. 13; & per consequens, 1. 3. servit pro majori proportione. Hoc vero idem etiam sic. Si enim aliqua Harmonia se habet ad proportionem aliquam orbium figuralium, sicut se habet proportio motuum ex Sole apparentium ad proportionem intervallorum mediocrium, merito talis Harmonia tribuetur motibus. At naturale est, ut proportio motuum divergentium, sit multo major, proportionis Orbium sesquialtera, per finem cap. III. hoc est, appropinquat duplae proportioni proportionis Orbium; & 1. 3. est etiam dupla proportionis orbium cubicorum: quippe quam dicimus esse Semitriplam. Ergo Tripla debetur divergentibus Saturni & Iovis. Plurimas alias cognationes harum Proportionum cum Cubo vide supra Cap. II.*
-
-.. folio:: harmonices_mundi:0310
-   :page: p. 218
 
 **IX. Propositio.**
 
@@ -102,9 +88,6 @@ Veneri & Mercurio debebatur Major Harmonia 1. 4. Disdiapason.
 
 *Nam sicut Cubus est figura prima primariarum : sic Octaedron est prima Secundariarum, per cap. I. hujus libri. Et sicut Cubus geometrice consideratus, est exterior, Octaedron interius, illi sc. inscriptile; sic etiam in Mundo ♄ quidem & ♃ sunt superiorum & exteriorum Planetarum principium, sive ab extra; ☿ vero & ♀ sunt principium interiorum, sive ab intra : & interlocatum est inter illorum curricula Octaedron : vide cap. III. Debetur igitur ♀ & ☿ etiam ex Harmoniis aliqua primaria & cognata Octaedro. Porro ex Harmoniis post 1. 2. & 1. 3, sequitur ordine naturali 1. 4. & est illa cognata cubicae 1. 2. quia ex eadem figurarum secta, sc. Tetragonica est orta, illique commensurabilis est, sc. illius dupla;* [#f_0310_m1]_ *Octaedron vero etiam est Cubo cognatum & commensurabile. Est & cognata 1. 4. Octaedro, privato nomine, propter numerum in illa quidem quaternarium, figuram vero in Octaedro latentem Quadrangulam, cujus orbium proportio dicitur Semidupla. Ejus igitur proportionis est Harmonia 1. 4. continue multiplex, in proportione dupla, est scil. Semiduplae quadrupla, vide cap. II. Ergo 1. 4. debebatur ♀ & ☿. Et quia 1. 2. in Cubo facta est minor Harmonia binorum : cum illi situs obtigerit extimus : erit in Octaedro haec 1. 4. jam major Harmonia binorum ; ut cui situs obtigit intimus. Sed & haec causa est, cur 1. 4. hic pro majori data sit, non pro minori. Cum enim proportio orbium Octaedri sit Semitripla; posito quod perfecta sit inscriptio Octaedri inter planetas, (quanquam non perfecta est, sed penetrat aliquatenus ☿, quod prodest nobis): proportionem igitur convergentium oportet illius Semitriplae sesquialtera esse minorem : atqui vel 1. 3. est plane dupla Semitriplae, & sic major justa; quanto major erit justo 1. 4. quippe major quam 1. 3. Ergo ne dimidium quidem de 1. 4. toleratur inter convergentes. Non potest igitur 1. 4. esse minor Octaedrica : erit igitur Major. Amplius 1. 4. sic est cognata Octaedrico quadrangulo, cujus orbium proportio est Semidupla : sicut 1. 3. est cognata Cubo, ut cujus orbium proportio est Semitripla. Sicut enim 1. 3. est multiplex Semitriplae, ejus scilicet dupla ; sic etiam hic 1. 4. est multiplex Semiduplae, ejus scilicet bis dupla, hoc est quadrupla. Quare si 1. 3. debuit fieri major Harmonia Cubi, per VII; debet igitur etiam 1. 4. fieri major Harmonia Octaedri sui.*
 
-.. folio:: harmonices_mundi:0311
-   :page: p. 219
-
 **XIII. Propositio.**
 
 Iovis & Martis extremis motibus debebantur Harmoniae, Major quidem 1. 8. Trisdiapason circiter , Minor vero 5. 24. Tertia minor supra Disdiapason.
@@ -112,9 +95,6 @@ Iovis & Martis extremis motibus debebantur Harmoniae, Major quidem 1. 8. Trisdia
 *Nam quia Cubus sortitus est 1. 2. & 1. 3. proportio vero orbium Tetraedri, quod est situm inter ♃ & ♂, nominata Tripla, est dupla proportionis orbium Cubi, nominatae Semitriplae : ergo conveniens erat, ut etiam Tetraedro accommodarentur proportiones motuum, duplae proportionum cubicarum. Sunt autem ipsarum quidem 1. 2. & 1. 3. duplae, Proportiones hae, 1. 4. & 1. 9. At 1. 9. non est Harmonica, & 1. 4. jam est absumpta in Octaedron. Vicinae igitur Harmoniae his proportionibus fuerunt sumendae, per Ax. I, Sunt vero primum ipsi 1. 9. vicinae, minor 1. 8. & major 1. 10. Inter has delectum facit cognatio cum Tetraedro, cui nihil est commune cum Pentagono, cum 1. 10. sit sectae pentagonicae : major vero Tetraedro cognatio est cum 1. 8. multis nominibus, quae require ex Cap. II. Amplius pro 1. 8. facit & hoc, quod quemadmodum 1. 3. est major Cubi, & 1. 4. major Octaedri, quia sunt proportionum inter orbes figurales, multiplices ; sic etiam 1. 8 fieri debuit major Tetraedri ; quia ut hujus corpus est inscripti sibi Octaedri duplum, ut dictum Cap. I: sic etiam proportionis hujus Tetraedricae terminus 8. est Octaedricae proportionis termini 4. duplus. Amplius sicut 1. 2. minor Cubi, est unum Diapason; & 1. 4 major Octaedri, est duo Diapason; sic jam 1. 8. major Tetraedri debuit fieri tria Diapason. Plura autem Diapason debebantur huic quam illis, quia cum Harmonia minor Tetraedrica necessario sit omnium minoris in caeteris figuris, maxima (quippe & orbium Tetraedricorum proportio est omnium figuralium maxima): Harmonia etiam major Tetraedrica debuit majores caeterarum superare numero ipsarum Diapason. Habet denique ternarius intervallorum Diapason familiaritatem cum Trigonica specie Tetraedri, habet perfectionem quandam, secundum illud, Omne trinum perfectum; cum etiam Octonarius, ejus terminus, sit primus Cubicorum numerorum quantitatis perfectae, trium sc. dimensionum.*
 
 *II. Ipsi 1. 4. seu 6. 24, vicinae sunt Harmoniae, major quidem 5. 24. minor vero 6. 20. seu 3. 10. Rursum autem 3. 10. est sectae Pentagonicae, cui cum Tetraedro nihil commune est. At 5. 24, propter numeros 3. 4. (quorum soboles sunt numeri 12. 24) familiaritatem habet cum Tetraedro. Nam alteros terminos minores, sc. 5. & 3. hic negligimus: quia eorum levissimus cognationis gradus est cum figuris, ut videre est cap. II. Praeterea orbium Tetraedri proportio Tripla est: tanta vero debet esse & convergentium intervallorum proportio circiter : per Ax. II. Atqui per cap. III. proportio motuum convergentium appropinquat eversae sesquialterae intervallorum sesquialtera vero Triplae, est inter 1000. & 193 circiter. Qualium igitur aphelius ♂ motus est 1000, erit ♃ major quam 193 paulo, minor quam 333. tertia illius pars, multo : Non igitur Harmonia 10. 3. hoc est 1000. 333, sed Harmonia 24. 5. hoc est 1000. 208. locum habet inter convergentes Jovis & Martis.*
-
-.. folio:: harmonices_mundi:0312
-   :page: p. 220
 
 **XIV. Propositio.**
 
@@ -129,9 +109,6 @@ Inter convergentes motus, Martis & Telluris, Telluris & Veneris, Veneris & Mercu
 *Nam Dodecaedron & Icosaedron, figurae inter Martem, Tellurem, & Venerem interlocatae, minimam habent proportionem nter* [#f_0312_n1]_ *suos orbes, circumscriptum & inscriptum : ergo illis ex possibilibus Harmoniis minimae debentur, quippe cognatae propter hoc, & ut Ax. II. locum habeat. Atqui Harmoniae omnium minimae, sc. 5. 6. & 4. 5. non sunt possibiles, per VI. Ergo debentur figuris dictis, Harmoniae proxime majores hisce, scilicet vel 3. 4. vel 2. 3. vel 5. 8. vel 3. 5.*
 
 *Rursum figura inter Venerem & Mercurium interlocata, scilicet Octaedron, proportionem habet eandem suorum orbium, quam Cubus : at cubo pro minori Harmonia, quae est inter motus convergentes, obvenit Diapason, per VII. ergo deberetur per analogiam etiam Octaedro tanta, sc. 1. 2. pro minori, si nihil diversitatis accederet. Accedit autem hoc diversitatis, quod Cubicorum quidem planetarum, Saturni sc. & Iovis singulorum propriae motuum proportiones junctae, efficiebant summam non majorem, quam 2. 3, hic vero Octaedricorum Planetarum, Veneris & Mercurii, singulorum propriae junctae facient summam majorem quam 2. 3. quod facile sic apparet. Esto enim, quod requireret analogia inter Cubum & Octaedron, si sola esset; sit inquam Minor Octaedrica, major quam sunt hic praescriptae ; adeoque sit plane tanta, quanta fuit cubica, scilicet 1. 2: erat vero Major 1. 4. per. XII. Ablata igitur hinc, quam modo posuimus, Minore 1. 2, manet adhuc 1. 2. pro summa propriarum Veneris & Mercurii ; atqui 1. 2. plus est quam summa 2. 3. propriarum Saturni & Iovis. Et vero majorem summam hanc, major sequitur eccentricitas, per Cap. III. majorem vero Eccentricitatem sequitur minor proportio motuum convergentium, per idem Cap. III. Quare fit accessione majoris Eccentricitatis ad analogiam inter Cubum & Octaedron, ut minor etiam requiratur convergentium Veneris & Mercurii proportio, quam 1. 2. Id etiam conveniens erat Axiomati I. ut Harmonia Diapason absumpta in Cubicos, conciliaretur Octaedricis alia proxima, & per priorem demonstrationem, minor quam 1. 2. Est autem hac proxime minor 3. 5. quae ut* *major ex tribus, debebatur figurae majoris orbium suorum proportionis, Octaedro scilicet : Minores igitur 5. 8. & 2. 3. vel 3. 4. relinquebantur Icosiedro & Dodecaedro, figuris proportionis Orbium suorum minoris.*
-
-.. folio:: harmonices_mundi:0313
-   :page: p. 221
 
 *Hae vero residuae, inter duas residuas sic sunt distributae. Sicut enim ex figuris, licet aequalium inter suos orbes proportionum, Cubus quidem sortitus est Harmoniam 1: 2. Octaedron vero 3. 5. minorem. eo quod summa propriarum Veneris & Mercurii superaret summam propriarum Saturni & Iovis: sic etiam hic Dodecaedro, quamvis id eandem faciat orbium suorum proportionem, quam Icosiedron, debebatur minor quam Icosiedro, proxima tamen propter, similem causam, sc. quia haec figura est inter Tellurem & Martem, cujus in superioribus magna facta erat Eccentricitas; Veneris vero & Telluris, ut in sequentibus audiemus, Minimae sunt Eccentricitates. Ac cum Octaedron habeat 3. 5. Icosiedron, cujus orbium proportio minor, succedentem, paulo minorem illa, sc. 5. 8: relinquebatur igitur Dodecaedro vel 2. 3. residua, vel 3: 4: potius vero illa, quippe propior Icosaedricae 5. 8. quia & figurae similes sunt.*
 
@@ -148,9 +125,6 @@ Veneris & Mercurii motuum proportiones, cujusque propriae, junctae debuerunt eff
 Harmonia Motuum, Martis & Telluris, divergentium, non potuit esse minor quam 5. 12.
 
 *Nam solus Mars nactus fuit in propria suorum motuum proportione plus quam Diatessaron ; & plus quam 18. 25. per XIV. Minor vero Harmonia illorum est Diapente 2. 3. per XV. junctae igitur hae duae partes, faciunt 12. 25. At debetur & Telluri sua propria proportio, per Axioma IIII. Ergo, cum Divergentium Harmonia ex dictis tribus constet elementis ; erit illa major quam 12. 25, Sed Harmonia proxime major quam 12. 25, hoc est 60. 125, est 5. 12, scilicet 60. 144. Quare si Harmonia opus est pro hac majori duorum Planetarum* *proportione motuum, per Axiomat. I. illa non poterit esse minor, quam 60. 144. vel 5. 12.*
-
-.. folio:: harmonices_mundi:0314
-   :page: p. 222
 
 Hactenus igitur omnibus reliquis Planetarum bigis obvenerunt suae binae Harmoniae, rationibus necessariis ; sola biga Telluris & Veneris adhucdum unam solam Harmoniam 5. 8. per Axiomata huc usque usurpata, sortita fuit. Reliquam igitur ejus Harmoniam, Majorem sc., seu motuum Divergentium, jam porro, novo initio facto, perquiremus.
 
@@ -178,9 +152,6 @@ Harmoniarum utriusque Generis, diversae species instituendae fuerunt, ut pulchri
 
 Extremi Planetarum motus signare debuerunt loca seu chordas systematis Diapason, vel claves scalae Musicae, *Nam ortus & comparatio Harmoniarum inceptarum ah* [#f_0315_n1]_ *uno communi termino genuit scalam Musicam, seu divisionem Diapason in sua loca vel sonos, ut libro III. probatum. Cum igitur requirantur Harmoniae inter motuum extrema variae, per Ax. I. & XX, & XXI : quare requiritur systematis alicujus, coelestis seu scalae Harmonicae, realis distinctio per extrema motuum.*
 
-.. folio:: harmonices_mundi:0315
-   :page: p. 223
-
 **XXIII. Propositio.**
 
 Oportuit esse unam bigam Planetarum, inter cuius motus nullae possent existere Harmoniae, praeter duas *Sextas*, Majorem 4. 5. & minorem 5. 6. [#f_0315_n2]_
@@ -193,17 +164,11 @@ Planetae duo, qui mutant genus Harmoniae, differentiam propriarum proportionum i
 
 *Cum enim extrema motuum duas faciant Harmonias, unica Diesi differentes, id potest fieri tripliciter : aut enim, ut unius Planetae motus maneat constans, alterius varietur per Diesin ; aut ut uterque varietur per semissem Diesios faciantque 3. 5. Sextam majorem, quando superior est in Aphelio, inferior in Perihelio : ex iis spaciis excursu facto, sibi mutuo obviantes, superior usque in Perihelium, inferior in Aphelium, faciant 5. 8. Sextam minorem : aut denique ut unus altero plus variet motum suum ab Aphelio in Perihelium, sitque excessus unius Diesios ; & sic Sexta major sit inter utrumque aphelium, Sexta minor inter utrumque perihelium. Primus vero modus non est legitimus ; esset enim alter horum Planetarum sine Eccentricitate, contra Axioma IIII. Alter modus minus pulcher fuit & minus commodus ; minus pulcher, quia minus Harmonicus. Duorum enim Planetarum propriae motuum proportiones fuissent inconcinnae ; nam inconcinnum est, quicquid est Diesi minus : praestat vero unum solum Planetam hac inconcinna parvitate laborare. Quin ne fieri quidem potuit ; quia extremi motus hoc pacto aberrassent a Locis systematis, seu clavibus scalae Musicae, contra XXII. Minus etiam commodus fuisset, quia Sextae illis tantummodo momentis contigissent, quibus planetae fuissent in contrariis apsidibus : nulla fuisset latitudo, per quam hae Sextae, & sic universales Harmoniae secundum eas, contingere potuissent : rarissimae igitur fuissent universales Harmoniae, locis Planetarum omnibus ad certorum in Orbitis suis, & unicorum punctorum angustias redactis ; contra Axioma XIX. Restat igitur modus tertius : ut uterque quidem Planetarum suum proprium variet motum ; sed alter altero plus per unam perfectam Diesin ad minimum.*
 
-.. folio:: harmonices_mundi:0316
-   :page: p. 224
-
 **XXV. Propositio.**
 
 Planetarum, genus Harmoniae mutantium, superior debet habere proportionem motuum propriorum, minorem Tono parvo 9 10. inferior vero minorem Semitonio 15. 16.
 
 *Nam aut apheliis motibus facient 3. 5. aut periheliis, per praemissam. Non periheliis esset enim tunc apheliorum motuum 5. 8. inferior igitur una Diesi plus haberet in proportione propria, quam superior, per eandem praemissam. Id vero est contra Axioma X. Faciunt igitur apheliis 3. 5, periheliis 5. 8, minus quam illic per 24. 25: Quid si aphelii motus faciunt Sextam duram 3. 5. ergo superioris aphelius cum inferioris perihelio faciet plus quam Sextam duram, adjiciet enim inferior totam propriam proportionem. Eodem modo, si perihelii motus faciunt Sextam mollem 5. 8. superioris perihelius, & inferioris aphelius facient minus quam sextam mollem : aufert enim inferior totam suam propriam proportionem. Quid si inferioris proportio propria aequaret semitonium 15. 16? jam posset praeter Sextas etiam Diapente contingere, quia Sexta mollis, diminuta semitonio, fit Diapente, hoc vero est contra Prop. XXIII. Minus igitur semitonio habet planeta inferior in intervallo sibi proprio. Et quia superioris propria proportio major est propria inferioris, per unam Diesin, Diesis vero addita Semitonio facit Tonum minorem 9. 10. superioris igitur propria proportio, est minor quam Tonus minor 9. 10.*
-
-.. folio:: harmonices_mundi:0317
-   :page: p. 225
 
 **XXVI. Propositio.**
 
@@ -216,9 +181,6 @@ Planetarum, genus Harmoniae mutantium, superior debuit habere vel Diesin duplice
 *Restat ut disquiramus, utra ex propositis, potiora sint intervalla Num Dieses, simplex pro inferiori planeta, duplex pro superiori : an potius Semitonium pro superiori, & 125. 128. pro inferiori. Et vincunt argumentis Dieses. Nam etsi Semitonium varie expressum est in scala Musica : at socium 125. 128. non est expressum. Contra & Diesis est expressa varie, & duplex Diesis quodammodo, sc. in resolutione Tonorum in Dieses Semitonia & Limmata : tunc enim, ut libro III. cap. VIII dictum, proxime invicem succedunt duae Dieses, duobus locis. Alterum argumentum, quod in distinctione generum propria sunt jura Diesios, nulla Semitonii ; major igitur respectus habendus fuit Diesion, quam Semitonii. Conflatur ex omnibus hoc ; superioris propriam debere esse 2916. 3125. seu 14. 15. fere ; inferioris propriam 243. 250, seu 35. 36. fere.*
 
 Quaeritur utrum summa sapientia creatrix occupata fuerit in tenuibus istis ratiunculis conquirendis ? Respondeo, fieri posse, ut multae me rationes lateant, At si ponderosiores Natura Harmonices non tulit, quippe in proportionibus, infra omnium concinnorum quantitatem descendentibus: absurdum non est, Deum vel istas, utcunque appareant tenues, esse secutum, cum nihil sine causa ordinaverit. Absurdius enim longe esset affirmare, Deum has quantitates, infra quidem praescriptum iis terminum Toni minoris, fortuito arripuisse. Nec sufficit dicere ; Tantas sumpsit, quia tantae placuerunt : in geometricis enim, libertati electionis subjectis, nihil Deo placuit sine causa geometrica qualicunque ; ut apparet in oris foliorum, in squamis piscium, in pellibus ferarum, earumque maculis & macularum ordine, & similibus.
-
-.. folio:: harmonices_mundi:0318
-   :page: p. 226
 
 **XXVII. Propositio.**
 
@@ -242,9 +204,6 @@ Martis & Telluris Major motuum Harmonia, divergentium pura, non potuit esse ex m
 
 *Supra Pro. XVII. non erat minorum aliqua : nunc vero neque aliqua majorum est. Nam altera horum communis, seu Minor 2. 3. cum propria Martis, quae per XIV.*
 
-.. folio:: harmonices_mundi:0319
-   :page: p. 227
-
 *superat 18. 25, facit plus quam 12. 25. hoc est, 60. 125. adde igitur Telluris propriam 15, 16.* [#f_0319_n1]_ *hoc est 56. 60, per praemissam, accumulatur plus quam 56. 125, quod est proxime 4. 9. plus scilicet quam Octava & Tonus major, paulo. At Harmonia proxime major, quam Octava & Tonus, est 5. 12. Diapason cum Tertia molli.*
 
 Nota quod non dico, non esse hanc proportionem nec majorem nec minorem, quam 5. 12. sed hoc dico, si necesse sit illam fieri Harmocam, [#f_0319_n2]_ Harmoniam illi aliam non competituram.
@@ -263,17 +222,11 @@ Motus Telluris aphelius cum aphelio Saturni per aliquot Diapason concordare debu
 
 *Nam Harmonias universales oportuit esse, per XVIII : quare etiam Saturni cum Tellure & Venere. At si motuum Saturni extremorum alter cum neutro horum concordasset ; hoc minus fuisset harmonicum, quam si uterque illius extremus concordet cum his planetis, per Ax. I. Ergo Saturnus utroque suo extremo, concordare debuit; aphelio cum uno ex duobus hisce Planetis ; perihelio cum reliquo cum nihil impediret, quippe in primo Planeta. Erunt igitur istae Harmoniae vel Identisonae, vel Diversisonae, hoc est proportionis vel duplae continue , vel alterius. At nequeunt ambae proportionis alterius esse : nam inter terminos 3. 5. (definientes Majorem Harmoniam inter Telluris & Veneris aphelios, per XXVII) non possunt consistere duo media Harmonica : Sexta enim nequit dividi in tria intervalla Harmonica. Vide lib. III. Non potuit igitur Saturnus utroque suo motu Diapason facere cum Mediis inter 3. & 5. Harmonicis : sed ut & cum 3 Terra, & cum 5. Veneris concordent ejus motus; necesse est, ut eorum alter cum altero terminorum, sc. cum uno dictorum planetarum ipsorum concordet identice, seu* *per aliquot Diapason. Cum autem praestantiores sint Identicae ; statuendae erunt etiam inter extrema motuum praestantiora, sc. inter aphelios ; quia & principii locum obtinent ob elevationem planetarum, & Harmoniam 3. 5. de qua ut majore Telluris & Veneris nunc agimus, propriam sibi quodammodo & cum praerogativa vindicant. Etsi enim Harmonia ista etiam perihelio Veneris ; & aliquo Telluris intermedio competit, per XXII: at initium fit a motuum Extremis, Motus intermedii stant post principia. Jam cum ex altera parte habeamus Saturni altissimi motum aphelium ; ex altera parte cum illo copulandus erit aphelius Telluris potius quam Veneris ; quia horum duorum, genus Harmoniae distinguentium, illa iterum est altior. Est & alia propior causa : quod rationes posteriores, in quibus jam versamur, derogant quidem prioribus, sed tantum circa minima, quod est in Harmonice, circa intervalla omnibus concinnis minora. Sed per rationes priores, non Veneris sed Telluris aphelius, approximabat Harmoniae Diapason aliquot, cum Saturni aphelio constituendae. Collige enim in unam summam primo propriam Saturninorum motuum proportionem 4. 5. id est ab aphelio in perihelium Saturni, ex XI. secundo convergentium Saturni & Iovis 1. 2. id est a perihelio ♄ ad aphelium Iovis, ex VIII, tertio divergentium Iovis & Martis 1. 8. id est ab aphelio Iovis ad perihelium Martis, ex XIV ; quarto convergentium Martis & Telluris, 2. 3. id est, a perihelio Martis ad aphelium Telluris, ex XV : accumulabis inter aphelium Saturni & aphelium Telluris, proportionem 1. 30. cui deest non plus quam 30. 32. id est 15. 16. seu semitonium, quo minus sit 1. 32, seu quinque Diapason. Itaque si semitonium in particulas minimo concinno minores sectum, quatuor his elementis addatur ; perfecta erit inter propositos Saturni & Telluris aphelios Harmonia Pentakis Diapason. At ut idem aphelius Saturni cum aphelio Veneris, Diapason aliquot faceret ; oportuisset Rationibus prioribus integrum fere Diatessaron eripere : addito enim 3. 5 quod est inter aphelios Telluris & Veneris, ad summam 1. 30. ex quatuor prioribus elementis conflatam ; colligitur tanquam ex prioribus rationibus, inter aphelios Saturni & Veneris 1. 50. quod intervallum differt ab 1. 32, Pentakis Diapason, per 32. 50. hoc est per 16. 25. quod est Diapente cum Diesi ; & ab Hexakisdiapason seu 1. 64. differt per 50. 64. quod est 25. 32, seu Diatessaron, minus una Diesi : Non igitur inter Veneris & Saturni, sed inter Telluris & Saturni aphelios, Identica Harmonia statui debuit, ut Saturno cum Venere diversisona Harmonia restaret.*
 
-.. folio:: harmonices_mundi:0320
-   :page: p. 228 [impr. 225]
-
 **XXXII. Propositio.**
 
 In Harmoniis Planetarum universalibus generis Mollis, motus *Saturni* plane aphelius cum caeteris Planetis exacte concordare non potuit.
 
 *Nam Tellus motu suo aphelio ad Harmoniam universalem generis mollis non concurrit, quia aphelii Telluris & Veneris faciunt intervallum 3. 5. generis Duri, per XXVII. Saturnus vero aphelio suo facit Identicam Harmoniam cum aphelio Telluris, per XXXI. Ergo neque Saturnus aphelio suo motu concurrit. Succedit tamen loco aphelii motus, intensior aliquis Saturni motus, aphelio proximus, ad genus etiam molle, ut Cap. VII. apparuit.*
-
-.. folio:: harmonices_mundi:0321
-   :page: p. 229 [impr. 226]
 
 **XXXIII. Propositio.**
 
@@ -295,9 +248,6 @@ Saturnus cum Tellure, Durum genus amplectuntur familiarius, Jupiter cum Venere, 
 
 *Iam quod Iovem attinet; is in comparatione cum Saturno, est inferior : ergo ut Saturno debetur Durum genus, sic Iovi debetur Molle, per praemissam.*
 
-.. folio:: harmonices_mundi:0322
-   :page: p. 230
-
 **XXXVI Propositio**
 
 Iovis motus perihelius cum perihelio Veneris in unam Scalam Musicam, at non etiam in eandem Harmoniam conspirare debuit ; multoque minus hoc cum perihelio Telluris.
@@ -312,9 +262,6 @@ Ad summam propriarum Harmoniarum Saturni & Jovis 2. 3. & ad communem iis majorem
 
 Supra prop. XXXIII. [#f_0322_n1]_ erat propria Veneriorum motuum proportio 243. 250. vel 35. 36. proxime, At vero cap. IV. inter *Saturni* aphelium, & Jovis perihelium, inventus est excessus supra 1. 3. paulo major, scilicet inter 26. 27. & 27. 28. At unico minuto *Secundo*, quod haud scio an discernat *Astronomia*, ad Saturni aphelium motum addito, aequatur plane quantitas hic praescripta.
 
-.. folio:: harmonices_mundi:0323
-   :page: p. 231
-
 **XXXVIII. Propositio.**
 
 Additamentum 243. 250. ad summam propriarum Saturni & Jovis, quae hactenus primis rationibus constituebatur 2. 3. distribuendum sic fuit inter Planetas ; ut de eo Saturno accederet Comma 80. 81, Jovi Residuum 19683. 20000, seu 62. 63. fere.
@@ -328,9 +275,6 @@ Nescio an inter causas additi *Saturno* Commatis sit commemorandum ; ut scilicet
 In Harmoniis Planetarum universalibus , generis Duri, Saturnus motu exacte perihelio concordare non potuit ; nec Jupiter motu exacte aphelio.
 
 *Cum enim Saturni aphelius, cum Telluris & Veneris apheliis, exacte concordare debuerit, per XXXI. concordabit cum iisdem etiam is Saturni motus, qui est intensior quam aphelius ejus, per unam Tertiam duram 4. 5: aphelii enim* *Telluris & Veneris faciunt Sextam duram, quae per demonstrata libri III. divisibilis est in Diatessaron & Tertiam duram. Ergo motus Saturni, qui adhuc celerior est hoc jam concordato, infra tamen magnitudinem intervalli Concinni, is non exacte concordabit. At talis est perihelius Saturni ipsissimus, quia distat ab ejus aphelio plus quam intervallo 4 5. plus scilicet uno Commate 80. 81. (quod minus est Concinno minimo) per XXXVIII. Non concordat igitur exacte perihelius Saturni. At nec exacte aphelius Iovis : is enim cum perihelio Saturni, non exacte consonante, consonat per Diapason perfectum, per VIII. quare per dicta libro III. nec ipse exacte consonare poterit.*
-
-.. folio:: harmonices_mundi:0324
-   :page: p. 232
 
 **XL. Propositio.**
 
@@ -347,9 +291,6 @@ Martis motuum propria proportio necessario dupla est facta proportionis Harmonic
 *Nam quia proportio Iovis & Martis motuum divergentium, debuit esse 243. 2048. id est 729. 6144. per praecedentem : convergentium vero 5. 24, id est 1280. 6144. per XIII : summa ergo propriarum utriusque necessario fuit 729. 1280. vel 72900. 128000. Sed Iovis solius propria debuit fieri 6561. 8000, id est 104976. 128000, per XXXVIII. Ablata ergo hac Ioviali, ab utriusque summa, relinquitur propria Martis 72900. 104976. id est 25. 36. cujus dimidia est 5. 6.*
 
 *Aliter sic. Ab aphelio Saturni ad aphelium Telluris motum est 1. 32. seu 120. 3840. ab eodem illo ad perihelium Iovis est 1. 3. seu 120. 360. cum suo additamento. Hinc vero ad aphelium Martis est 5. 24. seu 360. 1728. Igitur ab* *aphelio Martis ad ad* [#f_0325_n1]_ *aphelium Telluris relinquitur 1728. 3840. minus additamento illo Saturni & Jovis divergentium proportionis. At ab eodem aphelio Telluris ad perihelium Martis est 3. 2. hoc est 3840. 2560. Inter ergo Martis aphelium & perihelium motus, relinquetur proportio 1728. 2560, id est 27 : 40. seu 81. 120. minus dicto additamento. Sed 81. 120. Commate minus est quam 80. 120. seu 2. 3. Ergo si de 2. 3. detrahatur Comma , detrahatur & additamentum dictum (quod per XXXVIII. est aequale propriae Veneris) : relinquitur propria ♂. Sed propria Veneris, est Diesis diminuta commate per XXVI. Comma vero, & Diesis diminuta Commate, faciunt Diesin integram 24 25. Si ergo a 2. 3. hoc est a 24. 36, auferas diesin 24. 25. relinquetur Marti propria 25. 36. ut prius : cujus dimidia 5. 6. cedit intervallis, per cap. III.*
-
-.. folio:: harmonices_mundi:0325
-   :page: p. 233
 
 En iterum causam, cur supra Capite IV, fol. 195. Martis intervalla extrema, proportionem Harmonicam 5. 6. complecti deprehensa sint.
 
@@ -373,17 +314,11 @@ Pro 5. 6. est 27. 32. deficiens.
 
 *Ex quibus patet, in Systemate naturali, clavem* f *genuinam, ut illa est ex meis principiis ordinata, cum* d *clave constituere Sextam Mollem deficientem seu adulterinam. Cum igitur inter perihelium Jovis in clavi genuina* d, *constitutum,* *& inter aphelium Martis, sit perfecta Sexta mollis supra Disdiapason, non vero deficiens, per XIII : sequitur Martem aphelio motu signare locum, qui sit uno commate altior clave genuina* f *itaque, non nisi* f *adulterinum obtinebit : eoque non plane, sed saltem quadamtenus in hanc scalam consentit. Concordantiam vero universalem neque puram neque adulterinam ingreditur. Nam Veneris perihelius obtinet locum* e *tensionis hujus. At inter* e. f *est dissonantia, ob vicinitatem. Dissonat igitur ♂, ab unius planetarum sc. a ♀ perihelio. Sed & a caeteris ♀ motibus dissonat, remittuntur enim ii uno Commate minus, quam per unam Diesin : quare cum inter perihelium ♀ & aphelium ♂ sit Semitonium & Comma, inter igitur aphelium ♀ & aphelium ♂ erit Semitonium & Diesis (dissimulatis Octavis), hoc est Tonus minor ; quod adhuc dissonum est intervallum. Tantum autem in Mollis generis Scalam aphelius Martis consentit, non etiam in Duri. Nam cum aphelius Veneris conspiret in* e *generis Duri ; Martis vero aphelius (dissimulatis Octavis) sit factus altior quam* e, *Tono minore ; necessario igitur aphelius ♂ in hac tensione medius inter* f *&* f♯ *caderet, faciens cum* g *(quem in hac tensione occupat aphelius Telluris) intervallum 25. 27. plane inconcinnum, Tonum sc. majorem, cui adempta sit Diesis.*
 
-.. folio:: harmonices_mundi:0326
-   :page: p. 234
-
 *Eodem modo probabitur Martis aphelius etiam a Telluris motibus dissidere. Nam quia cum perihelio Veneris Semitonium & Comma facit, per dicta, id est 14. 15. sed perihelii Terrae & Veneris faciunt Sextam Mollem 5. 8. seu 15. 24. per XXVII ; Martis igitur aphelius cum perihelio Telluris (additis illi Octavis) faciet 14. 24. seu 7. 12. inconcinnum intervallum, nedum Harmonicum, ut & 7. 6. Est enim dissonum & inconcinnum, quicquid est inter 5. 6. & 8. 9. ut hic 6. 7. Sed nec ullus alius Telluris motus concordare potest cum aphelio Martis. Nam supra dictum, quod is cum aphelio Telluris faciat 25. 27. inconcinnum (dissimulatis Octavis) : jam vero a 6. 7. vel 24, 28. usque in 25. 27. omnia sunt minora minimo intervallo Harmonico.*
 
 **XLVI. Corollarium.** [#f_0326_n1]_
 
 Patet igitur ex hac XLIII. de Iove & Marte, & ex XXXIX. de Saturno & Jove, & ex XXXVI. de Jove & Tellure, & ex XXXII. de Saturno : cur supra cap. V. planetarum motus extremos neque omnes ad unum Systema naturale seu scalam musicam perfectissime accommodatos esse, neque qui ad systema tensionis ejusdem accommodati erant ; omnes illos, loca illius naturali ratione divisisse, seu successionem Concinnorum intervallorum mere naturalem effecisse deprehensum sit. Nam priores sunt causae, quibus singuli planetae singulas sunt nacti Harmonias, quibus & omnes planetae Harmonias universales ; quibus denique & Harmoniae universales duo genera, Durum & Molle : quibus positis, jam impeditur omnimoda accommodatio ad unum naturale systema. Quod si illae causae non praecessissent necessario : dubium nullum est, quin vel unum systema, unaque ejus tensio Planetarum omnium motus extremos complexum esset : vel si duobus systematibus opus fuit, pro duobus cantus generibus, Duro & Molli ; non in altera tantum generis duri, sed etiam in reliqua generis Mollis, ipsissimus ordo scalae naturalis fuisset expressus. Habes igitur hic dicto cap. V. promissas causas dissidiorum per minima, & omnibus quidem concinnis minora.
-
-.. folio:: harmonices_mundi:0327
-   :page: p. 235
 
 XLV. Propositio.
 ----------------
@@ -395,9 +330,6 @@ Ad communem maiorem Veneris & Mercurii Disdiapason, nec non ad Mercurii etiam pr
 *Alia ratio. Sicut Saturnum & Iovem solos exterius nullatenus contingunt Dodecaedron & Icosiedron, conjugatae: sic eadem Mercurium solum interius non tangunt: tangunt enim Martem, Tellurem & Venerem, illum intus, hanc extra, mediam utrinque. Sicut igitur in proprias proportiones motuum Saturni & Iovis, qui Cubo & Tetraedro fulti sunt, distributim additum est aliquid aequale propriae Veneris: sic jam propriae Mercurii solitarii, qui Octaedro, Cubi & Tetraedri socia figura continetur, accedere debuit tantundem: quippe sicut Octaedron, figura unica inter Secundarias, vicem sustinet duarum, Cubi & Tetradri* [#f_0327_n1]_ *inter Primarias, de quo vide Cap. I. sic etiam inter Planetas inferiores, unus Mercurius est loco duorum ex superioribus, Saturni scilicet & Iovis.*
 
 *Tertio, sicut Saturnus altissimus per aliquot Diapason, hoc est, in proportione 1. 32. continue dupla, concordare debuit aphelio suo motu, cum duorum qui genus Harmoniae mutant, altioris sibique propioris motu etiam aphelio: per XXXI: sic vice versa, ☿ humilimus, rursum per aliquot diapason, h. e. in proportione 1. 4. etiam continue dupla, concordare debuit perihelio suo motu cum duorum, qui genus Harmoniae mutant, inferioris sibique similiter propioris motu perihelio. Quarto superiorum trium ♄, ♃, ♂, singuli tantum extremi conspirant ad Harmonias universales; inferioris igitur & unici, Mercurii sc. ambo extremi conspirare debuerunt ad easdem: nam medii, Tellus & ♀, genus Harmoniarum mutare debuerunt, per XXXIII. XXXIV. Denique in bigis tribus superiorum inventae sunt Harmoniae perfectae inter convergentes motus; fermentatae vero inter divergentes, & propria singulorum: in bigis igitur duabus inferiorum vice versa non inter convergentes potissimum, nec inter divergentes, sed inter ejusdem plagae motus, perfectae Harmoniae reperiri debuerunt. Et quia Telluri & ♀, duae perfectae debebantur: quare etiam ♀ & ☿ duae debebantur perfectae. Et illi quidem duo, tam inter aphelios perfectam sortiri debuerunt, quam inter perihelios, quia genus Harmoniae mutare debuerunt:*
-
-.. folio:: harmonices_mundi:0328
-   :page: p. 236 [impr. 225]
 
 *Venus vero & Mercurius, utpote genus Harmoniae non mutantes, non etiam requirebant perfectas inter utramque bigam, tam apheliorum quam periheliorum motuum: sed successit pro Harmonia perfecta apheliorum, ut quae fermentata jam fuit, Harmonia perfecta convergentium: ut sicut Venus inferiorum superior, propriam motuum proportionem habet minimam omnium per XXVIII. Mercurius, inferiorum inferior, proportionem propriam, maximam omnium sortitus est, per XXX: sic etiam propria Veneris, omnium propriarum esset imperfectissima, seu ab Harmoniis remotissima; propria vero ☿ omnium propriarum perfectissima, id est Harmonia absoluta, sine fermento; & sic tandem undique rationes essent oppositae.*
 
@@ -417,13 +349,7 @@ Si Figurarum inter Planetas inscriptio libera fuit, Tetraedron supra tangere deb
 
 *Est enim Tetraedron figura media Primariarum, & ortu & situ in Mundo, aequaliter igitur, si nihil impediebat, sumovere debuit utramque regionem & ♃ & ♂. Cui quia Cubus sursum erat & exterius, Dodecaedro* [#f_0328_n1]_ *deorsum & interius: par erat ergo, ut & illorum inscriptio affectaret contrarietatem ejus, cujus Tetraedron tenebat medium, & altera illarum excessum faceret inscriptionis, altera defectum; altera sc. interiorem orbem quadamtenus penetraret, altera non attingeret. Et quia Octaedron est Cubo cognatum, aequalem habens orbium proportionem; Icosiedron vero Dodecaedro: quod igitur Cubus habet de perfectione inscriptionis, idem & Octaedro debebatur: quod Dodecaedron, idem & Icosiedro. Est & consimilis Octaedri situs, situi Cubi; Icosiedri vero, situi Dodecaedri: quia ut Cubus alterum tenet terminum ad exteriora: sic Octaedron tenet reliquum extremum ad interiora Mundi, Dodecaedron vero & Icosiedron mediant: Convenit igitur etiam similis inscriptio, illic penetrativa Orbis planetarii interioris, hic deficiens ab illo. Echinus vero, qui summitatibus angulorum repraesentat Icosiedron, basibus Dodecaedron, utramque etiam regionem, tam inter Martem & Tellurem, Dodecaedro, quam inter Tellurem & Venerem, Icosaedro tributas implere, complecti seu disponere debuit. Utrum autem oppositorum, utri societati conveniat, Axioma praemissum clarum facit. Tetraedron enim, habens inscriptum orbem effabilem, medium sortita est locum inter Primarias, stipata utrinque figuris incommensurabilium Orbium, quarum exterior Cubus, interior Dodecaedron, per cap. I. hujus. Haec vero qualitas Geometrica, Effabilitas inscripti, repraesentat in Natura inscriptionem Planetarii Orbis perfectam. Cubus igitur cum socia habent inscriptos, ex dimidio saltem effabiles, id est, sola potentia; debent igitur semiperfectam repraesentare inscriptionem; ubi licet non ipsa Orbis planetarii Extremitas, at saltem interius aliquid, & nominatim Medietas inter Orbes, aphelium & perihelium, si per alias rationes fieri possit, attingatur a centris planorum figurae. Dodecaedron contra cum socia habent inscriptos plane ineffabiles & longitudine radii & potentia: debent igitur plane imperfectam repraesentare inscriptionem, & penitus nihil de Orbe planetario attingentem, hoc est, deficientem, & usque ad aphelium planetae orbem non plane pertingentem, suorum planorum centris. Echinus etsi Dodecaedro & sociae cognatus est; habet tamen aliquid simile Tetraedro. Nam radius inscripti lateribus ejus inversis, est quidem incommensurabilis circumscripti radio, at commensurabilis est interim longitudine, distantiae binorum angulorum vicinorum. Itaque, perfectio commensurationis radiorum fere tanta, quanta Tetraedro, imperfectio altrinsecus tanta, quanta Dodecaedro & sociae. Consentaneum igitur est, etiam physicam inscriptionem ei competere, nec plane Tetraedricam, nec plane Dodecaedricam, sed generis intermedii; ut quia Tetraedron planis pertingere debuit ad summum Orbis, Dodecaedron non attingere, certo spacio: jam haec aculeata figura lateribus inversis inter spacium Icosiedricum, & inter orbis inscripti summum stet, proxime hanc summitatem attingens: si tamen etiam ista figura in societatem reliquarum quinque adsciscenda fuit, legesque istae, stantibus legibus illarum, tolerari potuerunt. Imo quid dico tolerari potuerunt? quibus illae carere non potuerunt, Nam si Dodecaedro competebat inscriptio laxa, nec attingens; quid aliud indefinitam illam laxitatem intra certae quantitatis metas coercere potuit; quam haec subsidiaria figura, Dodecaedro & Icosiedro cognata, inscriptione sua proxime attingente, nec plus deficiente (si tamen deficit,) quam Tetraedron excedit & penetrat? de qua quantitate jam in sequenti agemus.*
 
-.. folio:: harmonices_mundi:0329
-   :page: p. 237 [impr. 231]
-
 Valde verisimilem reddit hanc causam Echini associati duabus cognatis figuris (ut scilicet determinaretur proportio Orbium Martis & Veneris, quam illae indefinitam reliquerant) quod invenitur Semidiameter Orbis Telluris 1000. prope admodum medio loco proportionalis inter orbem Martis perihelium & Veneris aphelium : quasi spacium quod Echinus [#f_0330_m1]_ vindicat cognatis figuris, inter illas, ut pote similes, proportionaliter sit divisum.
-
-.. folio:: harmonices_mundi:0330
-   :page: p. 238
 
 XLVIII. Propositio.
 -------------------
@@ -483,9 +409,6 @@ Inscriptio Figurarum regularium solidarum inter Orbes Planetarios non fuit merae
      - 80624 [#f_0330_n5]_
      - 17375
      - 21551
-
-.. folio:: harmonices_mundi:0331
-   :page: p. 239
 
 *Ad secundum ex propositis rursum opus habemus capitis III, numero XII. ubi ostensum, quod numerus, qui exprimit motum medium in proportione extremorum, sit minor Medio eorum arithmetico, minor etiam geometrico, semisse differentiae Medii utriusque. Et quia omnes motus medios exquirimus in dimensione eadem; quare omnes proportiones, hactenus stabilitae inter binos & binos, omnes etiam singulorum propriae, explicentur in mensura communis minimi dividui. Tunc quaerantur Media, arithmeticum per dimidiationem differentiae extremorum cujusque motuum, geometricum, per multiplicationem extremi unius in alterum, & extractionem radicis e facto: tunc semissi de mediorum differentia ablata a geometrico Medio, constituetur numerus Motus medii, in dimensione cujusque extremorum motuum propria; quae facile per regulam proportionum transmutatur in communem.*
 
@@ -554,9 +477,6 @@ Figurae ultra punctum pertinent ad praecisionem numeri in p. denariis
 *Inventa est ergo ex praescriptis Harmoniis, proportio Mediorum diurnorum motuum, quae scilicet est inter cujusque graduum & minutorum &c. numeros inter se comparatos: quae quam propinque accedat ad Astronomiam, facile est explorare.*
 
 *Tertium caput propositorum indiget capitis III. numero VIII. Inventa enim proportione diurnorum mediorum motuum in singulis Planetis, datur invenire & proportionem Orbium. Est enim proportio mediorum motuum, proportionis Orbium eversa sesquialtera. Atqui etiam proportio Cubicorum numerorum est sesquialtera proportionis Quadratorum ad easdem Radices adscriptorum in Tabula Clavii, quam subjunxit suae Geometriae Practicae. Quare si quaerantur numeri nostri motuum mediorum (decurtati, ubi opus erit, aequali numero cyphrarum) inter Cubicos illius Tabulae, exhibebunt ad sinistram sub titulo Quadratorum, numeros proportionis Orbium: tunc Eccentricitates supra singulis adscriptae in dimensione cujusque semidiametrorum propria, facile per regulam proportionum transponentur in dimensionem omnibus communem, ut iis additis ad semidiametros orbium, indeque ablatis, constituantur intervalla singulorum a Sole, extrema. Dabimus autem semidiametro Orbis Telluris dimensionem rotundam 100000, ut moris est in Astronomia: idque hoc consilio, quia hic numerus seu quadrate multiplicatus seu cubice, semper constat meris cyphris; itaque etiam motum medium Telluris efferemus numero 1000 000 000; per regulam proportionum facientes, ut numerum motus medii cujusque planetae ad numerum motus medii Telluris; sic 1000 000 000 ad novam dimensionem. Ita quinque solis radicibus cubicis transigi poterit negocium, singulis illis cum unico Telluris numero comparatis.*
-
-.. folio:: harmonices_mundi:0332
-   :page: p. 240
 
 .. list-table::
    :header-rows: 1
@@ -682,9 +602,6 @@ Figurae ultra punctum pertinent ad praecisionem numeri in p. denariis
 
 Non dissimulo, si Harmoniam convergentium Veneris & Mercurii augeam propria proportione motuum Veneris, eademque, ut consequitur, minuam propriam Mercurii; tunc prodire mihi per hanc methodum, intervalla Mercurii & Solis ista, 469. 388. 307. quae valde praecise repraesentantur ab Astronomia. At primo diminutionem illam non possum defendere rationibus Harmonicis ; non enim quadrabit aphelius Mercurii in ullam scalam Musicam; nec tenetur in Planetis, oppositis in Mundo, plenaria ratio oppositionis omnium conditionum. Deinde motus Mercurii medius diurnus fit nimis magnus; eoque periodicum ☿ tempus, quod est totius astronomiae certissimum, nimium abbreviatur. Itaque maneo in politia Harmonica motuum, hic usurpata & toto cap. IX. confirmata. Veruntamen [#f_0333_m1]_ hoc exemplo vos, quotquot in hujus libri lectionem incidetis, Mathematicis disciplinis, & summae philosophiae cognitione imbuti, omnes provoco : agite strenui, vel unam ex Harmoniis passim applicatis convellite, cum alia aliqua permutate; & experimini, num tam prope astronomiam, cap. IV. praescriptam accessuri sitis: vel contendite rationibus, num melius & convenientius aliquid motibus coelestibus astruere, dispositionem vero a me adhibitam in parte vel toto destruere possitis. Quicquid ad gloriam pertinuerit Conditoris & Domini nostri; id aeque vobis per meum hunc librum licitum esto, ac ipse licentiam mihi sumpsi ad hanc horam usque, mutandi passim illa, quae prioribus diebus oscitanti cura, vel properanti ardore praepostere concepta deprehendere potui.
 
-.. folio:: harmonices_mundi:0333
-   :page: p. 241
-
 IL. Epiphonema.
 ---------------
 
@@ -696,17 +613,11 @@ Bonum erat, solidas figuras in genesi intervallorum cedere rationibus Harmonicis
 
 *Nam ut Animantum corpora perficit vita, quia ad hanc agendam sunt natae;* [#f_0333_n1]_ [#f_0333_m2]_ *quod ex Archetypo Mundi, qui est ipsa essentia divina, sequitur: sic regiones Planetis attributas, motus, sideris quamque sui, metatur; quia ut sidus moveri posset, regio illi sua fuit assignata. Atqui figurae quinque solidae, vi vocis ipsius, ad spacia regionum pertinent, & ad illarum, corporumque numerum; Harmoniae* [#f_0333_m3]_ *vero ad motus. Rursum ut Materia diffusa est & indefinita ex seipsa; Forma definita, unita, & terminans ipsam materiam : sic etiam proportionum Geometricarum infinitae sunt ; Harmoniae paucae. Etsi enim inter Geometricas etiam certi sunt gradus definitionum formationumque & restrictionum ; nec plures tribus existere possunt ex adscriptione orbium ad figuras regulares : attamen has etiam commune cum reliquis omnibus accidens sequitur; quod praesupponitur infinita quantitatum sectio possibilis ; quam etiam actu quodammodo involvunt illae, quarum termini* *sunt inter se incommensurabiles. At Harmonicae proportiones omnes sunt effabiles omnium termini commensurabiles ; iique desumpti ex figurarum planarum certa & finita specie. Infinitas vero sectionis materiam; commensuratio vero seu Effabilitas terminorum formam repraesentat. Ut igitur materia Formam, ut rude saxum, justae quidem quantitatis, Ideam humani corporis: sic Geometricae Figurales proportiones, Harmonias appetunt; non ut fingant & forment illas: sed quia haec Materia ad hanc Formam, haec saxi quantitas ad hanc effigiem, haec etiam figuralis proportio, ad hanc Harmoniam quadrat aptius: ut igitur fingantur formenturque amplius, Materia quidem a sua Forma, saxum a Colapte in speciem animantis; proportio vero orbium figuralium, a sua, id est, propinqua & apta Harmonia.*
 
-.. folio:: harmonices_mundi:0334
-   :page: p. 242
-
 *Quae huc usque sunt dicta, clariora fient ex historia mearum inventionum. Cum ante 24. annos in hanc contemplationem incidissem; primum inquisivi, num aequalibus intervallis ab invicem distarent orbes planetarum singuli (distant enim orbes in Copernico, nec sese mutuo attingunt ): nihil scilicet pulchrius agnoscebam aequalitatis ratione. Illi vero caput & cauda deest: nullum enim numerum certum corporum mobilium, nullam certam intervallis quantitatem praebebat haec materialis aequalitas. Cogitavi igitur de intervallorum similitudine ad orbes, id est de Proportione. At sequebatur querela eadem, nam etsi proveniebant quidem intervalla inter orbes inaequalia sane ; at nec inaequaliter inaequalia, ut vult Copernicus, nec quantitas proportionis, nec numerus orbium efficiebatur. Transivi ad figuras planas regulares; formabantur ab iis intervalla per adscriptionem circulorum: sed adhuc nullo certo numero. Ventum ad quinque solidas: hic & numerus corporum, & intervallorum magnitudo prope vera patebat: adeo ut super reliqua discrepantia ad Astronomiae perfectionem appellarem. Perfecta fuit his 20. annis Astronomia; & ecce adhuc intervalla discrepabant a figuris solidis ; necdum causae patebant Eccentricitatum inaequalissime distributarum inter Planetas. Scilicet in hac Mundi domo quaerebam nil nisi saxa, formae elegantioris, sed quae saxis conveniret; ignarus, Architectum illa finxisse in articulatissimam effigiem animati corporis. Ita paulatim, his praesertim ultimis 3. annis, ventum ad Harmonias, desertis circa minima Figuris solidis : cum quia illae stabant a partibus Formae, quam ultima manus imponeret; figurae a Materia, quae in Mundo est numerus corporum, & spaciorum rudis amplitudo: tum etiam quia illae dabant Eccentricitates, quas hae ne pollicebantur quidem: illae scilicet nasum oculos & reliqua membra conciliabant statuae; cui istae solam externam rudis massae quantitatem praescripserant.*
 
 *Quare sicut neque corpora Animantum sunt facta, neque saxi moles fieri solet, ad normam puram alicujus figurae geometricae ; sed derogatur externae figurae rotundae, quantumvis eleganti (manente tamen justa molis magnitudine), ut corpus organa vitae necessaria, saxum vero effigiem animantis nancisci possit : sic etiam proportio, quam Orbibus planetariis praescripturae erant figurae solidae, ut inferior, & tantum corpus materiamque spectans, cedere debuit Harmoniis; quantum ejus, erat necesse ad hoc, ut stare illae juxta, motusque globorum exornare possent.*
 
 *Alterum* [#f_0334_m1]_ *Epiphonematis membrum, de Harmoniis universalibus, cognatam priori probationem habet. Nam illi potius debetur suprema veluti perfectionis manus, quod magis perficit Mundum; illi vice versa derogandum, (si derogandum alterutri); quod posteriores hic partes tenet. At magis Mundum perficit universalis Harmonia omnium, quam singulares binorum & binorum vicinorum geminae. Est enim Harmonia, quaedam unitatis ratio: magis igitur uniti sunt, si omnes simul in unam, quam si bini quique, seorsim in binas conspirent Harmonias. Quare in conflictu utrarumque, cedere debuerunt ex binis binorum Planetarum, alterutrae singulares : ut stare possent universales omnium. Potius autem Majores, divergentium motuum, cedere debuerunt ; quam Minores, convergentium. Si enim divergunt illi, spectant igitur ad Planetas non bigae propositae, sed alios vicinos ; & si convergunt hi, vergunt igitur, alterutrius Planetae motus ad reliqui motum, permutatim: ut in biga Jovis & Martis, illius aphelius ad Saturnum, hujus perihelius ad Tellurem vergit ; at illius perihelius vergit ad Martem, hujus aphelius ad Iovem. Horum igitur Harmonia Iovi & Marti magis est propria; illorum, divergentium, Harmonia a Iove & Marte quodammodo est alienior. Minus autem laedebatur unionis ratio, quae binos & binos vicinos colligat ; si alienior & remotior ab iis Harmonia fermentaretur : quam si propria, quae sc. est inter vicinorum Planetarum motus magis vicinos. Neque tamen valde magna fuit haec fermentatio : Inventa enim est ratio, qua & starent Harmoniae universales omnium Planetarum, eaeque distinctorum duorum generum, & cum aliqua tensionis latitudine, quae saltem Comma aequaret ; & singulares etiam binorum vicinorum binae assererentur, Convergentium quidem motuum in quatuor bigis, perfectae ; apheliorum in una, periheliorum in duabus, itidem perfectae; divergentium vero in quatuor bigis, infra discrepantiam unius Diesios, intervalli minimi, quantum humana vox in cantu figurato fere perpetuo peccat; in unica vero Iovis & Martis, inter Diesin & Semitonium. Apparet igitur hanc mutuam cessionem undiquaque esse valde bonam.*
-
-.. folio:: harmonices_mundi:0335
-   :page: p. 243
 
 Hactenus igitur de Dei Creatoris opere nobis ἐπιπεφωνήσθω. Restat nunc, ut vel tandem oculis & manibus de tabula demonstrationum ablatis, inque coelum sublatis, Patrem luminum devotus & supplex comprecer: O qui lumine Naturae desiderium in nobis promoves luminis Gratiae, ut per id transferas nos in lumen Gloriae; gratias ago tibi Creator Domine, quia delectasti me in factura tua, & in operibus manuum tuarum exultavi : En nunc opus consummavi professionis meae, tantis usus ingenii viribus, quantas mihi dedisti ; manifestavi gloriam operum tuorum hominibus, istas demonstrationes lecturis, quantum de illius infinitate capere potuerunt angustiae Mentis meae; promptus mihi fuit animus ad emendatissime philosophandum: si quid indignum tuis consiliis prolatum a me, vermiculo, in volutabro pescatorum [#f_0335_n1]_ nato & innutrito, quod scire velis homines: id quoque inspires, ut emendem: si tuorum operum admirabili pulchritudine in temeritatem prolectus sum, aut si gloriam propriam apud homines amavi, dum progredior in opere tuae gloriae destinato ; mitis & misericors condona : denique ut demonstrationes istae tuae gloriae & Animarum saluti cedant, nec ei ullatenus obsint, propitius efficere digneris.
 

@@ -3,21 +3,16 @@
 :canonical_id: I.Prop. XXXIX
 :order: 40
 :folio: harmonices_mundi:0043
+:folios: harmonices_mundi:0043, harmonices_mundi:0044, harmonices_mundi:0045
 
 .. _hm-liber-i-prop_39-la:
 
 Propositio XXXIX — De Dodecagono & Stella Dodecagonica
 ======================================================
 
-.. folio:: harmonices_mundi:0043
-   :page: p. 25
-
 .. rst-class:: latin-source
 
 Latera Dodecagoni & Stellae cognominis seu subtensae quinque duodecimis partibus circuli Geometrice describi possunt, & inscripta eidem circulo, scibilia sunt, singula gradu octavo nobilioris cognitionis, juncta gradu quinto; Planum vero Dodecagoni est Effabile.
-
-.. folio:: harmonices_mundi:0044
-   :page: p. 26
 
 *Dodecagonus esto BMHLCKGQDPFN, stella Dodecagonica BKFLDMGNCPHQB.*
 
@@ -32,6 +27,3 @@ Componitur etiam PH binominis, ex PR latere quadrati, & RH latere Dodecagoni: at
 Cumque HO, LP sint Effabiles longitudine, rectangulum sub iis, id est sub LH, HP erit Effabile, & summa quadratorum LH, HP est itidem Effabilis, aequalis quippe quadrato ipsius LP. Ergo hoc nomine, junctae LH, HP, sunt in gradu scientiae quinto. Nec quicquam novi faciunt junctae, nec rursum Binominem vel Apotomen: addita enim LH ad HP, facit Effabilem potentia sola, sc. cujus quadratum est sesquialterum quadrati LP: ablata vero LH, vel HR ab HP, constituit rursum Effabilem potentia, PR, latus quadrati: cujus quadratum est dimidium quadrati LP.
 
 Cumque Area Dodecagoni constet Triangulis 12, qualium est unum LAC, in rectangulo vero LHPD Effabili contineantur eorum quatuor, id est Triens Areae totius; ergo & tota area Effabilis est, quantam scilicet creat ducta HO in LP ter; Est igitur Area Dodrans de quadrato diametri, seu Medium Arithmeticum inter Tetragonum circulo circumscriptum, & Tetragonum eidem inscriptum; sicut Area Octanguli est inter eos Medium Geometricum.
-
-.. folio:: harmonices_mundi:0045
-   :page: p. 27

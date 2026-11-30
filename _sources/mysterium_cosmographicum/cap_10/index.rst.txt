@@ -2,6 +2,7 @@
 :canonical_id: Cap. X
 :order: 11
 :folio: mysterium_cosmographicum:0045
+:folios: mysterium_cosmographicum:0045, mysterium_cosmographicum:0046
 
 .. _mc-cap_10-en:
 .. _mc-cap_10:
@@ -9,17 +10,11 @@
 Chapter X: Origin of the Noble Sexagesimal Numbers
 ==================================================
 
-.. folio:: mysterium_cosmographicum:0045
-   :page: p. 35
-
 It is endless to pursue every detail; nor would an Astrologer reflect further on these things without fruit. Let us look now at the Arithmetic of Astronomers, and the sacred numbers, 6, 12, 60. Thus, with the exception of the fourth part and the sixth part—namely, 15 and 10—all the aliquot parts of sixty are found in these five bodies. Conversely, with the exception of the plane angles of the Octahedron and cube, each of which has 24, all the other things that are counted are aliquot parts of sixty: so that I think scarcely to any number could any natural thing be assigned, even by Pythagoras, which is more peculiarly its own than this number is to the said five bodies.
 
 One Cube, One pyramid, One Dodecahedron, One Icosahedron, One Octahedron—each one solitary without a like.
 
 Two secondary bodies; Two orders of bodies; Twofold pairs ever like to one another; Two such likenesses.
-
-.. folio:: mysterium_cosmographicum:0046
-   :page: p. 36
 
 Three angles of the bases in the pyramid, Icosahedron, and Octahedron, because their bases are three-sided. Three primary bodies. Three differences of angles.
 

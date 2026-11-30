@@ -3,14 +3,12 @@
 :canonical_id: Prop. XXVI
 :order: 15
 :folio: harmonices_mundi:0084
+:folios: harmonices_mundi:0084, harmonices_mundi:0081
 
 .. _hm-liber-ii-prop_26-la:
 
 Propositio XXVI: Duo Corpora Regularia Stellata
 ===============================================
-
-.. folio:: harmonices_mundi:0084
-   :page: p. 60
 
 .. rst-class:: latin-source
 
@@ -24,18 +22,12 @@ Addi possunt congruentiis perfectissimis regularibus, duae etiam aliae congruent
 
 *Perfectissimae dicuntur congruentiae, illae solidae, hae semisolidae, quia ipsis competit VI, definitio hujus lib. quoad soliditatem: planitiebus vero ipsis competit definitio figurae perfectae, quae est libro I. secunda, sunt sc. secundario perfectae. Nec absurde dicimus, semisolidam perfectissimam, quia innuimus inchoari aliquid, cui non IX vel X sed cui VI Def. competeret si perfici posset.*
 
-.. folio:: harmonices_mundi:0081
-   :page: Tab. Mm–Xx (ad p. 54v)
-
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g2.png
       :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Duo corpora regularia stellata (Ss, Tt) et duae congruentiae semisolidae
       :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Corpora stellata regularia ex duodecim stellis Pentagonicis (Ss, Tt) et congruentiae semisolidae ex stellis Octangula et Decangula (infra).
-
-   .. picture:: 0081.g2.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora stellata Ss et Tt (Lincii 1619, fol. 0081)
-      :caption: Vectorisatio calibrata (0081.g2.svg): Dodecaedron Stellatum Minus (Ss), Dodecaedron Stellatum Maius (Tt), et figurae semisolidae auriculatae (fol. 0081).
+      :class: archival-plate
 
 | **TABULA AENEA IV (pars inferior sinistra): Ss, Tt**
 | *Ss.* Dodecahedron stellatum aculeatum (12 angulorum quinquelinearium) et infra figura semisolida auriculata ex stellis Octangulis (Prop. XXVI).

@@ -2,6 +2,7 @@
 :canonical_id: I.Prop. XXXVIII
 :order: 39
 :folio: harmonices_mundi:0042
+:folios: harmonices_mundi:0042, harmonices_mundi:0043
 
 .. _hm-liber-i-prop_38-en:
 .. _hm-liber-i-prop_38:
@@ -9,13 +10,7 @@
 Proposition XXXVIII: The Equilateral Triangle and Regular Hexagon
 =================================================================
 
-.. folio:: harmonices_mundi:0042
-   :page: p. 24
-
 **The sides of a Triangle and of a Hexagon have a geometric construction from the angles of the figures; and when inscribed in a circle they are knowable—the former in the third degree, the latter in the second degree—while the planes, or areas, of the figures are Mesae, standing in double proportion to one another.**
-
-.. folio:: harmonices_mundi:0043
-   :page: p. 25
 
 The construction of a Triangle outside the circle is exceedingly easy by Euclid I.1. Its inscription in a circle is most expeditious (to pass over other methods) by means of the Hexagonal side, since half of six is three; and the description and inscription of a Hexagon are in Euclid Book IV, Proposition 15. Yet we must show how the quantity of the side follows from the ratios of the angles.
 

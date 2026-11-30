@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XXVI
 :order: 27
 :folio: harmonices_mundi:0033
+:folios: harmonices_mundi:0033, harmonices_mundi:0034
 
 .. _hm-liber-i-def_26-la:
 
 Definitio XXVI & Comparatio — Sectio Proportionalis seu Divina
 ==============================================================
-
-.. folio:: harmonices_mundi:0033
-   :page: p. 15
 
 .. rst-class:: latin-source
 
@@ -23,9 +21,6 @@ Quemadmodum enim in quarto gradu defin. XV. duae rectae communi opera planum for
 Illic rectae formantes, quadrata habebant commensurabilia quadrato Rectae propositae: hic docet Euclides, Prop. 30. libri Sexti, & sumere quadratum, propositae quadrato commensurabile; sc. sesquintuplum ejus, & ab hujus quadrati latere auferre semissem propositae, ut restet pars in proposita statuenda, qua parte de proposita ablata, relinquebatur pars altera requisita; (vel ad totam addita fiebat etiam tertia requisita). Et tot nominibus partes hae videntur accensendae gradui quarto:
 
 In hoc vero puncto nobilior ipsa Mese redditur linea, quamcunque occupaverit ista proportio: quod Mese longiori cathena, ex quatuor articulis composita, dependet ab Effabili proposita: hujus vero partes nituntur proportione sua, quam habent immediate ad ipsam Effabilem propositam. Eoque fit ut Mesôn possint esse multae, eodem omnes gradu distantes ab Effabili; pars vero major in hac proportione ipsius Effabilis una sola sit, & omnino cujusque lineae post Effabilem, una singularis. Quo nomine aequiparatur ejus demonstratio primo quodammodo gradui.
-
-.. folio:: harmonices_mundi:0034
-   :page: p. 16
 
 Quando igitur proposita Recta jubetur esse tota, ejusque duae tales partes quaeruntur, tunc haec Geometris dicitur sectio secundum Extrema & Medium. Nimirum hoc sibi vult Nomen, quod cum alias vulgaris sectio totius in partes duas, non respiciat proportionem, aut si ad totam aliqua comparetur in ea proportione, in qua est minor pars ad majorem, tunc fiant quatuor termini, duo extremi & duo Medii: hic contra fiant tantum tres termini, tota quidem & pars minor, duo extremi; pars vero major, medius terminus unicus.
 

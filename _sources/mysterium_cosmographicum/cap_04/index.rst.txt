@@ -2,15 +2,13 @@
 :canonical_id: Cap. IV
 :order: 5
 :folio: mysterium_cosmographicum:0037
+:folios: mysterium_cosmographicum:0037, mysterium_cosmographicum:0038
 
 .. _mc-cap_04-en:
 .. _mc-cap_04:
 
 Chapter IV: Why Three Solids Surround Earth and Two Lie Within
 ==============================================================
-
-.. folio:: mysterium_cosmographicum:0037
-   :page: p. 27
 
 *Why do three bodies surround the Earth, while the remaining two clothe it within?*
 
@@ -19,9 +17,6 @@ Therefore I think that the Earth, which was to bear and nourish the genuine imag
 
 To obtain this, God counted the Sun among the remaining five Stars, even though it differed from them in its whole genus.
 And this seems all the more fitting because, since the Sun above was the image of God the Father, it is credible that by this association with the remaining Stars it was meant to furnish to the coming settler proofs of *philanthropia* and *anthropopatheia*, which God was to exercise toward human beings, stooping even to household familiarity. For in the Old Testament He frequently entered into the number of men, and willed to be called Abraham's friend: just as we see the Sun enter into the number of moving bodies. Now since the Sun was encircled by the Earth, on the suppositions just stated, that order of solids necessarily had to be enclosed within the Earth which embraces at least two:
-
-.. folio:: mysterium_cosmographicum:0038
-   :page: p. 28
 
 namely, so that the two moving bodies together with the immobile Sun might make up the same ternary number that stands among those excluded from the orb of the Earth. Thus, then, with the Moon especially circling about the Earth, the supreme Creator placed our dwelling-place in the midst of seven Planets. For if the order of the remaining three had been added to the Sun, there would have been four Stars inside the Earth with the Sun, and only two outside; and since such a disorder (*ataxia*) of number lacks reason, it was passed over by the Creator.
 Likewise, since to contain belongs to the more perfect, as action, and to be contained to the less perfect, as passion, and the primary bodies are more perfect than the rest, it was fitting that the order of three should contain the Earth, while the remaining ones should be contained within the circuit of the terrestrial orb.

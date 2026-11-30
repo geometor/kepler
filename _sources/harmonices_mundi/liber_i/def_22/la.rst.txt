@@ -3,14 +3,12 @@
 :canonical_id: I.Def. XXII
 :order: 23
 :folio: harmonices_mundi:0031
+:folios: harmonices_mundi:0031
 
 .. _hm-liber-i-def_22-la:
 
 Definitio XXII — Binominis, Apotome, Bimediales & Meses Apotomae
 ================================================================
-
-.. folio:: harmonices_mundi:0031
-   :page: p. 13
 
 .. rst-class:: latin-source
 

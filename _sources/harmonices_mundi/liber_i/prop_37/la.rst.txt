@@ -3,14 +3,12 @@
 :canonical_id: I.Prop. XXXVII
 :order: 38
 :folio: harmonices_mundi:0042
+:folios: harmonices_mundi:0042
 
 .. _hm-liber-i-prop_37-la:
 
 Propositio XXXVII — De Hekkaedecagono & Figuris Duplicatis
 ==========================================================
-
-.. folio:: harmonices_mundi:0042
-   :page: p. 24
 
 .. rst-class:: latin-source
 

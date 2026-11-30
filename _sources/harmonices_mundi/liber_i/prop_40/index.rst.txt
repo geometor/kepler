@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XL
 :order: 41
 :folio: harmonices_mundi:0045
+:folios: harmonices_mundi:0045
 
 .. _hm-liber-i-prop_40-en:
 .. _hm-liber-i-prop_40:
 
 Proposition XL: The Regular 24-Gon and Higher Ternary Doublings
 ===============================================================
-
-.. folio:: harmonices_mundi:0045
-   :page: p. 27
 
 **The Regular Figure of twenty-four sides, and all those descending from it by continually doubling the number of sides, indeed possess Geometric inscriptions, yet the knowledge of their sides wanders farther off into degrees remoter than those previously laid down—as do also the sides of its stars, namely the chords subtending 5, 7, and 11 twenty-fourths.**
 

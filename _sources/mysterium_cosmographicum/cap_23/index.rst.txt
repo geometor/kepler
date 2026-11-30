@@ -2,15 +2,13 @@
 :canonical_id: Cap. XXIII
 :order: 24
 :folio: mysterium_cosmographicum:0092
+:folios: mysterium_cosmographicum:0092, mysterium_cosmographicum:0093, mysterium_cosmographicum:0094, mysterium_cosmographicum:0095
 
 .. _mc-cap_23-en:
 .. _mc-cap_23:
 
 Chapter XXIII: Astronomical Beginning & End of the World
 ========================================================
-
-.. folio:: mysterium_cosmographicum:0092
-   :page: p. 80
 
 *On the astronomical beginning and end of the world, and the Platonic Year.*
 
@@ -49,9 +47,6 @@ which is the sixth hour of the evening in India, the Prutenic calculation exhibi
 
 Hold back or advance the motions of ♂, ♀, and ☊ a little, and they will come into kindred places, and perhaps ☊ into 0° ♎ beside ☽. :person:`Scaliger <scaliger>` wrongly insists on a New Moon; for the Moon, founded to rule the night, surely shone on the first night. 
 Calculation supplies no more probable beginning over many years past and to come. Yet if we follow reasons, we ought to seek this beginning while ☉ stands in ♎, namely with this face of the heavens,
-
-.. folio:: mysterium_cosmographicum:0093
-   :page: p. 81
 
 .. list-table::
    :widths: 15 15 15
@@ -92,12 +87,7 @@ Thus the Earth will also stand middle among the stars to the eye, just as its or
 Mean motions must be taken, for at the beginning of the course it is fitting that these are true, namely from the apsides. This palm is set in the midst; whoever wins it or its like, whether from calculation or from the restoration of Astronomy, he alone shall have Phyllis. So much for the beginning.
 
 From one postulate I shall prove that no end to motion is established with reason, and that there will be no Platonic year. For let it be granted that eccentricity is in rational proportion with the orb; then the radii of the orbs will be mutually irrational, 
-since they stand as those inscribed in and circumscribed about the solids, which are irrational because they follow from the ratio of the diagonal in a square, and of division in extreme and
-
-.. folio:: mysterium_cosmographicum:0094
-   :page: p. 82
-
-mean ratio, which are two examples of irrationals in Geometry. 
+since they stand as those inscribed in and circumscribed about the solids, which are irrational because they follow from the ratio of the diagonal in a square, and of division in extreme and mean ratio, which are two examples of irrationals in Geometry. 
 Now the motions are in proportion with the radii; therefore the motions are mutually irrational, and thus they will never return to the same beginning, even should they endure for infinite ages: for never, not even in an infinite division of time, would a common measure occur, by whose repeated 
 multiples a single bound of all motions and the mark of the Platonic year might be set. And now at last I delight to cry out with divine :person:`Copernicus <copernicus>`: *So great indeed is this divine fabric of the Best and Greatest*: and with Pliny: 
 *Sacred is (the world), immense, whole in whole, nay rather itself the whole, finite and like the infinite.*
@@ -120,9 +110,6 @@ Wherefore with a pure mind and grateful heart sing with me the following Hymn to
 | How with five rules you marked off the starry orbs,
 | Within which the middle Steward of Light and Soul
 | By what law he governs the reins of the eternal course,
-
-.. folio:: mysterium_cosmographicum:0095
-   :page: p. 83
 
 | What varied turns the Moon takes, what labors,
 | How many countless stars you scattered through the immense plain.

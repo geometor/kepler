@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XXIV
 :order: 13
 :folio: harmonices_mundi:0073
+:folios: harmonices_mundi:0073
 
 .. _hm-liber-ii-prop_24-la:
 
 Propositio XXIV — Tres Anguli Trium Specierum Cum Una Imparilatera
 ==================================================================
-
-.. folio:: harmonices_mundi:0073
-   :page: p. 57
 
 .. rst-class:: latin-source
 

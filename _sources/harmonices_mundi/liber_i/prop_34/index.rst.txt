@@ -2,15 +2,13 @@
 :canonical_id: I.Prop. XXXIV
 :order: 35
 :folio: harmonices_mundi:0040
+:folios: harmonices_mundi:0040
 
 .. _hm-liber-i-prop_34-en:
 .. _hm-liber-i-prop_34:
 
 Proposition XXXIV: Bisection of the Circle by Its Diameter
 ==========================================================
-
-.. folio:: harmonices_mundi:0040
-   :page: p. 22
 
 **A Circle is cut into two equal parts by Geometric construction; and the line bisecting it is known with knowledge of the first degree, for it is the Diameter itself.**
 

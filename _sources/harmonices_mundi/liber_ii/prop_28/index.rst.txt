@@ -2,6 +2,7 @@
 :canonical_id: Prop. XXVIII
 :order: 17
 :folio: harmonices_mundi:0085
+:folios: harmonices_mundi:0085, harmonices_mundi:0086, harmonices_mundi:0087, harmonices_mundi:0088, harmonices_mundi:0089
 
 .. _hm-liber-ii-prop_28-en:
 .. _hm-liber-ii-prop_28:
@@ -9,15 +10,9 @@
 Proposition XXVIII: The Thirteen Species of Archimedean Solids
 ==============================================================
 
-.. folio:: harmonices_mundi:0085
-   :page: p. 61
-
 **Proposition XXVIII.**
 
 *Of perfect solid congruences of the lower degree there are thirteen species, from which arise the thirteen :term:`Archimedean Bodies <archimedean-solids>`.*
-
-.. folio:: harmonices_mundi:0086
-   :page: p. 62
 
 For since diverse figures are mingled in this degree, by Proposition XXI figures of either two or three species will be mingled. Now if of two, then among them either there are triangles or there are not.
 
@@ -40,13 +35,7 @@ In these three, therefore, squares stand beside triangles: it follows that we al
    .. picture:: 0086.g1.png
       :alt: Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)
       :caption: Archival scan (Linz 1619, Lib. II, p. 62, fol. 0086): Archimedean solids Nos. 8–13.
-
-   .. picture:: 0086.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)
-      :caption: Calibrated vectorization (0086.g1.svg): Archival scan (Linz 1619, Lib. II, p. 62, fol. 0086): Archimedean solids Nos. 8–13.
-
-.. folio:: harmonices_mundi:0087
-   :page: p. 63
+      :class: archival-plate
 
 If you associate three plane triangles with one pentagon, what happened above occurs, that only two pentagons enter the solid; and if two triangles with one pentagon, only one pentagon enters the solid: and in the former case there arises a middle belt or column, in the latter a pyramid—parts of an Icosahedron—nor are the solid angles here of the same species, because one is surrounded, as in the Icosahedron, by five triangles. And we have done with a single pentagon.
 
@@ -63,9 +52,6 @@ One triangle with three pentagons makes more than four right angles, while with 
 8. With two decagons, a body is formed in which twenty triangles and twelve decagons are congruent into one thirty-two-faced figure, which I call the **Truncated Dodecahedron**. It is marked among the following figures as Number 3. With two dodecagons a plane is filled, nor does a solid angle arise, and much less with larger figures. And we have done altogether with triangles, in a duality of species at least.
 
 9. Since therefore among two species of planes there are no longer any triangles, the smallest figure henceforth will be the square. Now three squares with one angle of a larger plane exceed four right angles; and two squares with one of a larger are not tolerated, because of Definition IX, since only two faces of the larger species of figure would be received into the solid. One square therefore with two pentagons is rejected by Proposition XXIII; with two hexagons it meets, and six squares are congruent with eight hexagons into one fourteen-faced figure, which I call the **Truncated Octahedron**, depicted as Number 5 of the following diagram. One square with two heptagons and other
-
-.. folio:: harmonices_mundi:0088
-   :page: p. 64
 
 odd-sided figures is rejected by Proposition XXIII; with two octagons it fills a plane place; with larger figures it even exceeds four right angles, nor does it rise to form a solid angle. Thus we have done with the square, when there ought to be only two species of planes.
 
@@ -88,13 +74,7 @@ One triangle, one square, and two pentagons exceed four right angles; and much m
    .. picture:: 0088.g1.png
       :alt: Archival 1619 folding copperplate illustrating all thirteen Archimedean semi-regular solids numbered 1 through 13
       :caption: Archival scan (Linz 1619, Lib. II, p. 64, fol. 0088): Truncated Archimedean solids Nos. 1–7.
-
-   .. picture:: 0088.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 folding copperplate illustrating all thirteen Archimedean semi-regular solids numbered 1 through 13
-      :caption: Calibrated vectorization (0088.g1.svg): Archival scan (Linz 1619, Lib. II, p. 64, fol. 0088): Truncated Archimedean solids Nos. 1–7.
-
-.. folio:: harmonices_mundi:0089
-   :page: p. 65
+      :class: archival-plate
 
 and one pentagon, or any other in place of this, are rejected by Proposition XXIV, because the triangle is an odd-sided figure.
 

@@ -3,14 +3,12 @@
 :canonical_id: II.Cons. XXX
 :order: 19
 :folio: harmonices_mundi:0090
+:folios: harmonices_mundi:0090
 
 .. _hm-liber-ii-consectarium_30-la:
 
 Consectarium XXX — Discrimen inter Demonstrationem & Congruentiam (Finis Libri II)
 ==================================================================================
-
-.. folio:: harmonices_mundi:0090
-   :page: p. 66
 
 .. rst-class:: latin-source
 

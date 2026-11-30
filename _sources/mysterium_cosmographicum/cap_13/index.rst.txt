@@ -2,15 +2,13 @@
 :canonical_id: Cap. XIII
 :order: 14
 :folio: mysterium_cosmographicum:0054
+:folios: mysterium_cosmographicum:0054, mysterium_cosmographicum:0055, mysterium_cosmographicum:0056, mysterium_cosmographicum:0057
 
 .. _mc-cap_13-en:
 .. _mc-cap_13:
 
 Chapter XIII: On Computing the Orbs Inscribed in and Circumscribed about the Bodies
 ===================================================================================
-
-.. folio:: mysterium_cosmographicum:0054
-   :page: p. 44
 
 Hitherto nothing has been said except certain agreeing signs and plausible indications (*eikota*) of our proposed Theorem. Let us now pass to the astronomical distances (*apostemata*) of the orbs and geometrical demonstrations: unless these agree, we shall undoubtedly have wasted all our preceding labor. First of all, let us see in what proportion the orbs inscribed in each of these five regular bodies stand to those circumscribed about them.
 
@@ -22,16 +20,9 @@ Since this is so, it is easy to see that the square of the radius by which a cir
 
 .. container:: kepler-plate-pair
 
-   .. picture:: 0054.g1.png
-      :alt: Archival 1596 woodcut of the insphere radius right triangle HIO (p. 44)
-      :caption: Archival scan (Tübingen 1596, p. 44, fol. 0054): General insphere right triangle HIO.
-
    .. picture:: 0054.g1.svg
       :alt: Calibrated interactive vectorization of the insphere radius right triangle HO^2 = HI^2 + IO^2
       :caption: Calibrated vectorization: Sphere diameter O–L, circumradius HO, face radius HI, and insphere radius OI.
-
-.. folio:: mysterium_cosmographicum:0055
-   :page: p. 45
 
 Hence it appears that, in order to obtain ``IO`` in all the figures, we must first seek ``HI``, the radius of the base. But the radius ``HI`` is obtained once we know the side of the figure around whose base it circumscribes a circle. Hence again, in order to obtain the radius of the base, we must first seek the side of each figure.
 
@@ -39,12 +30,7 @@ Taking, then, the radius of any circumscribed orb as the quantity of the *sinus 
 
 Therefore, the squares of the whole radius ``AC`` and of this greater segment ``AD``, added together, make the square of the pentagonal side ``EF`` in that circle, by XIII.10. And since this lies between two angles of the Icosahedron, it will certainly be the side of the Icosahedron, by XIII.11 and XIII.16.
 
-We have the sides of all the figures in proportion to the axis of the circumscribed orb. It follows that we investigate the radii of the circles circumscribed about the bases from the now known sides—which anyone will most easily accomplish with the help of a table of sines, if he considers that ultra-refined numbers are not needed here. Yet if anyone prefers to work more artfully, I shall set down for him the foundations of the matter from Euclid. Since, then, there are at most three shapes of bases—triangular, quadrangular, and pentagonal—in the triangular ones, the side ``GH`` has a square equal to three times
-
-.. folio:: mysterium_cosmographicum:0056
-   :page: p. 46
-
-the square of the sought radius ``HI``, by XIII.12, often cited. In a square, the side ``GH`` has a square equal to twice that of the sought radius. Finally, in a pentagon, the combined squares of the side ``GH`` and of the chord ``KH`` subtending two sides (being given lines) equal five times the square of the sought radius ``HI``, by XIV.4 according to Campanus. Thus we have the radii of the circles in the bases in the same proportion as the sides.
+We have the sides of all the figures in proportion to the axis of the circumscribed orb. It follows that we investigate the radii of the circles circumscribed about the bases from the now known sides—which anyone will most easily accomplish with the help of a table of sines, if he considers that ultra-refined numbers are not needed here. Yet if anyone prefers to work more artfully, I shall set down for him the foundations of the matter from Euclid. Since, then, there are at most three shapes of bases—triangular, quadrangular, and pentagonal—in the triangular ones, the side ``GH`` has a square equal to three times the square of the sought radius ``HI``, by XIII.12, often cited. In a square, the side ``GH`` has a square equal to twice that of the sought radius. Finally, in a pentagon, the combined squares of the side ``GH`` and of the chord ``KH`` subtending two sides (being given lines) equal five times the square of the sought radius ``HI``, by XIV.4 according to Campanus. Thus we have the radii of the circles in the bases in the same proportion as the sides.
 
 Subtracting, then, the squares of these radii from the square of the *sinus totus*, which is the measure of the semidiameter or radius in the circumscribed orb, there will remain, as was proved above, the squares of the radii we seek—namely, of the inscribed orbs. Yet, as I have said, you will use sines more conveniently and easily.
 
@@ -52,20 +38,11 @@ Nor, however, should certain other shortcuts be passed over here, lest we labor 
 
 Secondly, in the Cube, since the side itself is the altitude of the figure, half the side will be half the altitude—namely, the line connecting the centers of the figure and of the base. There is therefore no need to search for the radius in the base.
 
-Thirdly, an Octahedron and a Pyramid of equal sides have the same altitude; hence the greater the side of the Pyramid, the taller the figure itself. Likewise, an Octahedron and a Pyramid of sides twice as great have the same inscribed orb. For if a Pyramid is cut through the midpoints of its edges, it collapses into four Pyramids and one Octahedron of half the edge-length. And since the Pyramid has four faces, the smaller pyramid cut away takes the face-center away from none of them, inasmuch as the center lies far below the section; thus there remains in the Octahedron the inscribed orb from the
-
-.. folio:: mysterium_cosmographicum:0057
-   :page: p. 47
-
-cut Pyramid, touching at once the four old face-centers and—by the definition of a regular body—the four new ones added by the section. Whether, then, we first have the inscribed orb of the Pyramid, or of the Octahedron, or of the Cube, we shall most easily obtain the measure of the other inscribed orb by the proportion of the sides.
+Thirdly, an Octahedron and a Pyramid of equal sides have the same altitude; hence the greater the side of the Pyramid, the taller the figure itself. Likewise, an Octahedron and a Pyramid of sides twice as great have the same inscribed orb. For if a Pyramid is cut through the midpoints of its edges, it collapses into four Pyramids and one Octahedron of half the edge-length. And since the Pyramid has four faces, the smaller pyramid cut away takes the face-center away from none of them, inasmuch as the center lies far below the section; thus there remains in the Octahedron the inscribed orb from the cut Pyramid, touching at once the four old face-centers and—by the definition of a regular body—the four new ones added by the section. Whether, then, we first have the inscribed orb of the Pyramid, or of the Octahedron, or of the Cube, we shall most easily obtain the measure of the other inscribed orb by the proportion of the sides.
 
 To these add what Candalla and others have already demonstrated concerning the bodies: that the square of the diameter ``NM`` in the sphere circumscribed about a Tetrahedron is :math:`4\frac{1}{2}` times the square of the radius ``HI`` in the base of the Tetrahedron, by Corollary 1 to XIII.13; that there also the altitude or perpendicular ``NI`` of the body is two thirds of the diameter ``NM``, and the square of that ``NI`` is two thirds of the square of the side ``GH``; and that the radius ``OI`` of the orb inscribed in the Pyramid is one fourth of the perpendicular ``NI`` itself, one third of the circumscribed radius ``NO``, or one sixth of the diameter ``NM``, by Corollary 3 to XIII.13 according to Candalla.
 
 .. container:: kepler-plate-pair
-
-   .. picture:: 0057.g1.png
-      :alt: Archival 1596 woodcut of the Tetrahedron altitude and 1:3 sphere ratio proof (p. 47)
-      :caption: Archival scan (Tübingen 1596, p. 47, fol. 0057): Tetrahedron altitude N-O-I-M and 1:3 ratio.
 
    .. picture:: 0057.g1.svg
       :alt: Calibrated interactive vectorization of the Tetrahedron sphere-ratio proof N-G-O-I-H-M

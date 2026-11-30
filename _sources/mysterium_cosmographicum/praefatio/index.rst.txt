@@ -2,6 +2,7 @@
 :canonical_id: Praefatio
 :order: 1
 :folio: mysterium_cosmographicum:0013
+:folios: mysterium_cosmographicum:0013, mysterium_cosmographicum:0014, mysterium_cosmographicum:0015, mysterium_cosmographicum:0016, mysterium_cosmographicum:0017
 
 .. _unit-1-mysterium-cosmographicum-en:
 .. _mc-praefatio-en:
@@ -10,17 +11,11 @@
 Preface to the Reader
 =====================
 
-.. folio:: mysterium_cosmographicum:0013
-   :page: p. 6
-
 It is my purpose, Reader, to demonstrate in this little book that the Most Good and Great Creator, in creating this mobile World and arranging the heavens, looked to those five regular bodies celebrated from :person:`Pythagoras <pythagoras>` and :person:`Plato <plato>` down to our own time, and adapted to their nature the number of the heavens, their proportions, and the law of their motions. Yet before I let you come to the matter itself, I shall discuss with you both the occasion of this little book and the reason for my undertaking—things which I have judged to pertain both to your understanding and to my own reputation.
 
 When I was studying six years ago at Tübingen under that most distinguished man, Master :person:`Michael Mästlin <maestlin>`, disturbed by the many inconveniences of the received opinion about the world, I took such delight in :person:`Copernicus <copernicus>`—of whom he made frequent mention in his lectures—that I not only repeatedly defended his views in the physical disputations of the candidates, but even composed an exact disputation on the first motion, showing that it arises from the rotation of the Earth. Already I was on the point of attributing the solar motion also to the Earth—as Copernicus did by mathematical arguments, so I by physical or, if you prefer, metaphysical reasons. To that end, partly from Mästlin's own lips and partly by my own efforts, I gradually collected the advantages Copernicus holds in mathematics over :person:`Ptolemy <ptolemy>`—a labor from which :person:`Joachim Rheticus <rheticus>`, who briefly and clearly treated each point in his *First Narration*, could easily have freed me. Meanwhile, as I rolled that stone, though only as a side pursuit alongside theology, it conveniently befell that I came to Graz and succeeded Georg Stadius of pious memory, where the duties of my office bound me more closely to these studies. There, in explaining the principles of astronomy, all the things I had formerly heard from Mästlin or worked out myself proved of great service to me. And as rumor in Virgil *thrives by movement and gathers strength as it goes*, so with me diligent thought upon these things became the cause of further thought; until at length in the year 1595, wishing to spend my leisure from lectures well and in keeping with my office, I threw myself into this subject with the whole force of my mind.
 
 Three things in particular there were whose causes—why they were thus and not otherwise—I persistently sought: the Number, the Magnitude, and the Motion of the Orbs. What emboldened me to dare this was that fair harmony of the stationary parts—the Sun, the fixed stars, and the intervening space—with God the Father, the Son, and the Holy Spirit, a likeness which I shall pursue more fully in my *Cosmography*. Since the stationary parts stood thus, I did not doubt that the mobile parts too would yield themselves. At first I attacked the matter with numbers, and considered whether one orb had double, triple, quadruple, or whatever other ratio to another, and how far each departed from each in Copernicus. I wasted much time in that toil, as in a game, since no equality appeared either of the ratios themselves or of their differences; nor did I reap any fruit from it save that I engraved the distances themselves, as handed down by Copernicus, deeply into my memory—and that this recounting of my varied attempts may toss your assent anxiously to and fro, Reader, as upon sea waves, so that, wearied by them, you may at last betake yourself all the more gladly to the causes set forth in this little book, as into a safe harbor.
-
-.. folio:: mysterium_cosmographicum:0014
-   :page: p. 7
 
 Yet I was continually consoled and lifted to better hope, both by other reasons that will follow below, and especially because motion always seemed to follow closely behind distance, and wherever there was a great gap between the orbs, there was also one between the motions. Now if (I reflected) God fitted the motions to the orbs according to the measure of the distances, surely He also fitted the distances themselves to the measure of some definite thing.
 
@@ -28,18 +23,11 @@ Since, then, I did not succeed by this path, I tried an approach by another road
 
 .. container:: kepler-plate-pair
 
-   .. picture:: 0014.g1.png
-      :alt: Archival 1596 woodcut of Kepler's sine-quadrant planetary distance hypothesis (p. 7, fol. 0014)
-      :caption: Editio princeps (Tübingen 1596, p. 7, fol. 0014): Planetary sine-quadrant diagram ACBD with chords E–K.
-
    .. picture:: 0014.g1.svg
       :alt: Calibrated interactive vectorization of Kepler's sine-quadrant diagram ACBD (p. 7, fol. 0014)
       :caption: Calibrated vectorization (0014.g1.svg): Square ACBD with quadrant arc (B, C) and planetary chords E–K.
 
 Again I explored in another manner whether, in one and the same quadrant, the distance of any planet might be the remainder of a sine, and its motion the remainder of the sine of its complement. Let a square ``A B`` be conceived, described upon ``A C``, the semidiameter of the entire universe. From the corner ``B``, opposite the Sun or Center of the World ``A``, let there be described with radius ``B C`` the quadrant ``C E D``.
-
-.. folio:: mysterium_cosmographicum:0015
-   :page: p. 8
 
 Then on the true radius of the world ``A C`` let the Sun, the fixed stars, and the mobile planets be marked in proportion to their distances; from those points let straight lines be raised extending to the quadrant facing the Sun. Whatever, then, is the ratio of the parallel lines, I supposed the same to be the ratio of the moving power in each planet. In the Sun the line remains infinite, because ``A D`` is tangent to the quadrant and is not cut by it; infinite, therefore, is the motive power in the Sun—namely, nothing less than motion in its purest actuality. In Mercury the infinite line is cut off at ``K``; wherefore its motion is now comparable with the rest. At the fixed stars the line is lost altogether and compressed into the bare point ``C``; hence there is no power of motion there. Such was the theorem to be examined by calculation. Whoever weighs this carefully will see that two things were lacking to me: first, that I did not know the whole sine, or magnitude of that proposed quadrant; second, that the strengths of the motions were not expressed otherwise than in the ratio of one to another. Whoever, I say, weighs these points carefully will not undeservedly doubt whether I could make any headway at all along this arduous path. Yet by unceasing labor and endless reciprocation of sines and arcs I achieved at least this much, that I understood this hypothesis could have no place.
 
@@ -47,23 +35,18 @@ Almost the entire summer was lost upon this cross. At last, by a slight occasion
 
 And the end of this fruitless endeavor was the very beginning of my last and happy one. For I reflected that along this path, if I wished to preserve order among figures, I should never reach the Sun, nor have any reason why there should be six rather than twenty or a hundred mobile orbs. And yet figures pleased me, as being quantities and a thing prior to the heavens—for quantity was created at the beginning with body, the heavens on the second day. What if (I thought), for the magnitude and ratio of the six heavens posited by Copernicus, five figures alone could be found among all the infinite rest that possessed certain peculiar properties above all others? Then the matter would turn out to my wish. Yet again I pressed onward: what have plane figures to do among solid orbs? Rather let solid bodies be approached! Behold, Reader, this discovery and the subject matter of this entire little work. For if anyone even lightly skilled in geometry be reminded in so many words, immediately there stand ready before him the five regular bodies with the ratio of their circumscribed to their inscribed spheres; immediately there comes before his eyes that Euclidean scholion to Proposition 18 of Book XIII, wherein it is demonstrated to be impossible that more regular bodies than five exist or can even be conceived.
 
-.. folio:: mysterium_cosmographicum:0016
-   :page: p. 9
-
 .. container:: kepler-plate-pair
 
    .. picture:: 0016.g1.png
       :alt: Archival 1596 woodcut of Kepler's Graz Great-Conjunction rosette diagram (p. 9, fol. 0016)
       :caption: Editio princeps (Tübingen 1596, p. 9, fol. 0016): *Diagram of the Great Conjunctions of Saturn and Jupiter, their leaps through eight signs, and their passage through all four triplicities of the Zodiac.*
+      :class: archival-plate
 
    .. picture:: 0016.g1.svg
       :alt: Calibrated interactive vectorization of Kepler's 40-chord Great-Conjunction rosette (p. 9, fol. 0016)
       :caption: Calibrated vectorization (0016.g1.svg): Forty great-conjunction chords enveloping the inner caustic circle (:g:`cCAUSTIC`).
 
 It is a thing worthy of wonder that, although I had not yet settled the prerogatives of each body in the sequence, using a conjecture by no means subtle drawn from the known distances of the planets, I hit the mark so happily in the order of the bodies that afterward, when I examined them by exact demonstrations, I could change nothing in them.
-
-.. folio:: mysterium_cosmographicum:0017
-   :page: p. 10
 
 In memory of the event, I write down for you the proposition just as it came to me, in the very words conceived at that moment: *The Earth is the circle that measures all. Circumscribe a dodecahedron around it: the circle encompassing this will be Mars. Circumscribe a tetrahedron around Mars: the circle encompassing this will be Jupiter. Circumscribe a cube around Jupiter: the circle encompassing this will be Saturn. Now inscribe an icosahedron within the Earth: the circle inscribed in it will be Venus. Inscribe an octahedron within Venus: the circle inscribed in it will be Mercury.* You have the reason for the number of the planets.
 

@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. V
 :order: 6
 :folio: harmonices_mundi:0130
+:folios: harmonices_mundi:0130, harmonices_mundi:0131, harmonices_mundi:0132
 
 .. _hm-liber-iii-cap_05-en:
 .. _hm-liber-iii-cap_05:
 
 Chapter V: Partition of Consonances into Melodic Step Intervals
 ===============================================================
-
-.. folio:: harmonices_mundi:0130
-   :page: p. 40
 
 **Chapter V.**
 
@@ -24,21 +22,13 @@ The same thing also happened with the interval between the numbers :math:`72` an
 
 It follows, therefore, that because the *sesquialteran* interval [:math:`2:3`] adds over and above one complete tone (since the difference between :math:`2:3` and :math:`3:4` was :math:`8:9`), from this very fact it is called the **Fifth** [*Quinta*], or, in imitation of the Greek pronunciation, **Diapente**—notwithstanding that the sesquialteran intervals have not actually been divided into so many concinnous intervals by our harmonic sections, and for that reason one number necessary for this full division is still lacking to us: a defect which God the Creator himself also expressed in the motions of the planets, as we shall hear in Book Five.
 
-Furthermore, because in the same way both :math:`5:8` and :math:`3:5` add to the sesquialteran
-
-.. folio:: harmonices_mundi:0131
-   :page: p. 41
-
-:math:`2:3` one of the elements already mentioned—the former the semitone :math:`15:16`, the latter the minor tone :math:`9:10`—from this they are called **Sixths** [*Sextæ*], the former major, the latter minor.
+Furthermore, because in the same way both :math:`5:8` and :math:`3:5` add to the sesquialteran :math:`2:3` one of the elements already mentioned—the former the semitone :math:`15:16`, the latter the minor tone :math:`9:10`—from this they are called **Sixths** [*Sextæ*], the former major, the latter minor.
 
 Conversely, because both :math:`4:5` and :math:`5:6` take away from the sesquitertian [:math:`3:4`] one of the elements already mentioned—the former the semitone :math:`15:16`, the latter the minor tone :math:`9:10`, as was shown in the preceding chapter—there remain to them only pairs of the concinnous elements: to the former, the major and minor tones; to the latter, the major tone and the semitone. From this some call these intervals by the Greek name *Ditones* [*Ditoni*], major and minor (or *semiditone*); and since two intervals require three terms or voices, they are therefore called **Thirds** [*Tertiæ*], major and minor. And of these intervals established by the natural divisions of the string, the rest have indeed been actually divided in this way, whereas the highest and the lowest have not yet been actually divided.
 
 And since the harmonic ratios :math:`3:5` and :math:`4:5` arise from the Pentagon, whose side is inexpressible, while :math:`5:8` and :math:`5:6` also mingle something of the Pentagon's nature, it comes about that both pairs are of a less perfect consonance; and the smaller this is, the softer and more pleasing it falls upon the ears. Now it is smaller in :math:`5:6` and :math:`5:8` because they divide the whole circle either by a more perfect figure (namely the Hexagon, whose side is expressible in length) or into parts of a continued double proportion (which is identical), namely into :math:`6` and :math:`8`. Therefore :math:`5:8` and :math:`5:6` are held as the **soft** [minor] sixth and third; whereas :math:`3:5` and :math:`4:5` are held as the **hard** [major] or sharp sixth and third, and are so named.
 
 Finally, because the interval of the double proportion, as stated above, consists of the sesquialteran and the sesquitertian—of which the former is called the Fifth and the latter the Fourth—and yet these two have in their middle one common term, which is the last of the one and the first of the other, in the same direction, in this manner:
-
-.. folio:: harmonices_mundi:0132
-   :page: p. 42
 
 +-------+--------+-------+--------+-------+--------+-------+--------+
 | First | Second | Third | Fourth | Fifth | 6      | 7     | 8      |

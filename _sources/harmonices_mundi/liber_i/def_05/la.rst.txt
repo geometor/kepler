@@ -3,14 +3,12 @@
 :canonical_id: I.Def. V
 :order: 6
 :folio: harmonices_mundi:0025
+:folios: harmonices_mundi:0025
 
 .. _hm-liber-i-def_05-la:
 
 Definitio V — Describere Figuram
 ================================
-
-.. folio:: harmonices_mundi:0025
-   :page: p. 7
 
 .. rst-class:: latin-source
 

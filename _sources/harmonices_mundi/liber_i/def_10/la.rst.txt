@@ -3,14 +3,12 @@
 :canonical_id: I.Def. X
 :order: 11
 :folio: harmonices_mundi:0027
+:folios: harmonices_mundi:0027
 
 .. _hm-liber-i-def_10-la:
 
 Definitio X — Propria Demonstratio
 ==================================
-
-.. folio:: harmonices_mundi:0027
-   :page: p. 9
 
 .. rst-class:: latin-source
 

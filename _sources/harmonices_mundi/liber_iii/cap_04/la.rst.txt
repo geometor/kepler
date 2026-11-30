@@ -3,21 +3,16 @@
 :canonical_id: III.Cap. IV
 :order: 5
 :folio: harmonices_mundi:0121
+:folios: harmonices_mundi:0121, harmonices_mundi:0122, harmonices_mundi:0123, harmonices_mundi:0124, harmonices_mundi:0125, harmonices_mundi:0126, harmonices_mundi:0127, harmonices_mundi:0128, harmonices_mundi:0129
 
 .. _hm-liber-iii-cap_04-la:
 
 Caput IV — Ortus & Denominatio Intervallorum Usualium seu Concinnorum
 =====================================================================
 
-.. folio:: harmonices_mundi:0121
-   :page: p. 31
-
 .. rst-class:: latin-source
 
 Cum sensus testetur, Ex chordis aequaliter tensis, illarum sonitus esse graviores, quae sunt longiores, illarum acutiores, quae breviores : hinc voces istae junctae *Acutum & Grave*, [#f_0121_m1]_ differentiae sunt Harmonices propriae. Nam singulae quidem seorsim aliarum singularum sunt scientiarum : in quibus copulantur cum oppositis aliis; Acutum cum Obtuso, in Geometria; Grave cum Levi, in Physica. Et aliter, Acutum in Mechanicis sonat subtile & penetrans; Grave in sensualibus sumitur de odoribus, qui, ut gravia pondera, ob quandam magnitudinem, sunt minus tolerabiles. At junctae *Acutum & Grave*, interque se oppositae, non nisi de vocibus accipiuntur. Retinent tamen aliquid de pristino significatu. Nam ut in Geometria Acutum est minus Obtuso, sic etiam in Harmonice, vox acuta sonat parvam, eoque penetrantem & altam, idiotismo Teutonico, & volitantem quasi in sublimi, propter quandam levitatem. Et ut in Physica Gravia habent magnum pondus, Levia parvum: sic etiam hic, Gravis vox sonat magnam: utque Gravia in libra fundum & inferiora petunt, levia in altum exsiliunt ; sic etiam in Harmonice, vox gravis propter magnitudinem reputatur pro ponderosa, eoque inferiori seu profunda (*bassa.*) ; vox acuta, uti dictum, pro alta.
-
-.. folio:: harmonices_mundi:0122
-   :page: p. 32
 
 Nam quod in Testudine Hypate, id est Summa, edebat gravem sonum, id est tantum ob ejus situm in instrumento, ut adhuc hodie, non ob aliquam vocis similitudinem cum levibus & supervolitantibus. Situs autem ejus in instrumento rationem habet mechanicam, ex eo quod Nete, id est Ultima & Infima, quia sonat acutissime, fuit pulsanda creberrime; cum parvis conveniat motus velox: & vero deorsum pulsamus expeditius ob conformationem pollicis, quam sursum. Accedit inter causas, experientia gutturis humani. Nam & viri communiter proceriores foeminis, adulti pueris, graviorem etiam vocem emittunt, quasi profundius petitam; & singuli homines, ipso sensu tactus docente, graviorem vocem profundius eliciunt, altiorem superius; & qui gravissime cantant, corpus extendunt, ut quam profundissime vox exeat. Tendunt quidem collum etiam qui acute canunt, sed non ut longum collum faciant, sed ut rectius constringant supremos circulos gutturis.
 
@@ -31,9 +26,6 @@ Porro sicut praecedenti capite proportiones bifariam considerabantur, [#f_0122_m
 
 Et in Geometria quidem proportiones agnoscuntur aequales, [#f_0122_m3]_ licet sint inaequales termini unius, terminis alterius, & excessus terminorum unius, inaequalis excessui terminorum alterius: Ut si sint tres chordae in proportione numerorum 4. 6. 9; eadem censetur proportio 4\. 6. quae 6. 9. non obstante quod cum ipsi termini, tum etiam excessus 2. & 3. inaequales sunt.
 
-.. folio:: harmonices_mundi:0123
-   :page: p. 33
-
 In Harmonice similiter omnia intervalla vocum a chordis, quae sunt ejusdem proportionis, venientium, & censentur aequalia & scribuntur etiam nota numerica eadem ; quin etiam linearum intervallis aequalibus pinguntur in diagrammate: sic ut penitus obliviscamur ejus inaequalitatis, quae est inter excessus diversarum chordarum.
 
 Sequitur igitur, ut proportionis minoris, Intervalla minora dicamus, majoris Majora, sine respectu magnitudinis aut parvitatis respondentium utrinque terminorum.
@@ -46,9 +38,6 @@ Atqui res longe aliter habet, quod multis exemplis doceri potest. Nam si specier
 
 Sic igitur tenendum est, Intervalla consona [#f_0123_m3]_ (praeterquam quorum unum est alterius Multiplex) esse, ut proportiones illas ipsas, incommensurabilia, sic quidem, ut quamvis eorum differentiae numeris exprimantur, quod in simplicibus numeris est signum commensurationis, hae tamen differentiae, quippe non simplices numeri, sed fractiones, non sint differentium pars vel partes aliquotae, secundum aliquem numerum. Verbi causa duae proportiones 1. 2. & 1. 4. sunt inter se, ut numerus 1. ad numerum 2. sunt ergo commensurabiles ; nam 1. 4. est dupla ipsius 1. 2. Hoc in sola serie continue duplarum locum habet. Nam in serie triplarum, & caeterarum Multiplicium, non dantur duae proportiones consonae, ut 1. 9. est quidem tripla ipsius 1. 3. at sola 1. 3. est inter consonas, 1. 9. vero est inter dissonas, per Ax: III. Idem videre est etiam in non multiplicibus, ut in sesquialtera 2. 3. consona, datur sane ejus multiplex & sic commensurabilis ; Nam 4. 9. est ad 2. 3. ut Numerus 2. ad 1. at 4. 9. non est inter consonas. Econtra sint aliae duae consonae, quam ex serie continue duplarum, ut 1. 4. & 2. 3. hae duae proportiones non sunt inter se commensurabiles, hoc est, non ut numerus ad numerum : Excessus enim 3. 8. ipsius 1. 4. super 2. 3. non metitur neque 1. 4. neque 2. 3.
 
-.. folio:: harmonices_mundi:0124
-   :page: p. 34
-
 Consona igitur Intervalla, Natura priora sunt minoribus intervallis, quae concinna appellamus : nec illa componuntur ex istis tanquam ex Elementis, aut ex minori aliqua quantitate : sed contra haec ex illis, tanquam ex causis oriuntur.
 
 Ubi notanda est vox ambigua compositionis ; quae interdum ortum denotat rei naturalem, interdum vero divisionem rei quantitativam, quae non ortus est, sed destructio potius; ut cum circulum dicimus constare ex tribus trientibus, dividentes prius circulum mente in tria, aut cum humanum corpus dicimus esse compositum ex membris, non quod fuerint membra ante corpus, & corpus ex illis collectum & constructum, ut domus ex lapidibus & lignis ; sed quia corpus caussa molis in haec membra, quae singula seorsim corpus organicum amplius non sunt, est dividuum.
@@ -56,9 +45,6 @@ Ubi notanda est vox ambigua compositionis ; quae interdum ortum denotat rei natu
 Priori significatu negandum est, Intervalla consona vel ex aliis consonis vel ex concinnis componi ; posteriori significatu sane constant, & sic quasi componuntur, (quod ipsi in superioribus usurpaveramus) intervalla consona majora ex minoribus consonis, Consona minima ex concinnis &c. quia in haec velut elementa dissolvuntur : at non constant diversa inter se ex unius communis minimae speciei intervallis aliquam multis, nec in talia dissolvi possunt.
 
 Quamvis etiam habeant intervalla consona causas cognatas, non omnia tamen eandem, sed quodlibet suam peculiarem caussam habet, distinctam a causis caeterarum, ut in superioribus explicatum. Consonantia enim ipsis intervallis competit, non ut quanta sunt simpliciter, neque simpliciter ut sunt Relationes ; sed ut qualitativae (hoc est quodammodo figuratae) sunt relationes. Itaque commune ipsarum minimum intervallum constituere velle, res est impertinens, cum minimum & maximum non in qualitativis sed in nudis quantitatibus, earumque proportionibus considerentur: Consona vero, ut consona, dividere, est speciem abolere consoni, & pro ea vel alias consoni species, vel concinna dissona, vel etiam plane Inconcinna intervalla constituere. Non habet igitur Intervallum causas aut Elementa consonantiae suae a partibus veluti principiis ; sicut quantitates commensurabiles accrescunt multiplicatione communis mensurae, & cum hac mensura sub uno & eodem genere consistunt : sed e contrario, quae veteres pro principiis habuere consonantiarum (Tonos puta & semitonia & dieses) ea ex Consonantiis ut principiis suis genuinis oriuntur.
-
-.. folio:: harmonices_mundi:0125
-   :page: p. 35
 
 Etsi enim Consona haec constant ex illis Concinnis non Consonis, (si non ex uno aliquo communi, saltem ex pluribus inter se diversimode compositis) id tamen non referendum est ad ipsam Intervalli consonantiam. [#f_0125_m1]_ Si enim Concinna conciliarent intervallo majori, ex se composito, suam consonantiam ; semper hoc fieret in quacunque concinnorum multiplicatione, & tanto melior esset consonantia, quanto plura in intervallo concinna ; Id vero falsum est, nam ut infra audiemus, duo toni compositi consonantiam faciunt, tres compositi dissonans intervallum constituunt.
 
@@ -92,9 +78,6 @@ Intersunt ergo
      - 24/25
 
 Harmonica comparatio Consonorum intervallorum respicit ortum eorum, & quam quodlibet ex ortu suo sortiatur altitudinem. Nam per omnes proportionum comparandarum terminos majores unus & idem circulus Totus repraesentatur, eique analoga chorda integra ; communis omnibus sectionibus Harmonicis. Igitur omnibus numeris majorum terminorum ex sectionibus 7. Harmonicis, scilicet 2. 3. 4. 5. 6. 5. 8. quaerendus est communis minimus dividuus 120; & chorda tota est distinguenda in totidem partes aequales, ut sonus totius chordae constituatur pro communi termino majore omnium consonorum per sectiones factorum, & accomodandi termini minores, ut inter se comparati constituant intervalla concinna, quae hoc capite investigantur : prodeunt autem eadem, quae prius arithmetice.
-
-.. folio:: harmonices_mundi:0126
-   :page: p. 36
 
 Ecce in Notis ex anticipato.
 
@@ -156,9 +139,6 @@ Sequitur, ut etiam de ortu tertiorum intervallorum [#f_0126_m1]_ dicamus, quae l
      - 24/25
      -
 
-.. folio:: harmonices_mundi:0127
-   :page: p. 37
-
 His addi potest duplicatum intervallum 15. 16. sc. 225. 256. quod paulo minus excedit intervallum 8. 9. quam 15. 16. intervallum 128. 135. Et priora quidem tria oriuntur ex subtractione mutua Concinnorum diversorum : hoc vero ex additione duorum concinnorum aequalium, sed minus usitate.
 
 Atque hinc emicat
@@ -214,9 +194,6 @@ Diximus hactenus de origine & ordine Intervallorum, quae sunt minora consonis: d
 
 Consentaneum igitur est supra dictis, praesertim Axiomati II. ut horum intervallorum ad concinni naturam pertinentium, quodlibet retineat naturam illorum consonorum, a quibus constituitur. Cum igitur ex consonis duplo intervallo minoribus, perfectissima sint ista 2. 3. & 3. 4.
 
-.. folio:: harmonices_mundi:0128
-   :page: p. 38
-
 propter figurarum Nobilitatem a quibus originem ducunt : etiam soboles earum communis inter concinna, sc. 8. 9. caeteris erit praeferenda. Hoc igitur intervallum communi cum veteribus nomine TONUM dicamus, [#f_0128_m1]_ & propter hanc praecellentiam, Tonum perfectum, propter vero magnitudinem proportionis, Tonum Majorem.
 
 Vicissim si compares perfectum 2. 3. majus cum majori imperfecto 3. 5. superius, vel si perfectorum minus 3. 4. cum imperfectorum minori 5. 6. inferius, nascetur ex hoc connubio intervallum concinnum imperfectius 9. 10. quod est minus quam 8. 9. quod intervallum cum in veteri Musica ante :person:`Ptolemaeum <ptolemy>` fere non esset animadversum, quippe Theorici omnia per tonos plenos prius definitos demonstrabant ; ei nos Toni minoris [#f_0128_m2]_ vel parvi nomen dabimus, ut sit haec imperfectionis nota. Ubi uno verbo monitus sit lector, nonnullos alii cuidam intervallo id nominis dedisse ; ne si forte in illorum lectionem inciderit, oscitantia perturbetur.
@@ -226,9 +203,6 @@ Sin autem perfectum majus 2. 3. cum imperfecto minori 5. 8. superius, vel si per
 Haec igitur tria orta a perfectis, comparatis vel inter se vel cum imperfectis, hoc obtinuerint, ut concinna per se & semper essent.
 
 Contra si comparasti inter se imperfecta, ex Pentagono vel Decagono orta, vel superius 3. 5. cum 5. 8. vel inferius 4. 5. cum 5. 6.; intervallum hinc ortum, scil. 24. 25. tantae est imperfectionis, ut pene inter concinna esse desinat. Hoc intervallum appellabimus Diesin, [#f_0128_m4]_ voce veteri ; quasi dicas, remissionem chordae. Nec laboro, ut sub hac voce eandem cum veteribus quantitatem intervalli proponam ; quod iterum monuisse sufficiat. Imperfectionis causae sunt tres ; origo, parvitas (cum non aequet partem toni perfecti tertiam) & quia est etiam inter Tertia connumeratum superius, inter illa sc. quae concinnandis generibus cantus inserviunt: oritur enim etiam ex tono minori & semitonio comparatis. Nam hoc intervallum non per se, nec semper concinnum est : non solet enim vox humana cantum una & eadem ἀγωγῇ per hoc intervallum traducere, ut per intervalla caetera ; sed negligit & transsilit illud, nisi tantum in variatione cantus, condimenti causa : tunc fit extraordinarie concinnum, sed sic ut quasi novum genus cantus incipat ; & artis est laborisque non modici, voce humana sine organo id assequi. Itaque hoc intervallum tantum discriminat genera concinnorum, eoque pacto iis inservit.
-
-.. folio:: harmonices_mundi:0129
-   :page: p. 39
 
 Coepimus dicere de Intervallis tertiis ; primum enim ex iis 24. 25. seu diesis, idem fuit etiam concinnorum ultimum. Sequuntur nunc etiam reliquorum appellationes. Nam 128. 135. quod oritur ex 15. 16. et 8. 9. potest appellari diesis major & irregularis ; [#f_0129_m1]_ quod ut supra dictum paulo admodum (sc. quantitate 2025. 2048.) est minus intervallo concinno semitonii & vix ab illo dignoscitur. Estque hoc nomine inter concinna, quia dieseos legitimae vicem sustinet : praesertim in mutatione cantus. Est enim genesis ejus non tam naturalis, quam usu necessaria, ut undiquaque sint in promptu semitonia & dieses, propter varia condimenta cantus. Qua de causa, cum a Tono majori rescindatur semit: legitimum, hoc restante intervallo, possumus illud etiam appellare Graeca voce Limma seu Residuum.
 

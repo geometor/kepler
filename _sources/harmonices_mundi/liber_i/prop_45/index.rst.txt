@@ -2,6 +2,7 @@
 :canonical_id: I.Prop. XLV
 :order: 46
 :folio: harmonices_mundi:0050
+:folios: harmonices_mundi:0050, harmonices_mundi:0051, harmonices_mundi:0052, harmonices_mundi:0053, harmonices_mundi:0054, harmonices_mundi:0055, harmonices_mundi:0056, harmonices_mundi:0057, harmonices_mundi:0058
 
 .. _hm-liber-i-prop_45-en:
 .. _hm-liber-i-prop_45:
@@ -9,18 +10,11 @@
 Proposition XLV: Non-Constructibility of the Regular Heptagon
 =============================================================
 
-.. folio:: harmonices_mundi:0050
-   :page: p. 32
-
 **Proposition XLV. The Heptagon, and all figures derived from it that have a number of sides being one of the Primes (so called), and their stars, and indeed all classes derived from them, lack a Geometrical description outside the circle; and in the circle, even though the quantity of their sides is necessary, it is nevertheless equally necessary that it remain unknown.**
 
 A great matter is here at stake; for by this effect it has come about that the Heptagon, and the other figures of this kind, were not employed by God for the adornment of the World, as indeed the knowable figures explained above were employed.
 
 .. container:: kepler-plate-pair
-
-   .. picture:: 0050.g1.png
-      :alt: Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32)
-      :caption: Archival scan (Linz 1619, Lib. I, p. 32, fol. 0050): Regular heptagon BCDEFGH and chord diagonals.
 
    .. picture:: 0050.g1.svg
       :alt: Calibrated interactive vectorization of Kepler's regular heptagon BCDEFGH and triangle BEF
@@ -33,9 +27,6 @@ First, then, such figures obtain none of the improper demonstration spoken of ab
 Nor indeed do figures of this kind have a proper demonstration from the number of angles; because whatever is elicited from this is vague and manifold and by no means determined.
 
 For let the Heptagon be cut into its five triangles: two extreme Obtuse-angled isosceles triangles :math:`BDC` and :math:`BGH`, one innermost Acute-angled isosceles triangle :g:`< B E F >`, and two intermediate Scalene triangles :math:`BED` and :math:`BFG`. Since therefore the circumference upon which the legs of an angle stand, made at the opposite part of the circumference, measures out to the angle its own quantity, the angle :math:`BEF` stands upon three parts of the circumference, :math:`BH`, :math:`HG`, :math:`GF`; the angle :math:`BFE` likewise upon three, :math:`BC`, :math:`CD`, :math:`DE`; while :math:`EBF` stands upon the single part :g:`/ E F /`. Therefore :g:`< B E F >` is such a triangle as has each angle at the base triple that which is at the vertex. In the same way the Scalene triangle :math:`BED` is proved to have its angles in a continued double proportion; for the simple is angle :math:`B`, the double is :math:`E`, and the quadruple is :math:`D`, that is, the double of :math:`E`.
-
-.. folio:: harmonices_mundi:0051
-   :page: p. 33
 
 Now if this figure has its certain description outside the circle, no less than the pentagon had above, it is necessary (as :person:`Campanus <campanus>`, Girolamo Cardano, and Candalla Flussas already admonished long ago) before all things that such triangles can be given, just as before the Pentagon there was given a triangle each of whose angles at the base was double the angle at the vertex. Now in that Pentagonal Triangle there was given to us a certain proportion of sides from the angles; in this Heptagonal triangle no certain proportion is given. For let :math:`I` and :math:`K` be the marks at which :math:`BF` is cut by :math:`EH` and :math:`EG`, which trisect the angle :math:`BEF`. Therefore in :math:`FEI`, since the angle :math:`FEI` is bisected, as :math:`FE` is to :math:`EI` in it, so is :math:`FK` to :math:`KI`. But :math:`EF` is equal to the whole :math:`FI`. For :math:`FEI` is :math:`4` seventh parts of one right angle, of which :math:`EFI` is :math:`6` sevenths; therefore :math:`EIF` is also :math:`4` sevenths. Therefore the legs :math:`FE` and :math:`FI`, opposite equal angles, are equal. And for the same cause :math:`EI` and :math:`IB` are also equal; wherefore also as :math:`FI` is to :math:`IB`, so is :math:`FK` to :math:`KI`. Further, in :math:`KEB`, because the angle :math:`KEB` is bisected by :math:`EIH`, as :math:`KE` is to :math:`EB`, so is :math:`KI` to :math:`IB`. Now :math:`KE` and :math:`FE` are equal, because :math:`KEF` is isosceles and similar to :math:`EBF`; and :math:`EF` was equal to :math:`IF`, and :math:`EB` is equal to :math:`FB`; wherefore also as :math:`IF` is to :math:`FB`, so is :math:`KI` to :math:`IB`. Therefore in the same :math:`BF`, the chord of three sevenths of the circle, two proportions of three parts have been found: first, as the mean :math:`KI` is to the least :math:`KF`, so is the greatest :math:`IB` to :math:`IF` compounded of both the lesser, that is, to :math:`FE`, the side of the heptagon; again, as the greatest :math:`IB` is to the mean :math:`IK`, so is the whole :math:`BF` to :math:`FI` compounded of the two least. This proportion [#f_0051_card_en]_ indeed bears the outward show of a necessary determination to one certain proportion of :math:`EF` to :math:`FB`; and it imposed upon Cardano, who, when he had noticed something of this kind in the sides of the Scalene triangle :math:`BED`, which he called the Reflex Proportion, boasted in vain of having found the side of the heptagon.
 
@@ -56,18 +47,11 @@ For no certain quantity of :math:`EF` or :math:`IF` follows, because that which 
    or                            64  40  15  9, &c.
    ============================= === === === =======
 
-.. folio:: harmonices_mundi:0052
-   :page: p. 34
-
 For as :math:`15` is to :math:`9`, so is :math:`40` to :math:`24`, compounded of :math:`15` and :math:`9`. And as :math:`40` is to :math:`15`, so is :math:`64` (consisting of :math:`40`, :math:`15`, and :math:`9`) to :math:`24`, compounded of :math:`15` and :math:`9`.
 
 Behold a common property of many proportions, which indeed necessarily follows a heptagon already constructed, yet from which alone being given, the heptagonal triangle cannot be built. The reason why in the Pentagon a certain proportion of the side depends on the angles even outside the circle, whereas in the Heptagon and the rest of such figures it does not, is easily clear from what has been said.
 
 .. container:: kepler-plate-pair
-
-   .. picture:: 0052.g1.png
-      :alt: Archival 1619 woodcut of the regular pentagon and pentagram BDFHK for comparison with the heptagon (Harmonices Mundi I.45, p. 34)
-      :caption: Archival scan (Linz 1619, Lib. I, p. 34, fol. 0052): Regular pentagon and pentagram BDFHK.
 
    .. picture:: 0052.g1.svg
       :alt: Calibrated interactive vectorization of the regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34)
@@ -80,9 +64,6 @@ Therefore the proportion of the Side :math:`EF` to the side of the star :math:`F
 Therefore no Regular Heptagon has ever been constructed by anyone knowingly and willingly, and acting from purpose; nor can it be constructed from purpose: though it might well be constructed by chance, and yet it is necessary that it remain unknown whether it has been constructed or not.
 
 Someone might here object to me the Analytic doctrine, named Algebra [#f_0052_alg_en]_ from the Arab Geber, and by the Italian word Cossa; for in it the sides of Polygons of every kind seem able to be determined.
-
-.. folio:: harmonices_mundi:0053
-   :page: p. 35
 
 For example, in the Heptagon, :person:`Jost Bürgi <buergi>` (*Justus Byrgius*) [#f_0053_cossa_en]_, Mechanician to the Emperor and to the Landgrave of Hesse—who has devised many most ingenious and unexpected things in this kind—proceeds thus. First, he assigns the number :math:`2` to the diameter :math:`BP` of the circle, so that :math:`AB` may be the total unity, which being divided into parts by an infinite section, the length of the side :math:`BC` may be enumerated through them. Next, he assumes the proportion of :math:`AB` to :math:`BC` to be known, though that very proportion is what is finally sought. In this proportion he feigns a continuity, so that as :math:`AB` (:math:`1`) is to :math:`BC` (1ℛ), so is 1ℛ to ʒ, and 1ʒ to 1ℭ, and 1ℭ to 1ʒʒ, and 1ʒʒ to 1ß, and so on perpetually—which we shall more conveniently denote by apices thus: :math:`1, 1j, 1ij, 1iij, 1iiij, 1v, 1vj, 1vij`, &c.
 
@@ -110,9 +91,6 @@ Or we proceed further to :math:`DB` and :math:`EG`. For the square of :math:`DG`
 
 Here again the equation yields the quantity of the Heptagonal side; but :person:`Bürgi <buergi>` turns his eyes away from the wholeness of the circle, and considers it merely as an arc to be divided into :math:`7`. Since therefore the chord of :math:`2` parts is had by this cossic process, he now seeks the chord of :math:`4` parts, and finds (by the same method as above) that it is the Root of :math:`16ij - 20iiij + 8vj - 1viij`.
 
-.. folio:: harmonices_mundi:0054
-   :page: p. 36
-
 And now he uses this as the Diagonal in a new quadrilateral whose sides are the chords of three parts, and therefore their Rectangle is :math:`9ij - 6iiij + 1vj`, which being subtracted from the Rectangle :math:`16ij - 20iiij + 8vj - 1viij`, leaves the rectangle of the remaining sides as :math:`7ij - 14iiij + 7vj - 1viij`. This chord he uses, comparing it either with the number by which the chord of a certain arc to be septisected is stated, or with the figure of nothing, if the whole circle, as here, is to be septisected: and then to that number, or to the figure of nothing, these quantities are equal in value:
 
    :math:`7j - 14iij + 7v - 1vij` or :math:`7 - 14ij + 7iiij - 1vj`.
@@ -127,9 +105,6 @@ Yet just as it does not suffice me for the knowledge and measurement of an area 
 
 In order that the distinction between the two matters may appear more clearly, let us look at the Pentagonal side, whose mode of description above was this: that joining two squares—one of the semidiameter, the other of its half—into a square form, from the side of this square we should subtract half of the semidiameter; then combining the square of the remaining line once more with the square of the semidiameter into a square form, the side of this square would be the side of the Pentagon. All these things were both possible to do, and easier to do than to say, as those know who handle compasses.
 
-.. folio:: harmonices_mundi:0055
-   :page: p. 37
-
 What indeed is easier than to make a right angle :math:`GAM`, and on its legs to mark off :math:`AM` at pleasure and its double :math:`AG`, and placing one foot of the compass at :math:`M` with the other stretched to :math:`G`, to describe the circle :math:`GP` with :math:`MA` produced to :math:`P`, and finally to take :math:`GP` with the compass and transfer it into another circle whose semidiameter is :math:`GA`?
 
 Now see, on the other hand, what the Bürgian Coss tells us concerning the Pentagonal side. By that method deduced above, it brings forth the number :math:`5j - 5iij + 1v` equal to a null chord; that is, if five lines be made in continued proportional order, of which the first is the side of the Pentagon, while the proportion is that of the Pentagonal side to the semidiameter, then five of the first together with one of the fifth will be equal to five of the third.
@@ -142,9 +117,6 @@ Third, hitherto both the side of a Figure and the side of its namesake star each
 
 Fourth, even granting that one sole proportion fulfilled what is commanded, I am still not taught to finish it completely, but at most to hunt it from afar. For since the species of lines, as regards knowledge, dwell in the genus of the Inexpressibles (that is, the uncountable, or those that spurn numbers), no multiplicity of numbers ever completes the ratio without always leaving something in uncertainty.
 
-.. folio:: harmonices_mundi:0056
-   :page: p. 38
-
 This method, on the contrary, as stated in the second place, takes up no aids besides numbers, but continually divides the diameter variously into many Myriads of Myriads so that the ratio may become more exact; yet in this way it never becomes completely exact. In short: this is not to know the thing itself, but at most something very nearly greater or less; and some later computer can always approximate closer; to arrive at the very point itself is never granted to anyone. Of such a kind, assuredly, are all things that lie hidden in the mere possibility of quantitative matter and possess no knowable formation by which they might at any time be established in the act of human knowability.
 
 Fifth, to speak specifically of the heptagon and of the subsequent figures of this kind: since through them, following one another in their order, the continued proportionality extends along with the very number of sides, even if the last of the proportionals—in the heptagon, the seventh—became fully known, the intermediate ones could still not be obtained through it. For between two magnitudes that do not stand to one another in the proportion of two numbers of a continued proportionality, such as cubic, sursolid, and the like, arbitrary numbers of intermediate continued proportionals cannot be constituted Geometrically, but only one, or three, or seven, or fifteen, &c.; whereas two, or four, five, six, eight, nine, &c. cannot then be constituted in the plane, since we are treating here of plane figures.
@@ -155,9 +127,6 @@ We conclude therefore that these Cossic Analyses are alien to the present contem
 
 This also must be pointed out in passing to the Metaphysicians on the occasion of this coss: let them consider whether they can draw something hence for the explanation of that Axiom where it is said that *a Non-Entity has no conditions, no properties*. For here indeed we are engaged among cognitive Entities (*Entia scientialia*), and we rightly pronounce that the side of the Heptagon belongs to the *Non-Entities*—namely, cognitive non-entities. For since its formal description is impossible, neither can it be known by the human mind, because the possibility of description precedes the possibility of knowledge; nor is it known by the Omniscient Mind [#f_0056_blaspheme_en]_ by a simple eternal act, since by its own Nature it belongs among the unknowables.
 
-.. folio:: harmonices_mundi:0057
-   :page: p. 39
-
 And yet of this cognitive Non-Entity there are certain cognitive properties, as conditional Entities: for **IF** a Heptagon **WERE** described in a circle, the proportion of its sides would have such affections. Let it suffice to have given this warning.
 
 There are also other false propositions of Geometers concerning the sides of figures of this kind, which even more skillful Mechanics alone refutes, though they are pressed upon youth for the sake of Mechanics—as when the side :math:`AC` of the Heptagon is set by :person:`Albrecht Dürer <duerer>` [#f_0057_durer_en]_ equal to the half-side :math:`AB` of the equilateral Triangle of the same circle. Although even Mechanics itself shows this to be too short, nevertheless, lest overly crude manual testing impose upon anyone, he will be able by this reasoning alone to detect its falsity before laying hands to instruments: the side of the Triangle is proved from the number of angles to be Expressible in square (*Effabile potentia*); wherefore so also is its half. The side of the Heptagon is not Expressible in square, by the very fact that it is a Heptagon, and because seven is neither six, nor five, nor three. For Prime Numbers engender species; and species are incommensurable with one another, nor is one another.
@@ -167,9 +136,6 @@ Concerning the paralogisms of Carlo Mariani of Cremona and François Foix de Can
 This arena roused even the Most Illustrious Lord Marquis of Malaspina, Envoy in the year 1614 of the Most Serene Duke of Parma to the Imperial Court, who with a most ingenious diagram surpassed all the descriptions of all others—supposing the chord of three fourteenths of the circle to be equal to five fourths of the semidiameter, and thus expressible in length. The apparatus of his demonstration was of such cleverness that it might have escaped even :person:`Euclid <euclid>` himself that something had been assumed undemonstrated.
 
 For the side of the Hendecagon [#f_0057_undec_en]_ the following description circulates: In a circle from the same point :math:`A`, let the side of the Square :math:`AC` be drawn to one part of the circumference, the side of the Triangle :math:`AD` to the opposite part, and the sides of the Hexagon :math:`AB` and :math:`AF` to either side; and let the angle :math:`FAB` of those two Hexagonal sides be subtended by another Triangular side :math:`BF`, which will cut the first Triangular side :math:`AD` at :math:`G`. Let there also be drawn from the end :math:`C` of the Square's side the diameter :math:`CE` through the center :math:`I`, and from the other end :math:`E` of the diameter, through the intersection :math:`G` of the Triangular sides, let the straight line :math:`EG` be drawn, cutting the Square's side :math:`AC` at :math:`H`: the line :math:`GH` between these two intersections is said to be the side of the Eleven-gon (*Undecangulum*). In truth it is too long, as even Mechanics teaches.
-
-.. folio:: harmonices_mundi:0058
-   :page: p. 40
 
 But the skilled Geometer considers the species of the line, which necessarily communicates something of the Triangular and Square sides, however remote the degree. Yet the number :math:`11`, being Prime, leads in no way to these figures, since being Prime it has nothing in common with :math:`3` and with :math:`4`. The Geometer is therefore assured that the description is false, and can easily spare himself the labor of computing.
 

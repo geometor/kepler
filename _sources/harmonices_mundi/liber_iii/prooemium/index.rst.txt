@@ -2,15 +2,13 @@
 :canonical_id: III.Prooemium
 :order: 1
 :folio: harmonices_mundi:0092
+:folios: harmonices_mundi:0092, harmonices_mundi:0093, harmonices_mundi:0094, harmonices_mundi:0095, harmonices_mundi:0096, harmonices_mundi:0097, harmonices_mundi:0098, harmonices_mundi:0099
 
 .. _hm-liber-iii-prooemium-en:
 .. _hm-liber-iii-prooemium:
 
 Prooemium: Geometric Causes of Harmonic Proportions
 ===================================================
-
-.. folio:: harmonices_mundi:0092
-   :page: p. 2
 
 *On the origin of harmonic proportions, and on the nature and differences of things pertaining to song.*
 
@@ -27,13 +25,7 @@ Now, so that contraries set opposite one another may shine forth the more, it pl
  from a recollection of those things which the ancients contrived concerning the origin of consonances.
 
 Indeed, just as it is ordered in all human affairs that in those things which are granted to us by Nature, use precedes knowledge of causes, so too it came about for the human race concerning Song,
- that from its very origin it used the same measures and intervals of voices without speculation or knowledge of causes as we commonly use today
-
-.. folio:: harmonices_mundi:0093
-   :page: p. 3
-
-in the singing of melodies, not only in Temples and choirs of Musicians, but everywhere without training in the art, even at crossroads and in fields.
-
+ that from its very origin it used the same measures and intervals of voices without speculation or knowledge of causes as we commonly use today in the singing of melodies, not only in Temples and choirs of Musicians, but everywhere without training in the art, even at crossroads and in fields.
 
 This antiquity of Song appears from the first book of Genesis. For great must have been the delight from the Song of the human voice (and when I say delight, I mean Harmonic and Concinnous intervals) which already moved Jubal, eighth from Adam, to learn and teach how to imitate human songs on mute instruments.
  Unless I am mistaken, this Jubal is Apollo, by a slight change of letters, who surpassed his brother Jabal, author of herding and rejoicing in the rustic pipe (believed by the Greeks to be the god Pan), by the clear ringing of the newly invented lyre, borrowing the material for its strings from his brother Tubal-cain,
@@ -50,18 +42,12 @@ Once certain proportions had been discovered—the *fact* (:math:`\tau\tilde{\om
  why these proportions define concinnous, sweet, and consonant intervals of voices, while other proportions define dissonant, unfamiliar ones abhorrent to the ears. And for two thousand years men followed this opinion, that causes should be sought from the properties of the proportions themselves, as contained under terms of discrete quantity, namely Numbers.
  For the Pythagoreans saw that perfect harmonies are established if strings equally stretched have between themselves the double proportion of length, and if the triple, and if the quadruple, between the numbers :math:`1 : 2`, and :math:`1 : 3`, and :math:`1 : 4`. Which proportions are called Multiples in Arithmetic.
  Again, somewhat less perfect are the consonances of strings that make the sesquialter proportion, *Hemiolia*, and the sesquitertian, *Epitriton*, namely between the numbers :math:`2 : 3` and :math:`3 : 4`; which two proportions joined together make the double proportion between :math:`2 : 4` or :math:`1 : 2`. And the smaller, between :math:`3 : 4`, taken from the greater :math:`2 : 3`,
- left the sesquioctave, between :math:`8 : 9`. And so much they grasped to be the
-
-.. folio:: harmonices_mundi:0094
-   :page: p. 4
-
-interval of the Tone, most common in all song. Now the number :math:`8` is the cube of :math:`2`, and the number :math:`9` is the square of :math:`3`.
+ left the sesquioctave, between :math:`8 : 9`. And so much they grasped to be the interval of the Tone, most common in all song. Now the number :math:`8` is the cube of :math:`2`, and the number :math:`9` is the square of :math:`3`.
  Thus these numbers :math:`1, 2, 3, 4, 8, 9` were ready to hand. Since, however, the same unity is both its own square and its cube, while the Dyad has its square :math:`4` and cube :math:`8`, to the Triad also, besides its square :math:`9`, they adjoined its cube :math:`27`, because they judged that one must proceed as far as cubes,
  since the whole World and all vocal things consist not of empty surfaces, but of solid bodies. Finally, from this beginning so great a reputation of these Numbers grew—because they were Primes, and their squares and cubes—that the Pythagoreans judged that the whole of Philosophy should be ordered from them.
  For unity represented to them Idea and Mind and Form, because just as unity is indivisible and remains the same when multiplied both squarely and cubically, so too ideas are indivisible, universal, and always the Same. Therefore they made unity the symbol of the Nature of Identity, and the remaining Numbers symbols of the Nature of Alterity.
  Thus the Dyad signified alterity and Matter, because it admits division just as matter does, and because when multiplied squarely it becomes :math:`4`, cubically :math:`8`, which are numbers distinct from :math:`2`; so matter can be unstable and multiform. Otherwise, the Dyad also signified the soul, because whereas Mind is immovable, or rejoices in uniform, that is, circular motion,
  the Soul on the contrary receives manifold motions from the body, and is more closely related to rectilinear motions, which are in a sixfold difference. Finally, the Triad denoted to them body, composed of form and Matter, just as :math:`3` is composed of :math:`2` and :math:`1`, and because mundane bodies have as many dimensions as the Triad has units.
-
 
 Nor were Numbers merely Symbols of the three principles, but the Soul itself was now composed by them out of these numbers, all their proportions, and the subdivisions of proportions into sesquialters, sesquitertians, and sesquioctaves: so that the Soul, the bond of Mind and Body, was in its essence nothing other than Harmony, and composed of harmonies.
  To this dogma that consideration doubtless led them, that the human Soul is so greatly delighted by voices which form and contain certain harmonic proportions by their magnitude.
@@ -71,9 +57,6 @@ Nor were Numbers merely Symbols of the three principles, but the Soul itself was
 From the principles set forth shortly before, it seems that that famous Tetractys must be elicited, the perennial fountain of the human Soul,
  by which the Pythagoreans swore; in my opinion thus, that between pairs of the three cubes :math:`1, 8,` and :math:`27`, for instance between :math:`1` and :math:`8`, there are two mean proportionals, :math:`2` and :math:`4`. Thus the four numbers :math:`1, 2, 4, 8`, whose sum is :math:`15`, or :math:`1, 3, 9, 27`, whose sum is :math:`40`, make that Tetractys.
  For pairs of cubes have two mean proportionals, just as pairs of planes have one proportional, as is known from geometry.
-
-.. folio:: harmonices_mundi:0095
-   :page: p. 5
 
 Or this was the Tetractys: :math:`1, 2, 3, 4`: :math:`1`, that principle of Numbers; :math:`2`, the first of Numbers and of Evens; :math:`3`, the first of composites and of Odds;
  multiplying :math:`1` into :math:`3` makes the rectangle :math:`3`, as from an odd number; multiplying :math:`2` into itself makes the square :math:`4`, as from an even number, whose length and breadth in construction also ought to be equal, just as in the rectangle of the other they are unequal. Thus the sum of :math:`1, 2, 3, 4` is :math:`10`,
@@ -87,23 +70,16 @@ These things from my own mind.
 
 *That is the famous enigma: that the Odds are Even. For each of* :math:`3, 5, 7, 9` *is odd, yet all together are even in number, four (and the sum* :math:`24` *is even*).
 
-
 *Thus the Denary, peculiarly called Number by the Pythagoreans, has this property, that it is collected from unity and its continuous multiples up to the quaternary. For an equilateral numerical Triangle is formed, whose base is the Quaternary and vertex unity. From this the Pythagoreans called every number Tetractys.*
  *For when the sides of the first Tetractys are doubled, another Pythagorean Tetractys is formed, of the Number* :math:`36`, *most celebrated and useful in every way among them—namely a numerical Trigon whose base is the Octonary. Thus in many demonstrations they used the number* :math:`36`, *especially in Harmonics*.
  *For in the dispositions of the figures of this Number are found these numbers* :math:`12, 9, 8, 6`, *in which numbers they demonstrated that all Harmonic Consonances according to the proportions of Intervals are comprehended. For the Number* :math:`36` *is a square, and its side is* :math:`6`; *it is a Trigon, whose side is* :math:`8`;
  *it is an Oblong Rectangle, whose length is* :math:`9` *and its other length is* :math:`12` (*for four nines and three twelves both make* :math:`36`). *Finally, when these numbers* :math:`6, 8, 9, 12` *are cast into one sum, there arises the Number* :math:`35`, *called Harmony by the Pythagoreans*,
- *to which unity added again completes the Number* :math:`36`. *Moreover, of the numbers collected from their antecedents in natural order (that is, from the trigonal numbers* :math:`1, 3, 6, 10, 15, 21, 28`), :math:`36` *is the first (and the only one below* :math:`1225`) *that is a square, and it has side* :math:`6`, *the first perfect number*
-
-.. folio:: harmonices_mundi:0096
-   :page: p. 6
-
-(*composed, namely, of all its aliquot parts* :math:`3, 2,` *and* :math:`1`).
+ *to which unity added again completes the Number* :math:`36`. *Moreover, of the numbers collected from their antecedents in natural order (that is, from the trigonal numbers* :math:`1, 3, 6, 10, 15, 21, 28`), :math:`36` *is the first (and the only one below* :math:`1225`) *that is a square, and it has side* :math:`6`, *the first perfect number* (*composed, namely, of all its aliquot parts* :math:`3, 2,` *and* :math:`1`).
  *The same is also produced by multiplying the first two squares* :math:`4` *and* :math:`9`. *The same is gathered and composed from the first two cubes* :math:`8` *and* :math:`27`, *together with cubic unity. On account of so manifold a use of this Speculation, this Tetractys was held by the Pythagoreans among the foremost things worthy of consideration and admiration*;
  *and therefore they transferred it to Physics, and especially to the contemplation of the Soul, nor less to Ethics; and they mingled some Theological matters. For as Epiphanius shows from Irenaeus against the Valentinians, they made the Tetractys an oath: and by those four they understood Depth, Silence, Mind, Truth.*
  *Although in the Golden Verses the formula of the oath is not the Tetractys itself, but he who through the Tetractys showed forth the perpetuity of the Soul's Essence. Plutarch, indeed, explained the psychic Tetractys physically, as Sense, Opinion, Science, Mind, and added the verse:*
 
    *The font wherein Nature's perennial vein swells.*
-
 
 *But the mundane Tetractys may be viewed more accurately in this manner: that from unity, produced through the Ternary ratio, with unity taken into the middle to fill the interval, and hedged round on all sides as if with straight lines by Quaternaries, thus at last this Tetractys makes the Denary,*
  *since in this way it is itself the third of the Trigons in generation: (for after unity, the first trigon is* :math:`3`, *whose base is* :math:`2`, *the second* :math:`6`, *whose base is* :math:`3`; *if you draw the three outer lines of these through the two points there, and three here*,
@@ -121,9 +97,6 @@ These things from my own mind.
  *Now the progression of unity is of this kind. For the World is one. The Binary signifies the first multiplicity comprehended in it. The Ternary is the bond and Knot necessary for the fitting together of things: for that two things alone should coalesce into one, apart from a Third,*
  *is not possible.*
 
-.. folio:: harmonices_mundi:0097
-   :page: p. 7
-
 *The Quaternary is the number defining and enumerating the Elements. For the World is a solid body: and two solids always require two means, so that they may agree in continuous proportion. And the sum of these (namely* :math:`1, 2, 3,` *and* :math:`4`) *is the denary*,
  *of which thus far. For this is the adornment of the universe, this the dowry with which its maker endowed it.* Thus far Camerarius from the ancients; with which Hermes Trismegistus (whoever he was) inculcates many agreeing things upon his son Tat: whose words are these, *Unity according to reason embraces the Denary,*
  *and again the Denary embraces unity.* Then he composes the concupiscible faculty of the Soul from :math:`12` avengers, or Ethical vices, according to the number of the signs of the Zodiac, to which he subjects the Body and this power of the Soul verging toward the body: but the Rational faculty of the Soul
@@ -138,12 +111,7 @@ So much by way of digression; let us now return to the Pythagorean demonstration
 
 For to this form of philosophizing through Numbers the Pythagoreans were so devoted,
  that they no longer stood even by the judgment of the ears, by whose indications they had first arrived at this Philosophy; but defined from their Numbers alone what was Concinnous, what inconcinnous, what Consonant, what dissonant, doing violence to the natural instinct of hearing. And this Harmonic tyranny stood until Ptolemy,
- who first, fifteen hundred years ago, asserted the sense of hearing against Pythagorean Philosophy, and received among concinnous intervals not only the proportions mentioned above and the sesquioctave for the Tone, but admitted also the sesquinonan for the minor Tone, and the sesquiquindecimal
-
-.. folio:: harmonices_mundi:0098
-   :page: p. 8
-
-for the semitone;
+ who first, fifteen hundred years ago, asserted the sense of hearing against Pythagorean Philosophy, and received among concinnous intervals not only the proportions mentioned above and the sesquioctave for the Tone, but admitted also the sesquinonan for the minor Tone, and the sesquiquindecimal for the semitone;
  nor did he only add other superparticulars approved by the ears, such as the sesquiquartan and sesquiquintan, but also adopted some from the superpartients, such as between :math:`3 : 5` and between :math:`5 : 8` and others.
 
 In this way Ptolemy indeed emended the Pythagorean speculation on the origin of harmonic proportions as stumbling,
@@ -162,12 +130,7 @@ Nor does this satisfy the theorist, that he knows the Numbers :math:`1, 2, 3` ar
  unless, therefore, these numbers count something else which is more akin to intervals, the philosopher will be able to give no credence to this cause, but will hold it suspect as no cause.
 
 For these reasons, therefore, for twenty years now I have judged that I must labor at this,
- to render this part of Mathematics and Physics more illustrious, by discovering such causes as on the one hand would satisfy the judgment of the ears
-
-.. folio:: harmonices_mundi:0099
-   :page: p. 9
-
-in establishing the Number of Consonances and the rest of the Concinnous intervals, nor run beyond what the ears bear;
+ to render this part of Mathematics and Physics more illustrious, by discovering such causes as on the one hand would satisfy the judgment of the ears in establishing the Number of Consonances and the rest of the Concinnous intervals, nor run beyond what the ears bear;
  and on the other hand would establish a clear and open distinction between the Numbers which form Musical intervals and those alien to this business; and which, finally, with respect both to the Archetype and to the Mind which uses the archetype to conform things to it, would have kinship with intervals, and thereby rest upon the clearest verisimilitude.
  Since therefore the terms of Consonant intervals are continuous quantities, the causes also which separate them from Dissonant ones must be sought from the family of continuous quantities, not from abstract Numbers as discrete quantity; and since it is the Mind that so conformed human Souls that they are delighted by this interval
  (which is the genuine definition of consonant and dissonant), the differences of the one from the other, and the causes by which these intervals become harmonic, must also have a mental and intellectual essence: namely this, that the terms of consonant intervals are properly knowable, while those of dissonant ones are either improperly knowable or unknowable.

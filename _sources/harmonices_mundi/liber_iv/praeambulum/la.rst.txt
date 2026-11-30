@@ -3,14 +3,12 @@
 :canonical_id: IV.Praeambulum
 :order: 1
 :folio: harmonices_mundi:0195
+:folios: harmonices_mundi:0195, harmonices_mundi:0196, harmonices_mundi:0197
 
 .. _hm-liber-iv-praeambulum-la:
 
 Praeambulum & Ratio Ordinis
 ===========================
-
-.. folio:: harmonices_mundi:0195
-   :page: p. 105
 
 .. rst-class:: latin-source
 
@@ -30,9 +28,6 @@ Libro I. comment: in I Euclidis
 | Excudebat Johannes Plancus.
 | ANNO M. DC. XIX.
 
-.. folio:: harmonices_mundi:0196
-   :page: p. 106
-
 Praeambulum & Ratio Ordinis.
 ----------------------------
 
@@ -43,9 +38,6 @@ Restabat ut Harmonicas rationes hactenus descriptas in Mundum introduceremus tri
 Etsi vero sparsim libro III. disputationem de harmoniarum Essentia tetigi; plenam tamen hujus metaphysicae disputationis tractationem in principium hujus libri quarti eodem consilio reservandam censui. Cum enim vulgo philosophorum Harmonias non alibi quaerant nisi in cantu; [#f_socrates_musicus]_ sitque inopinabile plerisque Acroama, cum docetur aliud quid esse sonos, aliud Harmonias, quae inesse putantur in sonis: dandum aliquid fuit imbecillitati captus, & Harmoniarum ortus explicandus terminis potius Musicis vulgo notis; nec turbanda fuit aviditas lectoris importuna subtilitate metaphysicarum quaestionum.
 
 At jam porro, cum Harmonias in Natura inque Coelorum motibus patefacere sit animus; vulgus vero philosophorum statim ad primam Harmoniae mentionem concipiat siderum Musicam vocalem, auditu percipiendam; & cum Scipione Ciceroniano arrectis auribus adstet, excepturus *tantum & tam dulcem sonum*: Cum proclive sit, rerum imperitos cum illo ipso somniatore Cicerone argumentari, *Non posse silentio tantos incitari motus*, & cum Pythagoraeis ex :person:`Aristotele <aristotle>` rationem reddere, cur coelestis sonus non exaudiatur in Terris: quae praeconceptae opiniones plurimum obstant lectoribus, ad Naturae penetralia contendentibus; adeoque & absterrere possent multos judicio pollentes, veritatisque sectatores, ut nugamenta ista Pythagorica, vix eminus agnita, aspernantes, librum non lectum abjicerent: his de causis idoneus mihi visus est hic ipse locus, in quem disputationem hanc summe necessariam referrem.
-
-.. folio:: harmonices_mundi:0197
-   :page: p. 107
 
 Movit me & :person:`Ptolemaei <ptolemy>` exemplum : qui cum libris 2. prioribus operis sui Harmonici absolvisset doctrinam Harmonicam, quae est de cantu, jamque libro tertio demonstrandum suscepisset, omnes naturas perfectas Harmonica vi participare : disputationem & ipse incipit ab hac eadem quaestione : *Sub quod genus rerum referenda sit Natura seu vis Harmonica, ejusque scientia.* Etsi igitur examen & censuram :person:`Ptolemaei <ptolemy>`, ego in hujus mei operis appendicem rejeci : at quid ad hanc :person:`Ptolemaei <ptolemy>` quaestionem ex meis principiis respondendum videatur, id ob dictam causam hoc quarto libro praemitti debuit. Nec id tantum ad praemuniendum lectorem, avertendasque sinistras opiniones pertinet; sed etiam ad explicationem fundamentalem totius quarti libri ; ut quia de Harmoniis radiorum sideralium dicturi sumus, quae & quot sint numero, quibusque geometricis principiis formentur ; prius sciamus, quae sit Harmoniarum essentia, citra & sonorum, qui hic nulli sunt, & ipsorum etiam radiorum considerationem ; & quodnam earum proprium subjectum, qui termini; sintne in rebus extra intellectum, an in sola anima, quo medio percipiantur, introrsumque recipiantur; qua re dijudicentur ; quis effectus hanc perceptionem & agnitionem, quo authore seu primo motore, consequatur: quibus rebus tam generaliter quam specialium subjectorum collatione explicatis, postea nobis facile erit de Animorum, ipsiusque Naturae sublunaris essentia & proprietatibus, Metaphysice disserere, Naturaeque arcana paulo, quam erant hactenus, in majori luce locare.
 

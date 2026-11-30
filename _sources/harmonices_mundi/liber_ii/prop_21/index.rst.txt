@@ -2,15 +2,13 @@
 :canonical_id: II.Prop. XXI
 :order: 10
 :folio: harmonices_mundi:0073
+:folios: harmonices_mundi:0073
 
 .. _hm-liber-ii-prop_21-en:
 .. _hm-liber-ii-prop_21:
 
 Proposition XXI: Plane Figures of Four or More Species Do Not Meet
 ==================================================================
-
-.. folio:: harmonices_mundi:0073
-   :page: p. 57
 
 **Proposition XXI.**
 

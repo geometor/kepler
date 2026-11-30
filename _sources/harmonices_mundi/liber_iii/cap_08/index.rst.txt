@@ -2,6 +2,7 @@
 :canonical_id: III.Cap. VIII
 :order: 9
 :folio: harmonices_mundi:0136
+:folios: harmonices_mundi:0136, harmonices_mundi:0137, harmonices_mundi:0138, harmonices_mundi:0139, harmonices_mundi:0140
 
 .. _hm-liber-iii-cap_08-en:
 .. _hm-liber-iii-cap_08:
@@ -9,18 +10,12 @@
 Chapter VIII: Thirteen Minimum Steps of the Chromatic-Enharmonic Octave
 =======================================================================
 
-.. folio:: harmonices_mundi:0136
-   :page: p. 46
-
 **Chapter VIII.**
 
 *On the number and order of the smallest intervals of one octave.*
 
 The lowest and highest intervals, as well as the fourth—this one by nature, those in imitation of nature—have been made major tones; from which again, in imitation of nature, which cuts the minor tone into a semitone and a diesis, semitones 15:16 are likewise cut off for the sake of greater variety, especially in the turns or windings of song, and that in the upper part of the interval:
  there remain therefore in the lower part Limmata, or major dieses 128:135, which exceeds the diesis 24:25 by one comma.
-
-.. folio:: harmonices_mundi:0137
-   :page: p. 47
 
 But the chief necessity of this cutting off lies in the highest interval, which in the preceding chapter we made a major tone, because hard song uses at the top either the semitone or the major tone promiscuously and as occasion arises, yet more frequently the former and almost customarily,
  for the reason that just as the ordinary seventh makes an epitrite or fourth 3:4 with the fourth (namely 405 with 540 of the previous chapter), so too this extraordinary VII loves to make a perfect fifth, or 2:3, with III, because III is proper to the hard genus, namely 576, so that the song may thus become sharper. And indeed 2:3 of 576 is 384, which with VIII, namely with 360, makes 16:15.
@@ -34,13 +29,7 @@ Thus there arise in one octave altogether thirteen strings, in these least numbe
    .. picture:: 0137.g1.png
       :alt: Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)
       :caption: Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
-
-   .. picture:: 0137.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)
-      :caption: Calibrated vectorization (0137.g1.svg): Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
-
-.. folio:: harmonices_mundi:0138
-   :page: p. 48
+      :class: archival-plate
 
 You see in two places a pair of semitones coming together below the diesis, which I said above would happen. And instrument makers seize upon this in organs, using two semitones in place of a tone whenever they introduce some rather unfamiliar shift.
  Although by a rule of their craft they temper all intervals so that none is left pure, yet they relieve and soften the imperfection of the rest with the least loss of perfection in those intervals which ought to be perfect; by which means it comes about that all tones for organists are equal, the limma also equal to the semitone, and so two semitones make a tone for them by a perfect bisection; and so that this may succeed the more easily, not even the diesis retains its demonstrative perfection among them.
@@ -57,12 +46,7 @@ but altogether easy and expeditious, as most mechanical things ought to be; whic
 Then, erasing the points of division, they divide these remaining :math:`17` anew into another :math:`18`, and with a second fret cut off one as before, and repeat this twelve times: with the twelfth cutting-off, they say so much of the String is left that between it and the Whole there is the Consonance of an octave.
 Let the string's length therefore be :math:`100000`. If :math:`18` parts make :math:`100000`, what is :math:`17`? It yields :math:`94444`. Again, if :math:`18` equal :math:`94444`, what is :math:`17`? It yields :math:`89198`. And if :math:`18` equal :math:`89198`, what is :math:`17`? It yields :math:`84242`, etc. In this way twelve numbers come forth for as many intervals, beside which are placed the Numbers required by the true ratio demonstrated hitherto, in the whole string's quantity.
 
-If this ratio were exact, then indeed the ratio repeated twelve times would equal the double ratio between :math:`1` and :math:`2`, which good Arithmeticians know to be false, since :math:`1:2` and :math:`17:18` are incommensurable. Yet
-
-.. folio:: harmonices_mundi:0139
-   :page: p. 49
-
-this mechanical division of the string satisfies hearing after a fashion, because each number approaches the true one placed beside it, and because lute strings are tensile,
+If this ratio were exact, then indeed the ratio repeated twelve times would equal the double ratio between :math:`1` and :math:`2`, which good Arithmeticians know to be false, since :math:`1:2` and :math:`17:18` are incommensurable. Yet this mechanical division of the string satisfies hearing after a fashion, because each number approaches the true one placed beside it, and because lute strings are tensile,
 and of a somewhat varying sound—higher at the start, while their motion is still large, freshly released from the finger; lower and slacker as the breadth of vibration narrows while the string returns into itself. Moreover there is a difference in a gentler or stronger touch, and in a wider or more restrained pluck, according to the Musician's skill.
 
 +-------+-----------------+----------------------------------+
@@ -106,12 +90,7 @@ It is clear, therefore, that the ears judge the consonance between :math:`50363:
 The same judgment holds for the Harmony between :math:`100000` and :math:`67025`: for though at first the ears do not distinguish it from :math:`66667`, the just length of the truly consonant Part, yet its remainder :math:`32975` is not half of :math:`67025`. Otherwise therefore will its double :math:`65950` accord, otherwise :math:`67025` itself, since these strings compared together make a different sound.
 Therefore, that the ears do not distinguish them in Harmony happens because they approve the middle number, if sense be sharpened by reason—namely :math:`66667`, so that its complement is :math:`33333`, namely its exact half.
 
-With the sharpness of sense now established in judging the Harmony of :math:`2` to :math:`3`,
-
-.. folio:: harmonices_mundi:0140
-   :page: p. 47bis
-
-and likewise :math:`1` to :math:`3`,
+With the sharpness of sense now established in judging the Harmony of :math:`2` to :math:`3`, and likewise :math:`1` to :math:`3`,
 it follows that we judge similarly of :math:`2` and :math:`3` with :math:`5`, and of :math:`1` and :math:`3` with :math:`4`. For if :math:`59785` accorded with :math:`100000`, and so also the remainder :math:`40215`, surely this is not two-thirds of that, whereas the perfect Consonance of the *Bessis* (:math:`2:3`) has already been justified, namely :math:`60000` with :math:`40000`.
 In this manner hearing, if sharpened by reason, is carried across from one division to another, beginning from the unison, whose recognition and judgment is easiest, until it passes through all, approving the parts which my numbers mark and rejecting the Mechanical ones of the first order.
 

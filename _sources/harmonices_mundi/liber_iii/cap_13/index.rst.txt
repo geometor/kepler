@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. XIII
 :order: 14
 :folio: harmonices_mundi:0151
+:folios: harmonices_mundi:0151, harmonices_mundi:0152, harmonices_mundi:0153, harmonices_mundi:0154, harmonices_mundi:0155, harmonices_mundi:0156
 
 .. _hm-liber-iii-cap_13-en:
 .. _hm-liber-iii-cap_13:
 
 Chapter XIII: Naturally Concinnous Melody (Victimae Paschali Laudes)
 ====================================================================
-
-.. folio:: harmonices_mundi:0151
-   :page: p. 61
 
 **Chapter XIII.**
 
@@ -29,19 +27,13 @@ Concinnous song, therefore, and apt to the judgment of human ears, is that which
    .. picture:: 0151.g1.png
       :alt: Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)
       :caption: Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
-
-   .. picture:: 0151.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)
-      :caption: Calibrated vectorization (0151.g1.svg): Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
+      :class: archival-plate
 
 Here the initial sound is on the key *G*, with which in soft song *b, c, d, g* concord. Therefore the song runs out (first having made a downward turn) to the consonant key *c*, and leaps cleanly over the dissonant place *A*—though it would have been the same if it had touched it, but with a brief stay; while the whole remaining series intones chiefly on the places *b, d, g*, expressing such a skeleton of the octave, returning most frequently to *d*, afterward to *b*, and occasionally rising above to *g*, to all these places markedly: not so to *a* or to *f*, places dissonant with the first; and at length it returns to *G* and ends there.
 
 Concerning this definition of song, many things come to us to be noted.
 
 I. The parts of song, of all or some of which every song consists, Euclid names these four: *Agoge* [Ἀγωγὴν], *Tone* [Τονὴν], *Petteia* [Πεττείαν],
-
-.. folio:: harmonices_mundi:0152
-   :page: p. 62
 
 and *Ploke* [Πλοκὴν], the words themselves indicating what they are. For *Agoge* is the leading of the voice from the proposed root up to a place consonant with the root, or from one consonant to another consonant either with it or with the first root. *Tone* is the dwelling in a place, either the first or one consonant with it, or even one consonant with the preceding, though it be not consonant with the first. *Ploke*, or interweaving, is a certain species or coloring of *agoge*, just as *petteia*, or sporting, is of *tone*; and as *Agoge* is to *Tone*, so is *Ploke* to *Petteia*; because *agoge* crosses as it were directly, while *ploke* wanders about in crossing around *agoge*, like a dog around a traveler.
 
@@ -53,21 +45,13 @@ II. When song is defined thus, that it begins from a certain sound which is the 
 
 *[Musical example: Christ ist erstanden (in F/C clef, beginning on d).]*
 
-III. A similar exception holds in that regular song is said with its *tone* or *petteia* to aim at places consonant with the root of the octave. For frequently in the middle of a longer melodic course these parts turn around
-
-.. folio:: harmonices_mundi:0153
-   :page: p. 63 [impr. 73]
-
-places dissonant with the first root; yet this is done for the sake of variety, and is just as if a new melody were mingled with the former melody, in whose dissonant place some new beginning were fixed, or a new octave skeleton were marked out. It is like an excursion or digression in an oration; therefore we do not linger in such things, but quickly return as it were to the principal skeleton. And as long as *tone* and *petteia* turn about dissonant notes, we understand that the song is not yet ending; for at the very end one must return not only to consonances, as a rule, but also to the very root of one's own octave. From this articulation of song and aiming at consonances, the ancients seem to have called even simple song *Harmony*, not otherwise than as a seemly and apt correspondence of limbs, which is the soul of form, would be called harmony—as it were, beauty; for *Harmonia* was also the name of a woman.
+III. A similar exception holds in that regular song is said with its *tone* or *petteia* to aim at places consonant with the root of the octave. For frequently in the middle of a longer melodic course these parts turn around places dissonant with the first root; yet this is done for the sake of variety, and is just as if a new melody were mingled with the former melody, in whose dissonant place some new beginning were fixed, or a new octave skeleton were marked out. It is like an excursion or digression in an oration; therefore we do not linger in such things, but quickly return as it were to the principal skeleton. And as long as *tone* and *petteia* turn about dissonant notes, we understand that the song is not yet ending; for at the very end one must return not only to consonances, as a rule, but also to the very root of one's own octave. From this articulation of song and aiming at consonances, the ancients seem to have called even simple song *Harmony*, not otherwise than as a seemly and apt correspondence of limbs, which is the soul of form, would be called harmony—as it were, beauty; for *Harmonia* was also the name of a woman.
 
 IV. As for *Agoge*, it again is various; for it does not always pass in act through all intervening places, but often leaps over some and is carried by a leap from one note to one consonant with it; and then it is *agoge* only in potency, and almost mere *petteia* or *tone*, which is the most frequent custom of our trumpeters when they sound a battle-call or cavalry charge: for then scarcely anything is heard except the skeleton of the octave. Consider whether that ancient *Nomos orthios* [Νόμος ὄρθιος] was of this kind.
 
 V. Since concinnous song consists of its elements, which are concinnous intervals, those must first be defined more accurately.
 
 For in a twofold sense intervals are called concinnous or inconcinnous. First, intervals taken singly each by itself, with respect to their origin, are called concinnous or inconcinnous: those indeed which Nature admits in the divisions of consonant intervals, and these which do not result from comparisons of consonances, altogether alien from Harmony, as was explained in Chapter IV. Second, with respect to song or melody itself, there is this distinction even among the intervals of music, or those concinnous in the first sense: that certain of them, considered jointly, although they are concinnous by Nature—namely having arisen from the comparison and abstraction of harmonies—are nevertheless by usage rejected as inconcinnous by melodies in a certain respect. *Tone* and *petteia* presuppose and regard the former sense, whereas *Agoge*, both stepwise and leaping, regards chiefly this latter sense. These become inconcinnous, again, on two accounts: either with respect to the Genus or skeleton of the octave, because they are simply not used in it and do not form it, or if they are arranged in an order other than Nature taught above in Chapter VII—as if someone wished to arrange three semitones in a row: a semitone is indeed concinnous in the first sense, yet this ordering of semitones is not concinnous in this second sense. Thus the diesis, concinnous by Nature, is nevertheless in either the hard or the soft Genus of song inconcinnous by itself; or finally, they are not sung in succession, nor permitted to a leap of a melodic voice, nor suited to *Agoge*.
-
-.. folio:: harmonices_mundi:0154
-   :page: p. 64
 
 In this second sense, therefore, the inconcinnous and forbidden intervals are comprehended as it were by these principal laws:
 
@@ -89,9 +73,6 @@ VIII. Akin to this is that three tones in succession in the lowest place of the 
 
 IX. Two semitones do not naturally coalesce into one tone, although the difference in hearing is small; as if the octave were to begin from *E*, between *ce* and *de* there would arise the interval :math:`225:256` from composition, which is naturally inconcinnous—see Chapter IV.
 
-.. folio:: harmonices_mundi:0155
-   :page: p. 65
-
 X. In general, every System of the octave is inconcinnous which does not establish both a fourth and a fifth below.
 
 Most of these laws will soon serve us in establishing the number of the Modes in the following Chapter.
@@ -102,9 +83,4 @@ It is no wonder this happens in the Latin language, since the later Greeks did t
 
 Second, the Ionic [or vernacular] tongues which use rhythm—German, French, Spanish, Italian—make either the final or the penultimate syllable of a verse acute, and utter the whole verse as if acute and grave syllables followed one another alternately, whether this actually holds, as in apt German verse, or does not hold, as frequently in French. Thus all their verse is similar either to Trochaic or to Iambic, and those either Acatalectic—*Schöpffer Himmels und der Erden*; *Nun bitten wir den Heylgen Geist*—or catalectic—*Deß sich wundert alle Welt*; *Er ist der Morgensterne*. Therefore musicians fix the seat of dissonant sounds on grave or shortened syllables, and of consonant ones on acute syllables.
 
-Third, when song receives its measure not from the syllables of the text, but from the *Tactus* [beat]—and this follows either duple or triple proportion—they reserve the first part of the beat indeed for consonances, and the latter part (and in triple time the shorter part, which is signified by the raising of the hand) chiefly for dissonances;
-
-.. folio:: harmonices_mundi:0156
-   :page: p. 66
-
-and they take care as far as possible lest any syllable occupy the first half of the beat other than one that is to be uttered acutely, or lest two longs be thrust into the last part of the beat.
+Third, when song receives its measure not from the syllables of the text, but from the *Tactus* [beat]—and this follows either duple or triple proportion—they reserve the first part of the beat indeed for consonances, and the latter part (and in triple time the shorter part, which is signified by the raising of the hand) chiefly for dissonances; and they take care as far as possible lest any syllable occupy the first half of the beat other than one that is to be uttered acutely, or lest two longs be thrust into the last part of the beat.

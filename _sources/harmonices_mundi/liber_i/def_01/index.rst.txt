@@ -2,15 +2,13 @@
 :canonical_id: I.Def. I
 :order: 2
 :folio: harmonices_mundi:0024
+:folios: harmonices_mundi:0024
 
 .. _hm-liber-i-def_01-en:
 .. _hm-liber-i-def_01:
 
 Definition I: Regular Plane Figures
 ===================================
-
-.. folio:: harmonices_mundi:0024
-   :page: p. 6
 
 A **regular plane figure** is said to be one that has all its sides equal and all its angles facing outward equal.
 

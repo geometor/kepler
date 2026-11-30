@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. III
 :order: 4
 :folio: harmonices_mundi:0118
+:folios: harmonices_mundi:0118, harmonices_mundi:0119, harmonices_mundi:0120, harmonices_mundi:0121
 
 .. _hm-liber-iii-cap_03-en:
 .. _hm-liber-iii-cap_03:
 
 Chapter III: Harmonic Means and the Trinity of Concordant Pitches
 =================================================================
-
-.. folio:: harmonices_mundi:0118
-   :page: p. 28
 
 **Chapter III.**
 
@@ -23,12 +21,7 @@ multiply each by itself and both by each other; add the two smaller of the three
 Thrice :math:`3` is :math:`9`; thrice :math:`5` is :math:`15`; five times :math:`5` is :math:`25`: thus :math:`9, 15, 25` are made. Add :math:`9` and :math:`15`, making :math:`24`; add :math:`15` and :math:`25`, making :math:`40`; double :math:`15`, making :math:`30`. These three sought are :math:`24, 30, 40`, whose differences are :math:`6, 10`. For as :math:`3` to :math:`5`, so :math:`24` to :math:`40`, and :math:`6` to :math:`10`. In least coprimes: :math:`12, 15, 20`.
 
 This indeed is truly a harmonic proportion for me as well, because not only is the proposed ratio between :math:`3` and :math:`5` harmonic, by the Corollary to Prop. VIII, but the found Mean :math:`15` also forms consonant ratios with the extremes :math:`12` and :math:`20`, by the same Corollary. Yet this does not always happen.
-For whenever, between two numbers thus proposed, the Arithmetic mean determines dissonant ratios with the extremes,
-
-.. folio:: harmonices_mundi:0119
-   :page: p. 29
-
-so often does this operation also yield three numbers in a proportion truly not Harmonic, even though the two initially proposed contain by themselves a harmonic ratio. So it happens in :math:`1:6`, :math:`1:8`, :math:`3:4`, :math:`4:5`, :math:`5:6`, :math:`2:5`, :math:`3:8`, :math:`5:8`.
+For whenever, between two numbers thus proposed, the Arithmetic mean determines dissonant ratios with the extremes, so often does this operation also yield three numbers in a proportion truly not Harmonic, even though the two initially proposed contain by themselves a harmonic ratio. So it happens in :math:`1:6`, :math:`1:8`, :math:`3:4`, :math:`4:5`, :math:`5:6`, :math:`2:5`, :math:`3:8`, :math:`5:8`.
 For example, between :math:`2` and :math:`5`, that is :math:`4` and :math:`10`, the Arithmetic mean is :math:`7`, not harmonic, because :math:`7` accords with neither :math:`4` nor :math:`10`, by Prop. V. Operate therefore by the Rule: the numbers :math:`14, 20, 35` come forth with excesses :math:`6, 15`, where :math:`20` would be called a harmonic mean by the ancients,
 because as :math:`14` is to :math:`35` (that is, :math:`2` to :math:`5`), so is :math:`6` to :math:`15`. Yet the ears utterly reject :math:`20:35` (that is, :math:`4:7`) and :math:`14:20` (that is, :math:`7:10`).
 
@@ -49,9 +42,6 @@ From these it follows that one double can have two means, also consonant with on
 for :math:`3:4` is either in the first place from the shorter string, or in the middle, or in the last; and in each case, of the remaining Elements either the greater :math:`4:5` is toward the shorter string, or the lesser :math:`5:6`.
 
 The individual cases are to be expressed by individual Quaternions of Numbers, as follows in the table:
-
-.. folio:: harmonices_mundi:0120
-   :page: p. 30
 
 +-------------+-------------+-------------+--------------------+
 | Order of Least Consonant Ratios         | Bundle of Two      |
@@ -79,12 +69,7 @@ For although a single consonance arises from all these string magnitudes :math:`
 In vain do others seek the cause of this from elsewhere: some from the threefold dimension of perfect quantity, or body, as what extends in length, breadth, and depth; some from the perfection of the number three; others from the adorable Trinity itself in the Godhead.
 
 In vain, I say, all of them: for neither does solid quantity enter into this matter, since I have taught the origin of harmonic proportions from plane figures,
-and solid quantity is very far different in the cause of knowledge from plane, inasmuch as the former uses two mean proportionals, which
-
-.. folio:: harmonices_mundi:0121
-   :page: p. 31
-
-it is impossible to know indiscriminately; nor can any power belong to number insofar as it is considered as numbering; nor again is the origin of this Trinity immediately from the divine essence by exemplary causation, since it appeared above
+and solid quantity is very far different in the cause of knowledge from plane, inasmuch as the former uses two mean proportionals, which it is impossible to know indiscriminately; nor can any power belong to number insofar as it is considered as numbering; nor again is the origin of this Trinity immediately from the divine essence by exemplary causation, since it appeared above
 that the cause of the matter is compounded from the principles already explained, which in no way intend any number of voices in itself, but, fitting the voices themselves one by one to one another harmonically, and thus as though doing something else, accidentally bring about something like divine things on account of the same number—which likewise frequently happens in very many other things.
 
 In short, this ternary number is not the efficient cause of Harmonies, but their effect, or the companion of produced harmony; it does not inform harmonies, but is the resplendence of form; it is not the matter of harmonic voices, but an offspring begotten from material necessity; it is not the end (οὗ ἕνεκα), but the boundary of the work;

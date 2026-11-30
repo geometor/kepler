@@ -3,14 +3,12 @@
 :canonical_id: I.Def. I
 :order: 2
 :folio: harmonices_mundi:0024
+:folios: harmonices_mundi:0024
 
 .. _hm-liber-i-def_01-la:
 
 Definitio I — De Figura Plana Regulari
 ======================================
-
-.. folio:: harmonices_mundi:0024
-   :page: p. 6
 
 .. rst-class:: latin-source
 

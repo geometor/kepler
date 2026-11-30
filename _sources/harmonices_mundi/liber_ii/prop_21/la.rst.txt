@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XXI
 :order: 10
 :folio: harmonices_mundi:0073
+:folios: harmonices_mundi:0073
 
 .. _hm-liber-ii-prop_21-la:
 
 Propositio XXI — Quatuor vel Plurium Specierum Impossibilitas
 =============================================================
-
-.. folio:: harmonices_mundi:0073
-   :page: p. 57
 
 .. rst-class:: latin-source
 

@@ -2,15 +2,13 @@
 :canonical_id: III.Cap. XVI
 :order: 17
 :folio: harmonices_mundi:0170
+:folios: harmonices_mundi:0170, harmonices_mundi:0171, harmonices_mundi:0172, harmonices_mundi:0173, harmonices_mundi:0174, harmonices_mundi:0175, harmonices_mundi:0176, harmonices_mundi:0177, harmonices_mundi:0178, harmonices_mundi:0179, harmonices_mundi:0180, harmonices_mundi:0181, harmonices_mundi:0182, harmonices_mundi:0183, harmonices_mundi:0184, harmonices_mundi:0185, harmonices_mundi:0186, harmonices_mundi:0187, harmonices_mundi:0188, harmonices_mundi:0189, harmonices_mundi:0190, harmonices_mundi:0191, harmonices_mundi:0192, harmonices_mundi:0193
 
 .. _hm-liber-iii-cap_16-en:
 .. _hm-liber-iii-cap_16:
 
 Chapter XVI: On Political Proportions and the Three Means
 =========================================================
-
-.. folio:: harmonices_mundi:0170
-   :page: p. 80
 
 **CHAPTER XVI.**
 
@@ -26,12 +24,7 @@ some of these signs command silence, some sound, certain ones a long sound, othe
 
 Let harmonic polyphony therefore be defined by us thus: that there be two, three, four, or more voices—or Concinna and fit Melodies such as we described in Chapter XIII—all of the same Genus, and of the same or kindred Modes, proceeding together in such a way
 that they make concords either pure or seasoned by a very brief punctuation of Concinna dissonances—not, however, identical in perpetual tenor, nor the same in immediate succession, but varied for delight by the very alternation of successions.
-For just as, in proportion, the Consonance of two voices stands to the Unison, so does Harmonic Song stand to the simple Melody of a single
-
-.. folio:: harmonices_mundi:0171
-   :page: p. 81
-
-voice; from which principle depend all the members of the definition, which I shall explain in turn.
+For just as, in proportion, the Consonance of two voices stands to the Unison, so does Harmonic Song stand to the simple Melody of a single voice; from which principle depend all the members of the definition, which I shall explain in turn.
 
 .. admonition:: Marginal Note (fol. 0171, p. 81)
 
@@ -56,12 +49,7 @@ For if any such thing had been done in the extremes, all variation of intervals 
 namely either upward into high pitch or downward into low. Better therefore it was that the polyphony be fixed or tethered in a narrow place upon some intermediate voice, as one boundary of its parts, while the variation of intervals tends from it partly upward, partly downward.
 Yet the lower of the middle voices ought not to be straitened, because the Idea of the song, assigned to the *Tenor*, the lower of the middle voices, ought both to be free and to move through the middle magnitude of the whole System,
 so that the surrounding voices may be nothing else than its colors and ornaments or inlays. Now lower intervals are always greater than upper ones of the same name.
-So that the *Tenor* might hold the middle place in magnitude, it had to be the lower of the middle voices; and thus the *Altus*
-
-.. folio:: harmonices_mundi:0172
-   :page: p. 82
-
-had to be reduced into narrow compass, not the *Tenor*.
+So that the *Tenor* might hold the middle place in magnitude, it had to be the lower of the middle voices; and thus the *Altus* had to be reduced into narrow compass, not the *Tenor*.
 There remain, then, excursions for the *Discantus* and *Bassus*, yet with this distinction: that the *Bassus*, which sounds low and is expressed by large motion and long strings, wanders in slow measures and large, and therefore harmonic, intervals;
 while the *Discantus*, which sounds high and flies above, and is elicited by short strings and a swift motion of narrow space, ranges everywhere in short and therefore more frequent measures, and in the smallest concinna intervals.
 This, then, is the property of the voices. Now I shall explain the remaining particulars of the definition.
@@ -93,12 +81,7 @@ and not only the Sixteen-angled figure has a demonstration, but also the Fifteen
 and therefore not its own, but borrowed from different figures, the Triangle and the Pentagon, and thus derivative and of the most remote degree; likewise, that the angle of the Pentadecagon indeed fits with others to fill a plane place,
 yet the whole figure does not admit congruence with all its angles. Since therefore 15:16 and its companions approach so closely to Consonances in the manner of their shaping cause, what wonder is it that they are also frequently mingled in practice among consonances:
 whereas, on the contrary, the Tones 8:9 and 9:10 partake with their other terms in the Nine-angled figure, a figure utterly indemonstrable. Wherefore not sweet, but altogether harsh, are the dissonances admitted through them and their companion ratios (4:9, 2:9, 1:9, 9:16, 9:32,
-so 9:5, 18:5, 36:5, 9:20, 9:40, etc.), and much harsher those that are compounded out of the Tritone, the mutilated Diapente (diminished fifth), and similar intervals: concerning which see
-
-.. folio:: harmonices_mundi:0173
-   :page: p. 83
-
-Artusi: for they arise after the Major and Minor Tones and the Semitone,
+so 9:5, 18:5, 36:5, 9:20, 9:40, etc.), and much harsher those that are compounded out of the Tritone, the mutilated Diapente (diminished fifth), and similar intervals: concerning which see Artusi: for they arise after the Major and Minor Tones and the Semitone,
 namely from an unnatural composition of these as Elements: and always, by how much one departs from Nature, by so much one departs from sweetness.
 
 .. admonition:: Marginal Note (fol. 0173, p. 83)
@@ -137,12 +120,7 @@ as when a Measure of double proportion joins five notes of the Discantus with on
 
 III. Of this rarer mixture, therefore, the natural reason is the same as that of the other most frequent and perpetual mixture, when Consonances are varied.
 For just as in a simple Melody, the leading of one single voice from the root of the system through dissonant yet Concinna intervals tends toward places harmonically tempered to the Root, and lingers in them;
-so melodic polyphony, beginning almost from unison, through lesser Concords—commonly called imperfect—or even through these dissonances, tends toward
-
-.. folio:: harmonices_mundi:0174
-   :page: p. 84
-
-greater and perfect consonances, and for the most part (especially at the end) toward Identisonance.
+so melodic polyphony, beginning almost from unison, through lesser Concords—commonly called imperfect—or even through these dissonances, tends toward greater and perfect consonances, and for the most part (especially at the end) toward Identisonance.
 
 .. admonition:: Marginal Note (fol. 0174, p. 84)
 
@@ -177,9 +155,6 @@ whereas, on the contrary, two Fifths make a Ninth, and two Fourths make a Sevent
 which is contrary to the definition.
 VI. Concerning the choice of concords, certain things must also be noted: first, that in general great intervals express great motions of the soul (as in those works of Orlando, *Ubi est Abel* and *Tristis est Anima mea*); small and high ones, joyful motions; low and small ones, sad.
 
-.. folio:: harmonices_mundi:0175
-   :page: p. 85
-
 Next, since harmonic song generally ends in Identisonance, to span a large interval at the end as the text requires, not only must the Bass descend, but the Discantus also ascend, contrary to the nature of ending a song, imitating pipes and the strings of the pandora.
 And then especially shines forth the power of the semitone, explained in the previous chapter: that the natural and ordinary ending of a song by ascent loves to pass over a semitone at the end, at least in those Tones that do not have a semitone immediately above the root of their Octave.
 
@@ -204,9 +179,6 @@ For me, what I have argued thus far abundantly suffices, both for illustrating t
 For being an Astronomer, just as I argue about regular figures not so much geometrically (except where geometry seemed still incomplete) as astronomically and metaphysically, so also I write of the proportions of song not so much musically as geometrically, physically, and finally, as before, astronomically and metaphysically;
 because just as I have need of the five regular solids from Geometry, so too I have need of Proportions and the entire Harmonic apparatus from Music to explain the causes of the proportions of the celestial Orbs, of the Eccentricities, and of the motions in the Apsides.
 As for the art of composing song, which is Musical practice, I by no means profess it; whoever wishes may seek it more rightly from the published books on composing Song by Artusi, named above, and my late friend Seth Calvisius—whom I name not as best, but because I have seen no others.
-
-.. folio:: harmonices_mundi:0176
-   :page: p. 86
 
 **On the Three Means. A Political Digression.**
 
@@ -283,9 +255,6 @@ Since, therefore, between 3, 6, 9, 12, and likewise between 38, 41, 44, 47, ther
 and between 38 and 44 the Arithmetic Mean is 41.
 When, however, to certain numbers, taking account of their magnitude, like amounts are added, then there is a Geometric proportion.
 
-.. folio:: harmonices_mundi:0177
-   :page: p. 87
-
 As:
 
 .. list-table::
@@ -340,9 +309,6 @@ Further, this definition is not true.
 so much so that Bodin denies they make any harmony of themselves—understand, figured harmony; conversely, there are other harmonic proportions in which there is a simple Arithmetic proportion, as 1, 2, 3, and 2, 3, 4, which Bodin himself, forgetting himself, acknowledges as harmonic, though they have nothing of Geometric analogy mixed in.
 So too 3, 4, 5; 4, 5, 6; 1, 3, 5; 2, 5, 8, etc., which latter Bodin wrongly denies make harmonic concords, rising up on the authority of the ancients against the sense of hearing.
 
-.. folio:: harmonices_mundi:0178
-   :page: p. 88
-
 Yet the assertion is somewhat true of that proportion which the ancients, by a false persuasion, called Harmonic. I say, somewhat: if by Ratios of equals you understand Arithmetic Means transformed into other numbers, wherein is no expressed actual equality of Excesses as in the first three.
 For the Harmonic Mean of the Ancients is most properly defined thus: that the proportion of the excesses among three numbers is the same as that of the extremes, as in 3, 4, 6. Whatever such three numbers are, whether truly harmonic or not, it is always true in them
 that *ratios of equals* (or rather arithmetic) *and of likes* (or Geometric) *are blended* in one certain way. The manner is this: given the extremes, as 2 and 5, an arithmetic mean is given; lest it contain a fraction, take the doubles of the extremes, 4 and 10; their arithmetic mean is 7.
@@ -365,9 +331,6 @@ relying on his faulty definition: which, as it had to be stated at the outset, m
 
 I. Since there are three forms of Commonwealth—Popular, Aristocratic, and Royal—
 
-.. folio:: harmonices_mundi:0179
-   :page: p. 89
-
 he compares the popular to Arithmetic proportion, the aristocratic to Geometric, the royal to Harmonic.
 For as in Arithmetic the increments of all numbers, great and small, are equal, so in the Commonwealth the people want burdens, benefits, honors, and magistracies equal for all, tolerating no respect of persons; for example, all must have the right of hunting, whether noble or baseborn, rich or poor.
 And if there is any matter that does not admit division among many, the people wish to cast lots for it; because the lot is blind, not distinguishing noble from baseborn, rich from poor, well-deserving from undeserving, virtuous from vicious, clever from dull.
@@ -382,12 +345,7 @@ For one King, arbiter of all, not by blind impulse like the lot, but by consider
 but alongside this he refers all counsels not so much to individual Orders or men as to the whole body of the State, and its safety, mutual charity, and concord—not otherwise than if in numbers, proportions somewhat deflected from equality and likeness
 —so that they may even be broken if need be—are referred to the common harmony of all, in the way my Harmonic means will be used.
 
-II. Bodin puts forward an example from the *Cyropaedia*, by which all three kinds of proportion can be explained. The boy Cyrus, when he had seen a
-
-.. folio:: harmonices_mundi:0180
-   :page: p. 90
-
-tall man clad in a short tunic,
+II. Bodin puts forward an example from the *Cyropaedia*, by which all three kinds of proportion can be explained. The boy Cyrus, when he had seen a tall man clad in a short tunic,
 
 .. admonition:: Marginal Note (fol. 0180, p. 90)
 
@@ -416,12 +374,7 @@ To this at the end of his book he adapts the Poets, who fashion three daughters 
 IV. The laws of marriage, the chief bond of the state, furnish a shining example of the three proportions. If Patricians are bidden to wed patrician women, and plebeians plebeian women, that is Geometric likeness.
 But if all have the right indiscriminately to seek marriages by lot, or strive as one can by beauty, wealth, or virtue regardless of birth, with no rank forbidden, this will be arithmetic equality. Yet there citizens' minds are torn into factions, here orders are confounded—both ruinous to the Commonwealth.
 Bodin therefore advises permitting poorer Patricians at times to contract wealthy plebeian marriages, and rich Plebeians to marry poor patrician women. For this is advantageous to both orders: to the nobles, indeed, so that enriched in wealth they may uphold the station they hold, and women of this order may be married;
-and to the plebs, so that with the way to honors laid open, they may strive after
-
-.. folio:: harmonices_mundi:0181
-   :page: p. 91
-
-virtue; and finally to the Commonwealth itself, so that the Orders may embrace one another in mutual charity.
+and to the plebs, so that with the way to honors laid open, they may strive after virtue; and finally to the Commonwealth itself, so that the Orders may embrace one another in mutual charity.
 
 Here again he broke Geometric Analogy to produce Harmonic, yet did not reduce it to mere equality of Arithmetic progression. As if Geometric 1, 3, 9 be broken to become 1, 3, 8: as much as this departs from 1, 3, 9, so much is taken from patricians there;
 and by as much as in 1, 3, 8, whose excesses are 2, 5 (whereas before they were 2, 6), we approached the arithmetic progression 1, 3, 5 (because their excesses 2, 2 are equal), so much was given there to the plebs:
@@ -451,12 +404,7 @@ Formerly Analogy was set aside in certain persons of the Orders, now in certain 
 VII. Harmonic tempering animates friendships. For what Concordance is in proportion, that Love—the foundation of Friendship—is in the whole compass of human life.
 But if mere equality of duties is brought in by arithmetic law, there will be no friendship except among equals; and if among unequals a mere and strict Geometric likeness of Duties, in neither case will there be friendship, but in the one a perpetual bargaining and trafficking of duties for one's own profit,
 and in the other a necessary association of Patron and Client, no freedom to show Love, nothing spontaneous.
-Although friendship cannot coexist with frequent injuries, yet it rejects laws and refers all things to the sober and sound judgment of Love, now equal,
-
-.. folio:: harmonices_mundi:0182
-   :page: p. 92
-
-repaying now proportional things of such kind, sometimes neither, always such as seem, according to the occasion, to serve for the preservation of Love: which also, like Harmony by dissonances and like fire by an iron poker, is stirred up by certain injuries, and renews its strength by their free pardon.
+Although friendship cannot coexist with frequent injuries, yet it rejects laws and refers all things to the sober and sound judgment of Love, now equal, repaying now proportional things of such kind, sometimes neither, always such as seem, according to the occasion, to serve for the preservation of Love: which also, like Harmony by dissonances and like fire by an iron poker, is stirred up by certain injuries, and renews its strength by their free pardon.
 
 .. admonition:: Marginal Note (fol. 0182, p. 92)
 
@@ -484,12 +432,7 @@ For this is the subtlety of speech of some men, joined with the greatest obscuri
 yet among the Greeks λόγος is never taken in common usage for the word αἴτιον, whereas in Latin *Ratio* most frequently means cause or Manner. We must therefore keep the custom introduced by the Barbarous translators of the Greek Elements, and take the word *proportion* both for λόγῳ and for Ἀναλογίᾳ, which I often do in this book.
 
 Now therefore Proportion and Concordance are distinguished, and the latter is as it were a certain quality of the former, and the former the subject of the latter. Indeed Concordance belongs to Proportions primarily and of itself, insofar as they are between two terms;
-not insofar as there is among several terms a certain continuity
-
-.. folio:: harmonices_mundi:0183
-   :page: p. 93
-
-of proportion. And two terms of a proportion are consonant not because of position, in which there is prior and posterior, but insofar as two strings are struck together at the same time;
+not insofar as there is among several terms a certain continuity of proportion. And two terms of a proportion are consonant not because of position, in which there is prior and posterior, but insofar as two strings are struck together at the same time;
 nor is this concordance changed when the position of the characters in writing or of the Lute turned upside down is changed. But to a proportion among three or more terms, concordance belongs secondarily, on account of the individual pairs of terms: in which, although the Analogy can be changed when the position is changed,
 namely that which is mixed into them from Geometric proportion, yet the Harmonic quality cannot be changed at the same time. Wherefore what Bodin argues—that those four things, Law, Execution of law, Equity, and Magistrate, are compared to four numbers bound together by Harmonic proportion,
 and just as the consonance perishes when the numbers are transposed, so if forensic processes and execution are held superior to the Laws, and if the Magistrate is placed before equity, the harmony of the state is disturbed: this indeed is in no way to be referred to what is Harmonic in proportions,
@@ -510,12 +453,7 @@ unless there are laws by which he can defend his actions before the people: Citi
 
 Conversely, laws—by the Greek word Νόμοι—signify the distributive part of justice, which in a popular state follows arithmetic equality. Yet if everything is examined by the rigor of laws, injury will be done to very many. For laws lay down rules concerning deeds without any defined variety of circumstances;
 whereas individual deeds are marked by their own circumstances, by which they are either mitigated or aggravated; and since the variety of these is such that they can never be comprehended by any laws. Neither principle, therefore, preserves the Commonwealth by itself alone: rather Bodin teaches that they must be blended,
-so that there be laws, yet few, because a multitude of laws is the richest crop of lawsuits; and that many things be reserved to the discretion of the Magistrate—not only individual deeds, but also some entire classes of deeds, and certain other matters of laws, especially
-
-.. folio:: harmonices_mundi:0184
-   :page: p. 94
-
-the heightening and remission of penalties, the interpretation of the laws themselves, and their application to the circumstances of a deed. Here we are treating not of the threefold form of a Commonwealth, but of the threefold manner of governing each one; a pure principle of equity, free of laws,
+so that there be laws, yet few, because a multitude of laws is the richest crop of lawsuits; and that many things be reserved to the discretion of the Magistrate—not only individual deeds, but also some entire classes of deeds, and certain other matters of laws, especially the heightening and remission of penalties, the interpretation of the laws themselves, and their application to the circumstances of a deed. Here we are treating not of the threefold form of a Commonwealth, but of the threefold manner of governing each one; a pure principle of equity, free of laws,
 is an aristocratic manner of governing, even in a Popular and in a Royal state. The bonds of laws make a popular government, even in a Royal one. But if Laws indeed exist, yet are set aside in place and time at the discretion of a governor appointed by the supreme power,
 that governor, even though appointed by the people, acts the part of a kind of petty King. Such for the most part are Governors of Provinces. He therefore either observes the laws or judges from equity, insofar as the safety of the Commonwealth permits: if otherwise, he does not hesitate to step beyond bounds.
 Just as if someone were to admit the species of proportions that make harmony, such as 2, 3, 4 or 1, 2, 4, and disturb those that make dissonance, changing them into consonant ones, such as 1, 3, 9 into 1, 3, 8, and 3, 5, 7 into 3, 5, 8.
@@ -547,12 +485,7 @@ This tempering Bodin judges harmonic, because he defines Harmonies by the joinin
 
    Satisfaction.
 
-**XIII.** There is also another proportion observable in penal Laws with the same tempering, which touches not the offender, but the honor and satisfaction of the injured person. For he is more severely punished who slays a Prince of the State,
-
-.. folio:: harmonices_mundi:0185
-   :page: p. 95
-
-or one from the College of Electors, than him who slays a farmer; more severely him who slays a freeman, than a slave. For although this variety must be referred to a Geometric similarity between the person and the satisfaction for the injury done to him, yet it is rare:
+**XIII.** There is also another proportion observable in penal Laws with the same tempering, which touches not the offender, but the honor and satisfaction of the injured person. For he is more severely punished who slays a Prince of the State, or one from the College of Electors, than him who slays a farmer; more severely him who slays a freeman, than a slave. For although this variety must be referred to a Geometric similarity between the person and the satisfaction for the injury done to him, yet it is rare:
 conversely, in penalties for homicide there is most of arithmetic equality, especially among Christians, from the divine law by which man is equated to man, and blood is repaid with blood. Therefore this blending of both kinds of ratios belongs to what Bodin calls Harmonic:
 especially this, that in divine law all assassins are punished with death by arithmetic equality, yet the manner of death is in the power of the judge, to be inflicted by a Geometric correspondence upon deeds unlike in the variety of circumstances, as Bodin reports, I think from the Rabbis.
 
@@ -575,12 +508,7 @@ Indeed, out of zeal for the same harmony he will sometimes commute a pecuniary p
 
 **XV.** The law which punishes thieves by hanging, Bodin approves insofar as it rests on the reason that thieves should not multiply,
 so that sins which would otherwise be frequent are punished more severely, which savors of Geometric proportion. The same law he censures on account of Arithmetic equality. For the prosecution of theft, most frequent throughout all towns and villages, usually has plebeian judges,
-who, haling all alike to execution, do not see that they introduce a most unjust inequality of penalties, inflicting the same doom on sins most unequal in circumstances. Most defendants lack that firmness of judgment to guard more against misfortune than against the magnitude of crime: whom opportunity,
-
-.. folio:: harmonices_mundi:0186
-   :page: p. 96
-
-hunger,
+who, haling all alike to execution, do not see that they introduce a most unjust inequality of penalties, inflicting the same doom on sins most unequal in circumstances. Most defendants lack that firmness of judgment to guard more against misfortune than against the magnitude of crime: whom opportunity, hunger,
 zeal for their children, confidence of escaping notice, and the notion of another's wealth make thieves; whereas the deed itself, compared with other things, is held cheap by natural judgment, which even the divine law, punishing theft only with fourfold restitution, seems to confirm.
 Yet if it is equitable and holy, for the sake of the Commonwealth rather, that that portion of men—born to guile and darkness, imitating the nature of mice, digging through walls, disturbing the public security not of fortunes only but also of life—be thinned out like other rapacious beasts;
 certainly regard for the Commonwealth, as has often been said, corresponds to harmonic consonance, nor ought this inquiry to be exercised without the most exact harmonic tempering; lest, while caring for the Commonwealth, life be rashly snatched away for this kind of crime from many who can give hope of a good citizen hereafter.
@@ -613,12 +541,7 @@ this belongs to what Bodin calls Harmonic tempering: for thus both individual si
    of intent.
 
 **XIX.** Those who punish impulses of the mind with a penalty no lighter than if the outcome follows the will, and those who punish a deed from which intention was absent, establish plebeian arithmetic equality with no light fault—there in unlike attempts of the mind, here in unlike misdeeds.
-He who distinguishes here among various forms of attempts—so that one who did everything a meditating mind could bring to pass has the crime's penalty, whether he achieved it or missed the mark; while one who only lay in wait for opportunities, yet did not come to
-
-.. folio:: harmonices_mundi:0187
-   :page: p. 97
-
-the thing itself, by whose wicked image he could have been deterred: this man observes geometric equity. Nor any less does he who punishes bare persuasion to a crime more lightly than the crime itself in the perpetrator; and conversely, he who punishes the author and instigator more severely than the instrument, as one who committed another's crime;
+He who distinguishes here among various forms of attempts—so that one who did everything a meditating mind could bring to pass has the crime's penalty, whether he achieved it or missed the mark; while one who only lay in wait for opportunities, yet did not come to the thing itself, by whose wicked image he could have been deterred: this man observes geometric equity. Nor any less does he who punishes bare persuasion to a crime more lightly than the crime itself in the perpetrator; and conversely, he who punishes the author and instigator more severely than the instrument, as one who committed another's crime;
 and finally, he who punishes more lightly one whom a great force of lust or anger swept off course, than one who, calmer from those passions, accomplished everything with a premeditated mind. The same must be held concerning the variety of outcomes.
 He deserves the same penalty who robs a traveler of three obols, if in his mind he gaped after great booty, as he who snatched a talent: conversely, he deserves a lesser penalty who, when he could have carried off the whole weight of gold, took little, than he who snatched a purse holding a few pennies.
 These Geometric distinctions Bodin indeed refers to the philosophical estimation of crimes; yet penalties by which examples are publicly set, pertaining to public tranquillity, he exempts from that universal equality: so that thus deeds which run into the eyes of citizens are more frequently animadverted upon publicly;
@@ -653,9 +576,6 @@ Nor yet is a higher magistrate wholly forbidden to use harmonic tempering, and t
 
 3. That also savors of something harmonic (in Bodin's sense), that by the custom of certain nations things taken by theft are compensated not simply, but fourfold, and other things fivefold;
 equally indeed by all, yet unequally for diverse things, in which the diverse magnitude of the injury, not the bare price of the thing, is estimated by a geometric ratio.
-
-.. folio:: harmonices_mundi:0188
-   :page: p. 98
 
 .. admonition:: Marginal Note (fol. 0188, p. 98)
 
@@ -708,12 +628,7 @@ since arithmetic equality is disturbed: yet they conspire to the preservation of
    Forms of Commonwealth.
 
 **XXII.** In popular rule, which is formed from Arithmetic equality, and in aristocratic rule, which is formed from Geometric similarity, nevertheless some regard for tempering is often had.
-As when the People itself,
-
-.. folio:: harmonices_mundi:0189
-   :page: p. 99
-
-holding sway over affairs, of its own accord entrusts honors, magistracies, and priesthoods chiefly to the patricians; or when the Nobles make the plebeians sharers in certain honors, grant the most lucrative offices to plebeians alone, and most severely avenge injuries inflicted upon them by the Nobles,
+As when the People itself, holding sway over affairs, of its own accord entrusts honors, magistracies, and priesthoods chiefly to the patricians; or when the Nobles make the plebeians sharers in certain honors, grant the most lucrative offices to plebeians alone, and most severely avenge injuries inflicted upon them by the Nobles,
 grant liberty of enjoying pleasures, which of itself savors of a popular state; and permit a certain right of suffrage to the plebeians, in naming a fixed number of Candidates from the stock of the Nobles, out of which number the Nobles themselves afterward entrust Magistracies to whom they will.
 
 This sharing, as long as it stands firm by the free will of that Order with whom the supreme rule lies, maintains the sweetest concert of harmony among the citizens; yet if it be revoked, first complaints of the fined party emerge, then discords, as if with the concert disturbed,
@@ -734,12 +649,7 @@ He could better have used these: 4, 6, 9. For as 6 makes a harmony with 9, while
 and as 6 is the Geometric mean between 4 and 9, concordant with both, so the Nobility is placed between as a bond between the King and the lowest plebs.
 
 Now the Aristocratic form of governing a Kingdom he represents by the numbers of a disjunct Geometric proportion: 3, 6, 5, 10.
-He compares the disjunction to dissensions in the State arising from an overly strict seclusion of the orders,
-
-.. folio:: harmonices_mundi:0190
-   :page: p. 100
-
-not ineptly. Yet this is bad, that he arraigns this disjunction as guilty of discordance. For all these numbers, 3, 6, 5, 10, make a common harmony.
+He compares the disjunction to dissensions in the State arising from an overly strict seclusion of the orders, not ineptly. Yet this is bad, that he arraigns this disjunction as guilty of discordance. For all these numbers, 3, 6, 5, 10, make a common harmony.
 For Geometric Analogy pertains not at all to the affection of Harmony, as has often been said; nor does the difference of that analogy, disjunction. And although, as if correcting himself, on the same page he subjoins another example of numbers of a disjunct proportion destined to the same intent, namely 2, 4, 9, 18:
 in which the sounds marked by 2, 4 truly dissent from the sounds 9, 18, yet this musical discordance is not from that Geometric disjunction, but from its own proper causes, namely from this, that the side of the Nonagon is not among Knowable things (Ἐπιστητά).
 
@@ -769,12 +679,7 @@ I would say that the state of a City and its form of governing is one thing, and
 Those who hold power, whether one, or a few, or all, indeed establish the courts; yet they themselves are occupied with the guardianship of the Commonwealth,
 and rarely exercise judgment themselves, except when it is lawful to use discretion unbound by laws. Conversely, higher offices are rarely entrusted to Judges; rather, laws are prescribed by which they are bound.
 Therefore I would relegate Geometric and Arithmetic progressions to the courts with Aristotle, without mingling regard for the harmonic concerts which befall them. For the temperings which Bodin has hitherto desired in the courts devolve at last, through appeals, to the supreme ruler of the Commonwealth himself.
-And then, when he sets aside the proportions which Aristotle gave to Courts and justice,
-
-.. folio:: harmonices_mundi:0191
-   :page: p. 101
-
-he no longer acts as judge, but performs a higher office, guarding the Commonwealth and its individual members.
+And then, when he sets aside the proportions which Aristotle gave to Courts and justice, he no longer acts as judge, but performs a higher office, guarding the Commonwealth and its individual members.
 To this Ruler indeed, whether it be a king, or the Nobles, or the whole People, I would commend Harmonic proportions, with no regard to geometric Analogy, none to Arithmetic equality, but with a bare regard to concerts;
 and I would bid those subtle Analogies yield in their place to Harmonic concerts, just as the rigid administration of both kinds of justice yields to supreme rule and the safety of the Commonwealth. Good God, what a harvest of disputations is here, if one wished to go through the particulars by comparing!
 For consider the nature of each thing. Geometric analogy is common to Numbers and to continuous quantity, so that it enters into numbers later—then, to be sure, when configuration grants this to quantities, that they can be expressed by number. Now it happens most frequently that the terms embraced by Geometric Analogy are ineffable,
@@ -801,9 +706,6 @@ which, as they are first by nature, and unity indeed is the principle of numbers
 in almost the same manner as I recounted from the Pythagoreans at the beginning of this Book III. Next, unity to him is the King, the vicar of almighty God in the Commonwealth; 2, the Sacred order; 3, the Military or Equestrian order; 4, the People, and that altogether fourfold: Farmers, Scholars, Merchants, Artisans.
 Here he recounts the harmonies comprehended among these numbers in the same manner that I used above: yet he has an idle cause of fear in advancing to the quaternary, as though harmony were disturbed, which is manifest to be false from this whole book.
 Let other causes of stopping at the Quaternary indeed exist and prevail. Moreover, he demonstrates that this form of Commonwealth shines forth in Man himself,
-
-.. folio:: harmonices_mundi:0192
-   :page: p. 102
 
 .. admonition:: Marginal Note (fol. 0192, p. 102)
 
@@ -833,12 +735,7 @@ in which place Bodin touches my heartstrings, the matter of my *Cosmographic Mys
 But how much more plausibly in Book IV of my *Epitome of Copernican Astronomy* has this commixture of equals and similars been demonstrated concerning the principal parts of the World:
 concerning the Sun as Mover, the sphere of the fixed stars as Locator, and the Intermediate region, which is granted to the movable bodies. For equality is established in the parts of matter, so that there is as much of it in the Sun as either in the orb of the outermost sphere or in the intermediate space.
 Now to matter, as to the people, arithmetic equality is due. In turn, similarity of Geometric proportion lies in the density of these three bodies; and again another between the diameters of the moving Sun, the region of the Movables, and the immovable outermost Locating sphere.
-4. Further, Geometric means after a fashion: as between two kinds of motions, one toward the east and the other toward the west, a third
-
-.. folio:: harmonices_mundi:0193
-   :page: p. 103
-
-motion of Trepidation, though of these the latter two subsist only in the imagination of sight, according to the doctrines of Copernicus;
+4. Further, Geometric means after a fashion: as between two kinds of motions, one toward the east and the other toward the west, a third motion of Trepidation, though of these the latter two subsist only in the imagination of sight, according to the doctrines of Copernicus;
 5. between earth and tufa, clay; 6. between metals and stones, ore-bearing clods; 7. between plants and stones, Corals; 8. between animals and plants, Zoophytes; 9. between Quadrupeds and fishes, Amphibians;
 10. between birds and fishes, flying fishes; 11. between Men and Brutes, Apes, or Women according to Plato; 12. between beasts and Angels, Man, mortal in body like the former, immortal in soul like the latter;
 13. between the celestial habitations of the blessed and the Elementary region, the starry heaven; 14. to which add, from the beginning of this book, the two means, namely Air and Water between Fire and Earth; and the rest.

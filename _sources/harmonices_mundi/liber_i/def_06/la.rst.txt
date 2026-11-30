@@ -3,14 +3,12 @@
 :canonical_id: I.Def. VI
 :order: 7
 :folio: harmonices_mundi:0026
+:folios: harmonices_mundi:0026
 
 .. _hm-liber-i-def_06-la:
 
 Definitio VI — Inscribere Figuram Circulo
 =========================================
-
-.. folio:: harmonices_mundi:0026
-   :page: p. 8
 
 .. rst-class:: latin-source
 

@@ -13,7 +13,7 @@
 :kicker: Linz · 1619 · Books I–V · 78 Atomic Leaves · 358 Folios · 4 Tracks
 :description: Kepler's five-book magnum opus spanning Euclidean polygon constructibility (Book I), planar tilings.
 :card_image: harmonices_mundi/liber_v/cap_06/0299.g1.png
-:media_style: inverted-plate
+:media_style: dark-plate
 
 .. _harmonices-mundi-index:
 .. _harmonices-mundi:

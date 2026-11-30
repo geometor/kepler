@@ -3,14 +3,12 @@
 :canonical_id: II.Prop. XVII
 :order: 5
 :folio: harmonices_mundi:0069
+:folios: harmonices_mundi:0069
 
 .. _hm-liber-ii-prop_17-la:
 
 Propositio XVII — Figura Imparilatera Duarum Specierum
 ======================================================
-
-.. folio:: harmonices_mundi:0069
-   :page: p. 51
 
 .. rst-class:: latin-source
 
