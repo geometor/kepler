@@ -1,4 +1,4 @@
-:type: reference
+:type: source_record
 :author: Johannes Kepler
 :editors: Christian Frisch
 :year: 1868

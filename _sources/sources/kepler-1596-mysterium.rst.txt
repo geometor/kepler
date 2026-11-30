@@ -6,6 +6,7 @@
 :site_url: https://geometor.github.io/kepler/
 :excerpt: Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596; 2nd ed. 1621; Frisch Vol. I, 1858).
 
+.. _cite-kepler-1596-mc:
 .. _source-kepler-1596-mysterium:
 
 Mysterium Cosmographicum (1596 / 1621)
@@ -16,3 +17,7 @@ Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (T
 * **Local Path**: ``resources/pdfs/mysterium_1596.pdf``
 * **Rights**: Public Domain worldwide (published 1596 / 1621 / 1858; author died 1630, editor died 1881)
 * **Sections**: Praefatio ad Lectorem, Caput II (Five Regular Solids), Caput XII–XIII (Two Treasures of Geometry & Sphere Ratios), Caput XIV, Notae Authoris (1621)
+
+.. citation-formats::
+
+.. backlinks::

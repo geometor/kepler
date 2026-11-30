@@ -66,43 +66,6 @@
         "cite-copernicus-1543"
       ]
     },
-    "bibliography/coxeter-1973": {
-      "id": "bibliography/coxeter-1973",
-      "docname": "bibliography/coxeter-1973",
-      "type": "reference",
-      "title": "Regular Polytopes (3rd Ed., 1973)",
-      "url": "https://geometor.github.io/kepler/bibliography/coxeter-1973.html",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Definitive modern monograph on regular convex and star polyhedra, Schläfli symbols, and symmetry groups.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Regular Polytopes (3rd Ed., 1973)",
-      "facets": {
-        "author": "H. S. M. Coxeter",
-        "year": "1948",
-        "year_sort": 1948,
-        "year_display": "1948",
-        "edition_year": "1973",
-        "languages": [
-          "English"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Proportion"
-        ]
-      },
-      "bib": {
-        "publisher": "Dover Publications",
-        "place": "New York",
-        "citation_key": "coxeter_1973"
-      },
-      "labels": [
-        "cite-coxeter-1973"
-      ]
-    },
     "bibliography/cusanus-1440": {
       "id": "bibliography/cusanus-1440",
       "docname": "bibliography/cusanus-1440",
@@ -233,205 +196,6 @@
         "cite-euclid-elements"
       ]
     },
-    "bibliography/frisch-1858-v1": {
-      "id": "bibliography/frisch-1858-v1",
-      "docname": "bibliography/frisch-1858-v1",
-      "type": "reference",
-      "title": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
-      "url": "https://geometor.github.io/kepler/bibliography/frisch-1858-v1.html",
-      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Christian Frisch’s critical Latin edition of Mysterium Cosmographicum (1596/1621) and the Mästlin correspondence.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1858",
-        "year_sort": 1858,
-        "year_display": "1858",
-        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
-        "languages": [
-          "Latin"
-        ],
-        "kinds": [
-          "Critical Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature"
-        ]
-      },
-      "bib": {
-        "editors": "Christian Frisch",
-        "publisher": "Heyder & Zimmer",
-        "place": "Frankfurt am Main & Erlangen",
-        "citation_key": "frisch_1858_v1",
-        "locus": "pp. 95–214, 377"
-      },
-      "labels": [
-        "cite-frisch-1858-v1"
-      ]
-    },
-    "bibliography/frisch-1864-v5": {
-      "id": "bibliography/frisch-1864-v5",
-      "docname": "bibliography/frisch-1864-v5",
-      "type": "reference",
-      "title": "Kepleri Opera Omnia, Vol. V (Frisch 1864)",
-      "url": "https://geometor.github.io/kepler/bibliography/frisch-1864-v5.html",
-      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen V",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Christian Frisch’s critical Latin edition of Harmonices Mundi Libri V with editorial commentary.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Kepleri Opera Omnia, Vol. V (Frisch 1864)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1864",
-        "year_sort": 1864,
-        "year_display": "1864",
-        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen V",
-        "languages": [
-          "Latin"
-        ],
-        "kinds": [
-          "Critical Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Proportion",
-          "Nature"
-        ]
-      },
-      "bib": {
-        "editors": "Christian Frisch",
-        "publisher": "Heyder & Zimmer",
-        "place": "Frankfurt am Main & Erlangen",
-        "citation_key": "frisch_1864_v5",
-        "locus": "pp. 75–334"
-      },
-      "labels": [
-        "cite-frisch-1864-v5"
-      ]
-    },
-    "bibliography/frisch-1868-v7": {
-      "id": "bibliography/frisch-1868-v7",
-      "docname": "bibliography/frisch-1868-v7",
-      "type": "reference",
-      "title": "Kepleri Opera Omnia, Vol. VII (Frisch 1868)",
-      "url": "https://geometor.github.io/kepler/bibliography/frisch-1868-v7.html",
-      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen VII",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Christian Frisch’s critical Latin edition of Strena seu de Nive Sexangula.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Kepleri Opera Omnia, Vol. VII (Frisch 1868)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1868",
-        "year_sort": 1868,
-        "year_display": "1868",
-        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen VII",
-        "languages": [
-          "Latin"
-        ],
-        "kinds": [
-          "Critical Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature"
-        ]
-      },
-      "bib": {
-        "editors": "Christian Frisch",
-        "publisher": "Heyder & Zimmer",
-        "place": "Frankfurt am Main & Erlangen",
-        "citation_key": "frisch_1868_v7",
-        "locus": "pp. 715–730"
-      },
-      "labels": [
-        "cite-frisch-1868-v7"
-      ]
-    },
-    "bibliography/gauss-1801": {
-      "id": "bibliography/gauss-1801",
-      "docname": "bibliography/gauss-1801",
-      "type": "reference",
-      "title": "Disquisitiones Arithmeticae (1801)",
-      "url": "https://geometor.github.io/kepler/bibliography/gauss-1801.html",
-      "subtitle": "Disquisitiones Arithmeticae",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Gauss’s cyclotomic theory characterizing compass-and-straightedge constructible regular polygons—resolving the question Kepler raised in Harmonices Mundi Book I.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Disquisitiones Arithmeticae (1801)",
-      "facets": {
-        "author": "Carl Friedrich Gauss",
-        "year": "1801",
-        "year_sort": 1801,
-        "year_display": "1801",
-        "native_title": "Disquisitiones Arithmeticae",
-        "languages": [
-          "Latin"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Construction",
-          "Euclidean"
-        ]
-      },
-      "bib": {
-        "publisher": "Gerhard Fleischer",
-        "place": "Leipzig",
-        "citation_key": "gauss_1801",
-        "locus": "Sectio VII, §§335–366"
-      },
-      "labels": [
-        "cite-gauss-1801"
-      ]
-    },
-    "bibliography/hales-2005": {
-      "id": "bibliography/hales-2005",
-      "docname": "bibliography/hales-2005",
-      "type": "reference",
-      "title": "A Proof of the Kepler Conjecture (2005)",
-      "url": "https://geometor.github.io/kepler/bibliography/hales-2005.html",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Computer-assisted proof (and subsequent 2014/2017 Flyspeck formal verification) of Kepler’s 1611 sphere-packing conjecture from Strena seu de Nive Sexangula.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "A Proof of the Kepler Conjecture (2005)",
-      "facets": {
-        "author": "Thomas C. Hales",
-        "year": "2005",
-        "year_sort": 2005,
-        "year_display": "2005",
-        "languages": [
-          "English"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Logic",
-          "Computation"
-        ]
-      },
-      "bib": {
-        "work_type": "article",
-        "volume": "162(3)",
-        "pages": "1065–1185",
-        "citation_key": "hales_2005",
-        "journal": "Annals of Mathematics"
-      },
-      "labels": [
-        "cite-hales-2005"
-      ]
-    },
     "bibliography/index": {
       "id": "bibliography/index",
       "docname": "bibliography/index",
@@ -439,55 +203,13 @@
       "title": "Bibliography",
       "url": "https://geometor.github.io/kepler/bibliography/",
       "kicker": "GEOMETOR • kepler",
-      "description": "Searchable record-based bibliography of primary Kepler editions, classical geometric authorities, and modern scholarship cited across the GEOMETOR Kepler codices.",
+      "description": "Searchable record-based bibliography of classical, medieval, Renaissance, and contemporary works cited inside Johannes Kepler’s original treatises (ca. 300 BCE – 1609 CE).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
         "kepler-bibliography",
         "bibliography"
-      ]
-    },
-    "bibliography/kepler-1596-mc": {
-      "id": "bibliography/kepler-1596-mc",
-      "docname": "bibliography/kepler-1596-mc",
-      "type": "reference",
-      "title": "Mysterium Cosmographicum (1596)",
-      "url": "https://geometor.github.io/kepler/bibliography/kepler-1596-mc.html",
-      "subtitle": "Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Editio princeps nesting the five Platonic solids between Copernican planetary spheres, with Michael Mästlin’s appendix and orbital calculations (ETH-Bibliothek Zürich Rar 1371 / e-rara-445).",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1.png",
-      "image_alt": "The Cosmographic Mystery",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1596",
-        "year_sort": 1596,
-        "year_display": "1596",
-        "edition_year": "1621",
-        "native_title": "Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum",
-        "languages": [
-          "Latin",
-          "English"
-        ],
-        "kinds": [
-          "Primary Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature",
-          "Proportion"
-        ]
-      },
-      "bib": {
-        "publisher": "Georgius Gruppenbachius",
-        "place": "Tübingen",
-        "citation_key": "kepler_1596_mc"
-      },
-      "labels": [
-        "cite-kepler-1596-mc"
       ]
     },
     "bibliography/kepler-1597-maestlin": {
@@ -569,130 +291,6 @@
       },
       "labels": [
         "cite-kepler-1609-an"
-      ]
-    },
-    "bibliography/kepler-1611-strena": {
-      "id": "bibliography/kepler-1611-strena",
-      "docname": "bibliography/kepler-1611-strena",
-      "type": "reference",
-      "title": "On the Six-Cornered Snowflake (1611)",
-      "url": "https://geometor.github.io/kepler/bibliography/kepler-1611-strena.html",
-      "subtitle": "Strena seu de Nive Sexangula",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Editio princeps of Kepler’s New Year’s treatise on hexagonal snow crystals, rhombic dodecahedra, honeycombs, and densest sphere packing (the Kepler Conjecture).",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1.png",
-      "image_alt": "Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1611",
-        "year_sort": 1611,
-        "year_display": "1611",
-        "native_title": "Strena seu de Nive Sexangula",
-        "languages": [
-          "Latin",
-          "English"
-        ],
-        "kinds": [
-          "Primary Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature",
-          "Proportion"
-        ]
-      },
-      "bib": {
-        "publisher": "Godefridus Tampachius",
-        "place": "Frankfurt am Main",
-        "citation_key": "kepler_1611_strena",
-        "locus": "24 pp."
-      },
-      "labels": [
-        "cite-kepler-1611-strena"
-      ]
-    },
-    "bibliography/kepler-1619-hm": {
-      "id": "bibliography/kepler-1619-hm",
-      "docname": "bibliography/kepler-1619-hm",
-      "type": "reference",
-      "title": "The Harmony of the World (1619)",
-      "url": "https://geometor.github.io/kepler/bibliography/kepler-1619-hm.html",
-      "subtitle": "Harmonices Mundi Libri V",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Editio princeps in five books uniting constructible regular polygons, star polyhedra, musical consonances, and the Third Law of planetary motion.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1.png",
-      "image_alt": "The Harmony of the World",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1619",
-        "year_sort": 1619,
-        "year_display": "1619",
-        "native_title": "Harmonices Mundi Libri V",
-        "languages": [
-          "Latin",
-          "English"
-        ],
-        "kinds": [
-          "Primary Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Proportion",
-          "Nature"
-        ]
-      },
-      "bib": {
-        "publisher": "Godofredus Tampachius / Ioannes Plancus",
-        "place": "Linz",
-        "citation_key": "kepler_1619_hm",
-        "locus": "[8], 66, 255 pp., 5 plates"
-      },
-      "labels": [
-        "cite-kepler-1619-hm"
-      ]
-    },
-    "bibliography/kepler-1621-mc2": {
-      "id": "bibliography/kepler-1621-mc2",
-      "docname": "bibliography/kepler-1621-mc2",
-      "type": "reference",
-      "title": "Mysterium Cosmographicum (2nd Ed., 1621)",
-      "url": "https://geometor.github.io/kepler/bibliography/kepler-1621-mc2.html",
-      "subtitle": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Kepler’s own annotated second edition linking the 1596 Platonic-solid hypothesis to Astronomia Nova and Harmonices Mundi.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Mysterium Cosmographicum (2nd Ed., 1621)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1621",
-        "year_sort": 1621,
-        "year_display": "1621",
-        "native_title": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
-        "languages": [
-          "Latin",
-          "English"
-        ],
-        "kinds": [
-          "Primary Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature",
-          "Proportion"
-        ]
-      },
-      "bib": {
-        "publisher": "Erasmus Kempfer / Godefridus Tampachius",
-        "place": "Frankfurt am Main",
-        "citation_key": "kepler_1621_mc2"
-      },
-      "labels": [
-        "cite-kepler-1621-mc2"
       ]
     },
     "bibliography/pacioli-1509": {
@@ -781,81 +379,6 @@
         "cite-pappus-synagoge-v"
       ]
     },
-    "bibliography/penrose-1974": {
-      "id": "bibliography/penrose-1974",
-      "docname": "bibliography/penrose-1974",
-      "type": "reference",
-      "title": "The Role of Aesthetics in Pure and Applied Mathematical Research (1974)",
-      "url": "https://geometor.github.io/kepler/bibliography/penrose-1974.html",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Introduces Penrose’s aperiodic five-fold tilings—the direct modern descendant of Kepler’s pentagonal-decagonal Aa/Zz plane tiling in Harmonices Mundi Book II.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "The Role of Aesthetics in Pure and Applied Mathematical Research (1974)",
-      "facets": {
-        "author": "Roger Penrose",
-        "year": "1974",
-        "year_sort": 1974,
-        "year_display": "1974",
-        "languages": [
-          "English"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Proportion",
-          "Polyhedra"
-        ]
-      },
-      "bib": {
-        "work_type": "article",
-        "volume": "10",
-        "pages": "266–271",
-        "citation_key": "penrose_1974",
-        "journal": "Bulletin of the Institute of Mathematics and its Applications"
-      },
-      "labels": [
-        "cite-penrose-1974"
-      ]
-    },
-    "bibliography/poinsot-1810": {
-      "id": "bibliography/poinsot-1810",
-      "docname": "bibliography/poinsot-1810",
-      "type": "reference",
-      "title": "Mémoire sur les polygones et les polyèdres (1810)",
-      "url": "https://geometor.github.io/kepler/bibliography/poinsot-1810.html",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Poinsot’s rediscovery of Kepler’s two star dodecahedra and discovery of their two duals, completing the four Kepler–Poinsot regular star polyhedra.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Mémoire sur les polygones et les polyèdres (1810)",
-      "facets": {
-        "author": "Louis Poinsot",
-        "year": "1810",
-        "year_sort": 1810,
-        "year_display": "1810",
-        "languages": [
-          "French"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Polyhedra"
-        ]
-      },
-      "bib": {
-        "work_type": "article",
-        "volume": "10",
-        "pages": "16–48",
-        "citation_key": "poinsot_1810",
-        "journal": "Journal de l’École Polytechnique"
-      },
-      "labels": [
-        "cite-poinsot-1810"
-      ]
-    },
     "bibliography/proclus-in-euclidem": {
       "id": "bibliography/proclus-in-euclidem",
       "docname": "bibliography/proclus-in-euclidem",
@@ -937,85 +460,6 @@
         "cite-rheticus-1540"
       ]
     },
-    "bibliography/thompson-1942": {
-      "id": "bibliography/thompson-1942",
-      "docname": "bibliography/thompson-1942",
-      "type": "reference",
-      "title": "On Growth and Form (2nd Ed., 1942)",
-      "url": "https://geometor.github.io/kepler/bibliography/thompson-1942.html",
-      "subtitle": "Sir D’Arcy Wentworth Thompson (Cambridge, 1917)",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Classic treatise on biological morphogenesis, soap films, honeycombs, and phyllotaxis extending Kepler’s Strena into living nature.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image": "https://geometor.github.io/thompson/_static/figures/fig_nautilus_chambered_spiral.svg",
-      "image_alt": "On Growth and Form",
-      "facets": {
-        "author": "Sir D’Arcy Wentworth Thompson",
-        "year": "1917",
-        "year_sort": 1917,
-        "year_display": "1917",
-        "edition_year": "1942",
-        "site_url": "https://geometor.github.io/thompson/growth_and_form/",
-        "github_url": "https://github.com/geometor/thompson",
-        "languages": [
-          "English"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Nature",
-          "Proportion"
-        ]
-      },
-      "bib": {
-        "publisher": "Cambridge University Press",
-        "place": "Cambridge",
-        "citation_key": "thompson_1942"
-      },
-      "labels": [
-        "cite-thompson-1942"
-      ]
-    },
-    "bibliography/wantzel-1837": {
-      "id": "bibliography/wantzel-1837",
-      "docname": "bibliography/wantzel-1837",
-      "type": "reference",
-      "title": "Recherches sur les moyens de reconnaître si un Problème de Géométrie peut se résoudre avec la règle et le compas (1837)",
-      "url": "https://geometor.github.io/kepler/bibliography/wantzel-1837.html",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Wantzel’s proof of the impossibility of compass-and-straightedge construction of the regular heptagon and nonagon—confirming Kepler’s 1619 conjecture.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Recherches sur les moyens de reconnaître si un Problème de Géométrie peut se résoudre avec la règle et le compas (1837)",
-      "facets": {
-        "author": "Pierre Laurent Wantzel",
-        "year": "1837",
-        "year_sort": 1837,
-        "year_display": "1837",
-        "languages": [
-          "French"
-        ],
-        "kinds": [
-          "Modern Reference"
-        ],
-        "topics": [
-          "Construction",
-          "Logic"
-        ]
-      },
-      "bib": {
-        "work_type": "article",
-        "volume": "2",
-        "pages": "366–372",
-        "citation_key": "wantzel_1837",
-        "journal": "Journal de Mathématiques Pures et Appliquées"
-      },
-      "labels": [
-        "cite-wantzel-1837"
-      ]
-    },
     "concordance": {
       "id": "concordance",
       "docname": "concordance",
@@ -1028,7 +472,14 @@
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
       "image_alt": "Cross-Corpus Geometric Concordance",
       "labels": [
-        "kepler-concordance"
+        "kepler-concordance",
+        "cite-gauss-1801",
+        "cite-poinsot-1810",
+        "cite-wantzel-1837",
+        "cite-thompson-1942",
+        "cite-coxeter-1973",
+        "cite-penrose-1974",
+        "cite-hales-2005"
       ]
     },
     "demos/index": {
@@ -13925,6 +13376,127 @@
         "person-wantzel"
       ]
     },
+    "sources/frisch-1858-v1": {
+      "id": "sources/frisch-1858-v1",
+      "docname": "sources/frisch-1858-v1",
+      "type": "source_record",
+      "title": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
+      "url": "https://geometor.github.io/kepler/sources/frisch-1858-v1.html",
+      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Christian Frisch’s critical Latin edition of Mysterium Cosmographicum (1596/1621) and the Mästlin correspondence.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1858",
+        "year_sort": 1858,
+        "year_display": "1858",
+        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
+        "languages": [
+          "Latin"
+        ],
+        "kinds": [
+          "Critical Edition"
+        ],
+        "topics": [
+          "Polyhedra",
+          "Nature"
+        ]
+      },
+      "bib": {
+        "editors": "Christian Frisch",
+        "publisher": "Heyder & Zimmer",
+        "place": "Frankfurt am Main & Erlangen",
+        "citation_key": "frisch_1858_v1",
+        "locus": "pp. 95–214, 377"
+      },
+      "labels": [
+        "cite-frisch-1858-v1"
+      ]
+    },
+    "sources/frisch-1864-v5": {
+      "id": "sources/frisch-1864-v5",
+      "docname": "sources/frisch-1864-v5",
+      "type": "source_record",
+      "title": "Kepleri Opera Omnia, Vol. V (Frisch 1864)",
+      "url": "https://geometor.github.io/kepler/sources/frisch-1864-v5.html",
+      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen V",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Christian Frisch’s critical Latin edition of Harmonices Mundi Libri V with editorial commentary.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Kepleri Opera Omnia, Vol. V (Frisch 1864)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1864",
+        "year_sort": 1864,
+        "year_display": "1864",
+        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen V",
+        "languages": [
+          "Latin"
+        ],
+        "kinds": [
+          "Critical Edition"
+        ],
+        "topics": [
+          "Polyhedra",
+          "Proportion",
+          "Nature"
+        ]
+      },
+      "bib": {
+        "editors": "Christian Frisch",
+        "publisher": "Heyder & Zimmer",
+        "place": "Frankfurt am Main & Erlangen",
+        "citation_key": "frisch_1864_v5",
+        "locus": "pp. 75–334"
+      },
+      "labels": [
+        "cite-frisch-1864-v5"
+      ]
+    },
+    "sources/frisch-1868-v7": {
+      "id": "sources/frisch-1868-v7",
+      "docname": "sources/frisch-1868-v7",
+      "type": "source_record",
+      "title": "Kepleri Opera Omnia, Vol. VII (Frisch 1868)",
+      "url": "https://geometor.github.io/kepler/sources/frisch-1868-v7.html",
+      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen VII",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Christian Frisch’s critical Latin edition of Strena seu de Nive Sexangula.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Kepleri Opera Omnia, Vol. VII (Frisch 1868)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1868",
+        "year_sort": 1868,
+        "year_display": "1868",
+        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen VII",
+        "languages": [
+          "Latin"
+        ],
+        "kinds": [
+          "Critical Edition"
+        ],
+        "topics": [
+          "Polyhedra",
+          "Nature"
+        ]
+      },
+      "bib": {
+        "editors": "Christian Frisch",
+        "publisher": "Heyder & Zimmer",
+        "place": "Frankfurt am Main & Erlangen",
+        "citation_key": "frisch_1868_v7",
+        "locus": "pp. 715–730"
+      },
+      "labels": [
+        "cite-frisch-1868-v7"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -13962,6 +13534,7 @@
         ]
       },
       "labels": [
+        "cite-kepler-1596-mc",
         "source-kepler-1596-mysterium"
       ]
     },
@@ -13988,6 +13561,7 @@
         ]
       },
       "labels": [
+        "cite-kepler-1611-strena",
         "source-kepler-1611-strena"
       ]
     },
@@ -14015,7 +13589,48 @@
         ]
       },
       "labels": [
+        "cite-kepler-1619-hm",
         "source-kepler-1619-harmonices"
+      ]
+    },
+    "sources/kepler-1621-mc2": {
+      "id": "sources/kepler-1621-mc2",
+      "docname": "sources/kepler-1621-mc2",
+      "type": "source_record",
+      "title": "Mysterium Cosmographicum (2nd Ed., 1621)",
+      "url": "https://geometor.github.io/kepler/sources/kepler-1621-mc2.html",
+      "subtitle": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Kepler’s own annotated second edition linking the 1596 Platonic-solid hypothesis to Astronomia Nova and Harmonices Mundi.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Mysterium Cosmographicum (2nd Ed., 1621)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1621",
+        "year_sort": 1621,
+        "year_display": "1621",
+        "native_title": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
+        "languages": [
+          "Latin",
+          "English"
+        ],
+        "kinds": [
+          "Primary Edition"
+        ],
+        "topics": [
+          "Polyhedra",
+          "Nature",
+          "Proportion"
+        ]
+      },
+      "bib": {
+        "publisher": "Erasmus Kempfer / Godefridus Tampachius",
+        "place": "Frankfurt am Main",
+        "citation_key": "kepler_1621_mc2"
+      },
+      "labels": [
+        "cite-kepler-1621-mc2"
       ]
     },
     "strena_sexangula/index": {
@@ -14525,32 +14140,25 @@
     "about-index": "about/index",
     "kepler-about": "about/index",
     "cite-copernicus-1543": "bibliography/copernicus-1543",
-    "cite-coxeter-1973": "bibliography/coxeter-1973",
     "cite-cusanus-1440": "bibliography/cusanus-1440",
     "cite-duerer-1525": "bibliography/duerer-1525",
     "cite-euclid-elements": "bibliography/euclid-elements",
-    "cite-frisch-1858-v1": "bibliography/frisch-1858-v1",
-    "cite-frisch-1864-v5": "bibliography/frisch-1864-v5",
-    "cite-frisch-1868-v7": "bibliography/frisch-1868-v7",
-    "cite-gauss-1801": "bibliography/gauss-1801",
-    "cite-hales-2005": "bibliography/hales-2005",
     "kepler-bibliography": "bibliography/index",
     "bibliography": "bibliography/index",
-    "cite-kepler-1596-mc": "bibliography/kepler-1596-mc",
     "cite-kepler-1597-maestlin": "bibliography/kepler-1597-maestlin",
     "cite-kepler-1609-an": "bibliography/kepler-1609-an",
-    "cite-kepler-1611-strena": "bibliography/kepler-1611-strena",
-    "cite-kepler-1619-hm": "bibliography/kepler-1619-hm",
-    "cite-kepler-1621-mc2": "bibliography/kepler-1621-mc2",
     "cite-pacioli-1509": "bibliography/pacioli-1509",
     "cite-pappus-synagoge-v": "bibliography/pappus-synagoge-v",
-    "cite-penrose-1974": "bibliography/penrose-1974",
-    "cite-poinsot-1810": "bibliography/poinsot-1810",
     "cite-proclus-in-euclidem": "bibliography/proclus-in-euclidem",
     "cite-rheticus-1540": "bibliography/rheticus-1540",
-    "cite-thompson-1942": "bibliography/thompson-1942",
-    "cite-wantzel-1837": "bibliography/wantzel-1837",
     "kepler-concordance": "concordance",
+    "cite-gauss-1801": "concordance",
+    "cite-poinsot-1810": "concordance",
+    "cite-wantzel-1837": "concordance",
+    "cite-thompson-1942": "concordance",
+    "cite-coxeter-1973": "concordance",
+    "cite-penrose-1974": "concordance",
+    "cite-hales-2005": "concordance",
     "unit-5-harmonices-liber-v-en": "epistola_1597/index",
     "hm-epistola_1597-en": "epistola_1597/index",
     "hm-epistola_1597": "epistola_1597/index",
@@ -15342,10 +14950,17 @@
     "person-thompson": "people/thompson",
     "person-wackher": "people/wackher",
     "person-wantzel": "people/wantzel",
+    "cite-frisch-1858-v1": "sources/frisch-1858-v1",
+    "cite-frisch-1864-v5": "sources/frisch-1864-v5",
+    "cite-frisch-1868-v7": "sources/frisch-1868-v7",
     "sources": "sources/index",
+    "cite-kepler-1596-mc": "sources/kepler-1596-mysterium",
     "source-kepler-1596-mysterium": "sources/kepler-1596-mysterium",
+    "cite-kepler-1611-strena": "sources/kepler-1611-strena",
     "source-kepler-1611-strena": "sources/kepler-1611-strena",
+    "cite-kepler-1619-hm": "sources/kepler-1619-harmonices",
     "source-kepler-1619-harmonices": "sources/kepler-1619-harmonices",
+    "cite-kepler-1621-mc2": "sources/kepler-1621-mc2",
     "strena-sexangula-index": "strena_sexangula/index",
     "unit-2-strena-snowflake": "strena_sexangula/index",
     "strena-sexangula": "strena_sexangula/index",
