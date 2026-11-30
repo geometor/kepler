@@ -10,6 +10,10 @@
 :author: Johannes Kepler
 :year: 1619
 :excerpt: Kepler's masterwork uniting the geometric knowability of constructible polygons (Book I), 11 uniform planar tilings and star polyhedra (Book II), 5-limit Just Intonation (Book III), celestial aspects (Book IV), and the harmonic third law of planetary motion (Book V).
+:kicker: Linz · 1619 · Books I–V · 78 Atomic Leaves · 358 Folios · 4 Tracks
+:description: Kepler's five-book magnum opus spanning Euclidean polygon constructibility (Book I), planar tilings.
+:card_image: harmonices_mundi/liber_v/cap_06/0299.g1.png
+:media_style: inverted-plate
 
 .. _harmonices-mundi-index:
 .. _harmonices-mundi:
