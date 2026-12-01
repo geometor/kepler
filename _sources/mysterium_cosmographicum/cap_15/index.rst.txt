@@ -3,6 +3,8 @@
 :order: 16
 :folio: mysterium_cosmographicum:0061
 :folios: mysterium_cosmographicum:0061, mysterium_cosmographicum:0062, mysterium_cosmographicum:0063, mysterium_cosmographicum:0064, mysterium_cosmographicum:0065
+:excerpt: Kepler converts radial polyhedral gaps into observable heliocentric parallax angles on folding plate Tabella V, assessing how including the Moon's orb refines Mars and Jupiter.
+:card_image: mysterium_cosmographicum/cap_15/0062.g1.svg
 
 .. _mc-cap_15-en:
 .. _mc-cap_15:

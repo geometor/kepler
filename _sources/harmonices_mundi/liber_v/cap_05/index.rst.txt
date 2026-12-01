@@ -3,6 +3,9 @@
 :order: 5
 :folio: harmonices_mundi:0294
 :folios: harmonices_mundi:0294, harmonices_mundi:0295, harmonices_mundi:0296, harmonices_mundi:0297, harmonices_mundi:0298
+:excerpt: Kepler maps the aphelion and perihelion speeds of all six planets onto Book III's Just-Intonation scale, spanning the complete eight-note octaves of both major and minor genera.
+:card_image: harmonices_mundi/liber_v/cap_05/0297.g1.png
+:media_style: dark-plate
 
 .. _hm-cap_05-en:
 .. _hm-cap_05:

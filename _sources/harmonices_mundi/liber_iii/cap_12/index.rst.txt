@@ -3,6 +3,7 @@
 :order: 13
 :folio: harmonices_mundi:0150
 :folios: harmonices_mundi:0150
+:excerpt: Kepler exposes the six comma-impure wolf consonances that arise in pure Just Intonation—including the deficient fifth 27:40 and abundant fifth 160:243—each off by one syntonic comma.
 
 .. _hm-liber-iii-cap_12-en:
 .. _hm-liber-iii-cap_12:

@@ -3,6 +3,7 @@
 :order: 41
 :folio: harmonices_mundi:0045
 :folios: harmonices_mundi:0045
+:excerpt: Kepler shows that bisecting the dodecagon into the regular 24-gon and its stars yields trinomial radical areas outside Euclid Book X's twelve species.
 
 .. _hm-liber-i-prop_40-en:
 .. _hm-liber-i-prop_40:
@@ -12,7 +13,7 @@ Proposition XL: The Regular 24-Gon and Higher Ternary Doublings
 
 **The Regular Figure of twenty-four sides, and all those descending from it by continually doubling the number of sides, indeed possess Geometric inscriptions, yet the knowledge of their sides wanders farther off into degrees remoter than those previously laid down—as do also the sides of its stars, namely the chords subtending 5, 7, and 11 twenty-fourths.**
 
-This is proved as before in Proposition XXXVII concerning the 16-gon, with this difference, however: that here the side of the Dodecagonal star and its half are already first Binomials, wherefore the rectangle under that half and under the diameter as Expressible does not yet become a new species, since the line potent in it is again a Binomial, by Euclid X.54. Yet once this rectangle is subtracted from the Expressible rectangle under the whole and half Diameter, it leaves something new of which no mention has been made thus far, and less noble because more compound; and this becomes the square of the side of the 24-gon.
+This is proved as before in Proposition XXXVII concerning the 16-gon, with this difference, however: that here the side of the Dodecagonal star and its half are already first Binomials, wherefore the rectangle under that half and under the diameter as Expressible does not yet become a new species, since the line potent in it is again a Binomial, by :ref:`Euclid X.54 <euclid:x.54>`. Yet once this rectangle is subtracted from the Expressible rectangle under the whole and half Diameter, it leaves something new of which no mention has been made thus far, and less noble because more compound; and this becomes the square of the side of the 24-gon.
 
 Much more is this true of polygons of still more angles in this Class, such as the 48-gon, the 96-gon, etc.
 

@@ -3,6 +3,7 @@
 :order: 13
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073
+:excerpt: Kepler eliminates all three-species solid vertices containing an odd-sided polygon at valence three, leaving only the even-faced 4.6.8 and 4.6.10 Archimedean vertices.
 
 .. _hm-liber-ii-prop_24-en:
 .. _hm-liber-ii-prop_24:

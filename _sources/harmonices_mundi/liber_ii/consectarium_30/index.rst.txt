@@ -3,6 +3,7 @@
 :order: 19
 :folio: harmonices_mundi:0090
 :folios: harmonices_mundi:0090
+:excerpt: Closing Book II, Kepler contrasts Book I's infinite constructibility with Book II's finite congruence, preparing the bridge from planar geometry to musical harmony in Book III.
 
 .. _hm-liber-ii-consectarium_30-en:
 .. _hm-liber-ii-consectarium_30:

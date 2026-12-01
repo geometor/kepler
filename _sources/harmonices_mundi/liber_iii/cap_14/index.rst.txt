@@ -3,6 +3,9 @@
 :order: 15
 :folio: harmonices_mundi:0156
 :folios: harmonices_mundi:0156, harmonices_mundi:0157, harmonices_mundi:0158, harmonices_mundi:0159, harmonices_mundi:0160, harmonices_mundi:0161, harmonices_mundi:0162, harmonices_mundi:0163, harmonices_mundi:0164
+:excerpt: From a 12x12 interval lattice, Kepler derives fourteen concinnous octave species—expanding them to 24 and 72 via harmonic means—and reconciles the eight ecclesiastical modes with exact ratios.
+:card_image: harmonices_mundi/liber_iii/cap_14/0157.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_14-en:
 .. _hm-liber-iii-cap_14:

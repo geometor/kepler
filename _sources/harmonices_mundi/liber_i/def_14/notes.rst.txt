@@ -9,7 +9,7 @@
 Definition XIV: Notes & Provenance
 ==================================
 
-Top of folio ``0027`` (p. 10), initiating Kepler's reinterpretation of Euclid Book X.
+Top of folio ``0027`` (p. 10), initiating Kepler's reinterpretation of :ref:`Euclid Book X <euclid:book-x>`.
 
 Transcription & Provenance
 --------------------------

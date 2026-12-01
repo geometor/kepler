@@ -9,7 +9,7 @@
 Definition XV: Notes & Provenance
 =================================
 
-Kepler's marginal notes critique both *Irrationale* and the arithmological *Surdi Numeri* as misleading translations of Euclid Book X.
+Kepler's marginal notes critique both *Irrationale* and the arithmological *Surdi Numeri* as misleading translations of :ref:`Euclid Book X <euclid:book-x>`.
 
 Transcription & Provenance
 --------------------------

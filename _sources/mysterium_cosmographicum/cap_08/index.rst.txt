@@ -3,6 +3,7 @@
 :order: 9
 :folio: mysterium_cosmographicum:0042
 :folios: mysterium_cosmographicum:0042
+:excerpt: Kepler completes the palindromic arrangement of the five solids across Earth's dividing orb, placing the Cube and Octahedron outward toward the fixed stars and inward toward the Sun.
 
 .. _mc-cap_08-en:
 .. _mc-cap_08:

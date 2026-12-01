@@ -3,6 +3,7 @@
 :order: 19
 :folio: mysterium_cosmographicum:0070
 :folios: mysterium_cosmographicum:0070, mysterium_cosmographicum:0071, mysterium_cosmographicum:0072, mysterium_cosmographicum:0073, mysterium_cosmographicum:0074, mysterium_cosmographicum:0075, mysterium_cosmographicum:0076, mysterium_cosmographicum:0077
+:excerpt: Dissecting sixteenth-century observational uncertainties and Copernicus's own error margins, Kepler argues that small residual discrepancies call for sharper planetary observations.
 
 .. _mc-cap_18-en:
 .. _mc-cap_18:

@@ -3,6 +3,7 @@
 :order: 1
 :folio: harmonices_mundi:0195
 :folios: harmonices_mundi:0195, harmonices_mundi:0196, harmonices_mundi:0197
+:excerpt: Kepler explains Book IV's place between human music and celestial astronomy, introducing a metaphysical inquiry into the essence of harmony and planetary aspects.
 
 .. _hm-liber-iv-praeambulum-en:
 .. _hm-liber-iv-praeambulum:

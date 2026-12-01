@@ -3,6 +3,7 @@
 :order: 8
 :folio: harmonices_mundi:0247
 :folios: harmonices_mundi:0247, harmonices_mundi:0248, harmonices_mundi:0249, harmonices_mundi:0250, harmonices_mundi:0251, harmonices_mundi:0252, harmonices_mundi:0253, harmonices_mundi:0254, harmonices_mundi:0255, harmonices_mundi:0256, harmonices_mundi:0257, harmonices_mundi:0258, harmonices_mundi:0259, harmonices_mundi:0260, harmonices_mundi:0261, harmonices_mundi:0262, harmonices_mundi:0263, harmonices_mundi:0264, harmonices_mundi:0265, harmonices_mundi:0266
+:excerpt: Kepler concludes Book IV with his geometric meteorology of Earth's animated sublunary nature, linking five-petaled blossoms back to Strena before turning to Book V's celestial symphony.
 
 .. _hm-liber-iv-cap_07-en:
 .. _hm-liber-iv-cap_07:

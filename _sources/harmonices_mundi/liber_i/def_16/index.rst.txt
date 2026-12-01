@@ -3,6 +3,7 @@
 :order: 17
 :folio: harmonices_mundi:0028
 :folios: harmonices_mundi:0028, harmonices_mundi:0029
+:excerpt: Kepler introduces paired lines governed jointly by their sum of squares and common rectangle, setting up the fifth, sixth, and seventh degrees of Euclid Book X.
 
 .. _hm-liber-i-def_16-en:
 .. _hm-liber-i-def_16:

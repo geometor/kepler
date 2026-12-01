@@ -3,6 +3,7 @@
 :order: 21
 :folio: mysterium_cosmographicum:0081
 :folios: mysterium_cosmographicum:0081, mysterium_cosmographicum:0082, mysterium_cosmographicum:0083, mysterium_cosmographicum:0084, mysterium_cosmographicum:0085, mysterium_cosmographicum:0086
+:excerpt: Asking why outer planets orbit disproportionately slowly, Kepler proposes a central solar moving soul weakening with distance—the physical precursor to his Harmonic Third Law.
 
 .. _mc-cap_20-en:
 .. _mc-cap_20:

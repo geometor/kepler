@@ -3,6 +3,7 @@
 :order: 3
 :folio: harmonices_mundi:0024
 :folios: harmonices_mundi:0024, harmonices_mundi:0025
+:excerpt: Kepler admits regular star polygons alongside convex polygons, laying the formal foundation for Book II's star polyhedra and Book IV's star aspects.
 
 .. _hm-liber-i-def_02-en:
 .. _hm-liber-i-def_02:

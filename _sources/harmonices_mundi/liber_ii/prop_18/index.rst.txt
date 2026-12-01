@@ -3,6 +3,7 @@
 :order: 6
 :folio: harmonices_mundi:0069
 :folios: harmonices_mundi:0069
+:excerpt: Kepler proves that exactly three regular polygons—triangle, square, and hexagon—tile the plane uniformly by a single species, alongside their rhombic and twelve-pointed star variants.
 
 .. _hm-liber-ii-prop_18-en:
 .. _hm-liber-ii-prop_18:

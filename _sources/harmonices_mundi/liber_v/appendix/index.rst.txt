@@ -3,6 +3,7 @@
 :order: 11
 :folio: harmonices_mundi:0341
 :folios: harmonices_mundi:0341, harmonices_mundi:0342, harmonices_mundi:0343, harmonices_mundi:0344, harmonices_mundi:0345, harmonices_mundi:0346, harmonices_mundi:0347
+:excerpt: Kepler summarizes Ptolemy's Harmonics Book III, delivers a sharp quantitative rebuttal of Robert Fludd's Hermetic macrocosm pyramids, and appends final errata and clarifications.
 
 .. _hm-liber-v-appendix-en:
 .. _hm-liber-v-appendix:

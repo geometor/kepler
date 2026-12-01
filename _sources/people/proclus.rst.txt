@@ -11,7 +11,7 @@
 Proclus Diadochus
 =================
 
-Neoplatonic commentator on Euclid Book I, quoted extensively by Kepler on innate archetypal geometry.
+Neoplatonic commentator on :ref:`Euclid Book I <euclid:book-i>`, quoted extensively by Kepler on innate archetypal geometry.
 
 * **GEOMETOR Website**: `Proclus Diadochus <https://geometor.github.io/proclus/>`_
 * **GitHub Repository**: `https://github.com/geometor/proclus <https://github.com/geometor/proclus>`_

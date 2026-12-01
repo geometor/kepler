@@ -3,6 +3,8 @@
 :order: 18
 :folio: mysterium_cosmographicum:0068
 :folios: mysterium_cosmographicum:0068, mysterium_cosmographicum:0069, mysterium_cosmographicum:0070
+:excerpt: Kepler justifies using the Octahedron's inscribed equatorial square (radius 1/√2 ≈ 707) rather than its insphere (577) to match Mercury's wide orbital eccentricity.
+:card_image: mysterium_cosmographicum/cap_17/0068.g1.svg
 
 .. _mc-cap_17-en:
 .. _mc-cap_17:

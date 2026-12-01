@@ -3,6 +3,9 @@
 :order: 7
 :folio: harmonices_mundi:0133
 :folios: harmonices_mundi:0133, harmonices_mundi:0134
+:excerpt: Kepler derives the Soft (Minor) and Hard (Major) musical genera from expressible versus pentagonal polygons, contrasting them with the ancient Greek Diatonic, Chromatic, and Enharmonic genera.
+:card_image: harmonices_mundi/liber_iii/cap_06/0133.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_06-en:
 .. _hm-liber-iii-cap_06:

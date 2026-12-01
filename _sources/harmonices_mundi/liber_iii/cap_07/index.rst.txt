@@ -3,6 +3,9 @@
 :order: 8
 :folio: harmonices_mundi:0134
 :folios: harmonices_mundi:0134, harmonices_mundi:0135, harmonices_mundi:0136
+:excerpt: Joining two natural fourths across a central tone, Kepler builds the eight-note Just-Intonation diatonic octave in both major and minor genera and compares it with Ptolemy and Zarlino.
+:card_image: harmonices_mundi/liber_iii/cap_07/0136.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_07-en:
 .. _hm-liber-iii-cap_07:

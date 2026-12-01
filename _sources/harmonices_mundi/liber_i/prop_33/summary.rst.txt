@@ -12,7 +12,7 @@ Proposition XXXIII: Summary
 The General Polygon Angle Formula :math:`\frac{2n - 4}{n} R`
 ------------------------------------------------------------
 
-Triangulating any :math:`n`-gon from one vertex into :math:`n - 2` triangles (Euclid I.32), :person:`Kepler <kepler>` derives the general interior angle of a regular :math:`n`-gon in units of the right angle :math:`R = 90^\circ`:
+Triangulating any :math:`n`-gon from one vertex into :math:`n - 2` triangles (:ref:`Euclid I.32 <euclid:i.32>`), :person:`Kepler <kepler>` derives the general interior angle of a regular :math:`n`-gon in units of the right angle :math:`R = 90^\circ`:
 
 .. math::
 

@@ -2,6 +2,7 @@
 :order: 1
 :breadcrumb_title: Tabula III 3D CAD
 :excerpt: 13-group parametric 3D CAD reconstruction of Christoph Leibfried's 1597 folding copperplate (Tabula III, folio 0034) obeying Kepler's exact Caput XIII insphere/circumsphere polyhedral ratios.
+:card_image: studies/tabula_iii/0034.cad.png
 
 .. _mysterium-3d-studio:
 .. _study-tabula-iii:

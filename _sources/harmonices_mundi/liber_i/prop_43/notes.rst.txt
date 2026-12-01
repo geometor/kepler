@@ -12,7 +12,7 @@ Proposition XLIII: Notes & Provenance
 Cutoff of the Quinary Class & Archival Woodcut
 ----------------------------------------------
 
-Unlike the square (:math:`A_4` rational), triangle and hexagon (:math:`A_3, A_6` *Meson*), octagon (:math:`A_8` *Meson*), and dodecagon (:math:`A_{12}` rational), the areas of the regular pentagon and decagon depart from Euclid Book X's twelve classes, and bisecting the decagon into the regular 20-gon (*icosigon*) likewise leaves Book X behind.
+Unlike the square (:math:`A_4` rational), triangle and hexagon (:math:`A_3, A_6` *Meson*), octagon (:math:`A_8` *Meson*), and dodecagon (:math:`A_{12}` rational), the areas of the regular pentagon and decagon depart from the twelve classes of :ref:`Euclid Book X <euclid:book-x>`, and bisecting the decagon into the regular 20-gon (*icosigon*) likewise leaves :ref:`Book X <euclid:book-x>` behind.
 
 * **Archival Woodcut (unextracted, folio ``0048``, p. 30)**: Reprints the decagon/decagram ``{10/3}`` woodblock from folio ``0046`` (p. 28), with crisp impressions of all interior labels ``A, S, R, Q, O, N``, illustrating pentagon side ``FH`` and apothem ``AN`` to midpoint ``N``.
 * **1619 Bibliographic Notes**: Folio ``0048`` (p. 30 [impr. 50]) closes with catchword ``5. ad``, realized as spelled-out ``quinque ad duas`` at the top of folio ``0049`` (p. 31). On p. 31 l. 12, ``Apotomen`` has faintly inked ``o`` and ``n``.

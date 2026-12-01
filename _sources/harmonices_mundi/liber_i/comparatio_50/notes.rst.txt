@@ -21,7 +21,7 @@ Setting the circumcircle diameter :math:`d = 1` (:math:`R = \frac{1}{2}`), Keple
    * - Figure (:math:`n`)
      - Side :math:`s_n` (Rank)
      - Enclosed Area :math:`A_n`
-     - Euclid Book X Classification
+     - :ref:`Euclid Book X <euclid:book-x>` Classification
    * - Diameter (:math:`2`)
      - :math:`1` (Rank 1)
      - :math:`0` (bisects circle)

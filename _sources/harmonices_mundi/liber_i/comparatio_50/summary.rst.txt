@@ -12,7 +12,7 @@ Proposition L: Summary
 Final Hierarchy of Knowable Polygons by Side and Area
 -----------------------------------------------------
 
-Closing Book I (*FINIS Libri I.*, p. 46, fol. ``0064``), :person:`Kepler <kepler>` ranks all primary knowable figures under two independent nobility scales derived from :person:`Euclid <euclid>` Book X:
+Closing Book I (*FINIS Libri I.*, p. 46, fol. ``0064``), :person:`Kepler <kepler>` ranks all primary knowable figures under two independent nobility scales derived from :person:`Euclid <euclid>` :ref:`Book X <euclid:book-x>`:
 
 1. **Hierarchy by Side Rationality**:
    - *Rank 1–2* (:term:`effabilis longitudine <effabilis-longitudine>`): Diameter (:math:`d`), Hexagon (:math:`\frac{1}{2}d`).

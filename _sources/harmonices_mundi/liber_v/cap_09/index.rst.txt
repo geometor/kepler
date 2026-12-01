@@ -3,6 +3,7 @@
 :order: 9
 :folio: harmonices_mundi:0306
 :folios: harmonices_mundi:0306, harmonices_mundi:0307, harmonices_mundi:0308, harmonices_mundi:0309, harmonices_mundi:0310, harmonices_mundi:0311, harmonices_mundi:0312, harmonices_mundi:0313, harmonices_mundi:0314, harmonices_mundi:0315, harmonices_mundi:0316, harmonices_mundi:0317, harmonices_mundi:0318, harmonices_mundi:0319, harmonices_mundi:0320, harmonices_mundi:0321, harmonices_mundi:0322, harmonices_mundi:0323, harmonices_mundi:0324, harmonices_mundi:0325, harmonices_mundi:0326, harmonices_mundi:0327, harmonices_mundi:0328, harmonices_mundi:0329, harmonices_mundi:0330, harmonices_mundi:0331, harmonices_mundi:0332, harmonices_mundi:0333, harmonices_mundi:0334, harmonices_mundi:0335
+:excerpt: Across 49 deductive propositions, Kepler derives the planets' orbital eccentricities jointly from Platonic solids and celestial harmonies, checks Tycho Brahe's observations, and closes with a hymn.
 
 .. _hm-cap_09-en:
 .. _hm-cap_09:

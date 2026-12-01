@@ -3,6 +3,7 @@
 :order: 34
 :folio: harmonices_mundi:0039
 :folios: harmonices_mundi:0039
+:excerpt: Triangulating any regular n-gon via Euclid I.32, Kepler derives its exact interior angle (2n − 4)/n right angles, grounding both Book I constructions and Book II tilings.
 
 .. _hm-liber-i-prop_33-en:
 .. _hm-liber-i-prop_33:

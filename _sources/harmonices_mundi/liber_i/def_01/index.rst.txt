@@ -3,6 +3,7 @@
 :order: 2
 :folio: harmonices_mundi:0024
 :folios: harmonices_mundi:0024
+:excerpt: Kepler defines regular plane figures by convexity, equal sides, and equal outward-facing angles, establishing the canonical class of primary regular polygons.
 
 .. _hm-liber-i-def_01-en:
 .. _hm-liber-i-def_01:

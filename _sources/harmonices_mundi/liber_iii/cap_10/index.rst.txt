@@ -3,6 +3,9 @@
 :order: 11
 :folio: harmonices_mundi:0145
 :folios: harmonices_mundi:0145, harmonices_mundi:0146, harmonices_mundi:0147
+:excerpt: Comparing Greek tetrachords with Guido's hexachord and Puteanus's seven-syllable solmization, Kepler proves six Just-Intonation tetrachord species underlie fugue and fantasia imitation.
+:card_image: harmonices_mundi/liber_iii/cap_10/0145.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_10-en:
 .. _hm-liber-iii-cap_10:

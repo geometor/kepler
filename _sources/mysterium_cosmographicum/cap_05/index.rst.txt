@@ -3,6 +3,7 @@
 :order: 6
 :folio: mysterium_cosmographicum:0038
 :folios: mysterium_cosmographicum:0038, mysterium_cosmographicum:0039
+:excerpt: Kepler places the Cube between Saturn and Jupiter as first among the primary solids, citing its unique space-filling modularity, orthogonal axes, and generative role for the Tetrahedron and Dodecahedron.
 
 .. _mc-cap_05-en:
 .. _mc-cap_05:

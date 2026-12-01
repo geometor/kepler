@@ -3,6 +3,7 @@
 :order: 0
 :folio: harmonices_mundi:0013
 :folios: harmonices_mundi:0013, harmonices_mundi:0014, harmonices_mundi:0015, harmonices_mundi:0016, harmonices_mundi:0017
+:excerpt: Writing from Linz on the eve of the Thirty Years' War, Kepler dedicates The Harmony of the World to King James I of Great Britain with a plea for cosmic, ecclesiastical, and political concord.
 
 .. _hm-dedicatio-en:
 .. _hm-dedicatio:

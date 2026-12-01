@@ -3,6 +3,9 @@
 :order: 15
 :folio: harmonices_mundi:0084
 :folios: harmonices_mundi:0084, harmonices_mundi:0081
+:excerpt: Extending solid congruence to star-pentagram faces, Kepler discovers the Small and Great Stellated Dodecahedra—the first two regular non-convex Kepler-Poinsot polyhedra.
+:card_image: harmonices_mundi/liber_ii/prop_26/0081.g2.png
+:media_style: dark-plate
 
 .. _hm-liber-ii-prop_26-en:
 .. _hm-liber-ii-prop_26:

@@ -3,6 +3,7 @@
 :order: 16
 :folio: harmonices_mundi:0164
 :folios: harmonices_mundi:0164, harmonices_mundi:0165, harmonices_mundi:0166, harmonices_mundi:0167, harmonices_mundi:0168, harmonices_mundi:0169, harmonices_mundi:0170
+:excerpt: Kepler links emotional affect in music across ten principles to melodic contour, tempo, semitone placement, imperfect consonances, and the Fibonacci-pentagon polarity of thirds.
 
 .. _hm-liber-iii-cap_15-en:
 .. _hm-liber-iii-cap_15:

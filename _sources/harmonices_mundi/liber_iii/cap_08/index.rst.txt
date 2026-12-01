@@ -3,6 +3,9 @@
 :order: 9
 :folio: harmonices_mundi:0136
 :folios: harmonices_mundi:0136, harmonices_mundi:0137, harmonices_mundi:0138, harmonices_mundi:0139, harmonices_mundi:0140
+:excerpt: Kepler constructs the thirteen-pitch chromatic-enharmonic octave lattice (1080 to 2160) of seven semitones, three limmas, and two dieses—the exact scale used in Book V.
+:card_image: harmonices_mundi/liber_iii/cap_08/0137.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_08-en:
 .. _hm-liber-iii-cap_08:

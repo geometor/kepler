@@ -3,6 +3,7 @@
 :order: 6
 :folio: harmonices_mundi:0130
 :folios: harmonices_mundi:0130, harmonices_mundi:0131, harmonices_mundi:0132
+:excerpt: Kepler decomposes the fourth, fifth, thirds, sixths, and octave into chains of melodic steps, linking soft and hard interval characters to the hexagon and pentagon.
 
 .. _hm-liber-iii-cap_05-en:
 .. _hm-liber-iii-cap_05:

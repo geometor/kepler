@@ -3,6 +3,7 @@
 :order: 4
 :folio: harmonices_mundi:0068
 :folios: harmonices_mundi:0068, harmonices_mundi:0069
+:excerpt: Kepler states the fundamental angular-defect law: plane angles summing to 360° tile the flat plane, whereas sums strictly less than 360° fold upward to enclose a solid vertex.
 
 .. _hm-liber-ii-prop_16-en:
 .. _hm-liber-ii-prop_16:

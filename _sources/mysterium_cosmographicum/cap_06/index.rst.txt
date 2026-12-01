@@ -3,6 +3,7 @@
 :order: 7
 :folio: mysterium_cosmographicum:0040
 :folios: mysterium_cosmographicum:0040, mysterium_cosmographicum:0041
+:excerpt: Kepler assigns the Tetrahedron to the vast interval between Jupiter and Mars, highlighting its volumetric simplicity, structural rigidity, and rational-square proportions.
 
 .. _mc-cap_06-en:
 .. _mc-cap_06:

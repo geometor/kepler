@@ -3,6 +3,7 @@
 :order: 4
 :folio: harmonices_mundi:0284
 :folios: harmonices_mundi:0284, harmonices_mundi:0285, harmonices_mundi:0286, harmonices_mundi:0287, harmonices_mundi:0288, harmonices_mundi:0289, harmonices_mundi:0290, harmonices_mundi:0291, harmonices_mundi:0292, harmonices_mundi:0293, harmonices_mundi:0294
+:excerpt: Deriving the inverse-square law of extremal angular speeds from equal areas, Kepler uncovers pure musical consonances between adjacent planets' converging and diverging velocities.
 
 .. _hm-cap_04-en:
 .. _hm-cap_04:

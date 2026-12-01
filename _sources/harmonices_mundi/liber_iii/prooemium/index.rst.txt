@@ -3,6 +3,7 @@
 :order: 1
 :folio: harmonices_mundi:0092
 :folios: harmonices_mundi:0092, harmonices_mundi:0093, harmonices_mundi:0094, harmonices_mundi:0095, harmonices_mundi:0096, harmonices_mundi:0097, harmonices_mundi:0098, harmonices_mundi:0099
+:excerpt: Opening Book III, Kepler surveys the geometric origins of musical harmony and previews sixteen chapters linking constructible polygons to Just Intonation, modes, counterpoint, and politics.
 
 .. _hm-liber-iii-prooemium-en:
 .. _hm-liber-iii-prooemium:

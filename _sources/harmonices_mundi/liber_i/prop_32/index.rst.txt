@@ -3,6 +3,7 @@
 :order: 33
 :folio: harmonices_mundi:0039
 :folios: harmonices_mundi:0039
+:excerpt: Kepler proves that squares of odd primes (9, 25, 49) leave their base prime's class because dividing a partial arc into odd parts is strictly harder than dividing the whole circle.
 
 .. _hm-liber-i-prop_32-en:
 .. _hm-liber-i-prop_32:
