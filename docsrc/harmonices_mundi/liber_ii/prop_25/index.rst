@@ -3,6 +3,9 @@
 :order: 14
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073, harmonices_mundi:0074, harmonices_mundi:0083, harmonices_mundi:0084, harmonices_mundi:0081
+:excerpt: Reconstructing Euclid's XIII.18 scholium, Kepler derives the five convex Platonic solids, critiques Pythagorean elemental analogies, and summarizes his own planetary-interval nesting.
+:card_image: harmonices_mundi/liber_ii/prop_25/0081.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-ii-prop_25_28-en:
 .. _hm-liber-ii-prop_25_28:
@@ -16,7 +19,7 @@ Proposition XXV: The Five Most Perfect Regular Solid Congruences
 
 *The most perfect and regular congruences of plane figures for forming a solid figure are five.*
 
-This is a scholium to the last proposition of the last book of Euclid (:just:`XIII.18`). For by Proposition XV of this book, we begin with three angles, and by Proposition XVI we leave off at six triangles, four squares, and three hexagons, because by Proposition XVII [XVIII] these equal four right angles.
+This is a :ref:`scholium to the last proposition of the last book of Euclid <euclid:xiii.18>` (:just:`XIII.18 <euclid:xiii.18>`). For by Proposition XV of this book, we begin with three angles, and by Proposition XVI we leave off at six triangles, four squares, and three hexagons, because by Proposition XVII [XVIII] these equal four right angles.
 
 Therefore three triangles meeting at each angle make less than four, that is, two plane right angles; when three triangles are fitted together, the gap is filled by a fourth triangle. Hence the **Tetrahedron**, or Pyramid (No. 2 of the following figure).
 

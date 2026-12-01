@@ -3,6 +3,7 @@
 :order: 0
 :folio: mysterium_cosmographicum:0008
 :folios: mysterium_cosmographicum:0008, mysterium_cosmographicum:0009, mysterium_cosmographicum:0010, mysterium_cosmographicum:0011, mysterium_cosmographicum:0012
+:excerpt: Kepler dedicates his treatise to the Estates of Styria, defending mathematical astronomy as contemplation of God's Book of Nature and worthy of public patronage.
 
 .. _mc-dedicatoria-en:
 .. _mc-dedicatoria:

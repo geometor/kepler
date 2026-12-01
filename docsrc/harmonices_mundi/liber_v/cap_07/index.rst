@@ -3,6 +3,9 @@
 :order: 7
 :folio: harmonices_mundi:0299
 :folios: harmonices_mundi:0299, harmonices_mundi:0300, harmonices_mundi:0301, harmonices_mundi:0302, harmonices_mundi:0303, harmonices_mundi:0304
+:excerpt: Intersecting all six planets' continuous velocity bands, Kepler discovers exactly four simultaneous six-planet Universal Creation Chords—two major and two minor—marking the epoch of Creation.
+:card_image: harmonices_mundi/liber_v/cap_07/0301.g1.png
+:media_style: dark-plate
 
 .. _hm-cap_07-en:
 .. _hm-cap_07:

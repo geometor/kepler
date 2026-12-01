@@ -3,6 +3,9 @@
 :order: 6
 :folio: harmonices_mundi:0298
 :folios: harmonices_mundi:0298, harmonices_mundi:0299
+:excerpt: In his famous engraved musical plate, Kepler assigns each planet its own continuous aphelion-to-perihelion melody—from Saturn's major third and Earth's mi-fa-mi to Mercury's octave plus minor third.
+:card_image: harmonices_mundi/liber_v/cap_06/0299.g1.png
+:media_style: dark-plate
 
 .. _hm-cap_06-en:
 .. _hm-cap_06:

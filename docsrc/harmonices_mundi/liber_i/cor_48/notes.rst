@@ -12,7 +12,7 @@ Corollary XLVIII: Notes & Provenance
 The Classical Euclidean Inventory of Constructible Polygons
 -----------------------------------------------------------
 
-Corollary XLVIII codifies the complete inventory of regular polygons known to be constructible by straightedge and compass from :person:`Euclid <euclid>` (*Elements* Book IV, :cite:`euclid:elements`) until :person:`Gauss's <gauss>` 1796 discovery of the regular :math:`17`-gon (:cite:`1801 <gauss:1801>`):
+Corollary XLVIII codifies the complete inventory of regular polygons known to be constructible by straightedge and compass from :person:`Euclid <euclid>` (:ref:`Elements Book IV <euclid:book-iv>`) until :person:`Gauss's <gauss>` 1796 discovery of the regular :math:`17`-gon (:cite:`1801 <gauss:1801>`):
 
 .. math::
 

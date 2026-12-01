@@ -14,7 +14,7 @@ Propositio XL — De Figura Viginti Quatuor Laterum
 
 Figura Regularis viginti quatuor laterum, & omnes ab ea, duplicato continue numero laterum, Geometricas quidem inscriptiones habent, sed laterum scientia evagatur longius, in gradus remotiores iis qui prius sunt positi: ut & stellarum ejus seu subtensarum 5. 7. 11. vicesimis quartis.
 
-*Probatur ut prius Prop. XXXVII. de sedecangulo; hoc tamen discrimine, quod jam hic latus stellae Dodecagonicae ejusque dimidium, sunt Binomines prima, quare rectangulum sub dimidia & sub diametro, ut Effabili, nondum fit novae speciei, quia potens illam per 54, est iterum Binominis. At jam hoc rectangulum ablatum ab Effabili sub tota & dimidia Diametro, relinquit novi quid, cujus hactenus non facta est mentio, & ignobilius, quippe magis compositum; & hoc fit potentia lateris 24 anguli.*
+*Probatur ut prius Prop. XXXVII. de sedecangulo; hoc tamen discrimine, quod jam hic latus stellae Dodecagonicae ejusque dimidium, sunt Binomines prima, quare rectangulum sub dimidia & sub diametro, ut Effabili, nondum fit novae speciei, quia potens illam per* :ref:`54 <euclid:x.54>`, *est iterum Binominis. At jam hoc rectangulum ablatum ab Effabili sub tota & dimidia Diametro, relinquit novi quid, cujus hactenus non facta est mentio, & ignobilius, quippe magis compositum; & hoc fit potentia lateris 24 anguli.*
 
 *Id multo magis verum de pluriangulis figuris hujus Classis; ut quadragintoctanguli, nonaginta sexanguli, &c.*
 

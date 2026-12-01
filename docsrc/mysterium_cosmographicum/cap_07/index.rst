@@ -3,6 +3,7 @@
 :order: 8
 :folio: mysterium_cosmographicum:0041
 :folios: mysterium_cosmographicum:0041, mysterium_cosmographicum:0042
+:excerpt: Kepler formulates polyhedral polar duality—pairing Cube with Octahedron and Dodecahedron with Icosahedron—and proves that dual pairs share identical insphere-to-circumsphere ratios.
 
 .. _mc-cap_07-en:
 .. _mc-cap_07:

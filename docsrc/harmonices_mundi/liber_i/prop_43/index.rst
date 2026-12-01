@@ -3,6 +3,7 @@
 :order: 44
 :folio: harmonices_mundi:0048
 :folios: harmonices_mundi:0048, harmonices_mundi:0049
+:excerpt: Closing the noble quinary figures, Kepler proves that the areas of the pentagon and decagon as well as the side of the 20-gon fall outside Euclid Book X's twelve irrational classes.
 
 .. _hm-liber-i-prop_43-en:
 .. _hm-liber-i-prop_43:

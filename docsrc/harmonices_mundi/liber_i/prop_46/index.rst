@@ -3,6 +3,7 @@
 :order: 47
 :folio: harmonices_mundi:0058
 :folios: harmonices_mundi:0058, harmonices_mundi:0059, harmonices_mundi:0060, harmonices_mundi:0061, harmonices_mundi:0062
+:excerpt: Kepler demonstrates why general angle trisection and odd arc division exceed Euclidean plane geometry, critiquing Pappus's hyperbola and Bürgi's cubic iteration for relying on infinite motion.
 
 .. _hm-liber-i-prop_46-en:
 .. _hm-liber-i-prop_46:

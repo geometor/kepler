@@ -13,7 +13,7 @@ nituntur proportione sua, quam habent immediate ad ipsam Effabilem propositam. E
 
 Quando igitur proposita Recta jubetur esse tota, ejusque duae tales partes quaeruntur, tunc haec Geometris dicitur sectio secundum Extrema & Medium. Nimirum hoc sibi vult Nomen, quod cum alias vulgaris sectio totius in partes duas, non respiciat proportionem, aut si ad totam aliqua comparetur in ea proportione, in qua est minor pars ad majorem, tunc fiant quatuor termini, duo extremi & duo Medii: hic contra fiant tantum tres termini, tota quidem & pars minor, duo extremi; pars vero major, medius terminus unicus.
 
-Dicitur etiam eadem de causa sectio proportionalis. Hodierni & sectionem & proportionem ejus cognominant Divinam, propter admirabile ejus ingenium, & multiplicia privilegia; quorum praecipuum est, quod semper parte majori ad totam addita, composita rursum est similiter secta; & quae pars major erat, jam fit minor; quae tota, jam major pars fit compositae, per 5. Tredecimi Euclidis.
+Dicitur etiam eadem de causa sectio proportionalis. Hodierni & sectionem & proportionem ejus cognominant Divinam, propter admirabile ejus ingenium, & multiplicia privilegia; quorum praecipuum est, quod semper parte majori ad totam addita, composita rursum est similiter secta; & quae pars major erat, jam fit minor; quae tota, jam major pars fit compositae, per :ref:`5. Tredecimi Euclidis <euclid:xiii.5>`.
 
 .. unit-break:: harmonices_mundi/liber_i/prop_27
 

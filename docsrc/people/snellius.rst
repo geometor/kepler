@@ -9,4 +9,4 @@
 Willebrord Snellius
 ===================
 
-Dutch mathematician at Leiden addressed by Kepler in *Harmonices Mundi* Book I concerning Euclid Book X.
+Dutch mathematician at Leiden addressed by Kepler in *Harmonices Mundi* Book I concerning :ref:`Euclid Book X <euclid:book-x>`.

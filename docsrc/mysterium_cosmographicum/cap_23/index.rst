@@ -3,6 +3,7 @@
 :order: 24
 :folio: mysterium_cosmographicum:0092
 :folios: mysterium_cosmographicum:0092, mysterium_cosmographicum:0093, mysterium_cosmographicum:0094, mysterium_cosmographicum:0095
+:excerpt: Using Euclidean incommensurability to refute the Platonic Great Year, Kepler discusses the Creation epoch and closes his treatise with a Latin hymn inspired by Psalm 8.
 
 .. _mc-cap_23-en:
 .. _mc-cap_23:

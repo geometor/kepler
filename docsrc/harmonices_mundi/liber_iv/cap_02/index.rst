@@ -3,6 +3,7 @@
 :order: 3
 :folio: harmonices_mundi:0210
 :folios: harmonices_mundi:0210, harmonices_mundi:0211, harmonices_mundi:0212, harmonices_mundi:0213
+:excerpt: Kepler analyzes the soul's intellectual and instinctive geometric faculties, uniting human musical judgment with sublunary nature's response to celestial configurations.
 
 .. _hm-liber-iv-cap_02-en:
 .. _hm-liber-iv-cap_02:

@@ -3,6 +3,7 @@
 :order: 11
 :folio: harmonices_mundi:0027
 :folios: harmonices_mundi:0027
+:excerpt: Kepler defines proper demonstration, where a regular polygon's side follows directly from the angular ratio of its own elementary triangles without borrowing foreign figures.
 
 .. _hm-liber-i-def_10-en:
 .. _hm-liber-i-def_10:

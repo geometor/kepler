@@ -12,7 +12,7 @@ Proposition XXXVII: Notes & Provenance
 Constructibility vs. Harmonic Degree
 ------------------------------------
 
-Proposition XXXVII draws a vital boundary in :person:`Kepler's <kepler>` epistemology of :term:`scibilitas <scibilitas>`: ruler-and-compass *constructibility* does not guarantee Book X *nobility*. The 16-gon's chord requires a three-deep tower of square roots (:math:`\mathbb{Q} \subset \mathbb{Q}(\sqrt{2}) \subset \mathbb{Q}(\sqrt{2+\sqrt{2}}) \subset \mathbb{Q}(\sqrt{2-\sqrt{2+\sqrt{2}}})`), surpassing the biquadratic depth of Euclid Book X's :term:`Mizon and Elasson <mizon-elasson>`.
+Proposition XXXVII draws a vital boundary in :person:`Kepler's <kepler>` epistemology of :term:`scibilitas <scibilitas>`: ruler-and-compass *constructibility* does not guarantee :ref:`Book X <euclid:book-x>` *nobility*. The 16-gon's chord requires a three-deep tower of square roots (:math:`\mathbb{Q} \subset \mathbb{Q}(\sqrt{2}) \subset \mathbb{Q}(\sqrt{2+\sqrt{2}}) \subset \mathbb{Q}(\sqrt{2-\sqrt{2+\sqrt{2}}})`), surpassing the biquadratic depth of :term:`Mizon and Elasson <mizon-elasson>` in :ref:`Euclid Book X <euclid:book-x>`.
 
 * **Archival Woodcut (unextracted, folio ``0042``, p. 24)**: Reprints the identical octagram woodblock from folio ``0041`` (p. 23), reinterpreting ``QO`` as the octagon side, ``QP`` as the octagram ``{8/3}`` side, and ``QT, TO`` as sides of the inscribed 16-gon.
 

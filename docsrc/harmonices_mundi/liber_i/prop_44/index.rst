@@ -3,6 +3,7 @@
 :order: 45
 :folio: harmonices_mundi:0049
 :folios: harmonices_mundi:0049, harmonices_mundi:0050
+:excerpt: Kepler analyzes Euclid's regular 15-gon (IV.16), showing why its improper construction mixes distinct √3 and √5 radicals and leaves its side outside Book X's twelve species.
 
 .. _hm-liber-i-prop_44-en:
 .. _hm-liber-i-prop_44:

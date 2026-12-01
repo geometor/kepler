@@ -9,14 +9,14 @@
 :kind: body
 :status: ok
 
-*per definitiones ante 20. decimi Eucl. Quae vero Mesae commensurabilis, est Mese per 24. eiusdem. Et quae cuique ex iam secuturis Ineffabilibus post Mesas, commensurabilis, eiusdem cum illa speciei est, per 66. 67. 68. 69. 70. 103. 104. 105. 106. 107. Et sic est etiam cum aliis speciebus remotioribus, ab Euclide non commemoratis, quae gradus remotiores faciunt. Ac etsi cum iis non ita esset, id tamen ad nos nihil pertinet. Aut enim recidunt in unam speciem, quas iam constituemus ex incommensurabilibus ; & sic non augent numerum : aut faciunt species ignobiliores vel sui vel alterius generis ; & sic non sunt huius loci, ubi gradus struimus, praemissis proximos nobilitate.*
+*per* :ref:`definitiones ante 20. decimi Eucl. <euclid:x.def>` *Quae vero Mesae commensurabilis, est Mese per* :ref:`24. eiusdem <euclid:x.24>`. *Et quae cuique ex iam secuturis Ineffabilibus post Mesas, commensurabilis, eiusdem cum illa speciei est, per* :ref:`66. <euclid:x.66>` :ref:`67. <euclid:x.67>` :ref:`68. <euclid:x.68>` :ref:`69. <euclid:x.69>` :ref:`70. <euclid:x.70>` :ref:`103. <euclid:x.103>` :ref:`104. <euclid:x.104>` :ref:`105. <euclid:x.105>` :ref:`106. <euclid:x.106>` :ref:`107. <euclid:x.107>` *Et sic est etiam cum aliis speciebus remotioribus, ab Euclide non commemoratis, quae gradus remotiores faciunt. Ac etsi cum iis non ita esset, id tamen ad nos nihil pertinet. Aut enim recidunt in unam speciem, quas iam constituemus ex incommensurabilibus ; & sic non augent numerum : aut faciunt species ignobiliores vel sui vel alterius generis ; & sic non sunt huius loci, ubi gradus struimus, praemissis proximos nobilitate.*
 
 .. unit-break:: harmonices_mundi/liber_i/def_22
 
 XXII. Definitio.
 ----------------
 
-Transmissis igitur iis, quae sunt longitudine commensurabiles, accedamus ad eas, quae sola potentia sunt commensurabiles. Igitur si componantur tales duae Effabiles; fit BINOMINIS: sin abstrahantur, ex relicto fit Apotome : utriusque sex sunt species subordinatae P. 48. 85. libri decimi.
+Transmissis igitur iis, quae sunt longitudine commensurabiles, accedamus ad eas, quae sola potentia sunt commensurabiles. Igitur si componantur tales duae Effabiles; fit BINOMINIS: sin abstrahantur, ex relicto fit Apotome : utriusque sex sunt species subordinatae :ref:`P. 48. <euclid:x.48>` :ref:`85. libri decimi <euclid:x.85>`.
 
 Sin autem tales duae Mesae componantur, aut Effabile formantes Rectangulum, aut Meson : fiunt compositione BIMEDIALES, abstractione, MESES APOTOMAE, illic PRIORES, hic POSTERIORES cognominatae.
 
@@ -29,13 +29,13 @@ XXIII. Propositio.
 
 Restant igitur plane inter se incommensurabiles. Ex iis vero aliquae bigae requisitos effectus praestare non possunt ; ut sunt binae Mesae, item una MESE cum una Effabili.
 
-*Illae quidem propter bigae ignobilitatem, istae vero propter suas discrepantes Naturas. Vide 71. 108. 109. decimi Eucl. Nulla igitur species compositionis hinc potest arcessi : restantque nobis Ignobiliores tantum, exclusis & Effabilibus & Mesis.*
+*Illae quidem propter bigae ignobilitatem, istae vero propter suas discrepantes Naturas. Vide* :ref:`71. <euclid:x.71>` :ref:`108. <euclid:x.108>` :ref:`109. decimi Eucl. <euclid:x.109>` *Nulla igitur species compositionis hinc potest arcessi : restantque nobis Ignobiliores tantum, exclusis & Effabilibus & Mesis.*
 
 .. unit-break:: harmonices_mundi/liber_i/prop_24
 
 XXIV. Propositio.
 -----------------
 
-Ex biga vero prima talium plane incommensurabilium, scilic. quae sunt in praemissa XVII. scibiles gradu quinto, componendo abstrahendove rursum nascitur Effabilis; suntque necessario BINOMINIS & APOTOME, vide 112. 113. 114. Decimi :person:`Euclidis <euclid>`. Ut si & summa quadratorum Binominis & Apotomes, & commune Rectangulum illis est Effabile, oportet Nomina singula unius, Nominibus singulis alterius esse commensurabilia, quod non fit in omnibus BINOMINIBUS & APOTOMIS.
+Ex biga vero prima talium plane incommensurabilium, scilic. quae sunt in praemissa XVII. scibiles gradu quinto, componendo abstrahendove rursum nascitur Effabilis; suntque necessario BINOMINIS & APOTOME, vide :ref:`112. <euclid:x.112>` :ref:`113. <euclid:x.113>` :ref:`114. Decimi <euclid:x.114>` :person:`Euclidis <euclid>`. Ut si & summa quadratorum Binominis & Apotomes, & commune Rectangulum illis est Effabile, oportet Nomina singula unius, Nominibus singulis alterius esse commensurabilia, quod non fit in omnibus BINOMINIBUS & APOTOMIS.
 
 *Quod Binae tales lineae, duos requisitos effectus praestantes, necessario fiant*

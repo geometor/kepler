@@ -3,6 +3,8 @@
 :order: 23
 :folio: mysterium_cosmographicum:0089
 :folios: mysterium_cosmographicum:0089, mysterium_cosmographicum:0090, mysterium_cosmographicum:0091, mysterium_cosmographicum:0092
+:excerpt: Applying his inverse-distance solar force to an eccentric orbit, Kepler derives Ptolemy's equant physically without epicycles—foreshadowing his equal-areas Second Law.
+:card_image: mysterium_cosmographicum/cap_22/0090.g1.svg
 
 .. _mc-cap_22-en:
 .. _mc-cap_22:

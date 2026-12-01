@@ -9,10 +9,10 @@
 Proposition XXVIII: Notes & Provenance
 ======================================
 
-Euclid XIII.6, X.97 & the *Prosharmozusa*
------------------------------------------
+:ref:`Euclid XIII.6 <euclid:xiii.6>`, :ref:`X.97 <euclid:x.97>` & the *Prosharmozusa*
+--------------------------------------------------------------------------------------
 
-:person:`Kepler <kepler>` distinguishes carefully between *relational* division (the minor segment :math:`OG` of :math:`GA`) and *qualitative* Book X classification: whereas the major segment :math:`AO = \sqrt{5} - 1` has irrational whole :math:`\sqrt{5}` and rational annex :math:`1` (fourth-species :term:`apotome <binominis-apotome>`), the minor segment :math:`OG = 3 - \sqrt{5}` has rational whole :math:`3` and irrational annex (*prosharmozusa*, προσαρμόζουσα, Euclid X.79) :math:`\sqrt{5}`, making it a first-species apotome (note :math:`3^2 - 5 = 4 = 2^2`). Kepler refers back to the horizontal chord :math:`GT = GA` drawn across the semicircle woodcut on folio ``0034`` (p. 16).
+:person:`Kepler <kepler>` distinguishes carefully between *relational* division (the minor segment :math:`OG` of :math:`GA`) and *qualitative* :ref:`Book X <euclid:book-x>` classification: whereas the major segment :math:`AO = \sqrt{5} - 1` has irrational whole :math:`\sqrt{5}` and rational annex :math:`1` (fourth-species :term:`apotome <binominis-apotome>`), the minor segment :math:`OG = 3 - \sqrt{5}` has rational whole :math:`3` and irrational annex (*prosharmozusa*, προσαρμόζουσα, :ref:`Euclid X.79 <euclid:x.79>`) :math:`\sqrt{5}`, making it a first-species apotome (note :math:`3^2 - 5 = 4 = 2^2`). Kepler refers back to the horizontal chord :math:`GT = GA` drawn across the semicircle woodcut on folio ``0034`` (p. 16).
 
 * **1619 Textual Note (p. 17, l. 45)**: The 1619 print reads ``tunc quâ signa GP connectit`` (printer's slip for nominative ``quae``, i.e. the chord joining :math:`G` and :math:`P`).
 

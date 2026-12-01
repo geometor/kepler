@@ -3,6 +3,8 @@
 :order: 2
 :folio: mysterium_cosmographicum:0018
 :folios: mysterium_cosmographicum:0018, mysterium_cosmographicum:0019, mysterium_cosmographicum:0020, mysterium_cosmographicum:0021, mysterium_cosmographicum:0022, mysterium_cosmographicum:0023, mysterium_cosmographicum:0024, mysterium_cosmographicum:0025, mysterium_cosmographicum:0026, mysterium_cosmographicum:0027
+:excerpt: Kepler mounts a physical defense of Copernican heliocentrism, refuting instrumentalism and showing how Earth's motions eliminate eleven Ptolemaic circles in Tabella I and II.
+:card_image: mysterium_cosmographicum/cap_01/0026.g1.svg
 
 .. _mc-cap_01-en:
 .. _mc-cap_01:

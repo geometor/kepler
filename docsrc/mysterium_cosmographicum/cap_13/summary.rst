@@ -12,7 +12,7 @@ Chapter XIII: Summary
 Polar-Duality Insphere & Circumsphere Ratios
 --------------------------------------------
 
-Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius :math:`R_{\text{out}} = 1000`, using the Pythagorean right triangle :math:`HO^2 - HI^2 = OI^2` (:just:`I.47`) and Euclidean edge constructions from Book XIII (and Candalla's Book XIV–XV additions). Dual regular solids exchange vertices (:math:`V`) and faces (:math:`F`) while preserving edge count (:math:`E`) and exact insphere-to-circumsphere quadrance ratios:
+Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius :math:`R_{\text{out}} = 1000`, using the Pythagorean right triangle :math:`HO^2 - HI^2 = OI^2` (:just:`I.47 <euclid:i.47>`) and Euclidean edge constructions from :ref:`Book XIII <euclid:book-xiii>` (and Candalla's :ref:`Book XIV <euclid:voliii.appendix.book_xiv>`–:ref:`XV <euclid:voliii.appendix.book_xv>` additions). Dual regular solids exchange vertices (:math:`V`) and faces (:math:`F`) while preserving edge count (:math:`E`) and exact insphere-to-circumsphere quadrance ratios:
 
 .. list-table:: Exact Platonic Sphere Ratios (``geometor.kepler.mysterium_spheres``)
    :header-rows: 1

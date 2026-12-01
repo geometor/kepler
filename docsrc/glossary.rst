@@ -14,7 +14,7 @@ Epistemology & Euclidean Irrationals (*Harmonices Mundi* I)
 
 .. _term-scibilitas:
 
-* **scibilitas (knowability / demonstrabilitas)** — Kepler's criterion in *Harmonices Mundi* Book I (Defs. VII–VIII): a chord or polygon side is *scibilis* when constructible from the circle's diameter in finitely many Euclidean steps and expressible within the quadratic radical hierarchy of Euclid Book X.
+* **scibilitas (knowability / demonstrabilitas)** — Kepler's criterion in *Harmonices Mundi* Book I (Defs. VII–VIII): a chord or polygon side is *scibilis* when constructible from the circle's diameter in finitely many Euclidean steps and expressible within the quadratic radical hierarchy of :ref:`Euclid Book X <euclid:book-x>`.
 
 .. _term-inscibilitas:
 
@@ -30,7 +30,7 @@ Epistemology & Euclidean Irrationals (*Harmonices Mundi* I)
 
 .. _term-mese:
 
-* **mese (μέση / medial line)** — Geometric mean of two lines commensurable in square only (Euclid X.21).
+* **mese (μέση / medial line)** — Geometric mean of two lines commensurable in square only (:ref:`Euclid X.21 <euclid:x.21>`).
 
 .. _term-binominis-apotome:
 
@@ -38,7 +38,7 @@ Epistemology & Euclidean Irrationals (*Harmonices Mundi* I)
 
 .. _term-mizon-elasson:
 
-* **mizon & elasson (μείζων & ἐλάσσων)** — Major (:math:`\sqrt{a + \sqrt{b}}`) and minor (:math:`\sqrt{a - \sqrt{b}}`) nested radicals (Euclid X.39, X.76); the pentagram chord is a *mizon* line and the pentagon side :math:`s_5 = \frac{R}{2}\sqrt{10 - 2\sqrt{5}}` is an *elasson* line.
+* **mizon & elasson (μείζων & ἐλάσσων)** — Major (:math:`\sqrt{a + \sqrt{b}}`) and minor (:math:`\sqrt{a - \sqrt{b}}`) nested radicals (:ref:`Euclid X.39 <euclid:x.39>`, :ref:`X.76 <euclid:x.76>`); the pentagram chord is a *mizon* line and the pentagon side :math:`s_5 = \frac{R}{2}\sqrt{10 - 2\sqrt{5}}` is an *elasson* line.
 
 .. _term-quadrance:
 

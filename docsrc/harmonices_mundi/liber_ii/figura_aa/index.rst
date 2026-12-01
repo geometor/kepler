@@ -3,6 +3,8 @@
 :order: 9
 :folio: harmonices_mundi:0070
 :folios: harmonices_mundi:0070, harmonices_mundi:0071, harmonices_mundi:0078
+:excerpt: Kepler exhibits Figure Aa's pentagonal, decagonal, and star-pentagram planar congruence—an aperiodic-like tiling motif that directly inspired Roger Penrose's tilings.
+:card_image: _static/figures/fig08_kepler_pentagram_monster_aa.svg
 
 .. _hm-liber-ii-figura_aa-en:
 .. _hm-liber-ii-figura_aa:

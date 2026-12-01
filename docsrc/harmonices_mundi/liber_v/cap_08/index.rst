@@ -3,6 +3,7 @@
 :order: 8
 :folio: harmonices_mundi:0305
 :folios: harmonices_mundi:0305
+:excerpt: Kepler assigns the six planets to four-part Renaissance polyphonic voice roles—Saturn and Jupiter as Bass, Mars as Tenor, Earth and Venus as Alto, and Mercury as Soprano.
 
 .. _hm-cap_08-en:
 .. _hm-cap_08:

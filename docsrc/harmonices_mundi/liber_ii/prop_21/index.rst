@@ -3,6 +3,7 @@
 :order: 10
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073
+:excerpt: Kepler proves via an arithmetic angle-sum bound that four or more distinct species of regular polygons can never meet around a uniform planar or solid vertex.
 
 .. _hm-liber-ii-prop_21-en:
 .. _hm-liber-ii-prop_21:

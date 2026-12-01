@@ -3,6 +3,7 @@
 :order: 32
 :folio: harmonices_mundi:0038
 :folios: harmonices_mundi:0038
+:excerpt: Kepler proves that products of distinct odd primes (15, 21, 35) generate separate composite polygon classes whose inscriptions are necessarily improper.
 
 .. _hm-liber-i-prop_31-en:
 .. _hm-liber-i-prop_31:

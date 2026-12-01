@@ -20,7 +20,7 @@ Transcription & Provenance
 Relation to Euclid and Mysterium Cosmographicum
 -----------------------------------------------
 
-Kepler explicitly characterizes Proposition XXV as a *scholium* to Euclid's closing theorem (:just:`XIII.18`) and links the five regular solids directly back to his 1596 cosmological nesting in *Mysterium Cosmographicum* (marginal cross-reference on p. 60: *"Respice ad schema lib. V cap. III"*).
+Kepler explicitly characterizes Proposition XXV as a *scholium* to Euclid's closing theorem (:just:`XIII.18 <euclid:xiii.18>`) and links the five regular solids directly back to his 1596 cosmological nesting in *Mysterium Cosmographicum* (marginal cross-reference on p. 60: *"Respice ad schema lib. V cap. III"*).
 
 .. BEGIN FOLIO PROVENANCE
 

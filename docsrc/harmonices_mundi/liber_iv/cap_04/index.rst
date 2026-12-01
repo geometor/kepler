@@ -3,6 +3,7 @@
 :order: 5
 :folio: harmonices_mundi:0218
 :folios: harmonices_mundi:0218, harmonices_mundi:0219, harmonices_mundi:0220, harmonices_mundi:0221, harmonices_mundi:0222
+:excerpt: Kepler explains why circular planetary angles follow different congruence rules than linear monochord strings, justifying his newly proposed minor aspects of 72°, 144°, and 135°.
 
 .. _hm-liber-iv-cap_04-en:
 .. _hm-liber-iv-cap_04:

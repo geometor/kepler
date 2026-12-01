@@ -3,6 +3,7 @@
 :order: 4
 :folio: harmonices_mundi:0118
 :folios: harmonices_mundi:0118, harmonices_mundi:0119, harmonices_mundi:0120, harmonices_mundi:0121
+:excerpt: Rejecting purely arithmetic means, Kepler derives the six consonant partitions of the octave and establishes the geometric basis of major and minor triadic harmony.
 
 .. _hm-liber-iii-cap_03-en:
 .. _hm-liber-iii-cap_03:

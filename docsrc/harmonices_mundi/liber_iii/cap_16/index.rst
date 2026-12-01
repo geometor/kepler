@@ -3,6 +3,7 @@
 :order: 17
 :folio: harmonices_mundi:0170
 :folios: harmonices_mundi:0170, harmonices_mundi:0171, harmonices_mundi:0172, harmonices_mundi:0173, harmonices_mundi:0174, harmonices_mundi:0175, harmonices_mundi:0176, harmonices_mundi:0177, harmonices_mundi:0178, harmonices_mundi:0179, harmonices_mundi:0180, harmonices_mundi:0181, harmonices_mundi:0182, harmonices_mundi:0183, harmonices_mundi:0184, harmonices_mundi:0185, harmonices_mundi:0186, harmonices_mundi:0187, harmonices_mundi:0188, harmonices_mundi:0189, harmonices_mundi:0190, harmonices_mundi:0191, harmonices_mundi:0192, harmonices_mundi:0193
+:excerpt: Closing Book III, Kepler connects four-part Renaissance counterpoint with Platonic and Aristotelian political philosophy through geometric, arithmetic, and harmonic proportions.
 
 .. _hm-liber-iii-cap_16-en:
 .. _hm-liber-iii-cap_16:

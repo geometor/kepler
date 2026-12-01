@@ -2,6 +2,8 @@
 :order: 2
 :breadcrumb_title: Celestial Music Studio
 :excerpt: Exact SymPy Rational 5-limit Just-Intonation realization of Kepler's seven planetary melodies (folio 0299), Four Universal Creation Chords (folios 0301–0302), and the 1596/1619 vibrating brass monochord.
+:card_image: harmonices_mundi/liber_v/cap_06/0299.g1.png
+:media_style: dark-plate
 
 .. _harmonices-audio-studio:
 .. _study-celestial-music:

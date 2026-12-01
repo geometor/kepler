@@ -3,6 +3,8 @@
 :order: 15
 :folio: mysterium_cosmographicum:0057
 :folios: mysterium_cosmographicum:0057, mysterium_cosmographicum:0058, mysterium_cosmographicum:0059, mysterium_cosmographicum:0060, mysterium_cosmographicum:0061
+:excerpt: Refuting contiguous celestial spheres, Kepler displays the Copernican orbital gaps to scale in Tabella IV and compares his five-solid ratios directly against De revolutionibus.
+:card_image: _static/figures/fig02_mysterium_nested_solids.svg
 
 .. _mc-cap_14-en:
 .. _mc-cap_14:

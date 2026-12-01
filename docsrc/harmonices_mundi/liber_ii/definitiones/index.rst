@@ -3,6 +3,7 @@
 :order: 1
 :folio: harmonices_mundi:0065
 :folios: harmonices_mundi:0065, harmonices_mundi:0066, harmonices_mundi:0067, harmonices_mundi:0068
+:excerpt: Opening Book II, Kepler defines architectonic congruence—how regular and star polygons fit seamlessly around planar vertices (360°) and closed solid angles (< 360°).
 
 .. _unit-4-harmonices-liber-ii-en:
 .. _hm-liber-ii-def-en:

@@ -3,6 +3,7 @@
 :order: 1
 :folio: harmonices_mundi:0270
 :folios: harmonices_mundi:0270, harmonices_mundi:0271, harmonices_mundi:0272
+:excerpt: Kepler reviews the five Platonic solids from Mysterium Cosmographicum, organizing their dual marriages, exact insphere ratios, and cosmic ordering between the six planetary orbs.
 
 .. _hm-liber-v-cap_01-en:
 .. _hm-liber-v-cap_01:

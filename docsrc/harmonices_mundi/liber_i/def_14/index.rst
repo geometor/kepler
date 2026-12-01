@@ -3,6 +3,7 @@
 :order: 15
 :folio: harmonices_mundi:0028
 :folios: harmonices_mundi:0028
+:excerpt: Kepler defines the third degree of knowledge: lines expressible in power only, whose squares stand in rational ratio to the diameter's square, such as the square and triangle sides.
 
 .. _hm-liber-i-def_14-en:
 .. _hm-liber-i-def_14:

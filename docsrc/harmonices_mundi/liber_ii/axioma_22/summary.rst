@@ -9,4 +9,4 @@
 Axiom XXII: Summary
 ===================
 
-Translates Euclid's trihedral triangle inequality into Book II's solid-congruence sieve.
+Translates :ref:`Euclid's trihedral triangle inequality (XI.20) <euclid:xi.20>` into Book II's solid-congruence sieve.

@@ -3,6 +3,7 @@
 :order: 2
 :folio: harmonices_mundi:0198
 :folios: harmonices_mundi:0198, harmonices_mundi:0199, harmonices_mundi:0200, harmonices_mundi:0201, harmonices_mundi:0202, harmonices_mundi:0203, harmonices_mundi:0204, harmonices_mundi:0205, harmonices_mundi:0206, harmonices_mundi:0207, harmonices_mundi:0208, harmonices_mundi:0209, harmonices_mundi:0210
+:excerpt: Transcribing Proclus on Euclid Book I, Kepler argues that harmony is an act of a comparing intellect endowed with innate archetypal circles rather than a passive sensory impression.
 
 .. _hm-liber-iv-cap_01-en:
 .. _hm-liber-iv-cap_01:

@@ -3,6 +3,8 @@
 :order: 3
 :folio: strena_sexangula:0031
 :folios: strena_sexangula:0031, strena_sexangula:0032, strena_sexangula:0033
+:excerpt: Comparing loose cubic arrays with tight pyramidal sphere packing inside pomegranate seeds, Kepler states his famous sphere-packing conjecture and shows isotropic compression yields rhombic dodecahedra.
+:card_image: strena_sexangula/sec_03/0031.g1.svg
 
 .. _strena-sec_03-en:
 .. _strena-sec_03:

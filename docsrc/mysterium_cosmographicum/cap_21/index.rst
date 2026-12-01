@@ -3,6 +3,7 @@
 :order: 22
 :folio: mysterium_cosmographicum:0086
 :folios: mysterium_cosmographicum:0086, mysterium_cosmographicum:0087, mysterium_cosmographicum:0088, mysterium_cosmographicum:0089
+:excerpt: Kepler compares his provisional 1596 motive-soul period formula against Copernican distances, diagnosing the systematic residuals that later guided him to the exact T² = a³ law.
 
 .. _mc-cap_21-en:
 .. _mc-cap_21:

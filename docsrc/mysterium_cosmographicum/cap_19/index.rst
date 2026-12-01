@@ -3,6 +3,7 @@
 :order: 20
 :folio: mysterium_cosmographicum:0077
 :folios: mysterium_cosmographicum:0077, mysterium_cosmographicum:0078, mysterium_cosmographicum:0079, mysterium_cosmographicum:0080, mysterium_cosmographicum:0081
+:excerpt: Reviewing each planet's residual discrepancy individually alongside a detailed letter from Michael Mästlin, Kepler evaluates the remaining errors for Saturn, Jupiter, Mars, Venus, and Mercury.
 
 .. _mc-cap_19-en:
 .. _mc-cap_19:

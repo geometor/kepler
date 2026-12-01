@@ -3,6 +3,9 @@
 :order: 12
 :folio: harmonices_mundi:0147
 :folios: harmonices_mundi:0147, harmonices_mundi:0148, harmonices_mundi:0149
+:excerpt: Kepler extends his tuning across the two-octave Great System mapped to Ptolemy's Greek pitch names and supplies mechanical integer rules for fretting lutes and harpsichords.
+:card_image: harmonices_mundi/liber_iii/cap_11/0149.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_11-en:
 .. _hm-liber-iii-cap_11:

@@ -3,6 +3,8 @@
 :order: 1
 :folio: strena_sexangula:0025
 :folios: strena_sexangula:0025, strena_sexangula:0026, strena_sexangula:0027, strena_sexangula:0028
+:excerpt: Dedicated to Wacker von Wackenfels, Kepler reflects on six-cornered snowflakes landing on his coat on the Prague bridge and launches a geometric search for the physical cause of crystal symmetry.
+:card_image: _static/figures/fig03_strena_hexagonal_rosette.svg
 
 .. _unit-2-strena-snowflake-en:
 .. _strena-sec_01-en:

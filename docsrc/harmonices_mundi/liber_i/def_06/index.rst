@@ -3,6 +3,7 @@
 :order: 7
 :folio: harmonices_mundi:0026
 :folios: harmonices_mundi:0026
+:excerpt: Kepler defines inscribing a figure in a circle by determining the exact ratio of its chord side to the circle's diameter.
 
 .. _hm-liber-i-def_06-en:
 .. _hm-liber-i-def_06:

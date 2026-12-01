@@ -9,7 +9,7 @@
 :kind: body
 :status: ok
 
-*Dico easdem partes proportionaliter sectae, esse simul etiam Elassona & Mizona. Quia enim AP est Apotome quarta, quod igitur sub AP Apotome & PX Effabili, est potentia Elassonis, per 94. decimi Euclidis: & quia AX est Binominis quarta, quod igitur sub hac & PX Effabili, est mizonis potentia: sed quadrata PG, GX, sunt aequalia Rectangulis APX, AXP, singula singulis, ergo PG est Elasson, GX Mizon.*
+*Dico easdem partes proportionaliter sectae, esse simul etiam Elassona & Mizona. Quia enim AP est Apotome quarta, quod igitur sub AP Apotome & PX Effabili, est potentia Elassonis, per* :ref:`94. decimi Euclidis <euclid:x.94>`: *& quia AX est Binominis quarta, quod igitur sub hac & PX Effabili, est mizonis potentia: sed quadrata PG, GX, sunt aequalia Rectangulis APX, AXP, singula singulis, ergo PG est Elasson, GX Mizon.*
 
 Conveniunt igitur hic in unum, nomina qualitatum & nomina proportionum. Nam PG dicitur pars minor, respectu totius PGX proportionaliter sectae in G; dicitur & linea minor seu Elementum minus ipsius PGX totius, ut haec est aliqua Mizon qualitative; dicitur denique graece Elasson, quod sonat Latine minor, qualitative, respectu aliarum duarum linearum, hic non expressarum, quarum subtractione unius ab altera, ipsa constituitur.
 

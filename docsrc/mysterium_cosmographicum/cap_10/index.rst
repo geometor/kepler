@@ -3,6 +3,7 @@
 :order: 11
 :folio: mysterium_cosmographicum:0045
 :folios: mysterium_cosmographicum:0045, mysterium_cosmographicum:0046
+:excerpt: Kepler derives the noble sexagesimal numbers of classical astronomy (12, 20, 30, 60) directly from the face, vertex, edge, and plane-angle counts of the five regular solids.
 
 .. _mc-cap_10-en:
 .. _mc-cap_10:

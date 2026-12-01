@@ -3,6 +3,7 @@
 :order: 49
 :folio: harmonices_mundi:0063
 :folios: harmonices_mundi:0063
+:excerpt: Kepler summarizes all geometrically knowable regular polygons into exactly four doubling classes: the three proper families (2, 3, 5) and the improper composite family of 15.
 
 .. _hm-liber-i-cor_48-en:
 .. _hm-liber-i-cor_48:

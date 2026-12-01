@@ -3,6 +3,9 @@
 :order: 14
 :folio: harmonices_mundi:0151
 :folios: harmonices_mundi:0151, harmonices_mundi:0152, harmonices_mundi:0153, harmonices_mundi:0154, harmonices_mundi:0155, harmonices_mundi:0156
+:excerpt: Contrasting a Prague Turkish chant with Victimae paschali laudes, Kepler defines naturally concinnous melody, states ten melodic laws, and analyzes prosody and rhythm.
+:card_image: harmonices_mundi/liber_iii/cap_13/0151.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-iii-cap_13-en:
 .. _hm-liber-iii-cap_13:

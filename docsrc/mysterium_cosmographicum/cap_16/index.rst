@@ -3,6 +3,7 @@
 :order: 17
 :folio: mysterium_cosmographicum:0065
 :folios: mysterium_cosmographicum:0065, mysterium_cosmographicum:0066, mysterium_cosmographicum:0067, mysterium_cosmographicum:0068
+:excerpt: Kepler weighs the Moon's orb within Earth's shell thickness and clarifies that the five regular solids are immaterial geometric archetypes rather than solid crystalline bodies.
 
 .. _mc-cap_16-en:
 .. _mc-cap_16:

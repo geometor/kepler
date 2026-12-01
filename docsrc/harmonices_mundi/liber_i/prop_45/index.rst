@@ -3,6 +3,8 @@
 :order: 46
 :folio: harmonices_mundi:0050
 :folios: harmonices_mundi:0050, harmonices_mundi:0051, harmonices_mundi:0052, harmonices_mundi:0053, harmonices_mundi:0054, harmonices_mundi:0055, harmonices_mundi:0056, harmonices_mundi:0057, harmonices_mundi:0058
+:excerpt: In Book I's centerpiece, Kepler proves the regular heptagon is geometrically unknowable, refutes Cardano's reflex proportion, and analyzes Jost Bürgi's irreducible cossic chord equation.
+:card_image: harmonices_mundi/liber_i/prop_45/0050.g1.svg
 
 .. _hm-liber-i-prop_45-en:
 .. _hm-liber-i-prop_45:
@@ -131,7 +133,7 @@ And yet of this cognitive Non-Entity there are certain cognitive properties, as 
 
 There are also other false propositions of Geometers concerning the sides of figures of this kind, which even more skillful Mechanics alone refutes, though they are pressed upon youth for the sake of Mechanics—as when the side :math:`AC` of the Heptagon is set by :person:`Albrecht Dürer <duerer>` [#f_0057_durer_en]_ equal to the half-side :math:`AB` of the equilateral Triangle of the same circle. Although even Mechanics itself shows this to be too short, nevertheless, lest overly crude manual testing impose upon anyone, he will be able by this reasoning alone to detect its falsity before laying hands to instruments: the side of the Triangle is proved from the number of angles to be Expressible in square (*Effabile potentia*); wherefore so also is its half. The side of the Heptagon is not Expressible in square, by the very fact that it is a Heptagon, and because seven is neither six, nor five, nor three. For Prime Numbers engender species; and species are incommensurable with one another, nor is one another.
 
-Concerning the paralogisms of Carlo Mariani of Cremona and François Foix de Candale [#f_0057_aliorum_en]_ regarding the Heptagon, see Christoph Clavius, *Geometria Practica*, Book VIII, Prop. 30, and his commentaries on :person:`Euclid <euclid>`, Book IV, Prop. 16.
+Concerning the paralogisms of Carlo Mariani of Cremona and François Foix de Candale [#f_0057_aliorum_en]_ regarding the Heptagon, see Christoph Clavius, *Geometria Practica*, Book VIII, Prop. 30, and his commentaries on :person:`Euclid <euclid>`, :ref:`Book IV, Prop. 16 <euclid:iv.16>`.
 
 This arena roused even the Most Illustrious Lord Marquis of Malaspina, Envoy in the year 1614 of the Most Serene Duke of Parma to the Imperial Court, who with a most ingenious diagram surpassed all the descriptions of all others—supposing the chord of three fourteenths of the circle to be equal to five fourths of the semidiameter, and thus expressible in length. The apparatus of his demonstration was of such cleverness that it might have escaped even :person:`Euclid <euclid>` himself that something had been assumed undemonstrated.
 

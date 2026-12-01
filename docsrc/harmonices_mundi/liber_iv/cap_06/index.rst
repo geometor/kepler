@@ -3,6 +3,7 @@
 :order: 7
 :folio: harmonices_mundi:0240
 :folios: harmonices_mundi:0240, harmonices_mundi:0241, harmonices_mundi:0242, harmonices_mundi:0243, harmonices_mundi:0244, harmonices_mundi:0245, harmonices_mundi:0246
+:excerpt: Revising his 1606 view, Kepler proves musical consonances do not cause planetary aspects directly; instead, Music and Meteorology are distinct colonies sharing a common geometric parent.
 
 .. _hm-liber-iv-cap_06-en:
 .. _hm-liber-iv-cap_06:

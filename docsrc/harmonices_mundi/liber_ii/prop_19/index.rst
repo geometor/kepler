@@ -3,6 +3,8 @@
 :order: 7
 :folio: harmonices_mundi:0069
 :folios: harmonices_mundi:0069, harmonices_mundi:0070, harmonices_mundi:0076
+:excerpt: Kepler classifies every uniform two-species planar tiling alongside non-periodic pentagonal-decagonal star patterns that anticipate modern Penrose tilings.
+:card_image: _static/figures/fig07_archimedean_planar_tilings.svg
 
 .. _hm-liber-ii-prop_19-en:
 .. _hm-liber-ii-prop_19:
