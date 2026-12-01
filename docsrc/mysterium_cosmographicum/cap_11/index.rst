@@ -3,6 +3,8 @@
 :order: 12
 :folio: mysterium_cosmographicum:0046
 :folios: mysterium_cosmographicum:0046, mysterium_cosmographicum:0047, mysterium_cosmographicum:0048
+:excerpt: Aligning all five Platonic solids along a shared polar axis, Kepler unrolls their equatorial belts into strip diagrams and links their ten-edge zigzags to the Zodiac.
+:card_image: mysterium_cosmographicum/cap_11/0048.g1.svg
 
 .. _mc-cap_11-en:
 .. _mc-cap_11:

@@ -3,6 +3,7 @@
 :order: 4
 :folio: mysterium_cosmographicum:0036
 :folios: mysterium_cosmographicum:0036, mysterium_cosmographicum:0037
+:excerpt: Kepler separates the five Platonic solids into three trihedral primary solids (Cube, Tetrahedron, Dodecahedron) and two secondary duals (Octahedron, Icosahedron), placing Earth at their boundary.
 
 .. _mc-cap_03-en:
 .. _mc-cap_03:

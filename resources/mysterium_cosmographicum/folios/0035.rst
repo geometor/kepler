@@ -16,7 +16,7 @@ Ex quatuor autem, Octaedri.
 
 Ex quinque vero, Icosaedri.
 
-Nam ex triangulis sex & aequilateris, & aequiangulis ad idem punctum coeuntibus, non fiet angulus solidus. Cum enim trianguli aequilateri angulus, recti unius bessem contineat, erunt eiusmodi sex anguli rectis quatuor aequales. Quod fieri non potest. Nam solidus omnis angulus, minoribus quam rectis quatuor angulis continetur, per 21. 11.
+Nam ex triangulis sex & aequilateris, & aequiangulis ad idem punctum coeuntibus, non fiet angulus solidus. Cum enim trianguli aequilateri angulus, recti unius bessem contineat, erunt eiusmodi sex anguli rectis quatuor aequales. Quod fieri non potest. Nam solidus omnis angulus, minoribus quam rectis quatuor angulis continetur, per :ref:`21. 11. <euclid:xi.21>`
 
 Ob easdem sane causas, neque ex pluribus quam planis sex eiusmodi angulus solidus constat.
 

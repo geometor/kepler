@@ -3,6 +3,7 @@
 :order: 5
 :folio: harmonices_mundi:0121
 :folios: harmonices_mundi:0121, harmonices_mundi:0122, harmonices_mundi:0123, harmonices_mundi:0124, harmonices_mundi:0125, harmonices_mundi:0126, harmonices_mundi:0127, harmonices_mundi:0128, harmonices_mundi:0129
+:excerpt: Kepler derives the 5-limit melodic step intervals—major tone (8:9), minor tone (9:10), semitone (15:16), diesis (24:25), and syntonic comma (80:81)—by subtracting consonances.
 
 .. _hm-liber-iii-cap_04-en:
 .. _hm-liber-iii-cap_04:

@@ -3,6 +3,7 @@
 :order: 10
 :folio: harmonices_mundi:0336
 :folios: harmonices_mundi:0336, harmonices_mundi:0337, harmonices_mundi:0338, harmonices_mundi:0339, harmonices_mundi:0340
+:excerpt: In a conjectural epilogue, Kepler contemplates the Sun as central Choragus and intellect of the planetary chorus, engaging Proclus's Hymn to the Sun and closing with a tribute to Mästlin.
 
 .. _hm-liber-v-cap_10-en:
 .. _hm-liber-v-cap_10:

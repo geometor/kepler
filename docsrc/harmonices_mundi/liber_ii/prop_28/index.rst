@@ -3,6 +3,9 @@
 :order: 17
 :folio: harmonices_mundi:0085
 :folios: harmonices_mundi:0085, harmonices_mundi:0086, harmonices_mundi:0087, harmonices_mundi:0088, harmonices_mundi:0089
+:excerpt: Separating infinite families of prisms and antiprisms, Kepler delivers the first complete modern derivation and nomenclature of all thirteen convex Archimedean semi-regular solids.
+:card_image: harmonices_mundi/liber_ii/prop_28/0086.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-ii-prop_28-en:
 .. _hm-liber-ii-prop_28:

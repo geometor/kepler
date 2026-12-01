@@ -3,6 +3,8 @@
 :order: 9
 :folio: harmonices_mundi:0026
 :folios: harmonices_mundi:0026
+:excerpt: Kepler defines knowability (scibilitas), separating Euclidean straightedge-and-compass constructible polygons such as the pentagon from unknowable figures like the regular heptagon.
+:card_image: _static/figures/fig06_scibilia_pentagon_vs_heptagon.svg
 
 .. _hm-liber-i-def_08-en:
 .. _hm-liber-i-def_08:

@@ -3,6 +3,7 @@
 :order: 4
 :folio: harmonices_mundi:0213
 :folios: harmonices_mundi:0213, harmonices_mundi:0214, harmonices_mundi:0215, harmonices_mundi:0216, harmonices_mundi:0217, harmonices_mundi:0218
+:excerpt: Kepler lays out a complete taxonomy of harmonized beings—sensible, immaterial, musical, and sidereal—bridging Book I's constructive geometry to planetary aspects.
 
 .. _hm-liber-iv-cap_03-en:
 .. _hm-liber-iv-cap_03:

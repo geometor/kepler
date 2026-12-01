@@ -3,6 +3,7 @@
 :order: 26
 :folio: harmonices_mundi:0032
 :folios: harmonices_mundi:0032
+:excerpt: Kepler completes his reconstruction of Euclid Book X's twelve irrational species, identifying the Major (Mizon) and Minor (Elasson) lines that govern the regular pentagon and pentagram.
 
 .. _hm-liber-i-def_25-en:
 .. _hm-liber-i-def_25:

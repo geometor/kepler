@@ -3,6 +3,7 @@
 :order: 3
 :folio: harmonices_mundi:0112
 :folios: harmonices_mundi:0112, harmonices_mundi:0113, harmonices_mundi:0114, harmonices_mundi:0115, harmonices_mundi:0116, harmonices_mundi:0117, harmonices_mundi:0118
+:excerpt: Bending the vibrating monochord string into a circle, Kepler proves across Propositions IX–XIX that exactly seven harmonic string sections generate the natural musical scale.
 
 .. _hm-liber-iii-cap_02-en:
 .. _hm-liber-iii-cap_02:

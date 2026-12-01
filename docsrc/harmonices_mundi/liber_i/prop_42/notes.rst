@@ -9,10 +9,10 @@
 Proposition XLII: Notes & Provenance
 ====================================
 
-Kepler's Simplified Euclid XIII.10, Marginalia & Archival Woodcut
------------------------------------------------------------------
+Kepler's Simplified :ref:`Euclid XIII.10 <euclid:xiii.10>`, Marginalia & Archival Woodcut
+-----------------------------------------------------------------------------------------
 
-Remarking that :person:`Euclid's <euclid>` proof of *Elements* XIII.10 (*the square on the pentagon side equals the squares on the hexagon and decagon sides*) "is difficult to grasp" (*difficultatem habet captus*), :person:`Kepler <kepler>` constructs an elementary chord-and-perpendicular proof directly on the vertical diameter :math:`BG` of pentagon :math:`BDFHK`.
+Remarking that :person:`Euclid's <euclid>` proof of :ref:`Elements XIII.10 <euclid:xiii.10>` (*the square on the pentagon side equals the squares on the hexagon and decagon sides*) "is difficult to grasp" (*difficultatem habet captus*), :person:`Kepler <kepler>` constructs an elementary chord-and-perpendicular proof directly on the vertical diameter :math:`BG` of pentagon :math:`BDFHK`.
 
 * **Archival Woodcut (unextracted, folio ``0047``, p. 29)**: Shows a circle centered at ``A`` containing solid regular pentagon ``BDFHK``, solid star pentagram ``{5/2}`` ``BFKDHB``, dashed diameters ``BG`` and ``DI``, chords ``DL, DK``, and interior points ``S, R, A`` along ``BG`` (with point ``O`` supplied by Kepler's marginal note: *Pone O ubi DH, FK & AG se mutuo secant.*).
 * **Printed Marginalia (1619, p. 29)**: Three right-margin annotations guide the reader on the diagram (preserved as footnotes on both Latin and English tracks).

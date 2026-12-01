@@ -14,7 +14,7 @@ Spans folio ``0031`` (p. 13) bottom onto ``0032`` (p. 14) with the gnomon-subdiv
 Textual & Mathematical Notes
 ----------------------------
 
-* **Modification of Euclid X.33**: Where Euclid X.33 constructs two lines incommensurable in square whose sum of squares is medial and rectangle expressible, Kepler adapts the proof to the fifth degree (Definition XVII) by replacing lines *expressible in power only* (ῥηταῖς δυνάμει μόνον) with lines *expressible in length* (ῥηταὶ μήκει) and replacing *medial* (μέσον) with *expressible* (ῥητόν).
+* **Modification of** :ref:`Euclid X.33 <euclid:x.33>`: Where :ref:`Euclid X.33 <euclid:x.33>` constructs two lines incommensurable in square whose sum of squares is medial and rectangle expressible, Kepler adapts the proof to the fifth degree (Definition XVII) by replacing lines *expressible in power only* (ῥηταῖς δυνάμει μόνον) with lines *expressible in length* (ῥηταὶ μήκει) and replacing *medial* (μέσον) with *expressible* (ῥητόν).
 * **1619 Print Orthography**: In folio ``0032`` line 10, the Linz print reads *ejus quandum κο* (a compositor's slip for *quadrum*, as printed two words later in *ejus quadrum θκ*).
 
 Transcription & Provenance

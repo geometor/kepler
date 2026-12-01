@@ -3,6 +3,7 @@
 :order: 0
 :folio: harmonices_mundi:0268
 :folios: harmonices_mundi:0268, harmonices_mundi:0269, harmonices_mundi:0270
+:excerpt: Celebrating his May 1618 breakthrough after twenty-two years of labor, Kepler hails Ptolemy's Harmonics Book III, casts his literary die for posterity, and outlines Book V.
 
 .. _hm-liber-v-prooemium-en:
 .. _hm-liber-v-prooemium:

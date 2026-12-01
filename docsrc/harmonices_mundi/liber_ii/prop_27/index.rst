@@ -3,6 +3,8 @@
 :order: 16
 :folio: harmonices_mundi:0085
 :folios: harmonices_mundi:0085, harmonices_mundi:0081
+:excerpt: Kepler proves that exactly two convex isohedral polyhedra are bounded by congruent non-square rhombi: the space-filling rhombic dodecahedron and the golden rhombic triacontahedron.
+:card_image: harmonices_mundi/liber_ii/prop_27/0085.g1.svg
 
 .. _hm-liber-ii-prop_27-en:
 .. _hm-liber-ii-prop_27:

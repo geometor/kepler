@@ -3,6 +3,7 @@
 :order: 50
 :folio: harmonices_mundi:0063
 :folios: harmonices_mundi:0063, harmonices_mundi:0064
+:excerpt: Kepler groups the three proper polygon families into two fundamental genera of characteristic numbers 12 and 20, foreshadowing the minor and major musical genera of Book III.
 
 .. _hm-liber-i-prop_49-en:
 .. _hm-liber-i-prop_49:

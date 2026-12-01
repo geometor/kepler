@@ -9,7 +9,7 @@
 :kind: body
 :status: ok
 
-*Binominis & Apotome ; demonstratur ad eundem modum, ad quem 33. decimi est demonstrata, tantum ut pro duabus ῥηταῖς δυνάμει μόνον, adhibeantur ῥηταὶ μήκει, & ubi vox μέσον occurrit, ῥητὸν ponatur : & ultimo comparetur Definitio Binominis & Apotomes.*
+*Binominis & Apotome ; demonstratur ad eundem modum, ad quem* :ref:`33. decimi <euclid:x.33>` *est demonstrata, tantum ut pro duabus ῥηταῖς δυνάμει μόνον, adhibeantur ῥηταὶ μήκει, & ubi vox μέσον occurrit, ῥητὸν ponatur : & ultimo comparetur Definitio Binominis & Apotomes.*
 
 *Quod autem ex compositione & abstractione Binominis & Apotomes, duos requisitos Effectus praestantium, fiat rursum Effabilis ; sic patet. Cum enim summa quadratorum sit Effabilis, & rectangulum Effabile; compositarum igitur in unum, quadratum constabit ex utriusque quadrato, & duobus rectangulis communibus, ex duabus sc. partibus Effabilibus : quare & totum quadratum Effabile erit : igitur & linea composita, potens illud quadratum. Sit Binominis λμ eius quandum κο, sit & apotome λθ, eius quadrum θκ, & sint θκ, κο, iuncta simul Effabilia, sit & Rectangulum ex θλ, λμ, effabile, talium autem duo κμ, κξ complent quadratum totius θμ compositae, quod quadratum est θο.*
 

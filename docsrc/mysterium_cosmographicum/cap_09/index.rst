@@ -3,6 +3,7 @@
 :order: 10
 :folio: mysterium_cosmographicum:0043
 :folios: mysterium_cosmographicum:0043, mysterium_cosmographicum:0044, mysterium_cosmographicum:0045
+:excerpt: Kepler maps each of the five Platonic solids onto its corresponding planet, tracing classical astrological qualities to right angles, triangular rigidity, face counts, and equatorial geometry.
 
 .. _mc-cap_09-en:
 .. _mc-cap_09:

@@ -3,6 +3,8 @@
 :order: 6
 :folio: harmonices_mundi:0223
 :folios: harmonices_mundi:0223, harmonices_mundi:0224, harmonices_mundi:0225, harmonices_mundi:0226, harmonices_mundi:0227, harmonices_mundi:0228, harmonices_mundi:0229, harmonices_mundi:0230, harmonices_mundi:0231, harmonices_mundi:0232, harmonices_mundi:0233, harmonices_mundi:0234, harmonices_mundi:0235, harmonices_mundi:0236, harmonices_mundi:0237, harmonices_mundi:0238, harmonices_mundi:0239, harmonices_mundi:0240
+:excerpt: In Book IV's geometric core, Kepler applies Book I knowability and Book II congruence to rank all efficacious planetary aspects from Opposition and Trine down to Quintile, Octile, and Decile.
+:card_image: harmonices_mundi/liber_iv/cap_05/0239.g1.svg
 
 .. _hm-liber-iv-cap_05-en:
 .. _hm-liber-iv-cap_05:

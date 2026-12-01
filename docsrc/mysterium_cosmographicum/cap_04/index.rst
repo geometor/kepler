@@ -3,6 +3,7 @@
 :order: 5
 :folio: mysterium_cosmographicum:0037
 :folios: mysterium_cosmographicum:0037, mysterium_cosmographicum:0038
+:excerpt: Kepler explains why the three primary solids surround Earth's orbit while the two secondary solids lie within, balancing three exterior planets against three interior bodies around the Sun.
 
 .. _mc-cap_04-en:
 .. _mc-cap_04:

@@ -3,6 +3,7 @@
 :order: 2
 :folio: harmonices_mundi:0272
 :folios: harmonices_mundi:0272, harmonices_mundi:0273, harmonices_mundi:0274
+:excerpt: Kepler traces four degrees of mathematical kinship between 5-limit musical consonances and the five regular solids, connecting Fibonacci ratios to the golden Dodecahedral family.
 
 .. _hm-liber-v-cap_02-en:
 .. _hm-liber-v-cap_02:

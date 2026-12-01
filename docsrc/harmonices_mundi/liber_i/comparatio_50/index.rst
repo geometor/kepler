@@ -3,6 +3,7 @@
 :order: 51
 :folio: harmonices_mundi:0064
 :folios: harmonices_mundi:0064
+:excerpt: Closing Book I, Kepler ranks every primary knowable polygon—diameter, hexagon, square, triangle, dodecagon, decagon, pentagon, and octagon—by both side rationality and area rationality.
 
 .. _hm-liber-i-comparatio_50-en:
 .. _hm-liber-i-comparatio_50:

@@ -9,10 +9,10 @@
 Proposition XLI: Notes & Provenance
 ===================================
 
-Golden Triangle, Euclid XIII.9 & Paired Woodcuts
-------------------------------------------------
+Golden Triangle, :ref:`Euclid XIII.9 <euclid:xiii.9>` & Paired Woodcuts
+-----------------------------------------------------------------------
 
-:person:`Kepler <kepler>` unites :person:`Euclid <euclid>` IV.10 (the :math:`36^\circ\text{–}72^\circ\text{–}72^\circ` isosceles triangle) with XIII.5 and XIII.9 (the decagon side and radius form a line cut in extreme and mean ratio) to bring the :term:`Divine Section <sectio-divina>` into direct polygon construction.
+:person:`Kepler <kepler>` unites :person:`Euclid <euclid>` :ref:`IV.10 <euclid:iv.10>` (the :math:`36^\circ\text{–}72^\circ\text{–}72^\circ` isosceles triangle) with :ref:`XIII.5 <euclid:xiii.5>` and :ref:`XIII.9 <euclid:xiii.9>` (the decagon side and radius form a line cut in extreme and mean ratio) to bring the :term:`Divine Section <sectio-divina>` into direct polygon construction.
 
 * **Archival Woodcuts (unextracted, folio ``0046``, p. 28)**: Two stacked woodcuts occupy the left column:
   1. Upper: regular decagon ``BCDEFGHIKL`` with star decagram ``{10/3}`` ``BEHLDGKCFIB``, center ``A``, and interior labels ``S, R, Q, O, N`` (the same block is reprinted on folio ``0048``, p. 30, where ``O`` and ``N`` are printed even more crisply).

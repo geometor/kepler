@@ -3,6 +3,7 @@
 :order: 2
 :folio: harmonices_mundi:0068
 :folios: harmonices_mundi:0068
+:excerpt: Kepler proves that at least three regular polygon angles must meet at any planar vertex, ruling out two-valent tilings because every convex polygon angle is less than 180°.
 
 .. _hm-liber-ii-prop_14-en:
 .. _hm-liber-ii-prop_14:

@@ -3,6 +3,9 @@
 :order: 8
 :folio: harmonices_mundi:0071
 :folios: harmonices_mundi:0071, harmonices_mundi:0072, harmonices_mundi:0079
+:excerpt: Analyzing four three-species vertex configurations across copperplate foldout Cc–Nn, Kepler completes the first historic proof that exactly eleven uniform Archimedean plane tilings exist.
+:card_image: harmonices_mundi/liber_ii/prop_20/0079.g1.png
+:media_style: dark-plate
 
 .. _hm-liber-ii-prop_20-en:
 .. _hm-liber-ii-prop_20:

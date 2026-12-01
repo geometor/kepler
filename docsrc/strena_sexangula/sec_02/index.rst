@@ -3,6 +3,8 @@
 :order: 2
 :folio: strena_sexangula:0028
 :folios: strena_sexangula:0028, strena_sexangula:0029, strena_sexangula:0030
+:excerpt: Extending Pappus's honeycomb geometry into three dimensions, Kepler analyzes the trihedral rhombic keel of bee cells and discovers the space-filling rhombic dodecahedron and rhombic triacontahedron.
+:card_image: _static/figures/fig04_rhombic_dodecahedron_voronoi.svg
 
 .. _strena-sec_02-en:
 .. _strena-sec_02:

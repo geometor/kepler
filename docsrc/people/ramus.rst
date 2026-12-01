@@ -9,4 +9,4 @@
 Petrus Ramus (Pierre de la Ramée)
 =================================
 
-Humanist critic of Euclid Book X, refuted by Kepler in *Harmonices Mundi* Book I Prooemium.
+Humanist critic of :ref:`Euclid Book X <euclid:book-x>`, refuted by Kepler in *Harmonices Mundi* Book I Prooemium.

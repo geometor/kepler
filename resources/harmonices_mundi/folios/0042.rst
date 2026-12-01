@@ -11,7 +11,7 @@
 
 *alterius bigae, & Elasson, ablata a Mizone sua, relinquat Elassona alterius.*
 
-*Quod aream Octogoni attinet, illa constat ex octo talibus trigonis, qualis est LQT. Sed constat Rectangulum QTRS ex talibus quatuor; est ergo semissis Areae: & est Meson, ut paulo antea probatum; ergo etiam duplum ejus, scilicet Area Octogoni, Meson est, per porisma Prop. 24. decimi Euclidis. Hinc Clavius Geom: Pract. libro VIII. Prop. 31. demonstrat, aream ejus esse medium proportionale inter aream Tetragoni inscripti & aream circumscripti Tetragoni, quae sunt ad invicem, ut 1. ad 2. quae determinatio quantitatis certae, infert eandem qualitatem Mesi.*
+*Quod aream Octogoni attinet, illa constat ex octo talibus trigonis, qualis est LQT. Sed constat Rectangulum QTRS ex talibus quatuor; est ergo semissis Areae: & est Meson, ut paulo antea probatum; ergo etiam duplum ejus, scilicet Area Octogoni, Meson est, per* :ref:`porisma Prop. 24. decimi Euclidis <euclid:x.24>`. *Hinc Clavius Geom: Pract. libro VIII. Prop. 31. demonstrat, aream ejus esse medium proportionale inter aream Tetragoni inscripti & aream circumscripti Tetragoni, quae sunt ad invicem, ut 1. ad 2. quae determinatio quantitatis certae, infert eandem qualitatem Mesi.*
 
 .. unit-break:: harmonices_mundi/liber_i/prop_37
 

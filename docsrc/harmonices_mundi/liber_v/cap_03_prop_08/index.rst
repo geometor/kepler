@@ -3,6 +3,8 @@
 :order: 3
 :folio: harmonices_mundi:0274
 :folios: harmonices_mundi:0274, harmonices_mundi:0275, harmonices_mundi:0276, harmonices_mundi:0279, harmonices_mundi:0280, harmonices_mundi:0281, harmonices_mundi:0282, harmonices_mundi:0283, harmonices_mundi:0284, harmonices_mundi:0278
+:excerpt: Codifying thirteen astronomical axioms from Tycho Brahe's data, Kepler sets out the geometry of elliptical orbits and announces his Harmonic Third Law (T² = a³) in Proposition VIII.
+:card_image: _static/figures/fig09_kepler_triangle_and_third_law.svg
 
 .. _hm-cap_03_prop_08-en:
 .. _hm-cap_03_prop_08:

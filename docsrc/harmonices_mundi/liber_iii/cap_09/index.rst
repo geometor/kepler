@@ -3,6 +3,7 @@
 :order: 10
 :folio: harmonices_mundi:0140
 :folios: harmonices_mundi:0140, harmonices_mundi:0141, harmonices_mundi:0142, harmonices_mundi:0143, harmonices_mundi:0144
+:excerpt: Kepler examines musical notation—five-line staves, F/C/G clefs, rhythmic notes, Guidonian pitch letters, and keyboards—showing why the natural Just-Intonation system starts on G.
 
 .. _hm-liber-iii-cap_09-en:
 .. _hm-liber-iii-cap_09:

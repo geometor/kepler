@@ -17,7 +17,7 @@ Propositio XXV: Quinque Corpora Regularia
 
 Congruentiae Figurarum planarum ad solidam figuram formandam, perfectissimae & regulares, sunt quinque.
 
-*Est scholion ad ultimam ultimi* :person:`Euclidis <euclid>`. *Nam per XV hujus, incipimus a ternis angulis, & per XVI. desinimus in senis Trigonicis, in quaternis Tetragonicis, & in ternis Hexagonicis, quia per XVII.* [#f_p57_xvii]_ *hi aequant 4 rectos.*
+*Est* :ref:`scholion ad ultimam ultimi <euclid:xiii.18>` :person:`Euclidis <euclid>`. *Nam per XV hujus, incipimus a ternis angulis, & per XVI. desinimus in senis Trigonicis, in quaternis Tetragonicis, & in ternis Hexagonicis, quia per XVII.* [#f_p57_xvii]_ *hi aequant 4 rectos.*
 
 *Tres igitur Trigoni, singulis angulis congruentes, minus quam 4, id est, duos angulos planos rectos efficiunt; coaptatis igitur tribus trigonis, hiatus impletur quarto Trigono. Hinc Tetrahedron, vel Pyramis.* [#f_p57_num2]_
 

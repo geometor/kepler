@@ -9,4 +9,4 @@
 Campanus of Novara
 ==================
 
-Medieval Latin commentator on Euclid, noted for star-pentagram angles and Book X irrationals.
+Medieval Latin commentator on :person:`Euclid <euclid>`, noted for star-pentagram angles and :ref:`Book X <euclid:book-x>` irrationals.

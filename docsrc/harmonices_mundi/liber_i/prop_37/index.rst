@@ -3,6 +3,7 @@
 :order: 38
 :folio: harmonices_mundi:0042
 :folios: harmonices_mundi:0042
+:excerpt: Kepler proves that bisecting the octagon into the regular 16-gon and its stars introduces nested triple radicals outside Euclid Book X's twelve species, relegating them to remoter degrees.
 
 .. _hm-liber-i-prop_37-en:
 .. _hm-liber-i-prop_37:

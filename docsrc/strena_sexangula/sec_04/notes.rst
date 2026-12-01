@@ -12,7 +12,7 @@ Pentamerous Blossoms & the Six-Cornered Snowflake: Notes & Provenance
 Fibonacci Recurrence and Morphogenetic Teleology
 ------------------------------------------------
 
-In fol. ``0034`` (p. 12), :person:`Kepler <kepler>` is the first mathematician to formulate the integer recurrence :math:`1, 1, 2, 3, 5, 8, 13, 21\dots` explicitly as an algebraic approximation to the continuous ratio of Euclid Book II.11 and VI.30 (:just:`II.11`, :just:`XIII.5`). He identifies the vegetative *anima formatrix* as an operating algorithm that steps discrete integers forward through successive additions (:math:`F_{n+1} = F_n + F_{n-1}`) to realize golden pentagonal geometry in flowers and seed chambers without requiring radical calculations.
+In fol. ``0034`` (p. 12), :person:`Kepler <kepler>` is the first mathematician to formulate the integer recurrence :math:`1, 1, 2, 3, 5, 8, 13, 21\dots` explicitly as an algebraic approximation to the continuous ratio of :ref:`Euclid Book II.11 <euclid:ii.11>` and :ref:`VI.30 <euclid:vi.30>` (:just:`II.11 <euclid:ii.11>`, :just:`XIII.5 <euclid:xiii.5>`). He identifies the vegetative *anima formatrix* as an operating algorithm that steps discrete integers forward through successive additions (:math:`F_{n+1} = F_n + F_{n-1}`) to realize golden pentagonal geometry in flowers and seed chambers without requiring radical calculations.
 
 The :math:`3 \times 3` Cubic Vapor-Sphere Lattice (``0037.g1``, p. 15)
 ----------------------------------------------------------------------

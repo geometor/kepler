@@ -3,6 +3,7 @@
 :order: 18
 :folio: harmonices_mundi:0089
 :folios: harmonices_mundi:0089, harmonices_mundi:0090
+:excerpt: Kepler compiles the complete census of twelve congruent figures—eight convex polygons and four star polygons—ranking them across six degrees of solid and planar sociability.
 
 .. _hm-liber-ii-consectarium_29-en:
 .. _hm-liber-ii-consectarium_29:

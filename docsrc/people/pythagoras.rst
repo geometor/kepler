@@ -9,4 +9,4 @@
 Pythagoras of Samos
 ===================
 
-Founder of the Pythagorean harmonic and geometric tradition; honored by Kepler alongside the Divine Section as discoverer of the first "great treasure of geometry" (:just:`I.47`).
+Founder of the Pythagorean harmonic and geometric tradition; honored by Kepler alongside the Divine Section as discoverer of the first "great treasure of geometry" (:just:`I.47 <euclid:i.47>`).

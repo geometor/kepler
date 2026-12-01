@@ -12,7 +12,7 @@ Definitio XXII — Binominis, Apotome, Bimediales & Meses Apotomae
 
 .. rst-class:: latin-source
 
-Transmissis igitur iis, quae sunt longitudine commensurabiles, accedamus ad eas, quae sola potentia sunt commensurabiles. Igitur si componantur tales duae Effabiles; fit BINOMINIS: sin abstrahantur, ex relicto fit Apotome : utriusque sex sunt species subordinatae P. 48. 85. libri decimi.
+Transmissis igitur iis, quae sunt longitudine commensurabiles, accedamus ad eas, quae sola potentia sunt commensurabiles. Igitur si componantur tales duae Effabiles; fit BINOMINIS: sin abstrahantur, ex relicto fit Apotome : utriusque sex sunt species subordinatae :ref:`P. 48. <euclid:x.48>` :ref:`85. libri decimi <euclid:x.85>`.
 
 Sin autem tales duae Mesae componantur, aut Effabile formantes Rectangulum, aut Meson : fiunt compositione BIMEDIALES, abstractione, MESES APOTOMAE, illic PRIORES, hic POSTERIORES cognominatae.
 

@@ -29,11 +29,11 @@ Constructed purely by straightedge and compass from :math:`O(0,0)` and :math:`A(
    * - Vertical leg :math:`OB`
      - :math:`\sqrt{\phi}`
      - :math:`\phi = \frac{1 + \sqrt{5}}{2}`
-     - Geometric mean :math:`\sqrt{1 \cdot \phi}` (Eucl. VI.13)
+     - Geometric mean :math:`\sqrt{1 \cdot \phi}` (:ref:`Eucl. VI.13 <euclid:vi.13>`)
    * - Hypotenuse :math:`AB`
      - :math:`\phi`
      - :math:`\phi^2 = \phi + 1 = \frac{3 + \sqrt{5}}{2}`
-     - :math:`Q(OA) + Q(OB) = 1 + \phi = \phi^2` (Eucl. I.47 & II.11)
+     - :math:`Q(OA) + Q(OB) = 1 + \phi = \phi^2` (:ref:`Eucl. I.47 <euclid:i.47>` & :ref:`II.11 <euclid:ii.11>`)
    * - Altitude :math:`OH \perp AB`
      - :math:`\frac{1}{\sqrt{\phi}}`
      - :math:`\phi^{-1} = \phi - 1 = \frac{\sqrt{5} - 1}{2}`
