@@ -3,7 +3,6 @@
 :year: 1596
 :era: Public Domain Neo-Latin
 :languages: Latin
-:site_url: https://geometor.github.io/kepler/
 :excerpt: Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596; 2nd ed. 1621; Frisch Vol. I, 1858).
 :description: Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596; 2nd ed. 1621; Frisch Vol. I, 1858).
 :citation_key: kepler_1596_mysterium

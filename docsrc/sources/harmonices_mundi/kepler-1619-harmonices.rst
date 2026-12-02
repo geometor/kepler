@@ -3,7 +3,6 @@
 :year: 1619
 :era: Public Domain Neo-Latin
 :languages: Latin, Greek
-:site_url: https://geometor.github.io/kepler/
 :excerpt: Harmonices Mundi Libri V (Linz: Tampachius / Plancus, 1619; Frisch Vol. V, 1864, pp. 75–334).
 :description: Harmonices Mundi Libri V (Linz: Tampachius / Plancus, 1619; Frisch Vol. V, 1864, pp. 75–334).
 :citation_key: kepler_1619_harmonices

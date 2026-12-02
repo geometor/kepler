@@ -3,7 +3,6 @@
 :year: 1611
 :era: Public Domain Neo-Latin
 :languages: Latin
-:site_url: https://geometor.github.io/kepler/
 :excerpt: Strena seu de Nive Sexangula (Frankfurt am Main: Tampachius, 1611, 24 pp.; Frisch Vol. VII, 1868, pp. 715–730).
 :description: Strena seu de Nive Sexangula (Frankfurt am Main: Tampachius, 1611, 24 pp.; Frisch Vol. VII, 1868, pp. 715–730).
 :citation_key: kepler_1611_strena
