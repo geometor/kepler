@@ -64,7 +64,8 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Kepler, Copernicus, Tycho Brahe, Michael Mästlin, Jost Bürgi, Euclid, and Ptolemy
-      * :doc:`Bibliography <bibliography/index>` — Primary 1596 Tübingen, 1611 Frankfurt, and 1619 Linz witnesses, classical authorities, and modern citations
+      * :doc:`Sources <sources/index>` — Archival 1596, 1611, and 1619 witnesses, folio assembly metrics, and graphics provenance
+      * :doc:`Bibliography <bibliography/index>` — Classical and Renaissance authorities cited within Kepler's treatises
       * :doc:`Glossary <glossary>` & :doc:`Concordance </concordance/index>` — Latin astronomical/harmonic lexicon and cross-corpus citations
 
    .. container:: home-col
@@ -85,6 +86,7 @@ Reference & Project
    epistola_1597/index
    studies/index
    people/index
+   sources/index
    bibliography/index
    glossary
    concordance/index

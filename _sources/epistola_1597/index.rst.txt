@@ -1,4 +1,6 @@
 :layout: book
+:book_title: Letter to Mästlin (1597)
+:year: 1597
 :canonical_id: Epistola 1597
 :order: 1
 :excerpt: In his October 1597 letter to Michael Mästlin, Kepler constructs the right triangle of sides 1, √φ, and φ—uniting Pythagoras's theorem and Euclid's golden section in continuous proportion.

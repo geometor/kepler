@@ -682,12 +682,16 @@
       "title": "Letter to Mästlin (1597): The Kepler Right Triangle",
       "url": "https://geometor.github.io/kepler/epistola_1597/",
       "kicker": "GEOMETOR • kepler",
+      "hero_kicker": "1597",
       "description": "In his October 1597 letter to Michael Mästlin, Kepler constructs the right triangle of sides 1, √φ, and φ—uniting Pythagoras’s theorem and Euclid’s golden section in continuous proportion.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
       "image": "https://geometor.github.io/kepler/_static/figures/fig09_kepler_triangle_and_third_law.svg",
       "image_alt": "Kepler Right Triangle 1597 and Harmonices Mundi Book V Planetary Ellipse and Third Law",
       "facets": {
+        "year": "1597",
+        "year_sort": 1597,
+        "year_display": "1597",
         "languages": [
           "English",
           "Latin"
@@ -13576,52 +13580,12 @@
         "person-wantzel"
       ]
     },
-    "sources/frisch-1858-v1": {
-      "id": "sources/frisch-1858-v1",
-      "docname": "sources/frisch-1858-v1",
-      "type": "source_record",
-      "title": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
-      "url": "https://geometor.github.io/kepler/sources/frisch-1858-v1.html",
-      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Christian Frisch’s critical Latin edition of Mysterium Cosmographicum (1596/1621) and the Mästlin correspondence.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1858",
-        "year_sort": 1858,
-        "year_display": "1858",
-        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
-        "languages": [
-          "Latin"
-        ],
-        "kinds": [
-          "Critical Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature"
-        ]
-      },
-      "bib": {
-        "editors": "Christian Frisch",
-        "publisher": "Heyder & Zimmer",
-        "place": "Frankfurt am Main & Erlangen",
-        "citation_key": "frisch_1858_v1",
-        "locus": "pp. 95–214, 377"
-      },
-      "labels": [
-        "cite-frisch-1858-v1"
-      ]
-    },
-    "sources/frisch-1864-v5": {
-      "id": "sources/frisch-1864-v5",
-      "docname": "sources/frisch-1864-v5",
+    "sources/harmonices_mundi/frisch-1864-v5": {
+      "id": "sources/harmonices_mundi/frisch-1864-v5",
+      "docname": "sources/harmonices_mundi/frisch-1864-v5",
       "type": "source_record",
       "title": "Kepleri Opera Omnia, Vol. V (Frisch 1864)",
-      "url": "https://geometor.github.io/kepler/sources/frisch-1864-v5.html",
+      "url": "https://geometor.github.io/kepler/sources/harmonices_mundi/frisch-1864-v5.html",
       "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen V",
       "kicker": "GEOMETOR • kepler",
       "description": "Christian Frisch’s critical Latin edition of Harmonices Mundi Libri V with editorial commentary.",
@@ -13657,12 +13621,222 @@
         "cite-frisch-1864-v5"
       ]
     },
-    "sources/frisch-1868-v7": {
-      "id": "sources/frisch-1868-v7",
-      "docname": "sources/frisch-1868-v7",
+    "sources/harmonices_mundi/index": {
+      "id": "sources/harmonices_mundi/index",
+      "docname": "sources/harmonices_mundi/index",
+      "type": "source_record",
+      "title": "The Harmony of the World — Sources & Build",
+      "url": "https://geometor.github.io/kepler/sources/harmonices_mundi/",
+      "kicker": "GEOMETOR • kepler",
+      "description": "358 archival folios across Books I–V (Linz 1619), 108 atomic units, 7 calibrated SVGs, 22 inverted plates, and Just-Intonation Audio Studio.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepler/harmonices_mundi/liber_v/cap_06/0299.g1.png",
+      "image_alt": "The Harmony of the World — Sources & Build",
+      "media_style": "dark-plate",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1619",
+        "year_sort": 1619,
+        "year_display": "1619",
+        "languages": [
+          "Latin",
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "sources-harmonices-mundi"
+      ]
+    },
+    "sources/harmonices_mundi/kepler-1619-harmonices": {
+      "id": "sources/harmonices_mundi/kepler-1619-harmonices",
+      "docname": "sources/harmonices_mundi/kepler-1619-harmonices",
+      "type": "source_record",
+      "title": "Harmonices Mundi Libri V (1619)",
+      "url": "https://geometor.github.io/kepler/sources/harmonices_mundi/kepler-1619-harmonices.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Harmonices Mundi Libri V (Linz: Tampachius / Plancus, 1619; Frisch Vol. V, 1864, pp. 75–334).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Harmonices Mundi Libri V (1619)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1619",
+        "year_sort": 1619,
+        "year_display": "1619",
+        "era": "Public Domain Neo-Latin",
+        "languages": [
+          "Latin",
+          "Greek"
+        ]
+      },
+      "bib": {
+        "citation_key": "kepler_1619_harmonices"
+      },
+      "labels": [
+        "cite-kepler-1619-hm",
+        "source-kepler-1619-harmonices"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/kepler/sources/",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Every treatise in this collection is transcribed directly from Public Domain Neo-Latin editiones principes (Tübingen 1596, Frankfurt 1611, Linz 1619) and collated against Christian Frisch’s critical Opera Omnia (1858–1868); no copyrighted…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/mysterium_cosmographicum/frisch-1858-v1": {
+      "id": "sources/mysterium_cosmographicum/frisch-1858-v1",
+      "docname": "sources/mysterium_cosmographicum/frisch-1858-v1",
+      "type": "source_record",
+      "title": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
+      "url": "https://geometor.github.io/kepler/sources/mysterium_cosmographicum/frisch-1858-v1.html",
+      "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Christian Frisch’s critical Latin edition of Mysterium Cosmographicum (1596/1621) and the Mästlin correspondence.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Kepleri Opera Omnia, Vol. I (Frisch 1858)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1858",
+        "year_sort": 1858,
+        "year_display": "1858",
+        "native_title": "Joannis Kepleri Astronomi Opera Omnia, Volumen I",
+        "languages": [
+          "Latin"
+        ],
+        "kinds": [
+          "Critical Edition"
+        ],
+        "topics": [
+          "Polyhedra",
+          "Nature"
+        ]
+      },
+      "bib": {
+        "editors": "Christian Frisch",
+        "publisher": "Heyder & Zimmer",
+        "place": "Frankfurt am Main & Erlangen",
+        "citation_key": "frisch_1858_v1",
+        "locus": "pp. 95–214, 377"
+      },
+      "labels": [
+        "cite-frisch-1858-v1"
+      ]
+    },
+    "sources/mysterium_cosmographicum/index": {
+      "id": "sources/mysterium_cosmographicum/index",
+      "docname": "sources/mysterium_cosmographicum/index",
+      "type": "source_record",
+      "title": "The Cosmographic Mystery — Sources & Build",
+      "url": "https://geometor.github.io/kepler/sources/mysterium_cosmographicum/",
+      "kicker": "GEOMETOR • kepler",
+      "description": "194 archival folios from the 1596 Tübingen quarto (collated with the 1621 Notae Authoris), 11 calibrated SVGs, inverted Tabula III copperplate, and 3D CAD studio.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepler/mysterium_cosmographicum/cap_02/0034.g1.png",
+      "image_alt": "The Cosmographic Mystery — Sources & Build",
+      "media_style": "dark-plate",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1596",
+        "year_sort": 1596,
+        "year_label": "1596 / 1621",
+        "year_display": "1596 / 1621",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      },
+      "labels": [
+        "sources-mysterium-cosmographicum"
+      ]
+    },
+    "sources/mysterium_cosmographicum/kepler-1596-mysterium": {
+      "id": "sources/mysterium_cosmographicum/kepler-1596-mysterium",
+      "docname": "sources/mysterium_cosmographicum/kepler-1596-mysterium",
+      "type": "source_record",
+      "title": "Mysterium Cosmographicum (1596 / 1621)",
+      "url": "https://geometor.github.io/kepler/sources/mysterium_cosmographicum/kepler-1596-mysterium.html",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596; 2nd ed. 1621; Frisch Vol. I, 1858).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Mysterium Cosmographicum (1596 / 1621)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1596",
+        "year_sort": 1596,
+        "year_display": "1596",
+        "era": "Public Domain Neo-Latin",
+        "languages": [
+          "Latin"
+        ]
+      },
+      "bib": {
+        "citation_key": "kepler_1596_mysterium"
+      },
+      "labels": [
+        "cite-kepler-1596-mc",
+        "source-kepler-1596-mysterium"
+      ]
+    },
+    "sources/mysterium_cosmographicum/kepler-1621-mc2": {
+      "id": "sources/mysterium_cosmographicum/kepler-1621-mc2",
+      "docname": "sources/mysterium_cosmographicum/kepler-1621-mc2",
+      "type": "source_record",
+      "title": "Mysterium Cosmographicum (2nd Ed., 1621)",
+      "url": "https://geometor.github.io/kepler/sources/mysterium_cosmographicum/kepler-1621-mc2.html",
+      "subtitle": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
+      "kicker": "GEOMETOR • kepler",
+      "description": "Kepler’s own annotated second edition linking the 1596 Platonic-solid hypothesis to Astronomia Nova and Harmonices Mundi.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
+      "image_alt": "Mysterium Cosmographicum (2nd Ed., 1621)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1621",
+        "year_sort": 1621,
+        "year_display": "1621",
+        "native_title": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
+        "languages": [
+          "Latin",
+          "English"
+        ],
+        "kinds": [
+          "Primary Edition"
+        ],
+        "topics": [
+          "Polyhedra",
+          "Nature",
+          "Proportion"
+        ]
+      },
+      "bib": {
+        "publisher": "Erasmus Kempfer / Godefridus Tampachius",
+        "place": "Frankfurt am Main",
+        "citation_key": "kepler_1621_mc2"
+      },
+      "labels": [
+        "cite-kepler-1621-mc2"
+      ]
+    },
+    "sources/strena_sexangula/frisch-1868-v7": {
+      "id": "sources/strena_sexangula/frisch-1868-v7",
+      "docname": "sources/strena_sexangula/frisch-1868-v7",
       "type": "source_record",
       "title": "Kepleri Opera Omnia, Vol. VII (Frisch 1868)",
-      "url": "https://geometor.github.io/kepler/sources/frisch-1868-v7.html",
+      "url": "https://geometor.github.io/kepler/sources/strena_sexangula/frisch-1868-v7.html",
       "subtitle": "Joannis Kepleri Astronomi Opera Omnia, Volumen VII",
       "kicker": "GEOMETOR • kepler",
       "description": "Christian Frisch’s critical Latin edition of Strena seu de Nive Sexangula.",
@@ -13697,56 +13871,39 @@
         "cite-frisch-1868-v7"
       ]
     },
-    "sources/index": {
-      "id": "sources/index",
-      "docname": "sources/index",
-      "type": "article",
-      "title": "Sources",
-      "url": "https://geometor.github.io/kepler/sources/",
-      "kicker": "GEOMETOR • kepler",
-      "description_source": "empty",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Sources",
-      "labels": [
-        "sources"
-      ]
-    },
-    "sources/kepler-1596-mysterium": {
-      "id": "sources/kepler-1596-mysterium",
-      "docname": "sources/kepler-1596-mysterium",
+    "sources/strena_sexangula/index": {
+      "id": "sources/strena_sexangula/index",
+      "docname": "sources/strena_sexangula/index",
       "type": "source_record",
-      "title": "Mysterium Cosmographicum (1596 / 1621)",
-      "url": "https://geometor.github.io/kepler/sources/kepler-1596-mysterium.html",
+      "title": "The Six-Cornered Snowflake — Sources & Build",
+      "url": "https://geometor.github.io/kepler/sources/strena_sexangula/",
       "kicker": "GEOMETOR • kepler",
-      "description": "Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596; 2nd ed. 1621; Frisch Vol. I, 1858).",
+      "description": "64 archival folios of the 24-page 1611 Frankfurt quarto, 3 calibrated lattice SVGs, and inverted Tampach woodcut plates.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Mysterium Cosmographicum (1596 / 1621)",
+      "image": "https://geometor.github.io/kepler/strena_sexangula/0023.g1.png",
+      "image_alt": "The Six-Cornered Snowflake — Sources & Build",
+      "media_style": "dark-plate",
       "facets": {
         "author": "Johannes Kepler",
-        "year": "1596",
-        "year_sort": 1596,
-        "year_display": "1596",
-        "era": "Public Domain Neo-Latin",
-        "site_url": "https://geometor.github.io/kepler/",
+        "year": "1611",
+        "year_sort": 1611,
+        "year_display": "1611",
         "languages": [
-          "Latin"
+          "Latin",
+          "English"
         ]
       },
-      "bib": {
-        "citation_key": "kepler_1596_mysterium"
-      },
       "labels": [
-        "cite-kepler-1596-mc",
-        "source-kepler-1596-mysterium"
+        "sources-strena-sexangula"
       ]
     },
-    "sources/kepler-1611-strena": {
-      "id": "sources/kepler-1611-strena",
-      "docname": "sources/kepler-1611-strena",
+    "sources/strena_sexangula/kepler-1611-strena": {
+      "id": "sources/strena_sexangula/kepler-1611-strena",
+      "docname": "sources/strena_sexangula/kepler-1611-strena",
       "type": "source_record",
       "title": "Strena seu de Nive Sexangula (1611)",
-      "url": "https://geometor.github.io/kepler/sources/kepler-1611-strena.html",
+      "url": "https://geometor.github.io/kepler/sources/strena_sexangula/kepler-1611-strena.html",
       "kicker": "GEOMETOR • kepler",
       "description": "Strena seu de Nive Sexangula (Frankfurt am Main: Tampachius, 1611, 24 pp.; Frisch Vol. VII, 1868, pp. 715–730).",
       "description_source": "meta",
@@ -13758,7 +13915,6 @@
         "year_sort": 1611,
         "year_display": "1611",
         "era": "Public Domain Neo-Latin",
-        "site_url": "https://geometor.github.io/kepler/",
         "languages": [
           "Latin"
         ]
@@ -13769,77 +13925,6 @@
       "labels": [
         "cite-kepler-1611-strena",
         "source-kepler-1611-strena"
-      ]
-    },
-    "sources/kepler-1619-harmonices": {
-      "id": "sources/kepler-1619-harmonices",
-      "docname": "sources/kepler-1619-harmonices",
-      "type": "source_record",
-      "title": "Harmonices Mundi Libri V (1619)",
-      "url": "https://geometor.github.io/kepler/sources/kepler-1619-harmonices.html",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Harmonices Mundi Libri V (Linz: Tampachius / Plancus, 1619; Frisch Vol. V, 1864, pp. 75–334).",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Harmonices Mundi Libri V (1619)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1619",
-        "year_sort": 1619,
-        "year_display": "1619",
-        "era": "Public Domain Neo-Latin",
-        "site_url": "https://geometor.github.io/kepler/",
-        "languages": [
-          "Latin",
-          "Greek"
-        ]
-      },
-      "bib": {
-        "citation_key": "kepler_1619_harmonices"
-      },
-      "labels": [
-        "cite-kepler-1619-hm",
-        "source-kepler-1619-harmonices"
-      ]
-    },
-    "sources/kepler-1621-mc2": {
-      "id": "sources/kepler-1621-mc2",
-      "docname": "sources/kepler-1621-mc2",
-      "type": "source_record",
-      "title": "Mysterium Cosmographicum (2nd Ed., 1621)",
-      "url": "https://geometor.github.io/kepler/sources/kepler-1621-mc2.html",
-      "subtitle": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
-      "kicker": "GEOMETOR • kepler",
-      "description": "Kepler’s own annotated second edition linking the 1596 Platonic-solid hypothesis to Astronomia Nova and Harmonices Mundi.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/kepler/_static/medallion.svg",
-      "image_alt": "Mysterium Cosmographicum (2nd Ed., 1621)",
-      "facets": {
-        "author": "Johannes Kepler",
-        "year": "1621",
-        "year_sort": 1621,
-        "year_display": "1621",
-        "native_title": "Prodromus Dissertationum Cosmographicarum (Editio altera cum notis authoris)",
-        "languages": [
-          "Latin",
-          "English"
-        ],
-        "kinds": [
-          "Primary Edition"
-        ],
-        "topics": [
-          "Polyhedra",
-          "Nature",
-          "Proportion"
-        ]
-      },
-      "bib": {
-        "publisher": "Erasmus Kempfer / Godefridus Tampachius",
-        "place": "Frankfurt am Main",
-        "citation_key": "kepler_1621_mc2"
-      },
-      "labels": [
-        "cite-kepler-1621-mc2"
       ]
     },
     "strena_sexangula/index": {
@@ -15161,17 +15246,20 @@
     "person-thompson": "people/thompson",
     "person-wackher": "people/wackher",
     "person-wantzel": "people/wantzel",
-    "cite-frisch-1858-v1": "sources/frisch-1858-v1",
-    "cite-frisch-1864-v5": "sources/frisch-1864-v5",
-    "cite-frisch-1868-v7": "sources/frisch-1868-v7",
+    "cite-frisch-1864-v5": "sources/harmonices_mundi/frisch-1864-v5",
+    "sources-harmonices-mundi": "sources/harmonices_mundi/index",
+    "cite-kepler-1619-hm": "sources/harmonices_mundi/kepler-1619-harmonices",
+    "source-kepler-1619-harmonices": "sources/harmonices_mundi/kepler-1619-harmonices",
     "sources": "sources/index",
-    "cite-kepler-1596-mc": "sources/kepler-1596-mysterium",
-    "source-kepler-1596-mysterium": "sources/kepler-1596-mysterium",
-    "cite-kepler-1611-strena": "sources/kepler-1611-strena",
-    "source-kepler-1611-strena": "sources/kepler-1611-strena",
-    "cite-kepler-1619-hm": "sources/kepler-1619-harmonices",
-    "source-kepler-1619-harmonices": "sources/kepler-1619-harmonices",
-    "cite-kepler-1621-mc2": "sources/kepler-1621-mc2",
+    "cite-frisch-1858-v1": "sources/mysterium_cosmographicum/frisch-1858-v1",
+    "sources-mysterium-cosmographicum": "sources/mysterium_cosmographicum/index",
+    "cite-kepler-1596-mc": "sources/mysterium_cosmographicum/kepler-1596-mysterium",
+    "source-kepler-1596-mysterium": "sources/mysterium_cosmographicum/kepler-1596-mysterium",
+    "cite-kepler-1621-mc2": "sources/mysterium_cosmographicum/kepler-1621-mc2",
+    "cite-frisch-1868-v7": "sources/strena_sexangula/frisch-1868-v7",
+    "sources-strena-sexangula": "sources/strena_sexangula/index",
+    "cite-kepler-1611-strena": "sources/strena_sexangula/kepler-1611-strena",
+    "source-kepler-1611-strena": "sources/strena_sexangula/kepler-1611-strena",
     "strena-sexangula-index": "strena_sexangula/index",
     "unit-2-strena-snowflake": "strena_sexangula/index",
     "strena-sexangula": "strena_sexangula/index",
