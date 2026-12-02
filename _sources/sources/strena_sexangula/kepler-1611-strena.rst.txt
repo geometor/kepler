@@ -19,8 +19,6 @@ Ioannis Kepleri S. Cæs. Maiest. Mathematici Strena seu de Nive Sexangula (Frank
 
 **Rights**: Public Domain worldwide (published 1611 / 1868)
 
-* **Sections**: Rhombic Dodecahedron & Triacontahedron, Pomegranate Close-Packing (Kepler Conjecture), Pentamerous Flowers & Fibonacci Convergence to φ
-
 .. citation-formats::
 
 .. backlinks::

@@ -120,7 +120,7 @@
         <li><p><strong>Archival Ingestion</strong> — 300-DPI scans indexed in <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> separating frontmatter, body folios, bound-with treatises, and blank leaves.</p></li>
         <li><p><strong>Multimodal Vision Transcription</strong> — Page-by-page diplomatic transcription (<code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code>) and philological notes (<code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.notes.rst</span></code>) inspected directly from scans rather than OCR.</p></li>
         <li><p><strong>Graphics Calibration</strong> — Routine geometric diagrams reconstructed as interactive <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs wired with <code class="docutils literal notranslate"><span class="pre">:g:</span></code>/<code class="docutils literal notranslate"><span class="pre">:eq:</span></code> bindings; genuine Renaissance engravings preserved as dark-mode inverted plates.</p></li>
-        <li><p><strong>Deterministic Assembly</strong> — <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> heals split hyphenations across page turns, compiles four synchronized tracks (<em>English · Latin · Summary · Notes</em>), attaches bottom-bar folio links, and injects GitHub audit tables into every <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> page.</p></li>
+        <li><p><strong>Deterministic Assembly</strong> — <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> heals split hyphenations across page turns, compiles synchronized tracks (<em>English · Latin · Summary · Notes</em>), attaches bottom-bar folio links, injects GitHub audit tables into every <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> page, and regenerates the live metrics below.</p></li>
         </ol>
         <table class="docutils align-default" id="id2">
         <caption><span class="caption-text">Edition Assembly Metrics</span><a class="headerlink" href="#id2" title="Link to this table">¶</a></caption>
@@ -194,17 +194,16 @@
         </tbody>
         </table>
         <p><strong>Apparatus Registry:</strong> <a class="reference internal" href="#"><span class="doc">Sources</span></a> (7) · <a class="reference internal" href="../bibliography/index.html"><span class="doc">Bibliography</span></a> (10) · <a class="reference internal" href="../people/index.html"><span class="doc">People</span></a> (33) · <a class="reference internal" href="../concordance/index.html"><span class="doc">Concordance</span></a> (7)</p>
-        <section class="level-2" id="canonical-ids-traceability">
-        <h2>Canonical IDs &amp; Traceability<a class="headerlink" href="#canonical-ids-traceability" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="traceability-apparatus">
+        <h2>Traceability &amp; Apparatus<a class="headerlink" href="#traceability-apparatus" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p><strong>Treatise Units</strong> — <code class="docutils literal notranslate"><span class="pre">Dedicatoria</span></code>, <code class="docutils literal notranslate"><span class="pre">Praefatio</span></code>, <code class="docutils literal notranslate"><span class="pre">Cap.</span> <span class="pre">I</span></code>–<code class="docutils literal notranslate"><span class="pre">Cap.</span> <span class="pre">XXIII</span></code> (<em>Mysterium</em>); <code class="docutils literal notranslate"><span class="pre">Epistola</span> <span class="pre">1597</span></code> (<em>Letter to Mästlin</em>); <code class="docutils literal notranslate"><span class="pre">§</span> <span class="pre">1</span></code>–<code class="docutils literal notranslate"><span class="pre">§</span> <span class="pre">4</span></code> (<em>Strena</em>); <code class="docutils literal notranslate"><span class="pre">I.Def.</span> <span class="pre">I</span></code>–<code class="docutils literal notranslate"><span class="pre">V.Cap.</span> <span class="pre">IX</span></code> (<em>Harmonices</em>).</p></li>
-        <li><p><strong>Folio Provenance</strong> — Frontmatter <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> powers the bottom-bar scan links on every reading page and the per-folio GitHub traceability table on its <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> companion.</p></li>
+        <li><p><strong>Folio Provenance</strong> — Frontmatter <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> drives the bottom-bar scan links on every reading page and the per-folio GitHub traceability table on its <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> companion.</p></li>
         <li><p><strong>Semantic Apparatus</strong> — Works cited inside Kepler’s treatises live in <a class="reference internal" href="../bibliography/index.html"><span class="doc">Bibliography</span></a>; cross-corpus mappings and post-Kepler mathematics live in <a class="reference internal" href="../concordance/index.html"><span class="doc">Concordance</span></a>.</p></li>
         </ul>
         </section>
         <section class="level-2" id="source-dossiers-by-book">
         <h2>Source Dossiers by Book<a class="headerlink" href="#source-dossiers-by-book" title="Link to this heading">¶</a></h2>
-        <p>Each book has its own source dossier detailing its archival witness, graphics pipeline, specimen pages, and primary-edition records:</p>
+        <p>Each book has its own source dossier detailing its archival witness, graphics pipeline, live assembly metrics, specimen pages, and primary-edition records:</p>
         <section class="directory-section collection-directory directory-sources ">
           <div class="collection-directory-controls" hidden>
             <div class="collection-directory-row">
@@ -226,7 +225,7 @@
                  data-topics=""
                  data-languages="Latin|English"
                  data-era=""
-                 data-search="The Cosmographic Mystery — Sources &amp; Build Johannes Kepler 1596 / 1621 194 archival folios from the 1596 Tübingen quarto (collated with the 1621 Notae Authoris), 11 calibrated SVGs, inverted Tabula III copperplate, and 3D CAD studio. Latin|English">
+                 data-search="The Cosmographic Mystery — Sources &amp; Build Johannes Kepler 1596 / 1621 Archival witness from the 1596 Tübingen quarto (collated with the 1621 Notae Authoris and Frisch Vol. I), calibrated SVGs, inverted Tabula III copperplate, and 3D CAD studio. Latin|English">
           <div class="content card-inner">
             <figure class="card-media card-media--dark-plate">
               <a href="mysterium_cosmographicum/index.html" aria-label="The Cosmographic Mystery — Sources &amp; Build">
@@ -242,7 +241,7 @@
               <div class="card-meta collection-directory-meta"><span>Johannes Kepler</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>1596 / 1621</span>
               </div>
               <div class="card-body collection-directory-excerpt">
-                <p>194 archival folios from the 1596 Tübingen quarto (collated with the 1621 Notae Authoris), 11 calibrated SVGs, inverted Tabula III copperplate, and 3D CAD studio.</p>
+                <p>Archival witness from the 1596 Tübingen quarto (collated with the 1621 Notae Authoris and Frisch Vol. I), calibrated SVGs, inverted Tabula III copperplate, and 3D CAD studio.</p>
               </div>
               <div class="card-listing-footer">
                 <div class="card-tags collection-directory-tags">
@@ -267,7 +266,7 @@
                  data-topics=""
                  data-languages="Latin|English"
                  data-era=""
-                 data-search="The Six-Cornered Snowflake — Sources &amp; Build Johannes Kepler 1611 64 archival folios of the 24-page 1611 Frankfurt quarto, 3 calibrated lattice SVGs, and inverted Tampach woodcut plates. Latin|English">
+                 data-search="The Six-Cornered Snowflake — Sources &amp; Build Johannes Kepler 1611 Archival witness of the 1611 Frankfurt quarto, calibrated sphere-packing lattice SVGs, and inverted Tampach woodcut plates. Latin|English">
           <div class="content card-inner">
             <figure class="card-media card-media--dark-plate">
               <a href="strena_sexangula/index.html" aria-label="The Six-Cornered Snowflake — Sources &amp; Build">
@@ -283,7 +282,7 @@
               <div class="card-meta collection-directory-meta"><span>Johannes Kepler</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>1611</span>
               </div>
               <div class="card-body collection-directory-excerpt">
-                <p>64 archival folios of the 24-page 1611 Frankfurt quarto, 3 calibrated lattice SVGs, and inverted Tampach woodcut plates.</p>
+                <p>Archival witness of the 1611 Frankfurt quarto, calibrated sphere-packing lattice SVGs, and inverted Tampach woodcut plates.</p>
               </div>
               <div class="card-listing-footer">
                 <div class="card-tags collection-directory-tags">
@@ -308,7 +307,7 @@
                  data-topics=""
                  data-languages="Latin|Greek|English"
                  data-era=""
-                 data-search="The Harmony of the World — Sources &amp; Build Johannes Kepler 1619 358 archival folios across Books I–V (Linz 1619), 108 atomic units, 7 calibrated SVGs, 22 inverted plates, and Just-Intonation Audio Studio. Latin|Greek|English">
+                 data-search="The Harmony of the World — Sources &amp; Build Johannes Kepler 1619 Archival witness of the 1619 Linz folio edition across Books I–V, calibrated SVGs, inverted Renaissance plates, and Just-Intonation Audio Studio. Latin|Greek|English">
           <div class="content card-inner">
             <figure class="card-media card-media--dark-plate">
               <a href="harmonices_mundi/index.html" aria-label="The Harmony of the World — Sources &amp; Build">
@@ -324,7 +323,7 @@
               <div class="card-meta collection-directory-meta"><span>Johannes Kepler</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>1619</span>
               </div>
               <div class="card-body collection-directory-excerpt">
-                <p>358 archival folios across Books I–V (Linz 1619), 108 atomic units, 7 calibrated SVGs, 22 inverted plates, and Just-Intonation Audio Studio.</p>
+                <p>Archival witness of the 1619 Linz folio edition across Books I–V, calibrated SVGs, inverted Renaissance plates, and Just-Intonation Audio Studio.</p>
               </div>
               <div class="card-listing-footer">
                 <div class="card-tags collection-directory-tags">
