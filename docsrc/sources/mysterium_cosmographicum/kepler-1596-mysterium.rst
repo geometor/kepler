@@ -19,7 +19,7 @@ Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (T
 
 **Rights**: Public Domain worldwide (published 1596 / 1621 / 1858; author died 1630, editor died 1881)
 
-* **Sections**: Praefatio ad Lectorem, Caput II (Five Regular Solids), Caput XII–XIII (Two Treasures of Geometry & Sphere Ratios), Caput XIV, Notae Authoris (1621)
+* **Coverage**: Complete 1596 *editio princeps* (Title Page, Verso Poem, *Epistola Dedicatoria*, *Praefatio ad Lectorem*, and Chapters I–XXIII, fols. ``0006``–``0095``), collated with the 1621 *Notae Authoris* and Frisch Vol. I (1858).
 
 .. citation-formats::
 
