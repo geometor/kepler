@@ -8,69 +8,402 @@
   "source_pdf": "resources/pdfs/strena_1611.pdf",
   "language": "la",
   "folios": {
-    "0001": {"kind": "archive_boilerplate", "note": "Outer binding front cover (modern dark cloth)"},
-    "0002": {"kind": "archive_boilerplate", "note": "Ex libris Stillman Drake bookplate ('Aquila non captat muscas'), Library of the University of Toronto (RB 124,712)"},
-    "0003": {"kind": "blank", "note": "Front endpaper"},
-    "0004": {"kind": "blank", "note": "Front endpaper verso"},
-    "0005": {"kind": "archive_boilerplate", "note": "Internet Archive 2014 digitization stamp (https://archive.org/details/ioanniskepleriss00kepl)"},
-    "0006": {"kind": "blank", "note": "Front flyleaf verso"},
-    "0007": {"kind": "blank", "note": "Front flyleaf recto"},
-    "0008": {"kind": "blank", "note": "Front flyleaf verso"},
-    "0009": {"kind": "archive_boilerplate", "note": "Early manuscript shelf/price note on flyleaf: 'Kepleri strena ... 0-1-6'"},
-    "0010": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0011": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0012": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0013": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0014": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0015": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0016": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0017": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0018": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0019": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0020": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0021": {"kind": "blank", "note": "Blank front flyleaf"},
-    "0022": {"kind": "blank", "note": "Blank flyleaf facing title page"},
-    "0023": {"kind": "frontmatter", "page": "[1]", "signature": "A1r", "section": "00_title", "unit": "strena_sexangula/title-la", "title": "Title Page (Frankfurt, 1611)"},
-    "0024": {"kind": "blank", "page": "[2]", "signature": "A1v", "note": "Blank verso of 1611 title page"},
-    "0025": {"kind": "body", "page": "3", "signature": "A2r", "section": "01_sec_01", "unit": "strena_sexangula/sec_01", "title": "Section I — Dedication to Wacker von Wackenfels (p. 3)"},
-    "0026": {"kind": "body", "page": "4", "signature": "A2v", "section": "01_sec_01", "unit": "strena_sexangula/sec_01", "title": "Section I — Elements, Drops & Smallest Creatures (p. 4)"},
-    "0027": {"kind": "body", "page": "5", "signature": "A3r", "section": "01_sec_01", "unit": "strena_sexangula/sec_01", "title": "Section I — Snowflakes on Prague Bridge & Nix/Nihil (p. 5)"},
-    "0028": {"kind": "body", "page": "6", "signature": "A3v", "section": "01_sec_01", "unit": "strena_sexangula/sec_01", "secondary_unit": "strena_sexangula/sec_02", "title": "Sections I–II — Matter vs. Agent & Bee Honeycombs (p. 6)"},
-    "0029": {"kind": "body", "page": "7", "signature": "A4r", "section": "02_sec_02", "unit": "strena_sexangula/sec_02", "title": "Section II — Rhombic Dodecahedron & Triacontahedron (p. 7)"},
-    "0030": {"kind": "body", "page": "8", "signature": "A4v", "section": "02_sec_02", "unit": "strena_sexangula/sec_02", "title": "Section II — Pomegranate Seeds, Peas & Pellet Compression (p. 8)"},
-    "0031": {"kind": "body", "page": "9", "signature": "B1r", "section": "03_sec_03", "unit": "strena_sexangula/sec_03", "title": "Section III — Planar Packing A/B & Kepler Conjecture (p. 9)"},
-    "0032": {"kind": "body", "page": "10", "signature": "B1v", "section": "03_sec_03", "unit": "strena_sexangula/sec_03", "title": "Section III — Pyramid Tiers A–E, Pomegranates & Bees (p. 10)"},
-    "0033": {"kind": "body", "page": "11", "signature": "B2r", "section": "03_sec_03", "unit": "strena_sexangula/sec_03", "title": "Section III — Final Causes of Honeycomb Economy (p. 11)"},
-    "0034": {"kind": "body", "page": "12", "signature": "B2v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Pentamerous Blossoms & Fibonacci Series (p. 12)"},
-    "0035": {"kind": "body", "page": "13", "signature": "B3r", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Cold as Privation & Window Hoarfrost (p. 13)"},
-    "0036": {"kind": "body", "page": "14", "signature": "B3v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Hypothesis of Three Crossed Diameters (p. 14)"},
-    "0037": {"kind": "body", "page": "15", "signature": "B4r", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Octahedral Skeleton & 3×3 Vapor Lattice (p. 15)"},
-    "0038": {"kind": "body", "page": "16", "signature": "B4v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Direct vs. Oblique Packing & Internal Heat (p. 16)"},
-    "0039": {"kind": "body", "page": "17", "signature": "C1r", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Formative Center & Six Animal Directions (p. 17)"},
-    "0040": {"kind": "body", "page": "18", "signature": "C1v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Earth's Formative Faculty & Nature's Play (p. 18)"},
-    "0041": {"kind": "body", "page": "19", "signature": "C2r", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Universal Earth Soul & Euripides Gloss (p. 19)"},
-    "0042": {"kind": "body", "page": "20", "signature": "C2v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Cube, Octahedron & Natural Diamonds (p. 20)"},
-    "0043": {"kind": "body", "page": "21", "signature": "C3r", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Fresh Snow Observation & Refutation (p. 21)"},
-    "0044": {"kind": "body", "page": "22", "signature": "C3v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Five Causes of Planar Hexagonal Form (p. 22)"},
-    "0045": {"kind": "body", "page": "23", "signature": "C4r", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Lilies, Fossils & Dresden Silver Ore (p. 23)"},
-    "0046": {"kind": "body", "page": "24", "signature": "C4v", "section": "04_sec_04", "unit": "strena_sexangula/sec_04", "title": "Section IV — Appeal to Chemists & Nihil Sequitur (p. 24)"},
-    "0047": {"kind": "blank", "note": "Back flyleaf"},
-    "0048": {"kind": "blank", "note": "Back flyleaf"},
-    "0049": {"kind": "blank", "note": "Back flyleaf"},
-    "0050": {"kind": "blank", "note": "Back flyleaf"},
-    "0051": {"kind": "blank", "note": "Back flyleaf"},
-    "0052": {"kind": "blank", "note": "Back flyleaf"},
-    "0053": {"kind": "blank", "note": "Back flyleaf"},
-    "0054": {"kind": "blank", "note": "Back flyleaf"},
-    "0055": {"kind": "blank", "note": "Back flyleaf"},
-    "0056": {"kind": "blank", "note": "Back flyleaf"},
-    "0057": {"kind": "blank", "note": "Back flyleaf"},
-    "0058": {"kind": "blank", "note": "Back flyleaf"},
-    "0059": {"kind": "blank", "note": "Back flyleaf"},
-    "0060": {"kind": "blank", "note": "Back flyleaf"},
-    "0061": {"kind": "blank", "note": "Back flyleaf"},
-    "0062": {"kind": "blank", "note": "Back flyleaf"},
-    "0063": {"kind": "blank", "note": "Back endpaper"},
-    "0064": {"kind": "archive_boilerplate", "note": "Outer binding back cover"}
-  }
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "Outer binding front cover (modern dark cloth)"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "note": "Ex libris Stillman Drake bookplate ('Aquila non captat muscas'), Library of the University of Toronto (RB 124,712)"
+    },
+    "0003": {
+      "kind": "blank",
+      "note": "Front endpaper"
+    },
+    "0004": {
+      "kind": "blank",
+      "note": "Front endpaper verso"
+    },
+    "0005": {
+      "kind": "archive_boilerplate",
+      "note": "Internet Archive 2014 digitization stamp (https://archive.org/details/ioanniskepleriss00kepl)"
+    },
+    "0006": {
+      "kind": "blank",
+      "note": "Front flyleaf verso"
+    },
+    "0007": {
+      "kind": "blank",
+      "note": "Front flyleaf recto"
+    },
+    "0008": {
+      "kind": "blank",
+      "note": "Front flyleaf verso"
+    },
+    "0009": {
+      "kind": "archive_boilerplate",
+      "note": "Early manuscript shelf/price note on flyleaf: 'Kepleri strena ... 0-1-6'"
+    },
+    "0010": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0011": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0012": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0013": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0014": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0015": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0016": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0017": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0018": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0019": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0020": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0021": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0022": {
+      "kind": "blank",
+      "note": "Blank flyleaf facing title page"
+    },
+    "0023": {
+      "kind": "frontmatter",
+      "page": "[1]",
+      "signature": "A1r",
+      "section": "00_title",
+      "unit": "strena_sexangula/title-la",
+      "title": "Title Page (Frankfurt, 1611)"
+    },
+    "0024": {
+      "kind": "blank",
+      "page": "[2]",
+      "signature": "A1v",
+      "note": "Blank verso of 1611 title page"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "3",
+      "signature": "A2r",
+      "section": "01_sec_01",
+      "unit": "strena_sexangula/sec_01",
+      "title": "Section I — Dedication to Wacker von Wackenfels (p. 3)"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "4",
+      "signature": "A2v",
+      "section": "01_sec_01",
+      "unit": "strena_sexangula/sec_01",
+      "title": "Section I — Elements, Drops & Smallest Creatures (p. 4)"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "5",
+      "signature": "A3r",
+      "section": "01_sec_01",
+      "unit": "strena_sexangula/sec_01",
+      "title": "Section I — Snowflakes on Prague Bridge & Nix/Nihil (p. 5)"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "6",
+      "signature": "A3v",
+      "section": "01_sec_01",
+      "unit": "strena_sexangula/sec_01",
+      "secondary_unit": "strena_sexangula/sec_02",
+      "title": "Sections I–II — Matter vs. Agent & Bee Honeycombs (p. 6)"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "7",
+      "signature": "A4r",
+      "section": "02_sec_02",
+      "unit": "strena_sexangula/sec_02",
+      "title": "Section II — Rhombic Dodecahedron & Triacontahedron (p. 7)"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "8",
+      "signature": "A4v",
+      "section": "02_sec_02",
+      "unit": "strena_sexangula/sec_02",
+      "title": "Section II — Pomegranate Seeds, Peas & Pellet Compression (p. 8)"
+    },
+    "0031": {
+      "kind": "body",
+      "page": "9",
+      "signature": "B1r",
+      "section": "03_sec_03",
+      "unit": "strena_sexangula/sec_03",
+      "title": "Section III — Planar Packing A/B & Kepler Conjecture (p. 9)"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "10",
+      "signature": "B1v",
+      "section": "03_sec_03",
+      "unit": "strena_sexangula/sec_03",
+      "title": "Section III — Pyramid Tiers A–E, Pomegranates & Bees (p. 10)"
+    },
+    "0033": {
+      "kind": "body",
+      "page": "11",
+      "signature": "B2r",
+      "section": "03_sec_03",
+      "unit": "strena_sexangula/sec_03",
+      "title": "Section III — Final Causes of Honeycomb Economy (p. 11)"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "12",
+      "signature": "B2v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Pentamerous Blossoms & Fibonacci Series (p. 12)"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "13",
+      "signature": "B3r",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Cold as Privation & Window Hoarfrost (p. 13)"
+    },
+    "0036": {
+      "kind": "body",
+      "page": "14",
+      "signature": "B3v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Hypothesis of Three Crossed Diameters (p. 14)"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "15",
+      "signature": "B4r",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Octahedral Skeleton & 3×3 Vapor Lattice (p. 15)"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "16",
+      "signature": "B4v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Direct vs. Oblique Packing & Internal Heat (p. 16)"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "17",
+      "signature": "C1r",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Formative Center & Six Animal Directions (p. 17)"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "18",
+      "signature": "C1v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Earth's Formative Faculty & Nature's Play (p. 18)"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "19",
+      "signature": "C2r",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Universal Earth Soul & Euripides Gloss (p. 19)"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "20",
+      "signature": "C2v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Cube, Octahedron & Natural Diamonds (p. 20)"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "21",
+      "signature": "C3r",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Fresh Snow Observation & Refutation (p. 21)"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "22",
+      "signature": "C3v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Five Causes of Planar Hexagonal Form (p. 22)"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "23",
+      "signature": "C4r",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Lilies, Fossils & Dresden Silver Ore (p. 23)"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "24",
+      "signature": "C4v",
+      "section": "04_sec_04",
+      "unit": "strena_sexangula/sec_04",
+      "title": "Section IV — Appeal to Chemists & Nihil Sequitur (p. 24)"
+    },
+    "0047": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0048": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0049": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0050": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0051": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0052": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0053": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0054": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0055": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0056": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0057": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0058": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0059": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0060": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0061": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0062": {
+      "kind": "blank",
+      "note": "Back flyleaf"
+    },
+    "0063": {
+      "kind": "blank",
+      "note": "Back endpaper"
+    },
+    "0064": {
+      "kind": "archive_boilerplate",
+      "note": "Outer binding back cover"
+    }
+  },
+  "collections": [
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "2",
+        "nav_title": "Six-Cornered Snowflake",
+        "breadcrumb_title": "Six-Cornered Snowflake",
+        "title": "The Six-Cornered Snowflake",
+        "book_title": "The Six-Cornered Snowflake",
+        "book_subtitle": "Strena seu de Nive Sexangula (1611) — Johannes Kepler",
+        "author": "Johannes Kepler",
+        "year": "1611",
+        "folio": "strena_sexangula:0023",
+        "kicker": "Frankfurt · 1611 · 4 Sections · 64 Folios · 4 Tracks",
+        "description": "A playful New Year's gift to Johannes Matthäus Wacker von Wackenfels that founded mathematical crystallography.",
+        "excerpt": "Kepler's New Year's gift on the six-cornered snowflake, founding mathematical crystallography, discovering the space-filling rhombic dodecahedron, asserting the sphere close-packing conjecture, and tracing Fibonacci growth in flowers.",
+        "card_image": "strena_sexangula/0023.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "strena-sexangula-index",
+        "unit-2-strena-snowflake",
+        "strena-sexangula"
+      ],
+      "title": "The Six-Cornered Snowflake",
+      "rubric": "*Ioannis Kepleri S. Cæs. Maiest. Mathematici Strena seu de Nive Sexangula* (Frankfurt am Main: Tampach, 1611)",
+      "title_page_lines": [
+        "| **Johannes Kepler**",
+        "| *Strena seu de Nive Sexangula* (*A New Year's Gift of the Six-Cornered Snowflake*, 1611)",
+        "|",
+        "| The Foundations of Mathematical Crystallography, Close-Packed Sphere Lattices, the Rhombic Dodecahedron, and Golden Botanical Phyllotaxis",
+        "|",
+        "| **Primary Latin Witness:** *Editio princeps* (Frankfurt am Main: Tampach, 1611, 24 pp.); Christian Frisch, *Opera Omnia* VII (1868), pp. 715–730.",
+        "| **GEOMETOR Edition:** English Translation, Vetted 1611 Latin Witness, Summaries & Auditable Folio Provenance."
+      ],
+      "intro": ".. picture:: 0023.g1.png\n   :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula\n   :caption: Archival 1611 woodcut printer's device of Godefrid Tampach (Frankfurt am Main, fol. 0023).\n   :class: archival-plate",
+      "separator_before_collection": false,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ]
 }

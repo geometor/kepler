@@ -1,18 +1,18 @@
-:title: The Cosmographic Mystery
+:layout: book
 :type: book
-:order: 1
 :navigation: header
+:order: 1
 :nav_title: Cosmographic Mystery
 :breadcrumb_title: Cosmographic Mystery
-:layout: book
+:title: The Cosmographic Mystery
 :book_title: The Cosmographic Mystery
 :book_subtitle: Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (1596 / 1621) — Johannes Kepler
 :author: Johannes Kepler
 :year: 1596
 :edition_year: 1621
-:excerpt: Kepler's groundbreaking cosmological treatise nesting the five regular Platonic solids between the six Copernican planetary orbs, proving insphere/circumsphere polar duality, and celebrating the Two Great Treasures of geometry.
 :kicker: Tübingen · 1596 · Preface & 23 Chapters · 194 Folios · 4 Tracks
 :description: Kepler's youthful defense of Copernicus nesting the five Platonic solids between the six planetary spheres, complete with Christoph Leibfried's folding Tabula III.
+:excerpt: Kepler's groundbreaking cosmological treatise nesting the five regular Platonic solids between the six Copernican planetary orbs, proving insphere/circumsphere polar duality, and celebrating the Two Great Treasures of geometry.
 :card_image: mysterium_cosmographicum/cap_02/0034.g1.png
 :media_style: dark-plate
 
@@ -20,7 +20,6 @@
 .. _unit-1-mysterium-cosmographicum:
 .. _mysterium-cosmographicum:
 
-========================
 The Cosmographic Mystery
 ========================
 

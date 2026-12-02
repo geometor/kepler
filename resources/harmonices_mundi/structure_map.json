@@ -2756,5 +2756,164 @@
       "kind": "archive_boilerplate",
       "note": "Back marbled binding cover (1619 Linz copy)"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "3",
+        "nav_title": "Harmony of the World",
+        "breadcrumb_title": "Harmony of the World",
+        "title": "The Harmony of the World",
+        "book_title": "The Harmony of the World",
+        "book_subtitle": "Harmonices Mundi Libri V (1619) — Johannes Kepler",
+        "author": "Johannes Kepler",
+        "year": "1619",
+        "kicker": "Linz · 1619 · Books I–V · 78 Atomic Leaves · 358 Folios · 4 Tracks",
+        "description": "Kepler's five-book magnum opus spanning Euclidean polygon constructibility (Book I), planar tilings.",
+        "excerpt": "Kepler's masterwork uniting the geometric knowability of constructible polygons (Book I), 11 uniform planar tilings and star polyhedra (Book II), 5-limit Just Intonation (Book III), celestial aspects (Book IV), and the harmonic third law of planetary motion (Book V).",
+        "card_image": "harmonices_mundi/liber_v/cap_06/0299.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "harmonices-mundi-index",
+        "harmonices-mundi"
+      ],
+      "title": "The Harmony of the World",
+      "rubric": "*Ioannis Keppleri Harmonices Mundi Libri V* (Linz: Tampach/Plancus, 1619)",
+      "title_page_lines": [
+        "| **Johannes Kepler**",
+        "| *Harmonices Mundi Libri V* (*The Harmony of the World in Five Books*, 1619)",
+        "|",
+        "| Geometric Scibilitas, Architectonic Congruence, Musical Just Intonation, Celestial Aspects, and the Harmonic Third Law",
+        "|",
+        "| **Primary Latin Witness:** *Editio princeps* (Linz: Tampach / excudebat Ioannes Plancus, 1619); Christian Frisch, *Opera Omnia* V (1864), pp. 75–334.",
+        "| **GEOMETOR Edition:** English Translation, Latin Witness, Summaries & Auditable Folio Provenance across all **Five Books (I–V)**."
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "The Five Books of The Harmony of the World",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_i",
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "title": "Book I: On the Origin of Regular Figures",
+        "excerpt": "Book I of The Harmony of the World: On the Origin of Regular Harmonic Figures, recovering Euclid Book X, defining the eight degrees of geometric scibilitas, and demonstrating the non-constructibility of the regular heptagon.",
+        "card_image": "_static/figures/fig06_scibilia_pentagon_vs_heptagon.svg",
+        "canonical_id": "Book I"
+      },
+      "anchors": [
+        "unit-3-harmonices-liber-i",
+        "harmonices-mundi-liber-i",
+        "hm-liber-i"
+      ],
+      "title": "Book I: On the Origin of Regular Figures",
+      "rubric": "*Harmonices Mundi Liber I: Geometricus, De ortu figurarum regularium, deque earumque cognatione ac proprietatibus* (Linz, 1619)",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Book I",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_ii",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "title": "Book II: On the Congruence of Figures",
+        "excerpt": "Book II of The Harmony of the World: Architectonic Congruence of Regular Figures, complete classification of the 11 uniform Archimedean planar tilings, Figure Aa star congruence, and the 13 Archimedean solids.",
+        "card_image": "harmonices_mundi/liber_ii/prop_25/0081.g1.png",
+        "media_style": "dark-plate",
+        "canonical_id": "Book II"
+      },
+      "anchors": [
+        "unit-4-harmonices-liber-ii",
+        "harmonices-mundi-liber-ii",
+        "hm-liber-ii"
+      ],
+      "title": "Book II: On the Congruence of Figures",
+      "rubric": "*Harmonices Mundi Liber II: Architectonicus, seu ex Geometria Figurata, de Figurarum Regularium Congruentia in Plano vel Solido* (Linz, 1619)",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Book II",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_iii",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "title": "Book III: On Harmonic Proportions & Musical Theory",
+        "excerpt": "Book III of The Harmony of the World: Geometric derivation of 5-limit Just Intonation from constructible polygons, Genus Durum & Molle scales, the 13-pitch octave (1080–2160), twelve modes, and polyphonic counterpoint.",
+        "card_image": "harmonices_mundi/liber_iii/cap_06/0133.g1.png",
+        "media_style": "dark-plate",
+        "canonical_id": "Book III"
+      },
+      "anchors": [
+        "harmonices-mundi-liber-iii",
+        "hm-liber-iii"
+      ],
+      "title": "Book III: On Harmonic Proportions & Musical Theory",
+      "rubric": "*Harmonices Mundi Liber III: Harmonicus, de Ortu Proportionum Harmonicarum, deque Natura & Differentiis Rerum ad Cantum Pertinentium* (Linz, 1619)",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Book III",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_iv",
+      "meta": {
+        "layout": "book",
+        "order": "4",
+        "title": "Book IV: Metaphysical, Psychological & Astrological Harmonies",
+        "excerpt": "Book IV of The Harmony of the World: Essence of sensible and intellectual harmony, faculties of the World Soul, and geometric derivation of efficacious celestial aspects from polygon congruences.",
+        "card_image": "harmonices_mundi/liber_iv/cap_05/0239.g1.svg",
+        "canonical_id": "Book IV"
+      },
+      "anchors": [
+        "harmonices-mundi-liber-iv",
+        "hm-liber-iv"
+      ],
+      "title": "Book IV: Metaphysical, Psychological & Astrological Harmonies",
+      "rubric": "*Harmonices Mundi Liber IV: Metaphysicus, Psychologicus & Astrologicus, de Harmoniarum Generibus & Configurationibus Stellarum* (Linz, 1619)",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Book IV",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_v",
+      "meta": {
+        "layout": "book",
+        "order": "5",
+        "title": "Book V: On the Harmony of Celestial Motions",
+        "excerpt": "Book V of The Harmony of the World: planetary aphelion/perihelion consonances, engraved planetary melodies, the Four Universal Creation Chords, and Kepler's Harmonic Third Law ((T1/T2)^2 = (a1/a2)^3).",
+        "card_image": "harmonices_mundi/liber_v/cap_05/0297.g1.png",
+        "media_style": "dark-plate",
+        "canonical_id": "Book V"
+      },
+      "anchors": [
+        "unit-5-harmonices-liber-v",
+        "harmonices-mundi-liber-v",
+        "hm-liber-v"
+      ],
+      "title": "Book V: On the Harmony of Celestial Motions",
+      "rubric": "*Harmonices Mundi Liber V: Architectonicus, De Harmonia Perfectissima Motuum Coelestium* (:cite:`Linz: Tampach/Plancus, 1619, pp. 177–255 <kepler:1619:hm>`; :cite:`Frisch V, pp. 269–329 <frisch:1864:v5>`)",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Book V",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ]
 }

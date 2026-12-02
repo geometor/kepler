@@ -1,18 +1,18 @@
-:title: The Six-Cornered Snowflake
+:layout: book
 :type: book
-:order: 2
 :navigation: header
+:order: 2
 :nav_title: Six-Cornered Snowflake
 :breadcrumb_title: Six-Cornered Snowflake
-:layout: book
+:title: The Six-Cornered Snowflake
 :book_title: The Six-Cornered Snowflake
 :book_subtitle: Strena seu de Nive Sexangula (1611) — Johannes Kepler
 :author: Johannes Kepler
 :year: 1611
 :folio: strena_sexangula:0023
-:excerpt: Kepler's New Year's gift on the six-cornered snowflake, founding mathematical crystallography, discovering the space-filling rhombic dodecahedron, asserting the sphere close-packing conjecture, and tracing Fibonacci growth in flowers.
 :kicker: Frankfurt · 1611 · 4 Sections · 64 Folios · 4 Tracks
 :description: A playful New Year's gift to Johannes Matthäus Wacker von Wackenfels that founded mathematical crystallography.
+:excerpt: Kepler's New Year's gift on the six-cornered snowflake, founding mathematical crystallography, discovering the space-filling rhombic dodecahedron, asserting the sphere close-packing conjecture, and tracing Fibonacci growth in flowers.
 :card_image: strena_sexangula/0023.g1.png
 :media_style: dark-plate
 
@@ -20,7 +20,6 @@
 .. _unit-2-strena-snowflake:
 .. _strena-sexangula:
 
-==========================
 The Six-Cornered Snowflake
 ==========================
 
