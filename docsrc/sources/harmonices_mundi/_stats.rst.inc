@@ -18,3 +18,7 @@
      - 7
      - 22
      - 33
+
+**Folio Breakdown:** 319 body · 10 frontmatter · 29 blank/archive (329 transcribed)
+
+**Canonical IDs:** ``Dedicatio`` … ``V.Appendix`` (108 units)

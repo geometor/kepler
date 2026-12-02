@@ -18,3 +18,7 @@
      - 3
      - 2
      - 18
+
+**Folio Breakdown:** 22 body · 1 frontmatter · 41 blank/archive (23 transcribed)
+
+**Canonical IDs:** ``§ 1`` … ``§ 4`` (4 units)

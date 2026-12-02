@@ -19,8 +19,6 @@ Ioannis Keppleri Harmonices Mundi Libri V (Linz: Godofredus Tampachius / excudeb
 
 **Rights**: Public Domain worldwide (published 1619 / 1864)
 
-* **Coverage**: Complete 1619 *editio princeps* (*Epistola Dedicatoria* and Books I–V, 108 atomic units across fols. ``0011``–``0358``): Liber I (Constructibility & *Sectio Divina*), Liber II (Planar Tilings & Polyhedra), Liber III (Musical Just Intonation), Liber IV (Celestial Aspects), and Liber V (Harmonic Third Law & Planetary Melodies).
-
 .. citation-formats::
 
 .. backlinks::
