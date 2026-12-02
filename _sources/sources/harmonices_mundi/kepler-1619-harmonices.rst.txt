@@ -19,7 +19,7 @@ Ioannis Keppleri Harmonices Mundi Libri V (Linz: Godofredus Tampachius / excudeb
 
 **Rights**: Public Domain worldwide (published 1619 / 1864)
 
-* **Sections**: Liber I (Scibilitas, Sectio Divina, Regular Heptagon), Liber II (11 Archimedean Tilings, Star Pentagram Tiling, 13 Archimedean Solids & Stellated Dodecahedra), Liber V (Lex Tertia T² ∝ a³ & Planetary Consonances)
+* **Coverage**: Complete 1619 *editio princeps* (*Epistola Dedicatoria* and Books I–V, 108 atomic units across fols. ``0011``–``0358``): Liber I (Constructibility & *Sectio Divina*), Liber II (Planar Tilings & Polyhedra), Liber III (Musical Just Intonation), Liber IV (Celestial Aspects), and Liber V (Harmonic Third Law & Planetary Melodies).
 
 .. citation-formats::
 
