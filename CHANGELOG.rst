@@ -2,6 +2,11 @@
 Changelog
 =========
 
+0.3.4 (2026-12-03)
+------------------
+
+- **Right Margin Rail Marginalia Pilot (``publish v0.13.0``)**: Migrated all **108** Latin printed marginalia across *Harmonices Mundi* Book IV, Cap. VII folios (``resources/harmonices_mundi/folios/0247.rst``–``0265.rst``) and all **102** English inline ``*[In the margin: ...]*`` glosses in ``docsrc/harmonices_mundi/liber_iv/cap_07/index.rst`` to native ``:margin:`` sidenotes floating beside their anchor lines (preserving all ``*Nota diplomatica*`` textual notes as footnotes), reassembled ``cap_07/la.rst`` deterministically from source, and verified zero ``publish audit-book --strict`` issues and zero Sphinx build warnings.
+
 0.3.3 (2026-12-01)
 ------------------
 
