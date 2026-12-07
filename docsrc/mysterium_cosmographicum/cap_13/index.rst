@@ -9,7 +9,7 @@
 .. _mc-cap_13-en:
 .. _mc-cap_13:
 
-Chapter XIII: On Computing the Orbs Inscribed in and Circumscribed about the Bodies
+Chapter XIII: On Computing the Orbs Inscribed in and Circumscribed About the Bodies
 ===================================================================================
 
 Hitherto nothing has been said except certain agreeing signs and plausible indications (*eikota*) of our proposed Theorem. Let us now pass to the astronomical distances (*apostemata*) of the orbs and geometrical demonstrations: unless these agree, we shall undoubtedly have wasted all our preceding labor. First of all, let us see in what proportion the orbs inscribed in each of these five regular bodies stand to those circumscribed about them.

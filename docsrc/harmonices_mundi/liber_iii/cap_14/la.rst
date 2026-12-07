@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_14-la:
 
-Caput XIV — De Modis Melodiarum, Quas Tonos Vocant
-==================================================
+Caput XIV: De Modis Melodiarum, quas Tonos vocant
+=================================================
 
 .. rst-class:: latin-source
 

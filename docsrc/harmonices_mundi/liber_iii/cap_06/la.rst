@@ -7,7 +7,7 @@
 
 .. _hm-liber-iii-cap_06-la:
 
-Caput VI — De Cantus Generibus, Duro & Molli
+Caput VI: De cantus generibus, Duro et Molli
 ============================================
 
 .. rst-class:: latin-source

@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_21-en:
 .. _hm-liber-i-prop_21:
 
-Proposition XXI: Closure of Length-Commensurable Pairs
-======================================================
+Proposition XXI
+===============
 
 **It must be understood, however, that from two lines commensurable with one another in length nothing arises that ought to be taken into account here—whether they be Expressible, or Mesae, or lower.**
 

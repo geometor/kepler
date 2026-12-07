@@ -9,4 +9,6 @@
 Definition V: Summary
 =====================
 
+.. rubric:: Describing a Figure Geometrically
+
 Kepler separates *description* (graphical or mechanical generation of a polygon via triangular decomposition) from *knowledge* (Definition VII–VIII), preparing his famous critique of non-demonstrable constructions like the heptagon.

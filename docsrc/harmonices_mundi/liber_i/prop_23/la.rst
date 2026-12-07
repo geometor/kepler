@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_23-la:
 
-Propositio XXIII — Exclusio Bigarum Inutilium
-=============================================
+Propositio XXIII
+================
 
 .. rst-class:: latin-source
 

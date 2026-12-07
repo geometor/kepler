@@ -8,8 +8,8 @@
 .. _hm-liber-iv-cap_07-en:
 .. _hm-liber-iv-cap_07:
 
-Chapter VII: Epilogue on Sublunary Nature and Earth's Meteoric Soul
-===================================================================
+Chapter VII: Epilogue on Sublunary Nature and the Lower Faculties of the Soul, Especially Those on Which Astrology Rests
+========================================================================================================================
 
 **CHAPTER VII.**
 

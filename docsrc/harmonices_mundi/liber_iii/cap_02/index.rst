@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_02-en:
 .. _hm-liber-iii-cap_02:
 
-Chapter II: The Seven Harmonic Sections of a Vibrating String
-=============================================================
+Chapter II: On the Harmonic Section of a String
+===============================================
 
 **Chapter II.**
 

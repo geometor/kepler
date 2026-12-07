@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-cor_48-la:
 
-Corollarium XLVIII — Quatuor Classes Figurarum Scibilium
-========================================================
+Corollarium XLVIII
+==================
 
 .. rst-class:: latin-source
 

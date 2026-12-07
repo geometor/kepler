@@ -2,6 +2,12 @@
 Changelog
 =========
 
+0.3.5 (2026-12-06)
+------------------
+
+- **Primary-Source Title, Track-Language & Structural Parity Across All 4 Books (138 Units)**: Verified headings directly against 1596 (*Mysterium Cosmographicum*), 1611 (*Strena Sexangula*), and 1619 (*Harmonices Mundi*) archival scans, stripping invented topical glosses from the 64 unheaded Books I–II units and *Strena* Parts I–IV, restoring full verbatim 1596/1619 Latin chapter rubrics (including fixing misattributed Book III Cap. XVI back to *Quid sit Cantus per Harmoniam, seu figuratus* and restoring dropped 1596 *Mysterium* clauses), and removing editorial year/``Finis``/gloss tags from ``epistola_1597`` and all title pages.
+- **Provenance Colophons & Dry-Run Parity**: Migrated ``geometor.kepler.assemble`` to compact ``.. container:: provenance-colophon`` via ``render_provenance_colophon``, added ``diffs`` dry-run verification in ``assemble_edition(..., write=False)``, preserved clean ``docsrc/sources/`` without legacy ``_stats.rst.inc`` files, and added full title-parity regression tests in ``tests/test_assemble.py``.
+
 0.3.4 (2026-12-03)
 ------------------
 

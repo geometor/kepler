@@ -7,7 +7,7 @@
 
 .. _hm-liber-iv-cap_01-la:
 
-Caput I — De Essentia Proportionum Harmonicarum tam Sensilium quam Intellectualium
+Caput I: De essentia Proportionum harmonicarum tam sensilium, quam Intellectualium
 ==================================================================================
 
 .. rst-class:: latin-source

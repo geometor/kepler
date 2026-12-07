@@ -9,4 +9,6 @@
 Definition VI: Summary
 ======================
 
+.. rubric:: Inscribing a Figure in a Circle
+
 Fixes the exact problem of Book I: every :math:`n`-gon reduces to determining its chord ratio :math:`s_n / D = \sin(\pi/n)` relative to the circle's diameter :math:`D`.

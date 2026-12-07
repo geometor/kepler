@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_28-la:
 
-Propositio XXVIII — De Parte Minore ut Apotome Primae Speciei
-=============================================================
+Propositio XXVIII
+=================
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_06-la:
 
-Definitio VI — Inscribere Figuram Circulo
-=========================================
+Definitio VI
+============
 
 .. rst-class:: latin-source
 

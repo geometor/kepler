@@ -7,7 +7,7 @@
 
 .. _mc-cap_04-la:
 
-Caput IV — Quare Tria Corpora Terram Ambiant, Duo Reliqua Induant
+Caput IV: Quare tria corpora terram ambiant, duo reliqua induant?
 =================================================================
 
 .. rst-class:: latin-source

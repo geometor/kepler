@@ -7,7 +7,7 @@
 
 .. _hm-liber-v-cap_02-la:
 
-Caput II — De Cognatione Proportionum Harmonicarum cum Quinque Figuris Regularibus
+Caput II: De cognatione Proportionum Harmonicarum, cum quinque Figuris Regularibus
 ==================================================================================
 
 .. rst-class:: latin-source

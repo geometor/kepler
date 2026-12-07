@@ -8,8 +8,8 @@
 .. _hm-cap_09-en:
 .. _hm-cap_09:
 
-Chapter IX: Origin of the Eccentricities from the Procurement of Harmonies
-==========================================================================
+Chapter IX: Origin of the Eccentricities in the Individual Planets from the Procurement of Harmonies Among Their Motions
+========================================================================================================================
 
 *CHAPTER IX. The Origin of the Eccentricities in the Individual Planets from the Procurement of Harmonies among their Motions.*
 

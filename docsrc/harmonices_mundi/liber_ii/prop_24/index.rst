@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_24-en:
 .. _hm-liber-ii-prop_24:
 
-Proposition XXIV: Three Angles of Three Species with One Odd-Sided
-==================================================================
+Proposition XXIV
+================
 
 **Proposition XXIV.**
 

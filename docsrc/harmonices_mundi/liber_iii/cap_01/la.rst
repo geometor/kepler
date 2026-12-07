@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_01-la:
 
-Caput I — Ortus Consonantiarum ex Causis Suis Propriis
-======================================================
+Caput I: De causis consonantiarum
+=================================
 
 .. rst-class:: latin-source
 

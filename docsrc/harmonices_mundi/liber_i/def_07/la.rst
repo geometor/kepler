@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_07-la:
 
-Definitio VII — Quid sit Scire in Geometricis
-=============================================
+Definitio VII
+=============
 
 .. rst-class:: latin-source
 

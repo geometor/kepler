@@ -7,8 +7,8 @@
 
 .. _hm-cap_05-la:
 
-Caput V — Quod in Systemate Musico Claves & Tonorum Loca Motibus Expressa Sint
-==============================================================================
+Caput V: In Proportionibus motuum Planetariorum apparentium (ex Sole veluti spectantibus) expressa esse Loca Systematis, seu Claves Scalae Musicae, et genera cantus, Duri et Mollis
+====================================================================================================================================================================================
 
 .. rst-class:: latin-source
 

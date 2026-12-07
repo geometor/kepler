@@ -10,8 +10,8 @@
 .. _hm-cap_07-en:
 .. _hm-cap_07:
 
-Chapter VII: The Four Universal Six-Planet Creation Chords
-==========================================================
+Chapter VII: That Universal Harmonies of All Six Planets, Like Common Counterpoints, Exist in Four Forms
+========================================================================================================
 
 *Chapter VII. That universal harmonies of all six Planets exist, as common four-voice counterpoints, in fourfold form.*
 

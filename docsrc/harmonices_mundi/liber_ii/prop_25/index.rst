@@ -12,8 +12,8 @@
 .. _hm-liber-ii-prop_25-en:
 .. _hm-liber-ii-prop_25:
 
-Proposition XXV: The Five Most Perfect Regular Solid Congruences
-================================================================
+Proposition XXV
+===============
 
 **Proposition XXV.**
 

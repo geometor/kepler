@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_47-en:
 .. _hm-liber-i-prop_47:
 
-Proposition XLVII: Composite Odd Polygons Greater Than Five and the Nonagon
-===========================================================================
+Proposition XLVII
+=================
 
 **Proposition XLVII. Figures with an odd number of sides greater than 5 (excepting the Fifteen-gon), together with the chords of aliquot parts and all their derived Classes, all stand in the same rank as the Heptagon and the other figures having a Prime number of sides.**
 

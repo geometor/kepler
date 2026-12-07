@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_02-la:
 
-Caput II — De Septem Chordae Sectionibus Harmonicis
-===================================================
+Caput II: De sectione Harmonica Chordae
+=======================================
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _mc-cap_05-en:
 .. _mc-cap_05:
 
-Chapter V: The Cube Between Saturn and Jupiter
-==============================================
+Chapter V: That the Cube Is the First of the Bodies, and Lies Between the Highest Planets
+=========================================================================================
 
 *That the cube is the first of the bodies, and between the highest planets.*
 

@@ -8,8 +8,8 @@
 .. _hm-cap_06-la:
 .. _hm-cap_04_09-la:
 
-Caput VI — In Extremitatibus Motuum Planetariorum Expressos Esse Modos Seu Tonos Musicos
-========================================================================================
+Caput VI: In Extremitatibus motuum Planetariorum expressos esse quodammodo Modos seu Tonos Musicos
+==================================================================================================
 
 .. rst-class:: latin-source
 

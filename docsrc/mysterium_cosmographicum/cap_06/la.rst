@@ -7,8 +7,8 @@
 
 .. _mc-cap_06-la:
 
-Caput VI — Quòd Inter Iovem et Martem Pyramis
-=============================================
+Caput VI: Quod inter Iovem et Martem Pyramis
+============================================
 
 .. rst-class:: latin-source
 

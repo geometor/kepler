@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_40-en:
 .. _hm-liber-i-prop_40:
 
-Proposition XL: The Regular 24-Gon and Higher Ternary Doublings
-===============================================================
+Proposition XL
+==============
 
 **The Regular Figure of twenty-four sides, and all those descending from it by continually doubling the number of sides, indeed possess Geometric inscriptions, yet the knowledge of their sides wanders farther off into degrees remoter than those previously laid down—as do also the sides of its stars, namely the chords subtending 5, 7, and 11 twenty-fourths.**
 

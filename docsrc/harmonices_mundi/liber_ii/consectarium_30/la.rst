@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-consectarium_30-la:
 
-Consectarium XXX — Discrimen inter Demonstrationem & Congruentiam (Finis Libri II)
-==================================================================================
+Consectarium XXX
+================
 
 .. rst-class:: latin-source
 

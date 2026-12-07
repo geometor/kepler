@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_29-la:
 
-Propositio XXIX — De Sectione Divina Mizonis in Elementa Sua
-============================================================
+Propositio XXIX
+===============
 
 .. rst-class:: latin-source
 

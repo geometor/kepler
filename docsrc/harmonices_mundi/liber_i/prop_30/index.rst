@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_30-en:
 .. _hm-liber-i-prop_30:
 
-Proposition XXX: Prime Numbers Generate Distinct Polygon Classes
-================================================================
+Proposition XXX
+===============
 
 **Prime numbers of sides individually create individual Classes of Figures; and those figures are reckoned into the same classes which have a Number of sides continually double that of their Prime number.**
 

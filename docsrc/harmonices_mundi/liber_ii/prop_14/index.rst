@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_14-en:
 .. _hm-liber-ii-prop_14:
 
-Proposition XIV: At Least Three Plane Angles Meet in Planar Congruence
-======================================================================
+Proposition XIV
+===============
 
 **Proposition XIV.**
 

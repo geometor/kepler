@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_32-en:
 .. _hm-liber-i-prop_32:
 
-Proposition XXXII: Squares of Odd Primes Generate Distinct Classes
-==================================================================
+Proposition XXXII
+=================
 
 **Moreover, the squares of Prime numbers—the square of the Binary excepted—as well as products formed from squares and another Prime or the square of a Prime, individually engender classes distinct from the foregoing.**
 

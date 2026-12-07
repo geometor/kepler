@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_42-la:
 
-Propositio XLII — De Pentagono & Stella Pentagonica
-===================================================
+Propositio XLII
+===============
 
 .. rst-class:: latin-source
 

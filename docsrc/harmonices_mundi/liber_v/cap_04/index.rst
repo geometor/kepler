@@ -8,8 +8,8 @@
 .. _hm-cap_04-en:
 .. _hm-cap_04:
 
-Chapter IV: Consonances of Extremal Planetary Motions
-=====================================================
+Chapter IV: In What Matters Pertaining to the Motions of the Planets Harmonic Proportions Have Been Expressed by the Creator, and How?
+======================================================================================================================================
 
 *CHAPTER IV. In what things pertaining to the motions of the Planets Harmonic proportions have been expressed by the Creator, and how?*
 

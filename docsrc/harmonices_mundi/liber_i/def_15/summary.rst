@@ -9,4 +9,6 @@
 Definition XV: Summary
 ======================
 
+.. rubric:: Fourth Degree (Mese)
+
 Degree IV handles fourth-root radicals :math:`\sqrt{\sqrt{q}} D = q^{1/4} D`, whose squares :math:`\sqrt{q} D^2` (*Meson* areas) appear naturally in the areas of inscribed regular octagons and dodecagons.

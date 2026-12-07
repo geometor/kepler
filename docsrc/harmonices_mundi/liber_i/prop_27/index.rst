@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_27-en:
 .. _hm-liber-i-prop_27:
 
-Proposition XXVII: The Major Segment of a Rational Line Cut Proportionally
-==========================================================================
+Proposition XXVII
+=================
 
 **Now although such a section has place in all lines—in a line Expressible in length, in a line Expressible in power only, in a Mese, in the remaining twelve reviewed species, and in all others—we in the present work have need of only two of its species, which coincide with the species explained thus far, according to the two lines to be cut. For either that line is Expressible in length, or it is a Mizon. Now if the line proposed to be cut is Expressible in length, the greater part of the cut line becomes an Apotome of the fourth species, and there corresponds to it a Binomial of the same fourth species, having names in common with it. Yet take care not to be confused: it is called the greater part in relation to the proposed line, whereas the same line is here called an Apotome not in relation to the proposed line, but qualitatively. And if you ask of what line it is an apotome, the answer is that it is an apotome of a certain line commensurable with the proposed line in power only—namely of one whose square is five-fourths of the square of the proposed line.**
 

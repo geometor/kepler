@@ -7,8 +7,8 @@
 
 .. _hm-liber-v-prooemium-la:
 
-Prooemium Libri V — Jacio en Aleam & Capita Libri Quinti
-========================================================
+Prooemium
+=========
 
 .. rst-class:: latin-source
 

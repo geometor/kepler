@@ -25,7 +25,7 @@ Books in This Collection
 
 .. card:: strena_sexangula/index
    :layout: hero
-   :highlights: Section I <strena_sexangula/sec_01/index>, Sphere Packing & Honeycomb <strena_sexangula/sec_03/index>
+   :highlights: Part I <strena_sexangula/sec_01/index>, Sphere Packing & Honeycomb <strena_sexangula/sec_03/index>
 
 .. card:: harmonices_mundi/index
    :layout: hero

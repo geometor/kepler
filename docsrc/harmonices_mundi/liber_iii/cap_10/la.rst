@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_10-la:
 
-Caput X — De Tetrachordis & Usu Syllabarum Ut, Re, Mi, Fa, Sol, La
-==================================================================
+Caput X: De Tetrachordis et usu syllabarum, Ut, re, mi, fa, sol, la
+===================================================================
 
 .. rst-class:: latin-source
 

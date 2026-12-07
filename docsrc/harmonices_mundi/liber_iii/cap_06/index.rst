@@ -10,8 +10,8 @@
 .. _hm-liber-iii-cap_06-en:
 .. _hm-liber-iii-cap_06:
 
-Chapter VI: The Soft (Minor) and Hard (Major) Musical Genera
-============================================================
+Chapter VI: On the Genera of Song, Hard and Soft
+================================================
 
 **Chapter VI.**
 

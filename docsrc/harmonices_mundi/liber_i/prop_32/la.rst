@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_32-la:
 
-Propositio XXXII — Classes ex Quadratis Primorum Numerorum
-==========================================================
+Propositio XXXII
+================
 
 .. rst-class:: latin-source
 

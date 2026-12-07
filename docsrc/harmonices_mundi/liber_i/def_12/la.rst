@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_12-la:
 
-Definitio XII — Primus Scientiae Gradus
-=======================================
+Definitio XII
+=============
 
 .. rst-class:: latin-source
 

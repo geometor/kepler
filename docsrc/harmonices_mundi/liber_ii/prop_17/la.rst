@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_17-la:
 
-Propositio XVII — Figura Imparilatera Duarum Specierum
-======================================================
+Propositio XVII
+===============
 
 .. rst-class:: latin-source
 

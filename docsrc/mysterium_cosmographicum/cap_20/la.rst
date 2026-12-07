@@ -7,8 +7,8 @@
 
 .. _mc-cap_20-la:
 
-Caput XX — Quae Sit Proportio Motuum ad Orbes
-=============================================
+Caput XX: Quae sit proportio motuum ad orbes
+============================================
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _hm-liber-v-cap_10-en:
 .. _hm-liber-v-cap_10:
 
-Chapter X: Epilogue Concerning the Sun (Conjectural)
-====================================================
+Chapter X: Conjectural Epilogue Concerning the Sun
+==================================================
 
 *Chapter X. Epilogue concerning the Sun, conjectural.*
 

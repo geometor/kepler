@@ -7,8 +7,8 @@
 
 .. _hm-liber-iv-cap_07-la:
 
-Caput VII — Epilogus, de Natura Sublunari, Facultatibusque Animae Inferioribus
-==============================================================================
+Caput VII: Epilogus, de Natura sublunari, facultatibusque Animae inferioribus, praesertim iis, quibus Astrologia nititur
+========================================================================================================================
 
 .. rst-class:: latin-source
 

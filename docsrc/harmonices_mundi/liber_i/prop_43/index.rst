@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_43-en:
 .. _hm-liber-i-prop_43:
 
-Proposition XLIII: Areas of the Decagon and Pentagon, and the Regular 20-Gon
-============================================================================
+Proposition XLIII
+=================
 
 **The Planes (areas) of the Decagon and of the Pentagon fall into remoter Degrees of knowledge, as do also the side of the Icosigon (20-gon) and the remaining figures of this class.**
 

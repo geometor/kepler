@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 from geometor.kepler.assemble import (
+    EDITIONS,
     PROVENANCE_BEGIN,
     PROVENANCE_END,
     assemble_edition,
@@ -31,6 +32,8 @@ def test_strena_structure_audit_and_dry_run_assembly() -> None:
     assert audit["missing_crops"] == []
     assert audit["missing_svgs"] == []
     assert audit["ok"] is True
+    assert report["ok"] is True
+    assert report["diffs"] == []
 
     unit_ids = [u["unit_id"] for u in report["units"]]
     assert unit_ids == [
@@ -69,7 +72,9 @@ def test_strena_compiled_tracks_have_zero_split_words_and_pure_historical_plates
 
         notes_txt = (strena_dir / sec / "notes.rst").read_text(encoding="utf-8")
         assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
-        assert "Primary-Source Folio Traceability" in notes_txt
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "Primary-Source Folio Traceability" not in notes_txt
 
     # Verify all 5 healed cross-folio hyphenated words appear intact in Latin tracks
     sec2_la = (strena_dir / "sec_02" / "la.rst").read_text(encoding="utf-8")
@@ -102,6 +107,8 @@ def test_mysterium_structure_audit_and_dry_run_assembly() -> None:
     assert audit["missing_crops"] == []
     assert audit["missing_svgs"] == []
     assert audit["ok"] is True
+    assert report["ok"] is True
+    assert report["diffs"] == []
 
     unit_ids = [u["unit_id"] for u in report["units"]]
     assert unit_ids == [
@@ -126,7 +133,9 @@ def test_mysterium_compiled_tracks_purity_and_key_recoveries() -> None:
 
         notes_txt = (mc_dir / unit / "notes.rst").read_text(encoding="utf-8")
         assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
-        assert "Primary-Source Folio Traceability" in notes_txt
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "Primary-Source Folio Traceability" not in notes_txt
 
     # Key 1596 scan recoveries verified in compiled Latin tracks
     cap1_la = (mc_dir / "cap_01" / "la.rst").read_text(encoding="utf-8")
@@ -164,6 +173,8 @@ def test_harmonices_structure_audit_and_dry_run_assembly() -> None:
     assert audit["missing_crops"] == []
     assert audit["missing_svgs"] == []
     assert audit["ok"] is True
+    assert report["ok"] is True
+    assert report["diffs"] == []
 
     unit_ids = [u["unit_id"] for u in report["units"]]
     assert len(unit_ids) == 108
@@ -203,7 +214,9 @@ def test_harmonices_compiled_tracks_purity_and_key_recoveries() -> None:
 
         notes_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
         assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
-        assert "Primary-Source Folio Traceability" in notes_txt
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "Primary-Source Folio Traceability" not in notes_txt
 
     hm_dir = docsrc_dir / "harmonices_mundi"
     # Key 1619 Linz editio princeps recoveries verified in compiled Latin tracks
@@ -233,3 +246,116 @@ def test_harmonices_compiled_tracks_purity_and_key_recoveries() -> None:
     app_la = (hm_dir / "liber_v" / "appendix" / "la.rst").read_text(encoding="utf-8")
     assert "D. Roberti de Fluctibus Medici Oxoniensis" in app_la
     assert "EMENDANDA" in app_la or "Emendanda" in app_la
+
+
+def _extract_h1(path: Path) -> tuple[str, int]:
+    """Return ``(title, underline_len)`` for the first RST H1 heading in ``path``."""
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for i in range(len(lines) - 1):
+        s = lines[i].strip()
+        nxt = lines[i + 1].strip()
+        if s and not s.startswith((":", "..")) and nxt and len(nxt) >= 3 and set(nxt) == {"="}:
+            return s, len(nxt)
+    raise AssertionError(f"No H1 heading found in {path}")
+
+
+def test_title_parity_and_heading_hygiene_across_all_books() -> None:
+    docsrc = PROJECT_ROOT / "docsrc"
+    year_re = re.compile(r"\b(?:159\d|16\d\d)\b")
+    track_suffix_re = re.compile(r"—\s*(?:Latin|English)\b")
+    allcaps_prefix_re = re.compile(
+        r"\b(?:CHAPTER|PROPOSITION|DEFINITION|COROLLARY|SECTION|BOOK|CAPUT|SECTIO|DEFINITIO|PROPOSITIO)\b"
+    )
+    english_on_latin_re = re.compile(
+        r"\b(?:Chapter|Proposition|Definition|Corollary|Section|Part|Preface|Letter|Epistle)\b"
+    )
+
+    unit_dirs: list[Path] = [
+        docsrc / u.rel_docsrc
+        for spec in EDITIONS.values()
+        for u in spec.units
+    ]
+    unit_dirs.append(docsrc / "epistola_1597")
+
+    for unit_dir in unit_dirs:
+        for track in ("index.rst", "la.rst", "summary.rst", "notes.rst"):
+            fpath = unit_dir / track
+            h1, ul_len = _extract_h1(fpath)
+            rel = fpath.relative_to(docsrc).as_posix()
+            assert ul_len >= len(h1), f"Short underline in {rel}: {h1!r}"
+            assert ":math:" not in h1, f":math: in H1 of {rel}: {h1!r}"
+            assert "*" not in h1, f"RST emphasis markup in H1 of {rel}: {h1!r}"
+            assert not year_re.search(h1), f"Year citation in H1 of {rel}: {h1!r}"
+            assert not track_suffix_re.search(h1), f"Track suffix in H1 of {rel}: {h1!r}"
+            assert not allcaps_prefix_re.search(h1), f"ALL-CAPS prefix in H1 of {rel}: {h1!r}"
+            assert "(Finis " not in h1, f"Editorial Finis tag in H1 of {rel}: {h1!r}"
+            if track == "la.rst":
+                assert not english_on_latin_re.search(h1), (
+                    f"English title token on Latin track {rel}: {h1!r}"
+                )
+
+    # Strena Sexangula: continuous unbroken 1611 epistle — zero invented Sectio headings
+    for idx, roman in enumerate(("I", "II", "III", "IV"), start=1):
+        sec_dir = docsrc / "strena_sexangula" / f"sec_0{idx}"
+        en_h1, _ = _extract_h1(sec_dir / "index.rst")
+        la_h1, _ = _extract_h1(sec_dir / "la.rst")
+        assert en_h1 == f"Part {roman}"
+        assert la_h1 == f"Pars {roman}"
+        assert "Sectio" not in la_h1
+
+    # Harmonices Mundi Books I & II: unheaded items carry exact structural labels (no editorial glosses)
+    hm_dir = docsrc / "harmonices_mundi"
+    headed_i_ii = {
+        "harmonices_mundi/liber_i/prooemium",
+        "harmonices_mundi/liber_i/def_26",
+        "harmonices_mundi/liber_i/comparatio_50",
+        "harmonices_mundi/liber_ii/definitiones",
+    }
+    for u in EDITIONS["harmonices_mundi"].units:
+        if not u.unit_id.startswith(("harmonices_mundi/liber_i/", "harmonices_mundi/liber_ii/")):
+            continue
+        if u.unit_id in headed_i_ii:
+            continue
+        udir = docsrc / u.rel_docsrc
+        en_h1, _ = _extract_h1(udir / "index.rst")
+        la_h1, _ = _extract_h1(udir / "la.rst")
+        assert "—" not in en_h1 and ":" not in en_h1, f"Editorial gloss in {u.unit_id}/index.rst: {en_h1!r}"
+        assert "—" not in la_h1 and ":" not in la_h1, f"Editorial gloss in {u.unit_id}/la.rst: {la_h1!r}"
+
+    # Verify key primary-source witness rubrics across all 4 books
+    assert _extract_h1(hm_dir / "liber_i" / "def_26" / "la.rst")[0] == "Definitio XXVI et Comparatio"
+    assert _extract_h1(hm_dir / "liber_i" / "def_26" / "index.rst")[0] == "Definition XXVI and Comparison"
+    assert _extract_h1(hm_dir / "liber_i" / "comparatio_50" / "la.rst")[0] == (
+        "L. Comparatio Figurarum seu divisionum circuli"
+    )
+    assert _extract_h1(hm_dir / "liber_i" / "comparatio_50" / "index.rst")[0] == (
+        "L. Comparison of Figures, or Divisions of the Circle"
+    )
+    assert _extract_h1(hm_dir / "liber_iii" / "cap_16" / "la.rst")[0] == (
+        "Caput XVI: Quid sit Cantus per Harmoniam, seu figuratus"
+    )
+    assert _extract_h1(hm_dir / "liber_iii" / "cap_16" / "index.rst")[0] == (
+        "Chapter XVI: What Song Through Harmony, or Figured Song, Is"
+    )
+    assert _extract_h1(hm_dir / "liber_v" / "cap_03_prop_08" / "la.rst")[0] == (
+        "Caput III: Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium"
+    )
+    assert _extract_h1(hm_dir / "liber_v" / "cap_08" / "la.rst")[0] == (
+        "Caput VIII: Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?"
+    )
+
+    mc_dir = docsrc / "mysterium_cosmographicum"
+    assert "Et explicatio hypothesium Copernici" in _extract_h1(mc_dir / "cap_01" / "la.rst")[0]
+    assert "et quod terra recte locata sit" in _extract_h1(mc_dir / "cap_03" / "la.rst")[0]
+    assert "demonstrata ex corporibus cognatio planetarum mutua" in _extract_h1(mc_dir / "cap_09" / "la.rst")[0]
+    assert "et de materia corporum et orbium" in _extract_h1(mc_dir / "cap_16" / "la.rst")[0]
+    assert "προσθαφαιρέσεων ex corporibus a Copernicanis in genere" in _extract_h1(mc_dir / "cap_18" / "la.rst")[0]
+
+    ep_dir = docsrc / "epistola_1597"
+    assert _extract_h1(ep_dir / "index.rst")[0] == "Letter to Michael Mästlin"
+    assert _extract_h1(ep_dir / "la.rst")[0] == "Epistola ad Michaelem Mästlinum"
+
+
+def test_sources_tree_has_no_generated_stats_includes() -> None:
+    sources_dir = PROJECT_ROOT / "docsrc" / "sources"
+    assert list(sources_dir.rglob("*_stats.rst.inc")) == []

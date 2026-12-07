@@ -9,4 +9,6 @@
 Proposition XV: Summary
 =======================
 
+.. rubric:: At Least Three Plane Angles Form a Solid Angle
+
 Establishes the universal topological lower bound :math:`k \ge 3` for vertex valence across both planar tessellations and spatial polyhedra.

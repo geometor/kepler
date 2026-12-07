@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_09-en:
 .. _hm-liber-iii-cap_09:
 
-Chapter IX: Staves, Clefs, Note Shapes, and the Musical Scale
-=============================================================
+Chapter IX: On the Diagram, That Is, the Modern Notation of Strings or Voices by Lines, Letters of the Alphabet, and Notes; and on the System
+=============================================================================================================================================
 
 **Chapter IX.**
 

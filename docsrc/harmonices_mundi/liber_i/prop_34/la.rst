@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_34-la:
 
-Propositio XXXIV — Bisectio Circuli per Diametrum
-=================================================
+Propositio XXXIV
+================
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_27-la:
 
-Propositio XXVII — De Parte Maiore Lineae Effabilis Proportionaliter Sectae
-===========================================================================
+Propositio XXVII
+================
 
 .. rst-class:: latin-source
 

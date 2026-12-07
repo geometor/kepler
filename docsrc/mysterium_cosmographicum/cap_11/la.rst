@@ -7,7 +7,7 @@
 
 .. _mc-cap_11-la:
 
-Caput XI — De Situ Corporum et Origine Zodiaci
+Caput XI: De situ corporum, et origine Zodiaci
 ==============================================
 
 .. rst-class:: latin-source

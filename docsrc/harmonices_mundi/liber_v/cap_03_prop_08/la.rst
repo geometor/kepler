@@ -7,8 +7,8 @@
 
 .. _hm-cap_03_prop_08-la:
 
-Caput III — Summa Doctrinae Astronomicae (incl. Propositio VIII — Lex Tertia)
-=============================================================================
+Caput III: Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium
+=============================================================================================
 
 .. rst-class:: latin-source
 

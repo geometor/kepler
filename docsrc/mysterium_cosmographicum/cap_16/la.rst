@@ -7,8 +7,8 @@
 
 .. _mc-cap_16-la:
 
-Caput XVI — De Luna Peculiare Monitum, et De Materia Corporum
-=============================================================
+Caput XVI: De Luna peculiare monitum, et de materia corporum et orbium
+======================================================================
 
 .. rst-class:: latin-source
 

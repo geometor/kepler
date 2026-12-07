@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_30-la:
 
-Propositio XXX — Numeri Primi Singulas Figurarum Classes Gignunt
-================================================================
+Propositio XXX
+==============
 
 .. rst-class:: latin-source
 

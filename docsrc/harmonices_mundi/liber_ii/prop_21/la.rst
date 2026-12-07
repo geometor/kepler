@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_21-la:
 
-Propositio XXI — Quatuor vel Plurium Specierum Impossibilitas
-=============================================================
+Propositio XXI
+==============
 
 .. rst-class:: latin-source
 

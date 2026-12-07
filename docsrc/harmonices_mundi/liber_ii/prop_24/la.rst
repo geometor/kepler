@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_24-la:
 
-Propositio XXIV — Tres Anguli Trium Specierum Cum Una Imparilatera
-==================================================================
+Propositio XXIV
+===============
 
 .. rst-class:: latin-source
 

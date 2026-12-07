@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_31-en:
 .. _hm-liber-i-prop_31:
 
-Proposition XXXI: Composite Classes from Products of Distinct Odd Primes
-========================================================================
+Proposition XXXI
+================
 
 **Numbers of sides that are the least multiples of two Primes (the binary excepted) individually create individual Classes of Figures.**
 

@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_01-en:
 .. _hm-liber-i-def_01:
 
-Definition I: Regular Plane Figures
-===================================
+Definition I
+============
 
 A **regular plane figure** is said to be one that has all its sides equal and all its angles facing outward equal.
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_49-la:
 
-Propositio XLIX — De Duobus Generibus Demonstrationum (12 & 20)
-===============================================================
+Propositio XLIX
+===============
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _mc-cap_23-en:
 .. _mc-cap_23:
 
-Chapter XXIII: Astronomical Beginning & End of the World
-========================================================
+Chapter XXIII: On the Astronomical Beginning and End of the World, and the Platonic Year
+========================================================================================
 
 *On the astronomical beginning and end of the world, and the Platonic Year.*
 

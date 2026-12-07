@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_29-en:
 .. _hm-liber-i-prop_29:
 
-Proposition XXIX: Proportional Division of a Mizon into Its Elements
-====================================================================
+Proposition XXIX
+================
 
 **When any Mizon—whose square is equal to the rectangle under a length compounded of the proposed expressible line and a line potent in five quarters of it, and under a breadth potent in five quarters—is cut proportionally, then the lesser part becomes an Elasson (where Elasson is a name not of comparison, but of quality), while the greater part becomes another Mizon, again understood qualitatively, whatever its Elements may be.**
 

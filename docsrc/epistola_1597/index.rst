@@ -1,5 +1,5 @@
 :layout: book
-:book_title: Letter to Mästlin (1597)
+:book_title: Letter to Mästlin
 :year: 1597
 :canonical_id: Epistola 1597
 :order: 1
@@ -10,8 +10,8 @@
 .. _hm-epistola_1597-en:
 .. _hm-epistola_1597:
 
-Letter to Mästlin (1597): The Kepler Right Triangle
-===================================================
+Letter to Michael Mästlin
+=========================
 
 If upon a straight line cut in :term:`extreme and mean ratio <sectio-divina>` a right-angled triangle be constructed out of the parts and the whole, in such a way that the side subtending the right angle is the greater part or the whole, then the square of one side together with the square of the other composes the square of the subtending side, and the three sides are continuously proportional.
 

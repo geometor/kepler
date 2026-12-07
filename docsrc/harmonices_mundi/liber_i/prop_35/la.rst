@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_35-la:
 
-Propositio XXXV — De Latere & Area Tetragoni
-============================================
+Propositio XXXV
+===============
 
 .. rst-class:: latin-source
 

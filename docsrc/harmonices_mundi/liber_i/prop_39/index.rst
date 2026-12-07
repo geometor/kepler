@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_39-en:
 .. _hm-liber-i-prop_39:
 
-Proposition XXXIX: The Regular Dodecagon and Star Dodecagram
-============================================================
+Proposition XXXIX
+=================
 
 **The sides of a Dodecagon and of its namesake Star—that is, the chord subtending five twelfth parts of the circle—can be constructed Geometrically, and when inscribed in the same circle they are knowable: singly in the eighth degree of nobler cognition, and jointly in the fifth degree; while the Plane (area) of the Dodecagon is Expressible.**
 

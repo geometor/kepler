@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_23-en:
 .. _hm-liber-ii-prop_23:
 
-Proposition XXIII: Two Angles of an Odd-Sided Figure with One of Another
-========================================================================
+Proposition XXIII
+=================
 
 **Proposition XXIII.**
 

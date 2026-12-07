@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_26-en:
 .. _hm-liber-i-def_26:
 
-Definition XXVI: Extreme and Mean Ratio (The Divine Proportion)
-===============================================================
+Definition XXVI and Comparison
+==============================
 
 These things could also have sufficed for us in establishing the degrees of Demonstrations by which the sides of the figures necessary to us for Harmonics are distinguished, were it not that to certain of the lines already reviewed there accrue still other properties—nay, were not the properties reviewed thus far forestalled by other, nobler ones, by which the degrees of scientific Demonstrations are crowned.
 

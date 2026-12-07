@@ -7,8 +7,8 @@
 
 .. _mc-cap_17-la:
 
-Caput XVII — Aliud De Mercurio Monitum
-======================================
+Caput XVII: Aliud de Mercurio monitum
+=====================================
 
 .. rst-class:: latin-source
 

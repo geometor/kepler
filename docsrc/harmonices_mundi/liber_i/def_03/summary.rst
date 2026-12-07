@@ -9,4 +9,6 @@
 Definition III: Summary
 =======================
 
+.. rubric:: Semi-Regular Figures (Rhombi)
+
 Equilateral rhombi preserve side equality while relaxing equiangularity, foreshadowing the rhombic faces of Kepler's Strena dodecahedron and *Harmonices* Book II triacontahedron.

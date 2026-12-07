@@ -7,8 +7,8 @@
 
 .. _mc-cap_09-la:
 
-Caput IX — Distributa Corpora Inter Planetas et Proprietates Aptatae
-====================================================================
+Caput IX: Distributa corpora inter Planetas, proprietates aptatae, demonstrata ex corporibus cognatio planetarum mutua
+======================================================================================================================
 
 .. rst-class:: latin-source
 

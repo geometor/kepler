@@ -6,8 +6,10 @@
 
 .. _strena-sec_02-summary:
 
-Honeycombs & Rhombic Polyhedra: Summary
-=======================================
+Part II: Summary
+================
+
+.. rubric:: Bee Honeycombs & the Two Rhombic Polyhedra
 
 Discovery of the Two Isohedral Rhombic Zonohedra
 ------------------------------------------------

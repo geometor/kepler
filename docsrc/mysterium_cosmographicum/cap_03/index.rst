@@ -8,8 +8,8 @@
 .. _mc-cap_03-en:
 .. _mc-cap_03:
 
-Chapter III: Primary and Secondary Solids & Earth's Station
-===========================================================
+Chapter III: That These Five Bodies Are Distinguished into Two Orders, and That the Earth Is Rightly Placed
+===========================================================================================================
 
 *That these five solids are distinguished into two orders; and that the Earth is rightly stationed.*
 

@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_05-en:
 .. _hm-liber-i-def_05:
 
-Definition V: Describing a Figure Geometrically
-===============================================
+Definition V
+============
 
 **To Describe a Figure** is to determine by a geometric act the proportion of the lines subtending its angles to the legs of the angle; from those determined proportions to construct the Elementary triangles of the figure; and from the triangles fitted together to complete the figure itself.
 

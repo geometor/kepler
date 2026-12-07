@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-comparatio_50-la:
 
-Propositio L — Comparatio Figurarum seu Divisionum Circuli (Finis Libri I)
-==========================================================================
+L. Comparatio Figurarum seu divisionum circuli
+==============================================
 
 .. rst-class:: latin-source
 

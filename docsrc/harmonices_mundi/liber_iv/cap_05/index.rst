@@ -9,8 +9,8 @@
 .. _hm-liber-iv-cap_05-en:
 .. _hm-liber-iv-cap_05:
 
-Chapter V: Causes, Congruence, and Ranking of Efficacious Planetary Aspects
-===========================================================================
+Chapter V: On the Causes of Efficacious Configurations, Their Number, and the Order of Their Degrees
+====================================================================================================
 
 **CHAPTER V.**
 

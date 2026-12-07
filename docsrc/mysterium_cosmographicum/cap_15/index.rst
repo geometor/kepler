@@ -9,8 +9,8 @@
 .. _mc-cap_15-en:
 .. _mc-cap_15:
 
-Chapter XV: Correction of Distances, and Diversity of Prosthaphaereses
-======================================================================
+Chapter XV: Correction of Distances and Diversity of Prosthaphaereses
+=====================================================================
 
 *Correction of distances, and diversity of prosthaphaereses.*
 

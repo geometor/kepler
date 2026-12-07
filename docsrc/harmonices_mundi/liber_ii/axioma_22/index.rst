@@ -8,8 +8,8 @@
 .. _hm-liber-ii-axioma_22-en:
 .. _hm-liber-ii-axioma_22:
 
-Axiom XXII: On Two Plane Angles Not Greater Than a Third
-========================================================
+Axiom XXII
+==========
 
 **Axiom XXII.**
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_33-la:
 
-Propositio XXXIII — De Mensura Anguli Figurae Regularis
-=======================================================
+Propositio XXXIII
+=================
 
 .. rst-class:: latin-source
 

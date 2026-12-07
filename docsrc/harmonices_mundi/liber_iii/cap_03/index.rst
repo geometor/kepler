@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_03-en:
 .. _hm-liber-iii-cap_03:
 
-Chapter III: Harmonic Means and the Trinity of Concordant Pitches
-=================================================================
+Chapter III: On Harmonic Means and the Trinity of Concordant Sounds
+===================================================================
 
 **Chapter III.**
 

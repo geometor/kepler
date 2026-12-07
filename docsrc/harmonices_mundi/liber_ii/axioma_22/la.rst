@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-axioma_22-la:
 
-Axioma XXII — De Tribus Angulis Planis
-======================================
+Axioma XXII
+===========
 
 .. rst-class:: latin-source
 

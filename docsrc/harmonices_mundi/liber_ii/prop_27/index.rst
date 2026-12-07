@@ -9,8 +9,8 @@
 .. _hm-liber-ii-prop_27-en:
 .. _hm-liber-ii-prop_27:
 
-Proposition XXVII: The Two Most Perfect Rhombic Congruences
-===========================================================
+Proposition XXVII
+=================
 
 **Proposition XXVII.**
 

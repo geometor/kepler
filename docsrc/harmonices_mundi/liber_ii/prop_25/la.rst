@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_25_28-la:
 .. _hm-liber-ii-prop_25-la:
 
-Propositio XXV: Quinque Corpora Regularia
-=========================================
+Propositio XXV
+==============
 
 .. rst-class:: latin-source
 

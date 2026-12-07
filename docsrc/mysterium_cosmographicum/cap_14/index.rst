@@ -10,7 +10,7 @@
 .. _mc-cap_14:
 
 Chapter XIV: The Principal Aim of This Little Book, and the Astronomical Proof That These Five Bodies Lie Between the Orbs
-===========================================================================================================================
+==========================================================================================================================
 
 *The principal aim of this little book, and the astronomical proof that these five bodies lie between the orbs.*
 

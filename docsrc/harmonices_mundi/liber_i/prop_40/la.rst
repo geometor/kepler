@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_40-la:
 
-Propositio XL — De Figura Viginti Quatuor Laterum
-=================================================
+Propositio XL
+=============
 
 .. rst-class:: latin-source
 

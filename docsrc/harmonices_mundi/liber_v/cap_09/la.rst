@@ -7,8 +7,8 @@
 
 .. _hm-cap_09-la:
 
-Caput IX — Ortus Eccentricitatum ex Procuratione Harmoniarum
-============================================================
+Caput IX: Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus
+==================================================================================================
 
 .. rst-class:: latin-source
 

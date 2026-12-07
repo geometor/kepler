@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_20-la:
 
-Propositio XX — Quatuor Casus Trium Specierum & Tabulae Cc–Nn
-=============================================================
+Propositio XX
+=============
 
 .. rst-class:: latin-source
 

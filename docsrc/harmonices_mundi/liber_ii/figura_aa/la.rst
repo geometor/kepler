@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-figura_aa-la:
 
-Figura Aa — De Congruentia Pentagoni, Decagoni et Stellae Quinquangulae
-=======================================================================
+Figura Aa
+=========
 
 .. rst-class:: latin-source
 

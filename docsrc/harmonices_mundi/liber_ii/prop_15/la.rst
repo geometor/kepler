@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_15-la:
 
-Propositio XV — Non Pauciores Quam Terni ad Solidum Angulum Assurgunt
-=====================================================================
+Propositio XV
+=============
 
 .. rst-class:: latin-source
 

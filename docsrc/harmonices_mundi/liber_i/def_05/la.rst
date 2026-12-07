@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_05-la:
 
-Definitio V — Describere Figuram
-================================
+Definitio V
+===========
 
 .. rst-class:: latin-source
 

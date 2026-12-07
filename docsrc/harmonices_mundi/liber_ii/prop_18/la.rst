@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_18-la:
 
-Propositio XVIII — Tria Sola Plana Uniformia Ex Una Specie
-==========================================================
+Propositio XVIII
+================
 
 .. rst-class:: latin-source
 

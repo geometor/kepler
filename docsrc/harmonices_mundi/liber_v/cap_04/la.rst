@@ -7,8 +7,8 @@
 
 .. _hm-cap_04-la:
 
-Caput IV — In Quibusnam Rebus Motuum Extremorum Consonent Harmoniae
-===================================================================
+Caput IV: Quibus in rebus ad motus Planetarum pertinentibus, expressae sint a Creatore proportiones Harmonicae, et quomodo?
+===========================================================================================================================
 
 .. rst-class:: latin-source
 
