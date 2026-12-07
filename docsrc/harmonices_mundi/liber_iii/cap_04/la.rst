@@ -7,7 +7,7 @@
 
 .. _hm-liber-iii-cap_04-la:
 
-Caput IV — Ortus & Denominatio Intervallorum Usualium seu Concinnorum
+Caput IV: De ortu concinnorum intervallorum quae Consonis minora sunt
 =====================================================================
 
 .. rst-class:: latin-source

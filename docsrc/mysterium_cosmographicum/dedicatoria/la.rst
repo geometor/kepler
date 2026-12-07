@@ -7,8 +7,8 @@
 
 .. _mc-dedicatoria-la:
 
-Epistola Dedicatoria — Ad Illustres Styriae Ordines (1596)
-==========================================================
+Epistola Dedicatoria: Ad Illustres Styriae Ordines
+==================================================
 
 .. rst-class:: latin-source
 

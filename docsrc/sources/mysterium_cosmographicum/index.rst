@@ -20,15 +20,6 @@ The Journey
 
 The primary witness is Georg Gruppenbach's 1596 Tübingen quarto, containing Kepler's *Mysterium Cosmographicum* followed by bound-with leaves of Georg Joachim Rheticus's *Narratio Prima* and Michael Mästlin's appendix. Textual readings are collated against Kepler's annotated second edition (Frankfurt, 1621) and Christian Frisch's *Opera Omnia* Vol. I (1858), which also supplies the October 1597 :doc:`Letter to Mästlin </epistola_1597/index>` (p. 377).
 
-Semantic Assembly & Graphics
-----------------------------
-
-* **Four-Track Assembly** — Vision-transcribed folio files (``resources/mysterium_cosmographicum/folios/``) compile deterministically via ``publish assemble`` into synchronized tracks (*English · Latin · Summary · Notes*), healing cross-page hyphenation while retaining folio provenance in bottom-bar links and ``notes.rst`` audit tables.
-* **Calibrated Vectors & Plates** — Routine geometric constructions are redrawn as interactive ``.euclid-graphic`` SVGs linked to prose via ``:g:``/``:eq:`` bindings; Renaissance woodcuts and folding copperplates—led by Christoph Leibfried's *Tabula III* (fol. ``0034``)—are preserved as dark-mode inverted plates.
-* **3D Polyhedral Reconstruction** — The nested Platonic solids and six hemispherical planetary bowls are modeled parametrically in the :ref:`Tabula III 3D Studio <mysterium-3d-studio>`.
-
-.. include:: _stats.rst.inc
-
 Specimen Pages
 --------------
 

@@ -6,8 +6,8 @@
 
 .. _hm-dedicatio-notes:
 
-Epistle Dedicatory to King James I: Notes & Provenance
-======================================================
+Epistle Dedicatory: Notes & Provenance
+======================================
 
 Historical Context (Linz, 13 February 1619)
 -------------------------------------------
@@ -31,40 +31,8 @@ Key Historical & Literary Allusions
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0013``
-     - [ded. 1]
-     - \*2r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0013.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0013.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0013.notes.rst>`_
-   * - ``0014``
-     - [ded. 2]
-     - \*2v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0014.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0014.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0014.notes.rst>`_
-   * - ``0015``
-     - [ded. 3]
-     - \*3r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0015.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0015.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0015.notes.rst>`_
-   * - ``0016``
-     - [ded. 4]
-     - \*3v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0016.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0016.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0016.notes.rst>`_
-   * - ``0017``
-     - [ded. 5]
-     - \*4r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0017.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0017.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0017.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `harmonices_mundi/dedicatio <https://github.com/geometor/kepler/blob/main/docsrc/harmonices_mundi/dedicatio>`_.
+   **Archival Provenance:** Folios ``0013``–``0017`` (pp. [ded. 1]–[ded. 5]) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/harmonices_mundi/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/harmonices_mundi/dedicatio>`_.
 
 .. END FOLIO PROVENANCE

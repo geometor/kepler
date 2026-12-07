@@ -3,8 +3,8 @@
 Compiles visually vetted per-folio transcriptions under ``resources/<edition>/folios/``
 into de-paginated multi-track Book Codex sources under ``docsrc/<edition>/``, synchronizes
 cropped archival woodcuts (``.g<k>.png``) and calibrated ``.euclid-graphic`` vectorizations
-(``.g<k>.svg``), and injects live GitHub scholar-audit provenance tables into unit ``notes.rst``
-files.
+(``.g<k>.svg``), and injects compact GitHub archival provenance colophons into unit
+``notes.rst`` files.
 
 Usage::
 
@@ -30,7 +30,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -45,7 +45,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -96,10 +96,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="strena_sexangula/sec_01",
                 rel_docsrc="strena_sexangula/sec_01",
-                heading=(
-                    "Sectio I: Ad Illustrem D. Ioannem Matthaeum Wackherium "
-                    "a Wackenfels — De Stella Nivea"
-                ),
+                heading="Pars I",
                 canonical_id="§ 1",
                 order=1,
                 anchor="strena-sec_01-la",
@@ -108,7 +105,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="strena_sexangula/sec_02",
                 rel_docsrc="strena_sexangula/sec_02",
-                heading="Sectio II: De Apum Alveolis & Inventione Duorum Corporum Rhombicorum",
+                heading="Pars II",
                 canonical_id="§ 2",
                 order=2,
                 anchor="strena-sec_02-la",
@@ -116,7 +113,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="strena_sexangula/sec_03",
                 rel_docsrc="strena_sexangula/sec_03",
-                heading="Sectio III: De Malo Granato & Coaptatione Globulorum Arctissima",
+                heading="Pars III",
                 canonical_id="§ 3",
                 order=3,
                 anchor="strena-sec_03-la",
@@ -124,7 +121,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="strena_sexangula/sec_04",
                 rel_docsrc="strena_sexangula/sec_04",
-                heading="Sectio IV: De Floribus Quinquefoliis & Nive Sexangula",
+                heading="Pars IV",
                 canonical_id="§ 4",
                 order=4,
                 anchor="strena-sec_04-la",
@@ -139,7 +136,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/dedicatoria",
                 rel_docsrc="mysterium_cosmographicum/dedicatoria",
-                heading="Epistola Dedicatoria — Ad Illustres Styriae Ordines (1596)",
+                heading="Epistola Dedicatoria: Ad Illustres Styriae Ordines",
                 canonical_id="Dedicatoria",
                 order=0,
                 anchor="mc-dedicatoria-la",
@@ -147,7 +144,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/praefatio",
                 rel_docsrc="mysterium_cosmographicum/praefatio",
-                heading="Praefatio ad Lectorem (De Inventione Graecensi, 19 Julii 1595)",
+                heading="Praefatio ad Lectorem",
                 canonical_id="Praefatio",
                 order=1,
                 anchor="mc-praefatio-la",
@@ -156,7 +153,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_01",
                 rel_docsrc="mysterium_cosmographicum/cap_01",
-                heading="Caput I — Quibus Rationibus Copernici Hypotheses Fiant Consentaneae",
+                heading="Caput I: Quibus rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici",
                 canonical_id="Cap. I",
                 order=2,
                 anchor="mc-cap_01-la",
@@ -164,7 +161,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_02",
                 rel_docsrc="mysterium_cosmographicum/cap_02",
-                heading="Caput II — Primaria Demonstrationis Delineatio",
+                heading="Caput II: Primaria demonstrationis delineatio",
                 canonical_id="Cap. II",
                 order=3,
                 anchor="mc-cap_02-la",
@@ -172,7 +169,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_03",
                 rel_docsrc="mysterium_cosmographicum/cap_03",
-                heading="Caput III — Quod Haec Quinque Corpora in Duos Ordines Distinguantur",
+                heading="Caput III: Quod haec quinque corpora in duos ordines distinguantur; et quod terra recte locata sit",
                 canonical_id="Cap. III",
                 order=4,
                 anchor="mc-cap_03-la",
@@ -180,7 +177,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_04",
                 rel_docsrc="mysterium_cosmographicum/cap_04",
-                heading="Caput IV — Quare Tria Corpora Terram Ambiant, Duo Reliqua Induant",
+                heading="Caput IV: Quare tria corpora terram ambiant, duo reliqua induant?",
                 canonical_id="Cap. IV",
                 order=5,
                 anchor="mc-cap_04-la",
@@ -188,7 +185,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_05",
                 rel_docsrc="mysterium_cosmographicum/cap_05",
-                heading="Caput V — Quòd Cubus Primum Corporum, et Inter Altissimos Planetas",
+                heading="Caput V: Quod cubus primum corporum, et inter altissimos planetas",
                 canonical_id="Cap. V",
                 order=6,
                 anchor="mc-cap_05-la",
@@ -196,7 +193,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_06",
                 rel_docsrc="mysterium_cosmographicum/cap_06",
-                heading="Caput VI — Quòd Inter Iovem et Martem Pyramis",
+                heading="Caput VI: Quod inter Iovem et Martem Pyramis",
                 canonical_id="Cap. VI",
                 order=7,
                 anchor="mc-cap_06-la",
@@ -204,7 +201,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_07",
                 rel_docsrc="mysterium_cosmographicum/cap_07",
-                heading="Caput VII — De Secundariorum Ordine et Proprietatibus",
+                heading="Caput VII: De secundariorum ordine et proprietatibus",
                 canonical_id="Cap. VII",
                 order=8,
                 anchor="mc-cap_07-la",
@@ -212,7 +209,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_08",
                 rel_docsrc="mysterium_cosmographicum/cap_08",
-                heading="Caput VIII — Quòd Octaedron Sit Intra Venerem et Mercurium",
+                heading="Caput VIII: Quod Octaedron sit intra Venerem et Mercurium",
                 canonical_id="Cap. VIII",
                 order=9,
                 anchor="mc-cap_08-la",
@@ -220,7 +217,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_09",
                 rel_docsrc="mysterium_cosmographicum/cap_09",
-                heading="Caput IX — Distributa Corpora Inter Planetas et Proprietates Aptatae",
+                heading="Caput IX: Distributa corpora inter Planetas, proprietates aptatae, demonstrata ex corporibus cognatio planetarum mutua",
                 canonical_id="Cap. IX",
                 order=10,
                 anchor="mc-cap_09-la",
@@ -228,7 +225,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_10",
                 rel_docsrc="mysterium_cosmographicum/cap_10",
-                heading="Caput X — De Origine Numerorum Nobilium",
+                heading="Caput X: De origine numerorum nobilium",
                 canonical_id="Cap. X",
                 order=11,
                 anchor="mc-cap_10-la",
@@ -236,7 +233,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_11",
                 rel_docsrc="mysterium_cosmographicum/cap_11",
-                heading="Caput XI — De Situ Corporum et Origine Zodiaci",
+                heading="Caput XI: De situ corporum, et origine Zodiaci",
                 canonical_id="Cap. XI",
                 order=12,
                 anchor="mc-cap_11-la",
@@ -244,7 +241,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_12",
                 rel_docsrc="mysterium_cosmographicum/cap_12",
-                heading="Caput XII: Divisio Zodiaci, et Aspectus",
+                heading="Caput XII: Divisio Zodiaci, et aspectus",
                 canonical_id="Cap. XII",
                 order=13,
                 anchor="mc-cap_12-la",
@@ -268,7 +265,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_15",
                 rel_docsrc="mysterium_cosmographicum/cap_15",
-                heading="Caput XV: Correctio distantiarum, et diversitas prosthaphaereseon",
+                heading="Caput XV: Correctio distantiarum et diversitas prosthaphaereseon",
                 canonical_id="Cap. XV",
                 order=16,
                 anchor="mc-cap_15-la",
@@ -276,7 +273,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_16",
                 rel_docsrc="mysterium_cosmographicum/cap_16",
-                heading="Caput XVI — De Luna Peculiare Monitum, et De Materia Corporum",
+                heading="Caput XVI: De Luna peculiare monitum, et de materia corporum et orbium",
                 canonical_id="Cap. XVI",
                 order=17,
                 anchor="mc-cap_16-la",
@@ -284,7 +281,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_17",
                 rel_docsrc="mysterium_cosmographicum/cap_17",
-                heading="Caput XVII — Aliud De Mercurio Monitum",
+                heading="Caput XVII: Aliud de Mercurio monitum",
                 canonical_id="Cap. XVII",
                 order=18,
                 anchor="mc-cap_17-la",
@@ -292,7 +289,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_18",
                 rel_docsrc="mysterium_cosmographicum/cap_18",
-                heading="Caput XVIII — De Discordia Prosthaphaereseon et Astronomiae Subtilitate",
+                heading="Caput XVIII: De discordia προσθαφαιρέσεων ex corporibus a Copernicanis in genere, et de Astronomiae subtilitate",
                 canonical_id="Cap. XVIII",
                 order=19,
                 anchor="mc-cap_18-la",
@@ -300,7 +297,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_19",
                 rel_docsrc="mysterium_cosmographicum/cap_19",
-                heading="Caput XIX — De Singulorum in Specie Planetarum Residua Discordia",
+                heading="Caput XIX: De singulorum in specie Planetarum residua discordia",
                 canonical_id="Cap. XIX",
                 order=20,
                 anchor="mc-cap_19-la",
@@ -308,7 +305,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_20",
                 rel_docsrc="mysterium_cosmographicum/cap_20",
-                heading="Caput XX — Quae Sit Proportio Motuum ad Orbes",
+                heading="Caput XX: Quae sit proportio motuum ad orbes",
                 canonical_id="Cap. XX",
                 order=21,
                 anchor="mc-cap_20-la",
@@ -316,7 +313,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_21",
                 rel_docsrc="mysterium_cosmographicum/cap_21",
-                heading="Caput XXI — Quid ex Defectu Colligendum",
+                heading="Caput XXI: Quid ex defectu colligendum",
                 canonical_id="Cap. XXI",
                 order=22,
                 anchor="mc-cap_21-la",
@@ -324,7 +321,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_22",
                 rel_docsrc="mysterium_cosmographicum/cap_22",
-                heading="Caput XXII — Planeta Cur Super Aequantis Centro Aequaliter Moveatur",
+                heading="Caput XXII: Planeta cur super aequantis centro aequaliter moveatur",
                 canonical_id="Cap. XXII",
                 order=23,
                 anchor="mc-cap_22-la",
@@ -332,7 +329,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id="mysterium_cosmographicum/cap_23",
                 rel_docsrc="mysterium_cosmographicum/cap_23",
-                heading="Caput XXIII — De Initio et Fine Mundi Astronomico et Anno Platonico",
+                heading="Caput XXIII: De initio et fine Mundi Astronomico et anno Platonico",
                 canonical_id="Cap. XXIII",
                 order=24,
                 anchor="mc-cap_23-la",
@@ -347,7 +344,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/dedicatio',
                 rel_docsrc='harmonices_mundi/dedicatio',
-                heading='Epistola Dedicatoria — Serenissimo Potentissimoque Principi Iacobo (1619)',
+                heading="Epistola Dedicatoria: Ad Serenissimum et Potentissimum Principem D. Iacobum",
                 canonical_id='Dedicatio',
                 order=0,
                 anchor='hm-dedicatio-la',
@@ -355,7 +352,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prooemium',
                 rel_docsrc='harmonices_mundi/liber_i/prooemium',
-                heading='Prooemium',
+                heading="Prooemium",
                 canonical_id='I.Prooemium',
                 order=1,
                 anchor='hm-liber-i-prooemium-la',
@@ -364,7 +361,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_01',
                 rel_docsrc='harmonices_mundi/liber_i/def_01',
-                heading='Definitio I — De Figura Plana Regulari',
+                heading="Definitio I",
                 canonical_id='I.Def. I',
                 order=2,
                 anchor='hm-liber-i-def_01-la',
@@ -372,7 +369,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_02',
                 rel_docsrc='harmonices_mundi/liber_i/def_02',
-                heading='Definitio II — Figurae Primae ac Radicales, et Auctae seu Stellae',
+                heading="Definitio II",
                 canonical_id='I.Def. II',
                 order=3,
                 anchor='hm-liber-i-def_02-la',
@@ -380,7 +377,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_03',
                 rel_docsrc='harmonices_mundi/liber_i/def_03',
-                heading='Definitio III — Figurae Semiregulares',
+                heading="Definitio III",
                 canonical_id='I.Def. III',
                 order=4,
                 anchor='hm-liber-i-def_03-la',
@@ -388,7 +385,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_04',
                 rel_docsrc='harmonices_mundi/liber_i/prop_04',
-                heading='Propositio IV — Inscriptio in Unum Circulum',
+                heading="Propositio IV",
                 canonical_id='I.Prop. IV',
                 order=5,
                 anchor='hm-liber-i-prop_04-la',
@@ -396,7 +393,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_05',
                 rel_docsrc='harmonices_mundi/liber_i/def_05',
-                heading='Definitio V — Describere Figuram',
+                heading="Definitio V",
                 canonical_id='I.Def. V',
                 order=6,
                 anchor='hm-liber-i-def_05-la',
@@ -404,7 +401,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_06',
                 rel_docsrc='harmonices_mundi/liber_i/def_06',
-                heading='Definitio VI — Inscribere Figuram Circulo',
+                heading="Definitio VI",
                 canonical_id='I.Def. VI',
                 order=7,
                 anchor='hm-liber-i-def_06-la',
@@ -412,7 +409,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_07',
                 rel_docsrc='harmonices_mundi/liber_i/def_07',
-                heading='Definitio VII — Quid sit Scire in Geometricis',
+                heading="Definitio VII",
                 canonical_id='I.Def. VII',
                 order=8,
                 anchor='hm-liber-i-def_07-la',
@@ -420,7 +417,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_08',
                 rel_docsrc='harmonices_mundi/liber_i/def_08',
-                heading='Definitio VIII — Quid sit Scibile (γνώριμον)',
+                heading="Definitio VIII",
                 canonical_id='I.Def. VIII',
                 order=9,
                 anchor='hm-liber-i-def_01_25-la',
@@ -429,7 +426,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_09',
                 rel_docsrc='harmonices_mundi/liber_i/def_09',
-                heading='Definitio IX — Demonstratio (Πόριμα)',
+                heading="Definitio IX",
                 canonical_id='I.Def. IX',
                 order=10,
                 anchor='hm-liber-i-def_09-la',
@@ -437,7 +434,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_10',
                 rel_docsrc='harmonices_mundi/liber_i/def_10',
-                heading='Definitio X — Propria Demonstratio',
+                heading="Definitio X",
                 canonical_id='I.Def. X',
                 order=11,
                 anchor='hm-liber-i-def_10-la',
@@ -445,7 +442,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_11',
                 rel_docsrc='harmonices_mundi/liber_i/def_11',
-                heading='Definitio XI — Impropria Demonstratio',
+                heading="Definitio XI",
                 canonical_id='I.Def. XI',
                 order=12,
                 anchor='hm-liber-i-def_11-la',
@@ -453,7 +450,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_12',
                 rel_docsrc='harmonices_mundi/liber_i/def_12',
-                heading='Definitio XII — Primus Scientiae Gradus',
+                heading="Definitio XII",
                 canonical_id='I.Def. XII',
                 order=13,
                 anchor='hm-liber-i-def_12-la',
@@ -461,7 +458,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_13',
                 rel_docsrc='harmonices_mundi/liber_i/def_13',
-                heading='Definitio XIII — Secundus Gradus (Effabilis Longitudine, ῥητὴ μήκει)',
+                heading="Definitio XIII",
                 canonical_id='I.Def. XIII',
                 order=14,
                 anchor='hm-liber-i-def_13-la',
@@ -469,7 +466,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_14',
                 rel_docsrc='harmonices_mundi/liber_i/def_14',
-                heading='Definitio XIV — Tertius Gradus (Effabilis Potentia, ῥητὴ δυνάμει)',
+                heading="Definitio XIV",
                 canonical_id='I.Def. XIV',
                 order=15,
                 anchor='hm-liber-i-def_14-la',
@@ -477,7 +474,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_15',
                 rel_docsrc='harmonices_mundi/liber_i/def_15',
-                heading='Definitio XV — Quartus Gradus (Mese, μέση)',
+                heading="Definitio XV",
                 canonical_id='I.Def. XV',
                 order=16,
                 anchor='hm-liber-i-def_15-la',
@@ -485,7 +482,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_16',
                 rel_docsrc='harmonices_mundi/liber_i/def_16',
-                heading='Definitio XVI — Copulatio Linearum Binarum',
+                heading="Definitio XVI",
                 canonical_id='I.Def. XVI',
                 order=17,
                 anchor='hm-liber-i-def_16-la',
@@ -493,7 +490,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_17',
                 rel_docsrc='harmonices_mundi/liber_i/def_17',
-                heading='Definitio XVII — Quintus Gradus',
+                heading="Definitio XVII",
                 canonical_id='I.Def. XVII',
                 order=18,
                 anchor='hm-liber-i-def_17-la',
@@ -501,7 +498,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_18',
                 rel_docsrc='harmonices_mundi/liber_i/def_18',
-                heading='Definitio XVIII — Sextus Gradus',
+                heading="Definitio XVIII",
                 canonical_id='I.Def. XVIII',
                 order=19,
                 anchor='hm-liber-i-def_18-la',
@@ -509,7 +506,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_19',
                 rel_docsrc='harmonices_mundi/liber_i/def_19',
-                heading='Definitio XIX — Septimus Gradus',
+                heading="Definitio XIX",
                 canonical_id='I.Def. XIX',
                 order=20,
                 anchor='hm-liber-i-def_19-la',
@@ -517,7 +514,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_20',
                 rel_docsrc='harmonices_mundi/liber_i/def_20',
-                heading='Definitio XX — Octavus Gradus (Ex Compositione & Abstractione)',
+                heading="Definitio XX",
                 canonical_id='I.Def. XX',
                 order=21,
                 anchor='hm-liber-i-def_20-la',
@@ -525,7 +522,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_21',
                 rel_docsrc='harmonices_mundi/liber_i/prop_21',
-                heading='Propositio XXI — De Duabus Longitudine Commensurabilibus',
+                heading="Propositio XXI",
                 canonical_id='I.Prop. XXI',
                 order=22,
                 anchor='hm-liber-i-prop_21-la',
@@ -533,7 +530,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_22',
                 rel_docsrc='harmonices_mundi/liber_i/def_22',
-                heading='Definitio XXII — Binominis, Apotome, Bimediales & Meses Apotomae',
+                heading="Definitio XXII",
                 canonical_id='I.Def. XXII',
                 order=23,
                 anchor='hm-liber-i-def_22-la',
@@ -541,7 +538,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_23',
                 rel_docsrc='harmonices_mundi/liber_i/prop_23',
-                heading='Propositio XXIII — Exclusio Bigarum Inutilium',
+                heading="Propositio XXIII",
                 canonical_id='I.Prop. XXIII',
                 order=24,
                 anchor='hm-liber-i-prop_23-la',
@@ -549,7 +546,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_24',
                 rel_docsrc='harmonices_mundi/liber_i/prop_24',
-                heading='Propositio XXIV — Reductio Primae Bigae ad Binominem & Apotomen',
+                heading="Propositio XXIV",
                 canonical_id='I.Prop. XXIV',
                 order=25,
                 anchor='hm-liber-i-prop_24-la',
@@ -557,7 +554,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_25',
                 rel_docsrc='harmonices_mundi/liber_i/def_25',
-                heading='Definitio XXV — Mizon, Elasson & Origines Duodecim Specierum Euclidearum',
+                heading="Definitio XXV",
                 canonical_id='I.Def. XXV',
                 order=26,
                 anchor='hm-liber-i-def_25-la',
@@ -565,7 +562,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/def_26',
                 rel_docsrc='harmonices_mundi/liber_i/def_26',
-                heading='Definitio XXVI & Comparatio — Sectio Proportionalis seu Divina',
+                heading="Definitio XXVI et Comparatio",
                 canonical_id='I.Def. XXVI',
                 order=27,
                 anchor='hm-liber-i-def_26-la',
@@ -573,7 +570,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_27',
                 rel_docsrc='harmonices_mundi/liber_i/prop_27',
-                heading='Propositio XXVII — De Parte Maiore Lineae Effabilis Proportionaliter Sectae',
+                heading="Propositio XXVII",
                 canonical_id='I.Prop. XXVII',
                 order=28,
                 anchor='hm-liber-i-prop_27-la',
@@ -581,7 +578,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_28',
                 rel_docsrc='harmonices_mundi/liber_i/prop_28',
-                heading='Propositio XXVIII — De Parte Minore ut Apotome Primae Speciei',
+                heading="Propositio XXVIII",
                 canonical_id='I.Prop. XXVIII',
                 order=29,
                 anchor='hm-liber-i-prop_28-la',
@@ -589,7 +586,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_29',
                 rel_docsrc='harmonices_mundi/liber_i/prop_29',
-                heading='Propositio XXIX — De Sectione Divina Mizonis in Elementa Sua',
+                heading="Propositio XXIX",
                 canonical_id='I.Prop. XXIX',
                 order=30,
                 anchor='hm-liber-i-prop_29-la',
@@ -597,7 +594,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_30',
                 rel_docsrc='harmonices_mundi/liber_i/prop_30',
-                heading='Propositio XXX — Numeri Primi Singulas Figurarum Classes Gignunt',
+                heading="Propositio XXX",
                 canonical_id='I.Prop. XXX',
                 order=31,
                 anchor='hm-liber-i-prop_30-la',
@@ -605,7 +602,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_31',
                 rel_docsrc='harmonices_mundi/liber_i/prop_31',
-                heading='Propositio XXXI — Classes ex Duorum Primorum Multiplicibus',
+                heading="Propositio XXXI",
                 canonical_id='I.Prop. XXXI',
                 order=32,
                 anchor='hm-liber-i-prop_31-la',
@@ -613,7 +610,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_32',
                 rel_docsrc='harmonices_mundi/liber_i/prop_32',
-                heading='Propositio XXXII — Classes ex Quadratis Primorum Numerorum',
+                heading="Propositio XXXII",
                 canonical_id='I.Prop. XXXII',
                 order=33,
                 anchor='hm-liber-i-prop_32-la',
@@ -621,7 +618,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_33',
                 rel_docsrc='harmonices_mundi/liber_i/prop_33',
-                heading='Propositio XXXIII — De Mensura Anguli Figurae Regularis',
+                heading="Propositio XXXIII",
                 canonical_id='I.Prop. XXXIII',
                 order=34,
                 anchor='hm-liber-i-prop_33-la',
@@ -629,7 +626,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_34',
                 rel_docsrc='harmonices_mundi/liber_i/prop_34',
-                heading='Propositio XXXIV — Bisectio Circuli per Diametrum',
+                heading="Propositio XXXIV",
                 canonical_id='I.Prop. XXXIV',
                 order=35,
                 anchor='hm-liber-i-prop_34-la',
@@ -637,7 +634,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_35',
                 rel_docsrc='harmonices_mundi/liber_i/prop_35',
-                heading='Propositio XXXV — De Latere & Area Tetragoni',
+                heading="Propositio XXXV",
                 canonical_id='I.Prop. XXXV',
                 order=36,
                 anchor='hm-liber-i-prop_35-la',
@@ -645,7 +642,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_36',
                 rel_docsrc='harmonices_mundi/liber_i/prop_36',
-                heading='Propositio XXXVI — De Latere Octogoni & Stellae Octogonicae',
+                heading="Propositio XXXVI",
                 canonical_id='I.Prop. XXXVI',
                 order=37,
                 anchor='hm-liber-i-prop_36-la',
@@ -653,7 +650,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_37',
                 rel_docsrc='harmonices_mundi/liber_i/prop_37',
-                heading='Propositio XXXVII — De Hekkaedecagono & Figuris Duplicatis',
+                heading="Propositio XXXVII",
                 canonical_id='I.Prop. XXXVII',
                 order=38,
                 anchor='hm-liber-i-prop_37-la',
@@ -661,7 +658,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_38',
                 rel_docsrc='harmonices_mundi/liber_i/prop_38',
-                heading='Propositio XXXVIII — De Trigono & Hexagono',
+                heading="Propositio XXXVIII",
                 canonical_id='I.Prop. XXXVIII',
                 order=39,
                 anchor='hm-liber-i-prop_38-la',
@@ -669,7 +666,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_39',
                 rel_docsrc='harmonices_mundi/liber_i/prop_39',
-                heading='Propositio XXXIX — De Dodecagono & Stella Dodecagonica',
+                heading="Propositio XXXIX",
                 canonical_id='I.Prop. XXXIX',
                 order=40,
                 anchor='hm-liber-i-prop_39-la',
@@ -677,7 +674,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_40',
                 rel_docsrc='harmonices_mundi/liber_i/prop_40',
-                heading='Propositio XL — De Figura Viginti Quatuor Laterum',
+                heading="Propositio XL",
                 canonical_id='I.Prop. XL',
                 order=41,
                 anchor='hm-liber-i-prop_40-la',
@@ -685,7 +682,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_41',
                 rel_docsrc='harmonices_mundi/liber_i/prop_41',
-                heading='Propositio XLI — De Decagono & Stella Decagonica',
+                heading="Propositio XLI",
                 canonical_id='I.Prop. XLI',
                 order=42,
                 anchor='hm-liber-i-prop_41-la',
@@ -693,7 +690,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_42',
                 rel_docsrc='harmonices_mundi/liber_i/prop_42',
-                heading='Propositio XLII — De Pentagono & Stella Pentagonica',
+                heading="Propositio XLII",
                 canonical_id='I.Prop. XLII',
                 order=43,
                 anchor='hm-liber-i-prop_42-la',
@@ -701,7 +698,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_43',
                 rel_docsrc='harmonices_mundi/liber_i/prop_43',
-                heading='Propositio XLIII — De Planis Decagoni & Pentagoni, ac de Icosigono',
+                heading="Propositio XLIII",
                 canonical_id='I.Prop. XLIII',
                 order=44,
                 anchor='hm-liber-i-prop_43-la',
@@ -709,7 +706,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_44',
                 rel_docsrc='harmonices_mundi/liber_i/prop_44',
-                heading='Propositio XLIV — De Pentekaedecagono & Figuris Heterogeneis',
+                heading="Propositio XLIV",
                 canonical_id='I.Prop. XLIV',
                 order=45,
                 anchor='hm-liber-i-prop_44-la',
@@ -717,7 +714,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_45',
                 rel_docsrc='harmonices_mundi/liber_i/prop_45',
-                heading='Propositio XLV — De Septangulo aliisque Figuris Inscibilibus',
+                heading="Propositio XLV",
                 canonical_id='I.Prop. XLV',
                 order=46,
                 anchor='hm-liber-i-prop_45-la',
@@ -725,7 +722,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_46',
                 rel_docsrc='harmonices_mundi/liber_i/prop_46',
-                heading='Propositio XLVI — De Impossibilitate Trisectionis Arcus Geometricae',
+                heading="Propositio XLVI",
                 canonical_id='I.Prop. XLVI',
                 order=47,
                 anchor='hm-liber-i-prop_46-la',
@@ -733,7 +730,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_47',
                 rel_docsrc='harmonices_mundi/liber_i/prop_47',
-                heading='Propositio XLVII — De Nonangulo & Figuris Imparibus Inscibilibus',
+                heading="Propositio XLVII",
                 canonical_id='I.Prop. XLVII',
                 order=48,
                 anchor='hm-liber-i-prop_47-la',
@@ -741,7 +738,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/cor_48',
                 rel_docsrc='harmonices_mundi/liber_i/cor_48',
-                heading='Corollarium XLVIII — Quatuor Classes Figurarum Scibilium',
+                heading="Corollarium XLVIII",
                 canonical_id='I.Cor. XLVIII',
                 order=49,
                 anchor='hm-liber-i-cor_48-la',
@@ -749,7 +746,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/prop_49',
                 rel_docsrc='harmonices_mundi/liber_i/prop_49',
-                heading='Propositio XLIX — De Duobus Generibus Demonstrationum (12 & 20)',
+                heading="Propositio XLIX",
                 canonical_id='I.Prop. XLIX',
                 order=50,
                 anchor='hm-liber-i-prop_49-la',
@@ -757,7 +754,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_i/comparatio_50',
                 rel_docsrc='harmonices_mundi/liber_i/comparatio_50',
-                heading='Propositio L — Comparatio Figurarum seu Divisionum Circuli (Finis Libri I)',
+                heading="L. Comparatio Figurarum seu divisionum circuli",
                 canonical_id='I.Prop. L',
                 order=51,
                 anchor='hm-liber-i-comparatio_50-la',
@@ -765,7 +762,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/definitiones',
                 rel_docsrc='harmonices_mundi/liber_ii/definitiones',
-                heading='Prooemium et Definitiones — De Congruentia Figurarum Harmonicarum',
+                heading="Prooemium et Definitiones I–XIII",
                 canonical_id='II.Def.',
                 order=1,
                 anchor='hm-liber-ii-def-la',
@@ -774,7 +771,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_14',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_14',
-                heading='Propositio XIV — Angulorum Planorum Non Pauciores Quam Terni in Plano Congruunt',
+                heading="Propositio XIV",
                 canonical_id='II.Prop. XIV',
                 order=2,
                 anchor='hm-liber-ii-prop_14-la',
@@ -782,7 +779,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_15',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_15',
-                heading='Propositio XV — Non Pauciores Quam Terni ad Solidum Angulum Assurgunt',
+                heading="Propositio XV",
                 canonical_id='II.Prop. XV',
                 order=3,
                 anchor='hm-liber-ii-prop_15-la',
@@ -790,7 +787,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_16',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_16',
-                heading='Propositio XVI — Summa Angulorum in Plano 4 Recti, in Solido Minor',
+                heading="Propositio XVI",
                 canonical_id='II.Prop. XVI',
                 order=4,
                 anchor='hm-liber-ii-prop_16-la',
@@ -798,7 +795,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_17',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_17',
-                heading='Propositio XVII — Figura Imparilatera Duarum Specierum',
+                heading="Propositio XVII",
                 canonical_id='II.Prop. XVII',
                 order=5,
                 anchor='hm-liber-ii-prop_17-la',
@@ -806,7 +803,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_18',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_18',
-                heading='Propositio XVIII — Tria Sola Plana Uniformia Ex Una Specie',
+                heading="Propositio XVIII",
                 canonical_id='II.Prop. XVIII',
                 order=6,
                 anchor='hm-liber-ii-prop_18-la',
@@ -814,7 +811,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_19',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_19',
-                heading='Propositio XIX — Sex Modi Impletionis Plani Ex Duabus Speciebus',
+                heading="Propositio XIX",
                 canonical_id='II.Prop. XIX',
                 order=7,
                 anchor='hm-liber-ii-prop_01_20-la',
@@ -823,7 +820,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_20',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_20',
-                heading='Propositio XX — Quatuor Casus Trium Specierum & Tabulae Cc–Nn',
+                heading="Propositio XX",
                 canonical_id='II.Prop. XX',
                 order=8,
                 anchor='hm-liber-ii-prop_20-la',
@@ -831,7 +828,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/figura_aa',
                 rel_docsrc='harmonices_mundi/liber_ii/figura_aa',
-                heading='Figura Aa — De Congruentia Pentagoni, Decagoni et Stellae Quinquangulae',
+                heading="Figura Aa",
                 canonical_id='II.Figura Aa',
                 order=9,
                 anchor='hm-liber-ii-figura_aa-la',
@@ -839,7 +836,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_21',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_21',
-                heading='Propositio XXI — Quatuor vel Plurium Specierum Impossibilitas',
+                heading="Propositio XXI",
                 canonical_id='II.Prop. XXI',
                 order=10,
                 anchor='hm-liber-ii-prop_21-la',
@@ -847,7 +844,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/axioma_22',
                 rel_docsrc='harmonices_mundi/liber_ii/axioma_22',
-                heading='Axioma XXII — De Tribus Angulis Planis',
+                heading="Axioma XXII",
                 canonical_id='II.Ax. XXII',
                 order=11,
                 anchor='hm-liber-ii-axioma_22-la',
@@ -855,7 +852,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_23',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_23',
-                heading='Propositio XXIII — Duo Anguli Imparilaterae Cum Tertio',
+                heading="Propositio XXIII",
                 canonical_id='II.Prop. XXIII',
                 order=12,
                 anchor='hm-liber-ii-prop_23-la',
@@ -863,7 +860,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_24',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_24',
-                heading='Propositio XXIV — Tres Anguli Trium Specierum Cum Una Imparilatera',
+                heading="Propositio XXIV",
                 canonical_id='II.Prop. XXIV',
                 order=13,
                 anchor='hm-liber-ii-prop_24-la',
@@ -871,7 +868,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_25',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_25',
-                heading='Propositio XXV: Quinque Corpora Regularia',
+                heading="Propositio XXV",
                 canonical_id='Prop. XXV',
                 order=14,
                 anchor='hm-liber-ii-prop_25-la',
@@ -881,7 +878,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_26',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_26',
-                heading='Propositio XXVI: Duo Corpora Regularia Stellata',
+                heading="Propositio XXVI",
                 canonical_id='Prop. XXVI',
                 order=15,
                 anchor='hm-liber-ii-prop_26-la',
@@ -890,7 +887,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_27',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_27',
-                heading='Propositio XXVII: Duo Corpora ex Rhombis',
+                heading="Propositio XXVII",
                 canonical_id='Prop. XXVII',
                 order=16,
                 anchor='hm-liber-ii-prop_27-la',
@@ -899,7 +896,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/prop_28',
                 rel_docsrc='harmonices_mundi/liber_ii/prop_28',
-                heading='Propositio XXVIII: Tredecim Corpora Archimedea',
+                heading="Propositio XXVIII",
                 canonical_id='Prop. XXVIII',
                 order=17,
                 anchor='hm-liber-ii-prop_28-la',
@@ -907,7 +904,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/consectarium_29',
                 rel_docsrc='harmonices_mundi/liber_ii/consectarium_29',
-                heading='Consectarium XXIX — Duodecim Figurae Congruae & Sex Gradus Congruentiae',
+                heading="Consectarium XXIX",
                 canonical_id='II.Cons. XXIX',
                 order=18,
                 anchor='hm-liber-ii-consectarium_29-la',
@@ -915,7 +912,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_ii/consectarium_30',
                 rel_docsrc='harmonices_mundi/liber_ii/consectarium_30',
-                heading='Consectarium XXX — Discrimen inter Demonstrationem & Congruentiam (Finis Libri II)',
+                heading="Consectarium XXX",
                 canonical_id='II.Cons. XXX',
                 order=19,
                 anchor='hm-liber-ii-consectarium_30-la',
@@ -923,7 +920,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/prooemium',
                 rel_docsrc='harmonices_mundi/liber_iii/prooemium',
-                heading='Prooemium — De Causis Harmonicarum Proportionum & Ptolemaei Harmonica',
+                heading="Prooemium: De ortu proportionum harmonicarum, deque natura et differentiis rerum ad cantum pertinentium",
                 canonical_id='III.Prooemium',
                 order=1,
                 anchor='hm-liber-iii-prooemium-la',
@@ -931,7 +928,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_01',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_01',
-                heading='Caput I — Ortus Consonantiarum ex Causis Suis Propriis',
+                heading="Caput I: De causis consonantiarum",
                 canonical_id='III.Cap. I',
                 order=2,
                 anchor='hm-liber-iii-cap_01-la',
@@ -939,7 +936,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_02',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_02',
-                heading='Caput II — De Septem Chordae Sectionibus Harmonicis',
+                heading="Caput II: De sectione Harmonica Chordae",
                 canonical_id='III.Cap. II',
                 order=3,
                 anchor='hm-liber-iii-cap_02-la',
@@ -947,7 +944,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_03',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_03',
-                heading='Caput III — De Medietatibus Harmonicis & Trinitate Concordantium Sonorum',
+                heading="Caput III: De medietatibus Harmonicis, et Trinitate concordantium sonorum",
                 canonical_id='III.Cap. III',
                 order=4,
                 anchor='hm-liber-iii-cap_03-la',
@@ -955,7 +952,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_04',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_04',
-                heading='Caput IV — Ortus & Denominatio Intervallorum Usualium seu Concinnorum',
+                heading="Caput IV: De ortu concinnorum intervallorum quae Consonis minora sunt",
                 canonical_id='III.Cap. IV',
                 order=5,
                 anchor='hm-liber-iii-cap_04-la',
@@ -963,7 +960,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_05',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_05',
-                heading='Caput V — Sectio & Denominatio Consonantiarum per Sua Intervalla Usualia',
+                heading="Caput V: De Consonorum intervallorum sectione naturali in Concinna, et hinc ortis eorum appellationibus",
                 canonical_id='III.Cap. V',
                 order=6,
                 anchor='hm-liber-iii-cap_05-la',
@@ -971,7 +968,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_06',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_06',
-                heading='Caput VI — De Cantus Generibus, Duro & Molli',
+                heading="Caput VI: De cantus generibus, Duro et Molli",
                 canonical_id='III.Cap. VI',
                 order=7,
                 anchor='hm-liber-iii-cap_06-la',
@@ -979,7 +976,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_07',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_07',
-                heading='Caput VII — Proportio Omnium Octo Sonorum Usualium Unius Diapason',
+                heading="Caput VII: De plenaria sectione unius Octavae in utroque genere cantus, et de ordine naturali concinnorum omnium",
                 canonical_id='III.Cap. VII',
                 order=8,
                 anchor='hm-liber-iii-cap_07-la',
@@ -987,7 +984,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_08',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_08',
-                heading='Caput VIII — De Numero & Ordine Minimorum Intervallorum Unius Diapason',
+                heading="Caput VIII: De numero et ordine minimorum intervallorum unius Diapason",
                 canonical_id='III.Cap. VIII',
                 order=9,
                 anchor='hm-liber-iii-cap_08-la',
@@ -995,7 +992,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_09',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_09',
-                heading='Caput IX — De Diagrammate, Lineis, Notis & Scala Musica',
+                heading="Caput IX: De Diagrammate, hoc est chordarum seu vocum denotatione moderna, per lineas et literas Alphabeti et Notas: deque Systemate",
                 canonical_id='III.Cap. IX',
                 order=10,
                 anchor='hm-liber-iii-cap_09-la',
@@ -1003,7 +1000,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_10',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_10',
-                heading='Caput X — De Tetrachordis & Usu Syllabarum Ut, Re, Mi, Fa, Sol, La',
+                heading="Caput X: De Tetrachordis et usu syllabarum, Ut, re, mi, fa, sol, la",
                 canonical_id='III.Cap. X',
                 order=11,
                 anchor='hm-liber-iii-cap_10-la',
@@ -1011,7 +1008,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_11',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_11',
-                heading='Caput XI — De Compositione Systematum Majorum & Corollaria Arithmetica',
+                heading="Caput XI: De Systematum compositione",
                 canonical_id='III.Cap. XI',
                 order=12,
                 anchor='hm-liber-iii-cap_11-la',
@@ -1019,7 +1016,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_12',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_12',
-                heading='Caput XII — De Consonantiis Adulterinis',
+                heading="Caput XII: De Consonantiis adulterinis",
                 canonical_id='III.Cap. XII',
                 order=13,
                 anchor='hm-liber-iii-cap_12-la',
@@ -1027,7 +1024,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_13',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_13',
-                heading='Caput XIII — Quid sit Cantus Naturaliter Concinnus & Aptus',
+                heading="Caput XIII: Quid sit Cantus naturaliter Concinnus et aptus",
                 canonical_id='III.Cap. XIII',
                 order=14,
                 anchor='hm-liber-iii-cap_13-la',
@@ -1035,7 +1032,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_14',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_14',
-                heading='Caput XIV — De Modis Melodiarum, Quas Tonos Vocant',
+                heading="Caput XIV: De Modis Melodiarum, quas Tonos vocant",
                 canonical_id='III.Cap. XIV',
                 order=15,
                 anchor='hm-liber-iii-cap_14-la',
@@ -1043,7 +1040,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_15',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_15',
-                heading='Caput XV — Qui Modi vel Toni, Quibus Serviant Affectibus',
+                heading="Caput XV: Qui Modi vel Toni, quibus serviant Affectibus",
                 canonical_id='III.Cap. XV',
                 order=16,
                 anchor='hm-liber-iii-cap_15-la',
@@ -1051,7 +1048,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iii/cap_16',
                 rel_docsrc='harmonices_mundi/liber_iii/cap_16',
-                heading='Caput XVI — De Rationibus Politicis & Tribus Medietatibus',
+                heading="Caput XVI: Quid sit Cantus per Harmoniam, seu figuratus",
                 canonical_id='III.Cap. XVI',
                 order=17,
                 anchor='hm-liber-iii-cap_16-la',
@@ -1059,7 +1056,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/praeambulum',
                 rel_docsrc='harmonices_mundi/liber_iv/praeambulum',
-                heading='Praeambulum & Ratio Ordinis',
+                heading="Praeambulum et Ratio Ordinis",
                 canonical_id='IV.Praeambulum',
                 order=1,
                 anchor='hm-liber-iv-praeambulum-la',
@@ -1067,7 +1064,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_01',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_01',
-                heading='Caput I — De Essentia Proportionum Harmonicarum tam Sensilium quam Intellectualium',
+                heading="Caput I: De essentia Proportionum harmonicarum tam sensilium, quam Intellectualium",
                 canonical_id='IV.Cap. I',
                 order=2,
                 anchor='hm-liber-iv-cap_01-la',
@@ -1075,7 +1072,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_02',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_02',
-                heading='Caput II — Quot Qualesque Sint Animae Facultates Secundum Harmonias',
+                heading="Caput II: Quot qualesque sint Animae facultates secundum Harmonias",
                 canonical_id='IV.Cap. II',
                 order=3,
                 anchor='hm-liber-iv-cap_02-la',
@@ -1083,7 +1080,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_03',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_03',
-                heading='Caput III — Quae Sint Genera Τῶν Ἡρμοσμένων',
+                heading="Caput III: Quae sint Genera τῶν ἡρμοσμένων, hoc est, rerum seu sensilium seu immateriatarum; in quibus expressae sunt Harmoniae, sive a Deo, sive ab homine, et quomodo?",
                 canonical_id='IV.Cap. III',
                 order=4,
                 anchor='hm-liber-iv-cap_03-la',
@@ -1091,7 +1088,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_04',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_04',
-                heading='Caput IV — Quid Discriminis sit inter Harmonias Quarto et Tertio Libro Consideratas',
+                heading="Caput IV: Quid discriminis sit inter Harmonias Quarto, et inter illas tertio libro consideratas",
                 canonical_id='IV.Cap. IV',
                 order=5,
                 anchor='hm-liber-iv-cap_04-la',
@@ -1099,7 +1096,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_05',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_05',
-                heading='Caput V — De Causis Efficacium Configurationum, Earumque Numero & Ordine Graduum',
+                heading="Caput V: De causis efficacium Configurationum; earumque Numero et ordine graduum",
                 canonical_id='IV.Cap. V',
                 order=6,
                 anchor='hm-liber-iv-cap_05-la',
@@ -1107,7 +1104,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_06',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_06',
-                heading='Caput VI — Quae sit Cognatio Aspectibus cum Consonantiis Musicis',
+                heading="Caput VI: Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero et causis ejus",
                 canonical_id='IV.Cap. VI',
                 order=7,
                 anchor='hm-liber-iv-cap_06-la',
@@ -1115,7 +1112,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_iv/cap_07',
                 rel_docsrc='harmonices_mundi/liber_iv/cap_07',
-                heading='Caput VII — Epilogus, de Natura Sublunari, Facultatibusque Animae Inferioribus',
+                heading="Caput VII: Epilogus, de Natura sublunari, facultatibusque Animae inferioribus, praesertim iis, quibus Astrologia nititur",
                 canonical_id='IV.Cap. VII',
                 order=8,
                 anchor='hm-liber-iv-cap_07-la',
@@ -1123,7 +1120,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/prooemium',
                 rel_docsrc='harmonices_mundi/liber_v/prooemium',
-                heading='Prooemium Libri V — Jacio en Aleam & Capita Libri Quinti',
+                heading="Prooemium",
                 canonical_id='V.Prooemium',
                 order=0,
                 anchor='hm-liber-v-prooemium-la',
@@ -1131,7 +1128,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_01',
                 rel_docsrc='harmonices_mundi/liber_v/cap_01',
-                heading='Caput I — De Quinque Figuris Solidis Regularibus',
+                heading="Caput I: De quinque Figuris solidis regularibus",
                 canonical_id='V.Cap. I',
                 order=1,
                 anchor='hm-liber-v-cap_01-la',
@@ -1139,7 +1136,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_02',
                 rel_docsrc='harmonices_mundi/liber_v/cap_02',
-                heading='Caput II — De Cognatione Proportionum Harmonicarum cum Quinque Figuris Regularibus',
+                heading="Caput II: De cognatione Proportionum Harmonicarum, cum quinque Figuris Regularibus",
                 canonical_id='V.Cap. II',
                 order=2,
                 anchor='hm-liber-v-cap_02-la',
@@ -1147,7 +1144,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_03_prop_08',
                 rel_docsrc='harmonices_mundi/liber_v/cap_03_prop_08',
-                heading='Caput III — Summa Doctrinae Astronomicae (incl. Propositio VIII — Lex Tertia)',
+                heading="Caput III: Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium",
                 canonical_id='V.Cap. III Prop. VIII',
                 order=3,
                 anchor='hm-cap_03_prop_08-la',
@@ -1156,7 +1153,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_04',
                 rel_docsrc='harmonices_mundi/liber_v/cap_04',
-                heading='Caput IV — In Quibusnam Rebus Motuum Extremorum Consonent Harmoniae',
+                heading="Caput IV: Quibus in rebus ad motus Planetarum pertinentibus, expressae sint a Creatore proportiones Harmonicae, et quomodo?",
                 canonical_id='V.Cap. IV',
                 order=4,
                 anchor='hm-cap_04-la',
@@ -1164,7 +1161,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_05',
                 rel_docsrc='harmonices_mundi/liber_v/cap_05',
-                heading='Caput V — Quod in Systemate Musico Claves & Tonorum Loca Motibus Expressa Sint',
+                heading="Caput V: In Proportionibus motuum Planetariorum apparentium (ex Sole veluti spectantibus) expressa esse Loca Systematis, seu Claves Scalae Musicae, et genera cantus, Duri et Mollis",
                 canonical_id='V.Cap. V',
                 order=5,
                 anchor='hm-cap_05-la',
@@ -1172,7 +1169,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_06',
                 rel_docsrc='harmonices_mundi/liber_v/cap_06',
-                heading='Caput VI — In Extremitatibus Motuum Planetariorum Expressos Esse Modos Seu Tonos Musicos',
+                heading="Caput VI: In Extremitatibus motuum Planetariorum expressos esse quodammodo Modos seu Tonos Musicos",
                 canonical_id='V.Cap. VI',
                 order=6,
                 anchor='hm-cap_04_09-la',
@@ -1181,7 +1178,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_07',
                 rel_docsrc='harmonices_mundi/liber_v/cap_07',
-                heading='Caput VII — De Harmoniis Universalibus Omnium Sex Planetarum',
+                heading="Caput VII: Harmonias universales omnium sex Planetarum, veluti communia Contrapuncta, quadriformia dari",
                 canonical_id='V.Cap. VII',
                 order=7,
                 anchor='hm-cap_07-la',
@@ -1189,7 +1186,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_08',
                 rel_docsrc='harmonices_mundi/liber_v/cap_08',
-                heading='Caput VIII — Quatuor Vocum Coelestium Officia in Cantu Sphaerarum',
+                heading="Caput VIII: Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?",
                 canonical_id='V.Cap. VIII',
                 order=8,
                 anchor='hm-cap_08-la',
@@ -1197,7 +1194,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_09',
                 rel_docsrc='harmonices_mundi/liber_v/cap_09',
-                heading='Caput IX — Ortus Eccentricitatum ex Procuratione Harmoniarum',
+                heading="Caput IX: Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus",
                 canonical_id='V.Cap. IX',
                 order=9,
                 anchor='hm-cap_09-la',
@@ -1205,7 +1202,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/cap_10',
                 rel_docsrc='harmonices_mundi/liber_v/cap_10',
-                heading='Caput X — Epilogus de Sole, Coniecturalis (Finis Operis)',
+                heading="Caput X: Epilogus de Sole, coniecturalis",
                 canonical_id='V.Cap. X',
                 order=10,
                 anchor='hm-liber-v-cap_10-la',
@@ -1213,7 +1210,7 @@ EDITIONS: dict[str, EditionSpec] = {
             UnitSpec(
                 unit_id='harmonices_mundi/liber_v/appendix',
                 rel_docsrc='harmonices_mundi/liber_v/appendix',
-                heading='Appendix ad Librum V Harmonicorum & Emendanda in Opere',
+                heading="Appendix ad Librum V Harmonicorum",
                 canonical_id='V.Appendix',
                 order=11,
                 anchor='hm-liber-v-appendix-la',
@@ -1367,24 +1364,37 @@ def _inject_extra_anchors(rst_text: str, primary_anchor: str, extra_anchors: tup
     return rst_text.replace(target, f"{prefix}\n{target}", 1)
 
 
+def _render_updated_notes(existing: str, provenance_rst: str) -> str:
+    """Return ``existing`` with the fenced archival provenance colophon replaced or appended."""
+    block = f"{PROVENANCE_BEGIN}\n\n{provenance_rst.rstrip()}\n\n{PROVENANCE_END}\n"
+    fenced_pattern = re.compile(
+        rf"{re.escape(PROVENANCE_BEGIN)}[\s\S]*?{re.escape(PROVENANCE_END)}\n?",
+        re.MULTILINE,
+    )
+    if fenced_pattern.search(existing):
+        return fenced_pattern.sub(block, existing, count=1)
+
+    # Handle legacy/unclosed BEGIN marker cleanly without duplicating the provenance block.
+    open_pattern = re.compile(
+        rf"{re.escape(PROVENANCE_BEGIN)}[\s\S]*\Z",
+        re.MULTILINE,
+    )
+    if open_pattern.search(existing):
+        return open_pattern.sub(block, existing, count=1)
+
+    return existing.rstrip() + "\n\n" + block
+
+
 def update_notes_provenance(
     notes_path: Path,
     provenance_rst: str,
 ) -> bool:
-    """Idempotently replace or append the GitHub Folio Audit Trail inside ``notes_path``."""
-    block = f"{PROVENANCE_BEGIN}\n\n{provenance_rst.rstrip()}\n\n{PROVENANCE_END}\n"
+    """Idempotently replace or append the archival provenance colophon inside ``notes_path``."""
     if not notes_path.is_file():
         return False
 
     existing = notes_path.read_text(encoding="utf-8")
-    pattern = re.compile(
-        rf"{re.escape(PROVENANCE_BEGIN)}[\s\S]*?{re.escape(PROVENANCE_END)}\n?",
-        re.MULTILINE,
-    )
-    if pattern.search(existing):
-        updated = pattern.sub(block, existing, count=1)
-    else:
-        updated = existing.rstrip() + "\n\n" + block
+    updated = _render_updated_notes(existing, provenance_rst)
 
     if updated != existing:
         notes_path.write_text(updated, encoding="utf-8")
@@ -1448,6 +1458,7 @@ def assemble_edition(
     grouped = collect_edition_folios(root, edition_slug)
 
     units_report: list[dict[str, Any]] = []
+    diffs: list[str] = []
 
     # Sync title-page ornament/graphics (e.g., 0023.g1.png) into edition root docsrc directory
     title_gfx_report: dict[str, list[str]] = {"copied": [], "missing_png": [], "missing_svg": []}
@@ -1500,7 +1511,7 @@ def assemble_edition(
         en_path = unit_dir / "index.rst"
         notes_path = unit_dir / "notes.rst"
 
-        provenance_rst = render_provenance_table(
+        provenance_rst = render_provenance_colophon(
             folios,
             repo_root=root,
             gh_org=GH_ORG,
@@ -1509,21 +1520,35 @@ def assemble_edition(
             unit_rel_docsrc=unit_spec.rel_docsrc,
         )
 
+        en_expected: str | None = None
+        if en_path.is_file():
+            en_orig = en_path.read_text(encoding="utf-8")
+            en_txt = strip_superseded_png_pictures(en_orig, folios)
+            en_txt = _ensure_archival_plate_class(en_txt, inverted_art_files)
+            en_expected = migrate_inline_folios_to_frontmatter(
+                en_txt,
+                edition_slug=spec.edition_slug,
+                explicit_folios=[f"{spec.edition_slug}:{f.folio_id}" for f in folios],
+            )
+            if not write and en_expected != en_orig:
+                diffs.append(en_path.relative_to(root).as_posix())
+
+        if not write:
+            existing_track = track_path.read_text(encoding="utf-8") if track_path.is_file() else ""
+            if existing_track != compiled_rst:
+                diffs.append(track_path.relative_to(root).as_posix())
+            if notes_path.is_file():
+                notes_orig = notes_path.read_text(encoding="utf-8")
+                if _render_updated_notes(notes_orig, provenance_rst) != notes_orig:
+                    diffs.append(notes_path.relative_to(root).as_posix())
+
         gfx_report: dict[str, list[str]] = {"copied": [], "missing_png": [], "missing_svg": []}
         notes_updated = False
         if write:
             unit_dir.mkdir(parents=True, exist_ok=True)
             track_path.write_text(compiled_rst, encoding="utf-8")
-            if en_path.is_file():
-                en_txt = en_path.read_text(encoding="utf-8")
-                en_txt = strip_superseded_png_pictures(en_txt, folios)
-                en_txt = _ensure_archival_plate_class(en_txt, inverted_art_files)
-                en_txt = migrate_inline_folios_to_frontmatter(
-                    en_txt,
-                    edition_slug=spec.edition_slug,
-                    explicit_folios=[f"{spec.edition_slug}:{f.folio_id}" for f in folios],
-                )
-                en_path.write_text(en_txt, encoding="utf-8")
+            if en_expected is not None:
+                en_path.write_text(en_expected, encoding="utf-8")
             gfx_report = sync_unit_graphics(
                 folios,
                 unit_dir,
@@ -1542,20 +1567,26 @@ def assemble_edition(
             }
         )
 
-    if write:
-        title_la = docsrc_edition_dir / "title-la.rst"
-        if title_la.is_file():
-            t_txt = title_la.read_text(encoding="utf-8")
-            if ".. folio::" in t_txt:
-                t_migrated = migrate_inline_folios_to_frontmatter(
-                    t_txt,
-                    edition_slug=spec.edition_slug,
-                )
+    title_la = docsrc_edition_dir / "title-la.rst"
+    if title_la.is_file():
+        t_txt = title_la.read_text(encoding="utf-8")
+        if ".. folio::" in t_txt:
+            t_migrated = migrate_inline_folios_to_frontmatter(
+                t_txt,
+                edition_slug=spec.edition_slug,
+            )
+            if write:
                 title_la.write_text(t_migrated, encoding="utf-8")
+            elif t_migrated != t_txt:
+                diffs.append(title_la.relative_to(root).as_posix())
 
+    audit_ok = bool(audit.get("ok"))
     return {
         "edition": edition_slug,
         "audit": audit,
+        "audit_ok": audit_ok,
+        "diffs": diffs,
+        "ok": audit_ok and not diffs,
         "title_graphics": title_gfx_report,
         "units": units_report,
     }
@@ -1606,14 +1637,14 @@ def main(argv: list[str] | None = None) -> int:
         print(
             f"[{mode}] {result['edition']}: "
             f"{audit['content_folios']}/{audit['total_scans']} content folios, "
-            f"graphics={audit['total_graphics']}, audit_ok={audit['ok']}"
+            f"graphics={audit['total_graphics']}, audit_ok={audit['ok']}, diffs={len(result['diffs'])}"
         )
         for u in result["units"]:
             fids = ",".join(u["folio_ids"])
             copied = len(u["graphics"]["copied"])
             print(f"  - {u['unit_id']} ({fids}) -> {u['track_path']} [synced {copied} graphic files]")
 
-    return 0 if result["audit"]["ok"] else 1
+    return 0 if result["ok"] else 1
 
 
 if __name__ == "__main__":

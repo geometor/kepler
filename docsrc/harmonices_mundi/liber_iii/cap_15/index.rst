@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_15-en:
 .. _hm-liber-iii-cap_15:
 
-Chapter XV: Which Modes Serve Which Emotional Affects
-=====================================================
+Chapter XV: Which Modes or Tones Serve Which Affects
+====================================================
 
 **Chapter XV.**
 

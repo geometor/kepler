@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_01-en:
 .. _hm-liber-iii-cap_01:
 
-Chapter I: Origin of Consonances from Constructible Polygons
-============================================================
+Chapter I: On the Causes of Consonances
+=======================================
 
 **Chapter I.**
 

@@ -35,14 +35,14 @@ Conspectus Totius Operis
 Epistola Dedicatoria
 ~~~~~~~~~~~~~~~~~~~~
 
-* Dedicatio ad Regem Iacobum I (1619): :doc:`Latin <dedicatio/la>` · :doc:`English <dedicatio/index>` · :doc:`Summary <dedicatio/summary>` · :doc:`Notes <dedicatio/notes>`
+* Epistola Dedicatoria: Ad Serenissimum et Potentissimum Principem D. Iacobum: :doc:`Latin <dedicatio/la>` · :doc:`English <dedicatio/index>` · :doc:`Summary <dedicatio/summary>` · :doc:`Notes <dedicatio/notes>`
 
 Liber I: De Ortu Figurarum Regularium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * Prooemium: :doc:`Latin <liber_i/prooemium/la>` · :doc:`English <liber_i/prooemium/index>`
 * Definitiones I–XXVI & Propositiones IV–XLIV: :doc:`Def. I <liber_i/def_01/la>` · :doc:`Def. VIII <liber_i/def_08/la>` · :doc:`Def. XXVI <liber_i/def_26/la>` · :doc:`Prop. XXIX <liber_i/prop_29/la>` · :doc:`Prop. XLII <liber_i/prop_42/la>`
-* Propositiones XLV–L (Finis Libri I): :doc:`Prop. XLV <liber_i/prop_45/la>` · :doc:`Prop. XLVI <liber_i/prop_46/la>` · :doc:`Prop. XLVII <liber_i/prop_47/la>` · :doc:`Prop. L <liber_i/comparatio_50/la>`
+* Propositiones XLV–XLIX & L. Comparatio Figurarum: :doc:`Prop. XLV <liber_i/prop_45/la>` · :doc:`Prop. XLVI <liber_i/prop_46/la>` · :doc:`Prop. XLVII <liber_i/prop_47/la>` · :doc:`L. Comparatio Figurarum <liber_i/comparatio_50/la>`
 
 Liber II: De Congruentia Figurarum
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

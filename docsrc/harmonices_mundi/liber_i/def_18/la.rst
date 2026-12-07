@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_18-la:
 
-Definitio XVIII — Sextus Gradus
-===============================
+Definitio XVIII
+===============
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _mc-cap_19-en:
 .. _mc-cap_19:
 
-Chapter XIX: On the Remaining Discrepancy of Each Planet Individually
-=====================================================================
+Chapter XIX: On the Remaining Discrepancy of Each Planet in Particular
+======================================================================
 
 *On the remaining discrepancy of each planet individually.*
 

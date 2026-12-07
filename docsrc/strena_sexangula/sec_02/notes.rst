@@ -6,8 +6,8 @@
 
 .. _strena-sec_02-notes:
 
-Honeycombs & Rhombic Polyhedra: Notes & Provenance
-==================================================
+Part II: Notes & Provenance
+===========================
 
 The Maraldi Angle of the Honeycomb Rhombus
 ------------------------------------------
@@ -29,32 +29,8 @@ Transcription & Provenance
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0028``
-     - 6
-     - A3v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0028.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0028.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0028.notes.rst>`_
-   * - ``0029``
-     - 7
-     - A4r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0029.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0029.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0029.notes.rst>`_
-   * - ``0030``
-     - 8
-     - A4v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0030.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `strena_sexangula/sec_02 <https://github.com/geometor/kepler/blob/main/docsrc/strena_sexangula/sec_02>`_.
+   **Archival Provenance:** Folios ``0028``–``0030`` (pp. 6–8) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/strena_sexangula/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/strena_sexangula/sec_02>`_.
 
 .. END FOLIO PROVENANCE

@@ -7,8 +7,8 @@
 
 .. _mc-cap_08-la:
 
-Caput VIII — Quòd Octaedron Sit Intra Venerem et Mercurium
-==========================================================
+Caput VIII: Quod Octaedron sit intra Venerem et Mercurium
+=========================================================
 
 .. rst-class:: latin-source
 

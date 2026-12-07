@@ -25,36 +25,8 @@ Transcription & Provenance
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0089``
-     - 77
-     - K4r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/mysterium_cosmographicum/folios/0089.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0089.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0089.notes.rst>`_
-   * - ``0090``
-     - 78
-     - K4v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/mysterium_cosmographicum/folios/0090.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0090.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0090.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0090.json>`_
-   * - ``0091``
-     - 79
-     - L1r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/mysterium_cosmographicum/folios/0091.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0091.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0091.notes.rst>`_
-   * - ``0092``
-     - 80
-     - L1v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/mysterium_cosmographicum/folios/0092.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0092.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0092.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `mysterium_cosmographicum/cap_22 <https://github.com/geometor/kepler/blob/main/docsrc/mysterium_cosmographicum/cap_22>`_.
+   **Archival Provenance:** Folios ``0089``–``0092`` (pp. 77–80) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/mysterium_cosmographicum/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/mysterium_cosmographicum/cap_22>`_.
 
 .. END FOLIO PROVENANCE

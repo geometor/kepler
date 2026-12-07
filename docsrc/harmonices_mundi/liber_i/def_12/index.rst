@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_12-en:
 .. _hm-liber-i-def_12:
 
-Definition XII: First Degree of Knowledge
-=========================================
+Definition XII
+==============
 
 **The degrees of knowledge are diverse**, some remote, others near. The **first and nearest degree** is when I can know and demonstrate some line to be equal to the diameter, or a plane—though formed otherwise—to be equal to the square of the diameter.
 

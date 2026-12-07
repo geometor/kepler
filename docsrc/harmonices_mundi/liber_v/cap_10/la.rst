@@ -7,8 +7,8 @@
 
 .. _hm-liber-v-cap_10-la:
 
-Caput X — Epilogus de Sole, Coniecturalis (Finis Operis)
-========================================================
+Caput X: Epilogus de Sole, coniecturalis
+========================================
 
 .. rst-class:: latin-source
 

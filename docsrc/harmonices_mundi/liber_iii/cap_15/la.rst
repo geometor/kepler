@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_15-la:
 
-Caput XV — Qui Modi vel Toni, Quibus Serviant Affectibus
-========================================================
+Caput XV: Qui Modi vel Toni, quibus serviant Affectibus
+=======================================================
 
 .. rst-class:: latin-source
 

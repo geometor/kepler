@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_38-en:
 .. _hm-liber-i-prop_38:
 
-Proposition XXXVIII: The Equilateral Triangle and Regular Hexagon
-=================================================================
+Proposition XXXVIII
+===================
 
 **The sides of a Triangle and of a Hexagon have a geometric construction from the angles of the figures; and when inscribed in a circle they are knowable—the former in the third degree, the latter in the second degree—while the planes, or areas, of the figures are Mesae, standing in double proportion to one another.**
 

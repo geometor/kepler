@@ -7,7 +7,7 @@
 
 .. _hm-liber-iv-cap_05-la:
 
-Caput V — De Causis Efficacium Configurationum, Earumque Numero & Ordine Graduum
+Caput V: De causis efficacium Configurationum; earumque Numero et ordine graduum
 ================================================================================
 
 .. rst-class:: latin-source

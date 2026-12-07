@@ -52,7 +52,7 @@ from geometor.kepler.strena_packing import (
     verify_kepler_sphere_packing,
 )
 
-__version__ = "0.3.4"
+__version__ = "0.3.5"
 
 __all__ = [
     "__version__",

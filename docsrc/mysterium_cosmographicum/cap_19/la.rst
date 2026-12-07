@@ -7,8 +7,8 @@
 
 .. _mc-cap_19-la:
 
-Caput XIX — De Singulorum in Specie Planetarum Residua Discordia
-================================================================
+Caput XIX: De singulorum in specie Planetarum residua discordia
+===============================================================
 
 .. rst-class:: latin-source
 

@@ -9,8 +9,8 @@
 .. _hm-liber-i-prop_42-en:
 .. _hm-liber-i-prop_42:
 
-Proposition XLII: The Regular Pentagon and Star Pentagram
-=========================================================
+Proposition XLII
+================
 
 **The sides of a Pentagon and of the Pentagonal Star—that is, the chord subtending two fifth parts of the Circle—possess a Geometric construction from their angles, and are knowable: singly in the eighth degree, and jointly in both the sixth and the fourth degree of knowledge.**
 

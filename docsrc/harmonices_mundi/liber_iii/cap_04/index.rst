@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_04-en:
 .. _hm-liber-iii-cap_04:
 
-Chapter IV: Origin and Naming of Melodic (Concinnous) Intervals
-===============================================================
+Chapter IV: On the Origin of the Concinnous Intervals Which Are Smaller Than Consonances
+========================================================================================
 
 **Chapter IV.**
 

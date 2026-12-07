@@ -10,8 +10,8 @@
 .. _hm-liber-ii-prop_26-en:
 .. _hm-liber-ii-prop_26:
 
-Proposition XXVI: The Two Regular Star Polyhedra and Two Semisolid Star Congruences
-===================================================================================
+Proposition XXVI
+================
 
 **Proposition XXVI.**
 

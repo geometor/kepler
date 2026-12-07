@@ -6,8 +6,10 @@
 
 .. _strena-sec_04-summary:
 
-Pentamerous Blossoms & the Six-Cornered Snowflake: Summary
-==========================================================
+Part IV: Summary
+================
+
+.. rubric:: Pentamerous Blossoms & the Six-Cornered Snowflake
 
 Botanical Pentamery & Fibonacci Convergence to :math:`\phi`
 -----------------------------------------------------------

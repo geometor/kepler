@@ -9,4 +9,6 @@
 Proposition XXI: Summary
 ========================
 
+.. rubric:: Closure of Length-Commensurable Pairs
+
 Proves closure of each Euclidean radical class under rational scaling/addition of length-commensurable magnitudes, eliminating redundant cases from the classification.

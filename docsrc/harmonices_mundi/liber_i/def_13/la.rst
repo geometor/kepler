@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_13-la:
 
-Definitio XIII — Secundus Gradus (Effabilis Longitudine, ῥητὴ μήκει)
-====================================================================
+Definitio XIII
+==============
 
 .. rst-class:: latin-source
 

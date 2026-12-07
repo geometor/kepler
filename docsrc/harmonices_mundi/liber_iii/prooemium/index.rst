@@ -8,8 +8,8 @@
 .. _hm-liber-iii-prooemium-en:
 .. _hm-liber-iii-prooemium:
 
-Prooemium: Geometric Causes of Harmonic Proportions
-===================================================
+Preface: On the Origin of Harmonic Proportions, and on the Nature and Differences of Things Pertaining to Song
+==============================================================================================================
 
 *On the origin of harmonic proportions, and on the nature and differences of things pertaining to song.*
 

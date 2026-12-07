@@ -7,8 +7,8 @@
 
 .. _strena-sec_04-la:
 
-Sectio IV: De Floribus Quinquefoliis & Nive Sexangula
-=====================================================
+Pars IV
+=======
 
 .. rst-class:: latin-source
 

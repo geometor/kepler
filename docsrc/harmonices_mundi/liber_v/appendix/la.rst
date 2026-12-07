@@ -7,8 +7,8 @@
 
 .. _hm-liber-v-appendix-la:
 
-Appendix ad Librum V Harmonicorum & Emendanda in Opere
-======================================================
+Appendix ad Librum V Harmonicorum
+=================================
 
 .. rst-class:: latin-source
 

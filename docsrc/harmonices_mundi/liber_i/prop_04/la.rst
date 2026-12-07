@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_04-la:
 
-Propositio IV — Inscriptio in Unum Circulum
-===========================================
+Propositio IV
+=============
 
 .. rst-class:: latin-source
 

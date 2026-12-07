@@ -9,8 +9,8 @@
 .. _hm-cap_03_prop_08-en:
 .. _hm-cap_03_prop_08:
 
-Chapter III: Summary of Astronomical Doctrine & The Harmonic Third Law (Prop. VIII)
-===================================================================================
+Chapter III: Summary of Astronomical Doctrine Necessary for the Contemplation of the Celestial Harmonies
+========================================================================================================
 
 At the outset let readers know this: the ancient astronomical Hypotheses of :person:`Ptolemy <ptolemy>`, as expounded in the *Theoricae* of Peurbach and other writers of Epitomes, must be altogether removed from this consideration and cast out of the mind; for they deliver neither the true arrangement of the Bodies of the world nor the true governance of their Motions.
 

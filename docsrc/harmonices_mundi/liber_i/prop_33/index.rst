@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_33-en:
 .. _hm-liber-i-prop_33:
 
-Proposition XXXIII: Interior Angle Formula of a Regular Polygon
-===============================================================
+Proposition XXXIII
+==================
 
 **If from double the number of angles of a Figure you subtract four, you will form the Numerator of the parts of a right angle which the angle of the figure equals; while the Denominator of the parts is the number of Angles itself.**
 

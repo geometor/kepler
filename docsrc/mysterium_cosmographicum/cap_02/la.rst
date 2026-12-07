@@ -7,8 +7,8 @@
 
 .. _mc-cap_02-la:
 
-Caput II — Primaria Demonstrationis Delineatio
-==============================================
+Caput II: Primaria demonstrationis delineatio
+=============================================
 
 .. rst-class:: latin-source
 

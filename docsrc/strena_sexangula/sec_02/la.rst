@@ -7,8 +7,8 @@
 
 .. _strena-sec_02-la:
 
-Sectio II: De Apum Alveolis & Inventione Duorum Corporum Rhombicorum
-====================================================================
+Pars II
+=======
 
 .. rst-class:: latin-source
 

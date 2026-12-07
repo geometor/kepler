@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_39-la:
 
-Propositio XXXIX — De Dodecagono & Stella Dodecagonica
-======================================================
+Propositio XXXIX
+================
 
 .. rst-class:: latin-source
 

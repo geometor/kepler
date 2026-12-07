@@ -8,8 +8,8 @@
 .. _hm-dedicatio-en:
 .. _hm-dedicatio:
 
-Epistle Dedicatory to King James I of Great Britain (1619)
-==========================================================
+Epistle Dedicatory: To the Most Serene and Mighty Prince James, King of Great Britain
+=====================================================================================
 
 To the Most Serene and Most Mighty Prince and Lord, Lord JAMES, King of Great Britain, France, and Ireland, Defender of the Faith, &c., *my Most Clement Lord.*
 

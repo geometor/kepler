@@ -7,8 +7,8 @@
 
 .. _mc-cap_03-la:
 
-Caput III — Quod Haec Quinque Corpora in Duos Ordines Distinguantur
-===================================================================
+Caput III: Quod haec quinque corpora in duos ordines distinguantur; et quod terra recte locata sit
+==================================================================================================
 
 .. rst-class:: latin-source
 

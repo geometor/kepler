@@ -6,8 +6,8 @@
 
 .. _strena-sec_03-notes:
 
-Sphere Close-Packing: Notes & Provenance
-========================================
+Part III: Notes & Provenance
+============================
 
 Equivalence of Kepler's Square-Pyramidal and Hexagonal Packings
 ---------------------------------------------------------------
@@ -28,32 +28,8 @@ Transcription & Provenance
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0031``
-     - 9
-     - B1r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0031.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0031.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0031.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0031.json>`_
-   * - ``0032``
-     - 10
-     - B1v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0032.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0032.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0032.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0032.json>`_
-   * - ``0033``
-     - 11
-     - B2r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0033.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0033.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0033.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `strena_sexangula/sec_03 <https://github.com/geometor/kepler/blob/main/docsrc/strena_sexangula/sec_03>`_.
+   **Archival Provenance:** Folios ``0031``–``0033`` (pp. 9–11) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/strena_sexangula/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/strena_sexangula/sec_03>`_.
 
 .. END FOLIO PROVENANCE

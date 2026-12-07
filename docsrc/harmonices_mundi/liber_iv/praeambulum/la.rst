@@ -7,8 +7,8 @@
 
 .. _hm-liber-iv-praeambulum-la:
 
-Praeambulum & Ratio Ordinis
-===========================
+Praeambulum et Ratio Ordinis
+============================
 
 .. rst-class:: latin-source
 

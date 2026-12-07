@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_23-en:
 .. _hm-liber-i-prop_23:
 
-Proposition XXIII: Exclusion of Unqualified Incommensurables
-============================================================
+Proposition XXIII
+=================
 
 **There remain, therefore, lines utterly incommensurable with one another. Yet among these, certain pairs cannot produce the required effects; such are two Mesae, and likewise one MESE with one Expressible.**
 

@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_02-en:
 .. _hm-liber-i-def_02:
 
-Definition II: Primary vs. Augmented (Star) Figures
-===================================================
+Definition II
+=============
 
 Of these, some are **primary and radical**, which do not go beyond their own bounds, to which the definition just laid down properly belongs; others are **augmented**, which go as it were beyond their own sides, when non-adjacent sides of some radical figure are continued to their intersection: these are called **Stars**.
 

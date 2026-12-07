@@ -7,8 +7,8 @@
 
 .. _mc-cap_05-la:
 
-Caput V — Quòd Cubus Primum Corporum, et Inter Altissimos Planetas
-==================================================================
+Caput V: Quod cubus primum corporum, et inter altissimos planetas
+=================================================================
 
 .. rst-class:: latin-source
 

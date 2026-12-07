@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_14-la:
 
-Propositio XIV — Angulorum Planorum Non Pauciores Quam Terni in Plano Congruunt
-===============================================================================
+Propositio XIV
+==============
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _unit-1-mysterium-cosmographicum-la:
 .. _mc-praefatio-la:
 
-Praefatio ad Lectorem (De Inventione Graecensi, 19 Julii 1595)
-==============================================================
+Praefatio ad Lectorem
+=====================
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_16-la:
 
-Propositio XVI — Summa Angulorum in Plano 4 Recti, in Solido Minor
-==================================================================
+Propositio XVI
+==============
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-cap_07-la:
 
-Caput VII — De Harmoniis Universalibus Omnium Sex Planetarum
-============================================================
+Caput VII: Harmonias universales omnium sex Planetarum, veluti communia Contrapuncta, quadriformia dari
+=======================================================================================================
 
 .. rst-class:: latin-source
 

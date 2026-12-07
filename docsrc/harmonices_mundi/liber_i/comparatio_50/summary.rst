@@ -6,8 +6,8 @@
 
 .. _hm-liber-i-comparatio_50-summary:
 
-Proposition L: Summary
-======================
+L. Comparison of Figures: Summary
+=================================
 
 Final Hierarchy of Knowable Polygons by Side and Area
 -----------------------------------------------------

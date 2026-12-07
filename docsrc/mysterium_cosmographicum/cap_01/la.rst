@@ -7,8 +7,8 @@
 
 .. _mc-cap_01-la:
 
-Caput I — Quibus Rationibus Copernici Hypotheses Fiant Consentaneae
-===================================================================
+Caput I: Quibus rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici
+=======================================================================================================
 
 .. rst-class:: latin-source
 

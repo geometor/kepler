@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_27-la:
 
-Propositio XXVII: Duo Corpora ex Rhombis
-========================================
+Propositio XXVII
+================
 
 .. rst-class:: latin-source
 

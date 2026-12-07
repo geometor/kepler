@@ -7,8 +7,8 @@
 
 .. _mc-cap_15-la:
 
-Caput XV: Correctio distantiarum, et diversitas prosthaphaereseon
-=================================================================
+Caput XV: Correctio distantiarum et diversitas prosthaphaereseon
+================================================================
 
 .. rst-class:: latin-source
 

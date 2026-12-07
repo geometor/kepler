@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_28-la:
 
-Propositio XXVIII: Tredecim Corpora Archimedea
-==============================================
+Propositio XXVIII
+=================
 
 .. rst-class:: latin-source
 

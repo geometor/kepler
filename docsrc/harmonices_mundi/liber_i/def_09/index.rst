@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_09-en:
 .. _hm-liber-i-def_09:
 
-Definition IX: Demonstration (Porima)
-=====================================
+Definition IX
+=============
 
 **Demonstration** is the deduction from the Diameter, through possible intermediate steps, of a quantity either to be described or to be known; in Greek it is called Πόριμα (*Porima*).
 

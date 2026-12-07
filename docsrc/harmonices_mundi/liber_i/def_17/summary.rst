@@ -9,4 +9,6 @@
 Definition XVII: Summary
 ========================
 
+.. rubric:: Fifth Degree of Knowledge
+
 In Degree V, symmetric invariants :math:`x^2 + y^2` and :math:`xy` both lie in :math:`\mathbb{Q} \cdot D^2`, allowing nested radical sides :math:`(x \pm y)` to reduce cleanly to Binomials and Apotomes.

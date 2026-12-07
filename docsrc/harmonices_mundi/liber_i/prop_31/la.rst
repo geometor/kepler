@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_31-la:
 
-Propositio XXXI — Classes ex Duorum Primorum Multiplicibus
-==========================================================
+Propositio XXXI
+===============
 
 .. rst-class:: latin-source
 

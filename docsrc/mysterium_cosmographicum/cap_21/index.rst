@@ -8,8 +8,8 @@
 .. _mc-cap_21-en:
 .. _mc-cap_21:
 
-Chapter XXI: Reconciling the Motive Soul with the Five Solids
-=============================================================
+Chapter XXI: What Is to Be Inferred from the Defect
+===================================================
 
 *What is to be gathered from the defect.*
 

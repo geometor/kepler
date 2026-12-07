@@ -9,8 +9,8 @@
 .. _mc-cap_17-en:
 .. _mc-cap_17:
 
-Chapter XVII: Mercury's Inscribed Square in the Octahedron
-==========================================================
+Chapter XVII: Another Admonition Concerning Mercury
+===================================================
 
 *Another warning concerning Mercury.*
 

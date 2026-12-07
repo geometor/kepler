@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_22-en:
 .. _hm-liber-i-def_22:
 
-Definition XXII: Binomial, Apotome, Bimedial, and Medial Apotome
-================================================================
+Definition XXII
+===============
 
 Passing over those lines which are commensurable in length, let us proceed to those which are commensurable in power only. Therefore if two such Expressible lines be composed, there arises a :term:`Binomial <binominis-apotome>` (*Binominis*); if subtracted, from the remainder arises an *Apotome*: of each there are six subordinate species, in :ref:`Propositions 48 <euclid:x.48>` and :ref:`85 of the tenth book <euclid:x.85>`.
 

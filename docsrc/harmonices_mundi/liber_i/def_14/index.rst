@@ -8,7 +8,7 @@
 .. _hm-liber-i-def_14-en:
 .. _hm-liber-i-def_14:
 
-Definition XIV: Third Degree (Expressible in Power Only)
-========================================================
+Definition XIV
+==============
 
 The **Third Degree** is this: when a line is Inexpressible in length, while its square is Expressible and belongs to the second degree. It is called ῥητὴ δυνάμει, **Expressible in power** (:term:`effabilis potentiâ tantùm <effabilis-potentia>`).

@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_08-la:
 .. _hm-liber-i-def_01_25-la:
 
-Definitio VIII — Quid sit Scibile (γνώριμον)
-============================================
+Definitio VIII
+==============
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _hm-liber-ii-consectarium_29-en:
 .. _hm-liber-ii-consectarium_29:
 
-Corollary XXIX: The Twelve Congruent Figures and Their Six Degrees
-==================================================================
+Corollary XXIX
+==============
 
 **Corollary XXIX.**
 

@@ -9,4 +9,6 @@
 Definition X: Summary
 =====================
 
+.. rubric:: Proper Demonstration
+
 Explains why regular :math:`2^k \cdot 3`, :math:`2^k \cdot 4`, and :math:`2^k \cdot 5`-gons are *properly* demonstrable directly from their central-angle geometry without borrowing foreign figures.

@@ -8,8 +8,8 @@
 .. _unit-4-harmonices-liber-ii-la:
 .. _hm-liber-ii-def-la:
 
-Prooemium et Definitiones — De Congruentia Figurarum Harmonicarum
-=================================================================
+Prooemium et Definitiones I–XIII
+================================
 
 .. rst-class:: latin-source
 

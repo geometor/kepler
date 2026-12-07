@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_36-en:
 .. _hm-liber-i-prop_36:
 
-Proposition XXXVI: The Regular Octagon and Star Octagram
-========================================================
+Proposition XXXVI
+=================
 
 **The side of an Octagon has a Geometric construction from its Angles, and no less also the side of the Octagonal star—that is, the chord subtending three eighth parts of the circle; taken singly they stand in the eighth degree of knowledge, the former being an Elasson and the latter a Mizon; taken together, however, they stand in the sixth degree and in a certain singular proportion.**
 

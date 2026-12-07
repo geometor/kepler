@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_37-la:
 
-Propositio XXXVII — De Hekkaedecagono & Figuris Duplicatis
-==========================================================
+Propositio XXXVII
+=================
 
 .. rst-class:: latin-source
 

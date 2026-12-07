@@ -6,7 +6,7 @@
 
 .. _hm-liber-iv-praeambulum-summary:
 
-Praeambulum: Summary
-====================
+Preamble: Summary
+=================
 
 Kepler introduces Book IV (*Metaphysicus, Psychologicus & Astrologicus*), explaining why he inverted the cosmological plan—treating human music in Book III before sublunary Nature in Book IV and the Creation in Book V—and why a metaphysical inquiry into the essence of harmony must precede any account of planetary rays, lest readers expect audible Pythagorean music of the spheres.

@@ -8,8 +8,8 @@
 .. _mc-cap_06-en:
 .. _mc-cap_06:
 
-Chapter VI: The Tetrahedron Between Jupiter and Mars
-====================================================
+Chapter VI: That the Pyramid Lies Between Jupiter and Mars
+==========================================================
 
 Now no one will greatly wonder why the Pyramid follows the Cube, since (1) it dares almost to contend with the Cube for primacy. (2) Moreover, either the pyramids themselves or analogous irregular ones serve for the composition of the remaining bodies. For 20 pyramids, slightly shorter than tetrahedral ones, compose the Icosahedron; 8 still shorter ones, the Octahedron. And although the Dodecahedron consists of a hidden square, it too must necessarily be resolved into pyramids. (3) Nor is this to be despised, that a Tetrahedron can be resolved into four complete pyramids and one Octahedron of sides smaller by half. (4) Just as in planes all polygons are resolved into triangles, so for the sake of measurement the remaining solids are resolved into pyramids, which we then measure by cubes, as we measure triangles by squares. Thus it is the measure of the rest, and is most easily measurable of all by the cube. (5) Hence most of its lines, like those of the cube, so readily receive their quantity from the ratio of the diagonal—yet not otherwise than in square numbers. (6) Moreover, the regularity of a pyramid depends upon its sides alone, whereas that of a cube depends also upon its angles. And thus among equilateral pyramids there is no more than one kind, whereas in a hexahedron, even with equal sides, there is an infinite variety of angles. On which account, if there were no other reasons, I leave in doubt whether it ought to be preferred to the cube or placed after it.
 

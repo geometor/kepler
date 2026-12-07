@@ -9,4 +9,6 @@
 Axiom XXII: Summary
 ===================
 
+.. rubric:: Two Plane Angles Not Greater Than a Third
+
 Translates :ref:`Euclid's trihedral triangle inequality (XI.20) <euclid:xi.20>` into Book II's solid-congruence sieve.

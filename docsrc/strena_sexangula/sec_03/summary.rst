@@ -6,8 +6,10 @@
 
 .. _strena-sec_03-summary:
 
-Sphere Close-Packing: Summary
-=============================
+Part III: Summary
+=================
+
+.. rubric:: Pomegranate Seeds & Sphere Close-Packing
 
 The Kepler Sphere-Packing Conjecture
 ------------------------------------

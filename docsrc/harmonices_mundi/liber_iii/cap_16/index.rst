@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_16-en:
 .. _hm-liber-iii-cap_16:
 
-Chapter XVI: On Political Proportions and the Three Means
-=========================================================
+Chapter XVI: What Song Through Harmony, or Figured Song, Is
+===========================================================
 
 **CHAPTER XVI.**
 

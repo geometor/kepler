@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_10-la:
 
-Definitio X — Propria Demonstratio
-==================================
+Definitio X
+===========
 
 .. rst-class:: latin-source
 

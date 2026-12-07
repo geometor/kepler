@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_44-la:
 
-Propositio XLIV — De Pentekaedecagono & Figuris Heterogeneis
-============================================================
+Propositio XLIV
+===============
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_26-la:
 
-Propositio XXVI: Duo Corpora Regularia Stellata
-===============================================
+Propositio XXVI
+===============
 
 .. rst-class:: latin-source
 

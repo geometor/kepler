@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_17-en:
 .. _hm-liber-ii-prop_17:
 
-Proposition XVII: Odd-Sided Figures with Two Neighboring Species
-================================================================
+Proposition XVII
+================
 
 **Proposition XVII.**
 

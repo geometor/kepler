@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_19-la:
 
-Definitio XIX — Septimus Gradus
-===============================
+Definitio XIX
+=============
 
 .. rst-class:: latin-source
 

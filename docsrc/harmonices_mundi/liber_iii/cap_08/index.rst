@@ -10,8 +10,8 @@
 .. _hm-liber-iii-cap_08-en:
 .. _hm-liber-iii-cap_08:
 
-Chapter VIII: Thirteen Minimum Steps of the Chromatic-Enharmonic Octave
-=======================================================================
+Chapter VIII: On the Number and Order of the Smallest Intervals of One Diapason
+===============================================================================
 
 **Chapter VIII.**
 

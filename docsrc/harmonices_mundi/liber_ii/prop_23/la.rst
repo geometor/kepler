@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-prop_23-la:
 
-Propositio XXIII — Duo Anguli Imparilaterae Cum Tertio
-======================================================
+Propositio XXIII
+================
 
 .. rst-class:: latin-source
 

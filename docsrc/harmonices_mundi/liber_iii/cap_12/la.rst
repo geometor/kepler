@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_12-la:
 
-Caput XII — De Consonantiis Adulterinis
-=======================================
+Caput XII: De Consonantiis adulterinis
+======================================
 
 .. rst-class:: latin-source
 

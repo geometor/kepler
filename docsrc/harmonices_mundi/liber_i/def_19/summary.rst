@@ -9,4 +9,6 @@
 Definition XIX: Summary
 =======================
 
+.. rubric:: Seventh Degree of Knowledge
+
 Completes the four fundamental Euclidean quadratic pairings before their composition and subtraction in Degree VIII.

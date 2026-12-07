@@ -9,8 +9,8 @@
 .. _mc-cap_01-en:
 .. _mc-cap_01:
 
-Chapter I: By What Reasons the Hypotheses of Copernicus Are Rendered Agreeable
-==============================================================================
+Chapter I: By What Reasons the Hypotheses of Copernicus Are Rendered Agreeable, and an Explanation of the Hypotheses of Copernicus
+==================================================================================================================================
 
 *By what reasons the hypotheses of Copernicus are rendered agreeable; and an explanation of the hypotheses of Copernicus.*
 

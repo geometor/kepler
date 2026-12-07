@@ -10,8 +10,8 @@
 .. _hm-liber-iii-cap_11-en:
 .. _hm-liber-iii-cap_11:
 
-Chapter XI: Composition of Greater Systems & Mechanical Monochord Corollaries
-=============================================================================
+Chapter XI: On the Composition of Systems
+=========================================
 
 **Chapter XI.**
 

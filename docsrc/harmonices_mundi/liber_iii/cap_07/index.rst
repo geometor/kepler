@@ -10,8 +10,8 @@
 .. _hm-liber-iii-cap_07-en:
 .. _hm-liber-iii-cap_07:
 
-Chapter VII: Proportions of the Eight Diatonic Notes of an Octave
-=================================================================
+Chapter VII: On the Complete Section of One Octave in Both Genera of Song, and on the Natural Order of All Concinnous Intervals
+===============================================================================================================================
 
 **Chapter VII.**
 

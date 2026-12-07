@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_35-en:
 .. _hm-liber-i-prop_35:
 
-Proposition XXXV: The Square (Tetragon)
-=======================================
+Proposition XXXV
+================
 
 **The side of a Tetragon has a Geometric construction from its angles outside the circle; and if it be inscribed in a circle, the side itself stands in the third degree of knowledge, and its square in the second, as does also the area of the figure.**
 

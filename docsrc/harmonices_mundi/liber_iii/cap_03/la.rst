@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_03-la:
 
-Caput III — De Medietatibus Harmonicis & Trinitate Concordantium Sonorum
-========================================================================
+Caput III: De medietatibus Harmonicis, et Trinitate concordantium sonorum
+=========================================================================
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_17-la:
 
-Definitio XVII — Quintus Gradus
-===============================
+Definitio XVII
+==============
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _mc-dedicatoria-en:
 .. _mc-dedicatoria:
 
-Epistle Dedicatory to the Illustrious Estates of Styria (1596)
-==============================================================
+Epistle Dedicatory: To the Illustrious Estates of Styria
+========================================================
 
 To the Illustrious, Generous, Most Noble, and Strenuous Lord Sigismund Friedrich, Free Baron of Herberstein, Neuperg, and Guettenhaag, Lord in Lankowitz, Hereditary Chamberlain and Cupbearer of Carinthia, Councillor to His Imperial Majesty and to the Most Serene Archduke Ferdinand of Austria, Governor of the Province of Styria; and to the Lords of the Ordinary Board of Five of the Illustrious Estates of Styria, most distinguished men, my clement and generous lords, greetings and my humble service.
 

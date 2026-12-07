@@ -9,8 +9,8 @@
 .. _hm-liber-ii-def-en:
 .. _hm-liber-ii-def:
 
-Prooemium and Definitions I–XIII: On the Congruence of Figures
-==============================================================
+Preface and Definitions I–XIII
+==============================
 
 Prooemium
 ---------

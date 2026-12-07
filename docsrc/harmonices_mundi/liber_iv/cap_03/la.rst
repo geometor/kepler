@@ -7,8 +7,8 @@
 
 .. _hm-liber-iv-cap_03-la:
 
-Caput III — Quae Sint Genera Τῶν Ἡρμοσμένων
-===========================================
+Caput III: Quae sint Genera τῶν ἡρμοσμένων, hoc est, rerum seu sensilium seu immateriatarum; in quibus expressae sunt Harmoniae, sive a Deo, sive ab homine, et quomodo?
+========================================================================================================================================================================
 
 .. rst-class:: latin-source
 

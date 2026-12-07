@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_11-la:
 
-Caput XI — De Compositione Systematum Majorum & Corollaria Arithmetica
-======================================================================
+Caput XI: De Systematum compositione
+====================================
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _mc-cap_20-en:
 .. _mc-cap_20:
 
-Chapter XX: Proportion of Orbital Periods to Solar Distances
-============================================================
+Chapter XX: What the Proportion of the Motions to the Orbs Is
+=============================================================
 
 *What the proportion of the motions is to the orbs.*
 

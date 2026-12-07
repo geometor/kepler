@@ -9,4 +9,6 @@
 Definition XX: Summary
 ======================
 
+.. rubric:: Eighth Degree (From Composition & Subtraction)
+
 Degree VIII represents the full tower of Euclidean constructible irrational chords—including sides of the decagon, pentagon, octagon, dodecagon, and pentadecagon.

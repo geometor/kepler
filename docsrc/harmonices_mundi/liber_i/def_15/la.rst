@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_15-la:
 
-Definitio XV — Quartus Gradus (Mese, μέση)
-==========================================
+Definitio XV
+============
 
 .. rst-class:: latin-source
 

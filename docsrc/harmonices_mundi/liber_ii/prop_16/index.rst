@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_16-en:
 .. _hm-liber-ii-prop_16:
 
-Proposition XVI: Sum of Congruent Angles in the Plane and in a Solid
-====================================================================
+Proposition XVI
+===============
 
 **Proposition XVI.**
 

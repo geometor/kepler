@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_06-en:
 .. _hm-liber-i-def_06:
 
-Definition VI: Inscribing a Figure in a Circle
-==============================================
+Definition VI
+=============
 
 **To Inscribe a Figure in a circle** is to determine by a Geometric act the proportion of the side of the figure to the diameter of the circle in which it is to be inscribed; once that proportion has been established, the proposed figure is easily delineated in the circle.
 

@@ -11,8 +11,8 @@
 .. _hm-liber-ii-prop_01_20-en:
 .. _hm-liber-ii-prop_01_20:
 
-Proposition XIX: Six Ways of Filling a Plane with Two Species of Figures
-========================================================================
+Proposition XIX
+===============
 
 **Proposition XIX.**
 
