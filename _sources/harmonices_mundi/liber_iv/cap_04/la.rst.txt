@@ -7,8 +7,8 @@
 
 .. _hm-liber-iv-cap_04-la:
 
-Caput IV — Quid Discriminis sit inter Harmonias Quarto et Tertio Libro Consideratas
-===================================================================================
+Caput IV: Quid discriminis sit inter Harmonias Quarto, et inter illas tertio libro consideratas
+===============================================================================================
 
 .. rst-class:: latin-source
 

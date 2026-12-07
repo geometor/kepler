@@ -7,8 +7,8 @@
 
 .. _hm-liber-v-cap_01-la:
 
-Caput I — De Quinque Figuris Solidis Regularibus
-================================================
+Caput I: De quinque Figuris solidis regularibus
+===============================================
 
 .. rst-class:: latin-source
 

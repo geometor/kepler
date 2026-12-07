@@ -7,8 +7,10 @@
 .. _unit-2-strena-snowflake-summary:
 .. _strena-sec_01-summary:
 
-Dedication & Snow Stars: Summary
-================================
+Part I: Summary
+===============
+
+.. rubric:: Dedication & Snow Stars on the Prague Bridge
 
 Birth of Mathematical Crystallography
 -------------------------------------

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_22-la:
 
-Definitio XXII — Binominis, Apotome, Bimediales & Meses Apotomae
-================================================================
+Definitio XXII
+==============
 
 .. rst-class:: latin-source
 

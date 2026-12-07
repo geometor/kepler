@@ -20,48 +20,8 @@ Transcription & Provenance
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0240``
-     - 149bis
-     - T3v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0240.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0240.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0240.notes.rst>`_
-   * - ``0241``
-     - 151
-     - T4r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0241.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0241.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0241.notes.rst>`_
-   * - ``0242``
-     - 152
-     - T4v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0242.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0242.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0242.notes.rst>`_
-   * - ``0243``
-     - 153
-     - V1r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0243.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0243.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0243.notes.rst>`_
-   * - ``0244``
-     - 154
-     - V1v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0244.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0244.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0244.notes.rst>`_
-   * - ``0245``
-     - 155
-     - V2r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0245.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0245.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0245.notes.rst>`_
-   * - ``0246``
-     - 156
-     - V2v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/harmonices_mundi/folios/0246.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0246.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/harmonices_mundi/folios/0246.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `harmonices_mundi/liber_iv/cap_06 <https://github.com/geometor/kepler/blob/main/docsrc/harmonices_mundi/liber_iv/cap_06>`_.
+   **Archival Provenance:** Folios ``0240``–``0246`` (pp. 149bis–156) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/harmonices_mundi/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/harmonices_mundi/liber_iv/cap_06>`_.
 
 .. END FOLIO PROVENANCE

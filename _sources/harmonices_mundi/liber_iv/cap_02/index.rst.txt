@@ -8,8 +8,8 @@
 .. _hm-liber-iv-cap_02-en:
 .. _hm-liber-iv-cap_02:
 
-Chapter II: Faculties of the Soul According to Harmonies
-========================================================
+Chapter II: How Many and of What Kind Are the Faculties of the Soul According to Harmonies
+==========================================================================================
 
 We have spoken thus far concerning harmonic proportions, what they are and wherein they consist; yet we do not yet seem to have touched upon the question suited to our purpose, which turns not so much upon harmonic proportions themselves as upon the harmonic faculty of the Soul—namely, that of acting according to proportions. Thus far, therefore, we have treated of proportions for the sake of their own Essence; now we must treat of the same for the sake of the Soul itself.
 

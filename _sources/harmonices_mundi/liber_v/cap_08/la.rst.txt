@@ -7,8 +7,8 @@
 
 .. _hm-cap_08-la:
 
-Caput VIII — Quatuor Vocum Coelestium Officia in Cantu Sphaerarum
-=================================================================
+Caput VIII: Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?
+========================================================================================================
 
 .. rst-class:: latin-source
 

@@ -6,8 +6,8 @@
 
 .. _strena-sec_04-notes:
 
-Pentamerous Blossoms & the Six-Cornered Snowflake: Notes & Provenance
-=====================================================================
+Part IV: Notes & Provenance
+===========================
 
 Fibonacci Recurrence and Morphogenetic Teleology
 ------------------------------------------------
@@ -33,72 +33,8 @@ Transcription & Provenance
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0034``
-     - 12
-     - B2v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0034.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0034.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0034.notes.rst>`_
-   * - ``0035``
-     - 13
-     - B3r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0035.notes.rst>`_
-   * - ``0036``
-     - 14
-     - B3v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0036.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0036.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0036.notes.rst>`_
-   * - ``0037``
-     - 15
-     - B4r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0037.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0037.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0037.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0037.json>`_
-   * - ``0038``
-     - 16
-     - B4v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0038.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0038.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0038.notes.rst>`_
-   * - ``0039``
-     - 17
-     - C1r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0039.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0039.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0039.notes.rst>`_
-   * - ``0040``
-     - 18
-     - C1v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0040.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0040.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0040.notes.rst>`_
-   * - ``0041``
-     - 19
-     - C2r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0041.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0041.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0041.notes.rst>`_
-   * - ``0042``
-     - 20
-     - C2v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0042.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0042.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0042.notes.rst>`_
-   * - ``0043``
-     - 21
-     - C3r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0043.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0043.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0043.notes.rst>`_
-   * - ``0044``
-     - 22
-     - C3v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0044.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0044.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0044.notes.rst>`_
-   * - ``0045``
-     - 23
-     - C4r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0045.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0045.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0045.notes.rst>`_
-   * - ``0046``
-     - 24
-     - C4v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/strena_sexangula/folios/0046.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0046.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/strena_sexangula/folios/0046.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `strena_sexangula/sec_04 <https://github.com/geometor/kepler/blob/main/docsrc/strena_sexangula/sec_04>`_.
+   **Archival Provenance:** Folios ``0034``–``0046`` (pp. 12–24) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/strena_sexangula/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/strena_sexangula/sec_04>`_.
 
 .. END FOLIO PROVENANCE

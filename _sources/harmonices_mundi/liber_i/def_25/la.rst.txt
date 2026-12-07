@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_25-la:
 
-Definitio XXV — Mizon, Elasson & Origines Duodecim Specierum Euclidearum
-========================================================================
+Definitio XXV
+=============
 
 .. rst-class:: latin-source
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_14-la:
 
-Definitio XIV — Tertius Gradus (Effabilis Potentia, ῥητὴ δυνάμει)
-=================================================================
+Definitio XIV
+=============
 
 .. rst-class:: latin-source
 

@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_21-en:
 .. _hm-liber-ii-prop_21:
 
-Proposition XXI: Plane Figures of Four or More Species Do Not Meet
-==================================================================
+Proposition XXI
+===============
 
 **Proposition XXI.**
 

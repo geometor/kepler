@@ -9,8 +9,8 @@
 .. _hm-liber-ii-figura_aa-en:
 .. _hm-liber-ii-figura_aa:
 
-Figure Aa: Pentagonal, Decagonal, and Star-Pentagram Congruence
-===============================================================
+Figure Aa
+=========
 
 *(From Proposition XIX, on letters Z and Aa)*
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_24-la:
 
-Propositio XXIV — Reductio Primae Bigae ad Binominem & Apotomen
-===============================================================
+Propositio XXIV
+===============
 
 .. rst-class:: latin-source
 

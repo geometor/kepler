@@ -9,4 +9,6 @@
 Proposition XXIV: Summary
 =========================
 
+.. rubric:: First Incommensurable Pair Reduces to Binomial and Apotome
+
 Demonstrates the algebraic reciprocity :math:`(x+y)^2 = x^2 + y^2 + 2xy` and :math:`(x-y)^2 = x^2 + y^2 - 2xy` geometrically with an inscribed subdivided square on folio ``0032`` (p. 14).

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_16-la:
 
-Definitio XVI — Copulatio Linearum Binarum
-==========================================
+Definitio XVI
+=============
 
 .. rst-class:: latin-source
 

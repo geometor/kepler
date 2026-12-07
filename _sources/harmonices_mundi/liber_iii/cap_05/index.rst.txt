@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_05-en:
 .. _hm-liber-iii-cap_05:
 
-Chapter V: Partition of Consonances into Melodic Step Intervals
-===============================================================
+Chapter V: On the Natural Section of Consonant Intervals into Concinnous Ones, and Their Names Arising Thence
+=============================================================================================================
 
 **Chapter V.**
 

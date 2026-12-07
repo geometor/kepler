@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_04-en:
 .. _hm-liber-i-prop_04:
 
-Proposition IV: Circumscription of Regular Figures
-==================================================
+Proposition IV
+==============
 
 **All Regular figures can simultaneously stand with all their angles upon one and the same circle.**
 

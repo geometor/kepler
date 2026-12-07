@@ -9,8 +9,8 @@
 .. _hm-liber-i-prop_45-en:
 .. _hm-liber-i-prop_45:
 
-Proposition XLV: Non-Constructibility of the Regular Heptagon
-=============================================================
+Proposition XLV
+===============
 
 **Proposition XLV. The Heptagon, and all figures derived from it that have a number of sides being one of the Primes (so called), and their stars, and indeed all classes derived from them, lack a Geometrical description outside the circle; and in the circle, even though the quantity of their sides is necessary, it is nevertheless equally necessary that it remain unknown.**
 

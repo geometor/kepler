@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_03-la:
 
-Definitio III — Figurae Semiregulares
-=====================================
+Definitio III
+=============
 
 .. rst-class:: latin-source
 

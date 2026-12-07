@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_36-la:
 
-Propositio XXXVI — De Latere Octogoni & Stellae Octogonicae
-===========================================================
+Propositio XXXVI
+================
 
 .. rst-class:: latin-source
 

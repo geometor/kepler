@@ -9,4 +9,6 @@
 Proposition XXIII: Summary
 ==========================
 
+.. rubric:: Exclusion of Unqualified Incommensurables
+
 Prunes invalid incommensurable pairs from the combinatorial tree so only Euclid's twelve genuine compound species remain.

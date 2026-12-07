@@ -8,8 +8,8 @@
 .. _hm-liber-ii-consectarium_30-en:
 .. _hm-liber-ii-consectarium_30:
 
-Corollary XXX: Demonstrability Distinguished from Congruence
-============================================================
+Corollary XXX
+=============
 
 **Corollary XXX.**
 

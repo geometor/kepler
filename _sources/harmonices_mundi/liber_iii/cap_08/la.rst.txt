@@ -7,7 +7,7 @@
 
 .. _hm-liber-iii-cap_08-la:
 
-Caput VIII — De Numero & Ordine Minimorum Intervallorum Unius Diapason
+Caput VIII: De numero et ordine minimorum intervallorum unius Diapason
 ======================================================================
 
 .. rst-class:: latin-source

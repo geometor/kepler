@@ -7,8 +7,8 @@
 
 .. _hm-liber-iv-cap_06-la:
 
-Caput VI — Quae sit Cognatio Aspectibus cum Consonantiis Musicis
-================================================================
+Caput VI: Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero et causis ejus
+========================================================================================
 
 .. rst-class:: latin-source
 

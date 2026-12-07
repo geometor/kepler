@@ -8,8 +8,8 @@
 .. _mc-cap_16-en:
 .. _mc-cap_16:
 
-Chapter XVI: The Moon's Orb & Celestial Matter
-==============================================
+Chapter XVI: A Particular Admonition Concerning the Moon, and Concerning the Matter of the Bodies and Orbs
+==========================================================================================================
 
 *A special warning concerning the Moon, and on the matter of the bodies and orbs.*
 

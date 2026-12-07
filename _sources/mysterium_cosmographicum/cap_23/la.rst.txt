@@ -7,8 +7,8 @@
 
 .. _mc-cap_23-la:
 
-Caput XXIII — De Initio et Fine Mundi Astronomico et Anno Platonico
-===================================================================
+Caput XXIII: De initio et fine Mundi Astronomico et anno Platonico
+==================================================================
 
 .. rst-class:: latin-source
 

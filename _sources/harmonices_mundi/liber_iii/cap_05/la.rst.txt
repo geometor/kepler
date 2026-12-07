@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_05-la:
 
-Caput V — Sectio & Denominatio Consonantiarum per Sua Intervalla Usualia
-========================================================================
+Caput V: De Consonorum intervallorum sectione naturali in Concinna, et hinc ortis eorum appellationibus
+=======================================================================================================
 
 .. rst-class:: latin-source
 

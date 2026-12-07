@@ -7,8 +7,8 @@
 
 .. _hm-liber-ii-consectarium_29-la:
 
-Consectarium XXIX — Duodecim Figurae Congruae & Sex Gradus Congruentiae
-=======================================================================
+Consectarium XXIX
+=================
 
 .. rst-class:: latin-source
 

@@ -23,28 +23,8 @@ Transcription & Provenance
 
 .. BEGIN FOLIO PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0045``
-     - 35
-     - E3r
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/mysterium_cosmographicum/folios/0045.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0045.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0045.notes.rst>`_
-   * - ``0046``
-     - 36
-     - E3v
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/kepler/main/resources/mysterium_cosmographicum/folios/0046.png>`_ · `Transcription (.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0046.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/kepler/blob/main/resources/mysterium_cosmographicum/folios/0046.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `mysterium_cosmographicum/cap_10 <https://github.com/geometor/kepler/blob/main/docsrc/mysterium_cosmographicum/cap_10>`_.
+   **Archival Provenance:** Folios ``0045``–``0046`` (pp. 35–36) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/kepler/tree/main/resources/mysterium_cosmographicum/folios>`_ · `Edit this unit <https://github.com/geometor/kepler/tree/main/docsrc/mysterium_cosmographicum/cap_10>`_.
 
 .. END FOLIO PROVENANCE

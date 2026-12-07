@@ -8,8 +8,8 @@
 .. _mc-cap_04-en:
 .. _mc-cap_04:
 
-Chapter IV: Why Three Solids Surround Earth and Two Lie Within
-==============================================================
+Chapter IV: Why Three Bodies Surround the Earth and the Remaining Two Lie Within?
+=================================================================================
 
 *Why do three bodies surround the Earth, while the remaining two clothe it within?*
 

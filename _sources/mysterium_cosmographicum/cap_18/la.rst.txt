@@ -7,8 +7,8 @@
 
 .. _mc-cap_18-la:
 
-Caput XVIII — De Discordia Prosthaphaereseon et Astronomiae Subtilitate
-=======================================================================
+Caput XVIII: De discordia προσθαφαιρέσεων ex corporibus a Copernicanis in genere, et de Astronomiae subtilitate
+===============================================================================================================
 
 .. rst-class:: latin-source
 

@@ -6,8 +6,8 @@
 
 .. _hm-dedicatio-summary:
 
-Epistle Dedicatory to King James I: Summary
-===========================================
+Epistle Dedicatory: Summary
+===========================
 
 A Plea for Cosmic & Political Harmony at the Dawn of the Thirty Years' War
 --------------------------------------------------------------------------

@@ -9,4 +9,6 @@
 Proposition XVIII: Summary
 ==========================
 
+.. rubric:: Only Three Plane Figures Fill a Plane by One Species
+
 Completely characterizes the three Platonic/Euclidean regular plane lattices (`3^6`, `4^4`, `6^3`) plus their rhombic and twelve-pointed star variants.

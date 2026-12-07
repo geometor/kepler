@@ -9,4 +9,6 @@
 Proposition XVI: Summary
 ========================
 
+.. rubric:: Sum of Congruent Angles in the Plane and in a Solid
+
 States Descartes'/Euclid's angular-defect boundary: zero angular defect gives Euclidean plane tilings; positive defect :math:`2\pi - \sum \theta_i > 0` produces convex solid vertices.

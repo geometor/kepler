@@ -10,8 +10,8 @@
 .. _hm-cap_05-en:
 .. _hm-cap_05:
 
-Chapter V: Planetary Tuning in the Musical Scale (*Cantus Durus* & *Mollis*)
-============================================================================
+Chapter V: That in the Proportions of the Apparent Planetary Motions (as Seen from the Sun) Are Expressed the Places of the System, or Keys of the Musical Scale, and the Genera of Song, Hard and Soft
+=======================================================================================================================================================================================================
 
 *CHAPTER V. That in the Proportions of the apparent Planetary motions (as if to spectators from the Sun) are expressed the Places of the System, or Keys of the Musical Scale, and the kinds of song, Hard and Soft.*
 

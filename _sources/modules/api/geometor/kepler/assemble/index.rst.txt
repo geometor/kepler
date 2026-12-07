@@ -10,8 +10,8 @@ geometor.kepler.assemble
    Compiles visually vetted per-folio transcriptions under ``resources/<edition>/folios/``
    into de-paginated multi-track Book Codex sources under ``docsrc/<edition>/``, synchronizes
    cropped archival woodcuts (``.g<k>.png``) and calibrated ``.euclid-graphic`` vectorizations
-   (``.g<k>.svg``), and injects live GitHub scholar-audit provenance tables into unit ``notes.rst``
-   files.
+   (``.g<k>.svg``), and injects compact GitHub archival provenance colophons into unit
+   ``notes.rst`` files.
 
    Usage::
 
@@ -182,7 +182,7 @@ Module Contents
 
 .. py:function:: update_notes_provenance(notes_path: pathlib.Path, provenance_rst: str) -> bool
 
-   Idempotently replace or append the GitHub Folio Audit Trail inside ``notes_path``.
+   Idempotently replace or append the archival provenance colophon inside ``notes_path``.
 
 
 .. py:function:: assemble_edition(edition_slug: str, *, repo_root: pathlib.Path | None = None, write: bool = True) -> dict[str, Any]

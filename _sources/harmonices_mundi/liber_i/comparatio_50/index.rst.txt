@@ -8,8 +8,8 @@
 .. _hm-liber-i-comparatio_50-en:
 .. _hm-liber-i-comparatio_50:
 
-Proposition L: Comparison of Figures (or Divisions of the Circle)
-=================================================================
+L. Comparison of Figures, or Divisions of the Circle
+====================================================
 
 **L. Comparison of Figures, or of Divisions of the Circle.**
 

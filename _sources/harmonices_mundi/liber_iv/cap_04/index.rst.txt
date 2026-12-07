@@ -8,8 +8,8 @@
 .. _hm-liber-iv-cap_04-en:
 .. _hm-liber-iv-cap_04:
 
-Chapter IV: Difference Between Book III Music & Book IV Planetary Aspects
-=========================================================================
+Chapter IV: What Difference Exists Between the Harmonies Considered in the Fourth Book and Those in the Third Book
+==================================================================================================================
 
 *What difference there is between the Harmonies considered in the fourth Book and those in the third.*
 

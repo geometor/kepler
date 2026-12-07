@@ -6,8 +6,8 @@
 .. _unit-5-harmonices-liber-v-la:
 .. _hm-epistola_1597-la:
 
-Epistola ad Michaelem Mästlinum (Oct. 1597) — Triangulum Kepleri
-=================================================================
+Epistola ad Michaelem Mästlinum
+===============================
 
 .. rst-class:: latin-source
 

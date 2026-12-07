@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_01-la:
 
-Definitio I — De Figura Plana Regulari
-======================================
+Definitio I
+===========
 
 .. rst-class:: latin-source
 

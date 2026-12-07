@@ -7,8 +7,8 @@
 
 .. _hm-liber-iv-cap_02-la:
 
-Caput II — Quot Qualesque Sint Animae Facultates Secundum Harmonias
-===================================================================
+Caput II: Quot qualesque sint Animae facultates secundum Harmonias
+==================================================================
 
 .. rst-class:: latin-source
 

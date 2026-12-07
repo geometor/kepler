@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_45-la:
 
-Propositio XLV — De Septangulo aliisque Figuris Inscibilibus
-============================================================
+Propositio XLV
+==============
 
 .. rst-class:: latin-source
 

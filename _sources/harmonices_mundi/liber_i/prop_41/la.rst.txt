@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_41-la:
 
-Propositio XLI — De Decagono & Stella Decagonica
-================================================
+Propositio XLI
+==============
 
 .. rst-class:: latin-source
 

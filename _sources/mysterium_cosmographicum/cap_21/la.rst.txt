@@ -7,8 +7,8 @@
 
 .. _mc-cap_21-la:
 
-Caput XXI — Quid ex Defectu Colligendum
-=======================================
+Caput XXI: Quid ex defectu colligendum
+======================================
 
 .. rst-class:: latin-source
 

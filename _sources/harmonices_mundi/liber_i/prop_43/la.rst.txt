@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_43-la:
 
-Propositio XLIII — De Planis Decagoni & Pentagoni, ac de Icosigono
-==================================================================
+Propositio XLIII
+================
 
 .. rst-class:: latin-source
 

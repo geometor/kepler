@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_09-la:
 
-Caput IX — De Diagrammate, Lineis, Notis & Scala Musica
-=======================================================
+Caput IX: De Diagrammate, hoc est chordarum seu vocum denotatione moderna, per lineas et literas Alphabeti et Notas: deque Systemate
+====================================================================================================================================
 
 .. rst-class:: latin-source
 

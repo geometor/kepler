@@ -37,10 +37,10 @@ Strena seu de Nive Sexangula
 Conspectus Totius Operis
 ------------------------
 
-* Sectio I — Ad Illustrem D. Ioannem Matthaeum Wackherium a Wackenfels: :doc:`Latin <sec_01/la>` · :doc:`English <sec_01/index>` · :doc:`Summary <sec_01/summary>` · :doc:`Notes <sec_01/notes>`
-* Sectio II — De Apum Alveolis & Inventione Duorum Corporum Rhombicorum: :doc:`Latin <sec_02/la>` · :doc:`English <sec_02/index>` · :doc:`Summary <sec_02/summary>` · :doc:`Notes <sec_02/notes>`
-* Sectio III — De Malo Granato & Coaptatione Globulorum Arctissima: :doc:`Latin <sec_03/la>` · :doc:`English <sec_03/index>` · :doc:`Summary <sec_03/summary>` · :doc:`Notes <sec_03/notes>`
-* Sectio IV — De Floribus Quinquefoliis & Nive Sexangula: :doc:`Latin <sec_04/la>` · :doc:`English <sec_04/index>` · :doc:`Summary <sec_04/summary>` · :doc:`Notes <sec_04/notes>`
+* Pars I (pp. 3–6): :doc:`Latin <sec_01/la>` · :doc:`English <sec_01/index>` · :doc:`Summary <sec_01/summary>` · :doc:`Notes <sec_01/notes>`
+* Pars II (pp. 6–8): :doc:`Latin <sec_02/la>` · :doc:`English <sec_02/index>` · :doc:`Summary <sec_02/summary>` · :doc:`Notes <sec_02/notes>`
+* Pars III (pp. 9–11): :doc:`Latin <sec_03/la>` · :doc:`English <sec_03/index>` · :doc:`Summary <sec_03/summary>` · :doc:`Notes <sec_03/notes>`
+* Pars IV (pp. 12–24): :doc:`Latin <sec_04/la>` · :doc:`English <sec_04/index>` · :doc:`Summary <sec_04/summary>` · :doc:`Notes <sec_04/notes>`
 
 ----
 

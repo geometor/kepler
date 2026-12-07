@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-prooemium-la:
 
-Prooemium — De Causis Harmonicarum Proportionum & Ptolemaei Harmonica
-=====================================================================
+Prooemium: De ortu proportionum harmonicarum, deque natura et differentiis rerum ad cantum pertinentium
+=======================================================================================================
 
 .. rst-class:: latin-source
 

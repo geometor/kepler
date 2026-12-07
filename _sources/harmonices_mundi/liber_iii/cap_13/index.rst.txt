@@ -10,8 +10,8 @@
 .. _hm-liber-iii-cap_13-en:
 .. _hm-liber-iii-cap_13:
 
-Chapter XIII: Naturally Concinnous Melody (Victimae Paschali Laudes)
-====================================================================
+Chapter XIII: What Naturally Concinnous and Apt Song Is
+=======================================================
 
 **Chapter XIII.**
 

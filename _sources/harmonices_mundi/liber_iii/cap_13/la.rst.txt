@@ -7,7 +7,7 @@
 
 .. _hm-liber-iii-cap_13-la:
 
-Caput XIII — Quid sit Cantus Naturaliter Concinnus & Aptus
+Caput XIII: Quid sit Cantus naturaliter Concinnus et aptus
 ==========================================================
 
 .. rst-class:: latin-source

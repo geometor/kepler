@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_19-la:
 .. _hm-liber-ii-prop_01_20-la:
 
-Propositio XIX — Sex Modi Impletionis Plani Ex Duabus Speciebus
-===============================================================
+Propositio XIX
+==============
 
 .. rst-class:: latin-source
 

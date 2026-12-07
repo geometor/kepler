@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_10-en:
 .. _hm-liber-i-def_10:
 
-Definition X: Proper Demonstration
-==================================
+Definition X
+============
 
 **Proper demonstration** occurs when the number of angles of the Figure itself—or of one kindred to it with double or half the number of sides—becomes the middle term for determining the proportion of its side which it has to the Diameter.
 

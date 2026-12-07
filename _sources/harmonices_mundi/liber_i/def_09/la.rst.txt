@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_09-la:
 
-Definitio IX — Demonstratio (Πόριμα)
-====================================
+Definitio IX
+============
 
 .. rst-class:: latin-source
 

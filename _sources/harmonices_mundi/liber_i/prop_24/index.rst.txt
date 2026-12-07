@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_24-en:
 .. _hm-liber-i-prop_24:
 
-Proposition XXIV: First Incommensurable Pair Reduces to Binomial/Apotome
-========================================================================
+Proposition XXIV
+================
 
 **Yet from the first pair of such utterly incommensurable lines—namely those that are knowable in the fifth degree under XVII premised above—by adding or subtracting them an Expressible line is born again; and they are necessarily a BINOMIAL and an APOTOME: see** :ref:`112 <euclid:x.112>`, :ref:`113 <euclid:x.113>`, **and** :ref:`114 of the tenth book of Euclid <euclid:x.114>`. **So that if both the sum of the squares of a Binomial and an Apotome and their common Rectangle be Expressible, each individual Name of the one must be commensurable with each individual Name of the other—which does not happen in all BINOMIALS and APOTOMES.**
 

@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_44-en:
 .. _hm-liber-i-prop_44:
 
-Proposition XLIV: The Regular Quindecagon (15-Gon) and Its Stars
-================================================================
+Proposition XLIV
+================
 
 **The sides of the Pentekaedecagon (15-gon) and of its stars—namely the chords subtending two, or four, or seven fifteenths—possess indeed a Geometric construction, yet not outside the circle; and inside the circle too not from its angles, and therefore an improper construction and a heterogeneous knowledge, of a remoter degree than all the foregoing. The Triacontagon (30-gon) and the remaining figures of this class are still remoter.**
 

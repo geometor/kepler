@@ -7,8 +7,8 @@
 
 .. _strena-sec_03-la:
 
-Sectio III: De Malo Granato & Coaptatione Globulorum Arctissima
-===============================================================
+Pars III
+========
 
 .. rst-class:: latin-source
 

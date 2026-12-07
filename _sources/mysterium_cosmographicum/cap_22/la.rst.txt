@@ -7,8 +7,8 @@
 
 .. _mc-cap_22-la:
 
-Caput XXII — Planeta Cur Super Aequantis Centro Aequaliter Moveatur
-===================================================================
+Caput XXII: Planeta cur super aequantis centro aequaliter moveatur
+==================================================================
 
 .. rst-class:: latin-source
 

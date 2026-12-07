@@ -9,4 +9,6 @@
 Definition XIV: Summary
 =======================
 
+.. rubric:: Third Degree (Expressible in Power Only)
+
 Degree III covers pure quadratic irrationals :math:`\sqrt{q} D` (:math:`q \in \mathbb{Q}_{>0}`), where the ratio of :term:`quadrances <quadrance>` is purely rational.

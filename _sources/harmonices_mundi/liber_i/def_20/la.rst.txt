@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_20-la:
 
-Definitio XX — Octavus Gradus (Ex Compositione & Abstractione)
-==============================================================
+Definitio XX
+============
 
 .. rst-class:: latin-source
 

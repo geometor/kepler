@@ -8,8 +8,8 @@
 .. _mc-cap_18-en:
 .. _mc-cap_18:
 
-Chapter XVIII: Observational Errors in Copernicus & Astronomy's Precision
-=========================================================================
+Chapter XVIII: On the Discrepancy in General of the Prosthaphaereses Derived from the Bodies from the Copernican Ones, and on the Subtlety of Astronomy
+=======================================================================================================================================================
 
 *On the disagreement in general between the prosthaphaereses from the solids and those of Copernicus, and on the exactness of Astronomy.*
 

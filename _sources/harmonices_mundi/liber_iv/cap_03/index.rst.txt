@@ -8,8 +8,8 @@
 .. _hm-liber-iv-cap_03-en:
 .. _hm-liber-iv-cap_03:
 
-Chapter III: Genera of Harmonized Beings (Sensible & Immaterial)
-================================================================
+Chapter III: What Are the Genera of Harmonized Things, That Is, of Things Whether Sensible or Immaterial in Which Harmonies Are Expressed, Whether by God or by Man, and How?
+=============================================================================================================================================================================
 
 *What are the Genera of τῶν ἡρμοσμένων, that is, of things either sensible or immaterial, in which Harmonies are expressed, whether by God or by man, and in what manner?*
 

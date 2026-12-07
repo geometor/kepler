@@ -8,8 +8,8 @@
 .. _hm-liber-iv-cap_06-en:
 .. _hm-liber-iv-cap_06:
 
-Chapter VI: Kinship of Planetary Aspects with Musical Consonances
-=================================================================
+Chapter VI: What Kinship Aspects Have with Musical Consonances in Number and Its Causes
+=======================================================================================
 
 **CHAPTER VI.**
 

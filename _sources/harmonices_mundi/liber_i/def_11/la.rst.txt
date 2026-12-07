@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_11-la:
 
-Definitio XI — Impropria Demonstratio
-=====================================
+Definitio XI
+============
 
 .. rst-class:: latin-source
 

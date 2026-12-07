@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_41-en:
 .. _hm-liber-i-prop_41:
 
-Proposition XLI: The Regular Decagon and Star Decagram
-======================================================
+Proposition XLI
+===============
 
 **The sides of a Decagon and of the decagonal star—that is, the chord subtending three tenth parts of the Circle—possess a Geometric construction from their angles and inscription in a circle; and they are knowable: separately each in the Eighth degree of knowledge, jointly in the fifth degree, and joined with the semidiameter in the fourth degree.**
 

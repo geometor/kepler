@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_21-la:
 
-Propositio XXI — De Duabus Longitudine Commensurabilibus
-========================================================
+Propositio XXI
+==============
 
 .. rst-class:: latin-source
 

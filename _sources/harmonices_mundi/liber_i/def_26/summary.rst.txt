@@ -6,8 +6,8 @@
 
 .. _hm-liber-i-def_26-summary:
 
-Definition XXVI: Summary
-========================
+Definition XXVI and Comparison: Summary
+=======================================
 
 Epistemological Nobility of the Divine Proportion
 -------------------------------------------------

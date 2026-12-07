@@ -7,8 +7,8 @@
 
 .. _hm-dedicatio-la:
 
-Epistola Dedicatoria — Serenissimo Potentissimoque Principi Iacobo (1619)
-=========================================================================
+Epistola Dedicatoria: Ad Serenissimum et Potentissimum Principem D. Iacobum
+===========================================================================
 
 .. rst-class:: latin-source
 

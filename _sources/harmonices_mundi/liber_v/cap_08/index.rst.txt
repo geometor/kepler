@@ -8,8 +8,8 @@
 .. _hm-cap_08-en:
 .. _hm-cap_08:
 
-Chapter VIII: The Four-Part Planetary Choir (Bass, Tenor, Alto, Soprano)
-========================================================================
+Chapter VIII: Which in the Celestial Concords Takes the Part of the Discantus, Which of the Alto, Which of the Tenor, and Which of the Bass?
+============================================================================================================================================
 
 *Which among the celestial consonances takes the part of the Discantus, which the Alto, which the Tenor, and which the Bass?*
 

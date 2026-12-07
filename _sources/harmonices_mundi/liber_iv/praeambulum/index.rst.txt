@@ -8,8 +8,8 @@
 .. _hm-liber-iv-praeambulum-en:
 .. _hm-liber-iv-praeambulum:
 
-Praeambulum: Preamble and Plan of Order
-=======================================
+Preamble and Plan of Order
+==========================
 
 **JOHANNES KEPLER'S HARMONY OF THE WORLD, BOOK IV: ON THE HARMONIC CONFIGURATIONS OF SIDEREAL RAYS UPON THE EARTH, AND THEIR EFFECT IN STIRRING UP METEOROLOGICAL AND OTHER NATURAL PHENOMENA.**
 

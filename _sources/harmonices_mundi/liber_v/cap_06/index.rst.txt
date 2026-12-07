@@ -12,8 +12,8 @@
 .. _hm-cap_04_09-en:
 .. _hm-cap_04_09:
 
-Chapter VI: Musical Modes Expressed in the Extremes of Planetary Motions
-========================================================================
+Chapter VI: That in the Extremes of the Planetary Motions Musical Modes or Tones Are in a Manner Expressed
+==========================================================================================================
 
 *Chapter VI. That musical Modes or Tones are expressed in a certain manner in the extremes of the planetary motions.*
 

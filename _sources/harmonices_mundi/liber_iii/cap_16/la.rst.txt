@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_16-la:
 
-Caput XVI — De Rationibus Politicis & Tribus Medietatibus
-=========================================================
+Caput XVI: Quid sit Cantus per Harmoniam, seu figuratus
+=======================================================
 
 .. rst-class:: latin-source
 

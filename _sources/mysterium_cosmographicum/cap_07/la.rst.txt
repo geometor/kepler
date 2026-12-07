@@ -7,8 +7,8 @@
 
 .. _mc-cap_07-la:
 
-Caput VII — De Secundariorum Ordine et Proprietatibus
-=====================================================
+Caput VII: De secundariorum ordine et proprietatibus
+====================================================
 
 .. rst-class:: latin-source
 

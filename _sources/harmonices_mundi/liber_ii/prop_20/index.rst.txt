@@ -10,8 +10,8 @@
 .. _hm-liber-ii-prop_20-en:
 .. _hm-liber-ii-prop_20:
 
-Proposition XX: Four Cases of Filling a Plane with Three Species (Plates Cc–Nn)
-===============================================================================
+Proposition XX
+==============
 
 **Proposition XX.**
 

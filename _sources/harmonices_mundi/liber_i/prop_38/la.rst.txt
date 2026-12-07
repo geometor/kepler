@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_38-la:
 
-Propositio XXXVIII — De Trigono & Hexagono
-==========================================
+Propositio XXXVIII
+==================
 
 .. rst-class:: latin-source
 

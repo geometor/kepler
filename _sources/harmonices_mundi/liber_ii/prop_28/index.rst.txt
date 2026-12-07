@@ -10,8 +10,8 @@
 .. _hm-liber-ii-prop_28-en:
 .. _hm-liber-ii-prop_28:
 
-Proposition XXVIII: The Thirteen Species of Archimedean Solids
-==============================================================
+Proposition XXVIII
+==================
 
 **Proposition XXVIII.**
 

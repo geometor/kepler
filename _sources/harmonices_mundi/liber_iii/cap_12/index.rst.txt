@@ -8,8 +8,8 @@
 .. _hm-liber-iii-cap_12-en:
 .. _hm-liber-iii-cap_12:
 
-Chapter XII: Adulterate (Comma-Impure) Consonances
-==================================================
+Chapter XII: On Adulterate Consonances
+======================================
 
 **Chapter XII.**
 

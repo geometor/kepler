@@ -8,8 +8,8 @@
 .. _unit-2-strena-snowflake-la:
 .. _strena-sec_01-la:
 
-Sectio I: Ad Illustrem D. Ioannem Matthaeum Wackherium a Wackenfels — De Stella Nivea
-=====================================================================================
+Pars I
+======
 
 .. rst-class:: latin-source
 

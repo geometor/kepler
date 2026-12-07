@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_46-en:
 .. _hm-liber-i-prop_46:
 
-Proposition XLVI: Impossibility of General Arc Trisection and Odd Division
-==========================================================================
+Proposition XLVI
+================
 
 **Proposition XLVI. The division of an arbitrary circular arc into three, five, seven, &c. equal parts—and in any ratio that is not a continued doubling of those demonstrated above—does not belong to such Geometrical possibility as generates scientific knowledge.**
 

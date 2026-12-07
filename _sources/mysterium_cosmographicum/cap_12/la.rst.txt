@@ -7,7 +7,7 @@
 
 .. _mc-cap_12-la:
 
-Caput XII: Divisio Zodiaci, et Aspectus
+Caput XII: Divisio Zodiaci, et aspectus
 =======================================
 
 .. rst-class:: latin-source

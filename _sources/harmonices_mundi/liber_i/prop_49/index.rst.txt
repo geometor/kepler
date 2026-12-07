@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_49-en:
 .. _hm-liber-i-prop_49:
 
-Proposition XLIX: Two Genera of Proper Demonstrations (Characters 12 and 20)
-============================================================================
+Proposition XLIX
+================
 
 **Proposition XLIX. Since, however, bisection (which the first class uses as its own) is common both to the second and to the third class, it is evident that the first class lives by one law and the remaining two by another: so that the first has familiarity with each of the remaining two, whereas they are distinguished from one another by their figurations—so much so that among those possessing proper demonstrations there are in a certain sense only two Genera.**
 

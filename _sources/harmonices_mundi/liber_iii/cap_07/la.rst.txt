@@ -7,8 +7,8 @@
 
 .. _hm-liber-iii-cap_07-la:
 
-Caput VII — Proportio Omnium Octo Sonorum Usualium Unius Diapason
-=================================================================
+Caput VII: De plenaria sectione unius Octavae in utroque genere cantus, et de ordine naturali concinnorum omnium
+================================================================================================================
 
 .. rst-class:: latin-source
 

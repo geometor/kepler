@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_02-la:
 
-Definitio II — Figurae Primae ac Radicales, et Auctae seu Stellae
-=================================================================
+Definitio II
+============
 
 .. rst-class:: latin-source
 

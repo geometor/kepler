@@ -10,8 +10,8 @@
 .. _hm-liber-iii-cap_10-en:
 .. _hm-liber-iii-cap_10:
 
-Chapter X: Tetrachords and the Six Solmization Syllables (Ut, Re, Mi, Fa, Sol, La)
-==================================================================================
+Chapter X: On Tetrachords and the Use of the Syllables Ut, Re, Mi, Fa, Sol, La
+==============================================================================
 
 **Chapter X.**
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_46-la:
 
-Propositio XLVI — De Impossibilitate Trisectionis Arcus Geometricae
-===================================================================
+Propositio XLVI
+===============
 
 .. rst-class:: latin-source
 

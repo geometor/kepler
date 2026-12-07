@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-prop_47-la:
 
-Propositio XLVII — De Nonangulo & Figuris Imparibus Inscibilibus
-================================================================
+Propositio XLVII
+================
 
 .. rst-class:: latin-source
 

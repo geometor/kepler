@@ -10,8 +10,8 @@
 .. _strena-sec_01-en:
 .. _strena-sec_01:
 
-Dedication & Snow Stars on the Prague Bridge
-============================================
+Part I
+======
 
 .. picture:: 0025.g1.png
    :alt: Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)

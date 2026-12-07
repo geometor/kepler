@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_19-en:
 .. _hm-liber-i-def_19:
 
-Definition XIX: Seventh Degree of Knowledge
-===========================================
+Definition XIX
+==============
 
 The **seventh, yet lower degree of knowledge** is when neither effect of two lines incommensurable with one another is expressible—neither the sum of their squares, nor their common Rectangle—yet both are still *Meson*.
 

@@ -7,8 +7,8 @@
 
 .. _hm-liber-i-def_26-la:
 
-Definitio XXVI & Comparatio — Sectio Proportionalis seu Divina
-==============================================================
+Definitio XXVI et Comparatio
+============================
 
 .. rst-class:: latin-source
 

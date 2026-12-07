@@ -8,7 +8,7 @@
 .. _hm-liber-i-def_03-en:
 .. _hm-liber-i-def_03:
 
-Definition III: Semi-Regular Figures (Rhombi)
-=============================================
+Definition III
+==============
 
 **Semi-regular** are those which, varying in their angles, have four equal sides; as the Rhombi :math:`NMPO`, :math:`GEKD`.

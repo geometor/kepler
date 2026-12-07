@@ -9,8 +9,8 @@
 .. _mc-cap_22-en:
 .. _mc-cap_22:
 
-Chapter XXII: Why Planets Move Uniformly About the Equant Center
-================================================================
+Chapter XXII: Why a Planet Moves Uniformly About the Center of the Equant
+=========================================================================
 
 *Why a planet moves uniformly upon the center of the equant.*
 

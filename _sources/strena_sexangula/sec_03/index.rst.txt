@@ -9,8 +9,8 @@
 .. _strena-sec_03-en:
 .. _strena-sec_03:
 
-Pomegranate Seeds & Sphere Close-Packing
-========================================
+Part III
+========
 
 For if you gather equal loose pellets upon the same horizontal plane and press them into a narrow space so that they touch one another mutually, they unite either in a triangular shape or in a quadrangular one; in the former, six surround one, in the latter, four: in both arrangements the manner of contact is identical throughout all the pellets, leaving aside the outermost ones. In a pentagonal arrangement equality cannot be preserved, while a hexagon breaks down into triangles: so that the two orders just named are the only ones.
 

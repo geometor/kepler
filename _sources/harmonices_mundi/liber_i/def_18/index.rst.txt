@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_18-en:
 .. _hm-liber-i-def_18:
 
-Definition XVIII: Sixth Degree of Knowledge
-===========================================
+Definition XVIII
+================
 
 The **sixth and lower degree of knowledge** is when two joined lines—neither of which is expressible nor *Mese* together, and which are also incommensurable with one another—make at least one of the two effects Expressible, while the other is *Meson*. And this degree is twofold: for either the sum of the squares is expressible and the Rectangle is *Meson*; or the former is *Meson* and the latter is expressible.
 

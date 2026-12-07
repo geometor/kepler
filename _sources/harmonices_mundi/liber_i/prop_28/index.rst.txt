@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_28-en:
 .. _hm-liber-i-prop_28:
 
-Proposition XXVIII: The Minor Segment as a First-Species Apotome
-================================================================
+Proposition XXVIII
+==================
 
 **Conversely, if any line Expressible in length has been cut proportionally in this manner, its lesser part becomes an Apotome of the first species.**
 

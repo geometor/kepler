@@ -9,4 +9,6 @@
 Definition IX: Summary
 ======================
 
+.. rubric:: Demonstration (Porima)
+
 Distinguishes *constructible existence* from algebraic *intelligibility*, warning that mere mechanical or higher-curve intersections (*describere*) cannot confer true Euclidean *scientia*.

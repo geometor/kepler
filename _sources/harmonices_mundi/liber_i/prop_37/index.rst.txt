@@ -8,8 +8,8 @@
 .. _hm-liber-i-prop_37-en:
 .. _hm-liber-i-prop_37:
 
-Proposition XXXVII: The Regular 16-Gon (Hekkaedecagon) and Its Stars
-====================================================================
+Proposition XXXVII
+==================
 
 **The side of a Hekkaedecagon (16-gon) has a Geometric construction from its angles, yet the knowledge of its side wanders farther off into degrees less noble than all the foregoing; and much more so the sides of its stars, namely the chords subtending three, five, and seven sixteenths.**
 

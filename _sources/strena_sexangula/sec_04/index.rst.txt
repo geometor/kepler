@@ -9,8 +9,8 @@
 .. _strena-sec_04-en:
 .. _strena-sec_04:
 
-Pentamerous Blossoms & the Six-Cornered Snowflake
-=================================================
+Part IV
+=======
 
 On the other hand, if one asks why virtually all trees and shrubs—or certainly most of them—unfold their blossoms in a pentagonal form, that is, with a fivefold number of petals, which blossom in apples and pears is followed by the arrangement of the fruit in the same or a kindred number, fivefold or tenfold: five inner chambers for holding the seeds, ten filaments—which also holds in cucumbers and others of that kind—here, I say, there is room for speculation on the beauty or property of the figure that has stamped the soul of these plants. And along the way I will disclose my own thoughts on this matter.
 

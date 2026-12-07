@@ -8,8 +8,8 @@
 .. _hm-liber-i-def_13-en:
 .. _hm-liber-i-def_13:
 
-Definition XIII: Second Degree (Expressible in Length)
-======================================================
+Definition XIII
+===============
 
 The **second degree** is when, after dividing the diameter—or similarly its square—into some equal parts by a certain number, the proposed line or plane equals such a part or parts. Such a line is called in Greek ῥητὴ μήκει, **Expressible in length** (:term:`effabilis longitudine <effabilis-longitudine>`). And such a plane is called simply ῥητὸν, **Expressible**. For number is the speech of Geometers.
 

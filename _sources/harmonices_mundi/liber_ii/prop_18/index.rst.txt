@@ -8,8 +8,8 @@
 .. _hm-liber-ii-prop_18-en:
 .. _hm-liber-ii-prop_18:
 
-Proposition XVIII: Only Three Plane Figures Fill a Plane by One Species
-=======================================================================
+Proposition XVIII
+=================
 
 **Proposition XVIII.**
 

@@ -7,8 +7,8 @@
 
 .. _mc-cap_10-la:
 
-Caput X — De Origine Numerorum Nobilium
-=======================================
+Caput X: De origine numerorum nobilium
+======================================
 
 .. rst-class:: latin-source
 

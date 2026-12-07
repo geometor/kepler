@@ -7,7 +7,7 @@
 .. _unit-4-harmonices-liber-ii-summary:
 .. _hm-liber-ii-def-summary:
 
-Prooemium & Definitions I–XIII: Summary
+Preface and Definitions I–XIII: Summary
 =======================================
 
 Planar & Solid Congruence Criteria
