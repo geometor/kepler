@@ -2,7 +2,7 @@
 :death_year: 1631
 :death_label: 1631
 :lifespan: 1550 – 1631
-:excerpt: Professor of Mathematics and Astronomy at the University of Tübingen, Kepler's university mentor and lifelong correspondent. Mästlin secured the publication of the 1596 Mysterium Cosmographicum, contributed its…
+:excerpt: Professor of Mathematics and Astronomy at the University of Tübingen, Kepler's university mentor and lifelong correspondent.
 
 .. _person-maestlin:
 

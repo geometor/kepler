@@ -1,5 +1,5 @@
 :navigation: header
-:order: 10
+:order: 5
 :nav_title: Studies
 :breadcrumb_title: Studies
 :excerpt: Interactive 3D CAD reconstructions, 5-limit Just-Intonation celestial acoustics, and exact symbolic GEOMETOR investigations built on top of Johannes Kepler's treatises.

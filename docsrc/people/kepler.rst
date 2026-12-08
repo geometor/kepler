@@ -4,7 +4,7 @@
 :lifespan: 1571 – 1630
 :site_url: https://geometor.github.io/kepler/
 :github_url: https://github.com/geometor/kepler
-:excerpt: Imperial Mathematician, astronomer, and geometer. Author of Mysterium Cosmographicum (1596/1621), Astronomia Nova (1609), Strena seu de Nive Sexangula (1611), and Harmonices Mundi Libri V (1619). Kepler bridged…
+:excerpt: Imperial Mathematician, astronomer, and geometer. Author of Mysterium Cosmographicum (1596/1621), Astronomia Nova (1609), Strena seu de Nive Sexangula (1611), and Harmonices Mundi Libri V (1619).
 
 .. _person-kepler:
 
