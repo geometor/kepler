@@ -10,7 +10,7 @@
 
 .. picture:: 0025.g1.png
    :alt: Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)
-   :caption: Woodcut headpiece opening the 1611 dedication (Frankfurt, 1611, p. 3, fol. 0025).
+   :caption: Woodcut headpiece opening the 1611 dedication (Frankfurt, 1611, p. 3).
 
 Ad Illustrem S. C. Maiest. Consiliarium Imperialem Aulicum, D. :person:`Ioannem Matthaeum Wackherium <wackher>` a Wackhenfels, Equitem Auratum, &c. Literatorum & Philosophorum Maecenatem Dominum meum beneficum.
 

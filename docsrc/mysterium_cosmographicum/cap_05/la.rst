@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quod cubus primum corporum, et inter altissimos planetas
 :canonical_id: Cap. V
 :order: 6
 :folio: mysterium_cosmographicum:0038
@@ -7,8 +8,8 @@
 
 .. _mc-cap_05-la:
 
-Caput V: Quod cubus primum corporum, et inter altissimos planetas
-=================================================================
+Caput V
+=======
 
 .. rst-class:: latin-source
 

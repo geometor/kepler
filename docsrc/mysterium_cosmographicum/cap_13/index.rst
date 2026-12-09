@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XIII
+:subtitle: On Computing the Orbs Inscribed in and Circumscribed About the Bodies
 :order: 14
 :folio: mysterium_cosmographicum:0054
 :folios: mysterium_cosmographicum:0054, mysterium_cosmographicum:0055, mysterium_cosmographicum:0056, mysterium_cosmographicum:0057
@@ -9,8 +10,8 @@
 .. _mc-cap_13-en:
 .. _mc-cap_13:
 
-Chapter XIII: On Computing the Orbs Inscribed in and Circumscribed About the Bodies
-===================================================================================
+Chapter XIII
+============
 
 Hitherto nothing has been said except certain agreeing signs and plausible indications (*eikota*) of our proposed Theorem. Let us now pass to the astronomical distances (*apostemata*) of the orbs and geometrical demonstrations: unless these agree, we shall undoubtedly have wasted all our preceding labor. First of all, let us see in what proportion the orbs inscribed in each of these five regular bodies stand to those circumscribed about them.
 

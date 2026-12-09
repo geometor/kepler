@@ -47,4 +47,4 @@ Primum igitur sumamus secundum ex positis; Tempora scilicet periodica Planetarum
      - *58*
      - *245. 32. 25.*
 
-.. [#f_0285_n1] *Nota diplomatica (1619, p. 193)*: The 1619 Linz print misprints Saturn's periodic time in days as ``18769.`` (for ``10759.``, printed correctly in the immediately following bisection table on p. 194 / fol. ``0286``); preserved verbatim.
+.. [#f_0285_n1] *Nota diplomatica (1619, p. 193)*: The 1619 Linz print misprints Saturn's periodic time in days as ``18769.`` (for ``10759.``, printed correctly in the immediately following bisection table on p. 194 / ); preserved verbatim.

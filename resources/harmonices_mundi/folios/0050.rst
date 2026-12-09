@@ -18,19 +18,21 @@ At subtensa septem quindecimis, hoc est 14 Tricesimis, utitur latere Triacontago
 XLV. Propositio.
 ----------------
 
-**Heptagonus & figurae ab eo omnes, quae numerum laterum ex Primis (sic dictis) unum habent, earumque stellae, totaeque adeo classes ab iis derivatae, extra circulum descriptione Geometrica carent : in circulo, etsi laterum quantitas est necessaria, illam tamen ignorari aeque necesse est.**
+.. enunciation::
+
+   Heptagonus & figurae ab eo omnes, quae numerum laterum ex Primis (sic dictis) unum habent, earumque stellae, totaeque adeo classes ab iis derivatae, extra circulum descriptione Geometrica carent : in circulo, etsi laterum quantitas est necessaria, illam tamen ignorari aeque necesse est.
 
 Magna res agitur, per hunc enim effectum stetit, quo minus Heptagonus, & caeterae hujus generis figurae, a Deo fuerint adhibitae ad ornatum Mundi, ut sunt quidem adhibitae scibiles figurae in superioribus explicatae.
 
 .. container:: kepler-plate-pair
 
    .. picture:: 0050.g1.png
-      :alt: Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32, fol. 0050)
-      :caption: Editio princeps (Lincii 1619, Lib. I, p. 32, fol. 0050): Septangulum regulare BCDEFGH cum diagonalibus et triangulo BEF.
+      :alt: Archival 1619 woodcut of the regular heptagon BCDEFGH inscribed in a circle (Harmonices Mundi I.45, p. 32)
+      :caption: Editio princeps (Lincii 1619, Lib. I, p. 32): Septangulum regulare BCDEFGH cum diagonalibus et triangulo BEF.
 
    .. picture:: 0050.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32, fol. 0050)
-      :caption: Vectorisatio calibrata (0050.g1.svg): Septangulum BCDEFGH cum triangulo aequicruro BEF.
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32)
+      :caption: Vectorisatio calibrata Septangulum BCDEFGH cum triangulo aequicruro BEF.
 
 Sit igitur Heptagonus BCDEFGH, & connectantur anguli omnes cum omnibus, & sit A centrum circuli, & Diameter BAP, & A connectatur cum E.
 

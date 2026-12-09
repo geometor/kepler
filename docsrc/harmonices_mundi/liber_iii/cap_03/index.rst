@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. III
+:subtitle: On Harmonic Means and the Trinity of Concordant Sounds
 :order: 4
 :folio: harmonices_mundi:0118
 :folios: harmonices_mundi:0118, harmonices_mundi:0119, harmonices_mundi:0120, harmonices_mundi:0121
@@ -8,12 +9,8 @@
 .. _hm-liber-iii-cap_03-en:
 .. _hm-liber-iii-cap_03:
 
-Chapter III: On Harmonic Means and the Trinity of Concordant Sounds
-===================================================================
-
-**Chapter III.**
-
-*On harmonic means, and the trinity of concordant sounds.*
+Chapter III
+===========
 
 Empty is that definition of Harmonic proportion which makes it that wherein, for three numbers in natural order, the excesses of adjacent pairs match the ratio of the extremes: as in :math:`3, 4, 6`, the greatest :math:`6` doubles the least :math:`3`, and the difference :math:`2` between the larger pair :math:`4, 6` doubles the difference :math:`1` between the smaller pair :math:`4, 3`.
 

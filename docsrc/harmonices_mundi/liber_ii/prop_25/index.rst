@@ -15,9 +15,9 @@
 Proposition XXV
 ===============
 
-**Proposition XXV.**
+.. enunciation::
 
-*The most perfect and regular congruences of plane figures for forming a solid figure are five.*
+   The most perfect and regular congruences of plane figures for forming a solid figure are five.
 
 This is a :ref:`scholium to the last proposition of the last book of Euclid <euclid:xiii.18>` (:just:`XIII.18 <euclid:xiii.18>`). For by Proposition XV of this book, we begin with three angles, and by Proposition XVI we leave off at six triangles, four squares, and three hexagons, because by Proposition XVII [XVIII] these equal four right angles.
 
@@ -50,15 +50,15 @@ This distribution can be tested by numbers; it carries necessity with it; it doe
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g1.png
-      :alt: Archival 1619 copperplate of the Five Elemental Platonic Solids (Harmonices Mundi Book II, Plates Oo–Rr)
-      :caption: Archival scan (Linz 1619, Lib. II, fol. 0081): The Five Platonic Solids with elemental motifs (Plates Oo–Rr).
       :class: archival-plate
+      :alt: Archival 1619 copperplate of the Five Elemental Platonic Solids (Harmonices Mundi Book II, Plates Oo–Rr)
+      :caption: Archival scan (Linz 1619, Lib. II): The Five Platonic Solids with elemental motifs (Plates Oo–Rr).
 
    .. picture:: 0074.g1.png
-      :alt: Archival 1619 solid-angle congruence woodcuts (Harmonices Mundi Book II, p. 58, fol. 0074)
-      :caption: Archival scan (Linz 1619, Lib. II, p. 58, fol. 0074): Solid-angle closure diagrams.
       :class: archival-plate
+      :alt: Archival 1619 solid-angle congruence woodcuts (Harmonices Mundi Book II, p. 58)
+      :caption: Archival scan (Linz 1619, Lib. II, p. 58): Solid-angle closure diagrams.
 
    .. picture:: 0074.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 solid-angle congruence woodcuts (Harmonices Mundi Book II, p. 58, fol. 0074)
-      :caption: Calibrated vectorization (0074.g1.svg): Archival scan (Linz 1619, Lib. II, p. 58, fol. 0074): Solid-angle closure diagrams.
+      :alt: Calibrated interactive vectorization: Archival 1619 solid-angle congruence woodcuts (Harmonices Mundi Book II, p. 58)
+      :caption: Calibrated vectorization Archival scan (Linz 1619, Lib. II, p. 58): Solid-angle closure diagrams.

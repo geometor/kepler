@@ -14,8 +14,8 @@ secundum [#f_0302_secundum]_ igitur sceleton erit, in quo inter Terram & ♀ est
 .. container:: kepler-plate-pair
 
    .. picture:: 0302.g1.png
-      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Molle (Ut ♮ [pro b] concordet and Ut c concordet) (Harmonices Mundi V.7, p. 210, fol. 0302)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 210, fol. 0302): Harmoniae Planetarum omnium seu universales Generis Mollis (*Ut ♮ [pro b] concordet.* / *Ut c concordet.*).
+      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Molle (Ut ♮ [pro b] concordet and Ut c concordet) (Harmonices Mundi V.7, p. 210)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 210): Harmoniae Planetarum omnium seu universales Generis Mollis (*Ut ♮ [pro b] concordet.* / *Ut c concordet.*).
 
 *Ut ♮* [#f_0302_b]_ *concordet:* Rursum hic in tensione media concurrunt Satutnus [#f_0302_satutnus]_ motu perihelio, Jupirer [#f_0302_jupirer]_ aphelio, Mercurius perihelio. In tensione altissima fere concurrit perihelius Telluris motus.
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quibus in rebus ad motus Planetarum pertinentibus, expressae sint a Creatore proportiones Harmonicae, et quomodo?
 :canonical_id: V.Cap. IV
 :order: 4
 :folio: harmonices_mundi:0284
@@ -7,8 +8,8 @@
 
 .. _hm-cap_04-la:
 
-Caput IV: Quibus in rebus ad motus Planetarum pertinentibus, expressae sint a Creatore proportiones Harmonicae, et quomodo?
-===========================================================================================================================
+Caput IV
+========
 
 .. rst-class:: latin-source
 
@@ -238,9 +239,9 @@ Porro magnum discrimen interest inter explicatas singulorum Planetarum Harmonias
 
 ----
 
-.. [#f_0285_n1] *Nota diplomatica (1619, p. 193)*: The 1619 Linz print misprints Saturn's periodic time in days as ``18769.`` (for ``10759.``, printed correctly in the immediately following bisection table on p. 194 / fol. ``0286``); preserved verbatim.
+.. [#f_0285_n1] *Nota diplomatica (1619, p. 193)*: The 1619 Linz print misprints Saturn's periodic time in days as ``18769.`` (for ``10759.``, printed correctly in the immediately following bisection table on p. 194 / ); preserved verbatim.
 
-.. [#f_0286_n1] *Nota diplomatica (1619, p. 194)*: The 1619 Linz table misprints the Earth's period as ``355. 15`` (for ``365. 15``, printed correctly on p. 193 / fol. ``0285``); preserved verbatim.
+.. [#f_0286_n1] *Nota diplomatica (1619, p. 194)*: The 1619 Linz table misprints the Earth's period as ``355. 15`` (for ``365. 15``, printed correctly on p. 193 / ); preserved verbatim.
 
 .. [#f_0286_n2] *Nota diplomatica (1619, p. 194)*: The 1619 Linz print reads ``Mereurius`` (``e`` for ``c``, misprint for ``Mercurius``); preserved verbatim.
 

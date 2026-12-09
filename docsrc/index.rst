@@ -40,7 +40,7 @@ Interactive Studios & Key Features
 
       **Live Celestial Music & Just-Intonation Studio**
 
-      Hear Kepler's seven engraved planetary melodies (folio ``0299``), ignite the elliptical **Keplerian Orbital Orrery Choir**, strike all **Four Universal Creation Chords** (folios ``0301``–``0302``), and pluck the **1596/1619 Vibrating Brass Monochord** inside the :ref:`Celestial Music Studio <harmonices-audio-studio>` (`Full-Screen Studio <_static/harmonices-mundi-studio.html>`_, `Planetary Motet .MP3 <_static/audio/kepler_planetary_motet.mp3>`_, `Creation Chords .MP3 <_static/audio/kepler_creation_chords.mp3>`_, and `Just-Intonation .MIDI <_static/audio/kepler_harmonices_1619.mid>`_).
+ Hear Kepler's seven engraved planetary melodies, ignite the elliptical **Keplerian Orbital Orrery Choir**, strike all **Four Universal Creation Chords**, and pluck the **1596/1619 Vibrating Brass Monochord** inside the :ref:`Celestial Music Studio <harmonices-audio-studio>` (`Full-Screen Studio <_static/harmonices-mundi-studio.html>`_, `Planetary Motet.MP3 <_static/audio/kepler_planetary_motet.mp3>`_, `Creation Chords.MP3 <_static/audio/kepler_creation_chords.mp3>`_, and `Just-Intonation.MIDI <_static/audio/kepler_harmonices_1619.mid>`_).
 
    .. container:: home-feature-card
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De causis consonantiarum
 :canonical_id: III.Cap. I
 :order: 2
 :folio: harmonices_mundi:0100
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_01-la:
 
-Caput I: De causis consonantiarum
-=================================
+Caput I
+=======
 
 .. rst-class:: latin-source
 

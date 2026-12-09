@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Divisio Zodiaci, et aspectus
 :canonical_id: Cap. XII
 :order: 13
 :folio: mysterium_cosmographicum:0048
@@ -7,8 +8,8 @@
 
 .. _mc-cap_12-la:
 
-Caput XII: Divisio Zodiaci, et aspectus
-=======================================
+Caput XII
+=========
 
 .. rst-class:: latin-source
 
@@ -25,8 +26,8 @@ Esto proposita fides aliqua, eiusque sonus Γ ut. Igitur quot occurrunt voces a 
 .. container:: kepler-plate-pair
 
    .. picture:: 0050.g1.png
-      :alt: Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40, fol. 0050)
-      :caption: Editio princeps (Tubingae 1596, p. 40, fol. 0050): Schemata musica septem consonantiarum supra Γ ut earumque divisionum fidis in numeris.
+      :alt: Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40)
+      :caption: Editio princeps (Tubingae 1596, p. 40): Schemata musica septem consonantiarum supra Γ ut earumque divisionum fidis in numeris.
       :class: archival-plate
 
 Vide nunc & ipsas harmonias, & fidium proportiones in numeris: ubi Nota ima significat vocem integrae fidis; suprema, vocem partis brevioris; media, vocem partis longioris; Numerus imus indicat in quot partes fides dividenda sit; reliqui, longitudines partium.
@@ -42,8 +43,8 @@ Erunt igitur ad Cubum, Pyramida & Octaedron accommodandae perfectae harmoniae, a
 .. container:: kepler-plate-pair
 
    .. picture:: 0052.g1.svg
-      :alt: Calibrated vectorization (.euclid-graphic): Six circle-inscribed polygons and star polygons (Cap. XII, p. 42, fol. 0052)
-      :caption: Vectorisatio calibrata (0052.g1.svg): Quadrangulum, diameter, pentagonum, hexagonum, pentagramma (†) et octagramma (\*).
+      :alt: Calibrated vectorization (.euclid-graphic): Six circle-inscribed polygons and star polygons (Cap. XII, p. 42)
+      :caption: Vectorisatio calibrata Quadrangulum, diameter, pentagonum, hexagonum, pentagramma (†) et octagramma (\*).
 
 Veniamus modo ad aspectus. Et quandoquidem modo ex fide circulum fecimus: facile est videre, quomodo tres perfectae harmoniae pulcherrime cum tribus perfectis aspectibus comparari possint sc. cum ☍, △, □. Imperfecta vero prior B mollis ad unguem similis est sextili, cuius haec nota, ⚹, quemque debilissimum esse ferunt.
 

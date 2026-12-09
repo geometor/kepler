@@ -398,12 +398,78 @@
         "| **Primary Latin Witness:** *Editio princeps* (Frankfurt am Main: Tampach, 1611, 24 pp.); Christian Frisch, *Opera Omnia* VII (1868), pp. 715–730.",
         "| **GEOMETOR Edition:** English Translation, Vetted 1611 Latin Witness, Summaries & Auditable Folio Provenance."
       ],
-      "intro": ".. picture:: 0023.g1.png\n   :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula\n   :caption: Archival 1611 woodcut printer's device of Godefrid Tampach (Frankfurt am Main, fol. 0023).\n   :class: archival-plate",
+      "intro": ".. picture:: 0023.g1.png\n   :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula\n   :caption: Archival 1611 woodcut printer's device of Godefrid Tampach (Frankfurt am Main).\n   :class: archival-plate",
       "separator_before_collection": false,
       "collection_heading": "Table of Contents",
       "collection": {
         "sort": "order"
       }
+    }
+  ],
+  "docsrc_subdir": "strena_sexangula",
+  "title_folio_id": "0023",
+  "units": [
+    {
+      "unit_id": "strena_sexangula/sec_01",
+      "rel_docsrc": "strena_sexangula/sec_01",
+      "heading": "Pars I",
+      "subtitle": "",
+      "canonical_id": "§ 1",
+      "order": 1,
+      "anchor": "strena-sec_01-la",
+      "extra_anchors": [
+        "unit-2-strena-snowflake-la"
+      ],
+      "folio_order": [],
+      "track_filename": "la.rst",
+      "track_type": "la",
+      "rst_class": "latin-source",
+      "skip_leading_headings": true
+    },
+    {
+      "unit_id": "strena_sexangula/sec_02",
+      "rel_docsrc": "strena_sexangula/sec_02",
+      "heading": "Pars II",
+      "subtitle": "",
+      "canonical_id": "§ 2",
+      "order": 2,
+      "anchor": "strena-sec_02-la",
+      "extra_anchors": [],
+      "folio_order": [],
+      "track_filename": "la.rst",
+      "track_type": "la",
+      "rst_class": "latin-source",
+      "skip_leading_headings": true
+    },
+    {
+      "unit_id": "strena_sexangula/sec_03",
+      "rel_docsrc": "strena_sexangula/sec_03",
+      "heading": "Pars III",
+      "subtitle": "",
+      "canonical_id": "§ 3",
+      "order": 3,
+      "anchor": "strena-sec_03-la",
+      "extra_anchors": [],
+      "folio_order": [],
+      "track_filename": "la.rst",
+      "track_type": "la",
+      "rst_class": "latin-source",
+      "skip_leading_headings": true
+    },
+    {
+      "unit_id": "strena_sexangula/sec_04",
+      "rel_docsrc": "strena_sexangula/sec_04",
+      "heading": "Pars IV",
+      "subtitle": "",
+      "canonical_id": "§ 4",
+      "order": 4,
+      "anchor": "strena-sec_04-la",
+      "extra_anchors": [],
+      "folio_order": [],
+      "track_filename": "la.rst",
+      "track_type": "la",
+      "rst_class": "latin-source",
+      "skip_leading_headings": true
     }
   ]
 }

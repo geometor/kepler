@@ -12,8 +12,8 @@ Propositio XVI
 
 .. rst-class:: latin-source
 
-**XVI. PROPOSITIO.**
+.. enunciation::
 
-Angulorum, in plano congruentium, summa semper est 4 rectorum, nunquam major: congruentium in solido est minor hac summa.
+   Angulorum, in plano congruentium, summa semper est 4 rectorum, nunquam major: congruentium in solido est minor hac summa.
 
 *In plano enim non plures 4 rectis unum punctum circumstant: ergo cum aequatur summa 4 rectorum, tunc hiatus nullus relinquitur, & per def. I. congruentia tunc est in plano. Si planum sternunt anguli, ad soliditatem non assurgunt. Et vicissim, si anguli aptati in plano relinquunt hiatum, quando sc. sunt minores 4 rectis,* *tunc adductis duobus lateribus circa hiatum, & excluso hiatu, necesse est, assurgere angulum & solidari. In figura H typi aenei Fol. sequ. 53, sunt picti tres Pentagoni in planitiem strati & hiantes.*

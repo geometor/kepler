@@ -12,8 +12,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0079.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III — Congruentiae planae Bb–Ll
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
+      :alt: Editio princeps (Lincii 1619, Lib. II): Tabula aenea III — Congruentiae planae Bb–Ll
+      :caption: Editio princeps (Lincii 1619, Lib. II): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
 
 | **TABULA AENEA III (ad fol. 54): Bb–Ll**
 | *Bb.* Stella Decangula cum Pentagonis inaequalibus et Decagonis vacuis hiulcis (Prop. XIX).

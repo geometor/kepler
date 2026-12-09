@@ -13,12 +13,12 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0027.g1.png
-      :alt: Tabella II (Tubingae 1596, post cap. 1, p. 18, fol. 0027): Ordo sphaerarum coelestium et epicycli secundum Veterum sententiam
-      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18, fol. 0027): Tabella II — Ordo sphaerarum coelestium, epicycli & arcus prosthaphaereseon secundum Veterum sententiam.
+      :alt: Tabella II (Tubingae 1596, post cap. 1, p. 18): Ordo sphaerarum coelestium et epicycli secundum Veterum sententiam
+      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18): Tabella II — Ordo sphaerarum coelestium, epicycli & arcus prosthaphaereseon secundum Veterum sententiam.
 
    .. picture:: 0027.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella II (Tubingae 1596, fol. 0027)
-      :caption: Vectorisatio calibrata (0027.g1.svg): Tabella II — Epicycli Ptolemaici (Saturnus l, Iupiter i, Mars g, Venus, Mercurius) et quinque arcus prosthaphaereseon (12°, 22°, 43°, 84°, 92°).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella II (Tubingae 1596)
+      :caption: Vectorisatio calibrata Tabella II — Epicycli Ptolemaici (Saturnus l, Iupiter i, Mars g, Venus, Mercurius) et quinque arcus prosthaphaereseon (12°, 22°, 43°, 84°, 92°).
 
 In centro :g:`TERRA <0027.g1:Terra>` est, sola immobilis.
 

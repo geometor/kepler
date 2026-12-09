@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De Tetrachordis et usu syllabarum, Ut, re, mi, fa, sol, la
 :canonical_id: III.Cap. X
 :order: 11
 :folio: harmonices_mundi:0145
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_10-la:
 
-Caput X: De Tetrachordis et usu syllabarum, Ut, re, mi, fa, sol, la
-===================================================================
+Caput X
+=======
 
 .. rst-class:: latin-source
 
@@ -17,8 +18,8 @@ Veteribus usitatum erat, Systema octavae distinguere in duo Tetrachorda, idque d
 .. container:: kepler-plate-pair
 
    .. picture:: 0145.g1.png
-      :alt: Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55, fol. 0145)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 55, fol. 0145): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct).
+      :alt: Archival 1619 musical staff contrasting Tetrachorda Synemmena and Tetrachorda Diezeugmena (Harmonices Mundi Book III, p. 55)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 55): Tetrachorda Synemmena (conjunct) and Tetrachorda Diezeugmena (disjunct).
       :class: archival-plate
 
 Causa ipsis cogitandi de Systemate Tetrachordi, fuit ista, quod videbant in una diatessaron consonantia, esse Tonos duos semis : & nos habemus Tonum majorem, minorem & semitonium in Diatessaron perfecto, in Concordantia scilicet minori (nam 4. 5. & 5. 5. [#f_0145_55]_ ne quidem pro concordantiis habebantur) omnia elementa concinna ; & semitonium quidem vel imo loco, vel medio, vel summo. Omnis igitur Cantus videbatur ipsis comprehendi tribus Tetrachordorum formis. [#f_0145_staff2]_

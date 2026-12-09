@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XX
+:subtitle: What the Proportion of the Motions to the Orbs Is
 :order: 21
 :folio: mysterium_cosmographicum:0081
 :folios: mysterium_cosmographicum:0081, mysterium_cosmographicum:0082, mysterium_cosmographicum:0083, mysterium_cosmographicum:0084, mysterium_cosmographicum:0085, mysterium_cosmographicum:0086
@@ -8,8 +9,8 @@
 .. _mc-cap_20-en:
 .. _mc-cap_20:
 
-Chapter XX: What the Proportion of the Motions to the Orbs Is
-=============================================================
+Chapter XX
+==========
 
 *What the proportion of the motions is to the orbs.*
 

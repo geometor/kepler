@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De ortu concinnorum intervallorum quae Consonis minora sunt
 :canonical_id: III.Cap. IV
 :order: 5
 :folio: harmonices_mundi:0121
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_04-la:
 
-Caput IV: De ortu concinnorum intervallorum quae Consonis minora sunt
-=====================================================================
+Caput IV
+========
 
 .. rst-class:: latin-source
 

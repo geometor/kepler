@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XVIII
+:subtitle: On the Discrepancy in General of the Prosthaphaereses Derived from the Bodies from the Copernican Ones, and on the Subtlety of Astronomy
 :order: 19
 :folio: mysterium_cosmographicum:0070
 :folios: mysterium_cosmographicum:0070, mysterium_cosmographicum:0071, mysterium_cosmographicum:0072, mysterium_cosmographicum:0073, mysterium_cosmographicum:0074, mysterium_cosmographicum:0075, mysterium_cosmographicum:0076, mysterium_cosmographicum:0077
@@ -8,8 +9,8 @@
 .. _mc-cap_18-en:
 .. _mc-cap_18:
 
-Chapter XVIII: On the Discrepancy in General of the Prosthaphaereses Derived from the Bodies from the Copernican Ones, and on the Subtlety of Astronomy
-=======================================================================================================================================================
+Chapter XVIII
+=============
 
 *On the disagreement in general between the prosthaphaereses from the solids and those of Copernicus, and on the exactness of Astronomy.*
 

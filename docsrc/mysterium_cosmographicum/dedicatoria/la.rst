@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Ad Illustres Styriae Ordines
 :canonical_id: Dedicatoria
 :order: 0
 :folio: mysterium_cosmographicum:0008
@@ -7,8 +8,8 @@
 
 .. _mc-dedicatoria-la:
 
-Epistola Dedicatoria: Ad Illustres Styriae Ordines
-==================================================
+Epistola Dedicatoria
+====================
 
 .. rst-class:: latin-source
 

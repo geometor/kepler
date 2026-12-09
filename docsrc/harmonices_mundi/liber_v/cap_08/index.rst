@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. VIII
+:subtitle: Which in the Celestial Concords Takes the Part of the Discantus, Which of the Alto, Which of the Tenor, and Which of the Bass?
 :order: 8
 :folio: harmonices_mundi:0305
 :folios: harmonices_mundi:0305
@@ -8,8 +9,8 @@
 .. _hm-cap_08-en:
 .. _hm-cap_08:
 
-Chapter VIII: Which in the Celestial Concords Takes the Part of the Discantus, Which of the Alto, Which of the Tenor, and Which of the Bass?
-============================================================================================================================================
+Chapter VIII
+============
 
 *Which among the celestial consonances takes the part of the Discantus, which the Alto, which the Tenor, and which the Bass?*
 

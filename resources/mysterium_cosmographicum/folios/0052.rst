@@ -13,12 +13,12 @@ donec in primum punctum redeas, fiet quadrangulum, quale planum etiam Cubus obti
 .. container:: kepler-plate-pair
 
    .. picture:: 0052.g1.png
-      :alt: Archival 1596 left-margin woodcuts of six circle-inscribed polygons and star polygons (square, diameter, pentagon, hexagon, pentagram †, and octagram *) (p. 42, fol. 0052)
-      :caption: Editio princeps (Tubingae 1596, p. 42, fol. 0052): Sex divisiones circuli marginales (quadrangulum, diameter, quinquangulum, sexangulum, stella quinquangularis †, stella octangularis \*).
+      :alt: Archival 1596 left-margin woodcuts of six circle-inscribed polygons and star polygons (square, diameter, pentagon, hexagon, pentagram †, and octagram *) (p. 42)
+      :caption: Editio princeps (Tubingae 1596, p. 42): Sex divisiones circuli marginales (quadrangulum, diameter, quinquangulum, sexangulum, stella quinquangularis †, stella octangularis \*).
 
    .. picture:: 0052.g1.svg
-      :alt: Calibrated vectorization (.euclid-graphic): Six circle-inscribed polygons and star polygons (Cap. XII, p. 42, fol. 0052)
-      :caption: Vectorisatio calibrata (0052.g1.svg): Quadrangulum, diameter, pentagonum, hexagonum, pentagramma (†) et octagramma (\*).
+      :alt: Calibrated vectorization (.euclid-graphic): Six circle-inscribed polygons and star polygons (Cap. XII, p. 42)
+      :caption: Vectorisatio calibrata Quadrangulum, diameter, pentagonum, hexagonum, pentagramma (†) et octagramma (\*).
 
 Veniamus modo ad aspectus. Et quandoquidem modo ex fide circulum fecimus: facile est videre, quomodo tres perfectae harmoniae pulcherrime cum tribus perfectis aspectibus comparari possint sc. cum ☍, △, □. Imperfecta vero prior B mollis ad unguem similis est sextili, cuius haec nota, ⚹, quemque debilissimum esse ferunt.
 

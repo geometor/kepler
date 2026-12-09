@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: IV.Cap. III
+:subtitle: What Are the Genera of Harmonized Things, That Is, of Things Whether Sensible or Immaterial in Which Harmonies Are Expressed, Whether by God or by Man, and How?
 :order: 4
 :folio: harmonices_mundi:0213
 :folios: harmonices_mundi:0213, harmonices_mundi:0214, harmonices_mundi:0215, harmonices_mundi:0216, harmonices_mundi:0217, harmonices_mundi:0218
@@ -8,8 +9,8 @@
 .. _hm-liber-iv-cap_03-en:
 .. _hm-liber-iv-cap_03:
 
-Chapter III: What Are the Genera of Harmonized Things, That Is, of Things Whether Sensible or Immaterial in Which Harmonies Are Expressed, Whether by God or by Man, and How?
-=============================================================================================================================================================================
+Chapter III
+===========
 
 *What are the Genera of τῶν ἡρμοσμένων, that is, of things either sensible or immaterial, in which Harmonies are expressed, whether by God or by man, and in what manner?*
 

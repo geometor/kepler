@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Dedicatio
+:subtitle: To the Most Serene and Mighty Prince James, King of Great Britain
 :order: 0
 :folio: harmonices_mundi:0013
 :folios: harmonices_mundi:0013, harmonices_mundi:0014, harmonices_mundi:0015, harmonices_mundi:0016, harmonices_mundi:0017
@@ -8,8 +9,8 @@
 .. _hm-dedicatio-en:
 .. _hm-dedicatio:
 
-Epistle Dedicatory: To the Most Serene and Mighty Prince James, King of Great Britain
-=====================================================================================
+Epistle Dedicatory
+==================
 
 To the Most Serene and Most Mighty Prince and Lord, Lord JAMES, King of Great Britain, France, and Ireland, Defender of the Faith, &c., *my Most Clement Lord.*
 

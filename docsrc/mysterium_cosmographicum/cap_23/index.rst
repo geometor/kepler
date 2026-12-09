@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XXIII
+:subtitle: On the Astronomical Beginning and End of the World, and the Platonic Year
 :order: 24
 :folio: mysterium_cosmographicum:0092
 :folios: mysterium_cosmographicum:0092, mysterium_cosmographicum:0093, mysterium_cosmographicum:0094, mysterium_cosmographicum:0095
@@ -8,10 +9,8 @@
 .. _mc-cap_23-en:
 .. _mc-cap_23:
 
-Chapter XXIII: On the Astronomical Beginning and End of the World, and the Platonic Year
-========================================================================================
-
-*On the astronomical beginning and end of the world, and the Platonic Year.*
+Chapter XXIII
+=============
 
 After the feast, after weariness from fullness, let us come to the sweets. I pose two noble problems: the first concerns the beginning of motion; the second, its end. Surely God did not establish the motions at random, but from one certain starting point and illustrious conjunction of the stars, 
 and at the beginning of the Zodiac, which the Creator fashioned through the inclination of the Earth our home, because all things are for the sake of man. Therefore if the year of Christ 1595 be referred to 5572 of the world (which is commonly and by the most approved authorities reckoned 5557), 

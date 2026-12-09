@@ -12,9 +12,9 @@ Propositio XXVIII
 
 .. rst-class:: latin-source
 
-**XXVIII. PROPOSITIO.**
+.. enunciation::
 
-Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex quibus tredecim oriuntur :term:`Archimedea Corpora <archimedean-solids>`. [#f_p61_archimedes]_
+   Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex quibus tredecim oriuntur :term:`Archimedea Corpora <archimedean-solids>`. [#f_p61_archimedes]_
 
 *Cum enim misceantur in hoc gradu figurae diversae, quare per propos. XXI. miscebuntur aut duarum aut trium specierum figurae. Quod si duarum; tunc inter eas vel sunt Trigoni vel non sunt.*
 
@@ -27,8 +27,8 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
 .. container:: kepler-plate-pair
 
    .. picture:: 0086.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Woodcuts of Archimedean solids numbered 8 through 13
-      :caption: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
+      :alt: Editio princeps (Lincii 1619, Lib. II, p. 62): Woodcuts of Archimedean solids numbered 8 through 13
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 62): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
       :class: archival-plate
 
 *Secundo duo Trigonici & duo Tetragonici minus habent quatuor rectis; Hic igitur congruunt octo Trigoni & sex Tetragoni ad formandum unum Tessareskadecaëdron, quod cuboctaëdron appello.* [#f_p62_ii]_ *Pictum est hic num: octavo. Duo vero Trigonici cum tribus Tetragonicis superant 4 rectos.*
@@ -58,8 +58,8 @@ Perfectae in solido congruentiae gradus inferioris, species sunt tredecim; ex qu
 .. container:: kepler-plate-pair
 
    .. picture:: 0088.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Woodcuts of truncated Archimedean solids numbered 1 through 7
-      :caption: Editio princeps (Lincii 1619, Lib. II, p. 64, fol. 0088): Corpora Archimedea truncata 1–7 (1. Cubus Truncus, 2. Truncum Tetraëdron, 3. Truncum Dodecaëdron, 4. Truncum Icosihedron, 5. Truncum Octaëdron, 6. Truncum Cuboctaëdron, 7. Truncum Icosidodecaëdron).
+      :alt: Editio princeps (Lincii 1619, Lib. II, p. 64): Woodcuts of truncated Archimedean solids numbered 1 through 7
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 64): Corpora Archimedea truncata 1–7 (1. Cubus Truncus, 2. Truncum Tetraëdron, 3. Truncum Dodecaëdron, 4. Truncum Icosihedron, 5. Truncum Octaëdron, 6. Truncum Cuboctaëdron, 7. Truncum Icosidodecaëdron).
       :class: archival-plate
 
 *Unus ergo Pentagonicus cum duobus Hexagonicis minus facit 4 rectis; & congruunt duodecim Pentagoni cum viginti Hexagonis in unum Triacontakaedyhedron, quod appello Truncum Icosihedron.* [#f_p64_x]_ *Formam habes signatam numero 4. Nec plura expectanda a Pentagono. Nam unus Pentagonus cum duobus Heptagonicis jam superat 4. rectos.*

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Prooemium
+:subtitle: On the Origin of Harmonic Proportions, and on the Nature and Differences of Things Pertaining to Song
 :order: 1
 :folio: harmonices_mundi:0092
 :folios: harmonices_mundi:0092, harmonices_mundi:0093, harmonices_mundi:0094, harmonices_mundi:0095, harmonices_mundi:0096, harmonices_mundi:0097, harmonices_mundi:0098, harmonices_mundi:0099
@@ -8,10 +9,8 @@
 .. _hm-liber-iii-prooemium-en:
 .. _hm-liber-iii-prooemium:
 
-Preface: On the Origin of Harmonic Proportions, and on the Nature and Differences of Things Pertaining to Song
-==============================================================================================================
-
-*On the origin of harmonic proportions, and on the nature and differences of things pertaining to song.*
+Preface
+=======
 
 Having hitherto followed the Nature of things, we first spoke of Regular Plane Figures; then we passed on to their Congruences.
 
@@ -53,7 +52,8 @@ Once certain proportions had been discovered—the *fact* (:math:`\tau\tilde{\om
 Nor were Numbers merely Symbols of the three principles, but the Soul itself was now composed by them out of these numbers, all their proportions, and the subdivisions of proportions into sesquialters, sesquitertians, and sesquioctaves: so that the Soul, the bond of Mind and Body, was in its essence nothing other than Harmony, and composed of harmonies.
  To this dogma that consideration doubtless led them, that the human Soul is so greatly delighted by voices which form and contain certain harmonic proportions by their magnitude.
 
-**Digression on the Pythagorean Tetractys.**
+Digression on the Pythagorean Tetractys
+---------------------------------------
 
 From the principles set forth shortly before, it seems that that famous Tetractys must be elicited, the perennial fountain of the human Soul,
  by which the Pythagoreans swore; in my opinion thus, that between pairs of the three cubes :math:`1, 8,` and :math:`27`, for instance between :math:`1` and :math:`8`, there are two mean proportionals, :math:`2` and :math:`4`. Thus the four numbers :math:`1, 2, 4, 8`, whose sum is :math:`15`, or :math:`1, 3, 9, 27`, whose sum is :math:`40`, make that Tetractys.
@@ -139,7 +139,8 @@ For these reasons, therefore, for twenty years now I have judged that I must lab
  But of these things more now, once we have handed down this very doctrine through its chapters: which let us begin with God, speaking everywhere indeed of Song, that is, of harmonic intervals not abstract, but concrete with sound; yet to the learned ears of the mind we shall everywhere imply intervals abstracted from sounds,
  inasmuch as they bring forth their grace not only in sounds and in human Song, but also in other things lacking sound, as we shall hear in the fourth and fifth books.
 
-**CHAPTERS OF BOOK III.**
+Chapters of Book III
+--------------------
 
 * **Chapter I.** Origin of Consonances from their own proper causes.
 * **Chapter II.** On the seven Harmonic sections of the String, and as many forms of Lesser consonances.

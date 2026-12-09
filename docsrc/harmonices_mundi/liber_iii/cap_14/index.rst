@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. XIV
+:subtitle: On the Modes of Melodies, Which They Call Tones
 :order: 15
 :folio: harmonices_mundi:0156
 :folios: harmonices_mundi:0156, harmonices_mundi:0157, harmonices_mundi:0158, harmonices_mundi:0159, harmonices_mundi:0160, harmonices_mundi:0161, harmonices_mundi:0162, harmonices_mundi:0163, harmonices_mundi:0164
@@ -10,12 +11,8 @@
 .. _hm-liber-iii-cap_14-en:
 .. _hm-liber-iii-cap_14:
 
-Chapter XIV: On the Modes of Melodies, Which They Call Tones
-============================================================
-
-**Chapter XIV.**
-
-*On the Modes of Melodies, which they call Tones.*
+Chapter XIV
+===========
 
 Being about to speak of the Modes, I first remind modern musicians that of those things which they are wont to call Modes—namely, the duple, triple, and similar proportions of the beat (such as they perhaps once made with flutes in Roman comedies)—I shall have nothing to say beyond what has already been said.
 I call Modes those which they themselves with the ancients are wont to call Tones, when it is asked of what Tone a song is. For they are certain qualities or species of concinnous song, divided against one another by the two highest differences of the Genera, the Hard and the Soft.
@@ -46,9 +43,9 @@ but so that, once these minimal intervals are contracted into the usual concinno
 .. container:: kepler-plate-pair
 
    .. picture:: 0157.g1.png
-      :alt: Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
       :class: archival-plate
+      :alt: Archival 1619 12x12 modal lattice Rete intervallorum showing S (Semitonium), D (Diesis), and L (Limma) across pitches G to f# (Harmonices Mundi Book III, p. 67)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 67): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
 
 You see that among the twelve differences of height of the Octave, there is none that agrees with another in the order of its elements.
 

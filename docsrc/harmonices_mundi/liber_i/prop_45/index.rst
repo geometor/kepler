@@ -57,7 +57,7 @@ Behold a common property of many proportions, which indeed necessarily follows a
 
    .. picture:: 0052.g1.svg
       :alt: Calibrated interactive vectorization of the regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34)
-      :caption: Calibrated vectorization (0052.g1.svg): Regular pentagon and pentagram BDFHK.
+      :caption: Calibrated vectorization Regular pentagon and pentagram BDFHK.
 
 In the Pentagonal triangle :math:`BFK`, by bisecting the angle :math:`BKF`, one comes immediately to two isosceles triangles :math:`BKT` and :math:`KTF` as its elements, and from their equal angles :math:`BFK` and :math:`BKT` follows the equality of the sides :math:`BK`, :math:`KT`, :math:`TF`; whereas in the Heptagonal triangle, by trisecting the angle, three elements of the triangle are made, two isosceles triangles :math:`BEI` and :math:`KEF`, and one scalene :math:`IEK` [#f_0052_sch_en]_; nor does a proportion of sides follow a proportion of angles in it, as is known in Geometry. Since therefore the angles of this figure teach nothing further outside the circle, the required triangle is not constructed outside the circle. This figure is therefore not inscribable in a circle through anything prior in knowledge or description, but only through the inscription itself (of whatever sort) is that vague proportion forced into the straits of a single case, and thus the principle is begged: for in order that that may be found by which the inscription is perfected, we are commanded to employ the inscription itself, as though it were already possible beforehand.
 

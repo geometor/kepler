@@ -16,8 +16,8 @@ Age igitur praefigamus duo veluti sceleta Harmoniarum, singula binis numerorum (
 .. container:: kepler-plate-pair
 
    .. picture:: 0301.g1.png
-      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Durum (Ut ♮ concordet and Ut c concordet) (Harmonices Mundi V.7, p. 209, fol. 0301)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 209, fol. 0301): Harmoniae Planetarum omnium seu Universales Generis Duri (*Ut ♮ concordet* / *Ut c concordet*).
+      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Durum (Ut ♮ concordet and Ut c concordet) (Harmonices Mundi V.7, p. 209)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 209): Harmoniae Planetarum omnium seu Universales Generis Duri (*Ut ♮ concordet* / *Ut c concordet*).
 
 *Ut ♮ concordet:* Ad hanc universalem concurrit Saturnus motu aphelio, Terra aphelio, Venus aphelio fere ; in altissima tensione concurrit Venus perihelio ; in media tensione concurrit Saturnus perihelio, Jupiter aphelio, Mercurius perihelio. Ita Saturnus duobus motibus potest concurrere, Mars duobus, Mercurius 4.
 

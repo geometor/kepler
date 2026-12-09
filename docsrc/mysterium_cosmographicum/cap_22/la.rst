@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Planeta cur super aequantis centro aequaliter moveatur
 :canonical_id: Cap. XXII
 :order: 23
 :folio: mysterium_cosmographicum:0089
@@ -7,12 +8,10 @@
 
 .. _mc-cap_22-la:
 
-Caput XXII: Planeta cur super aequantis centro aequaliter moveatur
-==================================================================
+Caput XXII
+==========
 
 .. rst-class:: latin-source
-
-*Planeta cur super aequantis centro aequaliter moveatur.*
 
 Didicisti modo, Lector, etiam imperfecta cognoscere, quo minus metuo, te ultimam hanc & frigidam catastrophen explosurum. Ultimo autem referre volui, cum quia ultimo loco habeo : tum quia cum motibus cohaeret, nec expediri sine XX. capite potest, quamvis ad XIIII. proprie pertineat, uti ibi monitus es.
 
@@ -22,7 +21,7 @@ Cum hanc figuralem coelorum proportionem :person:`Maestlini <maestlin>` censurae
 
    .. picture:: 0090.g1.svg
       :alt: Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D
-      :caption: Vectorisatio calibrata (0090.g1.svg): Circulus concentricus NOLM, eccentricus EFGH et aequans IKPQ.
+      :caption: Vectorisatio calibrata Circulus concentricus NOLM, eccentricus EFGH et aequans IKPQ.
 
 :g:`A <0090.g1:A>` sit fons animae moventis, scilicet Sol. :g:`B <0090.g1:B>` centrum viae :g:`EFGH <0090.g1:cEFGH>`, quam Planeta, sed inaequali passu, incedit, :g:`BD <0090.g1:/ B D />` sit ut :g:`BA <0090.g1:/ A B />`, & CB eius dimidium. Cum igitur :g:`EF <0090.g1:cEFGH>` sit remotior ab :g:`A <0090.g1:A>`, quam :g:`NO <0090.g1:cNOLM>` quantitate :g:`AB <0090.g1:/ A B />` : conveniebat ut Planeta in :g:`EF <0090.g1:cEFGH>` tam tardus esset, ac si duplo longius ab :g:`A <0090.g1:A>` recessisset, quantitate scilicet AD, & super centro :g:`D <0090.g1:D>` curreret. Et econtra, cum :g:`HG <0090.g1:cEFGH>` sit propior ipsi :g:`A <0090.g1:A>` quam :g:`PQ <0090.g1:cNOLM>`, eadem :g:`AB <0090.g1:/ A B />` quantitate, conveniebat, ut Planeta in :g:`GH <0090.g1:cEFGH>` tam velox esset, ac si duplo propius ad :g:`A <0090.g1:A>` accessisset, nimirum itidem quantitate AD. Utrobique ergo tantundem est, ac si super :g:`D <0090.g1:D>` centro incederet. Supra enim Cap: XX. ea motuum ad orbes fuit proportio. Quare cogita, quae ibi loci duae causae per totum circulum concurrerunt, eas hic inversas & permixtas esse. Illic orbis eiusdem integer ambitus maior & remotior periodum auxit, & minor atque propior diminuit : Hic autem circuli :g:`NOPQ <0090.g1:cNOLM>` & :g:`EFGH <0090.g1:cEFGH>` aequales sunt, & huius pars altera remotior, altera propior est centro :g:`A <0090.g1:A>` Soli. Quapropter motrix virtus in :g:`A <0090.g1:A>` agit in :g:`EF <0090.g1:cEFGH>`, & in :g:`GH <0090.g1:cEFGH>`, tanquam planeta illic esset in :g:`IK <0090.g1:cIKPQ>`, hic in :g:`LM <0090.g1:cIKPQ>`. Utriusque autem, tarditatis illius, & velocitatis huius communis mensura invenitur in :g:`D <0090.g1:D>`. Itaque Planeta in :g:`EFGH <0090.g1:cEFGH>` via progrediens, tardus veloxque, nec non mediocris circa R & S fit, perinde tanquam in :g:`IKLM <0090.g1:cIKPQ>`, super :g:`D <0090.g1:D>` centrum aequaliter iret. Iam vide Artifices, qui penitus idem statuerunt. Nempe :person:`Ptolemaeus <ptolemy>` :g:`D <0090.g1:D>` centrum aequantis, & :g:`B <0090.g1:B>` centrum viae planetariae fecit. :person:`Copernicus <copernicus>` vero circa :g:`C <0090.g1:C>` centrum, medium inter :g:`D <0090.g1:D>` & :g:`B <0090.g1:B>`, eccentrum eccentri vel eccentrepicyclum circumducit. Ei ergo fit, ut via planetae sit quam proxime :g:`EFGH <0090.g1:cEFGH>`, sed motus aequalitas, sicut ipsius orbis intermedii inter :g:`EFGH <0090.g1:cEFGH>` & :g:`IKLM <0090.g1:cIKPQ>` circa :g:`C <0090.g1:C>`, ita planetae circa :g:`D <0090.g1:D>`, reguletur.
 

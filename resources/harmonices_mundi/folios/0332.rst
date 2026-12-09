@@ -135,7 +135,7 @@
 
 Non dissimulo, si Harmoniam convergentium Veneris & Mercurii augeam propria proportione motuum Veneris, eademque, ut consequitur, minuam propriam Mercurii; tunc prodire mihi per hanc methodum, intervalla Mercurii & Solis ista, 469. 388. 307. quae valde praecise re-
 
-.. [#f_0332_n1] *Nota diplomatica (1619, p. 240)*: In Table 1, the 1619 Linz printer inadvertently transposed the planetary symbols of rows 3 and 4, printing ``T.`` beside Mars's data (``2467584. ... 1661. 1384``) and ``♂.`` beside Earth's data (``4635322. ... 1017. 983``); preserved verbatim.
+.. [#f_0332_n1] *Nota diplomatica (1619, p. 240)*: In Table 1, the 1619 Linz printer inadvertently transposed the planetary symbols of rows 3 and 4, printing ``T.`` beside Mars's data (``2467584.... 1661. 1384``) and ``♂.`` beside Earth's data (``4635322.... 1017. 983``); preserved verbatim.
 .. [#f_0332_n2] *Nota diplomatica (1619, p. 240)*: In Table 2 (``In Echino`` row), the 1619 Linz printer set ``☿. 726.`` instead of ``♀. 726.`` (Venus's aphelion, confirmed by the immediately following prose ``non plane ad ipsum summum Veneris, latera Echini``); preserved verbatim.
 .. [#f_0332_n3] *Nota diplomatica (1619, p. 240)*: In Table 2 row 7, the 1619 Linz print reads ``In Quadraro Octaedri`` (``r`` for ``t`` in ``Quadrato``); preserved verbatim.
 .. [#f_0332_n4] *Nota diplomatica (1619, p. 240)*: The 1619 Linz print sets the Greek nominative ending ligature ``-ος`` in ``ἐνδεχόμενος`` (instead of accusative ``ἐνδεχόμενον`` agreeing with ``κόσμον ἁρμονικὸν``, carried over from the nominative Galen quotation on the Liber V title page); preserved verbatim.

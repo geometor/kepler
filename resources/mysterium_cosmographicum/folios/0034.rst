@@ -11,8 +11,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0034.g1.png
-      :alt: Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Folding copperplate of the five nested Platonic solids between the six planetary orbs
-      :caption: Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Orbium planetarum dimensiones, et distantias per quinque regularia corpora geometrica exhibens.
+      :alt: Tabula III (Tubingae 1597, ad p. 24): Folding copperplate of the five nested Platonic solids between the six planetary orbs
+      :caption: Tabula III (Tubingae 1597, ad p. 24): Orbium planetarum dimensiones, et distantias per quinque regularia corpora geometrica exhibens.
 
 | **TABULA III. ORBIUM PLANETARUM DIMENSIONES, ET DISTANTIAS PER QUINQUE**
 | **REGULARIA CORPORA GEOMETRICA EXHIBENS.**

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Epilogus de Sole, coniecturalis
 :canonical_id: V.Cap. X
 :order: 10
 :folio: harmonices_mundi:0336
@@ -7,8 +8,8 @@
 
 .. _hm-liber-v-cap_10-la:
 
-Caput X: Epilogus de Sole, coniecturalis
-========================================
+Caput X
+=======
 
 .. rst-class:: latin-source
 

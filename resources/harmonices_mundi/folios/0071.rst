@@ -17,9 +17,9 @@
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_20
 
-**XX. PROPOSITIO.**
+.. enunciation::
 
-Ex planis angulis trium specierum, locus planus congrue impletur quater.
+   Ex planis angulis trium specierum, locus planus congrue impletur quater.
 
 *Hic non tolerantur tres pluresve trigonici; faciunt enim tres anguli Trigonici duos rectos; relinquitur minus, quam facit summa minimorum post illos, Tetragonici sc. & Pentagonici. Ob id neque duobus Trigonicis sociandi duo Tetragonici, aut majores, quia non relinqueretur satis spacii pro angulo figurae tertiae speciei.*
 

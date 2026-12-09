@@ -14,12 +14,12 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0239.g1.png
-      :alt: Archival 1619 woodcuts of Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149, fol. 0239)
-      :caption: Editio princeps (Lincii 1619, Lib. IV, p. 149, fol. 0239): Decagon/Pentagram and Octagon/Octagram aspect congruences.
+      :alt: Archival 1619 woodcuts of Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149)
+      :caption: Editio princeps (Lincii 1619, Lib. IV, p. 149): Decagon/Pentagram and Octagon/Octagram aspect congruences.
 
    .. picture:: 0239.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149, fol. 0239)
-      :caption: Vectorisatio calibrata (0239.g1.svg): Decagon/Pentagram and Octagon/Octagram aspect congruences.
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149)
+      :caption: Vectorisatio calibrata Decagon/Pentagram and Octagon/Octagram aspect congruences.
 
 *Est & peculiaris praerogativa Biquintilis, prae Tridecili & Trioctili, etiamque Quincunce, quod stella Pentagonica, primaria sc. illius figura, aptissimum & Trigonici aemulum habet angulum: quia ut tres anguli Trigoni, sic etiam quinque anguli stellae Pentagonicae, junctim utrinque aequantur duobus rectis, ut sic latera angulos formantia, circuli arcus,*
 

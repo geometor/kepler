@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Ad Serenissimum et Potentissimum Principem D. Iacobum
 :canonical_id: Dedicatio
 :order: 0
 :folio: harmonices_mundi:0013
@@ -7,8 +8,8 @@
 
 .. _hm-dedicatio-la:
 
-Epistola Dedicatoria: Ad Serenissimum et Potentissimum Principem D. Iacobum
-===========================================================================
+Epistola Dedicatoria
+====================
 
 .. rst-class:: latin-source
 
@@ -31,6 +32,6 @@ Interim Maiest. Tuam Reverend. [#f_regiam]_ supplex rogo, ut & hoc opus Harmonic
 
 ----
 
-.. [#f_regiam] *Nota diplomatica (1619, fol. 0017)*: The 1619 Linz print contains the compositor's slip ``Reuerend.`` (abbreviated with a supralinear bar); in this witness an early ink hand has struck through ``euerend.`` and interlined ``egiam`` to restore ``Regiam`` (*Maiestatem Tuam Regiam*).
+.. [#f_regiam] *Nota diplomatica (1619)*: The 1619 Linz print contains the compositor's slip ``Reuerend.`` (abbreviated with a supralinear bar); in this witness an early ink hand has struck through ``euerend.`` and interlined ``egiam`` to restore ``Regiam`` (*Maiestatem Tuam Regiam*).
 
-.. [#f_idibus] *Nota diplomatica (1619, fol. 0017)*: The 1619 Linz print reads ``Ididus`` (compositor's misprint for ``Idibus``, i.e., the Ides of February, 13 February 1619).
+.. [#f_idibus] *Nota diplomatica (1619)*: The 1619 Linz print reads ``Ididus`` (compositor's misprint for ``Idibus``, i.e., the Ides of February, 13 February 1619).

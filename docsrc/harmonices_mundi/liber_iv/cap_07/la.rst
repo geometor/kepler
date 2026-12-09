@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Epilogus, de Natura sublunari, facultatibusque Animae inferioribus, praesertim iis, quibus Astrologia nititur
 :canonical_id: IV.Cap. VII
 :order: 8
 :folio: harmonices_mundi:0247
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_07-la:
 
-Caput VII: Epilogus, de Natura sublunari, facultatibusque Animae inferioribus, praesertim iis, quibus Astrologia nititur
-========================================================================================================================
+Caput VII
+=========
 
 .. rst-class:: latin-source
 
@@ -156,7 +157,7 @@ Porro haec ego de Anima disputavi hactenus, non equidem hoc consilio, ut philoso
 
 .. [#f_0262_n3] *Nota diplomatica (1619, p. 172)*: The 1619 Linz print omits the sentence-ending period between ``dei`` and ``Nullam``.
 
-.. [#f_0264_n1] *Nota diplomatica (1619, p. 174)*: Cross-page dittography in the 1619 Linz print: p. 173 (fol. ``0263``) ends ``quæ arte-`` (catchword ``ria in``), while p. 174 (fol. ``0264``) begins ``teria in cor fœtus``, duplicating the syllable ``-te-`` (for ``arteria``); preserved verbatim.
+.. [#f_0264_n1] *Nota diplomatica (1619, p. 174)*: Cross-page dittography in the 1619 Linz print: p. 173 ends ``quæ arte-`` (catchword ``ria in``), while p. 174 begins ``teria in cor fœtus``, duplicating the syllable ``-te-`` (for ``arteria``); preserved verbatim.
 
 .. [#f_0264_n2] *Nota diplomatica (1619, p. 174)*: The 1619 Linz print reads ``ttanſitus`` (doubled ``t`` for ``tranſitus``); preserved verbatim as ``ttansitus``.
 

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. IX
+:subtitle: On the Diagram, That Is, the Modern Notation of Strings or Voices by Lines, Letters of the Alphabet, and Notes; and on the System
 :order: 10
 :folio: harmonices_mundi:0140
 :folios: harmonices_mundi:0140, harmonices_mundi:0141, harmonices_mundi:0142, harmonices_mundi:0143, harmonices_mundi:0144
@@ -8,10 +9,8 @@
 .. _hm-liber-iii-cap_09-en:
 .. _hm-liber-iii-cap_09:
 
-Chapter IX: On the Diagram, That Is, the Modern Notation of Strings or Voices by Lines, Letters of the Alphabet, and Notes; and on the System
-=============================================================================================================================================
-
-**Chapter IX.**
+Chapter IX
+==========
 
 *On the diagram [staff], that is, the modern notation of strings or voices by lines, letters of the alphabet, and notes; and on the System.*
 

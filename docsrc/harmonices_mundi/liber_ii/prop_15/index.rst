@@ -11,8 +11,8 @@
 Proposition XV
 ==============
 
-**Proposition XV.**
+.. enunciation::
 
-*No fewer than three plane angles meet or rise together to form a solid angle.*
+   No fewer than three plane angles meet or rise together to form a solid angle.
 
 For two would coincide not only along their sides, but across their whole plane surfaces, and would enclose nothing of a solid body—which is contrary to :ref:`the definition of a solid angle in Euclid <euclid:xi.def.11>`.

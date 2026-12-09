@@ -11,8 +11,8 @@
 Proposition XVII
 ================
 
-**Proposition XVII.**
+.. enunciation::
 
-*An odd-sided figure to whose sides are fitted figures of two species cannot meet in the same form at all its angles, either in a plane or in a solid.*
+   An odd-sided figure to whose sides are fitted figures of two species cannot meet in the same form at all its angles, either in a plane or in a solid.
 
 For it comes about at one of its angles that figures of the same species stand on both sides, which does not happen at the other angles. For the reason of this, see figure *C* of the following copperplate.

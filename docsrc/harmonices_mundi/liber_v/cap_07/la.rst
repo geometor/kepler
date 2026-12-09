@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Harmonias universales omnium sex Planetarum, veluti communia Contrapuncta, quadriformia dari
 :canonical_id: V.Cap. VII
 :order: 7
 :folio: harmonices_mundi:0299
@@ -7,8 +8,8 @@
 
 .. _hm-cap_07-la:
 
-Caput VII: Harmonias universales omnium sex Planetarum, veluti communia Contrapuncta, quadriformia dari
-=======================================================================================================
+Caput VII
+=========
 
 .. rst-class:: latin-source
 
@@ -23,8 +24,8 @@ Age igitur praefigamus duo veluti sceleta Harmoniarum, singula binis numerorum (
 .. container:: kepler-plate-pair
 
    .. picture:: 0301.g1.png
-      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Durum (Ut ♮ concordet and Ut c concordet) (Harmonices Mundi V.7, p. 209, fol. 0301)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 209, fol. 0301): Harmoniae Planetarum omnium seu Universales Generis Duri (*Ut ♮ concordet* / *Ut c concordet*).
+      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Durum (Ut ♮ concordet and Ut c concordet) (Harmonices Mundi V.7, p. 209)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 209): Harmoniae Planetarum omnium seu Universales Generis Duri (*Ut ♮ concordet* / *Ut c concordet*).
       :class: archival-plate
 
 *Ut ♮ concordet:* Ad hanc universalem concurrit Saturnus motu aphelio, Terra aphelio, Venus aphelio fere ; in altissima tensione concurrit Venus perihelio ; in media tensione concurrit Saturnus perihelio, Jupiter aphelio, Mercurius perihelio. Ita Saturnus duobus motibus potest concurrere, Mars duobus, Mercurius 4.
@@ -38,8 +39,8 @@ secundum [#f_0302_secundum]_ igitur sceleton erit, in quo inter Terram & ♀ est
 .. container:: kepler-plate-pair
 
    .. picture:: 0302.g1.png
-      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Molle (Ut ♮ [pro b] concordet and Ut c concordet) (Harmonices Mundi V.7, p. 210, fol. 0302)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 210, fol. 0302): Harmoniae Planetarum omnium seu universales Generis Mollis (*Ut ♮ [pro b] concordet.* / *Ut c concordet.*).
+      :alt: Archival 1619 table and musical staves of the universal six-planet harmonies in Genus Molle (Ut ♮ [pro b] concordet and Ut c concordet) (Harmonices Mundi V.7, p. 210)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 210): Harmoniae Planetarum omnium seu universales Generis Mollis (*Ut ♮ [pro b] concordet.* / *Ut c concordet.*).
       :class: archival-plate
 
 *Ut ♮* [#f_0302_b]_ *concordet:* Rursum hic in tensione media concurrunt Satutnus [#f_0302_satutnus]_ motu perihelio, Jupirer [#f_0302_jupirer]_ aphelio, Mercurius perihelio. In tensione altissima fere concurrit perihelius Telluris motus.

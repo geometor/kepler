@@ -16,12 +16,12 @@ Ecce communem affectionem multarum proportionum, quae constitutum quidem septang
 .. container:: kepler-plate-pair
 
    .. picture:: 0052.g1.png
-      :alt: Archival 1619 woodcut of the regular pentagon and pentagram BDFHK for comparison with the heptagon (Harmonices Mundi I.45, p. 34, fol. 0052)
-      :caption: Editio princeps (Lincii 1619, Lib. I, p. 34, fol. 0052): Pentagonum et pentagramma BDFHK cum triangulo pentagonico.
+      :alt: Archival 1619 woodcut of the regular pentagon and pentagram BDFHK for comparison with the heptagon (Harmonices Mundi I.45, p. 34)
+      :caption: Editio princeps (Lincii 1619, Lib. I, p. 34): Pentagonum et pentagramma BDFHK cum triangulo pentagonico.
 
    .. picture:: 0052.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34, fol. 0052)
-      :caption: Vectorisatio calibrata (0052.g1.svg): Pentagonum et pentagramma BDFHK.
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34)
+      :caption: Vectorisatio calibrata Pentagonum et pentagramma BDFHK.
 
 In Pentagonico triangulo BFK per bisectionem BKF anguli statim venitur ad aequicrura BKT & KTF duo ejus elementa, sequiturque aequales eorum angulos BFK, BKT, aequalitas laterum BK, KT, TF; at in Heptagonico, per trisectionem anguli, tria fiunt trianguli elementa, duo aequicrura triangula BEI, KEF, & unum scalenon IEK [#f_0052_sch]_; neque sequitur in eo proportionem angulorum, proportio laterum, ut notum est in Geometria. Cum igitur anguli hujus figurae non doceant quicquam ulterius extra circulum; non struitur igitur triangulum requisitum extra circulum. Non est igitur haec figura in circulum inscriptilis, per aliquid se prius in scientia vel descriptione, sed ipsa demum inscriptione qualicunque, vaga ista proportio cogitur ad unici casus angustias, & sic principium petitur; ut enim id possit inveniri, per quod perficitur inscriptio, jubemur adhibere ipsam inscriptionem, quasi jam antea possibilem.
 

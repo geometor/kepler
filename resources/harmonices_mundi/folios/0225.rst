@@ -14,12 +14,12 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0225.g1.png
-      :alt: Archival 1619 woodcut of Figura I (Diameter / Opposition 180°) and Figura II (Square 90° reciprocally inscribed) (Harmonices Mundi IV.5, p. 135, fol. 0225)
-      :caption: Editio princeps (Lincii 1619, Lib. IV, p. 135, fol. 0225): Figura I (Diameter / Oppositio 180°) & Figura II (Tetragonus 90°).
+      :alt: Archival 1619 woodcut of Figura I (Diameter / Opposition 180°) and Figura II (Square 90° reciprocally inscribed) (Harmonices Mundi IV.5, p. 135)
+      :caption: Editio princeps (Lincii 1619, Lib. IV, p. 135): Figura I (Diameter / Oppositio 180°) & Figura II (Tetragonus 90°).
 
    .. picture:: 0225.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Figura I (Opposition 180°) and Figura II (Quartile 90°) (Harmonices Mundi IV.5, p. 135, fol. 0225)
-      :caption: Vectorisatio calibrata (0225.g1.svg): Figura I (Oppositio 180°) & Figura II (Quadratus 90°).
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Figura I (Opposition 180°) and Figura II (Quartile 90°) (Harmonices Mundi IV.5, p. 135)
+      :caption: Vectorisatio calibrata Figura I (Oppositio 180°) & Figura II (Quadratus 90°).
 
 *Bina namque Schemata sunt ἀντιπεπονθότα, primum diameter sibi ipsi, seu bisecet circulum, ducta per centrum, seu tangat, cum duo radii pro angulo duos rectos seu potius angulum nullum faciunt, in lineam unam rectam ordinati. Idem cogitandum de Conjunctione ☌. vel ☌.* [#f_0225_conj]_ [#f_0225_m1]_ *Planetarum, quae improprie configuratio dicitur. Nam si duo Planetae fuerint sub eodem puncto Zodiaci; tunc in centro angulus nullus est, in circumferentia infiniti, & latera figurae sunt puncta: circulus scilicet est veluti Figura Infinitangula. Haec configuratio non habuit opus repraesentatione oculari.*
 

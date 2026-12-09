@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Primaria demonstrationis delineatio
 :canonical_id: Cap. II
 :order: 3
 :folio: mysterium_cosmographicum:0025
@@ -7,12 +8,10 @@
 
 .. _mc-cap_02-la:
 
-Caput II: Primaria demonstrationis delineatio
-=============================================
+Caput II
+========
 
 .. rst-class:: latin-source
-
-*Primaria demonstrationis delineatio.*
 
 Quibus ita praemissis, ut ad propositum veniam; atque modo recensitas :person:`Copernici <copernicus>` hypotheses de mundo novo, novo argumento probem: rem a primo, quod aiunt, ovo, qua brevitate fieri poterit repetam.
 
@@ -57,8 +56,8 @@ Huc pertinet Tabula Tertia.
 .. container:: kepler-plate-pair
 
    .. picture:: 0034.g1.png
-      :alt: Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Folding copperplate of the five nested Platonic solids between the six planetary orbs
-      :caption: Tabula III (Tubingae 1597, ad p. 24, fol. 0034): Orbium planetarum dimensiones, et distantias per quinque regularia corpora geometrica exhibens.
+      :alt: Tabula III (Tubingae 1597, ad p. 24): Folding copperplate of the five nested Platonic solids between the six planetary orbs
+      :caption: Tabula III (Tubingae 1597, ad p. 24): Orbium planetarum dimensiones, et distantias per quinque regularia corpora geometrica exhibens.
       :class: archival-plate
 
 | **TABULA III. ORBIUM PLANETARUM DIMENSIONES, ET DISTANTIAS PER QUINQUE**

@@ -12,15 +12,17 @@ Propositio XLV
 
 .. rst-class:: latin-source
 
-**Heptagonus & figurae ab eo omnes, quae numerum laterum ex Primis (sic dictis) unum habent, earumque stellae, totaeque adeo classes ab iis derivatae, extra circulum descriptione Geometrica carent : in circulo, etsi laterum quantitas est necessaria, illam tamen ignorari aeque necesse est.**
+.. enunciation::
+
+   Heptagonus & figurae ab eo omnes, quae numerum laterum ex Primis (sic dictis) unum habent, earumque stellae, totaeque adeo classes ab iis derivatae, extra circulum descriptione Geometrica carent : in circulo, etsi laterum quantitas est necessaria, illam tamen ignorari aeque necesse est.
 
 Magna res agitur, per hunc enim effectum stetit, quo minus Heptagonus, & caeterae hujus generis figurae, a Deo fuerint adhibitae ad ornatum Mundi, ut sunt quidem adhibitae scibiles figurae in superioribus explicatae.
 
 .. container:: kepler-plate-pair
 
    .. picture:: 0050.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32, fol. 0050)
-      :caption: Vectorisatio calibrata (0050.g1.svg): Septangulum BCDEFGH cum triangulo aequicruro BEF.
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular heptagon BCDEFGH and chord diagonals (Harmonices Mundi I.45, p. 32)
+      :caption: Vectorisatio calibrata Septangulum BCDEFGH cum triangulo aequicruro BEF.
 
 Sit igitur Heptagonus BCDEFGH, & connectantur anguli omnes cum omnibus, & sit A centrum circuli, & Diameter BAP, & A connectatur cum E.
 
@@ -54,8 +56,8 @@ Ecce communem affectionem multarum proportionum, quae constitutum quidem septang
 .. container:: kepler-plate-pair
 
    .. picture:: 0052.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34, fol. 0052)
-      :caption: Vectorisatio calibrata (0052.g1.svg): Pentagonum et pentagramma BDFHK.
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Regular pentagon and pentagram BDFHK (Harmonices Mundi I.45, p. 34)
+      :caption: Vectorisatio calibrata Pentagonum et pentagramma BDFHK.
 
 In Pentagonico triangulo BFK per bisectionem BKF anguli statim venitur ad aequicrura BKT & KTF duo ejus elementa, sequiturque aequales eorum angulos BFK, BKT, aequalitas laterum BK, KT, TF; at in Heptagonico, per trisectionem anguli, tria fiunt trianguli elementa, duo aequicrura triangula BEI, KEF, & unum scalenon IEK [#f_0052_sch]_; neque sequitur in eo proportionem angulorum, proportio laterum, ut notum est in Geometria. Cum igitur anguli hujus figurae non doceant quicquam ulterius extra circulum; non struitur igitur triangulum requisitum extra circulum. Non est igitur haec figura in circulum inscriptilis, per aliquid se prius in scientia vel descriptione, sed ipsa demum inscriptione qualicunque, vaga ista proportio cogitur ad unici casus angustias, & sic principium petitur; ut enim id possit inveniri, per quod perficitur inscriptio, jubemur adhibere ipsam inscriptionem, quasi jam antea possibilem.
 

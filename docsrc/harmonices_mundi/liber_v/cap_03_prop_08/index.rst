@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. III Prop. VIII
+:subtitle: Summary of Astronomical Doctrine Necessary for the Contemplation of the Celestial Harmonies
 :order: 3
 :folio: harmonices_mundi:0274
 :folios: harmonices_mundi:0274, harmonices_mundi:0275, harmonices_mundi:0276, harmonices_mundi:0279, harmonices_mundi:0280, harmonices_mundi:0281, harmonices_mundi:0282, harmonices_mundi:0283, harmonices_mundi:0284, harmonices_mundi:0278
@@ -9,8 +10,8 @@
 .. _hm-cap_03_prop_08-en:
 .. _hm-cap_03_prop_08:
 
-Chapter III: Summary of Astronomical Doctrine Necessary for the Contemplation of the Celestial Harmonies
-========================================================================================================
+Chapter III
+===========
 
 At the outset let readers know this: the ancient astronomical Hypotheses of :person:`Ptolemy <ptolemy>`, as expounded in the *Theoricae* of Peurbach and other writers of Epitomes, must be altogether removed from this consideration and cast out of the mind; for they deliver neither the true arrangement of the Bodies of the world nor the true governance of their Motions.
 
@@ -29,13 +30,13 @@ Fourthly, as regards the proportion of the Planetary Orbits, between any two nei
 .. container:: kepler-plate-pair
 
    .. picture:: 0278.g1.png
-      :alt: Archival 1619 copperplate showing the five regular solids inscribed in planetary spheres (Harmonices Mundi Book V, ad pag. 186)
-      :caption: Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
       :class: archival-plate
+      :alt: Archival 1619 copperplate showing the five regular solids inscribed in planetary spheres (Harmonices Mundi Book V, ad pag. 186)
+      :caption: Archival scan (Linz 1619, Lib. V, ad pag. 186): Polyhedral spheres and celestial solid intervals.
 
    .. picture:: 0278.g1.svg
       :alt: Calibrated interactive vectorization: Archival 1619 copperplate showing the five regular solids inscribed in planetary spheres (Harmonices Mundi Book V, ad pag. 186)
-      :caption: Calibrated vectorization (0278.g1.svg): Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
+      :caption: Calibrated vectorization Archival scan (Linz 1619, Lib. V, ad pag. 186): Polyhedral spheres and celestial solid intervals.
 
 circle of Mercury, yet without reaching all the way to the middle circle of Mercury. Finally, closest of all to the mutually equal proportions of the Dodecahedral and Icosahedral Orbs are the proportions or intervals between the circles of Mars and Earth and between those of Earth and Venus—and these too are likewise equal to each other if we compute from the innermost circle of Mars to the middle circle of Earth, and from the middle of Earth to the middle of Venus (for Earth's mean distance is the Mean proportional between the minimum distance of Mars and the mean distance of Venus). Yet these two proportions between the Planetary circles are still greater than those of the two pairs of orbs in the figures, so that the centers of the faces of the Dodecahedron do not touch the outermost circle of Earth, nor do the centers of the Icosahedral faces touch the outermost circle of Venus. Nor is this gap filled even by the semidiameter of the Moon's orb added above to Earth's maximum distance and subtracted below from its minimum. Yet I discern another figural proportion: namely, if the augmented Dodecahedron, to which I have given the name *Echinus* (fashioned, that is, from twelve five-pointed stars, and therefore nearest to the five Regular solids)—if this solid, I say, places its twelve spikes upon the innermost circle of Mars, then the sides of the Pentagons, each of which forms the base of a ray or spike, touch the middle circle of Venus. In brief: the conjugate Cube and Octahedron penetrate their planetary orbs somewhat; the conjugate Dodecahedron and Icosahedron do not quite reach theirs; the Tetrahedron touches both precisely: there it is less, here more, and in the third equal among the Planetary intervals.
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De Modis Melodiarum, quas Tonos vocant
 :canonical_id: III.Cap. XIV
 :order: 15
 :folio: harmonices_mundi:0156
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_14-la:
 
-Caput XIV: De Modis Melodiarum, quas Tonos vocant
-=================================================
+Caput XIV
+=========
 
 .. rst-class:: latin-source
 
@@ -29,8 +30,8 @@ Hujus igitur diversitatis causa, subjungendum hic ante omnia ex Capite XI. conci
 .. container:: kepler-plate-pair
 
    .. picture:: 0157.g1.png
-      :alt: Archival 1619 12x12 modal rotation matrix Rete intervallorum in Systematibus (Harmonices Mundi Book III, p. 67, fol. 0157)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 67, fol. 0157): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
+      :alt: Archival 1619 12x12 modal rotation matrix Rete intervallorum in Systematibus (Harmonices Mundi Book III, p. 67)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 67): Rete intervallorum in Systematibus — 12x12 modal rotation matrix.
       :class: archival-plate
 
 .. list-table:: Rete intervallorum (Supra -> Infra; Ordines I–XII)

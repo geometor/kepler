@@ -22,8 +22,8 @@ Hinc ergo nascuntur duo sectionum Genera, unum quidem habet sectiones has
 .. container:: kepler-plate-pair
 
    .. picture:: 0133.g1.png
-      :alt: Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
-      :caption: Editio princeps (Lincii 1619, Lib. III, p. 43, fol. 0133): Divisiones Generis Mollis (12–24) & Generis Duri (30–60) cum Medietatibus in Notis.
+      :alt: Archival scan (Linz 1619, Book III, p. 43): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
+      :caption: Editio princeps (Lincii 1619, Lib. III, p. 43): Divisiones Generis Mollis (12–24) & Generis Duri (30–60) cum Medietatibus in Notis.
 
 **Genus molle.**
 

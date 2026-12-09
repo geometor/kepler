@@ -12,8 +12,8 @@ Propositio XXIII
 
 .. rst-class:: latin-source
 
-**XXIII. PROPOSITIO.**
+.. enunciation::
 
-Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coeuntes, non formant regulare aliquod solidum.
+   Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coeuntes, non formant regulare aliquod solidum.
 
 *Nam per XVIII, anguli solidi fiunt difformes, contra def. a V in X.*

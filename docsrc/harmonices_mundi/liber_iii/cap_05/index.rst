@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. V
+:subtitle: On the Natural Section of Consonant Intervals into Concinnous Ones, and Their Names Arising Thence
 :order: 6
 :folio: harmonices_mundi:0130
 :folios: harmonices_mundi:0130, harmonices_mundi:0131, harmonices_mundi:0132
@@ -8,10 +9,8 @@
 .. _hm-liber-iii-cap_05-en:
 .. _hm-liber-iii-cap_05:
 
-Chapter V: On the Natural Section of Consonant Intervals into Concinnous Ones, and Their Names Arising Thence
-=============================================================================================================
-
-**Chapter V.**
+Chapter V
+=========
 
 *On the natural division of consonant intervals into concinnous ones, and the names thence arisen for them.*
 

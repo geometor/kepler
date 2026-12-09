@@ -19,12 +19,12 @@ Sin angulus unius medio lateri alterius in supradictis quinquangulis applicetur,
 .. container:: kepler-plate-pair
 
    .. picture:: 0048.g1.png
-      :alt: Archival 1596 woodcuts of the four unrolled equatorial zodiac belts of the Dodecahedron, Icosahedron, and Octahedron equator (p. 38, fol. 0048)
-      :caption: Editio princeps (Tubingae 1596, p. 38, fol. 0048): Quatuor zonae aequatoriales Dodecaedri, Icosaedri et quadrati Octaedrici in planum extensae.
+      :alt: Archival 1596 woodcuts of the four unrolled equatorial zodiac belts of the Dodecahedron, Icosahedron, and Octahedron equator (p. 38)
+      :caption: Editio princeps (Tubingae 1596, p. 38): Quatuor zonae aequatoriales Dodecaedri, Icosaedri et quadrati Octaedrici in planum extensae.
 
    .. picture:: 0048.g1.svg
-      :alt: Calibrated vectorization (.euclid-graphic): Four unrolled equatorial zodiac belts (Cap. XI, p. 38, fol. 0048)
-      :caption: Vectorisatio calibrata (0048.g1.svg): Quatuor zonae aequatoriales Dodecaedri, Icosaedri et Octaedri.
+      :alt: Calibrated vectorization (.euclid-graphic): Four unrolled equatorial zodiac belts (Cap. XI, p. 38)
+      :caption: Vectorisatio calibrata Quatuor zonae aequatoriales Dodecaedri, Icosaedri et Octaedri.
 
 Quid restat igitur, quin dicamus Planetas illam viam tot manifestis punctis notatam a Creatore iussos ire, praecipue cum inter supra assumpta colligataque centra & angulos, tanquam polos media sit.
 

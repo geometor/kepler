@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Primarius scopus libelli, et quod haec quinque corpora sint inter orbes, Astronomica probatio
 :canonical_id: Cap. XIV
 :order: 15
 :folio: mysterium_cosmographicum:0057
@@ -7,8 +8,8 @@
 
 .. _mc-cap_14-la:
 
-Caput XIV: Primarius scopus libelli, et quod haec quinque corpora sint inter orbes, Astronomica probatio
-========================================================================================================
+Caput XIV
+=========
 
 .. rst-class:: latin-source
 
@@ -21,8 +22,8 @@ Iam vero ex :person:`Copernici <copernicus>` hypothesibus, & ex illo terrae motu
 .. container:: kepler-plate-pair
 
    .. picture:: 0059.g1.png
-      :alt: Tabella IIII (Tubingae 1596, ad cap. 14, p. 49, fol. 0059): Vera amplitudo orbium coelestium et interstitiorum
-      :caption: Editio princeps (Tubingae 1596, ad cap. 14, p. 49, fol. 0059): Tabella IIII — Vera amplitudo orbium coelestium et interstitiorum secundum numeros & sententiam Copernici.
+      :alt: Tabella IIII (Tubingae 1596, ad cap. 14, p. 49): Vera amplitudo orbium coelestium et interstitiorum
+      :caption: Editio princeps (Tubingae 1596, ad cap. 14, p. 49): Tabella IIII — Vera amplitudo orbium coelestium et interstitiorum secundum numeros & sententiam Copernici.
       :class: archival-plate
 
 Extremus circulus Zodiacum refert in Orbe stellato, descriptus ex centro Mundi vel Orbis magni, vel etiam ex globo Terreno, quia totus Orbis Magnus ad eum insensibilis est.

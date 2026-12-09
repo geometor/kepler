@@ -12,9 +12,9 @@ Propositio XVIII
 
 .. rst-class:: latin-source
 
-**XVIII. PROPOSITIO.**
+.. enunciation::
 
-Planum locum perfectissime explent, Plana ejusdem figurae tantum Tria, Trigoni seni, Tetragoni quaterni, Hexagoni terni.
+   Planum locum perfectissime explent, Plana ejusdem figurae tantum Tria, Trigoni seni, Tetragoni quaterni, Hexagoni terni.
 
 *Nam per XXXIII primi hujus, Trigoni angulus est 2 tertiae unius recti, sex ergo anguli senum Trigonorum, sunt 12 tertiae, id est, 4 integri. Vide D.*
 

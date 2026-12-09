@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XI
+:subtitle: On the Position of the Bodies and the Origin of the Zodiac
 :order: 12
 :folio: mysterium_cosmographicum:0046
 :folios: mysterium_cosmographicum:0046, mysterium_cosmographicum:0047, mysterium_cosmographicum:0048
@@ -9,8 +10,8 @@
 .. _mc-cap_11-en:
 .. _mc-cap_11:
 
-Chapter XI: On the Position of the Bodies and the Origin of the Zodiac
-======================================================================
+Chapter XI
+==========
 
 In these chapters I shall have the physicists hostile against me, because I have deduced the natural properties of the planets from immaterial things and mathematical figures, and furthermore dare to investigate even the origins of the circles from the bare imagination of certain sections. To this I wish to reply in a few words: that God the Creator, since He is Mind, and does what He wills, is not hindered from looking, in adapting forces and marking out circles, to things that subsist either without matter or in imagination.
 

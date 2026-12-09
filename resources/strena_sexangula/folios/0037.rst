@@ -20,10 +20,10 @@ Secundo esto ut hae sphaerae vapidae se invicem contingant in certa dispositione
 
    .. picture:: 0037.g1.png
       :alt: Archival 1611 woodcut of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters (p. 15)
-      :caption: Editio princeps (Francofurti 1611, p. 15, fol. 0037): Ordo cubicus sphaerularum vaporis cum diametris orthogonalibus.
+      :caption: Editio princeps (Francofurti 1611, p. 15): Ordo cubicus sphaerularum vaporis cum diametris orthogonalibus.
 
    .. picture:: 0037.g1.svg
       :alt: Calibrated vectorization of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters
-      :caption: Vectorisatio calibrata (0037.g1.svg): Coaptatio cubica sex contactuum cum tribus diametris orthogonalibus.
+      :caption: Vectorisatio calibrata Coaptatio cubica sex contactuum cum tribus diametris orthogonalibus.
 
 Verum non immerito, ut praedixi, quaerat aliquis, qua vi sic disponantur sphaerulae in directum?

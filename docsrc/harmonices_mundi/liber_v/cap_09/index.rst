@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. IX
+:subtitle: Origin of the Eccentricities in the Individual Planets from the Procurement of Harmonies Among Their Motions
 :order: 9
 :folio: harmonices_mundi:0306
 :folios: harmonices_mundi:0306, harmonices_mundi:0307, harmonices_mundi:0308, harmonices_mundi:0309, harmonices_mundi:0310, harmonices_mundi:0311, harmonices_mundi:0312, harmonices_mundi:0313, harmonices_mundi:0314, harmonices_mundi:0315, harmonices_mundi:0316, harmonices_mundi:0317, harmonices_mundi:0318, harmonices_mundi:0319, harmonices_mundi:0320, harmonices_mundi:0321, harmonices_mundi:0322, harmonices_mundi:0323, harmonices_mundi:0324, harmonices_mundi:0325, harmonices_mundi:0326, harmonices_mundi:0327, harmonices_mundi:0328, harmonices_mundi:0329, harmonices_mundi:0330, harmonices_mundi:0331, harmonices_mundi:0332, harmonices_mundi:0333, harmonices_mundi:0334, harmonices_mundi:0335
@@ -8,10 +9,8 @@
 .. _hm-cap_09-en:
 .. _hm-cap_09:
 
-Chapter IX: Origin of the Eccentricities in the Individual Planets from the Procurement of Harmonies Among Their Motions
-========================================================================================================================
-
-*CHAPTER IX. The Origin of the Eccentricities in the Individual Planets from the Procurement of Harmonies among their Motions.*
+Chapter IX
+==========
 
 Since therefore we see that the universal Harmonies of all six Planets cannot happen by chance, especially through the extremes of the motions, which we have seen all concur toward universal Harmonies, except two which concurred toward those nearest to universal;
 since much less could it happen by chance that all the places of the system of the Octave, established in the third book through Harmonic sections, should be marked out by the extremes of the Planetary motions;
@@ -548,7 +547,8 @@ once these are laid down, a complete fitting to one natural system is prevented.
 or if there was need of two systems, for the two kinds of song, Hard and Soft, the very order of the natural scale would have been expressed not only in the one of the Hard kind, but also in the other of the Soft kind. 
 Here then you have the causes, promised in the said Ch. V, of the disagreements by the smallest intervals, smaller indeed than all melodic ones.
 
-**XLV. Proposition.**
+XLV. Proposition
+----------------
 
 To the common major double octave of Venus and Mercury, as well as to the proper interval of Mercury itself, established above by the prior reasons in Prop. XII and XVI, it was fitting that an interval equal to the interval of Venus be added, 
 so that the proper interval of Mercury might become a perfect 5:12, and thus ☿ in both its motions might concord with the single perihelion of Venus.
@@ -583,13 +583,15 @@ For thus has he adorned the great works of his wisdom, who is before all ages an
 nothing is superfluous, nothing is lacking; nor is there room for anyone's censure. How desirable are his works, etc.: all things are double, one against another, nor is any wanting its own opposite; 
 of each one he has confirmed (*established with the best reasons*) the good things (*its ornament and seemliness*), and who shall be satisfied beholding their glory?
 
-**XLVI. Axiom.**
+XLVI. Axiom
+-----------
 
 The interposition of solid figures among the planetary Orbs, if free and unhindered by necessities of preceding causes, must follow in perfection the analogy of geometric inscriptions and circumscriptions, and thus also the conditions of the ratio of inscribed to circumscribed.
 
 *For nothing is more fitting than that physical inscription should exactly represent Geometric inscription, as a work its archetype.*
 
-**XLVII. Proposition.**
+XLVII. Proposition
+------------------
 
 If the inscription of Figures among the Planets was free, the Tetrahedron above ought to touch the perihelion orb of Jupiter exactly with its angles, and below, the aphelion of Mars exactly with the centers of its faces: 
 whereas the Cube and Octahedron, each standing with its angles upon the perihelion Orb of its own Planet, ought to penetrate the orb of its interior planet with the centers of their faces, so that those centers lie between the aphelion and perihelion Orbs: 
@@ -619,11 +621,11 @@ Of which quantity we shall now treat in what follows.*
 What renders this cause of associating the Echinus with the two cognate figures (namely, that the ratio of the Orbs of Mars and Venus, which those had left indefinite, might be determined) exceedingly probable, 
 is that the Semidiameter of the Earth's Orb, 1000, is found very nearly in the mean proportional place between the perihelion orb of Mars and the aphelion of Venus: as though the space which the Echinus claims for its cognate figures were divided proportionally between them, inasmuch as they are similar.
 
-.. admonition:: Marginal Note (fol. 0330, p. 238)
-
+.. margin::
    For the form of the Echinus see Book V, fol. 182, where P, P are the solid angles, O, O the midpoints of the inverted edges.
 
-**XLVIII. Proposition.**
+XLVIII. Proposition
+-------------------
 
 The inscription of the regular solid Figures among the Planetary Orbs was not of mere freedom: for it was hindered around the smallest differences by the Harmonies established between the Extreme motions.
 
@@ -633,8 +635,7 @@ The inscription of the regular solid Figures among the Planetary Orbs was not of
 In order therefore that these might stand and rest upon their own proper reasons, intervals were required differing somewhat from those which come from the perfect inscription of the figures among the Orbs, by the laws of motions explained in Ch. III. 
 That this may be proved, and that it may appear how much is taken away from each figure by the Harmonies established on their own reasons, come, let us construct from them the distances of the planets from the Sun, by a new form of calculation not before attempted by anyone.*
 
-.. admonition:: Marginal Note (fol. 0330, p. 238)
-
+.. margin::
    Calculation of the Planetary intervals emerging from the Harmonic polity.
 
 There will be three heads of this inquiry: 
@@ -906,11 +907,11 @@ or contend by arguments whether you can build up something better and more fitti
 Whatever shall pertain to the glory of our Creator and Lord, let that be equally permitted to you through this book of mine, as I myself have taken the liberty up to this hour 
 of changing everywhere those things which I could detect as having been wrongly conceived in earlier days through careless attention or hasty ardor.
 
-.. admonition:: Marginal Note (fol. 0333, p. 241)
-
+.. margin::
    Challenge
 
-**IL. Epiphonema.**
+IL. Epiphonema
+--------------
 
 It was good that the solid figures in the generation of intervals yielded to Harmonic reasons, and the Major Harmonies of pairs to the universal Harmonies of all, so far as this was necessary.
 
@@ -920,8 +921,7 @@ With good reason also I have made an Epiphonema of what could have been set befo
 *The Epiphonema has two members: the first, concerning Harmonies in general, is demonstrated thus. For where there is a choice between diverse things not wholly compatible with one another, that the more excellent must be preferred, 
 and the cheaper things curtailed as much as is necessary, the very word *tou kosmou*, which signifies adornment, seems to argue. Now by as much as life surpasses body, and form surpasses matter, by so much does Harmonic adornment surpass simple Geometric adornment.*
 
-.. admonition:: Marginal Note (fol. 0333, p. 241)
-
+.. margin::
    See Book IV, fol. 163.
 
 *For just as life perfects the bodies of Living beings, because they were born to live it—which follows from the Archetype of the World, which is the divine essence itself— 
@@ -933,8 +933,7 @@ As therefore matter desires Form, as a rough stone—of just the right size—de
 and this figural ratio also squares more aptly with this Harmony: so that they may therefore be fashioned and formed further—Matter indeed by its Form, the stone by the Sculptor into the likeness of a living being, 
 and the ratio of the figural orbs by its own, that is, a near and fitting Harmony.*
 
-.. admonition:: Marginal Note (fol. 0333, p. 241)
-
+.. margin::
    see Book IV.
 
 *What has been said thus far will become clearer from the history of my discoveries. 
@@ -953,8 +952,7 @@ those namely bestowed nose, eyes, and the remaining limbs upon the statue, for w
 but something is taken away from the outer round figure, however elegant (while the due magnitude of the bulk nevertheless remains), so that the body may acquire the organs necessary for life, and the stone the likeness of a living being: 
 so also the ratio which the solid figures were about to prescribe for the planetary Orbs, as inferior and regarding only body and matter, had to yield to Harmonies, so far as was necessary for them to stand alongside and adorn the motions of the globes.*
 
-.. admonition:: Marginal Note (fol. 0334, p. 242)
-
+.. margin::
    Above under no. XVIII, partially assumed among the Axioms.
 
 *The second member of the Epiphonema, concerning universal Harmonies, has a proof akin to the former. 

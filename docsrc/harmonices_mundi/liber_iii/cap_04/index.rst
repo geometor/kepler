@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. IV
+:subtitle: On the Origin of the Concinnous Intervals Which Are Smaller Than Consonances
 :order: 5
 :folio: harmonices_mundi:0121
 :folios: harmonices_mundi:0121, harmonices_mundi:0122, harmonices_mundi:0123, harmonices_mundi:0124, harmonices_mundi:0125, harmonices_mundi:0126, harmonices_mundi:0127, harmonices_mundi:0128, harmonices_mundi:0129
@@ -8,10 +9,8 @@
 .. _hm-liber-iii-cap_04-en:
 .. _hm-liber-iii-cap_04:
 
-Chapter IV: On the Origin of the Concinnous Intervals Which Are Smaller Than Consonances
-========================================================================================
-
-**Chapter IV.**
+Chapter IV
+==========
 
 *On the origin of concinnous intervals which are smaller than the Consonant ones.*
 
@@ -134,7 +133,8 @@ To these may be added the doubled interval :math:`15:16`, namely :math:`225:256`
 
 And hence flashes forth an
 
-**Arithmetical Corollary**
+Arithmetical Corollary
+----------------------
 
 *exceedingly fair in numbers and in the following figure.*
 
@@ -147,7 +147,8 @@ In vain will the arithmetician seek causes from this; in vain will the Pythagore
  the matter must be fetched deeper from Geometry, and from numbered and figured Numbers—namely, from the indemonstrable figures themselves, of which the first is the heptagon. For as to why the pattern cannot be continued beyond ten while the nature of the Concinnous follows,
  it is no longer the septenary that hinders, but other numbers of indemonstrable figures, :math:`9` and :math:`11`, which make the rectangle :math:`99`, which with the square of the Denary :math:`100` constitutes an interval utterly abhorrent to the nature of Song. So great is the difference between doxastic and epistemonic Axioms.
 
-**Order of concinnous intervals in perfection, and their appellations.**
+Order of concinnous intervals in perfection, and their appellations
+-------------------------------------------------------------------
 
 I have spoken hitherto of the origin and order of Intervals which are smaller than consonant ones: I must now speak also of their differences and of their appellations, which I cannot altogether retain the same as the ancients,
  since I had to depart from them both in the things themselves and in their causes.

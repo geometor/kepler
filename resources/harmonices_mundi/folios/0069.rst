@@ -13,17 +13,17 @@
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_17
 
-**XVII. PROPOSITIO.**
+.. enunciation::
 
-Figura imparilatera, cujus aptantur lateribus, figurae duarum specierum, non potest aequali forma omnibus angulis concurrere vel in plano vel in solido.
+   Figura imparilatera, cujus aptantur lateribus, figurae duarum specierum, non potest aequali forma omnibus angulis concurrere vel in plano vel in solido.
 
 *Nam fit in uno ipsius angulorum, ut ejusdem speciei figurae utrinque stent, quod in caeteris angulis non fit. Hujus rei causa vide figuram C, typi aenei seq.*
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_18
 
-**XVIII. PROPOSITIO.**
+.. enunciation::
 
-Planum locum perfectissime explent, Plana ejusdem figurae tantum Tria, Trigoni seni, Tetragoni quaterni, Hexagoni terni.
+   Planum locum perfectissime explent, Plana ejusdem figurae tantum Tria, Trigoni seni, Tetragoni quaterni, Hexagoni terni.
 
 *Nam per XXXIII primi hujus, Trigoni angulus est 2 tertiae unius recti, sex ergo anguli senum Trigonorum, sunt 12 tertiae, id est, 4 integri. Vide D.*
 
@@ -35,8 +35,8 @@ Planum locum perfectissime explent, Plana ejusdem figurae tantum Tria, Trigoni s
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_19
 
-**XIX. PROPOSITIO.**
+.. enunciation::
 
-Ex planis duarum figurarum impletur locus planus sexies; bis ex quinque, semel ex quatuor, ter ex tribus angulis.
+   Ex planis duarum figurarum impletur locus planus sexies; bis ex quinque, semel ex quatuor, ter ex tribus angulis.
 
 *Sena enim plana coire non possunt, ut eorum unius angulus sit major Trigonico: quia primi Trigonici quantitas est duae tertiae unius recti; itaque hoc sexies sumptum facit 12 tertias, seu 4 rectos. Uno igitur horum 6 majori existente, ut sc. sit fi-*

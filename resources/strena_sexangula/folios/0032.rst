@@ -14,11 +14,11 @@ quadrilateris. Esto enim :g:`B <0032.g1:B>` copula trium globorum. Ei superpone 
 
    .. picture:: 0032.g1.png
       :alt: Archival 1611 woodcut of five triangular pyramid tiers A through E (p. 10)
-      :caption: Editio princeps (Francofurti 1611, p. 10, fol. 0032): Copulae globulorum triangulares A (1) ad E (15).
+      :caption: Editio princeps (Francofurti 1611, p. 10): Copulae globulorum triangulares A (1) ad E (15).
 
    .. picture:: 0032.g1.svg
       :alt: Calibrated vectorization of five triangular pyramid tiers A through E (1611 woodcut)
-      :caption: Vectorisatio calibrata (0032.g1.svg): Numeri triangulares A (1), B (3), C (6), D (10), E (15).
+      :caption: Vectorisatio calibrata Numeri triangulares A (1), B (3), C (6), D (10), E (15).
 
 Etsi igitur per hanc impositionem singuli superiores sederunt inter trinos inferiores: tamen iam versa figura, ut non apex sed integrum latus pyramidis sit loco superiori, quoties unum globulum degluberis e summis, infra stabunt quatuor ordine quadrato. Et rursum tangetur unus globus ut prius, a duodecim aliis, a sex nempe circumstantibus in eodem plano, tribus supra & tribus infra. Ita in solida coaptatione arctissima non potest esse ordo triangularis sine quadrangulari, nec vicissim. Patet igitur, acinos Punici mali, materiali necessitate concurrente cum rationibus incrementi acinorum, exprimi in figuram Rhombici corporis: cum non infestis frontibus pertinaciter nitantur rotundi ex adverso acini, sed cedant expulsi, in spacia inter ternos vel quaternos oppositos interiecta.
 

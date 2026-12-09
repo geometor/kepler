@@ -26,8 +26,8 @@ Since, then, I did not succeed by this path, I tried an approach by another road
 .. container:: kepler-plate-pair
 
    .. picture:: 0014.g1.svg
-      :alt: Calibrated interactive vectorization of Kepler's sine-quadrant diagram ACBD (p. 7, fol. 0014)
-      :caption: Calibrated vectorization (0014.g1.svg): Square ACBD with quadrant arc (B, C) and planetary chords E–K.
+      :alt: Calibrated interactive vectorization of Kepler's sine-quadrant diagram ACBD (p. 7)
+      :caption: Calibrated vectorization Square ACBD with quadrant arc (B, C) and planetary chords E–K.
 
 Again I explored in another manner whether, in one and the same quadrant, the distance of any planet might be the remainder of a sine, and its motion the remainder of the sine of its complement. Let a square ``A B`` be conceived, described upon ``A C``, the semidiameter of the entire universe. From the corner ``B``, opposite the Sun or Center of the World ``A``, let there be described with radius ``B C`` the quadrant ``C E D``.
 
@@ -40,13 +40,13 @@ And the end of this fruitless endeavor was the very beginning of my last and hap
 .. container:: kepler-plate-pair
 
    .. picture:: 0016.g1.png
-      :alt: Archival 1596 woodcut of Kepler's Graz Great-Conjunction rosette diagram (p. 9, fol. 0016)
-      :caption: Editio princeps (Tübingen 1596, p. 9, fol. 0016): *Diagram of the Great Conjunctions of Saturn and Jupiter, their leaps through eight signs, and their passage through all four triplicities of the Zodiac.*
       :class: archival-plate
+      :alt: Archival 1596 woodcut of Kepler's Graz Great-Conjunction rosette diagram (p. 9)
+      :caption: Editio princeps (Tübingen 1596, p. 9): *Diagram of the Great Conjunctions of Saturn and Jupiter, their leaps through eight signs, and their passage through all four triplicities of the Zodiac.*
 
    .. picture:: 0016.g1.svg
-      :alt: Calibrated interactive vectorization of Kepler's 40-chord Great-Conjunction rosette (p. 9, fol. 0016)
-      :caption: Calibrated vectorization (0016.g1.svg): Forty great-conjunction chords enveloping the inner caustic circle (:g:`cCAUSTIC`).
+      :alt: Calibrated interactive vectorization of Kepler's 40-chord Great-Conjunction rosette (p. 9)
+      :caption: Calibrated vectorization Forty great-conjunction chords enveloping the inner caustic circle (:g:`cCAUSTIC`).
 
 It is a thing worthy of wonder that, although I had not yet settled the prerogatives of each body in the sequence, using a conjecture by no means subtle drawn from the known distances of the planets, I hit the mark so happily in the order of the bodies that afterward, when I examined them by exact demonstrations, I could change nothing in them.
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quid sit Cantus naturaliter Concinnus et aptus
 :canonical_id: III.Cap. XIII
 :order: 14
 :folio: harmonices_mundi:0151
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_13-la:
 
-Caput XIII: Quid sit Cantus naturaliter Concinnus et aptus
-==========================================================
+Caput XIII
+==========
 
 .. rst-class:: latin-source
 
@@ -21,8 +22,8 @@ Concinnus igitur & humanarum aurium judicio aptus cantus est, qui exorsus a cert
 .. container:: kepler-plate-pair
 
    .. picture:: 0151.g1.png
-      :alt: Archival 1619 musical notation of Victimae paschali laudes (Harmonices Mundi Book III, p. 61, fol. 0151)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
+      :alt: Archival 1619 musical notation of Victimae paschali laudes (Harmonices Mundi Book III, p. 61)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 61): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
       :class: archival-plate
 
 Hic sonus initialis est in clavi *G*, cum qua in cantu molli concordant *b. c. d. g.* Excurrit igitur Cantus (primum flexu deorsum facto) ad clavem *c.* consonam, & transilit plane dissonum locum *A* ; fuisset autem idem, si attigisset ipsum, sed brevi mora ; tota vero series reliqua potissimum in locis *b. d. g.* intonat, sceleton octavae tale exprimens [#f_0151_sceleton]_, in *d.* creberrime rediens, post in *b.* in superius vero *g.* se interdum efferens, in haec omnia loca signanter : non sic in *a.*, vel in *f*, loca primo dissona : tandemque redit ad *G.* ibique finit.

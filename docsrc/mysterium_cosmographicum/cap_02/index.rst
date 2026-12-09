@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. II
+:subtitle: First Outline of the Demonstration
 :order: 3
 :folio: mysterium_cosmographicum:0025
 :folios: mysterium_cosmographicum:0025, mysterium_cosmographicum:0028, mysterium_cosmographicum:0029, mysterium_cosmographicum:0030, mysterium_cosmographicum:0031, mysterium_cosmographicum:0032, mysterium_cosmographicum:0033, mysterium_cosmographicum:0034, mysterium_cosmographicum:0035
@@ -10,10 +11,8 @@
 .. _mc-cap_02-en:
 .. _mc-cap_02:
 
-Chapter II: First Outline of the Demonstration
-==============================================
-
-*First outline of the demonstration.*
+Chapter II
+==========
 
 Having premised these things, in order that I may come to my main purpose and prove the hypotheses of :person:`Copernicus <copernicus>` just recounted concerning the new world by a new argument, I shall trace the matter back to the very beginning—to the "first egg," as the saying goes—with whatever brevity can be achieved.
 
@@ -54,9 +53,9 @@ To this belongs the Third Plate.
 .. container:: kepler-plate-pair
 
    .. picture:: 0034.g1.png
-      :alt: Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs
-      :caption: Tabula III archival copperplate (Tübingen 1597, ad p. 25, fol. 0034): Christoph Leibfried's original engraving.
       :class: archival-plate
+      :alt: Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs
+      :caption: Tabula III archival copperplate (Tübingen 1597, ad p. 25): Christoph Leibfried's original engraving.
 
 *Annotation to the Second Chapter.*
 

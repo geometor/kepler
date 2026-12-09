@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: IV.Cap. VI
+:subtitle: What Kinship Aspects Have with Musical Consonances in Number and Its Causes
 :order: 7
 :folio: harmonices_mundi:0240
 :folios: harmonices_mundi:0240, harmonices_mundi:0241, harmonices_mundi:0242, harmonices_mundi:0243, harmonices_mundi:0244, harmonices_mundi:0245, harmonices_mundi:0246
@@ -8,10 +9,8 @@
 .. _hm-liber-iv-cap_06-en:
 .. _hm-liber-iv-cap_06:
 
-Chapter VI: What Kinship Aspects Have with Musical Consonances in Number and Its Causes
-=======================================================================================
-
-**CHAPTER VI.**
+Chapter VI
+==========
 
 *What kinship the Aspects bear to Musical Consonances in Number and in its causes.*
 

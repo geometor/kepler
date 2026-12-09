@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De Consonorum intervallorum sectione naturali in Concinna, et hinc ortis eorum appellationibus
 :canonical_id: III.Cap. V
 :order: 6
 :folio: harmonices_mundi:0130
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_05-la:
 
-Caput V: De Consonorum intervallorum sectione naturali in Concinna, et hinc ortis eorum appellationibus
-=======================================================================================================
+Caput V
+=======
 
 .. rst-class:: latin-source
 

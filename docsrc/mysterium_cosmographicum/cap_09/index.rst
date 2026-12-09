@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. IX
+:subtitle: The Bodies Distributed Among the Planets, Properties Fitted, and the Mutual Kinship of the Planets Demonstrated from the Bodies
 :order: 10
 :folio: mysterium_cosmographicum:0043
 :folios: mysterium_cosmographicum:0043, mysterium_cosmographicum:0044, mysterium_cosmographicum:0045
@@ -8,8 +9,8 @@
 .. _mc-cap_09-en:
 .. _mc-cap_09:
 
-Chapter IX: The Bodies Distributed Among the Planets, Properties Fitted, and the Mutual Kinship of the Planets Demonstrated from the Bodies
-===========================================================================================================================================
+Chapter IX
+==========
 
 I cannot pass on without tasting here some few things from that part of Physics which treats of the qualities of the Planets: so that it may appear that their natural powers also observe this order, and preserve the same proportion toward one another. For if you reckon those planets which encompass the earth together with those bodies which they contain inscribed within themselves, and assign to the planets enclosed by the Earth's orb those bodies by which each is circumscribed—which I judge can be done with the best of reason—Saturn will have the Cube, Jupiter the Pyramid, Mars the Dodecahedron, Venus the Icosahedron, and Mercury the Octahedron. But the Earth, since it is nothing but the boundary, is reckoned with neither. Astrologers also distinguish the Sun and Moon by the greatest interval from the other five, so that there is no need to mention them here, and the number of bodies agrees beautifully with the 5 Planets.
 

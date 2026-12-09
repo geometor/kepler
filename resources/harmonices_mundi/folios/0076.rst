@@ -12,8 +12,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0076.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I — Congruentiae planae et semisolidae A–X
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I (ad fol. 53) — Figurae A–K (supra) et L–X (infra).
+      :alt: Editio princeps (Lincii 1619, Lib. II): Tabula aenea I — Congruentiae planae et semisolidae A–X
+      :caption: Editio princeps (Lincii 1619, Lib. II): Tabula aenea I (ad fol. 53) — Figurae A–K (supra) et L–X (infra).
 
 | **TABULA AENEA I (ad fol. 53): A–K, L–X**
 | *A.* Heptagonum antiprisma (Def. X, XIII). *B.* Heptagonum prisma (Def. X, XIII). *C.* Pentagonus imparilaterus duabus speciebus cinctus (Prop. XVII). *D.* Trigoni seni (Prop. XVIII). *E.* Tetragoni quaterni (Prop. XVIII). *F.* Hexagoni terni (Prop. XVIII). *G.* Rhombi ex binis Trigonis (Prop. XVIII). *H.* Tres Pentagoni hiantes cum quarto punctis signato (Prop. XVI, XVIII). *I.* Tres Heptagoni se invicem tegentes (Prop. XVIII). *K.* Stellae sexangulae ex Dodecagono cum Tetragonis (Prop. XVIII).

@@ -24,9 +24,9 @@ Quod cum ita sit, facile est videre, potentiam radii, quo circulus basi circumsc
 .. container:: kepler-plate-pair
 
    .. picture:: 0054.g1.png
-      :alt: Schema trianguli rectanguli HIO cum basi HGL (Tubingae 1596, p. 44, fol. 0054)
-      :caption: Editio princeps (Tubingae 1596, p. 44, fol. 0054): Triangulum rectangulum HIO radii inscripti.
+      :alt: Schema trianguli rectanguli HIO cum basi HGL (Tubingae 1596, p. 44)
+      :caption: Editio princeps (Tubingae 1596, p. 44): Triangulum rectangulum HIO radii inscripti.
 
    .. picture:: 0054.g1.svg
       :alt: Schema vectoriale trianguli rectanguli HIO et basis HGL
-      :caption: Vectorisatio calibrata (0054.g1.svg): Axis circumscripti HOM, radius circumscriptus HO, radius basis HI, et radius inscriptus IO.
+      :caption: Vectorisatio calibrata Axis circumscripti HOM, radius circumscriptus HO, radius basis HI, et radius inscriptus IO.

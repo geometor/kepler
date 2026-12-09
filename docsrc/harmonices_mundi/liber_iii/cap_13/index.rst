@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. XIII
+:subtitle: What Naturally Concinnous and Apt Song Is
 :order: 14
 :folio: harmonices_mundi:0151
 :folios: harmonices_mundi:0151, harmonices_mundi:0152, harmonices_mundi:0153, harmonices_mundi:0154, harmonices_mundi:0155, harmonices_mundi:0156
@@ -10,10 +11,8 @@
 .. _hm-liber-iii-cap_13-en:
 .. _hm-liber-iii-cap_13:
 
-Chapter XIII: What Naturally Concinnous and Apt Song Is
-=======================================================
-
-**Chapter XIII.**
+Chapter XIII
+============
 
 *What is naturally concinnous and apt song.*
 
@@ -28,9 +27,9 @@ Concinnous song, therefore, and apt to the judgment of human ears, is that which
 .. container:: kepler-plate-pair
 
    .. picture:: 0151.g1.png
-      :alt: Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 61, fol. 0151): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
       :class: archival-plate
+      :alt: Archival 1619 musical engraving of the Easter sequence Victimae paschali laudes (Harmonices Mundi Book III, p. 61)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 61): Exemplum of naturally concinnous melody — 'Victimae paschali laudes'.
 
 Here the initial sound is on the key *G*, with which in soft song *b, c, d, g* concord. Therefore the song runs out (first having made a downward turn) to the consonant key *c*, and leaps cleanly over the dissonant place *A*—though it would have been the same if it had touched it, but with a brief stay; while the whole remaining series intones chiefly on the places *b, d, g*, expressing such a skeleton of the octave, returning most frequently to *d*, afterward to *b*, and occasionally rising above to *g*, to all these places markedly: not so to *a* or to *f*, places dissonant with the first; and at length it returns to *G* and ends there.
 

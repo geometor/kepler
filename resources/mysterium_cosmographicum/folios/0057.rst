@@ -15,12 +15,12 @@ His adde quae Candalla, & quae alii de corporibus iam demonstrarunt, ut quod pot
 .. container:: kepler-plate-pair
 
    .. picture:: 0057.g1.png
-      :alt: Schema Tetraedri N-G-O-I-H-M (Tubingae 1596, p. 47, fol. 0057)
-      :caption: Editio princeps (Tubingae 1596, p. 47, fol. 0057): Altitudo Tetraedri et proportio 1 : 3.
+      :alt: Schema Tetraedri N-G-O-I-H-M (Tubingae 1596, p. 47)
+      :caption: Editio princeps (Tubingae 1596, p. 47): Altitudo Tetraedri et proportio 1 : 3.
 
    .. picture:: 0057.g1.svg
       :alt: Schema vectoriale Tetraedri N-G-O-I-H-M
-      :caption: Vectorisatio calibrata (0057.g1.svg): Tetraedrum N-G-H cum centro O, centro basis I, dimetiente NM, et ratione OI : NO = 1 : 3.
+      :caption: Vectorisatio calibrata Tetraedrum N-G-H cum centro O, centro basis I, dimetiente NM, et ratione OI : NO = 1 : 3.
 
 Ergo; Qualium semidiameter orbis circumscripti cuilibet figurae est par. 1000. talium est in:
 

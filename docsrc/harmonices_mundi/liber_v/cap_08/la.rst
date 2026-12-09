@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?
 :canonical_id: V.Cap. VIII
 :order: 8
 :folio: harmonices_mundi:0305
@@ -7,8 +8,8 @@
 
 .. _hm-cap_08-la:
 
-Caput VIII: Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?
-========================================================================================================
+Caput VIII
+==========
 
 .. rst-class:: latin-source
 

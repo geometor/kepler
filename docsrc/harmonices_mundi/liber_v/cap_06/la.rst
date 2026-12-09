@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: In Extremitatibus motuum Planetariorum expressos esse quodammodo Modos seu Tonos Musicos
 :canonical_id: V.Cap. VI
 :order: 6
 :folio: harmonices_mundi:0298
@@ -8,8 +9,8 @@
 .. _hm-cap_06-la:
 .. _hm-cap_04_09-la:
 
-Caput VI: In Extremitatibus motuum Planetariorum expressos esse quodammodo Modos seu Tonos Musicos
-==================================================================================================
+Caput VI
+========
 
 .. rst-class:: latin-source
 
@@ -18,8 +19,8 @@ Sequitur hoc ex antedictis, nec opus est multis verbis, singuli enim planetae si
 .. container:: kepler-plate-pair
 
    .. picture:: 0299.g1.png
-      :alt: Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207, fol. 0299)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 207, fol. 0299): Cantus proprii sex planetarum (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) et Lunae (*Hic locum habet etiam ☽*).
+      :alt: Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 207): Cantus proprii sex planetarum (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) et Lunae (*Hic locum habet etiam ☽*).
       :class: archival-plate
 
 Venus fere manet in unisono non aequans tensionis amplitudine vel minimum ex concinnis intervallis.

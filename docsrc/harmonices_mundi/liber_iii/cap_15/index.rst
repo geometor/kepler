@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. XV
+:subtitle: Which Modes or Tones Serve Which Affects
 :order: 16
 :folio: harmonices_mundi:0164
 :folios: harmonices_mundi:0164, harmonices_mundi:0165, harmonices_mundi:0166, harmonices_mundi:0167, harmonices_mundi:0168, harmonices_mundi:0169, harmonices_mundi:0170
@@ -8,12 +9,8 @@
 .. _hm-liber-iii-cap_15-en:
 .. _hm-liber-iii-cap_15:
 
-Chapter XV: Which Modes or Tones Serve Which Affects
-====================================================
-
-**Chapter XV.**
-
-*Which Modes or Tones serve which Affects.*
+Chapter XV
+==========
 
 Thus far on the principles from which the Tones consist and are distinguished against one another: now I shall say a little of their effect, in keeping indeed with my principles.
 

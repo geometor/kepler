@@ -12,8 +12,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Quinque Corpora Regularia cum emblematis elementorum (Tabula aenea IV)
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Quinque corpora regularia cum emblematis elementorum (Octaëdron/Aer, Tetrahedron/Ignis, Dodecahedron/Coelum, Cubus/Terra, Icosaëdron/Aqua), ad Tab. Oo–Rr.
+      :alt: Editio princeps (Lincii 1619, Lib. II): Quinque Corpora Regularia cum emblematis elementorum (Tabula aenea IV)
+      :caption: Editio princeps (Lincii 1619, Lib. II): Quinque corpora regularia cum emblematis elementorum (Octaëdron/Aer, Tetrahedron/Ignis, Dodecahedron/Coelum, Cubus/Terra, Icosaëdron/Aqua), ad Tab. Oo–Rr.
 
 | **TABULA AENEA IV (ad fol. 54v): Oo–Rr & Quinque Corpora Mundana**
 | *Oo.* Octaëdron ex duabus pyramidibus quadrilateris. *Pp.* Icosaëdron ex duabus pyramidibus pentahedricis et zona media. *Qq.* Hexaëdron seu Cubus. *Rr.* Dodecahedron ex duabus testis quinquangularibus. *Figurae Mundanae:* Octaëdron (Aer), Tetrahedron (Ignis), Dodecahedron (Coelum), Cubus (Terra), Icosaëdron (Aqua) (Prop. XXV).
@@ -23,8 +23,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g2.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Duo corpora regularia stellata (Ss, Tt) et duae congruentiae semisolidae
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Corpora stellata regularia ex duodecim stellis Pentagonicis (Ss, Tt) et congruentiae semisolidae ex stellis Octangula et Decangula (infra).
+      :alt: Editio princeps (Lincii 1619, Lib. II): Duo corpora regularia stellata (Ss, Tt) et duae congruentiae semisolidae
+      :caption: Editio princeps (Lincii 1619, Lib. II): Corpora stellata regularia ex duodecim stellis Pentagonicis (Ss, Tt) et congruentiae semisolidae ex stellis Octangula et Decangula (infra).
 
 | **TABULA AENEA IV (pars inferior sinistra): Ss, Tt**
 | *Ss.* Dodecahedron stellatum aculeatum (12 angulorum quinquelinearium) et infra figura semisolida auriculata ex stellis Octangulis (Prop. XXVI).
@@ -35,8 +35,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g3.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Rhombus solidus Dodecahedricus (Vv) et Triacontaëdricus (Xx)
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Rhombus solidus Dodecahedricus (Vv, insculptum Vu) et Rhombus solidus Triacontaëdricus (Xx).
+      :alt: Editio princeps (Lincii 1619, Lib. II): Rhombus solidus Dodecahedricus (Vv) et Triacontaëdricus (Xx)
+      :caption: Editio princeps (Lincii 1619, Lib. II): Rhombus solidus Dodecahedricus (Vv, insculptum Vu) et Rhombus solidus Triacontaëdricus (Xx).
 
 | **TABULA AENEA IV (pars inferior dextra): Vv, Xx**
 | *Vv* (in aere *Vu*): Rhombus solidus Dodecahedricus ex duodecim Rhombis planis, cum zona sexangula et binis testis trihedris (Prop. XXVII).

@@ -13,12 +13,12 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0026.g1.png
-      :alt: Tabella I (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Ordo sphaerarum coelestium mobilium secundum sententiam Copernici
-      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Tabella I — Ordo sphaerarum coelestium mobilium & anguli prosthaphaereseon secundum Copernicum.
+      :alt: Tabella I (Tubingae 1596, post cap. 1, p. 18): Ordo sphaerarum coelestium mobilium secundum sententiam Copernici
+      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18): Tabella I — Ordo sphaerarum coelestium mobilium & anguli prosthaphaereseon secundum Copernicum.
 
    .. picture:: 0026.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella I (Tubingae 1596, fol. 0026)
-      :caption: Vectorisatio calibrata (0026.g1.svg): Tabella I — Orbes heliocentrici Copernicani (EF, CD, AB, GH, IK, LM) et anguli prosthaphaereseon (TGV, PIN, RLS, XAY, ZAÆ).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella I (Tubingae 1596)
+      :caption: Vectorisatio calibrata Tabella I — Orbes heliocentrici Copernicani (EF, CD, AB, GH, IK, LM) et anguli prosthaphaereseon (TGV, PIN, RLS, XAY, ZAÆ).
 
 In centro, vel prope est :g:`SOL <0026.g1:Sol>` immobilis.
 

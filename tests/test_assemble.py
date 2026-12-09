@@ -248,6 +248,14 @@ def test_harmonices_compiled_tracks_purity_and_key_recoveries() -> None:
     assert "EMENDANDA" in app_la or "Emendanda" in app_la
 
 
+def _extract_subtitle(path: Path) -> str:
+    """Return the first-class ``:subtitle:`` field value in ``path`` if present."""
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if ln.startswith(":subtitle:"):
+            return ln.split(":subtitle:", 1)[1].strip()
+    return ""
+
+
 def _extract_h1(path: Path) -> tuple[str, int]:
     """Return ``(title, underline_len)`` for the first RST H1 heading in ``path``."""
     lines = path.read_text(encoding="utf-8").splitlines()
@@ -322,38 +330,65 @@ def test_title_parity_and_heading_hygiene_across_all_books() -> None:
         assert "—" not in en_h1 and ":" not in en_h1, f"Editorial gloss in {u.unit_id}/index.rst: {en_h1!r}"
         assert "—" not in la_h1 and ":" not in la_h1, f"Editorial gloss in {u.unit_id}/la.rst: {la_h1!r}"
 
-    # Verify key primary-source witness rubrics across all 4 books
+    # Verify key primary-source witness rubrics across all 4 books (H1 + :subtitle: separation)
     assert _extract_h1(hm_dir / "liber_i" / "def_26" / "la.rst")[0] == "Definitio XXVI et Comparatio"
     assert _extract_h1(hm_dir / "liber_i" / "def_26" / "index.rst")[0] == "Definition XXVI and Comparison"
-    assert _extract_h1(hm_dir / "liber_i" / "comparatio_50" / "la.rst")[0] == (
-        "L. Comparatio Figurarum seu divisionum circuli"
+    assert _extract_h1(hm_dir / "liber_i" / "comparatio_50" / "la.rst")[0] == "L. Comparatio Figurarum"
+    assert _extract_subtitle(hm_dir / "liber_i" / "comparatio_50" / "la.rst") == "seu divisionum circuli"
+    assert _extract_h1(hm_dir / "liber_i" / "comparatio_50" / "index.rst")[0] == "L. Comparison of Figures"
+    assert _extract_subtitle(hm_dir / "liber_i" / "comparatio_50" / "index.rst") == "or Divisions of the Circle"
+    assert _extract_h1(hm_dir / "liber_iii" / "cap_16" / "la.rst")[0] == "Caput XVI"
+    assert (
+        _extract_subtitle(hm_dir / "liber_iii" / "cap_16" / "la.rst")
+        == "Quid sit Cantus per Harmoniam, seu figuratus"
     )
-    assert _extract_h1(hm_dir / "liber_i" / "comparatio_50" / "index.rst")[0] == (
-        "L. Comparison of Figures, or Divisions of the Circle"
+    assert _extract_h1(hm_dir / "liber_iii" / "cap_16" / "index.rst")[0] == "Chapter XVI"
+    assert (
+        _extract_subtitle(hm_dir / "liber_iii" / "cap_16" / "index.rst")
+        == "What Song Through Harmony, or Figured Song, Is"
     )
-    assert _extract_h1(hm_dir / "liber_iii" / "cap_16" / "la.rst")[0] == (
-        "Caput XVI: Quid sit Cantus per Harmoniam, seu figuratus"
+    assert _extract_h1(hm_dir / "liber_v" / "cap_03_prop_08" / "la.rst")[0] == "Caput III"
+    assert (
+        _extract_subtitle(hm_dir / "liber_v" / "cap_03_prop_08" / "la.rst")
+        == "Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium"
     )
-    assert _extract_h1(hm_dir / "liber_iii" / "cap_16" / "index.rst")[0] == (
-        "Chapter XVI: What Song Through Harmony, or Figured Song, Is"
-    )
-    assert _extract_h1(hm_dir / "liber_v" / "cap_03_prop_08" / "la.rst")[0] == (
-        "Caput III: Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium"
-    )
-    assert _extract_h1(hm_dir / "liber_v" / "cap_08" / "la.rst")[0] == (
-        "Caput VIII: Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?"
+    assert _extract_h1(hm_dir / "liber_v" / "cap_08" / "la.rst")[0] == "Caput VIII"
+    assert (
+        _extract_subtitle(hm_dir / "liber_v" / "cap_08" / "la.rst")
+        == "Quis in concordantiis coelestibus Discanti, quis Alti, quis Tenoris, quis Bassi vicem obeat?"
     )
 
     mc_dir = docsrc / "mysterium_cosmographicum"
-    assert "Et explicatio hypothesium Copernici" in _extract_h1(mc_dir / "cap_01" / "la.rst")[0]
-    assert "et quod terra recte locata sit" in _extract_h1(mc_dir / "cap_03" / "la.rst")[0]
-    assert "demonstrata ex corporibus cognatio planetarum mutua" in _extract_h1(mc_dir / "cap_09" / "la.rst")[0]
-    assert "et de materia corporum et orbium" in _extract_h1(mc_dir / "cap_16" / "la.rst")[0]
-    assert "προσθαφαιρέσεων ex corporibus a Copernicanis in genere" in _extract_h1(mc_dir / "cap_18" / "la.rst")[0]
+    assert "Et explicatio hypothesium Copernici" in _extract_subtitle(mc_dir / "cap_01" / "la.rst")
+    assert "et quod terra recte locata sit" in _extract_subtitle(mc_dir / "cap_03" / "la.rst")
+    assert "demonstrata ex corporibus cognatio planetarum mutua" in _extract_subtitle(mc_dir / "cap_09" / "la.rst")
+    assert "et de materia corporum et orbium" in _extract_subtitle(mc_dir / "cap_16" / "la.rst")
+    assert "προσθαφαιρέσεων ex corporibus a Copernicanis in genere" in _extract_subtitle(mc_dir / "cap_18" / "la.rst")
 
     ep_dir = docsrc / "epistola_1597"
     assert _extract_h1(ep_dir / "index.rst")[0] == "Letter to Michael Mästlin"
     assert _extract_h1(ep_dir / "la.rst")[0] == "Epistola ad Michaelem Mästlinum"
+
+
+def test_strena_assembles_cleanly_from_empty_docsrc(tmp_path: Path) -> None:
+    """Zero pre-existing docsrc is required: assembly compiles 100% of Strena strictly from resources."""
+    import shutil
+
+    shutil.copytree(
+        PROJECT_ROOT / "resources" / "strena_sexangula",
+        tmp_path / "resources" / "strena_sexangula",
+    )
+    assert not (tmp_path / "docsrc").exists()
+
+    written = assemble_edition("strena_sexangula", repo_root=tmp_path, write=True)
+    assert written["ok"] is True
+    doc_strena = tmp_path / "docsrc" / "strena_sexangula"
+    assert len(list(doc_strena.rglob("*.rst"))) == 19
+    assert (doc_strena / "0023.g1.png").is_file()
+
+    check = assemble_edition("strena_sexangula", repo_root=tmp_path, write=False)
+    assert check["ok"] is True
+    assert check["diffs"] == []
 
 
 def test_sources_tree_has_no_generated_stats_includes() -> None:

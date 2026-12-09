@@ -15,11 +15,11 @@ Cum igitur hac non succederet, alia via, mirum quam audaci, tentavi aditum. Inte
 .. container:: kepler-plate-pair
 
    .. picture:: 0014.g1.png
-      :alt: Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
-      :caption: Editio princeps (Tubingae 1596, p. 7, fol. 0014): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+      :alt: Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7).
+      :caption: Editio princeps (Tubingae 1596, p. 7): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7).
 
    .. picture:: 0014.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
-      :caption: Vectorisatio calibrata (0014.g1.svg): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7).
+      :caption: Vectorisatio calibrata Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7).
 
 Rursum alio modo exploravi, utrum non in eodem quadrante distantia cuiuslibet Planetae sit residuum ex sinu, & motus eius sit residuum ex eius complementi sinu. Fingatur Quadratum A B, a Semidiametro totius Universi A C descriptum. Ex angulo igitur B Soli sive Centro Mundi A opposito, scribatur cum radio B C Qua-

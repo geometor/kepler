@@ -11,8 +11,8 @@
 Proposition XXIV
 ================
 
-**Proposition XXIV.**
+.. enunciation::
 
-*Three plane angles of three figures distinct in species, one of them being odd-sided, meeting together do not complete a perfect solid figure.*
+   Three plane angles of three figures distinct in species, one of them being odd-sided, meeting together do not complete a perfect solid figure.
 
 For again by Proposition XVII, the solid angles become diverse in form, which is contrary to the definitions.

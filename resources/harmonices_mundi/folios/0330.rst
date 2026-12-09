@@ -76,4 +76,4 @@ Inscriptio Figurarum regularium solidarum inter Orbes Planetarios non fuit merae
 .. [#f_0330_n2] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table header prints ``Radi- / ees`` (wrong sort ``e`` for ``c`` in ``Radices``); preserved verbatim.
 .. [#f_0330_n3] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table header prints ``multiplieium.`` (wrong sort ``e`` for ``c`` in ``multiplicium.``); preserved verbatim.
 .. [#f_0330_n4] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``Mereurio`` (wrong sort ``e`` for ``c`` in ``Mercurio``); preserved verbatim.
-.. [#f_0330_n5] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``80624`` as the arithmetic mean of ``63250`` and ``98000`` (exact mean ``80625``, as silently corrected on p. 240 / fol. ``0332``); preserved verbatim.
+.. [#f_0330_n5] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``80624`` as the arithmetic mean of ``63250`` and ``98000`` (exact mean ``80625``, as silently corrected on p. 240 / ); preserved verbatim.

@@ -17,31 +17,31 @@ Quatuor vel plurium specierum figurae planae, non congruunt angulis singulis ad 
 
 .. unit-break:: harmonices_mundi/liber_ii/axioma_22
 
-**XXII. AXIOMA.**
+.. enunciation::
 
-Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.
+   Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_23
 
-**XXIII. PROPOSITIO.**
+.. enunciation::
 
-Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coeuntes, non formant regulare aliquod solidum.
+   Duo anguli plani, figurae imparilaterae, cum uno speciei alterius coeuntes, non formant regulare aliquod solidum.
 
 *Nam per XVIII, anguli solidi fiunt difformes, contra def. a V in X.*
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_24
 
-**XXIV. PROPOSITIO.**
+.. enunciation::
 
-Tres anguli plani, trium distinctarum specie figurarum, unius imparilaterae, coeuntes, non absolvunt figuram solidam perfectam.
+   Tres anguli plani, trium distinctarum specie figurarum, unius imparilaterae, coeuntes, non absolvunt figuram solidam perfectam.
 
 *Rursum enim per XVII. solidi fiunt diversiformes, quod est contra definitiones.*
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_25
 
-**XXV. PROPOSITIO.**
+.. enunciation::
 
-Congruentiae Figurarum planarum ad solidam figuram formandam, perfectissimae & regulares, sunt quinque.
+   Congruentiae Figurarum planarum ad solidam figuram formandam, perfectissimae & regulares, sunt quinque.
 
 *Est* :ref:`scholion ad ultimam ultimi <euclid:xiii.18>` :person:`Euclidis <euclid>`. *Nam per XV hujus, incipimus a ternis angulis, & per XVI. desinimus in senis Trigonicis, in quaternis Tetragonicis, & in ternis Hexagonicis, quia per XVII.* [#f_p57_xvii]_ *hi aequant 4 rectos.*
 

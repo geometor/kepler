@@ -11,8 +11,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0050.g1.png
-      :alt: Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40, fol. 0050)
-      :caption: Editio princeps (Tubingae 1596, p. 40, fol. 0050): Schemata musica septem consonantiarum supra Γ ut earumque divisionum fidis in numeris.
+      :alt: Archival 1596 musical notation tables showing the seven consonant intervals above Gamma ut and their monochord string-division ratios (p. 40)
+      :caption: Editio princeps (Tubingae 1596, p. 40): Schemata musica septem consonantiarum supra Γ ut earumque divisionum fidis in numeris.
 
 Vide nunc & ipsas harmonias, & fidium proportiones in numeris: ubi Nota ima significat vocem integrae fidis; suprema, vocem partis brevioris; media, vocem partis longioris; Numerus imus indicat in quot partes fides dividenda sit; reliqui, longitudines partium.
 

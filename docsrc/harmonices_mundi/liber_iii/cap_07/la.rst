@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De plenaria sectione unius Octavae in utroque genere cantus, et de ordine naturali concinnorum omnium
 :canonical_id: III.Cap. VII
 :order: 8
 :folio: harmonices_mundi:0134
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_07-la:
 
-Caput VII: De plenaria sectione unius Octavae in utroque genere cantus, et de ordine naturali concinnorum omnium
-================================================================================================================
+Caput VII
+=========
 
 .. rst-class:: latin-source
 
@@ -85,8 +86,8 @@ Igitur chordae octo explicantur his numeris ad eundem communem minimum denominat
 .. container:: kepler-plate-pair
 
    .. picture:: 0136.g1.png
-      :alt: Archival scan (Linz 1619, Lib. III, p. 46, fol. 0136): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).
-      :caption: Editio princeps (Lincii 1619, Lib. III, p. 46, fol. 0136): Tabula Systematis Octavae in cantu duro (chordae 360–720).
+      :alt: Archival scan (Linz 1619, Lib. III, p. 46): Complete Just-Intonation scale table 'In cantu duro' (strings 360–720).
+      :caption: Editio princeps (Lincii 1619, Lib. III, p. 46): Tabula Systematis Octavae in cantu duro (chordae 360–720).
       :class: archival-plate
 
 .. list-table:: Systema Octavae — In cantu duro

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Distributa corpora inter Planetas, proprietates aptatae, demonstrata ex corporibus cognatio planetarum mutua
 :canonical_id: Cap. IX
 :order: 10
 :folio: mysterium_cosmographicum:0043
@@ -7,12 +8,10 @@
 
 .. _mc-cap_09-la:
 
-Caput IX: Distributa corpora inter Planetas, proprietates aptatae, demonstrata ex corporibus cognatio planetarum mutua
-======================================================================================================================
+Caput IX
+========
 
 .. rst-class:: latin-source
-
-*Distributa corpora inter Planetas, proprietates aptatae, demonstrata ex corporibus cognatio planetarum mutua.*
 
 Non possum praeterire, quin hic aliqua ex ea Physices parte, quae est de Planetarum qualitatibus delibem: ut appareat, etiam vires ipsorum naturales hunc ordinem servare, eamque ad invicem proportionem retinere. Nam si eos planetas, qui terram ambeunt, illis etiam corporibus, quae sibi inscripta continent accenseas, inclusis autem planetis a Telluris orbe illa corpora tribuas, quibus uterque circumscribitur, quod optima ratione fieri posse existimo: Saturnus habebit Cubum, Iupiter Pyramida, Mars Dodecaedron, Venerem Icosaedron, Mercurium Octaedron. Terra vero cum nihil sit nisi limes, neutro accensetur. Solem etiam & Lunam Astrologi maximo intervallo a caeteris quinque distinguunt, ut ita non opus sit illorum hic meminisse, & numerus corporum pulchre cum 5. Planetis conveniat.
 

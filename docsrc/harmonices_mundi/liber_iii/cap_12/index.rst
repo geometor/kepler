@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. XII
+:subtitle: On Adulterate Consonances
 :order: 13
 :folio: harmonices_mundi:0150
 :folios: harmonices_mundi:0150
@@ -8,12 +9,8 @@
 .. _hm-liber-iii-cap_12-en:
 .. _hm-liber-iii-cap_12:
 
-Chapter XII: On Adulterate Consonances
-======================================
-
-**Chapter XII.**
-
-*On adulterate consonances.*
+Chapter XII
+===========
 
 From the continuation of two octaves result imperfect consonances. For at the juncture of the two, two major tones :math:`8:9` follow in succession between *f* and *g* and between *g* and *a*. Therefore in *f–a* the interval is :math:`64:81`, which is greater by one comma :math:`80:81` than the just Major Third :math:`4:5`, or :math:`64:80`. Let us call this, with Galilei, a *ditone*.
 
@@ -35,7 +32,8 @@ But when the abundant ditone *f–a* is added to the minor third, etc. (:math:`5
 
 And when the abundant fifth *f–cc* is taken away from the interval of an octave, there remains the fourth *cc–f* (:math:`243:320`), deficient by one comma.
 
-**Table of the six imperfect consonances.**
+Table of the six imperfect consonances
+--------------------------------------
 
 * In place of :math:`4:5` is :math:`64:81`, abundant.
 * In place of :math:`3:4` [printed :math:`3:8`] is :math:`60:81` (or :math:`20:27`) abundant, and :math:`243:320` deficient.

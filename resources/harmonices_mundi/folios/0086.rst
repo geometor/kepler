@@ -20,8 +20,8 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0086.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Woodcuts of Archimedean solids numbered 8 through 13
-      :caption: Editio princeps (Lincii 1619, Lib. II, p. 62, fol. 0086): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
+      :alt: Editio princeps (Lincii 1619, Lib. II, p. 62): Woodcuts of Archimedean solids numbered 8 through 13
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 62): Corpora Archimedea 8–13 (8. Cuboctaëdron, 9. Icosidodecahedron, 10. Rhombicuboctaëdron, 11. Rhombicosidodecaëdron, 12. Cubus simus, 13. Dodecaëdron simum).
 
 *Secundo duo Trigonici & duo Tetragonici minus habent quatuor rectis; Hic igitur congruunt octo Trigoni & sex Tetragoni ad formandum unum Tessareskadecaëdron, quod cuboctaëdron appello.* [#f_p62_ii]_ *Pictum est hic num: octavo. Duo vero Trigonici cum tribus Tetragonicis superant 4 rectos.*
 

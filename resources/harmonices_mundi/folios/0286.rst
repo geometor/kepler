@@ -69,7 +69,7 @@ Ac cum [#f_0286_m1]_ sit conjectura probabilissima (quippe nixa demonstrationibu
 
 Cum autem Deus nihil sine Geometrica pulchritudine constituerit, quod non ab alio priore, quadam necessitatis lege sit nexum; facile colligimus, temporibus periodicis suas venire prolixitates, adeoque & Corporibus mobilibus suas moles, ab aliquo, quod est in Archetypo prius; ad quod exprimendum, istae, ut videntur improportionatae moles & periodi, sunt in hunc modulum aptatae. At collectas esse dixi Periodos ex Moris, longissimis, mediocribus, & tardissimis: oportet igitur vel in his Moris, vel si quid est iis prius in Mente Opificis, inveniri concinniates [#f_0286_n3]_ Geometricas. Morarum vero proportiones nexae sunt ab arcuum
 
-.. [#f_0286_n1] *Nota diplomatica (1619, p. 194)*: The 1619 Linz table misprints the Earth's period as ``355. 15`` (for ``365. 15``, printed correctly on p. 193 / fol. ``0285``); preserved verbatim.
+.. [#f_0286_n1] *Nota diplomatica (1619, p. 194)*: The 1619 Linz table misprints the Earth's period as ``355. 15`` (for ``365. 15``, printed correctly on p. 193 / ); preserved verbatim.
 .. [#f_0286_n2] *Nota diplomatica (1619, p. 194)*: The 1619 Linz print reads ``Mereurius`` (``e`` for ``c``, misprint for ``Mercurius``); preserved verbatim.
 .. [#f_0286_m1] *Marginalis Kepleri (1619, p. 194)*: Proportio inter se globorum Planetariorum
 .. [#f_0286_n3] *Nota diplomatica (1619, p. 194)*: The 1619 Linz print omits ``t`` across the line break ``conciñi-`` / ``ates`` (for ``concinnitates``); preserved verbatim as ``concinniates``.

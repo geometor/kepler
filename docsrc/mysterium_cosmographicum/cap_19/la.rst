@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De singulorum in specie Planetarum residua discordia
 :canonical_id: Cap. XIX
 :order: 20
 :folio: mysterium_cosmographicum:0077
@@ -7,12 +8,10 @@
 
 .. _mc-cap_19-la:
 
-Caput XIX: De singulorum in specie Planetarum residua discordia
-===============================================================
+Caput XIX
+=========
 
 .. rst-class:: latin-source
-
-*De singulorum in specie Planetarum residua discordia.*
 
 Haec igitur in genere fuere, quae causam meam relevare possunt. Nunc in specie videamus, ecquid excusari amplius possit. Initium a Saturno sumamus. Atque eius quidem ἀποστήματι magna facta est accessio : sed quae tamen differentiam prosthaphaereseos causata est non maiorem 41. scrupulis. Nam sicut ingens eius distantia facilimam errori causam praebet in observatione : sic error in distantia quamvis luculentus exiguam & opinione minorem efficit in προσθαφαιρέσει diversitatem. Et tamen neque huius sideris motus certissime dimensos esse Astronomos, vel sola praeterita hyeme cernere erat. Nam die 2, 12 Novemb. anno 1594. Saturnus visus est exacte inter cervicem & cor Leonis, ubi esse debebat secundum calculum die 21. 31. Octobris praeterita. Differentia long. 37. scr. plus minus. Quod si hanc quantitatem non excedat eius a Copernico discordia προσθαφαιρέσεως, correcta modo distantia : existiment Astronomi sibi abunde satisfactum.
 

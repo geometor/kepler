@@ -21,9 +21,9 @@
 
 .. unit-break:: harmonices_mundi/liber_ii/consectarium_29
 
-**XXIX. CONSECTARIUM.**
+.. enunciation::
 
-Figurae congruae sunt in universum duodecim, octo Radicales seu Primae, & quatuor auctae seu Stellae.
+   Figurae congruae sunt in universum duodecim, octo Radicales seu Primae, & quatuor auctae seu Stellae.
 
 1. Trigonus
 2. Tetragonus.

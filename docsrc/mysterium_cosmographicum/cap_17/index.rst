@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XVII
+:subtitle: Another Admonition Concerning Mercury
 :order: 18
 :folio: mysterium_cosmographicum:0068
 :folios: mysterium_cosmographicum:0068, mysterium_cosmographicum:0069, mysterium_cosmographicum:0070
@@ -9,8 +10,8 @@
 .. _mc-cap_17-en:
 .. _mc-cap_17:
 
-Chapter XVII: Another Admonition Concerning Mercury
-===================================================
+Chapter XVII
+============
 
 *Another warning concerning Mercury.*
 

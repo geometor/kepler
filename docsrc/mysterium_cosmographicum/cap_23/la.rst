@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De initio et fine Mundi Astronomico et anno Platonico
 :canonical_id: Cap. XXIII
 :order: 24
 :folio: mysterium_cosmographicum:0092
@@ -7,8 +8,8 @@
 
 .. _mc-cap_23-la:
 
-Caput XXIII: De initio et fine Mundi Astronomico et anno Platonico
-==================================================================
+Caput XXIII
+===========
 
 .. rst-class:: latin-source
 

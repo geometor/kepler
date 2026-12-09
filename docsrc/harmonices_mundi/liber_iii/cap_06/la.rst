@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De cantus generibus, Duro et Molli
 :canonical_id: III.Cap. VI
 :order: 7
 :folio: harmonices_mundi:0133
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_06-la:
 
-Caput VI: De cantus generibus, Duro et Molli
-============================================
+Caput VI
+========
 
 .. rst-class:: latin-source
 
@@ -19,8 +20,8 @@ Hinc ergo nascuntur duo sectionum Genera, unum quidem habet sectiones has
 .. container:: kepler-plate-pair
 
    .. picture:: 0133.g1.png
-      :alt: Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
-      :caption: Editio princeps (Lincii 1619, Lib. III, p. 43, fol. 0133): Divisiones Generis Mollis (12–24) & Generis Duri (30–60) cum Medietatibus in Notis.
+      :alt: Archival scan (Linz 1619, Book III, p. 43): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
+      :caption: Editio princeps (Lincii 1619, Lib. III, p. 43): Divisiones Generis Mollis (12–24) & Generis Duri (30–60) cum Medietatibus in Notis.
       :class: archival-plate
 
 **Genus molle.**

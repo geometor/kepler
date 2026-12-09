@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De ortu proportionum harmonicarum, deque natura et differentiis rerum ad cantum pertinentium
 :canonical_id: III.Prooemium
 :order: 1
 :folio: harmonices_mundi:0092
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-prooemium-la:
 
-Prooemium: De ortu proportionum harmonicarum, deque natura et differentiis rerum ad cantum pertinentium
-=======================================================================================================
+Prooemium
+=========
 
 .. rst-class:: latin-source
 

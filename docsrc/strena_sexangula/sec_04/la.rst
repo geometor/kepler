@@ -50,7 +50,7 @@ Secundo esto ut hae sphaerae vapidae se invicem contingant in certa dispositione
 
    .. picture:: 0037.g1.svg
       :alt: Calibrated vectorization of 3x3 cubic vapor-sphere lattice with orthogonal cross-diameters
-      :caption: Vectorisatio calibrata (0037.g1.svg): Coaptatio cubica sex contactuum cum tribus diametris orthogonalibus.
+      :caption: Vectorisatio calibrata Coaptatio cubica sex contactuum cum tribus diametris orthogonalibus.
 
 Verum non immerito, ut praedixi, quaerat aliquis, qua vi sic disponantur sphaerulae in directum?
 

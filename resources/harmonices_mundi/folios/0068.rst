@@ -25,24 +25,24 @@ Incongruae dicantur illae figurae planae Regulares circuloque inscriptae (siquid
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_14
 
-**XIV. PROPOSITIO.**
+.. enunciation::
 
-Angulorum planorum non pauciores quam terni in plano congruunt.
+   Angulorum planorum non pauciores quam terni in plano congruunt.
 
 *Nam circa quodlibet concursus punctum est summa quatuor Rectorum angulorum: at nullius figurae angulus aequat summam duorum Rectorum, igitur duo quanticunque anguli, sunt adhuc minores quatuor rectis: duo igitur non explent planitiem, per Def. I.*
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_15
 
-**XV. PROPOSITIO.**
+.. enunciation::
 
-Angulorum planorum non pauciores, quam terni, ad solidum angulum formandum congruunt vel assurgunt.
+   Angulorum planorum non pauciores, quam terni, ad solidum angulum formandum congruunt vel assurgunt.
 
 *Bini enim non lateribus tantum, sed totis planitiebus congruerent, nihilque de corpore solido complecterentur: quod est contra* :ref:`def. anguli solidi <euclid:xi.def.11>` *ap.* :person:`Euclidem <euclid>`.
 
 .. unit-break:: harmonices_mundi/liber_ii/prop_16
 
-**XVI. PROPOSITIO.**
+.. enunciation::
 
-Angulorum, in plano congruentium, summa semper est 4 rectorum, nunquam major: congruentium in solido est minor hac summa.
+   Angulorum, in plano congruentium, summa semper est 4 rectorum, nunquam major: congruentium in solido est minor hac summa.
 
 *In plano enim non plures 4 rectis unum punctum circumstant: ergo cum aequatur summa 4 rectorum, tunc hiatus nullus relinquitur, & per def. I. congruentia tunc est in plano. Si planum sternunt anguli, ad soliditatem non assurgunt. Et vicissim, si anguli aptati in plano relinquunt hiatum, quando sc. sunt minores 4 rectis,*

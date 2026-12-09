@@ -14,8 +14,8 @@ mnia (infinita in potentia) permeantes actu : id quod aliter a me non potuit exp
 .. container:: kepler-plate-pair
 
    .. picture:: 0299.g1.png
-      :alt: Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207, fol. 0299)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 207, fol. 0299): Cantus proprii sex planetarum (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) et Lunae (*Hic locum habet etiam ☽*).
+      :alt: Archival 1619 musical engraving of the six planetary melodies (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) and the Moon (Hic locum habet etiam ☽) (Harmonices Mundi V.6, p. 207)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 207): Cantus proprii sex planetarum (Saturnus, Jupiter, Mars fere, Terra, Venus, Mercurius) et Lunae (*Hic locum habet etiam ☽*).
 
 Venus fere manet in unisono non aequans tensionis amplitudine vel minimum ex concinnis intervallis.
 

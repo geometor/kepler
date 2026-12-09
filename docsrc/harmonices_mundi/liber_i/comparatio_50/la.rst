@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: seu divisionum circuli
 :canonical_id: I.Prop. L
 :order: 51
 :folio: harmonices_mundi:0064
@@ -7,12 +8,10 @@
 
 .. _hm-liber-i-comparatio_50-la:
 
-L. Comparatio Figurarum seu divisionum circuli
-==============================================
+L. Comparatio Figurarum
+=======================
 
 .. rst-class:: latin-source
-
-*seu divisionum circuli.*
 
 Primas tenet diameter; est enim effabilis longitudine. Secundum est latus Hexagonicum, aequale semidiametro, & sic Effabile longitudine. Tertio loco stant Tetragonus & Trigonus, quia latera habent Effabilia sola potentia. Quartum tenent ordinem latera Dodecagoni, Decagoni, eorumque socia stellarum latera; sunt enim ex ineffabilibus potentia, & Compositis primae speciei, sunt scilicet Binomines & Apotomae, Dodecagoni quidem, Primae, Decagoni vero, Quartae. Quinto loco succedunt latera Pentagoni & stellae ejus, sic & latera Octogoni & stellae ejus, sunt enim ex quarta compositorum specie; Mizon & Elasson dictae.
 

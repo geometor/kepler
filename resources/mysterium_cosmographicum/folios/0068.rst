@@ -22,11 +22,11 @@ Illud magis mirabere, cum promiserim, velle me corporibus ipsis inscribere Plane
 .. container:: kepler-plate-pair
 
    .. picture:: 0068.g1.png
-      :alt: Schema Octaedri quadrati XSHQ et circuli inscripti (Tubingae 1596, p. 56, fol. 0068)
-      :caption: Editio princeps (Tubingae 1596, p. 56, fol. 0068): Quadratum Octaedri XSHQ et circulus inscriptus.
+      :alt: Schema Octaedri quadrati XSHQ et circuli inscripti (Tubingae 1596, p. 56)
+      :caption: Editio princeps (Tubingae 1596, p. 56): Quadratum Octaedri XSHQ et circulus inscriptus.
 
    .. picture:: 0068.g1.svg
       :alt: Schema vectoriale Octaedri quadrati XSHQ et excessus PQ
-      :caption: Vectorisatio calibrata (0068.g1.svg): Quadratum XSHQ, circulus inscriptus (O, P) tangens centra R, I, T, V, et differentia PQ = OQ - OP.
+      :caption: Vectorisatio calibrata Quadratum XSHQ, circulus inscriptus (O, P) tangens centra R, I, T, V, et differentia PQ = OQ - OP.
 
 In hoc Schemate quatuor lineae extremae sunt quatuor perpendiculares totidem planorum in Octaedro. :g:`R <0068.g1:R>` :g:`I <0068.g1:I>` :g:`T <0068.g1:T>` :g:`V <0068.g1:V>` sunt eorum planorum centra, determinantia amplitudinem orbis inscripti, de quo hic vides Circulum maximum. Qui orbis si intelligatur volvi super punctis ad :g:`X <0068.g1:X>` :g:`H <0068.g1:H>`, duos angulos figurae, reperiet in :g:`P <0068.g1:P>` Quadrante a polis circumcirca amplitudinem aliquam maiorem, quam est :g:`/ O I / <0068.g1:/ O I />` vel :g:`/ O P / <0068.g1:/ O P />` semidiameter orbis, nempe ``O Q``. Differentia eius est :g:`/ P Q / <0068.g1:/ P Q />`. Et tanta est latitudo circuli, qui ultra orbem excurrens, instar Horizontis alicuius in Sphaera armil-

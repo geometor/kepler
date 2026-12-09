@@ -12,8 +12,8 @@ Propositio XVII
 
 .. rst-class:: latin-source
 
-**XVII. PROPOSITIO.**
+.. enunciation::
 
-Figura imparilatera, cujus aptantur lateribus, figurae duarum specierum, non potest aequali forma omnibus angulis concurrere vel in plano vel in solido.
+   Figura imparilatera, cujus aptantur lateribus, figurae duarum specierum, non potest aequali forma omnibus angulis concurrere vel in plano vel in solido.
 
 *Nam fit in uno ipsius angulorum, ut ejusdem speciei figurae utrinque stent, quod in caeteris angulis non fit. Hujus rei causa vide figuram C, typi aenei seq.*

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. XVI
+:subtitle: What Song Through Harmony, or Figured Song, Is
 :order: 17
 :folio: harmonices_mundi:0170
 :folios: harmonices_mundi:0170, harmonices_mundi:0171, harmonices_mundi:0172, harmonices_mundi:0173, harmonices_mundi:0174, harmonices_mundi:0175, harmonices_mundi:0176, harmonices_mundi:0177, harmonices_mundi:0178, harmonices_mundi:0179, harmonices_mundi:0180, harmonices_mundi:0181, harmonices_mundi:0182, harmonices_mundi:0183, harmonices_mundi:0184, harmonices_mundi:0185, harmonices_mundi:0186, harmonices_mundi:0187, harmonices_mundi:0188, harmonices_mundi:0189, harmonices_mundi:0190, harmonices_mundi:0191, harmonices_mundi:0192, harmonices_mundi:0193
@@ -8,12 +9,8 @@
 .. _hm-liber-iii-cap_16-en:
 .. _hm-liber-iii-cap_16:
 
-Chapter XVI: What Song Through Harmony, or Figured Song, Is
-===========================================================
-
-**CHAPTER XVI.**
-
-*What Song through Harmony, or Figured Song, is.*
+Chapter XVI
+===========
 
 Although the word *Harmony* is used by the ancients for Song, we are not to understand by this name a modulation through several voices sounding harmonically together.
 For that a harmony of many voices in a perpetual alternation of harmonies is a recent invention, and altogether unknown to the ancients, needs not much proof. On this matter see Vincenzo Galilei in his Italian work on Music.
@@ -27,8 +24,7 @@ Let harmonic polyphony therefore be defined by us thus: that there be two, three
 that they make concords either pure or seasoned by a very brief punctuation of Concinna dissonances—not, however, identical in perpetual tenor, nor the same in immediate succession, but varied for delight by the very alternation of successions.
 For just as, in proportion, the Consonance of two voices stands to the Unison, so does Harmonic Song stand to the simple Melody of a single voice; from which principle depend all the members of the definition, which I shall explain in turn.
 
-.. admonition:: Marginal Note (fol. 0171, p. 81)
-
+.. margin::
    Discantus. Altus. Tenor. Bassus.
 
 I. First, then, regarding the plurality of voices, it occurs to note what the Craftsmen have established as most agreeable to Nature: that although many voices often sing together, yet all are called by four names only,
@@ -55,8 +51,7 @@ There remain, then, excursions for the *Discantus* and *Bassus*, yet with this d
 while the *Discantus*, which sounds high and flies above, and is elicited by short strings and a swift motion of narrow space, ranges everywhere in short and therefore more frequent measures, and in the smallest concinna intervals.
 This, then, is the property of the voices. Now I shall explain the remaining particulars of the definition.
 
-.. admonition:: Marginal Note (fol. 0172, p. 82)
-
+.. margin::
    Dissonances.
 
 II. For as regards that primary and chief seasoning of Melodic Song, Dissonance:
@@ -64,16 +59,14 @@ first, these ought to be taken not from any unmelodic interval whatsoever, but f
 and are indeed of the same genus and Tone, as was premised in the definition: it is easily evident that, if any single harmony is established among such voices (since every harmony is resolved into concinna elements), by no wandering of the individual voices from the root of their Octave
 can it ever happen that two voices between themselves make anything other than a concinna interval, even though it may not always be consonant.
 
-.. admonition:: Marginal Note (fol. 0172, p. 82)
-
+.. margin::
    See Giovanni Maria Artusi of Bologna, Book II on the art of composition, which is wholly about dissonances.
 
 Secondly, although outstanding craftsmen sometimes employ greater dissonances, so that the dissonant voice stands a whole tone away from that which would make a consonance, yet this is not done except for expressing and eliciting the gravest motions of the soul.
 Ordinary dissonance, however—joined with pleasantness and therefore natural in a certain measure—is produced by a semitone. The cause of this thing again, so that the last things may answer to the first, must be sought from the innermost foundations of Geometry,
 from Chapter I, Axioms II and III, and from Book I and the contemplation of the Fifteen-angled figure.
 
-.. admonition:: Marginal Note (fol. 0172, p. 82)
-
+.. margin::
    The force of the Pentadecagon in the choice of dissonances.
 
 For since the semitone is contained in the numbers 15 : 16,
@@ -85,8 +78,7 @@ whereas, on the contrary, the Tones 8:9 and 9:10 partake with their other terms 
 so 9:5, 18:5, 36:5, 9:20, 9:40, etc.), and much harsher those that are compounded out of the Tritone, the mutilated Diapente (diminished fifth), and similar intervals: concerning which see Artusi: for they arise after the Major and Minor Tones and the Semitone,
 namely from an unnatural composition of these as Elements: and always, by how much one departs from Nature, by so much one departs from sweetness.
 
-.. admonition:: Marginal Note (fol. 0173, p. 83)
-
+.. margin::
    Syncopation
 
 Thirdly, another name for dissonances hints at the remaining laws of them,
@@ -98,23 +90,20 @@ so that all the other voices, mostly lower than it (so that it, namely, by its s
 before it has departed from that place of its own, and thence drive it out as though sluggish, and thrust it down for the most part into a lower place:
 from which occasion also the name of *Cadences* seems to have been born for the concords and closes that consume dissonances.
 
-.. admonition:: Marginal Note (fol. 0173, p. 83)
-
+.. margin::
    Cadences.
 
 Moreover, they observe this rule, that the clash of Dissonances is ordinarily joined not so frequently at a close interval and between seconds, as between sevenths; so that the upper voice, driven in this manner from that place of its own,
 may glide down through a Semitone or Tone to a sixth, or fly up to an Octave to be marked with leading voices.
 
-.. admonition:: Marginal Note (fol. 0173, p. 83)
-
+.. margin::
    Common dissonances.
 
 There are also other very frequent dissonances, less artful, when a low voice continues its own pitch, remaining in unison, while a high voice runs out from the octave of that low pitch in swift notes toward some pitch consonant with it by a fifth or a fourth,
 flying through all the intermediate concinna places so that it sounds consonant and dissonant by turns; yet always the first in order is consonant, and the dissonance is brief, since it is in passing, and in the pitch that is later in order:
 as when a Measure of double proportion joins five notes of the Discantus with one of the Bassus, the first, third, and fifth of the Discantus will be consonant, while the second and fourth will be dissonant, or less perfectly consonant. Behold.
 
-.. admonition:: Marginal Note (fol. 0173, p. 83)
-
+.. margin::
    Alternation of consonances.
 
 *[Musical example: c. im. c. dis. con. c. im. c. dis. con.]*
@@ -123,24 +112,21 @@ III. Of this rarer mixture, therefore, the natural reason is the same as that of
 For just as in a simple Melody, the leading of one single voice from the root of the system through dissonant yet Concinna intervals tends toward places harmonically tempered to the Root, and lingers in them;
 so melodic polyphony, beginning almost from unison, through lesser Concords—commonly called imperfect—or even through these dissonances, tends toward greater and perfect consonances, and for the most part (especially at the end) toward Identisonance.
 
-.. admonition:: Marginal Note (fol. 0174, p. 84)
-
+.. margin::
    Imperfect consonances.
 
 IV. Again, just as in simple songs of those tongues that rest upon Rhythm and the length or shortness of syllables, little account is taken of short syllables,
 while we direct long syllables and the ends of verses to places consonant with the first pitch: so also in polyphony, there are consonances called minor and imperfect, over which we skim rapidly; and there are perfect ones, toward which we press,
 which for that reason are called *Clausulae* (Cadences).
 
-.. admonition:: Marginal Note (fol. 0174, p. 84)
-
+.. margin::
    Cadences (*Clausulae*). — Perfect consonances not to be placed consecutively.
 
 V. Further, just as the individual Consonances considered singly are pleasing on this account,
 that they do not sound wholly identical, but are figured in a certain manner and diverse-sounding, occupying a certain qualitative breadth in hearing and drawing their nature from regular plane figures, from which also they arise:
 so now Harmonic Polyphony, or a perpetual succession of several Harmonies, without variety of them loses all its grace.
 
-.. admonition:: Marginal Note (fol. 0174, p. 84)
-
+.. margin::
    Why not two fifths etc. consecutively.
 
 From this explanation of the definition, causes may be given of the laws which Composers observe in fitting concords together.
@@ -159,8 +145,7 @@ VI. Concerning the choice of concords, certain things must also be noted: first,
 Next, since harmonic song generally ends in Identisonance, to span a large interval at the end as the text requires, not only must the Bass descend, but the Discantus also ascend, contrary to the nature of ending a song, imitating pipes and the strings of the pandora.
 And then especially shines forth the power of the semitone, explained in the previous chapter: that the natural and ordinary ending of a song by ascent loves to pass over a semitone at the end, at least in those Tones that do not have a semitone immediately above the root of their Octave.
 
-.. admonition:: Marginal Note (fol. 0175, p. 85)
-
+.. margin::
    Why large intervals are more pleasant.
 
 Thirdly, Galileo judged it worthy of inquiry why a Fifth above an octave (*Diapente epi diapason*) sounds more pleasantly than a simple Fifth, and so forth, why one Harmony is always more pleasant than another.
@@ -172,8 +157,7 @@ afterward, and thus more imperfectly, the Remainder is demonstrated to be conson
 
 The remaining Rules of the Art of Composition I leave to the Craftsmen themselves to prove, or to render an account of them.
 
-.. admonition:: Marginal Note (fol. 0175, p. 85)
-
+.. margin::
    Scope of this entire work.
 
 For me, what I have argued thus far abundantly suffices, both for illustrating the nature of Song, at least with its first and general foundations in Nature shown, and especially for the speculations of the following Book V, whose subject matter is set before me as the sole end in the whole work.
@@ -181,10 +165,10 @@ For being an Astronomer, just as I argue about regular figures not so much geome
 because just as I have need of the five regular solids from Geometry, so too I have need of Proportions and the entire Harmonic apparatus from Music to explain the causes of the proportions of the celestial Orbs, of the Eccentricities, and of the motions in the Apsides.
 As for the art of composing song, which is Musical practice, I by no means profess it; whoever wishes may seek it more rightly from the published books on composing Song by Artusi, named above, and my late friend Seth Calvisius—whom I name not as best, but because I have seen no others.
 
-**On the Three Means. A Political Digression.**
+On the Three Means: A Political Digression
+------------------------------------------
 
-.. admonition:: Marginal Note (fol. 0176, p. 86)
-
+.. margin::
    See a most beautiful passage in Bodin, *De Republica*.
 
 *On folio 29, line 9, the following paragraph was omitted from its proper place because the compositors carelessly distributed the sheets of the copy.* (namely 7, 10.)
@@ -192,8 +176,7 @@ Nor yet on that account are authors to be blamed who admit proportions of this k
 For even if few of those thus formed define pure Harmonies, and all the rest are alien to Harmonies, yet all of this definition have this property, that they are tempered out of both proportions, the Arithmetic and the Geometric; from which tempering lies their fitness in the Commonwealth.
 Conversely, in the Commonwealth, if there is any force of Harmonic proportions as Harmonic, neither can my Harmonic means be despised, which by a looser definition I hand down thus:
 
-.. admonition:: Marginal Note (fol. 0176, p. 86)
-
+.. margin::
    What a Harmonic Mean truly is.
 
 *That it is everything which comes between two consonant voices, itself consonant with each of them.* In the divisions, therefore, etc.
@@ -317,8 +300,7 @@ Now in such an arithmetic mediation 4, 7, 10 of equal excesses 3, 3, two proport
 Whoever now wishes to make a Harmonic mean from this Arithmetic mean, and mingle something of Geometric mediation with it, let him set the lesser proportion in the first place and the greater in the second place, thus \*, and seek a number that stands to 10 as 4 stands to 7;
 the three numbers will be thus: 7, 10, 17½; or in whole numbers prime to one another, 14, 20, 35.
 
-.. admonition:: Marginal Note (fol. 0178, p. 88)
-
+.. margin::
    \* 7. 10. / 4. 7.
 
 To this triad is mixed something of Arithmetic progression, yet without its expressed equality remaining. For both proportions of the Arithmetic mediation among 4, 7, 10 have been brought together here, only with their position changed: for as there the former terms, namely 4 to 7, so here the latter, 20 to 35;
@@ -348,8 +330,7 @@ but alongside this he refers all counsels not so much to individual Orders or me
 
 II. Bodin puts forward an example from the *Cyropaedia*, by which all three kinds of proportion can be explained. The boy Cyrus, when he had seen a tall man clad in a short tunic,
 
-.. admonition:: Marginal Note (fol. 0180, p. 90)
-
+.. margin::
    Judgment of the boy Cyrus.
 
 and a dwarf beside him in a loose tunic, judged that their tunics ought to be exchanged, so that what was fitting might fall to each; the Master declared that each should keep his own.
@@ -358,8 +339,7 @@ while that third party would have looked to both at once—both the need of the 
 to take from one what cloth was superfluous, and from the other money, so that both might be provided for—since the common advantage of both is likened to the sweetness of a concord. Moreover, I said it happens that sometimes a Geometric proportion is also harmonic, as 1, 2, 4,
 just as here it is fitting that the tall man have the long robe; and sometimes an Arithmetic proportion is also Harmonic, as 2, 3, 4: just as here it is fitting that the dwarf, owning the long robe, keep his own, yet converted into money, which he can use better than excess cloth.
 
-.. admonition:: Marginal Note (fol. 0180, p. 90)
-
+.. margin::
    Species of Justice.
 
 III. Since justice embraces all principles of governing, he cites from Aristotle its two parts—commutative, dealing in arithmetic equality, and distributive, in Geometric likeness; he himself urges a third species of justice forged from both of the former,
@@ -368,8 +348,7 @@ A proportion is not well forged out of two other species if it destroys both. Th
 
 To this at the end of his book he adapts the Poets, who fashion three daughters of Themis (who is justice)—*Eunomia*, *Epieikeia*, *Eirene*: Laws, Equity, and Peace—as patronesses of the three proportions, Arithmetic, Geometric, and Harmonic.
 
-.. admonition:: Marginal Note (fol. 0180, p. 90)
-
+.. margin::
    Marriage laws.
 
 IV. The laws of marriage, the chief bond of the state, furnish a shining example of the three proportions. If Patricians are bidden to wed patrician women, and plebeians plebeian women, that is Geometric likeness.
@@ -381,16 +360,14 @@ Here again he broke Geometric Analogy to produce Harmonic, yet did not reduce it
 and by as much as in 1, 3, 8, whose excesses are 2, 5 (whereas before they were 2, 6), we approached the arithmetic progression 1, 3, 5 (because their excesses 2, 2 are equal), so much was given there to the plebs:
 so that in numbers Concordance might be established among 1, 3, 8, and in the Commonwealth concord between Patricians and plebs, while the distinction of orders still remained. This exchange of 1:9 into 1:8 will meet us in Book V even in the heavens themselves.
 
-.. admonition:: Marginal Note (fol. 0181, p. 91)
-
+.. margin::
    Law of Banquets.
 
 V. Arithmetic equality at Banquets is inept if all recline indiscriminately with no regard to sex, rank, or age; insipid in turn is mere Geometric likeness. For if the learned are joined only with the learned, what good will they do the unlearned? If women only with women, what pleasure?
 if the noisy with the noisy, who shall prompt them to modesty? But if you admit neither blind equality nor peevish likeness, and instead blend both, yet moderately and with the judgment of reason, the proportion will be harmonic:
 you will make Old men rejoice in youths' sight and Men in women's, youths be ruled by elders' prudence and women by men's authority, the witty enliven the morose and in turn respect them without sinking into buffoonery. Again, this is no compounding of whole species, but some violation, that Harmony may arise.
 
-.. admonition:: Marginal Note (fol. 0181, p. 91)
-
+.. margin::
    Seating at the games.
 
 VI. It belongs to arithmetic equality that in antiquity the Senators used to watch the games seated indiscriminately with the plebs; to geometric proportion, that afterward the Senators were separated from the plebs.
@@ -398,8 +375,7 @@ This is true if you consider only the games. Yet if you grasp all advantages of 
 for by it the plebs were soothed, as boys are by trifles, and invited to love the higher Orders, without detracting from the orders' dignity. It also squares with my Means, insofar as proportion is not kept so that concord may be kept.
 Formerly Analogy was set aside in certain persons of the Orders, now in certain rewards.
 
-.. admonition:: Marginal Note (fol. 0181, p. 91)
-
+.. margin::
    Friendship.
 
 VII. Harmonic tempering animates friendships. For what Concordance is in proportion, that Love—the foundation of Friendship—is in the whole compass of human life.
@@ -407,14 +383,12 @@ But if mere equality of duties is brought in by arithmetic law, there will be no
 and in the other a necessary association of Patron and Client, no freedom to show Love, nothing spontaneous.
 Although friendship cannot coexist with frequent injuries, yet it rejects laws and refers all things to the sober and sound judgment of Love, now equal, repaying now proportional things of such kind, sometimes neither, always such as seem, according to the occasion, to serve for the preservation of Love: which also, like Harmony by dissonances and like fire by an iron poker, is stirred up by certain injuries, and renews its strength by their free pardon.
 
-.. admonition:: Marginal Note (fol. 0182, p. 92)
-
+.. margin::
    The Lesbian Rule.
 
 **VIII.** Bodin finely compares Arithmetic equality to the iron Rule of Polycleitus, which could be broken sooner than bent; Geometric similarity to the leaden Lesbian Rule, which was fitted to all angles; and he shadows forth Harmonic proportion, by his definition, by a wooden Rule, which bends indeed, yet springs back immediately.
 
-.. admonition:: Marginal Note (fol. 0182, p. 92)
-
+.. margin::
    Laws; Equity.
 
 **IX.** In the governance of every kind of Commonwealth, the rigor of the laws and the office of the Judge are compared to Arithmetic equality, by which not only is his own rendered to each man by a plumb line, but penalties are also inflicted equally upon offenders, without respect of persons,
@@ -425,8 +399,7 @@ Although in this place Bodin proved by his own example to be true what he had af
 since he says it cannot happen that a Geometric Proportion among four terms should perish by any transposition of the terms, and asserts the same analogy to be in 6, 3, 4, 2 as is in 3, 2, 4, 6. By no means: 3 is to 2 as 4 is to 6.
 On the contrary, he thinks Harmonic Proportion is disturbed by transposition. Surely, if he acknowledges no proportion between two terms alone, he wins.
 
-.. admonition:: Marginal Note (fol. 0182, p. 92)
-
+.. margin::
    What proportion is to me.
 
 For this is the subtlety of speech of some men, joined with the greatest obscurity, that what the Greeks call λόγον they wish to call *Ratio* in Latin, but *Proportion* what the Greeks call Ἀναλογίαν. I would indeed wish to be able to imitate that, as I remember having done before now:
@@ -440,16 +413,14 @@ and just as the consonance perishes when the numbers are transposed, so if foren
 but simply to the nature of the proportions themselves, both Geometric and Arithmetic, that is, to that genus of proportion which, tempered out of both, the Ancients on some weak persuasion called Harmonic. For this is common to all Analogies whether simple or mixed, contrary to what Bodin teaches,
 that when the terms are transposed they either change into other species or are utterly destroyed. Yet I return to the subject.
 
-.. admonition:: Marginal Note (fol. 0183, p. 93)
-
+.. margin::
    The necessity of laws.
 
 If a Magistrate has sheer discretion to rule without laws, he keeps neither Nature's law nor the office of a good, innocent man: he will be not a magistrate, but a Tyrant. And since good Princes are exceedingly few, it is unsafe for the Commonwealth to expose itself to this peril whenever a magistracy is renewed.
 Even if a good magistrate sometimes befalls it, that state cannot endure: nor is it salutary for the Commonwealth, since however good a Ruler may be, he is not always wise enough to discern equity without a standard of laws; and even if he sees and follows right, citizens will slander even his best deeds,
 unless there are laws by which he can defend his actions before the people: Citizens must be trained by the discipline of laws, and deterred from misdeeds by the image of the penalties prescribed by laws. Therefore a Commonwealth cannot do without laws.
 
-.. admonition:: Marginal Note (fol. 0183, p. 93)
-
+.. margin::
    And of equity.
 
 Conversely, laws—by the Greek word Νόμοι—signify the distributive part of justice, which in a popular state follows arithmetic equality. Yet if everything is examined by the rigor of laws, injury will be done to very many. For laws lay down rules concerning deeds without any defined variety of circumstances;
@@ -459,31 +430,27 @@ is an aristocratic manner of governing, even in a Popular and in a Royal state. 
 that governor, even though appointed by the people, acts the part of a kind of petty King. Such for the most part are Governors of Provinces. He therefore either observes the laws or judges from equity, insofar as the safety of the Commonwealth permits: if otherwise, he does not hesitate to step beyond bounds.
 Just as if someone were to admit the species of proportions that make harmony, such as 2, 3, 4 or 1, 2, 4, and disturb those that make dissonance, changing them into consonant ones, such as 1, 3, 9 into 1, 3, 8, and 3, 5, 7 into 3, 5, 8.
 
-.. admonition:: Marginal Note (fol. 0184, p. 94)
-
+.. margin::
    Fines.
 
 **X.** In the laws themselves which concern pecuniary fines, for the most part arithmetic equality is observed, so that whoever has offended, whether rich or poor, pays the fine established by the laws. Yet one may see where Geometric similarity also exists, as when a fine is imposed on each in proportion to his estate,
 or when a rash litigant loses an aliquot part of the estimated lawsuit. But if among all the wealthy some greater fine is appointed, among the poor a lighter one, and that is exacted equally from every member of each rank, that will be a tempering of the proportion called Harmonic by Bodin.
 Here the species of proportions are not changed, but compounded, or rather distributed into distinct subjects belonging to the same whole.
 
-.. admonition:: Marginal Note (fol. 0184, p. 94)
-
+.. margin::
    Sumptuary laws.
 
 **XI.** Laws concerning dress have most in common with Geometric proportion, so that the higher the degree of dignity in which each person stands, the costlier adornment of garments is permitted to him: Arithmetic equality is intolerable here. Yet because neither the variety of ranks alone demands distinction in clothing,
 but some account must be taken here of wealth and some of merit, nor can all Ranks easily be set forth in a single law, some tempering of both proportions is wont to be inserted partly into the laws themselves, and partly left to the discretion of Rulers.
 This tempering Bodin judges harmonic, because he defines Harmonies by the joining of two species of proportion. To me it is not harmonic, since another proportion is aimed at, and would be expressed perfectly if it could be.
 
-.. admonition:: Marginal Note (fol. 0184, p. 94)
-
+.. margin::
    Penalties.
 
 **XII.** Almost the same must be said of those Laws concerning penalties which exempt illustrious persons from capital danger, and Nobles from hanging, changing the kind of punishment, by a custom received among very many nations. For the culprit, losing the dignity he had, is punished more severely by this disgrace
 (Geometric law being observed) than if one who was in no dignity were beaten with rods publicly: therefore there can be a certain equality of dissimilar punishments, and a Harmonic distribution in the sense of Bodin, who here rejects Aristotle, who had taught that Geometric proportion should be kept in rewards, but Arithmetic in penalties.
 
-.. admonition:: Marginal Note (fol. 0184, p. 94)
-
+.. margin::
    Satisfaction.
 
 **XIII.** There is also another proportion observable in penal Laws with the same tempering, which touches not the offender, but the honor and satisfaction of the injured person. For he is more severely punished who slays a Prince of the State, or one from the College of Electors, than him who slays a farmer; more severely him who slays a freeman, than a slave. For although this variety must be referred to a Geometric similarity between the person and the satisfaction for the injury done to him, yet it is rare:
@@ -495,16 +462,14 @@ Now it has been said often that the public Good has a certain correspondence to 
 then straightway there is agreement concerning its likeness to Harmonic ratios, described even according to my own judgment, even if that law contains nothing else similar either to Geometric or to Arithmetic proportions. For neither do these numbers 15, 20, 24, 30, which contain the sweetest Harmony,
 observe either the one proportion or the other: for their differences are 5, 4, 6, neither equal, nor similar in proportion to the proportions of the terms, nor even increasing in the same order with them.
 
-.. admonition:: Marginal Note (fol. 0185, p. 95)
-
+.. margin::
    Valuation of a fine.
 
 **XIV.** Another example, closer to the Geometric discipline, Bodin brings forward in the interpretation of Laws concerning fines; namely that pecuniary fines established in ancient times should be valued according to the present public wealth or poverty. Here Arithmetic equality across all times is intolerable; yet Geometric proportion is not easy to observe in all cases.
 Therefore the judge, according to his prudence and the circumstances of affairs, will follow a harmonic mean, and take care lest he appear either to have violated the laws, or by malicious interpretation of the laws to oppress the needy while license to sin is given to the wealthy and powerful.
 Indeed, out of zeal for the same harmony he will sometimes commute a pecuniary penalty, which would be despised, into a corporal one.
 
-.. admonition:: Marginal Note (fol. 0185, p. 95)
-
+.. margin::
    Penalty for theft.
 
 **XV.** The law which punishes thieves by hanging, Bodin approves insofar as it rests on the reason that thieves should not multiply,
@@ -514,22 +479,19 @@ zeal for their children, confidence of escaping notice, and the notion of anothe
 Yet if it is equitable and holy, for the sake of the Commonwealth rather, that that portion of men—born to guile and darkness, imitating the nature of mice, digging through walls, disturbing the public security not of fortunes only but also of life—be thinned out like other rapacious beasts;
 certainly regard for the Commonwealth, as has often been said, corresponds to harmonic consonance, nor ought this inquiry to be exercised without the most exact harmonic tempering; lest, while caring for the Commonwealth, life be rashly snatched away for this kind of crime from many who can give hope of a good citizen hereafter.
 
-.. admonition:: Marginal Note (fol. 0186, p. 96)
-
+.. margin::
    Penalty of the excused.
 
 **XVI.** This too in inflicting penalties belongs to Geometric equity, that the punishment of a boy is milder than that of an adult, of a youth than of an old man, of a woman than of a man. Nothing is more unjust here than perpetual arithmetic equality;
 yet if that be taken away from the judge's prudence to be exercised as occasion demands, Harmonic proportion will nevertheless be disturbed.
 
-.. admonition:: Marginal Note (fol. 0186, p. 96)
-
+.. margin::
    Relapsed offenders.
 
 **XVII.** Bodin shows Harmonic proportion in those laws which avenge the first act of crime equally in all with a light fine,
 as an admonition, punish those who relapse more severely, third-time offenders yet more severely, and finally strike with death. For arithmetic equality in the first act is mixed with Geometric proportion in a repeated, and thus heavier, crime's heavier penalty. This compounding of two into one seemed to Bodin to constitute harmonic proportion.
 
-.. admonition:: Marginal Note (fol. 0186, p. 96)
-
+.. margin::
    Retaliation.
 
 **XVIII.** In general, the fact that penalties are dispensed either by laws or by the judge's discretion according to the diversity and magnitude of crimes, and so the entire law of Retaliation, must be assigned to Geometric analogy: whereas certain legislators avenge unequal kinds of sins equally:
@@ -537,8 +499,7 @@ this arithmetic rule has no place among men, and in God, whose creature we all e
 and that in the law of retaliation not a tooth for a tooth, but instead of a tooth an estimated price—on which the litigants can agree—is repaid, nor is sheer blindness inflicted upon him who tore out one of my two eyes when he himself was one-eyed, by tearing out his own:
 this belongs to what Bodin calls Harmonic tempering: for thus both individual sins have arithmetically equal penalties, and diverse ones are also distinguished by their penalties.
 
-.. admonition:: Marginal Note (fol. 0186, p. 96)
-
+.. margin::
    of intent.
 
 **XIX.** Those who punish impulses of the mind with a penalty no lighter than if the outcome follows the will, and those who punish a deed from which intention was absent, establish plebeian arithmetic equality with no light fault—there in unlike attempts of the mind, here in unlike misdeeds.
@@ -548,75 +509,65 @@ He deserves the same penalty who robs a traveler of three obols, if in his mind 
 These Geometric distinctions Bodin indeed refers to the philosophical estimation of crimes; yet penalties by which examples are publicly set, pertaining to public tranquillity, he exempts from that universal equality: so that thus deeds which run into the eyes of citizens are more frequently animadverted upon publicly;
 more frequently attempts missing their mark—as being inconspicuous to the crowd—are passed over unpunished, or punished more lightly than was geometrically fitting, so that less of cruelty may be found with the judge. So many regards for the public good savor of something Harmonic.
 
-.. admonition:: Marginal Note (fol. 0187, p. 97)
-
+.. margin::
    Law of votes.
 
 **XX.** In judgment and in deliberations, the reckoning of votes is Arithmetic if they are counted; Geometric if they are weighed, whether by the gravity of him who casts the vote or by the goodness of the arguments: a harmonic mixture (in Bodin's sense) existed among the Romans, whose Consulars set forth their opinion in a speech,
 while the rest walked over to that opinion which they approved. To me, what was done by the law of necessity (for time would not have sufficed for hearing all) does not seem comparable to Harmonic proportion.
 
-.. admonition:: Marginal Note (fol. 0187, p. 97)
-
+.. margin::
    Commutative justice.
 
 **XXI.** In commutative justice Aristotle required Arithmetic equality. Bodin says Geometric analogy is not banished even here, although the examples seem confused.
 1. As if someone, by giving public scandal, has also injured a private person: he will satisfy the private person separately by arithmetic equality, nor will more be restored to him for his property by a nobleman than by a farmer;
 yet the former will atone for the very wicked example in one way, the latter in another, with Geometric proportion of ranks preserved. In which place Aristotle is reconciled with Bodin.
 
-.. admonition:: Marginal Note (fol. 0187, p. 97)
-
+.. margin::
    Creditors.
 
 2. Now as to the fact that the goods of one who is insolvent are distributed according to the magnitude of each debt, without respect of creditors, provided they are equal in time and quality of debt, that indeed is done by a merely geometric proportion;
 which as Aristotle did not deny, so it seems omitted by him through oversight, and rightly supplied by Bodin; even though this is founded on arithmetic equality of payment and debt, if the Goods sufficed.
 Nor yet is a higher magistrate wholly forbidden to use harmonic tempering, and to prefer needy creditors to some extent, as occasion arises, over the wealthier.
 
-.. admonition:: Marginal Note (fol. 0187, p. 97)
-
+.. margin::
    Restitution of theft.
 
 3. That also savors of something harmonic (in Bodin's sense), that by the custom of certain nations things taken by theft are compensated not simply, but fourfold, and other things fivefold;
 equally indeed by all, yet unequally for diverse things, in which the diverse magnitude of the injury, not the bare price of the thing, is estimated by a geometric ratio.
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    Damages.
 
 4. More evident is the harmonic ratio in the compensation of damages not inflicted with evil intent: where very much rests on the circumstances of the deeds of both contracting parties, which sometimes, either by laws or at the Magistrate's command, require an equal and arithmetic compensation,
 sometimes none, and sometimes one moderated by equity and goodness.
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    Arbitrators.
 
 Of this kind seems also that fact, that the higher magistrate does not grant to all equally to try their right among themselves at law, nor in all causes,
 but according as the circumstances may be, either himself appoints arbitrators or permits their choice to the litigants, so that either the interests of both or the Commonwealth may be consulted.
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    Interest.
 
 5. Interest also pertains to the commutative part of justice;
 nor yet are equal rates permitted to every kind of men by all legislators; but by a geometric mixture, unequal for persons of diverse ranks, equal for individuals of the same rank: which compounding is harmonic to Bodin.
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    Remuneration.
 
 6. I shall copy out in Bodin's words a notable exception from arithmetic equality of exchange.
 *A physician for extracting a stone from a rich man often receives (indeed demands) 500 gold pieces, but from a poor man 10 or 5 (indeed nothing, by the formula of the oath of Hippocrates):*
 *and if indeed they followed arithmetic or geometric Analogy everywhere, the one would perish of the stone, the other of hunger: but by harmonic ratio, wealth is procured for the one, health for the other (not indeed with the same certainty).*
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    The judge's fee.
 
 7. After this same ratio judges too have been accustomed to exact their labor and honorarium in deciding causes. For often the difficulty of the slightest lawsuits is greater than if inquiry is made concerning the weightiest matters, yet unfruitful to the judges.
 It is therefore equitable that somewhat more of a fee be exacted from adjudicated claims of the greatest possessions: namely when judges do not receive a sufficient salary from the Commonwealth, but, with the design of lessening lawsuits, are bidden to seek compensation for their hired labor from the contributions of the litigating parties.
 Although this Harmonic concert I leave back to its author, the Frenchman Bodin: among us Germans, the courts in the principal cities and provinces are kept far from such sordidness; nor is it lawful to exact anything beyond the prescription of the laws.
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    Division of inheritances.
 
 8. An equal distribution of inheritances per head for both sexes is carried out by arithmetic laws: so that those equal in origin may also be made equal in their portions of the substance left by the same father.
@@ -624,8 +575,7 @@ Yet when the Commonwealth is consulted, estates pass to the males, who may be fi
 either by equal portions among themselves, or by a legacy, or by usufruct alone, so that a certain image of principality, useful to the Commonwealth, may be established in families; that is done by harmonic ratios, which are sometimes very harsh and dissonant as to individuals,
 since arithmetic equality is disturbed: yet they conspire to the preservation of the whole state.
 
-.. admonition:: Marginal Note (fol. 0188, p. 98)
-
+.. margin::
    Forms of Commonwealth.
 
 **XXII.** In popular rule, which is formed from Arithmetic equality, and in aristocratic rule, which is formed from Geometric similarity, nevertheless some regard for tempering is often had.
@@ -654,8 +604,7 @@ He compares the disjunction to dissensions in the State arising from an overly s
 For Geometric Analogy pertains not at all to the affection of Harmony, as has often been said; nor does the difference of that analogy, disjunction. And although, as if correcting himself, on the same page he subjoins another example of numbers of a disjunct proportion destined to the same intent, namely 2, 4, 9, 18:
 in which the sounds marked by 2, 4 truly dissent from the sounds 9, 18, yet this musical discordance is not from that Geometric disjunction, but from its own proper causes, namely from this, that the side of the Nonagon is not among Knowable things (Ἐπιστητά).
 
-.. admonition:: Marginal Note (fol. 0190, p. 100)
-
+.. margin::
    Tempering of Royal Governance.
 
 Finally, the tempering of both forms of governing in a Royal state: namely, that some plebeians be mingled in the offices of the Nobility, yet few, and equal to the burden in means, or commended by virtue or some other quality; and that sometimes one of the poorer Nobles be set over a lucrative plebeian function,
@@ -666,15 +615,13 @@ Again he is deceived; for 4 is not to 6 as 6 is to 8: yet this is true, that of 
 however differently 2 and 3 consonate, differently also 3 and 4, and differently finally 2 and 4 or 3 and 6. Whatever likeness, therefore, exists in numbers to a Commonwealth, belongs to them insofar as, apart from Music, they are associated by geometric or arithmetic progressions, or by a mixture of both;
 or conversely, if Harmonic proportions of Numbers bring any light to the understanding of Polities, they do so of themselves, apart from regard to geometric proportions.
 
-.. admonition:: Marginal Note (fol. 0190, p. 100)
-
+.. margin::
    The true Harmonic idea of the Best Commonwealth.
 
 And indeed, if I had acquired knowledge of the Commonwealth and were playing the Politician in this book, using a distinction of things I would recast Bodin's whole passage thus, so that both Aristotle's doctrines might remain unshaken, and Bodin might learn from this Harmonics of mine, apart from him, to philosophize better on polity.
 I would say that the state of a City and its form of governing is one thing, and the administration of justice another, for they differ as part and whole; just as in Mathematics Geometric and Arithmetic proportions of numbers are one thing, and Musical concerts expressed by numbers another.
 
-.. admonition:: Marginal Note (fol. 0190, p. 100)
-
+.. margin::
    That Geometric and Arithmetic proportions do not pertain to Reason of state, as Harmonic ones do, but to judgments only.
 
 Those who hold power, whether one, or a few, or all, indeed establish the courts; yet they themselves are occupied with the guardianship of the Commonwealth,
@@ -691,15 +638,13 @@ how Geometric similarity (observing one single law, and taking no thought whethe
 whereas Harmonic ratios, sprung from many knowable regular figures, joined into one though differing in kind, represent the many distinct offices of rule, to each of which belongs its own proper law, separate from the rest.
 Here with Ptolemy (below in the appendix to Book V), from the genera of harmonies and song, the Soft would be given to Peace, the Hard to war; and the dissensions of the genera are the same as those in a state during both seasons.
 
-.. admonition:: Marginal Note (fol. 0191, p. 101)
-
+.. margin::
    Peace from the Soft Genus, War from the Hard.
 
 Yet I leave these things to be cared for by others, to whose way of life they are more suited: I myself now hasten to the following subjects of my profession.
 Therefore I shall first dispatch Bodin; for I am arriving at the end of his book, and at the same time at the beginning of this third book of mine.
 
-.. admonition:: Marginal Note (fol. 0191, p. 101)
-
+.. margin::
    The idea of a Kingdom in Numbers.
 
 **XXIII.** For now Bodin, passing over wholly to music as it has been described by me apart from Geometric proportions, and accommodating it—as also pleases me—to Polities, disputes nothing more splendidly in his whole book than concerning the form of a Kingdom expressed by the numbers 1, 2, 3, 4,
@@ -708,8 +653,7 @@ in almost the same manner as I recounted from the Pythagoreans at the beginning 
 Here he recounts the harmonies comprehended among these numbers in the same manner that I used above: yet he has an idle cause of fear in advancing to the quaternary, as though harmony were disturbed, which is manifest to be false from this whole book.
 Let other causes of stopping at the Quaternary indeed exist and prevail. Moreover, he demonstrates that this form of Commonwealth shines forth in Man himself,
 
-.. admonition:: Marginal Note (fol. 0192, p. 102)
-
+.. margin::
    The Soul.
 
 from Plato, in whom are 1, Mind, 2, the Reasoning faculty, pouring itself forth into syllogisms, 3, the Irascible, and 4, the Concupiscible faculties; whose seats also, in the brain, in the breast, and in the belly, Plato demonstrates to be stationed at harmonic intervals as well:
@@ -717,8 +661,7 @@ and to the first of them Rule is likened, to the second Counsel, to the third th
 And so musical has Bodin become, having dismissed Geometry and Arithmetic, that he has not even forgotten dissonances; under the image of which thing, he advises sometimes not grudgingly to permit magistracies, honors, and the other rewards of virtues even to someone undeserving:
 because, just as from the opposition of a single dissonance the remaining concert is so much the better discerned and so much the more eagerly drunk in, so whoever look upon and execrate this counterfeit of the Commonwealth's advantages may all grow accustomed more and more to flee like vices and pursue virtues.
 
-.. admonition:: Marginal Note (fol. 0192, p. 102)
-
+.. margin::
    The World.
 
 **XXIV.** At length Bodin compares the Kingdom he has written of to the world itself, showing how God the creator, having joined the ratios of equals and similars into one Harmonic concert, adorned that work of His. In his purpose I assent to him, as much as anyone;
@@ -726,8 +669,7 @@ and what neither he himself nor preceding philosophers even touched upon, concer
 for true Harmonies do not arise from mixed ratios of equals and similars, as has often been said. Therefore Bodin, thinking he demonstrates Harmonies in the world, rather demonstrates geometric means, equalities, and similarities:
 1. Harmonic ones indeed in the faculties of the Soul; yet those are Symbolic only, expressed with no evidence of demonstrations into any solid figure, as Mathematics loves, since it cannot be understood how quantities—the proximate and immediate subject of harmonies—are in the Soul.
 
-.. admonition:: Marginal Note (fol. 0192, p. 102)
-
+.. margin::
    Namely, in any faculty of it, that very number which Bodin assigns to it.
 
 2. Equality between the body of the World and the whole force of matter. 3. Similarity (qualitative rather from figures than Relative of quantified terms) between the eternal Archetype and the form of the World;
@@ -748,7 +690,8 @@ and I myself too, if it shall seem good to Him, shall not die but live, and in t
 
 **End of Book III.**
 
-*To the Reader.*
+To the Reader
+-------------
 
 The apprenticeship of the printers was joined with some damage to this Book III in certain copies; lest it should have to be sought too far away at the end of the whole work, at the very close of this book I thought it right to advise how you might mend it. Namely:
 Fol. 23 [and fol. 24: corrections of notes in the musical diagrams]. And on fol. 29, in the 1st diagram, change the Note. And on fol. 35, let the first diagram be made thus. Here and there the Numbers stray somewhat from their Notes, especially those placed above and below,

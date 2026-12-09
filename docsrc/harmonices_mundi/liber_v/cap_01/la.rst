@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De quinque Figuris solidis regularibus
 :canonical_id: V.Cap. I
 :order: 1
 :folio: harmonices_mundi:0270
@@ -7,8 +8,8 @@
 
 .. _hm-liber-v-cap_01-la:
 
-Caput I: De quinque Figuris solidis regularibus
-===============================================
+Caput I
+=======
 
 .. rst-class:: latin-source
 

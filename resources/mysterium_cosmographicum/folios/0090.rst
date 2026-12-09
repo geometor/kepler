@@ -14,10 +14,10 @@ liter longe remotius a Sole interdum exporrigitur, quam Stella unquam. Existimav
 
    .. picture:: 0090.g1.png
       :alt: Archival 1596 woodcut of Kepler's solar anima motrix and bisected equant diagram A-B-C-D (p. 78)
-      :caption: Editio princeps (Tubingae 1596, p. 78, fol. 0090): Fons motus Sol (A), centrum viae (B), medium (C), aequans (D).
+      :caption: Editio princeps (Tubingae 1596, p. 78): Fons motus Sol (A), centrum viae (B), medium (C), aequans (D).
 
    .. picture:: 0090.g1.svg
       :alt: Calibrated interactive vectorization of Kepler's bisected equant diagram A-B-C-D
-      :caption: Vectorisatio calibrata (0090.g1.svg): Circulus concentricus NOLM, eccentricus EFGH et aequans IKPQ.
+      :caption: Vectorisatio calibrata Circulus concentricus NOLM, eccentricus EFGH et aequans IKPQ.
 
 :g:`A <0090.g1:A>` sit fons animae moventis, scilicet Sol. :g:`B <0090.g1:B>` centrum viae :g:`EFGH <0090.g1:cEFGH>`, quam Planeta, sed inaequali passu, incedit, :g:`BD <0090.g1:/ B D />` sit ut :g:`BA <0090.g1:/ A B />`, & CB eius dimidium. Cum igitur :g:`EF <0090.g1:cEFGH>` sit remotior ab :g:`A <0090.g1:A>`, quam :g:`NO <0090.g1:cNOLM>` quantitate :g:`AB <0090.g1:/ A B />` : conveniebat ut Planeta in :g:`EF <0090.g1:cEFGH>` tam tardus esset, ac si duplo longius ab :g:`A <0090.g1:A>` recessisset, quantitate scilicet AD, & super centro :g:`D <0090.g1:D>` curreret. Et econtra, cum :g:`HG <0090.g1:cEFGH>` sit propior ipsi :g:`A <0090.g1:A>` quam :g:`PQ <0090.g1:cNOLM>`, eadem :g:`AB <0090.g1:/ A B />` quantitate, conveniebat, ut Planeta in :g:`GH <0090.g1:cEFGH>` tam velox esset, ac si du-

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. VI
+:subtitle: On the Genera of Song, Hard and Soft
 :order: 7
 :folio: harmonices_mundi:0133
 :folios: harmonices_mundi:0133, harmonices_mundi:0134
@@ -10,10 +11,8 @@
 .. _hm-liber-iii-cap_06-en:
 .. _hm-liber-iii-cap_06:
 
-Chapter VI: On the Genera of Song, Hard and Soft
-================================================
-
-**Chapter VI.**
+Chapter VI
+==========
 
 *On the Hard and Soft Genera of Song.*
 
@@ -25,9 +24,9 @@ Hence therefore are born two Genera of divisions, of which the one has these div
 .. container:: kepler-plate-pair
 
    .. picture:: 0133.g1.png
-      :alt: Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)
-      :caption: Archival scan (Linz 1619, Book III, p. 43, fol. 0133): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
       :class: archival-plate
+      :alt: Archival 1619 diagram of Genus Molle and Genus Durum sections, musical staves, and harmonic means (Harmonices Mundi Book III, p. 43)
+      :caption: Archival scan (Linz 1619, Book III, p. 43): Comparative division of Genus Molle (12–24) and Genus Durum (30–60) with musical Medietates in Notis.
 
 **Soft Genus** (*Genus molle*).
 

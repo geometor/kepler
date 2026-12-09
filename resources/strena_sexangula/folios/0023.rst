@@ -15,7 +15,7 @@ IOANNIS KEPLERI S. C. MAIEST. MATHEMATICI STRENA
 
 .. picture:: 0023.g1.png
    :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula
-   :caption: Printer's device of Godefrid Tampach (Frankfurt am Main, 1611, fol. 0023).
+   :caption: Printer's device of Godefrid Tampach (Frankfurt am Main, 1611).
 
 | Cum Privilegio S. Caes. Maiest. ad annos XV.
 | *FRANCOFURTI AD MOENUM, apud Godefridum Tampach.*

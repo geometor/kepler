@@ -24,4 +24,4 @@ Atque haec jam altera magisque evidens causa est, cur natura hominis, sonorum po
 .. [#f_0217_m4] *Marginalis (1619, p. 127)*: Quomodo sonantia fiant harmoniarum subjectum.
 .. [#f_0217_m5] *Marginalis (1619, p. 127)*: Quid aspera Arteria sonis conferat ad Harmonias exprimendas.
 .. [#f_0217_spiritu] *Nota diplomatica (1619, p. 127)*: The 1619 Linz print reads ``impulſum ſpiritu`` at the tight right margin (missing final ``s`` of genitive ``spiritus`` matching ``expressi``, or missing nasal macron for ``spiritum``).
-.. [#f_0217_cor] *Nota diplomatica (1619, p. 127)*: Line 47 of the 1619 Linz print ends ``à membris cor-`` (with catchword ``poris``), while p. 128 (fol. 0218) opens with the full word ``corporis,``; the dittographic ``cor-`` is omitted here so the cross-folio text joins cleanly as ``a membris corporis,``.
+.. [#f_0217_cor] *Nota diplomatica (1619, p. 127)*: Line 47 of the 1619 Linz print ends ``à membris cor-`` (with catchword ``poris``), while p. 128 opens with the full word ``corporis,``; the dittographic ``cor-`` is omitted here so the cross-folio text joins cleanly as ``a membris corporis,``.

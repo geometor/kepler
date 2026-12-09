@@ -22,12 +22,12 @@
 .. container:: kepler-plate-pair
 
    .. picture:: 0074.g1.png
-      :alt: Archival 1619 woodcuts of the five regular Platonic solids inscribed in spheres (Harmonices Mundi Lib. II, p. 58, fol. 0074)
-      :caption: Editio princeps (Lincii 1619, Lib. II, p. 58, fol. 0074): Quinque corpora regularia circulis inscripta (1. Cubus, 2. Tetrahedron, 3. Dodecahedron, 4. Icosaëdron, 5. Octaëdron).
+      :alt: Archival 1619 woodcuts of the five regular Platonic solids inscribed in spheres (Harmonices Mundi Lib. II, p. 58)
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 58): Quinque corpora regularia circulis inscripta (1. Cubus, 2. Tetrahedron, 3. Dodecahedron, 4. Icosaëdron, 5. Octaëdron).
 
    .. picture:: 0074.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Quinque corpora regularia (Lincii 1619, Lib. II, p. 58, fol. 0074)
-      :caption: Vectorisatio calibrata (0074.g1.svg): Quinque corpora regularia circulis inscripta (fol. 0074).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Quinque corpora regularia (Lincii 1619, Lib. II, p. 58)
+      :caption: Vectorisatio calibrata Quinque corpora regularia circulis inscripta .
 
 *Haec sunt illa corpora quinque, quae figuras mundanas appellare* [#f_p58_mundanae]_ *sunt soliti Pythagoraei &* :person:`Plato <plato>`, *&* :person:`Euclidis <euclid>` *commentator* :person:`Proclus <proclus>`: *quae quomodo fuerint applicata corporibus mundanis, in praeambulo lib. I. dixi, incertum esse. Communis quidem persuasio est, ducta ex* :person:`Aristotele <aristotle>`, *Philosophos illos ad quinque simplicia Corpora Mundi respexisse secundum quinarium numerum harum figurarum, scilicet ad quatuor Elementa, Ignem, Aërem, Aquam, Terram, & ad sic dictam Quintam Essentiam, seu Materiam coelestem; comparatis figurarum proprietatibus, cum simplicium illorum corporum affectionibus. Nam in Cubo rectitudo super basi quadrata stabilitatis quandam adumbrationem habet, quae eadem proprietas est & Materiae terrestris, gravitatis momentis ima petentis: cum etiam totus Terrae globus vulgo credatur in medio Mundi quiescere. Vicissim Octahedri congruus est situs aspectui, si is a duobus oppositis angulis velut in torno suspendatur, inter quos medio praecise loco est latens qua-*
 

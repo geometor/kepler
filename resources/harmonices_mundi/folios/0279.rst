@@ -15,6 +15,6 @@ Ex qua re patet, proportiones ipsissimas intervallorum Planetariorum a Sole, ex 
 
 Quinto [#f_0279_m2]_ ut ad motus veniamus, inter quos constitutae sunt Harmoniae; rursum inculco lectori, demonstratum esse a me in commentariis de Marte, ex certissimis :person:`Brahei <brahe>` observationibus, quod arcus diurni aequales in Eccentrico uno & eodem, non aequali permeentur celeritate; sed quod hae diversae *Morae in partibus aequalibus Eccentrici, observent proportionem suorum intervallorum a Sole*, fonte motus: & vicissim,
 
-.. [#f_0279_n1] *Nota diplomatica (1619, p. 187)*: Following the hyphenated ``cir-`` (catchword ``culum``) at the foot of p. 186 (fol. ``0276``), the 1619 compositor inadvertently repeated the syllable ``cir-`` at the start of line 1 of p. 187 (printing full ``circulum``); preserved verbatim.
+.. [#f_0279_n1] *Nota diplomatica (1619, p. 187)*: Following the hyphenated ``cir-`` (catchword ``culum``) at the foot of p. 186, the 1619 compositor inadvertently repeated the syllable ``cir-`` at the start of line 1 of p. 187 (printing full ``circulum``); preserved verbatim.
 .. [#f_0279_m1] *Marginalis Kepleri (1619, p. 187)*: Fol. 182.
 .. [#f_0279_m2] *Marginalis Kepleri (1619, p. 187)*: V. Axiomata astronomica motuum verorum.

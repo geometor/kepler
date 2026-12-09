@@ -12,9 +12,9 @@
 Proposition XXVII
 =================
 
-**Proposition XXVII.**
+.. enunciation::
 
-*Semiregular figures—namely plane rhombi—are also congruent most perfectly to form solid figures, and that only twice.*
+   Semiregular figures—namely plane rhombi—are also congruent most perfectly to form solid figures, and that only twice.
 
 For from twelve plane rhombi of a certain proportion of diagonals is made the :term:`solid rhombus <dodecaedron-rhombicum>`, the figure of the bee's cell as to its six sides and its three-faceted solid bottom (Plate ``Vv`` and the smaller figure here): for six rhombi congruent in such a way that obtuse angles are applied to obtuse and acute to acute have three obtuse-angled gaps, and likewise three pairs of acute angles projecting above and as many below. Therefore the three projections of three rhombi on each side, joined by their obtuse angles, fit into those gaps, and receive the projections of the former in their own gaps.
 
@@ -25,15 +25,15 @@ Now that there are no more perfect congruences of rhombi is proved thus. In a rh
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g3.png
-      :alt: Archival 1619 copperplate Plates Vv and Xx showing the Rhombic Dodecahedron and Golden Rhombic Triacontahedron
-      :caption: Archival scan (Linz 1619, Lib. II, fol. 0081): Rhombic Dodecahedron (Vv) and Rhombic Triacontahedron (Xx).
       :class: archival-plate
+      :alt: Archival 1619 copperplate Plates Vv and Xx showing the Rhombic Dodecahedron and Golden Rhombic Triacontahedron
+      :caption: Archival scan (Linz 1619, Lib. II): Rhombic Dodecahedron (Vv) and Rhombic Triacontahedron (Xx).
 
    .. picture:: 0085.g1.png
-      :alt: Archival 1619 woodcut diagram of Kepler's rhombic solid congruence proof (p. 61, fol. 0085)
-      :caption: Archival scan (Linz 1619, Lib. II, p. 61, fol. 0085): Rhombic congruence construction diagram.
       :class: archival-plate
+      :alt: Archival 1619 woodcut diagram of Kepler's rhombic solid congruence proof (p. 61)
+      :caption: Archival scan (Linz 1619, Lib. II, p. 61): Rhombic congruence construction diagram.
 
    .. picture:: 0085.g1.svg
-      :alt: Calibrated interactive vectorization: Archival 1619 woodcut diagram of Kepler's rhombic solid congruence proof (p. 61, fol. 0085)
-      :caption: Calibrated vectorization (0085.g1.svg): Archival scan (Linz 1619, Lib. II, p. 61, fol. 0085): Rhombic congruence construction diagram.
+      :alt: Calibrated interactive vectorization: Archival 1619 woodcut diagram of Kepler's rhombic solid congruence proof (p. 61)
+      :caption: Calibrated vectorization Archival scan (Linz 1619, Lib. II, p. 61): Rhombic congruence construction diagram.
