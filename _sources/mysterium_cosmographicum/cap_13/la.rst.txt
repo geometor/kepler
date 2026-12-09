@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De computandis orbibus qui corporibus inscribuntur, et circumscribuntur
 :canonical_id: Cap. XIII
 :order: 14
 :folio: mysterium_cosmographicum:0054
@@ -7,8 +8,8 @@
 
 .. _mc-cap_13-la:
 
-Caput XIII: De computandis orbibus qui corporibus inscribuntur, et circumscribuntur
-===================================================================================
+Caput XIII
+==========
 
 .. rst-class:: latin-source
 
@@ -26,7 +27,7 @@ Quod cum ita sit, facile est videre, potentiam radii, quo circulus basi circumsc
 
    .. picture:: 0054.g1.svg
       :alt: Schema vectoriale trianguli rectanguli HIO et basis HGL
-      :caption: Vectorisatio calibrata (0054.g1.svg): Axis circumscripti HOM, radius circumscriptus HO, radius basis HI, et radius inscriptus IO.
+      :caption: Vectorisatio calibrata Axis circumscripti HOM, radius circumscriptus HO, radius basis HI, et radius inscriptus IO.
 
 Hinc apparet, ut habeatur ``I O`` in omnibus figuris, quaerendam esse prius ``H I`` radium basis. Habetur autem ex ``H I`` radius cognito latere figurae, cui circulum circumscribit. Hinc rursum, ut radius basis habeatur, quaerendum prius latus cuiuslibet figurae.
 
@@ -48,7 +49,7 @@ His adde quae Candalla, & quae alii de corporibus iam demonstrarunt, ut quod pot
 
    .. picture:: 0057.g1.svg
       :alt: Schema vectoriale Tetraedri N-G-O-I-H-M
-      :caption: Vectorisatio calibrata (0057.g1.svg): Tetraedrum N-G-H cum centro O, centro basis I, dimetiente NM, et ratione OI : NO = 1 : 3.
+      :caption: Vectorisatio calibrata Tetraedrum N-G-H cum centro O, centro basis I, dimetiente NM, et ratione OI : NO = 1 : 3.
 
 Ergo; Qualium semidiameter orbis circumscripti cuilibet figurae est par. 1000. talium est in:
 

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. II
+:subtitle: On the Kinship of Harmonic Proportions with the Five Regular Figures
 :order: 2
 :folio: harmonices_mundi:0272
 :folios: harmonices_mundi:0272, harmonices_mundi:0273, harmonices_mundi:0274
@@ -8,8 +9,8 @@
 .. _hm-liber-v-cap_02-en:
 .. _hm-liber-v-cap_02:
 
-Chapter II: On the Kinship of Harmonic Proportions with the Five Regular Figures
-================================================================================
+Chapter II
+==========
 
 This kinship is varied and manifold; yet there are chiefly four degrees of it. For either an indication of kinship is drawn solely from the external appearance which the figures possess; or the very same proportions as the harmonic ones arise in the construction of the side itself; or they result from the figures once constructed, taken singly or joined together; or, finally, they are either equal or close to the proportions of the Figure's orbs.
 

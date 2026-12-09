@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Qui Modi vel Toni, quibus serviant Affectibus
 :canonical_id: III.Cap. XV
 :order: 16
 :folio: harmonices_mundi:0164
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_15-la:
 
-Caput XV: Qui Modi vel Toni, quibus serviant Affectibus
-=======================================================
+Caput XV
+========
 
 .. rst-class:: latin-source
 
@@ -80,6 +81,6 @@ Et jam tempus est, ut ad principium revertatur oratio. Nam illud admonendus est 
 
 .. [#f_0167_squares] *Nota diplomatica (1619, p. 77)*: In the right margin beside paragraph 2 stands an unextracted typographic square-grid diagram illustrating the alternating Fibonacci Cassini discrepancies ``1. 1. 2.``, ``1. 2. 3.`` (``2x2`` square minus 1 corner), ``2. 3. 5.`` (``3x3`` square plus 1 extra corner square), and ``3. 5. 8.`` (``5x5`` square minus 1 corner).
 
-.. [#f_0167_period] *Nota diplomatica (1619, p. 77)*: The 1619 Linz print omits the terminal period after ``ex G surgentis`` at the end of the final line; supplied here to preserve the paragraph break before ``Nunc eundem`` on p. 78 (fol. ``0168``).
+.. [#f_0167_period] *Nota diplomatica (1619, p. 77)*: The 1619 Linz print omits the terminal period after ``ex G surgentis`` at the end of the final line; supplied here to preserve the paragraph break before ``Nunc eundem`` on p. 78.
 
-.. [#f_0168_perfectionem] *Nota diplomatica (1619, p. 78)*: The final line runs flush to the right margin as ``ob p̄fectionē`` without a printed period before the indented new paragraph ``E contrario,`` on p. 79 (fol. ``0169``); terminal period supplied here to preserve the paragraph boundary.
+.. [#f_0168_perfectionem] *Nota diplomatica (1619, p. 78)*: The final line runs flush to the right margin as ``ob p̄fectionē`` without a printed period before the indented new paragraph ``E contrario,`` on p. 79 ; terminal period supplied here to preserve the paragraph boundary.

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero et causis ejus
 :canonical_id: IV.Cap. VI
 :order: 7
 :folio: harmonices_mundi:0240
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_06-la:
 
-Caput VI: Quae sit cognatio Aspectibus cum Consonantiis Musicis in Numero et causis ejus
-========================================================================================
+Caput VI
+========
 
 .. rst-class:: latin-source
 

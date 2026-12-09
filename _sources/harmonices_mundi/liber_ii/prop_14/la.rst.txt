@@ -12,8 +12,8 @@ Propositio XIV
 
 .. rst-class:: latin-source
 
-**XIV. PROPOSITIO.**
+.. enunciation::
 
-Angulorum planorum non pauciores quam terni in plano congruunt.
+   Angulorum planorum non pauciores quam terni in plano congruunt.
 
 *Nam circa quodlibet concursus punctum est summa quatuor Rectorum angulorum: at nullius figurae angulus aequat summam duorum Rectorum, igitur duo quanticunque anguli, sunt adhuc minores quatuor rectis: duo igitur non explent planitiem, per Def. I.*

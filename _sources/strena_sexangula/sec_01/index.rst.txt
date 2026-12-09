@@ -14,9 +14,9 @@ Part I
 ======
 
 .. picture:: 0025.g1.png
-   :alt: Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)
-   :caption: Archival woodcut headpiece opening the 1611 dedication (Frankfurt, 1611, p. 3, fol. 0025).
    :class: archival-plate
+   :alt: Ornamental woodcut headpiece on page 3 of Strena seu de Nive Sexangula (1611)
+   :caption: Archival woodcut headpiece opening the 1611 dedication (Frankfurt, 1611, p. 3).
 
 To the Illustrious Imperial Aulic Councilor of His Sacred Imperial Majesty, Lord :person:`Johann Matthäus Wackher <wackher>` von Wackenfels, Knight of the Golden Spur, etc., Patron of Men of Letters and Philosophers, my gracious Lord.
 

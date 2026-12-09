@@ -29,6 +29,6 @@ A single pentagon cannot be taken into a junction of three planes, for its angle
 .. container:: kepler-plate-pair
 
    .. picture:: 0078.g1.png
-      :alt: Archival 1619 copperplate Plates Y, Z, and Aa showing Kepler's fivefold pentagonal and decagonal star congruence
-      :caption: Archival scan (Linz 1619, Lib. II, fol. 0078): Plates Y, Z, and Aa pentagonal-decagonal congruence.
       :class: archival-plate
+      :alt: Archival 1619 copperplate Plates Y, Z, and Aa showing Kepler's fivefold pentagonal and decagonal star congruence
+      :caption: Archival scan (Linz 1619, Lib. II): Plates Y, Z, and Aa pentagonal-decagonal congruence.

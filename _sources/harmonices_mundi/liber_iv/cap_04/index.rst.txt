@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: IV.Cap. IV
+:subtitle: What Difference Exists Between the Harmonies Considered in the Fourth Book and Those in the Third Book
 :order: 5
 :folio: harmonices_mundi:0218
 :folios: harmonices_mundi:0218, harmonices_mundi:0219, harmonices_mundi:0220, harmonices_mundi:0221, harmonices_mundi:0222
@@ -8,8 +9,8 @@
 .. _hm-liber-iv-cap_04-en:
 .. _hm-liber-iv-cap_04:
 
-Chapter IV: What Difference Exists Between the Harmonies Considered in the Fourth Book and Those in the Third Book
-==================================================================================================================
+Chapter IV
+==========
 
 *What difference there is between the Harmonies considered in the fourth Book and those in the third.*
 

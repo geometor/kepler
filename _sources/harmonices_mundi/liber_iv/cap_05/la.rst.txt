@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De causis efficacium Configurationum; earumque Numero et ordine graduum
 :canonical_id: IV.Cap. V
 :order: 6
 :folio: harmonices_mundi:0223
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_05-la:
 
-Caput V: De causis efficacium Configurationum; earumque Numero et ordine graduum
-================================================================================
+Caput V
+=======
 
 .. rst-class:: latin-source
 
@@ -43,8 +44,8 @@ Angulus figurae vel stellae scibilis & congruae, est modulus anguli Configuratio
 .. container:: kepler-plate-pair
 
    .. picture:: 0225.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Figura I (Opposition 180°) and Figura II (Quartile 90°) (Harmonices Mundi IV.5, p. 135, fol. 0225)
-      :caption: Vectorisatio calibrata (0225.g1.svg): Figura I (Oppositio 180°) & Figura II (Quadratus 90°).
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Figura I (Opposition 180°) and Figura II (Quartile 90°) (Harmonices Mundi IV.5, p. 135)
+      :caption: Vectorisatio calibrata Figura I (Oppositio 180°) & Figura II (Quadratus 90°).
 
 *Bina namque Schemata sunt ἀντιπεπονθότα, primum diameter sibi ipsi, seu bisecet circulum, ducta per centrum, seu tangat, cum duo radii pro angulo duos rectos seu potius angulum nullum faciunt, in lineam unam rectam ordinati. Idem cogitandum de Conjunctione ☌. vel ☌.* [#f_0225_conj]_ [#f_0225_m1]_ *Planetarum, quae improprie configuratio dicitur. Nam si duo Planetae fuerint sub eodem puncto Zodiaci; tunc in centro angulus nullus est, in circumferentia infiniti, & latera figurae sunt puncta: circulus scilicet est veluti Figura Infinitangula. Haec configuratio non habuit opus repraesentatione oculari.*
 
@@ -223,8 +224,8 @@ Quintus, ultimus & imbecillissimus aspectuum Gradus est Decilis & Tridecilis, Oc
 .. container:: kepler-plate-pair
 
    .. picture:: 0239.g1.svg
-      :alt: Calibrated interactive vectorization (.euclid-graphic): Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149, fol. 0239)
-      :caption: Vectorisatio calibrata (0239.g1.svg): Decagon/Pentagram and Octagon/Octagram aspect congruences.
+      :alt: Calibrated interactive vectorization (.euclid-graphic): Decagram/Pentagon (108°), Octagon/Octagram (45°), and Octagram/Octagon (135°) aspect congruences (Harmonices Mundi IV.5, p. 149)
+      :caption: Vectorisatio calibrata Decagon/Pentagram and Octagon/Octagram aspect congruences.
 
 *Est & peculiaris praerogativa Biquintilis, prae Tridecili & Trioctili, etiamque Quincunce, quod stella Pentagonica, primaria sc. illius figura, aptissimum & Trigonici aemulum habet angulum: quia ut tres anguli Trigoni, sic etiam quinque anguli stellae Pentagonicae, junctim utrinque aequantur duobus rectis, ut sic latera angulos formantia, circuli arcus,* *quaeque suos, intercipiant; non vero bina & bina, portionem aliquam circuli communiter: quod in stella octo, decem, duodecim radiorum, ob Paris numeri conditionem, inque caeteris figuris primigeniis, ob anguli magnitudinem fieri non potest.*
 
@@ -272,7 +273,7 @@ Multas habent hae figurae stellas, illa quidem quinque, quarum latera subtendunt
 
 .. [#f_0233_m1] *Marginalis & nota diplomatica (1619, p. 143)*: ``Priùs Prop. VI.`` In the 1619 Linz print the words ``Prius`` (before ``enim``) and ``Prop. VI.`` (after ``ex``) were pulled out into the right margin, leaving ``enim usurpavimus ex centrum esse`` in the body text; preserved verbatim as printed.
 
-.. [#f_0234_sesquadri] *Nota diplomatica (1619, p. 144)*: For Trioctilis/Sesquadrus (135°), the 1619 Linz print uses a custom cast double-looped hourglass/star-cross punch (reappearing in the right margin of p. 149, fol. 0239), normalized here to Unicode ``⚼`` (U+26BC).
+.. [#f_0234_sesquadri] *Nota diplomatica (1619, p. 144)*: For Trioctilis/Sesquadrus (135°), the 1619 Linz print uses a custom cast double-looped hourglass/star-cross punch (reappearing in the right margin of p. 149), normalized here to Unicode ``⚼`` (U+26BC).
 
 .. [#f_0234_semisexti] *Nota diplomatica (1619, p. 144)*: For Semisextus (30°), the 1619 Linz print uses a custom horizontally bisected multi-rayed starburst punch (reappearing on pp. 145–146, fols. 0235–0236), normalized here to Unicode ``✳`` (U+2733).
 

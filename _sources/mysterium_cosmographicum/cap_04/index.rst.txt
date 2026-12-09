@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. IV
+:subtitle: Why Three Bodies Surround the Earth and the Remaining Two Lie Within?
 :order: 5
 :folio: mysterium_cosmographicum:0037
 :folios: mysterium_cosmographicum:0037, mysterium_cosmographicum:0038
@@ -8,8 +9,8 @@
 .. _mc-cap_04-en:
 .. _mc-cap_04:
 
-Chapter IV: Why Three Bodies Surround the Earth and the Remaining Two Lie Within?
-=================================================================================
+Chapter IV
+==========
 
 *Why do three bodies surround the Earth, while the remaining two clothe it within?*
 

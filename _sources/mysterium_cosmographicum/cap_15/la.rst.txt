@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Correctio distantiarum et diversitas prosthaphaereseon
 :canonical_id: Cap. XV
 :order: 16
 :folio: mysterium_cosmographicum:0061
@@ -7,8 +8,8 @@
 
 .. _mc-cap_15-la:
 
-Caput XV: Correctio distantiarum et diversitas prosthaphaereseon
-================================================================
+Caput XV
+========
 
 .. rst-class:: latin-source
 
@@ -25,13 +26,13 @@ Ut igitur summam denique huic negocio manum imponam, atque ut appareat, quid qua
 .. container:: kepler-plate-pair
 
    .. picture:: 0062.g1.png
-      :alt: Tabella V (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Positus centrorum eccentricarum sphaerarum mundi
-      :caption: Editio princeps (Tubingae 1596, ad cap. 15, p. 51, fol. 0062): Tabella V — Positus centrorum eccentricarum sphaerarum mundi ad tempora Ptolemaei (140) et Copernici (1525).
+      :alt: Tabella V (Tubingae 1596, ad cap. 15, p. 51): Positus centrorum eccentricarum sphaerarum mundi
+      :caption: Editio princeps (Tubingae 1596, ad cap. 15, p. 51): Tabella V — Positus centrorum eccentricarum sphaerarum mundi ad tempora Ptolemaei (140) et Copernici (1525).
       :class: archival-plate
 
    .. picture:: 0062.g1.svg
       :alt: Vectorisatio calibrata (.euclid-graphic): Tabella V centrorum eccentricorum
-      :caption: Vectorisatio calibrata (0062.g1.svg): Tabella V — Centrum Solis A et centra planetarum B–G cum lineis apsidum (AD 140 et AD 1525).
+      :caption: Vectorisatio calibrata Tabella V — Centrum Solis A et centra planetarum B–G cum lineis apsidum (AD 140 et AD 1525).
 
 Ad ``A`` Sol, centrum Mundi est.
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quid discriminis sit inter Harmonias Quarto, et inter illas tertio libro consideratas
 :canonical_id: IV.Cap. IV
 :order: 5
 :folio: harmonices_mundi:0218
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_04-la:
 
-Caput IV: Quid discriminis sit inter Harmonias Quarto, et inter illas tertio libro consideratas
-===============================================================================================
+Caput IV
+========
 
 .. rst-class:: latin-source
 

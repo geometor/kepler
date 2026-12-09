@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XV
+:subtitle: Correction of Distances and Diversity of Prosthaphaereses
 :order: 16
 :folio: mysterium_cosmographicum:0061
 :folios: mysterium_cosmographicum:0061, mysterium_cosmographicum:0062, mysterium_cosmographicum:0063, mysterium_cosmographicum:0064, mysterium_cosmographicum:0065
@@ -9,10 +10,8 @@
 .. _mc-cap_15-en:
 .. _mc-cap_15:
 
-Chapter XV: Correction of Distances and Diversity of Prosthaphaereses
-=====================================================================
-
-*Correction of distances, and diversity of prosthaphaereses.*
+Chapter XV
+==========
 
 Lest I give you, friendly Reader, any occasion to reject this whole enterprise on account of a slight discrepancy, you must here be reminded of something I would have you keep well in mind: :person:`Copernicus's <copernicus>` aim is engaged not in cosmography, but in astronomy. That is to say, he cares little whether he departs somewhat from the true proportion of the orbs, so long as from observations he establishes numbers as apt as possible for demonstrating the motions and computing the planets' places. Yet if anyone tries to give fitter ones, and corrects Copernicus's numbers so as to disturb little or nothing in the prosthaphaeresis, Copernicus will readily allow it.
 
@@ -27,9 +26,9 @@ Thus the centers of the dodecahedral planes and the angles of the icosahedron wo
 .. container:: kepler-plate-pair
 
    .. picture:: 0062.g1.png
-      :alt: Tabella V (Tübingen 1596, fol. 0062): Positions of the centers of the eccentric spheres
-      :caption: Tabella V (Tübingen 1596, ad cap. 15, p. 51, fol. 0062): Eccentric sphere centers in AD 140 and AD 1525.
       :class: archival-plate
+      :alt: Tabella V (Tübingen 1596): Positions of the centers of the eccentric spheres
+      :caption: Tabella V (Tübingen 1596, ad cap. 15, p. 51): Eccentric sphere centers in AD 140 and AD 1525.
 
    .. picture:: 0062.g1.svg
       :alt: Vector diagram of Tabella V eccentric centers

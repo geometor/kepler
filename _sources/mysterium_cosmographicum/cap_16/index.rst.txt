@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XVI
+:subtitle: A Particular Admonition Concerning the Moon, and Concerning the Matter of the Bodies and Orbs
 :order: 17
 :folio: mysterium_cosmographicum:0065
 :folios: mysterium_cosmographicum:0065, mysterium_cosmographicum:0066, mysterium_cosmographicum:0067, mysterium_cosmographicum:0068
@@ -8,8 +9,8 @@
 .. _mc-cap_16-en:
 .. _mc-cap_16:
 
-Chapter XVI: A Particular Admonition Concerning the Moon, and Concerning the Matter of the Bodies and Orbs
-==========================================================================================================
+Chapter XVI
+===========
 
 *A special warning concerning the Moon, and on the matter of the bodies and orbs.*
 

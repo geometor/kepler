@@ -13,9 +13,9 @@
 Proposition XX
 ==============
 
-**Proposition XX.**
+.. enunciation::
 
-*From plane angles of three species, a plane place is congruently filled in four ways.*
+   From plane angles of three species, a plane place is congruently filled in four ways.
 
 Here three or more triangles are not tolerated: for three triangular angles make two right angles; there remains less than the sum of the smallest angles after them, namely the square and the pentagon. For the same reason, neither can two squares or greater figures be associated with two triangles, because not enough space would remain for the angle of a figure of a third species.
 
@@ -56,6 +56,6 @@ A triple hexagon fills a plane place, and therefore cannot be mingled with two f
 .. container:: kepler-plate-pair
 
    .. picture:: 0079.g1.png
-      :alt: Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II, fol. 0079)
-      :caption: Archival scan (Linz 1619, Lib. II, fol. 0079): Extended semi-regular planar congruences and vertex obstructions (Cc–Pp).
       :class: archival-plate
+      :alt: Archival 1619 plate of extended semi-regular planar tilings and non-extendable vertex clusters (Harmonices Mundi Book II)
+      :caption: Archival scan (Linz 1619, Lib. II): Extended semi-regular planar congruences and vertex obstructions (Cc–Pp).

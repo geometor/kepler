@@ -12,7 +12,9 @@ Propositio XLVII
 
 .. rst-class:: latin-source
 
-**Figurae numero laterum impari, maiori quam 5, (excepto Pentekaedecagono) cum subtensis aliquot partium, totaeque adeo Classes, omnes eodem censu sunt, quo Heptagonus & caeterae figurae, numero laterum Primo.**
+.. enunciation::
+
+   Figurae numero laterum impari, maiori quam 5, (excepto Pentekaedecagono) cum subtensis aliquot partium, totaeque adeo Classes, omnes eodem censu sunt, quo Heptagonus & caeterae figurae, numero laterum Primo.
 
 Nam si numerus laterum est impar, non ex Primis unus : is aut est duorum Primorum imparium minimus multiplex; aut alicujus Primi quadratus : aut est Primi unius, & quadrati Primi alterius multiplex, aut multiplicium, quadratorumve seorsim vel junctim multiplex.
 

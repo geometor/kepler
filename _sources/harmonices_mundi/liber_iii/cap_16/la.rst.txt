@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quid sit Cantus per Harmoniam, seu figuratus
 :canonical_id: III.Cap. XVI
 :order: 17
 :folio: harmonices_mundi:0170
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_16-la:
 
-Caput XVI: Quid sit Cantus per Harmoniam, seu figuratus
-=======================================================
+Caput XVI
+=========
 
 .. rst-class:: latin-source
 

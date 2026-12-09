@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. VII
+:subtitle: That Universal Harmonies of All Six Planets, Like Common Counterpoints, Exist in Four Forms
 :order: 7
 :folio: harmonices_mundi:0299
 :folios: harmonices_mundi:0299, harmonices_mundi:0300, harmonices_mundi:0301, harmonices_mundi:0302, harmonices_mundi:0303, harmonices_mundi:0304
@@ -10,8 +11,8 @@
 .. _hm-cap_07-en:
 .. _hm-cap_07:
 
-Chapter VII: That Universal Harmonies of All Six Planets, Like Common Counterpoints, Exist in Four Forms
-========================================================================================================
+Chapter VII
+===========
 
 *Chapter VII. That universal harmonies of all six Planets exist, as common four-voice counterpoints, in fourfold form.*
 
@@ -33,8 +34,7 @@ for it to happen twice through exact revolution, and whether it does not rather 
 
 But if a single sixfold harmony alone could happen, or
 
-.. admonition:: Marginal Note (fol. 0300, p. 208)
-
+.. margin::
    Shall I be committing a crime if I demand from every composer of this age an artful Motet for this eulogy? The Royal Psalmist and the other sacred books will be able to supply a fitting text.
    Yet listen, you musicians: in heaven no more than six agree together; for the Moon sings her monody apart, sitting by the Earth as by a cradle. Bring your contributions, so that a book may be made in six parts; I promise myself as a diligent curator.
    To him who most closely expresses the celestial music described in this work, Clio pledges a garland, and Urania pledges her Venus.
@@ -51,14 +51,14 @@ from the variety of motions granted to each Planet. Let the first skeleton have 
 .. container:: kepler-plate-pair
 
    .. picture:: 0301.g1.png
-      :alt: Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Duri (Harmonices Mundi Book V, p. 209)
-      :caption: Archival scan (Linz 1619, Lib. V, p. 209, fol. 0301): Universal six-planet harmonies of the Genus Durum (Major mode).
       :class: archival-plate
+      :alt: Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Duri (Harmonices Mundi Book V, p. 209)
+      :caption: Archival scan (Linz 1619, Lib. V, p. 209): Universal six-planet harmonies of the Genus Durum (Major mode).
 
    .. picture:: 0302.g1.png
-      :alt: Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Mollis (Harmonices Mundi Book V, p. 210)
-      :caption: Archival scan (Linz 1619, Lib. V, p. 210, fol. 0302): Universal six-planet harmonies of the Genus Molle (Minor mode).
       :class: archival-plate
+      :alt: Archival 1619 music engraving of Harmoniae Planetarum omnium seu Universales Generis Mollis (Harmonices Mundi Book V, p. 210)
+      :caption: Archival scan (Linz 1619, Lib. V, p. 210): Universal six-planet harmonies of the Genus Molle (Minor mode).
 
 *That ♮ may concord:* To this universal harmony Saturn concurs with its aphelial motion, Earth with its aphelial, Venus nearly with its aphelial; at the highest pitch Venus concurs with its perihelial; at the middle pitch Saturn concurs with its perihelial, Jupiter with its aphelial, Mercury with its perihelial. Thus Saturn can concur with two motions, Mars with two, Mercury with four.
 

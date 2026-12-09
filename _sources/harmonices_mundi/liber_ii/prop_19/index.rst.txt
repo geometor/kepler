@@ -14,9 +14,9 @@
 Proposition XIX
 ===============
 
-**Proposition XIX.**
+.. enunciation::
 
-*A plane place is filled by planes of two figures in six ways: twice with five angles, once with four, and thrice with three angles.*
+   A plane place is filled by planes of two figures in six ways: twice with five angles, once with four, and thrice with three angles.
 
 For six planes cannot meet if the angle of even one of them is greater than that of a triangle: since the magnitude of the first, the triangular angle, is two thirds of one right angle, so that taken six times it makes twelve thirds, or four right angles. Therefore, if one of these six is greater—namely, when it becomes a figure of more sides—four right angles are exceeded, and then the plane is not paved, by Proposition XVI of this book.
 
@@ -43,6 +43,6 @@ Refer hither the eight-pointed star, on the ground that its concave angle equals
 .. container:: kepler-plate-pair
 
    .. picture:: 0076.g1.png
-      :alt: Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)
-      :caption: Archival scan (Linz 1619, Lib. II, fol. 0076): Regular and semi-regular planar tilings (Plates A–X).
       :class: archival-plate
+      :alt: Archival 1619 copperplate of planar polygon congruences Plates A–X (Harmonices Mundi Book II)
+      :caption: Archival scan (Linz 1619, Lib. II): Regular and semi-regular planar tilings (Plates A–X).

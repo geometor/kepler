@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quibus rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici
 :canonical_id: Cap. I
 :order: 2
 :folio: mysterium_cosmographicum:0018
@@ -7,12 +8,10 @@
 
 .. _mc-cap_01-la:
 
-Caput I: Quibus rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici
-=======================================================================================================
+Caput I
+=======
 
 .. rst-class:: latin-source
-
-*QUIBUS rationibus Copernici hypotheses fiant consentaneae. Et explicatio hypothesium Copernici.*
 
 ETSI pium est, statim ab initio huius de Natura disputationis videre, an nihil Sacris Literis contrarium dicatur: intempestivum tamen existimo, eam controversiam hic movere, prius atque solliciter. Illud in genere promitto, nihil me dicturum, quod in Sacras Literas iniurium sit, & si cuius :person:`Copernicus <copernicus>` mecum convincatur, pro nullo habiturum. Atque ea mens mihi semper fuit, inde a quo Copernici Revolutionum libros cognoscere coepi.
 
@@ -57,13 +56,13 @@ Huc pertinet Tabella Prima & Secunda.
 .. container:: kepler-plate-pair
 
    .. picture:: 0026.g1.png
-      :alt: Tabella I (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Ordo sphaerarum coelestium mobilium secundum sententiam Copernici
-      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18, fol. 0026): Tabella I — Ordo sphaerarum coelestium mobilium & anguli prosthaphaereseon secundum Copernicum.
+      :alt: Tabella I (Tubingae 1596, post cap. 1, p. 18): Ordo sphaerarum coelestium mobilium secundum sententiam Copernici
+      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18): Tabella I — Ordo sphaerarum coelestium mobilium & anguli prosthaphaereseon secundum Copernicum.
       :class: archival-plate
 
    .. picture:: 0026.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella I (Tubingae 1596, fol. 0026)
-      :caption: Vectorisatio calibrata (0026.g1.svg): Tabella I — Orbes heliocentrici Copernicani (EF, CD, AB, GH, IK, LM) et anguli prosthaphaereseon (TGV, PIN, RLS, XAY, ZAÆ).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella I (Tubingae 1596)
+      :caption: Vectorisatio calibrata Tabella I — Orbes heliocentrici Copernicani (EF, CD, AB, GH, IK, LM) et anguli prosthaphaereseon (TGV, PIN, RLS, XAY, ZAÆ).
 
 In centro, vel prope est :g:`SOL <0026.g1:Sol>` immobilis.
 
@@ -94,13 +93,13 @@ Ita :g:`X A Y <0026.g1:< X A Y )>`, vel :g:`X Y <0026.g1:< X A Y )>` arcus est p
 .. container:: kepler-plate-pair
 
    .. picture:: 0027.g1.png
-      :alt: Tabella II (Tubingae 1596, post cap. 1, p. 18, fol. 0027): Ordo sphaerarum coelestium et epicycli secundum Veterum sententiam
-      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18, fol. 0027): Tabella II — Ordo sphaerarum coelestium, epicycli & arcus prosthaphaereseon secundum Veterum sententiam.
+      :alt: Tabella II (Tubingae 1596, post cap. 1, p. 18): Ordo sphaerarum coelestium et epicycli secundum Veterum sententiam
+      :caption: Editio princeps (Tubingae 1596, post cap. 1, p. 18): Tabella II — Ordo sphaerarum coelestium, epicycli & arcus prosthaphaereseon secundum Veterum sententiam.
       :class: archival-plate
 
    .. picture:: 0027.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella II (Tubingae 1596, fol. 0027)
-      :caption: Vectorisatio calibrata (0027.g1.svg): Tabella II — Epicycli Ptolemaici (Saturnus l, Iupiter i, Mars g, Venus, Mercurius) et quinque arcus prosthaphaereseon (12°, 22°, 43°, 84°, 92°).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella II (Tubingae 1596)
+      :caption: Vectorisatio calibrata Tabella II — Epicycli Ptolemaici (Saturnus l, Iupiter i, Mars g, Venus, Mercurius) et quinque arcus prosthaphaereseon (12°, 22°, 43°, 84°, 92°).
 
 In centro :g:`TERRA <0027.g1:Terra>` est, sola immobilis.
 

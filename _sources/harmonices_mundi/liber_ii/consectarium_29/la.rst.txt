@@ -12,9 +12,9 @@ Consectarium XXIX
 
 .. rst-class:: latin-source
 
-**XXIX. CONSECTARIUM.**
+.. enunciation::
 
-Figurae congruae sunt in universum duodecim, octo Radicales seu Primae, & quatuor auctae seu Stellae.
+   Figurae congruae sunt in universum duodecim, octo Radicales seu Primae, & quatuor auctae seu Stellae.
 
 1. Trigonus
 2. Tetragonus.

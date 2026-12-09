@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. VIII
+:subtitle: On the Number and Order of the Smallest Intervals of One Diapason
 :order: 9
 :folio: harmonices_mundi:0136
 :folios: harmonices_mundi:0136, harmonices_mundi:0137, harmonices_mundi:0138, harmonices_mundi:0139, harmonices_mundi:0140
@@ -10,10 +11,8 @@
 .. _hm-liber-iii-cap_08-en:
 .. _hm-liber-iii-cap_08:
 
-Chapter VIII: On the Number and Order of the Smallest Intervals of One Diapason
-===============================================================================
-
-**Chapter VIII.**
+Chapter VIII
+============
 
 *On the number and order of the smallest intervals of one octave.*
 
@@ -30,16 +29,17 @@ Thus there arise in one octave altogether thirteen strings, in these least numbe
 .. container:: kepler-plate-pair
 
    .. picture:: 0137.g1.png
-      :alt: Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
       :class: archival-plate
+      :alt: Archival 1619 13-string monochord table 1080–2160 with Semitonium, Limma, and Diesis steps and staff notation (Harmonices Mundi Book III, p. 47)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 47): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
 
 You see in two places a pair of semitones coming together below the diesis, which I said above would happen. And instrument makers seize upon this in organs, using two semitones in place of a tone whenever they introduce some rather unfamiliar shift.
  Although by a rule of their craft they temper all intervals so that none is left pure, yet they relieve and soften the imperfection of the rest with the least loss of perfection in those intervals which ought to be perfect; by which means it comes about that all tones for organists are equal, the limma also equal to the semitone, and so two semitones make a tone for them by a perfect bisection; and so that this may succeed the more easily, not even the diesis retains its demonstrative perfection among them.
 
 *Marginal note: Lack of science among organists [Organistarum Atechnia].*
 
-*An expeditious division of the monochord for the lute, and its refutation by the sense of hearing.*
+An expeditious division of the monochord for the lute, and its refutation by the sense of hearing
+-------------------------------------------------------------------------------------------------
 
 This place demands that I fulfill what I promised above near the end of the second chapter: namely, that I compare with my own discoveries the lute-style division of the monochord put forward by Vincenzo Galilei (if I am not mistaken, from Aristoxenus), and question the ears upon it as well—yet in such a way that Reason may speak out what it will be fitting for the ears themselves to say.
 

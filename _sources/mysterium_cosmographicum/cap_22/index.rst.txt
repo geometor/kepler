@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XXII
+:subtitle: Why a Planet Moves Uniformly About the Center of the Equant
 :order: 23
 :folio: mysterium_cosmographicum:0089
 :folios: mysterium_cosmographicum:0089, mysterium_cosmographicum:0090, mysterium_cosmographicum:0091, mysterium_cosmographicum:0092
@@ -9,8 +10,8 @@
 .. _mc-cap_22-en:
 .. _mc-cap_22:
 
-Chapter XXII: Why a Planet Moves Uniformly About the Center of the Equant
-=========================================================================
+Chapter XXII
+============
 
 *Why a planet moves uniformly upon the center of the equant.*
 

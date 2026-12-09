@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Dedicatoria
+:subtitle: To the Illustrious Estates of Styria
 :order: 0
 :folio: mysterium_cosmographicum:0008
 :folios: mysterium_cosmographicum:0008, mysterium_cosmographicum:0009, mysterium_cosmographicum:0010, mysterium_cosmographicum:0011, mysterium_cosmographicum:0012
@@ -8,8 +9,8 @@
 .. _mc-dedicatoria-en:
 .. _mc-dedicatoria:
 
-Epistle Dedicatory: To the Illustrious Estates of Styria
-========================================================
+Epistle Dedicatory
+==================
 
 To the Illustrious, Generous, Most Noble, and Strenuous Lord Sigismund Friedrich, Free Baron of Herberstein, Neuperg, and Guettenhaag, Lord in Lankowitz, Hereditary Chamberlain and Cupbearer of Carinthia, Councillor to His Imperial Majesty and to the Most Serene Archduke Ferdinand of Austria, Governor of the Province of Styria; and to the Lords of the Ordinary Board of Five of the Illustrious Estates of Styria, most distinguished men, my clement and generous lords, greetings and my humble service.
 

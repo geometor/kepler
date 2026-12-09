@@ -12,7 +12,9 @@ Propositio XLVI
 
 .. rst-class:: latin-source
 
-**Sectio circuli arcus cujuscunque in aequalia tria, quinque, septem, &c. & in quacunque ratione, quae non sit antedemonstratarum continue dupla, non est de possibilitate Geometrica tali, quae scientiam generet.**
+.. enunciation::
+
+   Sectio circuli arcus cujuscunque in aequalia tria, quinque, septem, &c. & in quacunque ratione, quae non sit antedemonstratarum continue dupla, non est de possibilitate Geometrica tali, quae scientiam generet.
 
 Sectio arcus in duo, & quatuor, & octo, &c. continue scilicet dupla, Geometrica sane est, fuitque hactenus adhibita. In tria contingit secari & totum Circulum per Trigonum; & Semicirculum, ut in Hexagono; & quartam partem, ut in Dodecagono; & quintam, ut in Pentekaedecagono; & arcum 135 Graduum, ut in Octogono; & arcum 108 graduum, ut in Decagono. In quinque vero contingit secari similiter & totum circulum, per Pentagonum; & semicirculum, ut in Decagono; & tertiam circuli partem, ut in Pentekaedecagono; & arcum 150 graduum, ut in Dodecagono. Idem verum est de horum arcuum semissibus, quadrantibusque, & caeteris partibus proportionis continue subduplae. At hoc non fit propter Trisectionis & Quinisectionis ingenium, sed per accidens, & propter alias figurarum proprietates, de quibus hactenus.
 

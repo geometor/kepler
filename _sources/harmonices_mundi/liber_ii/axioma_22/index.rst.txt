@@ -11,6 +11,6 @@
 Axiom XXII
 ==========
 
-**Axiom XXII.**
+.. enunciation::
 
-*When two plane angles are not greater than the third, they do not form a solid angle with it.*
+   When two plane angles are not greater than the third, they do not form a solid angle with it.

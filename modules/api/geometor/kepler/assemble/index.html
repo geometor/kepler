@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=5ad1dc3a" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/kepler_codex.css?v=da14ece0" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../../../../_static/favicon.ico" />
@@ -107,10 +107,11 @@
         <section class="level-1" id="module-geometor.kepler.assemble">
         <span id="geometor-kepler-assemble"></span><h1>geometor.kepler.assemble<a class="headerlink" href="#module-geometor.kepler.assemble" title="Link to this heading">¶</a></h1>
         <p>Folio-to-codex deterministic assembly pipeline for GEOMETOR Kepler.</p>
-        <p>Compiles visually vetted per-folio transcriptions under <code class="docutils literal notranslate"><span class="pre">resources/&lt;edition&gt;/folios/</span></code>
-        into de-paginated multi-track Book Codex sources under <code class="docutils literal notranslate"><span class="pre">docsrc/&lt;edition&gt;/</span></code>, synchronizes
+        <p>Compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/&lt;edition&gt;/</span></code> strictly from vetted per-folio transcriptions
+        (<code class="docutils literal notranslate"><span class="pre">resources/&lt;edition&gt;/folios/</span></code>), resource tracks (<code class="docutils literal notranslate"><span class="pre">en/</span></code>, <code class="docutils literal notranslate"><span class="pre">summary/</span></code>, <code class="docutils literal notranslate"><span class="pre">notes/</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">apparatus/</span></code>), and <code class="docutils literal notranslate"><span class="pre">resources/&lt;edition&gt;/structure_map.json</span></code> metadata, synchronizing
         cropped archival woodcuts (<code class="docutils literal notranslate"><span class="pre">.g&lt;k&gt;.png</span></code>) and calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vectorizations
-        (<code class="docutils literal notranslate"><span class="pre">.g&lt;k&gt;.svg</span></code>), and injects compact GitHub archival provenance colophons into unit
+        (<code class="docutils literal notranslate"><span class="pre">.g&lt;k&gt;.svg</span></code>), and injecting compact GitHub archival provenance colophons into unit
         <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files.</p>
         <p>Usage:</p>
         <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">kepler</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">edition</span> <span class="n">strena_sexangula</span>
@@ -165,13 +166,10 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.kepler.assemble.collect_edition_folios" title="geometor.kepler.assemble.collect_edition_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">collect_edition_folios</span></code></a>(repo_root, edition_slug) → dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]</p></td>
         <td><p>Load vetted per-folio RST files for <code class="docutils literal notranslate"><span class="pre">edition_slug</span></code> grouped by target unit.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.kepler.assemble.update_notes_provenance" title="geometor.kepler.assemble.update_notes_provenance"><code class="xref py py-obj docutils literal notranslate"><span class="pre">update_notes_provenance</span></code></a>(notes_path, provenance_rst) → bool</p></td>
-        <td><p>Idempotently replace or append the archival provenance colophon inside <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.kepler.assemble.assemble_edition" title="geometor.kepler.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>(edition_slug, *[, repo_root, write]) → dict[str, Any]</p></td>
+        <td><p>Deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/&lt;edition&gt;/</span></code> from resource roots.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.kepler.assemble.assemble_edition" title="geometor.kepler.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>(edition_slug, *[, repo_root, write]) → dict[str, Any]</p></td>
-        <td><p>Assemble all units and graphics for <code class="docutils literal notranslate"><span class="pre">edition_slug</span></code> from vetted per-folio sources.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.kepler.assemble.main" title="geometor.kepler.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.kepler.assemble.main" title="geometor.kepler.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
         <td><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.kepler.assemble</span></code>.</p></td>
         </tr>
         </tbody>
@@ -268,6 +266,11 @@
         <span class="sig-name descname"><span class="pre">skip_leading_headings</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#geometor.kepler.assemble.UnitSpec.skip_leading_headings" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.kepler.assemble.UnitSpec.subtitle">
+        <span class="sig-name descname"><span class="pre">subtitle</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#geometor.kepler.assemble.UnitSpec.subtitle" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
         </dd></dl>
 
         <dl class="py class">
@@ -296,16 +299,16 @@
 
         </dd></dl>
 
-        <dl class="py data">
-        <dt class="sig sig-object py" id="geometor.kepler.assemble.EDITIONS">
-        <span class="sig-prename descclassname"><span class="pre">geometor.kepler.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITIONS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#geometor.kepler.assemble.EditionSpec" title="geometor.kepler.assemble.EditionSpec"><span class="pre">EditionSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.kepler.assemble.EDITIONS" title="Link to this definition">¶</a></dt>
-        <dd></dd></dl>
-
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.kepler.assemble.default_repo_root">
         <span class="sig-prename descclassname"><span class="pre">geometor.kepler.assemble.</span></span><span class="sig-name descname"><span class="pre">default_repo_root</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#geometor.kepler.assemble.default_repo_root" title="Link to this definition">¶</a></dt>
         <dd><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/kepler</span></code> repository.</p>
         </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.kepler.assemble.EDITIONS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.kepler.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITIONS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#geometor.kepler.assemble.EditionSpec" title="geometor.kepler.assemble.EditionSpec"><span class="pre">EditionSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.kepler.assemble.EDITIONS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.kepler.assemble.collect_edition_folios">
@@ -314,15 +317,9 @@
         </dd></dl>
 
         <dl class="py function">
-        <dt class="sig sig-object py" id="geometor.kepler.assemble.update_notes_provenance">
-        <span class="sig-prename descclassname"><span class="pre">geometor.kepler.assemble.</span></span><span class="sig-name descname"><span class="pre">update_notes_provenance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">provenance_rst</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#geometor.kepler.assemble.update_notes_provenance" title="Link to this definition">¶</a></dt>
-        <dd><p>Idempotently replace or append the archival provenance colophon inside <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
-        </dd></dl>
-
-        <dl class="py function">
         <dt class="sig sig-object py" id="geometor.kepler.assemble.assemble_edition">
         <span class="sig-prename descclassname"><span class="pre">geometor.kepler.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">edition_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.kepler.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
-        <dd><p>Assemble all units and graphics for <code class="docutils literal notranslate"><span class="pre">edition_slug</span></code> from vetted per-folio sources.</p>
+        <dd><p>Deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/&lt;edition&gt;/</span></code> from resource roots.</p>
         </dd></dl>
 
         <dl class="py function">
@@ -371,6 +368,7 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../../../../../log/26.342-193000/index.html">Pure Resource-Root Assembly, Standalone 3-Book Editions & Zero Folio Leaks (v0.4.0)</a></li>
         <li><a href="../../../../../log/26.333-205800/index.html">Complete Auditable 442-Folio Codex Pipeline Across All Three Kepler Treatises (v0.3.0)</a></li>
         <li><a href="../../../../../log/26.323-155100/index.html">Visual & Symbolic Audits: Bringing Kepler’s 3D Polyhedra & Celestial Music to Life</a></li>
         <li><a href="../../../../../log/26.316-150000/index.html">Initial Bilingual Book Codex & Symbolic Engine of Kepler’s Cosmography, Strena & Harmonices</a></li>
@@ -388,8 +386,10 @@
         <li><a href="../../../../../tags/kepler.html">kepler</a></li>
         <li><a href="../../../../../tags/mysterium.html">mysterium</a></li>
         <li><a href="../../../../../tags/polyhedra.html">polyhedra</a></li>
+        <li><a href="../../../../../tags/release.html">release</a></li>
         <li><a href="../../../../../tags/strena.html">strena</a></li>
         <li><a href="../../../../../tags/tabula-iii.html">tabula-iii</a></li>
+        <li><a href="../../../../../tags/v0.4.0.html">v0.4.0</a></li>
         <li><a href="../../../../../tags/web-audio.html">web-audio</a></li>
         <li><a href="../../../../../tags/webgl.html">webgl</a></li>
       </ul>
@@ -441,7 +441,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=ba50482b"></script>
+  <script src="../../../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

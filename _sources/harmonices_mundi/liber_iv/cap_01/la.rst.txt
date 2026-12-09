@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De essentia Proportionum harmonicarum tam sensilium, quam Intellectualium
 :canonical_id: IV.Cap. I
 :order: 2
 :folio: harmonices_mundi:0198
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_01-la:
 
-Caput I: De essentia Proportionum harmonicarum tam sensilium, quam Intellectualium
-==================================================================================
+Caput I
+=======
 
 .. rst-class:: latin-source
 

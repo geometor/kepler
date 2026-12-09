@@ -11,8 +11,8 @@
 Proposition XXIII
 =================
 
-**Proposition XXIII.**
+.. enunciation::
 
-*Two plane angles of an odd-sided figure, meeting with one of another species, do not form any regular solid.*
+   Two plane angles of an odd-sided figure, meeting with one of another species, do not form any regular solid.
 
 For by Proposition XVIII [XVII], the solid angles become diverse in form, contrary to Definitions V to X.

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. V
+:subtitle: That in the Proportions of the Apparent Planetary Motions (as Seen from the Sun) Are Expressed the Places of the System, or Keys of the Musical Scale, and the Genera of Song, Hard and Soft
 :order: 5
 :folio: harmonices_mundi:0294
 :folios: harmonices_mundi:0294, harmonices_mundi:0295, harmonices_mundi:0296, harmonices_mundi:0297, harmonices_mundi:0298
@@ -10,8 +11,8 @@
 .. _hm-cap_05-en:
 .. _hm-cap_05:
 
-Chapter V: That in the Proportions of the Apparent Planetary Motions (as Seen from the Sun) Are Expressed the Places of the System, or Keys of the Musical Scale, and the Genera of Song, Hard and Soft
-=======================================================================================================================================================================================================
+Chapter V
+=========
 
 *CHAPTER V. That in the Proportions of the apparent Planetary motions (as if to spectators from the Sun) are expressed the Places of the System, or Keys of the Musical Scale, and the kinds of song, Hard and Soft.*
 
@@ -133,9 +134,9 @@ The only difference is in this: that in our Harmonic divisions, indeed, both way
 .. container:: kepler-plate-pair
 
    .. picture:: 0297.g1.png
-      :alt: Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)
-      :caption: Archival scan (Linz 1619, Lib. V, p. 205, fol. 0297): Planetary harmonic scales in the cantus durus and cantus mollis modes with string lengths 2160–864.
       :class: archival-plate
+      :alt: Archival 1619 musical staff and harmonic scale diagrams for the planets (Harmonices Mundi Book V, p. 205)
+      :caption: Archival scan (Linz 1619, Lib. V, p. 205): Planetary harmonic scales in the cantus durus and cantus mollis modes with string lengths 2160–864.
 
 For just as in Music 2160 stands to 1800, or 6 to 5, so in that system which the heaven expresses, 1728 stands to 1440, namely also as 6 to 5; and so of most of the rest:
 | 2160 to 1800, 1620, 1440, 1350, 1080.

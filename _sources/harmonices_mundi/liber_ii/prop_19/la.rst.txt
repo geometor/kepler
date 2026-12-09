@@ -13,9 +13,9 @@ Propositio XIX
 
 .. rst-class:: latin-source
 
-**XIX. PROPOSITIO.**
+.. enunciation::
 
-Ex planis duarum figurarum impletur locus planus sexies; bis ex quinque, semel ex quatuor, ter ex tribus angulis.
+   Ex planis duarum figurarum impletur locus planus sexies; bis ex quinque, semel ex quatuor, ter ex tribus angulis.
 
 *Sena enim plana coire non possunt, ut eorum unius angulus sit major Trigonico: quia primi Trigonici quantitas est duae tertiae unius recti; itaque hoc sexies sumptum facit 12 tertias, seu 4 rectos. Uno igitur horum 6 majori existente, ut sc. sit figura plurilatera, superantur 4 recti: & tunc planities non sternitur, per XVI hujus.*
 
@@ -42,8 +42,8 @@ Ex planis duarum figurarum impletur locus planus sexies; bis ex quinque, semel e
 .. container:: kepler-plate-pair
 
    .. picture:: 0076.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I — Congruentiae planae et semisolidae A–X
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0076): Tabula aenea I (ad fol. 53) — Figurae A–K (supra) et L–X (infra).
+      :alt: Editio princeps (Lincii 1619, Lib. II): Tabula aenea I — Congruentiae planae et semisolidae A–X
+      :caption: Editio princeps (Lincii 1619, Lib. II): Tabula aenea I (ad fol. 53) — Figurae A–K (supra) et L–X (infra).
       :class: archival-plate
 
 | **TABULA AENEA I (ad fol. 53): A–K, L–X**

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. IV
+:subtitle: In What Matters Pertaining to the Motions of the Planets Harmonic Proportions Have Been Expressed by the Creator, and How?
 :order: 4
 :folio: harmonices_mundi:0284
 :folios: harmonices_mundi:0284, harmonices_mundi:0285, harmonices_mundi:0286, harmonices_mundi:0287, harmonices_mundi:0288, harmonices_mundi:0289, harmonices_mundi:0290, harmonices_mundi:0291, harmonices_mundi:0292, harmonices_mundi:0293, harmonices_mundi:0294
@@ -8,8 +9,8 @@
 .. _hm-cap_04-en:
 .. _hm-cap_04:
 
-Chapter IV: In What Matters Pertaining to the Motions of the Planets Harmonic Proportions Have Been Expressed by the Creator, and How?
-======================================================================================================================================
+Chapter IV
+==========
 
 *CHAPTER IV. In what things pertaining to the motions of the Planets Harmonic proportions have been expressed by the Creator, and how?*
 

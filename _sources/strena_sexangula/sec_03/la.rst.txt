@@ -18,7 +18,7 @@ Nam si errantes in eodem plano horizontali globulos aequales coegeris in angustu
 
    .. picture:: 0031.g1.svg
       :alt: Calibrated vectorization of planar sphere packing orders A and B (1611 woodcut)
-      :caption: Vectorisatio calibrata (0031.g1.svg): Ordo quadratus (A) et ordo trigonicus (B).
+      :caption: Vectorisatio calibrata Ordo quadratus (A) et ordo trigonicus (B).
 
 Iam si ad structuram solidorum quam potest fieri arctissimam progrediaris, ordinesque ordinibus superponas, in plano prius coaptatos, aut ii erunt quadrati :g:`A <0031.g1:A>` aut trigonici :g:`B <0031.g1:B>`: si quadrati, aut singuli globi ordinis superioris singulis superstabunt ordinis inferioris, aut contra singuli ordinis superioris sedebunt inter quaternos ordinis inferioris. Priori modo tangitur quilibet globus a quatuor circumstantibus in eodem plano, ab uno supra se, & ab uno infra se: & sic in universum a sex aliis, eritque ordo cubicus, & compressione facta fient cubi: sed non erit arctissima coaptatio. Posteriori modo praeterquam quod quilibet globus a quatuor circumstantibus in eodem plano tangitur, etiam a quatuor infra se, & a quatuor supra se, & sic in universum a duodecim tangetur; fientque compressione ex globosis Rhombica. Ordo hic magis assimilabitur octaedro & Pyramidi. Coaptatio fiet arctissima: ut nullo praeterea ordine plures globuli in idem vas compingi queant. Rursum si ordines in plano structi fuerint trigonici; tunc in coaptatione solida aut singuli globi ordinis superioris, superstant singulis inferioris, coaptatione rursum laxa, aut singuli superioris, sedent inter ternos inferioris. Priori modo tangitur quilibet globus a sex circumstantibus in eodem plano, ab uno supra, & ab uno infra se, & sic in universum ab octo aliis. Ordo assimilabitur Prismati, & compressione facta fient pro globulis columnae senum laterum quadrangulorum, duarumque basium sexangularum. Posteriori modo fiet idem, quod prius posteriori modo in quadrilateris. Esto enim :g:`B <0032.g1:B>` copula trium globorum. Ei superpone :g:`A <0032.g1:A>` unum pro apice, esto & alia copula senum globorum :g:`C <0032.g1:C>`, & alia denum :g:`D <0032.g1:D>`, & alia quindenum :g:`E <0032.g1:E>`. Impone semper angustiorem latiori, ut fiat figura Pyramidis.
 
@@ -26,7 +26,7 @@ Iam si ad structuram solidorum quam potest fieri arctissimam progrediaris, ordin
 
    .. picture:: 0032.g1.svg
       :alt: Calibrated vectorization of five triangular pyramid tiers A through E (1611 woodcut)
-      :caption: Vectorisatio calibrata (0032.g1.svg): Numeri triangulares A (1), B (3), C (6), D (10), E (15).
+      :caption: Vectorisatio calibrata Numeri triangulares A (1), B (3), C (6), D (10), E (15).
 
 Etsi igitur per hanc impositionem singuli superiores sederunt inter trinos inferiores: tamen iam versa figura, ut non apex sed integrum latus pyramidis sit loco superiori, quoties unum globulum degluberis e summis, infra stabunt quatuor ordine quadrato. Et rursum tangetur unus globus ut prius, a duodecim aliis, a sex nempe circumstantibus in eodem plano, tribus supra & tribus infra. Ita in solida coaptatione arctissima non potest esse ordo triangularis sine quadrangulari, nec vicissim. Patet igitur, acinos Punici mali, materiali necessitate concurrente cum rationibus incrementi acinorum, exprimi in figuram Rhombici corporis: cum non infestis frontibus pertinaciter nitantur rotundi ex adverso acini, sed cedant expulsi, in spacia inter ternos vel quaternos oppositos interiecta.
 

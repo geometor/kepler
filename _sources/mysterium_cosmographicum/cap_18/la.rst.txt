@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De discordia προσθαφαιρέσεων ex corporibus a Copernicanis in genere, et de Astronomiae subtilitate
 :canonical_id: Cap. XVIII
 :order: 19
 :folio: mysterium_cosmographicum:0070
@@ -7,8 +8,8 @@
 
 .. _mc-cap_18-la:
 
-Caput XVIII: De discordia προσθαφαιρέσεων ex corporibus a Copernicanis in genere, et de Astronomiae subtilitate
-===============================================================================================================
+Caput XVIII
+===========
 
 .. rst-class:: latin-source
 

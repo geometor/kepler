@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XIX
+:subtitle: On the Remaining Discrepancy of Each Planet in Particular
 :order: 20
 :folio: mysterium_cosmographicum:0077
 :folios: mysterium_cosmographicum:0077, mysterium_cosmographicum:0078, mysterium_cosmographicum:0079, mysterium_cosmographicum:0080, mysterium_cosmographicum:0081
@@ -8,8 +9,8 @@
 .. _mc-cap_19-en:
 .. _mc-cap_19:
 
-Chapter XIX: On the Remaining Discrepancy of Each Planet in Particular
-======================================================================
+Chapter XIX
+===========
 
 *On the remaining discrepancy of each planet individually.*
 
@@ -31,6 +32,5 @@ Concerning Mercury, however, so much has already been said—and more can be sai
 
    *So marvelous is Mercury that it very nearly deceived even me. Nor is that surprising, for I perceive it was exceedingly troublesome to Copernicus and Reinhold as well. Copernicus confesses this of himself: "With many windings and labors," he says (Book V, ch. 30), "has this star tormented us as we sought out its motions." Hence, besides citing no observations of his own made upon Mercury (☿), but borrowing them from Bernhard Walther of Nuremberg, he is not even consistent with himself in establishing the place of its apogee. For that apogee which (in ch. 26) in the first years of Antoninus, around the year of Christ 140 according to Ptolemy's observations, he finds at 10° Libra (♎), and under the starry sphere at 183° 20' from the first star of Aries (♈), that very same 183° 20' (in ch. 29) he assigns to the 21st year of Ptolemy Philadelphus—just as if this apogee of Mercury (☿) had rested motionless beneath the sphere of fixed stars for 400 years, whereas yet (at the end of ch. 30) it seems to him to have moved through one degree in 63 years (though he adds: "if indeed it was uniform"). That Reinhold was stuck in the very same difficulties is betrayed by the calculation of the Prutenic Tables, by which it is proved that Reinhold assumed the place of this apogee for that time of Philadelphus to be the same as Copernicus—namely, 183° 20' from the first star of Aries (♈); yet for Ptolemy's own time it falls in a place far removed from the manifest observations of Ptolemy and the recapitulations of Copernicus. For there its place is computed not as 183° 20' nor 10° Libra (♎), but 188° 50' under the starry orb and 15° 30' Libra (♎). And therefore those numbers of mine are accommodated indeed to Ptolemy's age, and do not—like the rest—agree in all respects with the calculation of the Prutenic Tables, but rather with Ptolemy's observations; for those Copernicus also retained and followed, and thence produced the same numbers. For our own or Copernicus's age, however, I did not wish to compute these numbers, because they would turn out far different on account of the diminished eccentricity of the Great Orb, and because in Copernicus they have been investigated and confirmed by no more recent observations. I could wish, however—as you may remember my having said to you face to face—that Copernicus had taken not ancient, but new observations as the foundations of these dimensions. For that is a vast and monstrous postulate (Book V, ch. 30, fol. 169v, line 7 from the end), when he says: "We think it must be granted that the commensurations of the circles have remained the same from Ptolemy even until now." For the diminished terrestrial eccentricity itself demands other numbers. Nor is that true which Rheticus says in his Narratio, that in Mercury too, just as in Jupiter, no change of eccentricity is felt: for the side of the Sun's apogee does not close with its apogee in the same manner. To this is added that Ptolemy's observations are quite coarse and rounded to whole degrees (partiles), which ought by all means to have been corrected by more precise ones. Yet of these things it is now vain to complain. As for your own undertaking, however, if these numbers answer to you in any tolerable degree, count yourself to have discharged your office admirably, and congratulate yourself warmly—just as Copernicus did with Rheticus in his letter—relying on the surest hope that it will very soon come to pass that, on the occasion of these things which have been most ingeniously discovered by you, the rest also—which are still doubtful and not a little torment the company of astronomers—will become most plain.*
 
-.. admonition:: Marginal note (p. 68)
-
+.. margin::
    *These numbers are in Table V, which belongs to Chapter XV, for Mercury (☿).*

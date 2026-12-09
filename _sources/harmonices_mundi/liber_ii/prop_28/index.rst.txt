@@ -13,9 +13,9 @@
 Proposition XXVIII
 ==================
 
-**Proposition XXVIII.**
+.. enunciation::
 
-*Of perfect solid congruences of the lower degree there are thirteen species, from which arise the thirteen :term:`Archimedean Bodies <archimedean-solids>`.*
+   Of perfect solid congruences of the lower degree there are thirteen species, from which arise the thirteen :term:`Archimedean Bodies <archimedean-solids>`.
 
 For since diverse figures are mingled in this degree, by Proposition XXI figures of either two or three species will be mingled. Now if of two, then among them either there are triangles or there are not.
 
@@ -36,9 +36,9 @@ In these three, therefore, squares stand beside triangles: it follows that we al
 .. container:: kepler-plate-pair
 
    .. picture:: 0086.g1.png
-      :alt: Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)
-      :caption: Archival scan (Linz 1619, Lib. II, p. 62, fol. 0086): Archimedean solids Nos. 8–13.
       :class: archival-plate
+      :alt: Archival 1619 woodcut showing semi-regular solid vertex truncation (Harmonices Mundi II.28, p. 62)
+      :caption: Archival scan (Linz 1619, Lib. II, p. 62): Archimedean solids Nos. 8–13.
 
 If you associate three plane triangles with one pentagon, what happened above occurs, that only two pentagons enter the solid; and if two triangles with one pentagon, only one pentagon enters the solid: and in the former case there arises a middle belt or column, in the latter a pyramid—parts of an Icosahedron—nor are the solid angles here of the same species, because one is surrounded, as in the Icosahedron, by five triangles. And we have done with a single pentagon.
 
@@ -75,9 +75,9 @@ One triangle, one square, and two pentagons exceed four right angles; and much m
 .. container:: kepler-plate-pair
 
    .. picture:: 0088.g1.png
-      :alt: Archival 1619 folding copperplate illustrating all thirteen Archimedean semi-regular solids numbered 1 through 13
-      :caption: Archival scan (Linz 1619, Lib. II, p. 64, fol. 0088): Truncated Archimedean solids Nos. 1–7.
       :class: archival-plate
+      :alt: Archival 1619 folding copperplate illustrating all thirteen Archimedean semi-regular solids numbered 1 through 13
+      :caption: Archival scan (Linz 1619, Lib. II, p. 64): Truncated Archimedean solids Nos. 1–7.
 
 and one pentagon, or any other in place of this, are rejected by Proposition XXIV, because the triangle is an odd-sided figure.
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quae sint Genera τῶν ἡρμοσμένων, hoc est, rerum seu sensilium seu immateriatarum; in quibus expressae sunt Harmoniae, sive a Deo, sive ab homine, et quomodo?
 :canonical_id: IV.Cap. III
 :order: 4
 :folio: harmonices_mundi:0213
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_03-la:
 
-Caput III: Quae sint Genera τῶν ἡρμοσμένων, hoc est, rerum seu sensilium seu immateriatarum; in quibus expressae sunt Harmoniae, sive a Deo, sive ab homine, et quomodo?
-========================================================================================================================================================================
+Caput III
+=========
 
 .. rst-class:: latin-source
 
@@ -96,6 +97,6 @@ Atque haec jam altera magisque evidens causa est, cur natura hominis, sonorum po
 
 .. [#f_0217_spiritu] *Nota diplomatica (1619, p. 127)*: The 1619 Linz print reads ``impulſum ſpiritu`` at the tight right margin (missing final ``s`` of genitive ``spiritus`` matching ``expressi``, or missing nasal macron for ``spiritum``).
 
-.. [#f_0217_cor] *Nota diplomatica (1619, p. 127)*: Line 47 of the 1619 Linz print ends ``à membris cor-`` (with catchword ``poris``), while p. 128 (fol. 0218) opens with the full word ``corporis,``; the dittographic ``cor-`` is omitted here so the cross-folio text joins cleanly as ``a membris corporis,``.
+.. [#f_0217_cor] *Nota diplomatica (1619, p. 127)*: Line 47 of the 1619 Linz print ends ``à membris cor-`` (with catchword ``poris``), while p. 128 opens with the full word ``corporis,``; the dittographic ``cor-`` is omitted here so the cross-folio text joins cleanly as ``a membris corporis,``.
 
 .. [#f_0218_m1] *Marginalis (1619, p. 128)*: Quomodo mens hominis ex sono quantitatem sonantium dijudicet.

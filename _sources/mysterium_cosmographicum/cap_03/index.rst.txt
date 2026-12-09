@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. III
+:subtitle: That These Five Bodies Are Distinguished into Two Orders, and That the Earth Is Rightly Placed
 :order: 4
 :folio: mysterium_cosmographicum:0036
 :folios: mysterium_cosmographicum:0036, mysterium_cosmographicum:0037
@@ -8,8 +9,8 @@
 .. _mc-cap_03-en:
 .. _mc-cap_03:
 
-Chapter III: That These Five Bodies Are Distinguished into Two Orders, and That the Earth Is Rightly Placed
-===========================================================================================================
+Chapter III
+===========
 
 *That these five solids are distinguished into two orders; and that the Earth is rightly stationed.*
 

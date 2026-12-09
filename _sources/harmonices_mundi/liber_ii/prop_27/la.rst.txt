@@ -21,13 +21,13 @@ Congruunt etiam ad solidandas figuras, semiregulares figurae, scilicet Rhombi pl
 .. container:: kepler-plate-pair
 
    .. picture:: 0085.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, p. 61, fol. 0085): Woodcuts of the Rhombic Dodecahedron (left) and Rhombic Triacontahedron (right)
-      :caption: Editio princeps (Lincii 1619, Lib. II, p. 61, fol. 0085): Rhombus solidus Dodecahedricus (figura minor) et Triacontaëdricus (figura major).
+      :alt: Editio princeps (Lincii 1619, Lib. II, p. 61): Woodcuts of the Rhombic Dodecahedron (left) and Rhombic Triacontahedron (right)
+      :caption: Editio princeps (Lincii 1619, Lib. II, p. 61): Rhombus solidus Dodecahedricus (figura minor) et Triacontaëdricus (figura major).
       :class: archival-plate
 
    .. picture:: 0085.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Rhombica (Lincii 1619, p. 61, fol. 0085)
-      :caption: Vectorisatio calibrata (0085.g1.svg): Rhombus solidus Dodecahedricus et Triacontaëdricus (fol. 0085).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Corpora Rhombica (Lincii 1619, p. 61)
+      :caption: Vectorisatio calibrata Rhombus solidus Dodecahedricus et Triacontaëdricus .
 
 *Sic triginta Rhombi plani, proportionis Diagonorum alterius, faciunt* :term:`Rhombum solidum Triacontaëdricum <triacontaedron-rhombicum>`. *Quini enim & quini Rhombi, angulis acutis conjuncti, ad effigiandos duos solidos ex oppositis plagis stantes, cum hient apud obtusos conjunctos: quinorum & quinorum Rhomborum obtusis aliis, implent hiatus: denique in utriusque veluti testae medio, Zona ex decem Rhombicis composita circumit, conjungens utramque testam.*
 
@@ -36,8 +36,8 @@ Congruunt etiam ad solidandas figuras, semiregulares figurae, scilicet Rhombi pl
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g3.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Rhombus solidus Dodecahedricus (Vv) et Triacontaëdricus (Xx)
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Rhombus solidus Dodecahedricus (Vv, insculptum Vu) et Rhombus solidus Triacontaëdricus (Xx).
+      :alt: Editio princeps (Lincii 1619, Lib. II): Rhombus solidus Dodecahedricus (Vv) et Triacontaëdricus (Xx)
+      :caption: Editio princeps (Lincii 1619, Lib. II): Rhombus solidus Dodecahedricus (Vv, insculptum Vu) et Rhombus solidus Triacontaëdricus (Xx).
       :class: archival-plate
 
 | **TABULA AENEA IV (pars inferior dextra): Vv, Xx**

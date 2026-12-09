@@ -7,10 +7,11 @@ geometor.kepler.assemble
 
    Folio-to-codex deterministic assembly pipeline for GEOMETOR Kepler.
 
-   Compiles visually vetted per-folio transcriptions under ``resources/<edition>/folios/``
-   into de-paginated multi-track Book Codex sources under ``docsrc/<edition>/``, synchronizes
+   Compiles 100% of ``docsrc/<edition>/`` strictly from vetted per-folio transcriptions
+   (``resources/<edition>/folios/``), resource tracks (``en/``, ``summary/``, ``notes/``,
+   ``apparatus/``), and ``resources/<edition>/structure_map.json`` metadata, synchronizing
    cropped archival woodcuts (``.g<k>.png``) and calibrated ``.euclid-graphic`` vectorizations
-   (``.g<k>.svg``), and injects compact GitHub archival provenance colophons into unit
+   (``.g<k>.svg``), and injecting compact GitHub archival provenance colophons into unit
    ``notes.rst`` files.
 
    Usage::
@@ -49,7 +50,6 @@ Functions
 
    geometor.kepler.assemble.default_repo_root
    geometor.kepler.assemble.collect_edition_folios
-   geometor.kepler.assemble.update_notes_provenance
    geometor.kepler.assemble.assemble_edition
    geometor.kepler.assemble.main
 
@@ -142,6 +142,12 @@ Module Contents
 
 
 
+   .. py:attribute:: subtitle
+      :type:  str
+      :value: ''
+
+
+
 .. py:class:: EditionSpec
 
    Configuration for a Kepler book edition compiled from vetted per-folio assets.
@@ -167,27 +173,22 @@ Module Contents
 
 
 
-.. py:data:: EDITIONS
-   :type:  dict[str, EditionSpec]
-
 .. py:function:: default_repo_root() -> pathlib.Path
 
    Return the root directory of the ``geometor/kepler`` repository.
 
+
+.. py:data:: EDITIONS
+   :type:  dict[str, EditionSpec]
 
 .. py:function:: collect_edition_folios(repo_root: pathlib.Path, edition_slug: str) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
 
    Load vetted per-folio RST files for ``edition_slug`` grouped by target unit.
 
 
-.. py:function:: update_notes_provenance(notes_path: pathlib.Path, provenance_rst: str) -> bool
-
-   Idempotently replace or append the archival provenance colophon inside ``notes_path``.
-
-
 .. py:function:: assemble_edition(edition_slug: str, *, repo_root: pathlib.Path | None = None, write: bool = True) -> dict[str, Any]
 
-   Assemble all units and graphics for ``edition_slug`` from vetted per-folio sources.
+   Deterministically compile 100% of ``docsrc/<edition>/`` from resource roots.
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

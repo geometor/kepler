@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quae sit proportio motuum ad orbes
 :canonical_id: Cap. XX
 :order: 21
 :folio: mysterium_cosmographicum:0081
@@ -7,12 +8,10 @@
 
 .. _mc-cap_20-la:
 
-Caput XX: Quae sit proportio motuum ad orbes
-============================================
+Caput XX
+========
 
 .. rst-class:: latin-source
-
-*Quae sit proportio motuum ad orbes.*
 
 Atque hactenus quidem expeditum est argumentum illud, quo ego plurimum roboris afferri puto novatis hypothesibus : demonstratumque, quod proportione quinque regularium corporum utantur ἀποστήματα orbium in hypothesibus Copernici. Videamus modo, utrum altero etiam argumento ex motibus deducto possint & novae hypotheses, & hae ipsae orbium dimensiones Copernicanae confirmari, atque in proportione motuum ad ἀποστήματα certior ratio ex Copernico, quam ex usitatis hypothesibus, haberi. Qua in re dum amplitudines orbium proximas Copernicanis ex motuum περιοδικοῖς temporibus bene cognitis extruo, fave facilis Uranie, pulcherimo conatui ; tuus iam honos agitur.
 

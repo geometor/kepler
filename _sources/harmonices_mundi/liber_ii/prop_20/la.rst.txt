@@ -12,9 +12,9 @@ Propositio XX
 
 .. rst-class:: latin-source
 
-**XX. PROPOSITIO.**
+.. enunciation::
 
-Ex planis angulis trium specierum, locus planus congrue impletur quater.
+   Ex planis angulis trium specierum, locus planus congrue impletur quater.
 
 *Hic non tolerantur tres pluresve trigonici; faciunt enim tres anguli Trigonici duos rectos; relinquitur minus, quam facit summa minimorum post illos, Tetragonici sc. & Pentagonici. Ob id neque duobus Trigonicis sociandi duo Tetragonici, aut majores, quia non relinqueretur satis spacii pro angulo figurae tertiae speciei.*
 
@@ -55,8 +55,8 @@ Ex planis angulis trium specierum, locus planus congrue impletur quater.
 .. container:: kepler-plate-pair
 
    .. picture:: 0079.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III — Congruentiae planae Bb–Ll
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0079): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
+      :alt: Editio princeps (Lincii 1619, Lib. II): Tabula aenea III — Congruentiae planae Bb–Ll
+      :caption: Editio princeps (Lincii 1619, Lib. II): Tabula aenea III (ad fol. 54) — Figurae Bb–Ll.
       :class: archival-plate
 
 | **TABULA AENEA III (ad fol. 54): Bb–Ll**

@@ -12,8 +12,8 @@ Propositio XXIV
 
 .. rst-class:: latin-source
 
-**XXIV. PROPOSITIO.**
+.. enunciation::
 
-Tres anguli plani, trium distinctarum specie figurarum, unius imparilaterae, coeuntes, non absolvunt figuram solidam perfectam.
+   Tres anguli plani, trium distinctarum specie figurarum, unius imparilaterae, coeuntes, non absolvunt figuram solidam perfectam.
 
 *Rursum enim per XVII. solidi fiunt diversiformes, quod est contra definitiones.*

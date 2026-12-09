@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De cognatione Proportionum Harmonicarum, cum quinque Figuris Regularibus
 :canonical_id: V.Cap. II
 :order: 2
 :folio: harmonices_mundi:0272
@@ -7,8 +8,8 @@
 
 .. _hm-liber-v-cap_02-la:
 
-Caput II: De cognatione Proportionum Harmonicarum, cum quinque Figuris Regularibus
-==================================================================================
+Caput II
+========
 
 .. rst-class:: latin-source
 

@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XIV
+:subtitle: The Principal Aim of This Little Book, and the Astronomical Proof That These Five Bodies Lie Between the Orbs
 :order: 15
 :folio: mysterium_cosmographicum:0057
 :folios: mysterium_cosmographicum:0057, mysterium_cosmographicum:0058, mysterium_cosmographicum:0059, mysterium_cosmographicum:0060, mysterium_cosmographicum:0061
@@ -9,10 +10,8 @@
 .. _mc-cap_14-en:
 .. _mc-cap_14:
 
-Chapter XIV: The Principal Aim of This Little Book, and the Astronomical Proof That These Five Bodies Lie Between the Orbs
-==========================================================================================================================
-
-*The principal aim of this little book, and the astronomical proof that these five bodies lie between the orbs.*
+Chapter XIV
+===========
 
 To come, therefore, to my principal design: it is well known that the paths of the planets are eccentric, and hence the opinion has been received among natural philosophers that the orbs obtain as great a thickness as is required for demonstrating the varieties of their motions. And up to this point, indeed, :person:`Copernicus <copernicus>` agrees with our philosophers. Yet now, going further, no small difference of opinion is discerned. For the natural philosophers judge that from the lowest surface of the lunar heaven all the way to the tenth sphere there is nothing empty of celestial orbs; rather, orb is always touched by orb, and the lowest surface of the upper is thoroughly joined with the highest surface of the lower. For if someone asks, for example, what the physical place of the heaven of Mars is, one answers: the inner surface of Jupiter. And in :person:`Ptolemy <ptolemy>`, and in the customary description of astronomy, they can perhaps maintain this plea, for the reason that there is no occasion and no means there for investigating the proportions of the orbs. For just as nobody easily contradicts those who have written about the new Indies if he has not himself surveyed those places, so an astronomer cannot refute the petty reasonings of the natural philosophers concerning the contact of the orbs if the experience of observations and the condition of his hypotheses have not carried him up into the heaven itself and between the orbs.
 
@@ -23,9 +22,9 @@ What luxury of nature is this? How absurd? How useless? How little customary wit
 .. container:: kepler-plate-pair
 
    .. picture:: 0059.g1.png
-      :alt: Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)
-      :caption: Tabella IIII archival scan (Tübingen 1596, p. 49, fol. 0059): Planetary orb thicknesses and polyhedral intervals.
       :class: archival-plate
+      :alt: Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)
+      :caption: Tabella IIII archival scan (Tübingen 1596, p. 49): Planetary orb thicknesses and polyhedral intervals.
 
 *TABLE IV. Showing the true amplitude of the celestial orbs and of the interstices, according to the numbers and teaching of Copernicus.*
 

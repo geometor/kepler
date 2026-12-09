@@ -27,8 +27,8 @@ Figura Aa
 .. container:: kepler-plate-pair
 
    .. picture:: 0078.g1.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0078): Tabula aenea II (ad fol. 53v) — Figurae Y, Z et Aa.
+      :alt: Editio princeps (Lincii 1619, Lib. II): Tabula aenea II — Congruentiae stellatae Y, Z et Figura Aa
+      :caption: Editio princeps (Lincii 1619, Lib. II): Tabula aenea II (ad fol. 53v) — Figurae Y, Z et Aa.
       :class: archival-plate
 
 | **TABULA AENEA II (ad fol. 53v): Y, Z, Aa**

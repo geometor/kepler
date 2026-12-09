@@ -10,7 +10,7 @@
 Tabula III — 3D Parametric CAD Reconstruction
 =============================================
 
-.. rubric:: Parametric 3D Reconstruction of *Mysterium Cosmographicum* Tabula III (Tübingen, 1597, Folio ``0034``)
+.. rubric:: Parametric 3D Reconstruction of *Mysterium Cosmographicum* Tabula III (Tübingen, 1597)
 
 This investigation reconstructs Christoph Leibfried's famous 1597 folding copperplate (**Tabula III**) in full parametric 3D CAD, obeying the exact algebraic insphere/circumsphere ratios derived by Kepler in :ref:`Chapter II <mc-cap_02-en>`, :ref:`Chapter XIII <mc-cap_13-en>`, and :ref:`Chapter XIV <mc-cap_14-en>` of *The Cosmographic Mystery* (verified symbolically in ``geometor.kepler.mysterium_spheres``).
 
@@ -22,9 +22,9 @@ Interactive WebGL Studio
 .. raw:: html
 
    <div class="kepler-cad-studio" data-scene="tabula_iii_cad">
-     <iframe class="kepler-cad-iframe" src="../../_static/tabula-iii-3d.html?embed=1" title="Interactive 3D CAD Studio — Kepler Tabula III (Folio 0034)" loading="lazy"></iframe>
-     <div class="kepler-cad-caption">
-       <span><strong>Tabula III (1597, Folio 0034)</strong> · 13-Group Parametric CAD Model (IngeTrazo · Blender · Three.js PBR)</span>
+ <iframe class="kepler-cad-iframe" src="../../_static/tabula-iii-3d.html?embed=1" title="Interactive 3D CAD Studio — Kepler Tabula III (Folio 0034)" loading="lazy"></iframe>
+ <div class="kepler-cad-caption">
+ <span><strong>Tabula III (1597, Folio 0034)</strong> · 13-Group Parametric CAD Model (IngeTrazo · Blender · Three.js PBR)</span>
        <span>
          <a href="../../_static/tabula-iii-3d.html" target="_blank" rel="noopener">Full-Screen CAD Studio ↗</a> ·
          <a href="../../_static/models/tabula_iii.igz" download>IngeTrazo .IGZ</a> ·
@@ -49,7 +49,7 @@ Photorealistic Views & Inner Core Macro
 Primary Book References
 -----------------------
 
-* :ref:`Mysterium Cosmographicum, Chapter II <mc-cap_02-en>` — Archival folding copperplate **Tabula III** (folio ``0034``) and first outline of the polyhedral demonstration.
+* :ref:`Mysterium Cosmographicum, Chapter II <mc-cap_02-en>` — Archival folding copperplate **Tabula III** and first outline of the polyhedral demonstration.
 * :ref:`Mysterium Cosmographicum, Chapter XIII <mc-cap_13-en>` — Exact insphere/circumsphere polyhedral ratios and polar duality.
 * :ref:`Mysterium Cosmographicum, Chapter XIV <mc-cap_14-en>` — Tabella IV planetary orb thicknesses compared against Copernican distances.
 * :ref:`Cross-Corpus Geometric Concordance <kepler-concordance>` — Exact symbolic verification in ``geometor.kepler.mysterium_spheres``.

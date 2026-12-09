@@ -37,7 +37,7 @@ The Six-Cornered Snowflake
 
 .. picture:: 0023.g1.png
    :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula
-   :caption: Archival 1611 woodcut printer's device of Godefrid Tampach (Frankfurt am Main, fol. 0023).
+   :caption: Archival 1611 woodcut printer's device of Godefrid Tampach (Frankfurt am Main).
    :class: archival-plate
 
 Table of Contents

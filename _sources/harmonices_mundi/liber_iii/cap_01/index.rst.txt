@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. I
+:subtitle: On the Causes of Consonances
 :order: 2
 :folio: harmonices_mundi:0100
 :folios: harmonices_mundi:0100, harmonices_mundi:0101, harmonices_mundi:0102, harmonices_mundi:0103, harmonices_mundi:0104, harmonices_mundi:0105, harmonices_mundi:0106, harmonices_mundi:0107, harmonices_mundi:0108, harmonices_mundi:0109, harmonices_mundi:0110, harmonices_mundi:0111
@@ -8,12 +9,8 @@
 .. _hm-liber-iii-cap_01-en:
 .. _hm-liber-iii-cap_01:
 
-Chapter I: On the Causes of Consonances
-=======================================
-
-**Chapter I.**
-
-*On the causes of consonances.*
+Chapter I
+=========
 
 **Definition.**
 

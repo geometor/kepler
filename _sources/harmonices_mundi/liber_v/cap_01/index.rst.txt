@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Cap. I
+:subtitle: On the Five Regular Solid Figures
 :order: 1
 :folio: harmonices_mundi:0270
 :folios: harmonices_mundi:0270, harmonices_mundi:0271, harmonices_mundi:0272
@@ -8,8 +9,8 @@
 .. _hm-liber-v-cap_01-en:
 .. _hm-liber-v-cap_01:
 
-Chapter I: On the Five Regular Solid Figures
-============================================
+Chapter I
+=========
 
 How regular plane figures fit together to form solid ones was stated in the second book: for we spoke there of the five solids (among the others) on account of the plane figures. Nevertheless, their fivefold number was demonstrated there; and it was added why they were named Cosmic figures by the Platonists, to which Element each was likened, and on account of what property. Now in the vestibule of this book we must treat again of these figures for their own sake, not for the sake of plane figures—so far, at least, as suffices for the Harmony of the Heavens; the rest the reader will find in the second part of the *Epitome of Astronomy*, Book IV.
 

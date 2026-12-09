@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Aliud de Mercurio monitum
 :canonical_id: Cap. XVII
 :order: 18
 :folio: mysterium_cosmographicum:0068
@@ -7,12 +8,10 @@
 
 .. _mc-cap_17-la:
 
-Caput XVII: Aliud de Mercurio monitum
-=====================================
+Caput XVII
+==========
 
 .. rst-class:: latin-source
-
-*Aliud de Mercurio monitum.*
 
 Illud magis mirabere, cum promiserim, velle me corporibus ipsis inscribere Planetas, cur Mercurium non Octaedro inscripserim, sed passus sim eum in circulo aliquo ultra orbem inscriptilem ad quadrati Octaedrici amplitudinem expatiari. Nam supra cap. 13. & 14. pro 577, numero orbis inscripti usurpavi 707. numerum circuli inscripti quadrato. Causam dicam. Primum, quia eius a Sole digressio longior minime pati potuit tam angustos carceres: deinde quia & Octaedron inter corpora, & motus Mercurii inter planetas peculiare quid, & commune invicem habent. Nam in solo Octaedro super angulum erecto usu venit, ut quadratum directis lateribus viam aliquam monstret ampliori circulo, quam est orbis inscriptus, per medium transeundi. Id quod in nullo alio corpore quomodocunque voluto usu venit, Semper enim transversa per medium & impedita incedent latera.
 
@@ -20,7 +19,7 @@ Illud magis mirabere, cum promiserim, velle me corporibus ipsis inscribere Plane
 
    .. picture:: 0068.g1.svg
       :alt: Schema vectoriale Octaedri quadrati XSHQ et excessus PQ
-      :caption: Vectorisatio calibrata (0068.g1.svg): Quadratum XSHQ, circulus inscriptus (O, P) tangens centra R, I, T, V, et differentia PQ = OQ - OP.
+      :caption: Vectorisatio calibrata Quadratum XSHQ, circulus inscriptus (O, P) tangens centra R, I, T, V, et differentia PQ = OQ - OP.
 
 In hoc Schemate quatuor lineae extremae sunt quatuor perpendiculares totidem planorum in Octaedro. :g:`R <0068.g1:R>` :g:`I <0068.g1:I>` :g:`T <0068.g1:T>` :g:`V <0068.g1:V>` sunt eorum planorum centra, determinantia amplitudinem orbis inscripti, de quo hic vides Circulum maximum. Qui orbis si intelligatur volvi super punctis ad :g:`X <0068.g1:X>` :g:`H <0068.g1:H>`, duos angulos figurae, reperiet in :g:`P <0068.g1:P>` Quadrante a polis circumcirca amplitudinem aliquam maiorem, quam est :g:`/ O I / <0068.g1:/ O I />` vel :g:`/ O P / <0068.g1:/ O P />` semidiameter orbis, nempe ``O Q``. Differentia eius est :g:`/ P Q / <0068.g1:/ P Q />`. Et tanta est latitudo circuli, qui ultra orbem excurrens, instar Horizontis alicuius in Sphaera armillari, per medium Octaedri transire potest. :g:`Q <0068.g1:Q>` enim & :g:`S <0068.g1:S>` sunt media puncta duorum laterum, proinde & proxima orbi.
 

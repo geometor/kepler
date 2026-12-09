@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XXI
+:subtitle: What Is to Be Inferred from the Defect
 :order: 22
 :folio: mysterium_cosmographicum:0086
 :folios: mysterium_cosmographicum:0086, mysterium_cosmographicum:0087, mysterium_cosmographicum:0088, mysterium_cosmographicum:0089
@@ -8,8 +9,8 @@
 .. _mc-cap_21-en:
 .. _mc-cap_21:
 
-Chapter XXI: What Is to Be Inferred from the Defect
-===================================================
+Chapter XXI
+===========
 
 *What is to be gathered from the defect.*
 

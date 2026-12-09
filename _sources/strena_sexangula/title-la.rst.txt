@@ -30,7 +30,7 @@ Strena seu de Nive Sexangula
 
 .. picture:: 0023.g1.png
    :alt: Godefrid Tampach woodcut printer device on the 1611 title page of Strena seu de Nive Sexangula
-   :caption: Editio princeps (Francofurti ad Moenum, 1611, fol. 0023): Insigne typographicum Godefridi Tampachii.
+   :caption: Editio princeps (Francofurti ad Moenum, 1611): Insigne typographicum Godefridi Tampachii.
 
 ----
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quid ex defectu colligendum
 :canonical_id: Cap. XXI
 :order: 22
 :folio: mysterium_cosmographicum:0086
@@ -7,12 +8,10 @@
 
 .. _mc-cap_21-la:
 
-Caput XXI: Quid ex defectu colligendum
-======================================
+Caput XXI
+=========
 
 .. rst-class:: latin-source
-
-*Quid ex defectu colligendum.*
 
 Sic igitur hoc alterum argumentum habet : quo probatum est :person:`Aristotelis <aristotle>` authoritate, potiores esse novas hypotheses, propterea quod per eas motus duplici nomine, & virtutis intentione, & celeritate reditus fiant proportionales ἀποστήμασι Copernicanis, quod in veterum de mundo traditione fieri nullo pacto potuit. Atque haec quidem huius de motu tractatus intentio sola debebat esse. Verum non difficile mihi est coniicere ; extituros, qui optaverint, ut hanc ultimam opusculi partem omisissem. Etenim (dicent) si veram per corpora proportionem coelorum constituisses : utique motus illam confirmarent. Veritas enim a seipsa non dissidet. Atqui vides ipse, :person:`Keplere <kepler>`, quantum inter se dissideant motus & corpora, hoc est distantiae utrinque extructae. Quare nudum hosti latus obiicis, imo teipsum feris, nec opus alieno iugulere gladio.
 

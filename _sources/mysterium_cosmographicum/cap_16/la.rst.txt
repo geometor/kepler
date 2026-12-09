@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De Luna peculiare monitum, et de materia corporum et orbium
 :canonical_id: Cap. XVI
 :order: 17
 :folio: mysterium_cosmographicum:0065
@@ -7,8 +8,8 @@
 
 .. _mc-cap_16-la:
 
-Caput XVI: De Luna peculiare monitum, et de materia corporum et orbium
-======================================================================
+Caput XVI
+=========
 
 .. rst-class:: latin-source
 

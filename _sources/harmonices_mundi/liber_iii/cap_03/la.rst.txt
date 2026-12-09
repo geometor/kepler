@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De medietatibus Harmonicis, et Trinitate concordantium sonorum
 :canonical_id: III.Cap. III
 :order: 4
 :folio: harmonices_mundi:0118
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_03-la:
 
-Caput III: De medietatibus Harmonicis, et Trinitate concordantium sonorum
-=========================================================================
+Caput III
+=========
 
 .. rst-class:: latin-source
 

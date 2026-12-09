@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De Systematum compositione
 :canonical_id: III.Cap. XI
 :order: 12
 :folio: harmonices_mundi:0147
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_11-la:
 
-Caput XI: De Systematum compositione
-====================================
+Caput XI
+========
 
 .. rst-class:: latin-source
 
@@ -181,8 +182,8 @@ Corollaria Arithmetica & Mechanica.
 .. container:: kepler-plate-pair
 
    .. picture:: 0149.g1.png
-      :alt: Archival 1619 three-column monochord arithmetic division table (Harmonices Mundi Book III, p. 59, fol. 0149)
-      :caption: Archival scan (Linz 1619, Lib. III, p. 59, fol. 0149): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
+      :alt: Archival 1619 three-column monochord arithmetic division table (Harmonices Mundi Book III, p. 59)
+      :caption: Archival scan (Linz 1619, Lib. III, p. 59): Corollaria Arithmetica & Mechanica — practical monochord fret construction.
       :class: archival-plate
 
 *Multiplicatio longitudinis chordae gggg exprimit chordas undecim.*

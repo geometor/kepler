@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quot qualesque sint Animae facultates secundum Harmonias
 :canonical_id: IV.Cap. II
 :order: 3
 :folio: harmonices_mundi:0210
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iv-cap_02-la:
 
-Caput II: Quot qualesque sint Animae facultates secundum Harmonias
-==================================================================
+Caput II
+========
 
 .. rst-class:: latin-source
 

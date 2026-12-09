@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quod haec quinque corpora in duos ordines distinguantur; et quod terra recte locata sit
 :canonical_id: Cap. III
 :order: 4
 :folio: mysterium_cosmographicum:0036
@@ -7,8 +8,8 @@
 
 .. _mc-cap_03-la:
 
-Caput III: Quod haec quinque corpora in duos ordines distinguantur; et quod terra recte locata sit
-==================================================================================================
+Caput III
+=========
 
 .. rst-class:: latin-source
 

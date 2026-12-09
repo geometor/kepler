@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De situ corporum, et origine Zodiaci
 :canonical_id: Cap. XI
 :order: 12
 :folio: mysterium_cosmographicum:0046
@@ -7,8 +8,8 @@
 
 .. _mc-cap_11-la:
 
-Caput XI: De situ corporum, et origine Zodiaci
-==============================================
+Caput XI
+========
 
 .. rst-class:: latin-source
 
@@ -27,7 +28,7 @@ Sin angulus unius medio lateri alterius in supradictis quinquangulis applicetur,
 .. container:: kepler-plate-pair
 
    .. picture:: 0048.g1.svg
-      :alt: Calibrated vectorization (.euclid-graphic): Four unrolled equatorial zodiac belts (Cap. XI, p. 38, fol. 0048)
-      :caption: Vectorisatio calibrata (0048.g1.svg): Quatuor zonae aequatoriales Dodecaedri, Icosaedri et Octaedri.
+      :alt: Calibrated vectorization (.euclid-graphic): Four unrolled equatorial zodiac belts (Cap. XI, p. 38)
+      :caption: Vectorisatio calibrata Quatuor zonae aequatoriales Dodecaedri, Icosaedri et Octaedri.
 
 Quid restat igitur, quin dicamus Planetas illam viam tot manifestis punctis notatam a Creatore iussos ire, praecipue cum inter supra assumpta colligataque centra & angulos, tanquam polos media sit.

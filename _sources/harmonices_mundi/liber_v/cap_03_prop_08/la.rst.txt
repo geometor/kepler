@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium
 :canonical_id: V.Cap. III Prop. VIII
 :order: 3
 :folio: harmonices_mundi:0274
@@ -7,8 +8,8 @@
 
 .. _hm-cap_03_prop_08-la:
 
-Caput III: Summa doctrinae Astronomicae, necessaria ad contemplationem Harmoniarum coelestium
-=============================================================================================
+Caput III
+=========
 
 .. rst-class:: latin-source
 
@@ -63,13 +64,13 @@ Ex hoc autem datur intelligi, *Motuum divergentium proportionem, esse multo majo
 .. container:: kepler-plate-pair
 
    .. picture:: 0278.g1.png
-      :alt: Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
-      :caption: Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
+      :alt: Archival scan (Linz 1619, Lib. V, ad pag. 186): Polyhedral spheres and celestial solid intervals.
+      :caption: Archival scan (Linz 1619, Lib. V, ad pag. 186): Polyhedral spheres and celestial solid intervals.
       :class: archival-plate
 
    .. picture:: 0278.g1.svg
-      :alt: Calibrated vectorization (0278.g1.svg): Polyhedral spheres and celestial solid intervals (Linz 1619, Lib. V, ad pag. 186, fol. 0278).
-      :caption: Calibrated vectorization (0278.g1.svg): Archival scan (Linz 1619, Lib. V, ad pag. 186, fol. 0278): Polyhedral spheres and celestial solid intervals.
+      :alt: Calibrated vectorization Polyhedral spheres and celestial solid intervals (Linz 1619, Lib. V, ad pag. 186).
+      :caption: Calibrated vectorization Archival scan (Linz 1619, Lib. V, ad pag. 186): Polyhedral spheres and celestial solid intervals.
 
 | **TABULA AENEA (ad pag. 186): ORBES PLANETARUM ET QUINQUE CORPORA REGULARIA**
 | *ad pag. 186* — **SATURNI orbis** (*Aphelius*, *Medius*, *Perihelius*) — **CUBUS** — **JOVIS orbis** (*Aphelius*, *Medius*, *Perihelius*) — **TETRAHEDRON** — *G · Tychoni Iter Solis · H* — **MARTIS** (*A, B, C* supra; *D, E, F* infra) — **DODECAHEDRON** — **TELLURIS ET LUNAE** — **ICOSIHEDRON** — **VENERIS** — **OCTOHEDRON** — **MERCURII** — *Sol in centro*.
@@ -96,7 +97,7 @@ Ex hoc autem datur intelligi, *Motuum divergentium proportionem, esse multo majo
 
 .. [#f_0276_m5] *Marginalis Kepleri (1619, p. 186)*: IV. Magnitudo Sphaerarum, quas permeant illa corpora, quam causam habeat?
 
-.. [#f_0279_n1] *Nota diplomatica (1619, p. 187)*: Following the hyphenated ``cir-`` (catchword ``culum``) at the foot of p. 186 (fol. ``0276``), the 1619 compositor inadvertently repeated the syllable ``cir-`` at the start of line 1 of p. 187 (printing full ``circulum``); preserved verbatim.
+.. [#f_0279_n1] *Nota diplomatica (1619, p. 187)*: Following the hyphenated ``cir-`` (catchword ``culum``) at the foot of p. 186, the 1619 compositor inadvertently repeated the syllable ``cir-`` at the start of line 1 of p. 187 (printing full ``circulum``); preserved verbatim.
 
 .. [#f_0279_m1] *Marginalis Kepleri (1619, p. 187)*: Fol. 182.
 
@@ -158,7 +159,7 @@ Ex hoc autem datur intelligi, *Motuum divergentium proportionem, esse multo majo
 
 .. [#f_0282_n2] *Nota diplomatica (1619, p. 190)*: The 1619 Linz print reads ``Perilielius`` (``li`` for ``h``, misprint for ``Perihelius``); preserved verbatim.
 
-.. [#f_0283_n1] *Nota diplomatica (1619, p. 191)*: Following the catchword ``impe-`` at the foot of p. 190 (fol. ``0282``), the 1619 compositor omitted ``impera-`` and opened p. 191 with ``tis harmoniis`` (for ``imperatis harmoniis``); preserved verbatim.
+.. [#f_0283_n1] *Nota diplomatica (1619, p. 191)*: Following the catchword ``impe-`` at the foot of p. 190, the 1619 compositor omitted ``impera-`` and opened p. 191 with ``tis harmoniis`` (for ``imperatis harmoniis``); preserved verbatim.
 
 .. [#f_0283_m1] *Marginalis Kepleri (1619, p. 191)*: XII. Quae proportio Motus medii ad extremos.
 

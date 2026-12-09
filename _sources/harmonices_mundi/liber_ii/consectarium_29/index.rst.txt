@@ -11,9 +11,9 @@
 Corollary XXIX
 ==============
 
-**Corollary XXIX.**
+.. enunciation::
 
-*The :term:`congruent <congruentia>` figures are twelve in all: eight radical or primary, and four augmented or stars.*
+   The :term:`congruent <congruentia>` figures are twelve in all: eight radical or primary, and four augmented or stars.
 
 1. Triangle
 2. Square

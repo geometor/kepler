@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Quod inter Iovem et Martem Pyramis
 :canonical_id: Cap. VI
 :order: 7
 :folio: mysterium_cosmographicum:0040
@@ -7,8 +8,8 @@
 
 .. _mc-cap_06-la:
 
-Caput VI: Quod inter Iovem et Martem Pyramis
-============================================
+Caput VI
+========
 
 .. rst-class:: latin-source
 

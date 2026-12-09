@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De sectione Harmonica Chordae
 :canonical_id: III.Cap. II
 :order: 3
 :folio: harmonices_mundi:0112
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_02-la:
 
-Caput II: De sectione Harmonica Chordae
-=======================================
+Caput II
+========
 
 .. rst-class:: latin-source
 

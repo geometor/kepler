@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: In Proportionibus motuum Planetariorum apparentium (ex Sole veluti spectantibus) expressa esse Loca Systematis, seu Claves Scalae Musicae, et genera cantus, Duri et Mollis
 :canonical_id: V.Cap. V
 :order: 5
 :folio: harmonices_mundi:0294
@@ -7,8 +8,8 @@
 
 .. _hm-cap_05-la:
 
-Caput V: In Proportionibus motuum Planetariorum apparentium (ex Sole veluti spectantibus) expressa esse Loca Systematis, seu Claves Scalae Musicae, et genera cantus, Duri et Mollis
-====================================================================================================================================================================================
+Caput V
+=======
 
 .. rst-class:: latin-source
 
@@ -126,8 +127,8 @@ Est igitur in coelo duplici via, & in duobus quasi generibus cantus, expressa sc
 .. container:: kepler-plate-pair
 
    .. picture:: 0297.g1.png
-      :alt: Archival 1619 woodcut comparing planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205, fol. 0297)
-      :caption: Editio princeps (Lincii 1619, Lib. V, p. 205, fol. 0297): Scalae harmonicae planetarum (*In motibus caelorum sic* et *Per sectiones Harmonicas sic*) cum chordarum numeris 2160–864.
+      :alt: Archival 1619 woodcut comparing planetary harmonic scales in cantus durus and cantus mollis with string lengths 2160–864 (Harmonices Mundi V.5, p. 205)
+      :caption: Editio princeps (Lincii 1619, Lib. V, p. 205): Scalae harmonicae planetarum (*In motibus caelorum sic* et *Per sectiones Harmonicas sic*) cum chordarum numeris 2160–864.
       :class: archival-plate
 
 Nam sicut in Musica se habet 2160 ad 1800. vel 6 ad 5. sic in illo systemate, quod coelum exprimit, se habent 1728 ad 1440, scilicet etiam ut 6 ad 5. & sic de caeteris plerisque

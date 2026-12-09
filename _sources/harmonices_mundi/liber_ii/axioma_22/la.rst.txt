@@ -12,6 +12,6 @@ Axioma XXII
 
 .. rst-class:: latin-source
 
-**XXII. AXIOMA.**
+.. enunciation::
 
-Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.
+   Cum duo plani non sunt majores tertio, non formant cum illo angulum solidum.

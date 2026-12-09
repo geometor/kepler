@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: III.Cap. II
+:subtitle: On the Harmonic Section of a String
 :order: 3
 :folio: harmonices_mundi:0112
 :folios: harmonices_mundi:0112, harmonices_mundi:0113, harmonices_mundi:0114, harmonices_mundi:0115, harmonices_mundi:0116, harmonices_mundi:0117, harmonices_mundi:0118
@@ -8,12 +9,8 @@
 .. _hm-liber-iii-cap_02-en:
 .. _hm-liber-iii-cap_02:
 
-Chapter II: On the Harmonic Section of a String
-===============================================
-
-**Chapter II.**
-
-*On the Harmonic Section of a String.*
+Chapter II
+==========
 
 Thus far we have taught the twofold origin of harmonic proportions: one directly from constructible and congruent figures, the other through the double proportion on which the identity of consonances rests. Yet since harmonic proportions are infinite, and to our understanding still rough, unpolished, obscure, and unnamed, scattered like raw stones and timber,
 we must proceed to polish them, give them names, and build from them the fairest edifice of the harmonic system, or musical scale—whose constitution is not arbitrary, as one might imagine, nor a mutable human invention, but a most noble and natural reason, so that God the Creator expressed it in tempering celestial motions.

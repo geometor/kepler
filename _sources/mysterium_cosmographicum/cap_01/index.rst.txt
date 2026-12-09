@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. I
+:subtitle: By What Reasons the Hypotheses of Copernicus Are Rendered Agreeable, and an Explanation of the Hypotheses of Copernicus
 :order: 2
 :folio: mysterium_cosmographicum:0018
 :folios: mysterium_cosmographicum:0018, mysterium_cosmographicum:0019, mysterium_cosmographicum:0020, mysterium_cosmographicum:0021, mysterium_cosmographicum:0022, mysterium_cosmographicum:0023, mysterium_cosmographicum:0024, mysterium_cosmographicum:0025, mysterium_cosmographicum:0026, mysterium_cosmographicum:0027
@@ -9,10 +10,8 @@
 .. _mc-cap_01-en:
 .. _mc-cap_01:
 
-Chapter I: By What Reasons the Hypotheses of Copernicus Are Rendered Agreeable, and an Explanation of the Hypotheses of Copernicus
-==================================================================================================================================
-
-*By what reasons the hypotheses of Copernicus are rendered agreeable; and an explanation of the hypotheses of Copernicus.*
+Chapter I
+=========
 
 Although it is pious, right at the beginning of this inquiry into Nature, to examine whether anything contrary to Sacred Scripture is being asserted, I nonetheless judge it untimely to raise that controversy here before I am challenged. This much I promise in general: I shall say nothing injurious to Sacred Scripture, and if :person:`Copernicus <copernicus>` should be convicted of any such thing alongside me, I shall hold it for naught. Such has always been my mind, ever since I first began to study Copernicus's books *On the Revolutions* (:cite:`De revolutionibus, 1543 <copernicus:1543>`).
 
@@ -71,9 +70,9 @@ To this belong the First and Second Plates.
 .. container:: kepler-plate-pair
 
    .. picture:: 0026.g1.png
-      :alt: Archival 1596 folding plate Tabella I showing Copernican heliocentric planetary orbs and prosthaphaeresis angles
-      :caption: Tabella I archival scan (Tübingen 1596, fol. 0026): Copernican heliocentric orbs & sidereal periods.
       :class: archival-plate
+      :alt: Archival 1596 folding plate Tabella I showing Copernican heliocentric planetary orbs and prosthaphaeresis angles
+      :caption: Tabella I archival scan (Tübingen 1596): Copernican heliocentric orbs & sidereal periods.
 
    .. picture:: 0026.g1.svg
       :alt: Calibrated interactive vectorization of Tabella I Copernican heliocentric orbs and tangent parallax cones
@@ -82,9 +81,9 @@ To this belong the First and Second Plates.
 .. container:: kepler-plate-pair
 
    .. picture:: 0027.g1.png
-      :alt: Archival 1596 folding plate Tabella II showing Ptolemaic geocentric epicycles and prosthaphaeresis arcs
-      :caption: Tabella II archival scan (Tübingen 1596, fol. 0027): Ptolemaic geocentric epicycles & prosthaphaereseon arcs.
       :class: archival-plate
+      :alt: Archival 1596 folding plate Tabella II showing Ptolemaic geocentric epicycles and prosthaphaeresis arcs
+      :caption: Tabella II archival scan (Tübingen 1596): Ptolemaic geocentric epicycles & prosthaphaereseon arcs.
 
    .. picture:: 0027.g1.svg
       :alt: Calibrated interactive vectorization of Tabella II Ptolemaic epicycles and nested prosthaphaeresis arcs

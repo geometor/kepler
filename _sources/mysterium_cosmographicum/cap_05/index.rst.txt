@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. V
+:subtitle: That the Cube Is the First of the Bodies, and Lies Between the Highest Planets
 :order: 6
 :folio: mysterium_cosmographicum:0038
 :folios: mysterium_cosmographicum:0038, mysterium_cosmographicum:0039
@@ -8,8 +9,8 @@
 .. _mc-cap_05-en:
 .. _mc-cap_05:
 
-Chapter V: That the Cube Is the First of the Bodies, and Lies Between the Highest Planets
-=========================================================================================
+Chapter V
+=========
 
 *That the cube is the first of the bodies, and between the highest planets.*
 

@@ -12,9 +12,9 @@ Propositio XXVI
 
 .. rst-class:: latin-source
 
-**XXVI. PROPOSITIO.**
+.. enunciation::
 
-Addi possunt congruentiis perfectissimis regularibus, duae etiam aliae congruentiae, stellarum duodecim planarum Pentagonicarum: & duae semisolidae, stellarum Octangulae, & Decangulae.
+   Addi possunt congruentiis perfectissimis regularibus, duae etiam aliae congruentiae, stellarum duodecim planarum Pentagonicarum: & duae semisolidae, stellarum Octangulae, & Decangulae.
 
 *Claudunt enim pentagonicae solidas figuras aculeatas undique:* [#f_p60_sstt]_ *quarum una fit duodecim angulorum quinquelinearium; altera viginti angulorum trilinearium: illa trinis angulis insistit, haec quinis simul; illa pulchrius super angulum erigitur; haec rectius sedet, incumbens in quinos. In his etsi forinsecus non apparet regulare planum, sed ejus loco Triangulum aequicrurum Pentagonicum; quina tamen hujusmodi semper in unum idemque planum competentia, occultum sub soliditate quinquangulum, veluti cor suum circumstant; faciuntque cum eo dictam* :term:`stellam pentagonicam <stella-quinquangula>`, *seu Germanico Idiomate, pedem Truttae, Theophrasto Paracelso signum sanitatis. Idea corporis quodammodo eadem est, quae sui Plani; Nam ut in hoc, sc. in stella quinquangula, binorum semper triangulorum latera in unam rectam competunt, quae parte sui interiore fit basis uni exteriori triangulo, latus vero intimo quinquangulo: sic in solido, semper quinorum solidorum angulorum Triangula singula aequicrura, competunt in unam planitiem, quorum quinque triangulorum seu stellae intima medulla & cor, quinquangulum, fit basis in una superstantis anguli solidi: vel in altera, substantium quinque solidorum. Est autem tanta cognatio figurarum harum, unius cum Dodecaëdro, alterius cum Icosaëdro: ut videantur hae, praesertim Dodecaëdron, trunca quodammodo & mutila, si cum illis aculeatis comparentur.*
 
@@ -25,8 +25,8 @@ Addi possunt congruentiis perfectissimis regularibus, duae etiam aliae congruent
 .. container:: kepler-plate-pair
 
    .. picture:: 0081.g2.png
-      :alt: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Duo corpora regularia stellata (Ss, Tt) et duae congruentiae semisolidae
-      :caption: Editio princeps (Lincii 1619, Lib. II, fol. 0081): Corpora stellata regularia ex duodecim stellis Pentagonicis (Ss, Tt) et congruentiae semisolidae ex stellis Octangula et Decangula (infra).
+      :alt: Editio princeps (Lincii 1619, Lib. II): Duo corpora regularia stellata (Ss, Tt) et duae congruentiae semisolidae
+      :caption: Editio princeps (Lincii 1619, Lib. II): Corpora stellata regularia ex duodecim stellis Pentagonicis (Ss, Tt) et congruentiae semisolidae ex stellis Octangula et Decangula (infra).
       :class: archival-plate
 
 | **TABULA AENEA IV (pars inferior sinistra): Ss, Tt**

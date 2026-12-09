@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus
 :canonical_id: V.Cap. IX
 :order: 9
 :folio: harmonices_mundi:0306
@@ -7,8 +8,8 @@
 
 .. _hm-cap_09-la:
 
-Caput IX: Ortus Eccentricitatum in Planetis singulis ex procuratione Harmoniarum inter eorum motus
-==================================================================================================
+Caput IX
+========
 
 .. rst-class:: latin-source
 
@@ -673,11 +674,11 @@ Hactenus igitur de Dei Creatoris opere nobis ἐπιπεφωνήσθω. Restat n
 
 .. [#f_0330_n4] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``Mereurio`` (wrong sort ``e`` for ``c`` in ``Mercurio``); preserved verbatim.
 
-.. [#f_0330_n5] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``80624`` as the arithmetic mean of ``63250`` and ``98000`` (exact mean ``80625``, as silently corrected on p. 240 / fol. ``0332``); preserved verbatim.
+.. [#f_0330_n5] *Nota diplomatica (1619, p. 238)*: The 1619 Linz table prints ``80624`` as the arithmetic mean of ``63250`` and ``98000`` (exact mean ``80625``, as silently corrected on p. 240 / ); preserved verbatim.
 
 .. [#f_0331_n1] *Nota diplomatica (1619, p. 239)*: The 1619 Linz table misplaces the decimal separator in Jupiter's own-dimension mean motion, printing ``72.271.`` instead of ``7227.1.`` (``7244.9 - 17.8 = 7227.1``); preserved verbatim.
 
-.. [#f_0332_n1] *Nota diplomatica (1619, p. 240)*: In Table 1, the 1619 Linz printer inadvertently transposed the planetary symbols of rows 3 and 4, printing ``T.`` beside Mars's data (``2467584. ... 1661. 1384``) and ``♂.`` beside Earth's data (``4635322. ... 1017. 983``); preserved verbatim.
+.. [#f_0332_n1] *Nota diplomatica (1619, p. 240)*: In Table 1, the 1619 Linz printer inadvertently transposed the planetary symbols of rows 3 and 4, printing ``T.`` beside Mars's data (``2467584.... 1661. 1384``) and ``♂.`` beside Earth's data (``4635322.... 1017. 983``); preserved verbatim.
 
 .. [#f_0332_n2] *Nota diplomatica (1619, p. 240)*: In Table 2 (``In Echino`` row), the 1619 Linz printer set ``☿. 726.`` instead of ``♀. 726.`` (Venus's aphelion, confirmed by the immediately following prose ``non plane ad ipsum summum Veneris, latera Echini``); preserved verbatim.
 

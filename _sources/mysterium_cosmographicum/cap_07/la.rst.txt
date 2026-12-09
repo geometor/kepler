@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De secundariorum ordine et proprietatibus
 :canonical_id: Cap. VII
 :order: 8
 :folio: mysterium_cosmographicum:0041
@@ -7,8 +8,8 @@
 
 .. _mc-cap_07-la:
 
-Caput VII: De secundariorum ordine et proprietatibus
-====================================================
+Caput VII
+=========
 
 .. rst-class:: latin-source
 

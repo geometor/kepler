@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De Diagrammate, hoc est chordarum seu vocum denotatione moderna, per lineas et literas Alphabeti et Notas: deque Systemate
 :canonical_id: III.Cap. IX
 :order: 10
 :folio: harmonices_mundi:0140
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_09-la:
 
-Caput IX: De Diagrammate, hoc est chordarum seu vocum denotatione moderna, per lineas et literas Alphabeti et Notas: deque Systemate
-====================================================================================================================================
+Caput IX
+========
 
 .. rst-class:: latin-source
 

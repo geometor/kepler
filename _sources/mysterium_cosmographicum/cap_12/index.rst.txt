@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Cap. XII
+:subtitle: The Division of the Zodiac, and Aspects
 :order: 13
 :folio: mysterium_cosmographicum:0048
 :folios: mysterium_cosmographicum:0048, mysterium_cosmographicum:0049, mysterium_cosmographicum:0050, mysterium_cosmographicum:0051, mysterium_cosmographicum:0052, mysterium_cosmographicum:0053
@@ -9,8 +10,8 @@
 .. _mc-cap_12-en:
 .. _mc-cap_12:
 
-Chapter XII: The Division of the Zodiac, and Aspects
-====================================================
+Chapter XII
+===========
 
 Many have taken the division of the Zodiac into twelve fixed signs for a human invention—such a one, indeed, as has no natural reality underlying it. For they suppose that these portions (*moria*) do not differ in natural powers or properties, but were adopted because of the fitness of the number for ratios. Although I do not wholly reject their view, nevertheless, lest anything be rashly discarded, I shall set forth from the same principles a cause for this division, to which it will not be unlikely that the Creator adapted those properties (if they possess any distinct ones).
 
@@ -23,9 +24,9 @@ Let there be proposed some string, and its sound *Gamma ut*. Then as many notes 
 .. container:: kepler-plate-pair
 
    .. picture:: 0050.g1.png
-      :alt: Archival 1596 musical monochord and zodiacal aspect diagram (p. 40)
-      :caption: Archival scan (Tübingen 1596, p. 40, fol. 0050): Musical consonances and string-division ratios.
       :class: archival-plate
+      :alt: Archival 1596 musical monochord and zodiacal aspect diagram (p. 40)
+      :caption: Archival scan (Tübingen 1596, p. 40): Musical consonances and string-division ratios.
 
 See now both the harmonies themselves and the proportions of the strings in numbers: where the lowest note signifies the pitch of the whole string; the highest, the pitch of the shorter part; the middle, the pitch of the longer part; the lowest number indicates into how many parts the string is to be divided; and the remaining numbers give the lengths of the parts.
 

@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De origine numerorum nobilium
 :canonical_id: Cap. X
 :order: 11
 :folio: mysterium_cosmographicum:0045
@@ -7,12 +8,10 @@
 
 .. _mc-cap_10-la:
 
-Caput X: De origine numerorum nobilium
-======================================
+Caput X
+=======
 
 .. rst-class:: latin-source
-
-*De origine numerorum nobilium.*
 
 Infinitum est singula persequi: neque sine fructu de his Astrologus amplius cogitet. Videamus modo Astronomorum Arithmeticam, sacrosque eorum numeros, 6. 12. 60. Igitur excepto quadrante & sextante, sc. 15. 10. omnes sexagenarii partes multiplices reperiuntur in his quinque corporibus. Vicissim exceptis angulis planis Octaedri & cubi, quorum uterque habet 24: Caetera omnia, quae numerantur, sunt pars multiplex sexagenarii: ut existimem vix ulli numero posse ne a :person:`Pythagora <pythagoras>` quidem ullam rem naturalem assignari, quae illi magis sit propria, quam hic numerus est dictis quinque corporibus.
 

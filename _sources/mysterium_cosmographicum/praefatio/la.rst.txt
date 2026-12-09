@@ -24,8 +24,8 @@ Cum igitur hac non succederet, alia via, mirum quam audaci, tentavi aditum. Inte
 .. container:: kepler-plate-pair
 
    .. picture:: 0014.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
-      :caption: Vectorisatio calibrata (0014.g1.svg): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7, fol. 0014).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7).
+      :caption: Vectorisatio calibrata Planetary sine-quadrant diagram ACBD with chord intersections E–K (p. 7).
 
 Rursum alio modo exploravi, utrum non in eodem quadrante distantia cuiuslibet Planetae sit residuum ex sinu, & motus eius sit residuum ex eius complementi sinu. Fingatur Quadratum A B, a Semidiametro totius Universi A C descriptum. Ex angulo igitur B Soli sive Centro Mundi A opposito, scribatur cum radio B C Quadrans CED. Deinde in vero mundi radio A C notentur Sol, Fixae & Mobilia pro ratione distantiarum: a quibus punctis excitentur rectae, usque ad obversum Soli Quadrantem porrectae. Quae igitur est proportio parallelorum, eandem virtutis moventis finxi penes singulos planetas. In Solis linea infinita permanet, quia A D tangitur non secatur a Quadrante. Infinita igitur vis motus in Sole, nempe nil nisi motus ipsissimo actu. In Mercurio infinita linea in K abscissa est. Quare eius motus iam est ad caeteros comparabilis. In fixis amissa est omnino linea, & compressa in merum punctum C. Nulla igitur ibi virtus ad motum. Hoc theorema fuit, quod calculo erat examinandum. Quod si quis probe ponderat, duo mihi defuisse vidi, primum, quod ignoravi sinum totum, sive magnitudinem illius propositi quadrantis: alterum, quod motuum vigores non fuerunt, aliter expressi quam in proportione unius ad alium: qui, inquam, haec probe ponderat, non immerito dubitabit, utrum aliquatenus hac difficili via pervenire potuerim necne. Et tamen continuo labore, atque infinita sinuum & arcuum reciprocatione tantum effeci, ut intelligerem, locum habere non posse hanc sententiam.
 
@@ -36,13 +36,13 @@ Et finis huius irriti conatus fuit idem, qui postremi & felicis initium. Nempe c
 .. container:: kepler-plate-pair
 
    .. picture:: 0016.g1.png
-      :alt: Schema magnarum Coniunctionum Saturni & Iovis (Tubingae 1596, p. 9, fol. 0016)
-      :caption: Editio princeps (Tubingae 1596, p. 9, fol. 0016): *Schema magnarum Coniunctionum Saturni & Iovis, earumque saltus per octena signa, atque transitus per omnes quatuor Zodiaci triplicitates.*
+      :alt: Schema magnarum Coniunctionum Saturni & Iovis (Tubingae 1596, p. 9)
+      :caption: Editio princeps (Tubingae 1596, p. 9): *Schema magnarum Coniunctionum Saturni & Iovis, earumque saltus per octena signa, atque transitus per omnes quatuor Zodiaci triplicitates.*
       :class: archival-plate
 
    .. picture:: 0016.g1.svg
-      :alt: Vectorisatio calibrata (.euclid-graphic): Schema magnarum Coniunctionum Saturni & Iovis (p. 9, fol. 0016)
-      :caption: Vectorisatio calibrata (0016.g1.svg): Quadraginta chordae coniunctionum magnarum et circulus interior enveloppatus (:g:`cCAUSTIC`).
+      :alt: Vectorisatio calibrata (.euclid-graphic): Schema magnarum Coniunctionum Saturni & Iovis (p. 9)
+      :caption: Vectorisatio calibrata Quadraginta chordae coniunctionum magnarum et circulus interior enveloppatus (:g:`cCAUSTIC`).
 
 demonstratur impossibile esse, ut plura sint aut excogitentur regularia corpora quam quinque. Res admiratione digna, cum nondum constaret mihi de singulorum corporum praerogativis in ordine, usum me minime arguta coniectura ex notis Planetarum distantiis deducta, adeo feliciter scopum tetigisse in ordine corporum, ut nihil in illis postea, cum exquisitis agerem rationibus, immutare potuerim. Ad rei memoriam ascribo tibi sententiam, ita uti incidit, & eo momento verbis conceptam. *Terra est Circulus mensor omnium: Illi circumscribe Dodecaedron: Circulus hoc comprehendens erit Mars. Marti circumscribe Tetraedron: Circulus hoc comprehendens erit Iupiter. Iovi circumscribe Cubum: Circulus hunc comprehendens erit Saturnus. Iam terrae inscribe Icosaedron: Illi inscriptus Circulus erit Venus. Veneri inscribe Octaedron: Illi inscriptus Circulus erit Mercurius.* Habes rationem numeri planetarum.
 

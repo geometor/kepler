@@ -1,5 +1,6 @@
 :type: la
 :layout: book
+:subtitle: De numero et ordine minimorum intervallorum unius Diapason
 :canonical_id: III.Cap. VIII
 :order: 9
 :folio: harmonices_mundi:0136
@@ -7,8 +8,8 @@
 
 .. _hm-liber-iii-cap_08-la:
 
-Caput VIII: De numero et ordine minimorum intervallorum unius Diapason
-======================================================================
+Caput VIII
+==========
 
 .. rst-class:: latin-source
 
@@ -25,8 +26,8 @@ Itaque fiunt in una octava in universum chordae tredecim, his numeris seu termin
 .. container:: kepler-plate-pair
 
    .. picture:: 0137.g1.png
-      :alt: Archival scan (Linz 1619, Lib. III, p. 47, fol. 0137): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
-      :caption: Editio princeps (Lincii 1619, Lib. III, p. 47, fol. 0137): Systema tredecim chordarum (1080–2160) cum intervallis minimis in notis usitatis.
+      :alt: Archival scan (Linz 1619, Lib. III, p. 47): Thirteen-pitch Just-Intonation octave scale (1080–2160) showing Semitonium, Limma, and Diesis intervals.
+      :caption: Editio princeps (Lincii 1619, Lib. III, p. 47): Systema tredecim chordarum (1080–2160) cum intervallis minimis in notis usitatis.
       :class: archival-plate
 
 .. list-table:: Systema tredecim chordarum (1080–2160)
