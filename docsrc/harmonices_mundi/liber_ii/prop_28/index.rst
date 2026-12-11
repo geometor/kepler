@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Prop. XXVIII
+:subtitle: The Thirteen Semiregular (Archimedean) Solids
 :order: 17
 :folio: harmonices_mundi:0085
 :folios: harmonices_mundi:0085, harmonices_mundi:0086, harmonices_mundi:0087, harmonices_mundi:0088, harmonices_mundi:0089

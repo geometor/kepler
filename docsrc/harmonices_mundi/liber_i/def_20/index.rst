@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XX
+:subtitle: Eighth Degree (Composition and Subtraction)
 :order: 21
 :folio: harmonices_mundi:0030
 :folios: harmonices_mundi:0030
-:excerpt: Kepler defines the eighth degree of knowledge: single compound lines formed by adding or subtracting paired elements, encompassing the decagon, pentagon, octagon, and dodecagon sides.
+:excerpt: Eighth degree of knowledge: single compound lines formed by adding or subtracting such paired lines—the decagon, pentagon, octagon, and dodecagon.
 
 .. _hm-liber-i-def_20-en:
 .. _hm-liber-i-def_20:

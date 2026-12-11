@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XVIII
+:subtitle: Only Three Plane Figures Fill a Plane by One Species
 :order: 6
 :folio: harmonices_mundi:0069
 :folios: harmonices_mundi:0069

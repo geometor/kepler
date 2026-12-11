@@ -169,7 +169,7 @@ def test_harmonices_structure_audit_and_dry_run_assembly() -> None:
     assert audit["missing_scans"] == []
     assert audit["missing_rst"] == []
     assert audit["missing_notes"] == []
-    assert audit["total_graphics"] == 26
+    assert audit["total_graphics"] == 48
     assert audit["missing_crops"] == []
     assert audit["missing_svgs"] == []
     assert audit["ok"] is True

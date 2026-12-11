@@ -28,3 +28,7 @@ Transcription & Provenance
 * **Latin Witness**: *Public-domain Neo-Latin text from Ioannis Keppleri Harmonices Mundi Liber V, Caput III* (:cite:`Linz: Tampach/Plancus, 1619, pp. 184–192 <kepler:1619:hm>`; :cite:`ed. Ch. Frisch, Vol. V, pp. 275–282 <frisch:1864:v5>`).
 * **English Track**: *Original GEOMETOR English translation covering the entirety of Chapter III (Axioms I–XIII, including Proposition VIII)* (:cite:`Linz: Tampach/Plancus, 1619, pp. 184–192 <kepler:1619:hm>`).
 * **Folio Scans**: Verified 300-DPI scans ``harmonices_mundi:0274``–``0276``, ``0278`` (folding copperplate ``ad pag. 186``), ``0279``–``0284`` (pp. 184–192).
+
+.. picture:: /_static/figures/fig09_kepler_triangle_and_third_law.svg
+   :alt: Kepler's Harmonic Third Law orbital ellipse and focal sector geometry
+   :caption: Calibrated editorial schematic: Elliptical orbit around center :g:`C_orb`, focal sectors, and the sesquialterate harmonic law :math:`T^2 = a^3`.

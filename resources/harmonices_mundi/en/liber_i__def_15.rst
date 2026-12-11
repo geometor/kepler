@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XV
+:subtitle: Fourth Degree (Medial / Mese)
 :order: 16
 :folio: harmonices_mundi:0028
 :folios: harmonices_mundi:0028
-:excerpt: Kepler defines the fourth degree of knowledge: medial lines (Mesae), mean proportionals between expressibles whose squares yield medial areas in inscribed octagons and dodecagons.
+:excerpt: Fourth degree of knowledge: medial lines (Mesae), mean proportionals between expressibles whose squares form medial areas.
 
 .. _hm-liber-i-def_15-en:
 .. _hm-liber-i-def_15:

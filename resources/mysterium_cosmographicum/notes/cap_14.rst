@@ -16,6 +16,10 @@ Editorial & Cosmographical Context
 * **Octahedral Square Variant for Mercury**: Kepler already flags ``577 vel 707`` for Mercury inside the Octahedron (the face-insphere :math:`1000/\sqrt{3} \approx 577` versus the equatorial-square incircle :math:`1000/\sqrt{2} \approx 707`), anticipating his full geometrical justification in Chapter XVII.
 * **1621 Author's Notes (*Notae Authoris*)**: In the second edition (:cite:`Frankfurt, 1621 <kepler:1621:mc2>`), Kepler notes that the small residual discrepancies between thin polyhedral spheres and :person:`Tycho Brahe's <brahe>` observations do not refute the five regular bodies, but correspond to the orbital eccentricities governed by harmonic consonances in *Harmonices Mundi* Book V (:cite:`1619 <kepler:1619:hm>`).
 
+.. picture:: /_static/figures/fig02_mysterium_nested_solids.svg
+   :alt: Concentric Heliocentric Planetary Orbs and Five Regular Solids in Mysterium Cosmographicum
+   :caption: Calibrated editorial schematic: Concentric planetary orbs from Saturn down to Mercury separated by the five regular solids.
+
 Transcription & Provenance
 --------------------------
 

@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prooemium
+:subtitle: On the Causes of Harmonic Proportions in Euclid Book X
 :order: 1
 :folio: harmonices_mundi:0020
 :folios: harmonices_mundi:0020, harmonices_mundi:0021, harmonices_mundi:0022, harmonices_mundi:0023, harmonices_mundi:0024
-:excerpt: Defending Euclid's Book X and Proclus against Petrus Ramus and Willebrord Snellius, Kepler explains why geometric knowability of regular polygons underlies all cosmic and musical harmony.
+:excerpt: Why the causes of harmonic proportions lie in regular constructible figures, defending Euclid's Book X and Proclus against Ramus.
 
 .. _unit-3-harmonices-liber-i-en:
 .. _hm-liber-i-prooemium-en:

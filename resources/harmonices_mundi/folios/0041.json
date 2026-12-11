@@ -1,0 +1,22 @@
+{
+  "folio": "0041",
+  "section": "liber_i_prop_36",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_36 (fol. 0041)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0041.g1.png",
+      "svg_file": "0041.g1.svg",
+      "bbox": [
+        1036,
+        564,
+        484,
+        476
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 23, fol. 0041): Inscribed regular octagon VQTOXRSP and octagram star VOSQXPTRV.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

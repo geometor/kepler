@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. XXXII
+:subtitle: Squares of Odd Primes Leave Their Base Class
 :order: 33
 :folio: harmonices_mundi:0039
 :folios: harmonices_mundi:0039
-:excerpt: Kepler proves that squares of odd primes (9, 25, 49) leave their base prime's class because dividing a partial arc into odd parts is strictly harder than dividing the whole circle.
+:excerpt: Squared prime figures leave their root prime's class because trisecting or quintisecting an arc exceeds inscribing it.
 
 .. _hm-liber-i-prop_32-en:
 .. _hm-liber-i-prop_32:

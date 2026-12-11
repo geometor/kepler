@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 620" width="604" height="620" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0044.g1" data-folio="0044" data-graphic="g1" role="img" aria-label="Harmonices Mundi I.39 (p. 26): Dodecagon BMHLCKGQDPFN and dodecagram star">
+  <style>
+    :root {
+      --geom-fg: #1c1917;
+      --geom-bg: transparent;
+      --geom-secondary: #57534e;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: rgba(180, 120, 40, 0.07);
+      --geom-accent: #9a6e1c;
+      --geom-assert: #15803d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #e6e2da;
+        --geom-bg: transparent;
+        --geom-secondary: #a8a29e;
+        --geom-point-stroke: #18181b;
+        --geom-poly-fill: rgba(232, 184, 90, 0.10);
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    .euclid-graphic {
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      background-color: var(--geom-bg);
+    }
+    .geom-line, .geom-circle, .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-dashed {
+      stroke: var(--geom-secondary);
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: none;
+      stroke: none;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.0;
+    }
+    .geom-label {
+      fill: var(--geom-fg);
+      stroke: none;
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon class="geom-polygon" points="302.00,42.00 168.00,77.91 69.91,176.00 34.00,310.00 69.91,444.00 168.00,542.09 302.00,578.00 436.00,542.09 534.09,444.00 570.00,310.00 534.09,176.00 436.00,77.91" fill="none" stroke="none" data-ref="&lt; B M H L C K G Q D P F N &gt;"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
+    <circle class="geom-circle" cx="302.00" cy="310.00" r="268.00" fill="none" data-ref="( A B )" data-aliases="( B M H L C K G Q D P F N )" stroke-width="1.80"/>
+    <path class="geom-line" d="M 302.00 42.00 L 235.00 59.95 L 168.00 77.91" fill="none" data-ref="/ B M /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 302.00 42.00 L 235.00 292.05 L 168.00 542.09" fill="none" data-ref="/ B K /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 168.00 77.91 L 118.95 126.95 L 69.91 176.00" fill="none" data-ref="/ M H /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 168.00 77.91 L 235.00 327.95 L 302.00 578.00" fill="none" data-ref="/ M G /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 69.91 176.00 L 51.95 243.00 L 34.00 310.00" fill="none" data-ref="/ H L /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 69.91 176.00 L 252.95 359.05 L 436.00 542.09" fill="none" data-ref="/ H Q /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 34.00 310.00 L 51.95 377.00 L 69.91 444.00" fill="none" data-ref="/ L C /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 34.00 310.00 L 284.05 377.00 L 534.09 444.00" fill="none" data-ref="/ L D /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 69.91 444.00 L 118.95 493.05 L 168.00 542.09" fill="none" data-ref="/ C K /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 69.91 444.00 L 319.95 377.00 L 570.00 310.00" fill="none" data-ref="/ C P /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 168.00 542.09 L 235.00 560.05 L 302.00 578.00" fill="none" data-ref="/ K G /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 168.00 542.09 L 351.05 359.05 L 534.09 176.00" fill="none" data-ref="/ K F /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 302.00 578.00 L 369.00 560.05 L 436.00 542.09" fill="none" data-ref="/ G Q /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 302.00 578.00 L 369.00 327.95 L 436.00 77.91" fill="none" data-ref="/ G N /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 436.00 542.09 L 485.05 493.05 L 534.09 444.00" fill="none" data-ref="/ Q D /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 436.00 542.09 L 369.00 292.05 L 302.00 42.00" fill="none" data-ref="/ Q B /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 534.09 444.00 L 552.05 377.00 L 570.00 310.00" fill="none" data-ref="/ D P /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 534.09 444.00 L 351.05 260.95 L 168.00 77.91" fill="none" data-ref="/ D M /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 570.00 310.00 L 552.05 243.00 L 534.09 176.00" fill="none" data-ref="/ P F /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 570.00 310.00 L 319.95 243.00 L 69.91 176.00" fill="none" data-ref="/ P H /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 534.09 176.00 L 485.05 126.95 L 436.00 77.91" fill="none" data-ref="/ F N /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 534.09 176.00 L 284.05 243.00 L 34.00 310.00" fill="none" data-ref="/ F L /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-line" d="M 436.00 77.91 L 369.00 59.95 L 302.00 42.00" fill="none" data-ref="/ N B /" stroke-width="1.85"/>
+    <path class="geom-line" d="M 436.00 77.91 L 252.95 260.95 L 69.91 444.00" fill="none" data-ref="/ N C /" stroke="var(--geom-accent, #d97706)" stroke-width="1.20" opacity="0.82"/>
+    <path class="geom-dashed" d="M 34.00 310.00 L 302.00 310.00 L 570.00 310.00" fill="none" data-ref="/ L P /" stroke="var(--geom-secondary, #57534e)" stroke-width="1.85" stroke-dasharray="5 4"/>
+    <path class="geom-dashed" d="M 302.00 42.00 L 302.00 310.00 L 302.00 578.00" fill="none" data-ref="/ B G /" stroke="var(--geom-secondary, #57534e)" stroke-width="1.85" stroke-dasharray="5 4"/>
+    <path class="geom-dashed" d="M 69.91 176.00 L 69.91 310.00 L 69.91 444.00" fill="none" data-ref="/ H C /" stroke="var(--geom-secondary, #57534e)" stroke-width="1.85" stroke-dasharray="5 4"/>
+    <path class="geom-dashed" d="M 69.91 176.00 L 319.95 243.00 L 570.00 310.00" fill="none" data-ref="/ H P /" stroke="var(--geom-secondary, #57534e)" stroke-width="1.85" stroke-dasharray="5 4"/>
+  </g>
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="302.00" cy="42.00" r="3.00" data-ref="B"/>
+    <circle class="geom-point" cx="168.00" cy="77.91" r="3.00" data-ref="M"/>
+    <circle class="geom-point" cx="69.91" cy="176.00" r="3.00" data-ref="H"/>
+    <circle class="geom-point" cx="34.00" cy="310.00" r="3.00" data-ref="L"/>
+    <circle class="geom-point" cx="69.91" cy="444.00" r="3.00" data-ref="C"/>
+    <circle class="geom-point" cx="168.00" cy="542.09" r="3.00" data-ref="K"/>
+    <circle class="geom-point" cx="302.00" cy="578.00" r="3.00" data-ref="G"/>
+    <circle class="geom-point" cx="436.00" cy="542.09" r="3.00" data-ref="Q"/>
+    <circle class="geom-point" cx="534.09" cy="444.00" r="3.00" data-ref="D"/>
+    <circle class="geom-point" cx="570.00" cy="310.00" r="3.00" data-ref="P"/>
+    <circle class="geom-point" cx="534.09" cy="176.00" r="3.00" data-ref="F"/>
+    <circle class="geom-point" cx="436.00" cy="77.91" r="3.00" data-ref="N"/>
+    <circle class="geom-point" cx="302.00" cy="310.00" r="3.00" data-ref="A"/>
+    <circle class="geom-point" cx="69.91" cy="310.00" r="3.00" data-ref="O"/>
+    <circle class="geom-point" cx="203.91" cy="211.91" r="3.00" data-ref="R"/>
+    <circle class="geom-point" cx="252.95" cy="225.05" r="3.00" data-ref="S"/>
+    <circle class="geom-point" cx="364.19" cy="274.09" r="3.00" data-ref="E"/>
+    <circle class="geom-point" cx="337.91" cy="372.19" r="3.00" data-ref="I"/>
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="302.96" y="26.03" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="B">B</text>
+    <text class="geom-label" x="160.51" y="63.77" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="M">M</text>
+    <text class="geom-label" x="56.06" y="167.99" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="H">H</text>
+    <text class="geom-label" x="18.01" y="310.55" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="L">L</text>
+    <text class="geom-label" x="56.55" y="452.81" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="C">C</text>
+    <text class="geom-label" x="160.94" y="556.45" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="K">K</text>
+    <text class="geom-label" x="302.90" y="593.97" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="G">G</text>
+    <text class="geom-label" x="444.44" y="555.69" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="Q">Q</text>
+    <text class="geom-label" x="547.96" y="451.99" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="D">D</text>
+    <text class="geom-label" x="585.99" y="310.49" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="P">P</text>
+    <text class="geom-label" x="548.37" y="168.78" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="F">F</text>
+    <text class="geom-label" x="444.90" y="64.61" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="N">N</text>
+    <text class="geom-label" x="312.00" y="300.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="A">A</text>
+    <text class="geom-label" x="82.91" y="322.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="O">O</text>
+    <text class="geom-label" x="191.91" y="201.91" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="R">R</text>
+    <text class="geom-label" x="240.95" y="235.05" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="S">S</text>
+    <text class="geom-label" x="349.19" y="281.09" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="E">E</text>
+    <text class="geom-label" x="349.91" y="382.19" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="I">I</text>
+  </g>
+</svg>

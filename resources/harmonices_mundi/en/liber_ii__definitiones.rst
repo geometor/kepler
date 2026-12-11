@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Def.
+:subtitle: Congruence of Plane and Solid Figures
 :order: 1
 :folio: harmonices_mundi:0065
 :folios: harmonices_mundi:0065, harmonices_mundi:0066, harmonices_mundi:0067, harmonices_mundi:0068

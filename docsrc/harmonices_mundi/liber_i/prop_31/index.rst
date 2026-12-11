@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. XXXI
+:subtitle: Products of Odd Primes Form Distinct Classes
 :order: 32
 :folio: harmonices_mundi:0038
 :folios: harmonices_mundi:0038
-:excerpt: Kepler proves that products of distinct odd primes (15, 21, 35) generate separate composite polygon classes whose inscriptions are necessarily improper.
+:excerpt: Composite figures whose sides multiply distinct odd primes belong to separate classes admitting only improper inscription.
 
 .. _hm-liber-i-prop_31-en:
 .. _hm-liber-i-prop_31:

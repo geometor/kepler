@@ -1,0 +1,22 @@
+{
+  "folio": "0044",
+  "section": "liber_i_prop_39",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_39 (fol. 0044)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0044.g1.png",
+      "svg_file": "0044.g1.svg",
+      "bbox": [
+        368,
+        596,
+        604,
+        620
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 26, fol. 0044): Regular dodecagon BMHLCKGQDPFN and dodecagram star BKFLDMGNCPHQB.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

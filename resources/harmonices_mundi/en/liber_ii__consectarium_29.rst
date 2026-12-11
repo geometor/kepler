@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Cons. XXIX
+:subtitle: The Twelve Congruent Regular Figures
 :order: 18
 :folio: harmonices_mundi:0089
 :folios: harmonices_mundi:0089, harmonices_mundi:0090

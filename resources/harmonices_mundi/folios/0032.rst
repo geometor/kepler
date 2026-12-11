@@ -11,9 +11,13 @@
 
 *Binominis & Apotome ; demonstratur ad eundem modum, ad quem* :ref:`33. decimi <euclid:x.33>` *est demonstrata, tantum ut pro duabus ῥηταῖς δυνάμει μόνον, adhibeantur ῥηταὶ μήκει, & ubi vox μέσον occurrit, ῥητὸν ponatur : & ultimo comparetur Definitio Binominis & Apotomes.*
 
-*Quod autem ex compositione & abstractione Binominis & Apotomes, duos requisitos Effectus praestantium, fiat rursum Effabilis ; sic patet. Cum enim summa quadratorum sit Effabilis, & rectangulum Effabile; compositarum igitur in unum, quadratum constabit ex utriusque quadrato, & duobus rectangulis communibus, ex duabus sc. partibus Effabilibus : quare & totum quadratum Effabile erit : igitur & linea composita, potens illud quadratum. Sit Binominis λμ eius quandum κο, sit & apotome λθ, eius quadrum θκ, & sint θκ, κο, iuncta simul Effabilia, sit & Rectangulum ex θλ, λμ, effabile, talium autem duo κμ, κξ complent quadratum totius θμ compositae, quod quadratum est θο.*
+*Quod autem ex compositione & abstractione Binominis & Apotomes, duos requisitos Effectus praestantium, fiat rursum Effabilis ; sic patet. Cum enim summa quadratorum sit Effabilis, & rectangulum Effabile; compositarum igitur in unum, quadratum constabit ex utriusque quadrato, & duobus rectangulis communibus, ex duabus sc. partibus Effabilibus : quare & totum quadratum Effabile erit : igitur & linea composita, potens illud quadratum. Sit Binominis λμ eius quandum* :g:`κο <0032.g1:< K O >>`, *sit & apotome λθ, eius quadrum* :g:`θκ <0032.g1:< T K >>`, *& sint* :g:`θκ <0032.g1:< T K >>`, :g:`κο <0032.g1:< K O >>`, *iuncta simul Effabilia, sit & Rectangulum ex θλ, λμ, effabile, talium autem duo* :g:`κμ <0032.g1:< K O >>`, :g:`κξ <0032.g1:< T K >>` *complent quadratum totius* :g:`θμ <0032.g1:/ T M />` *compositae, quod quadratum est* :g:`θο <0032.g1:< K O >>`.
 
-*De abstractione probatur in hunc modum. Si enim composita ex θλ, μλ, id est θμ, est effabilis, erit & dimidia θπ Effabilis, tanquam maius Nomen, & πλ Minus nomen, & altera dimidia πμ; aufer ab ea μσ aequalem ipsi θλ, erit & residua πσ Effabilis, & tota λσ, sc. dupla ipsius πσ. At πσ est residua post ablationem Apotomes μσ, a Binomine λμ. Residuum ergo fit Effabile.*
+.. picture:: 0032.g1.svg
+   :alt: Quadratum θο ex binomi θλ et apotome λμ divisum.
+   :caption: **Schema (XXIV. Prop., f. 14):** Quadratum compositum ex lineis quintae speciei (:g:`θλ <0032.g1:/ T L />`, :g:`λμ <0032.g1:/ L M />`).
+
+*De abstractione probatur in hunc modum. Si enim composita ex θλ, μλ, id est* :g:`θμ <0032.g1:/ T M />`, *est effabilis, erit & dimidia* :g:`θπ <0032.g1:/ T M />` *Effabilis, tanquam maius Nomen, &* :g:`πλ <0032.g1:/ T M />` *Minus nomen, & altera dimidia* :g:`πμ <0032.g1:/ T M />`; *aufer ab ea* :g:`μσ <0032.g1:/ T M />` *aequalem ipsi θλ, erit & residua πσ Effabilis, & tota λσ, sc. dupla ipsius πσ. At πσ est residua post ablationem Apotomes* :g:`μσ <0032.g1:/ T M />`, *a Binomine λμ. Residuum ergo fit Effabile*.
 
 .. unit-break:: harmonices_mundi/liber_i/def_25
 

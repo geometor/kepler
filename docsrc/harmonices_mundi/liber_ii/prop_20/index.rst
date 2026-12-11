@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XX
+:subtitle: Four Cases of Filling a Plane with Three Species
 :order: 8
 :folio: harmonices_mundi:0071
 :folios: harmonices_mundi:0071, harmonices_mundi:0072, harmonices_mundi:0079

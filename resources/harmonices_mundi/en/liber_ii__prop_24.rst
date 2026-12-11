@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XXIV
+:subtitle: Three Angles of Three Species with One Odd-Sided
 :order: 13
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073

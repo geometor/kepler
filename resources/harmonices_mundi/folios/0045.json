@@ -1,0 +1,22 @@
+{
+  "folio": "0045",
+  "section": "liber_i_prop_40",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_40 (fol. 0045)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0045.g1.png",
+      "svg_file": "0045.g1.svg",
+      "bbox": [
+        1000,
+        1400,
+        568,
+        568
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 27, fol. 0045): Regular 24-gon and 24-pointed star {24/11}.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

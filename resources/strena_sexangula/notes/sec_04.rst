@@ -29,4 +29,8 @@ Transcription & Provenance
 
 * **Latin Witness**: *Public-domain Neo-Latin text transcribed page-by-page from the 1611 Frankfurt first edition of Ioannis Kepleri S. Caes. Maiest. Mathematici Strena seu de Nive Sexangula* (:cite:`Frankfurt am Main: Tampach, 1611, pp. 12–24 <kepler:1611:strena>`; :cite:`ed. Ch. Frisch, Vol. VII <frisch:1868:v7>`).
 * **English Track**: *Original GEOMETOR direct first-person English translation from Johannes Kepler's Strena seu de Nive Sexangula* (:cite:`Frankfurt am Main: Tampach, 1611, pp. 12–24 <kepler:1611:strena>`).
-* **Folio Scans & Plates**: Verified 300-DPI scans ``strena_sexangula:0034``–``0046`` (pp. 12–24), including archival woodcut and calibrated vectorization ``0037.g1.png`` / ``0037.g1.svg`` (fol. ``0037``, p. 15). Modern explanatory diagram ``fig05_fibonacci_golden_phyllotaxis.svg`` lives in :doc:`summary`.
+* **Folio Scans & Plates**: Verified 300-DPI scans ``strena_sexangula:0034``–``0046`` (pp. 12–24), including archival woodcut and calibrated vectorization ``0037.g1.png`` / ``0037.g1.svg`` (fol. ``0037``, p. 15).
+
+.. picture:: /_static/figures/fig05_fibonacci_golden_phyllotaxis.svg
+   :alt: Pentamerous Blossom Pentagram and Self-Propagating Fibonacci Golden Spiral
+   :caption: Modern GEOMETOR diagram linking the regular pentagon, golden ratio, and Fibonacci phyllotaxis recurrence (``geometor.kepler.strena_packing``).

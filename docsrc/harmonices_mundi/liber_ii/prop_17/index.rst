@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XVII
+:subtitle: Odd-Sided Figures with Two Neighboring Species
 :order: 5
 :folio: harmonices_mundi:0069
 :folios: harmonices_mundi:0069

@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. XXI
+:subtitle: Closure of Length-Commensurable Pairs
 :order: 22
 :folio: harmonices_mundi:0030
 :folios: harmonices_mundi:0030, harmonices_mundi:0031
-:excerpt: Kepler proves via Euclid Book X that composing lines commensurable in length produces no new irrational species, keeping the eight-degree hierarchy minimal.
+:excerpt: Joining lines commensurable in length produces nothing outside the original degree of knowledge.
 
 .. _hm-liber-i-prop_21-en:
 .. _hm-liber-i-prop_21:

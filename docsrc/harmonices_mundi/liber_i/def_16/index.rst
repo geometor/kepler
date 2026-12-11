@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XVI
+:subtitle: Binary Paired Lines
 :order: 17
 :folio: harmonices_mundi:0028
 :folios: harmonices_mundi:0028, harmonices_mundi:0029
-:excerpt: Kepler introduces paired lines governed jointly by their sum of squares and common rectangle, setting up the fifth, sixth, and seventh degrees of Euclid Book X.
+:excerpt: Paired lines considered jointly through the sum of their squares and the rectangle contained beneath them.
 
 .. _hm-liber-i-def_16-en:
 .. _hm-liber-i-def_16:

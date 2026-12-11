@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -512,6 +513,30 @@ def assemble_edition(
                 invert_art_pngs=True,
                 prune_superseded_pngs=True,
             )
+
+        # Also sync cross-folio referenced SVGs (e.g., 0034.g1.svg on prop_28/prop_29)
+        ref_svgs = sorted(
+            {
+                m.group(1)
+                for txt_blob in (compiled_rst, en_res.read_text(encoding="utf-8") if en_res.is_file() else "")
+                for m in re.finditer(r"^\s*\.\.\s+picture::\s+(\d{4}\.g\d+\.svg)\s*$", txt_blob, re.M)
+            }
+        )
+        for svg_name in ref_svgs:
+            dst_svg = unit_dir / svg_name
+            src_svg = edition_res_dir / "folios" / svg_name
+            if not src_svg.is_file():
+                if svg_name not in gfx_report["missing_svg"]:
+                    gfx_report["missing_svg"].append(svg_name)
+                continue
+            if write and (
+                not dst_svg.is_file()
+                or dst_svg.read_bytes() != src_svg.read_bytes()
+            ):
+                dst_svg.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src_svg, dst_svg)
+                if svg_name not in gfx_report["copied"]:
+                    gfx_report["copied"].append(svg_name)
 
         units_report.append(
             {

@@ -26,22 +26,26 @@ What luxury of nature is this? How absurd? How useless? How little customary wit
       :alt: Archival 1596 folding plate Tabella IIII showing planetary orb thicknesses and eccentric shells (p. 49)
       :caption: Tabella IIII archival scan (Tübingen 1596, p. 49): Planetary orb thicknesses and polyhedral intervals.
 
+   .. picture:: 0059.g1.svg
+      :alt: Calibrated interactive vectorization of Tabella IIII planetary shells and Platonic gaps
+      :caption: Tabella IIII vectorization: Copernican shells A–G and polyhedral intervals R, S, T, V, X, Z.
+
 *TABLE IV. Showing the true amplitude of the celestial orbs and of the interstices, according to the numbers and teaching of Copernicus.*
 
 The outermost circle represents the Zodiac in the starry orb, described from the center of the universe or of the Great Orb, or even from the terrestrial globe, because the whole Great Orb is insensible in comparison with it.
 
-* **A**: The system of Saturn, concentric from ``G``, the center of the Great Orb.
-* **B**: The system of Jupiter. **C**: Of Mars.
-* **D**: The circle or path of the center of the terrestrial globe, concentric from center ``G``, with the Lunar spherelet painted in at two places. The two dotted circular lines denote the thickness of the Earth's orb with the Moon inserted.
-* **E**: Two little circles delineating the thickness of the system of Venus, within which the variety of all its motions is accomplished.
-* **F**: The space between two little circles, in which all the variety of the motions of the star Mercury is accomplished.
-* **G**: The center of all, and near it the Solar body itself.
+* :g:`A <0059.g1:A>`: The system of Saturn, concentric from :g:`G <0059.g1:G>`, the center of the Great Orb.
+* :g:`B <0059.g1:B>`: The system of Jupiter. :g:`C <0059.g1:C>`: Of Mars.
+* :g:`D <0059.g1:D>`: The circle or path of the center of the terrestrial globe, concentric from center :g:`G <0059.g1:G>`, with the Lunar spherelet painted in at two places. The two dotted circular lines denote the thickness of the Earth's orb with the Moon inserted.
+* :g:`E <0059.g1:E>`: Two little circles delineating the thickness of the system of Venus, within which the variety of all its motions is accomplished.
+* :g:`F <0059.g1:F>`: The space between two little circles, in which all the variety of the motions of the star Mercury is accomplished.
+* :g:`G <0059.g1:G>`: The center of all, and near it the Solar body itself.
 
-The circle passing through ``o`` and ``P`` (of which only two arcs appear here) is the eccentrepicycle of Saturn. The curved line through ♄, and through the perigee of the epicycle placed at the apogee ``o`` of the eccentric, and through the apogee of the same at the perigee ``P`` of the eccentric, is the eccentric path of the planet. It is not indeed a circle, yet it does not differ sensibly from a circular line. ``H I`` is the thickness enclosed by two concentric circles, which the eccentric path of Saturn claims for itself. The curved line, or quasi-circle passing through ``M``, and through the apogee of the epicycle at ``o``, and through the perigee of the same at ``P``, is the eccentric which :person:`Ptolemy <ptolemy>` calls the Equant. ``K L`` is the thickness intercepted between two dotted concentric circles, which the whole epicycle and that equant require. Yet the planet never ascends beyond ``H``, nor descends below ``I``.
+The circle passing through :g:`O <0059.g1:O>` and :g:`P <0059.g1:P>` (of which only two arcs appear here) is the eccentrepicycle of Saturn. The curved line through :g:`Q <0059.g1:Q>`, and through the perigee of the epicycle placed at the apogee :g:`O <0059.g1:O>` of the eccentric, and through the apogee of the same at the perigee :g:`P <0059.g1:P>` of the eccentric, is the eccentric path of the planet. It is not indeed a circle, yet it does not differ sensibly from a circular line. :g:`H I <0059.g1:H>` is the thickness enclosed by two concentric circles, which the eccentric path of Saturn claims for itself. The curved line, or quasi-circle passing through :g:`M <0059.g1:M>`, and through the apogee of the epicycle at :g:`O <0059.g1:O>`, and through the perigee of the same at :g:`P <0059.g1:P>`, is the eccentric which :person:`Ptolemy <ptolemy>` calls the Equant. :g:`K L <0059.g1:K>` is the thickness intercepted between two dotted concentric circles, which the whole epicycle and that equant require. Yet the planet never ascends beyond :g:`H <0059.g1:H>`, nor descends below :g:`I <0059.g1:I>`.
 
 Let the remaining spheres also be understood as divided by similar particular orbs, which however are omitted here lest a multitude of lines should obscure the matter rather than clarify it. Therefore in Jupiter and Mars their eccentric path and the two concentric circles containing it suffice; in the rest, the concentric ones alone are drawn.
 
-Intermediate spaces: ``R``, the place of the Cube; ``S``, of the Tetrahedron; ``T``, of the Dodecahedron; ``V``, of the Icosahedron; ``X``, of the Octahedron. ``Z`` is the space between Saturn and the fixed stars, resembling the infinite.
+Intermediate spaces: :g:`R <0059.g1:R>`, the place of the Cube; :g:`S <0059.g1:S>`, of the Tetrahedron; :g:`T <0059.g1:T>`, of the Dodecahedron; :g:`V <0059.g1:V>`, of the Icosahedron; :g:`X <0059.g1:X>`, of the Octahedron. :g:`Z <0059.g1:Z>` is the space between Saturn and the fixed stars, resembling the infinite.
 
 Now, since at the beginning I professed to give the causes of these spaces from the five bodies—why such great spaces were severally left between each pair of planets by the Best and Greatest Creator, namely because each figure produces its own interval—let us now see how happily this has been attempted, and let us debate this case before Astronomy as Judge, with Copernicus as interpreter. To the orbs themselves I leave only so much thickness as the ascent and descent of the planet requires; whether this suffices, however, you will see below in Chapter 22. Now if the figures are interposed, as I have said, the lowest surface of the upper orb ought to be equaled to the circumscribed sphere of the figure, and the highest surface of the lower orb to the inscribed sphere; and the figures are to be reckoned in that order which I confirmed above by arguments. Wherefore:
 

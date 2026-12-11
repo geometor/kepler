@@ -1,0 +1,22 @@
+{
+  "folio": "0040",
+  "section": "liber_i_prop_35",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_35 (fol. 0040)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0040.g1.png",
+      "svg_file": "0040.g1.svg",
+      "bbox": [
+        316,
+        1568,
+        388,
+        380
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 22, fol. 0040): Inscribed tetragon OQPR and semicircle OQP.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

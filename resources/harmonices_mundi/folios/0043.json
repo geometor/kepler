@@ -1,0 +1,22 @@
+{
+  "folio": "0043",
+  "section": "liber_i_prop_38",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_38 (fol. 0043)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0043.g1.png",
+      "svg_file": "0043.g1.svg",
+      "bbox": [
+        1068,
+        376,
+        448,
+        484
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 25, fol. 0043): Inscribed hexagon BHCGDF and equilateral triangle BCD.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

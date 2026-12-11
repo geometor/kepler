@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XXIII
+:subtitle: Two Angles of an Odd-Sided Figure with One of Another
 :order: 12
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073

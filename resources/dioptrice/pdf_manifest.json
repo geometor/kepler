@@ -1,0 +1,12 @@
+{
+  "edition": "dioptrice",
+  "source_pdf": "resources/pdfs/dioptrice_1611.pdf",
+  "total_pages": 126,
+  "dpi": 300,
+  "preserve_color": false,
+  "folio_png_count": 126,
+  "rendered_new_count": 126,
+  "extracted_text_pages": 122,
+  "extracted_graphics_count": 0,
+  "extracted_graphics": []
+}

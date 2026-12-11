@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Prop. XXV
+:subtitle: The Five Regular (Platonic) Solid Congruences
 :order: 14
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073, harmonices_mundi:0074, harmonices_mundi:0083, harmonices_mundi:0084, harmonices_mundi:0081

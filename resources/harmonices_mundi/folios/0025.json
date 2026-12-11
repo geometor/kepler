@@ -1,0 +1,58 @@
+{
+  "folio": "0025",
+  "section": "liber_i_def_02",
+  "title": "Harmonices Mundi \u2014 liber_i/def_02 (fol. 0025)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0025.g1.png",
+      "svg_file": "0025.g1.svg",
+      "bbox": [
+        740,
+        280,
+        796,
+        420
+      ],
+      "diagram_bbox": [
+        0,
+        26,
+        796,
+        394
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 7, fol. 0025): Regular pentagon ABCDE and augmented pentagram FGHIK.",
+      "publish_png": false,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "file": "0025.g2.png",
+      "svg_file": "0025.g2.svg",
+      "bbox": [
+        872,
+        948,
+        668,
+        256
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 7, fol. 0025): Semi-regular equilateral rhombi NMPO and GEKD.",
+      "publish_png": false,
+      "invert_png": true
+    },
+    {
+      "id": "g3",
+      "type": "diagram",
+      "file": "0025.g3.png",
+      "svg_file": "0025.g3.svg",
+      "bbox": [
+        1132,
+        2368,
+        428,
+        408
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 7, fol. 0025): Regular pentagon ABCDE resolved into elementary triangles DAE, DAC, CAB.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

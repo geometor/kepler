@@ -1,0 +1,22 @@
+{
+  "folio": "0055",
+  "section": "liber_i_prop_45",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_45 (fol. 0055)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0055.g1.png",
+      "svg_file": "0055.g1.svg",
+      "bbox": [
+        972,
+        332,
+        596,
+        344
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 37, fol. 0055): Semicircle construction contrasted with Jost B\u00fcrgi's coss.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

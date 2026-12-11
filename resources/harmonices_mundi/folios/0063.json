@@ -1,0 +1,22 @@
+{
+  "folio": "0063",
+  "section": "liber_i_prop_47",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_47 (fol. 0063)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0063.g1.png",
+      "svg_file": "0063.g1.svg",
+      "bbox": [
+        1064,
+        528,
+        468,
+        512
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 45, fol. 0063): Giordano Bruno's refuted nonagon from hexagon ABCDEF.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

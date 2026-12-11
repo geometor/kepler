@@ -9,16 +9,24 @@
 :kind: body
 :status: ok
 
-*Ut hic ABCDE est perfectum quinquangulum, estque figura prima, non desiderans aliam perfectam, ex qua, continuatione laterum; producatur.*
+.. picture:: 0025.g1.svg
+   :alt: Quinquangulum regulare ABCDE et stella quinquangula FGHIK.
+   :caption: **Schema (II. Def., f. 7):** Quinquangulum primum :g:`ABCDE <0025.g1:< A B C D E >>` et stella aucta :g:`FGHIK <0025.g1:< F G H I K >>`.
 
-*At FGHIK est stella quinquangula, & figura aucta, continuatis lateribus binis, non contiguis, verbi causa AB, & DC, ad concursum I.*
+*Ut hic* :g:`ABCDE <0025.g1:< A B C D E >>` *est perfectum quinquangulum, estque figura prima, non desiderans aliam perfectam, ex qua, continuatione laterum; producatur*.
+
+*At* :g:`FGHIK <0025.g1:< F G H I K >>` *est stella quinquangula, & figura aucta, continuatis lateribus binis, non contiguis, verbi causa AB, &* :g:`DC <0025.g1:/ D C />`, *ad concursum I*.
 
 .. unit-break:: harmonices_mundi/liber_i/def_03
 
 III. Definitio.
 ---------------
 
-Semiregulares sunt, quae angulos variantes, latera quatuor habent aequalia ; ut Rhombi *NMPO* ; *GEKD*.
+.. picture:: 0025.g2.svg
+   :alt: Rhombi semiregulares aequilateri NMPO et GEKD.
+   :caption: **Schema (III. Def., f. 7):** Rhombi aequilateri semiregulares :g:`NMPO <0025.g2:< N M P O >>` et :g:`GEKD <0025.g2:< G E K D >>`.
+
+Semiregulares sunt, quae angulos variantes, latera quatuor habent aequalia ; ut Rhombi :g:`NMPO <0025.g2:< N M P O >>` ; :g:`GEKD <0025.g2:< G E K D >>`.
 
 .. unit-break:: harmonices_mundi/liber_i/prop_04
 
@@ -34,6 +42,10 @@ Omnes figurae Regulares angulis suis omnibus simul eidem circulo possunt insiste
 V. Definitio.
 -------------
 
+.. picture:: 0025.g3.svg
+   :alt: Pentagonum ABCDE in triangula elementaria DAE, DAC, CAB resolutum.
+   :caption: **Schema (V. Def., f. 7):** Triangula elementaria :g:`DAE <0025.g3:< D A E >>`, :g:`DAC <0025.g3:< D A C >>`, :g:`CAB <0025.g3:< C A B >>` pentagoni.
+
 Describere Figuram, est proportionem linearum angulis subtensarum, ad anguli crura geometrico actu determinare ; ex determinatis, triangula figurae Elementaria construere, ex triangulis coassatis, figuram ipsam perficere.
 
-*Data enim proportione DA ad AE, ED, fiunt triangula DAE, DAC, CAB : ex quibus constat figura.*
+*Data enim proportione* :g:`DA <0025.g3:/ D A />` *ad* :g:`AE <0025.g3:/ E A />`, :g:`ED <0025.g3:/ D E />`, *fiunt triangula* :g:`DAE <0025.g3:< D A E >>`, :g:`DAC <0025.g3:< D A C >>`, :g:`CAB <0025.g3:< C A B >>` *: ex quibus constat figura*.

@@ -1,0 +1,37 @@
+{
+  "folio": "0046",
+  "section": "liber_i_prop_41",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_41 (fol. 0046)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0046.g1.png",
+      "svg_file": "0046.g1.svg",
+      "bbox": [
+        320,
+        304,
+        568,
+        560
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 28, fol. 0046): Regular decagon BCDEFGHIKL and decagram star BEHLDGKCFIB.",
+      "publish_png": false,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "file": "0046.g2.png",
+      "svg_file": "0046.g2.svg",
+      "bbox": [
+        316,
+        960,
+        596,
+        344
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 28, fol. 0046): Semicircle golden-section diagram PGX.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

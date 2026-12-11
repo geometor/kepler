@@ -1,15 +1,20 @@
 :layout: book
 :canonical_id: I.Prop. XL
+:subtitle: Regular Twenty-Four-Gon and Its Stars
 :order: 41
 :folio: harmonices_mundi:0045
 :folios: harmonices_mundi:0045
-:excerpt: Kepler shows that bisecting the dodecagon into the regular 24-gon and its stars yields trinomial radical areas outside Euclid Book X's twelve species.
+:excerpt: Halving the dodecagon into the twenty-four-gon carries its side and area outside Euclid Book X's twelve species.
 
 .. _hm-liber-i-prop_40-en:
 .. _hm-liber-i-prop_40:
 
 Proposition XL
 ==============
+
+.. picture:: 0045.g1.svg
+   :alt: Regular 24-gon and 24-pointed star {24/11}.
+   :caption: **Diagram (Prop. XL, p. 27):** Regular 24-gon and 24-pointed star.
 
 **The Regular Figure of twenty-four sides, and all those descending from it by continually doubling the number of sides, indeed possess Geometric inscriptions, yet the knowledge of their sides wanders farther off into degrees remoter than those previously laid down—as do also the sides of its stars, namely the chords subtending 5, 7, and 11 twenty-fourths.**
 

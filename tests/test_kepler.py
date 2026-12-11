@@ -17,9 +17,12 @@ from geometor.kepler import (
     classify_polygon_scibilitas,
     compute_fibonacci_phyllotaxis,
     compute_nested_planetary_radii,
+    construct_bruno_nonagon_model,
     construct_hexagonal_rosette,
     construct_kepler_right_triangle,
+    construct_maraldi_rhombus_model,
     construct_mysterium_planar_nesting,
+    construct_pentadecagon_difference_model,
     derive_platonic_sphere_ratios,
     enumerate_archimedean_planar_tilings,
     verify_heptagon_cubic_obstruction,
@@ -44,7 +47,7 @@ def _assert_zero_floats_in_model(model: Model) -> None:
 
 
 def test_version_and_cli() -> None:
-    assert __version__ == "0.3.5"
+    assert __version__ == "0.4.0"
     assert cli_main() == 0
 
 
@@ -135,6 +138,28 @@ def test_harmonices_polygon_scibilitas_and_heptagon() -> None:
     assert hept["matches_buergi_sextic"] is True
     assert hept["cubic_irreducible"] is True
     assert hept["buergi_irreducible"] is True
+
+
+def test_harmonices_book_i_and_strena_symbolic_models() -> None:
+    p15 = construct_pentadecagon_difference_model()
+    _assert_zero_floats_in_model(p15)
+    assert zero_test(
+        quadrance(p15.get_element_by_ID("C"), p15.get_element_by_ID("F"))
+        - 4 * sp.sin(sp.pi / 15) ** 2
+    )
+
+    bruno = construct_bruno_nonagon_model()
+    _assert_zero_floats_in_model(bruno)
+    assert zero_test(
+        quadrance(bruno.get_element_by_ID("A"), bruno.get_element_by_ID("O"))
+        - sp.Rational(3, 28) * quadrance(bruno.get_element_by_ID("A"), bruno.get_element_by_ID("D"))
+    )
+
+    maraldi = construct_maraldi_rhombus_model()
+    _assert_zero_floats_in_model(maraldi)
+    assert zero_test(
+        quadrance(maraldi.get_element_by_ID("N"), maraldi.get_element_by_ID("M")) - 3
+    )
 
 
 def test_harmonices_11_archimedean_tilings_and_star_congruence() -> None:
@@ -287,7 +312,7 @@ def test_archival_bitmaps_vectorizations_and_3d_studios() -> None:
     svg_plates = sorted(docsrc_dir.rglob("*.g*.svg"))
 
     assert len(png_plates) == 31, f"Expected 31 curated inverted art PNG plates, found {len(png_plates)}"
-    assert len(svg_plates) == 21, f"Expected 21 pure mathematical/3D vector SVGs, found {len(svg_plates)}"
+    assert len(svg_plates) == 47, f"Expected 47 pure mathematical/3D/page-local vector SVGs, found {len(svg_plates)}"
 
     for png_path in png_plates:
         header = png_path.read_bytes()[:8]
@@ -305,7 +330,7 @@ def test_archival_bitmaps_vectorizations_and_3d_studios() -> None:
             assert bg_med < 50, f"Expected inverted dark-theme plate: {png_path} border_median={bg_med}"
 
     res_crops = sorted((PROJECT_ROOT / "resources").glob("*/folios/*.g*.png"))
-    assert len(res_crops) == 45, f"Expected all 45 original crops preserved in resources/, found {len(res_crops)}"
+    assert len(res_crops) == 67, f"Expected all 67 archival crops preserved in resources/, found {len(res_crops)}"
 
     ns = "{http://www.w3.org/2000/svg}"
     canonical_layers = {"elements", "graphics", "highlights", "points", "labels"}

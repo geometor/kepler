@@ -1,0 +1,22 @@
+{
+  "folio": "0024",
+  "section": "liber_i_def_01",
+  "title": "Harmonices Mundi \u2014 liber_i/def_01 (fol. 0024)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0024.g1.png",
+      "svg_file": "0024.g1.svg",
+      "bbox": [
+        1348,
+        2036,
+        384,
+        380
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 6, fol. 0024): Regular square QPRO inscribed in circle.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

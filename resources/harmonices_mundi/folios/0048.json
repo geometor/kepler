@@ -1,0 +1,22 @@
+{
+  "folio": "0048",
+  "section": "liber_i_prop_43",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_43 (fol. 0048)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0048.g1.png",
+      "svg_file": "0048.g1.svg",
+      "bbox": [
+        288,
+        2272,
+        568,
+        560
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 30, fol. 0048): Decagon and decagram for polygonal area comparison.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

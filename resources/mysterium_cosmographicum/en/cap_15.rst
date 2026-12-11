@@ -36,22 +36,22 @@ Thus the centers of the dodecahedral planes and the angles of the icosahedron wo
 
 *TABLE V. Showing the positions of the centers of the eccentric spheres of the universe, according to the opinion of Copernicus and the numbers of the Prutenic Tables.* (*For the times of Ptolemy, about the year of Christ 140.* / *For the times of Copernicus, about the year of Christ 1525.*)
 
-At ``A`` is the Sun, the center of the Universe.
+At :g:`A <0062.g1:A_140>` is the Sun, the center of the Universe.
 
-The small circle at ``B`` is the circle of eccentricity of the Great Orb of the Earth. At its summit, or place farther from the Sun, stood the center of the eccentric Great Orb in Ptolemy's time, but in Copernicus's time at the nearer place.
-That is, the eccentricity of the Great Orb was there nearly greatest, here almost least. The former may be seen in the first or left diagram, the latter in the second or right diagram. In the first diagram ``A B`` is 4170, where the semidiameter of the Great Orb is 100000; hence the Earth's greatest distance from the Sun is 104170, and its least 95830. In the other diagram, that nearly least eccentricity is 32195.
+The small circle at :g:`B <0062.g1:B_140>` is the circle of eccentricity of the Great Orb of the Earth. At its summit, or place farther from the Sun, stood the center of the eccentric Great Orb in Ptolemy's time, but in Copernicus's time at the nearer place.
+That is, the eccentricity of the Great Orb was there nearly greatest, here almost least. The former may be seen in the first or left diagram, the latter in the second or right diagram. In the first diagram :g:`A B <0062.g1:B_140>` is 4170, where the semidiameter of the Great Orb is 100000; hence the Earth's greatest distance from the Sun is 104170, and its least 95830. In the other diagram, that nearly least eccentricity is 32195.
 
-``A C`` is the small circle of eccentricity of ♀. Its semidiameter (where the Great Orb's semidiameter is 100000) is 1040, and ``B C`` (in the right figure) is the eccentricity of the small circle's center from the Great Orb's center ``B``, 3120; but ``A C``, its eccentricity from the Sun ``A``, is 1262. Hence the greatest distance of Venus from ☉ is 74232, and the least 69628.
+:g:`A C <0062.g1:C_1525>` is the small circle of eccentricity of ♀. Its semidiameter (where the Great Orb's semidiameter is 100000) is 1040, and :g:`B C <0062.g1:C_1525>` (in the right figure) is the eccentricity of the small circle's center from the Great Orb's center :g:`B <0062.g1:B_1525>`, 3120; but :g:`A C <0062.g1:C_1525>`, its eccentricity from the Sun :g:`A <0062.g1:A_1525>`, is 1262. Hence the greatest distance of Venus from ☉ is 74232, and the least 69628.
 
-``D`` is the center of the small circle of eccentricity of ☿. Its semidiameter is :math:`2114\frac{1}{2}` of the same parts as above, and its eccentricity from the center of the Great Orb ``D B`` is :math:`7345\frac{1}{2}`, while ``D A``, its eccentricity from the Sun, is 10270. Hence Mercury's greatest distance from ☉ is found to be :math:`48114\frac{1}{2}`, and its least :math:`23345\frac{1}{2}`.
+:g:`D <0062.g1:D_1525>` is the center of the small circle of eccentricity of ☿. Its semidiameter is :math:`2114\frac{1}{2}` of the same parts as above, and its eccentricity from the center of the Great Orb :g:`D B <0062.g1:D_1525>` is :math:`7345\frac{1}{2}`, while :g:`D A <0062.g1:D_1525>`, its eccentricity from the Sun, is 10270. Hence Mercury's greatest distance from ☉ is found to be :math:`48114\frac{1}{2}`, and its least :math:`23345\frac{1}{2}`.
 
-``E`` is the center of the small circle of eccentricity of ♂. Its semidiameter is :math:`7602\frac{1}{2}`, and ``B E``, its eccentricity from the center of the Great Orb, is :math:`22807\frac{1}{2}`; but ``A E``, its eccentricity from the Sun, is 20342. Hence the greatest distance of ♂ from ☉ is 164780, and the least 139300.
+:g:`E <0062.g1:E_1525>` is the center of the small circle of eccentricity of ♂. Its semidiameter is :math:`7602\frac{1}{2}`, and :g:`B E <0062.g1:E_1525>`, its eccentricity from the center of the Great Orb, is :math:`22807\frac{1}{2}`; but :g:`A E <0062.g1:E_1525>`, its eccentricity from the Sun, is 20342. Hence the greatest distance of ♂ from ☉ is 164780, and the least 139300.
 
-``F`` is the center of the small circle of eccentricity of ♃. Its semidiameter is 12000, and ``B F`` its eccentricity from ``B`` is 36000, but ``A F`` from ☉ is 36656. Jupiter's greatest distance from ☉ is 549256, and its least 499944.
+:g:`F <0062.g1:F_1525>` is the center of the small circle of eccentricity of ♃. Its semidiameter is 12000, and :g:`B F <0062.g1:F_1525>` its eccentricity from :g:`B <0062.g1:B_1525>` is 36000, but :g:`A F <0062.g1:F_1525>` from ☉ is 36656. Jupiter's greatest distance from ☉ is 549256, and its least 499944.
 
-``G`` is the center of the small circle of eccentricity of ♄. Its semidiameter is 26075, ``B G`` is 78225, and ``A G`` its eccentricity from ☉ is 82290. Saturn's greatest distance from the Sun is 998740, and its least 834160.
+:g:`G <0062.g1:G_1525>` is the center of the small circle of eccentricity of ♄. Its semidiameter is 26075, :g:`B G <0062.g1:G_1525>` is 78225, and :g:`A G <0062.g1:G_1525>` its eccentricity from ☉ is 82290. Saturn's greatest distance from the Sun is 998740, and its least 834160.
 
-The straight line ``H B T`` is the equinoctial line with respect to the Earth, but ``I A S`` with respect to the Sun. Likewise the straight line ``N B β`` is the solstitial line with respect to the Earth, and ``M A γ`` with respect to the Sun.
+The straight line :g:`H B T <0062.g1:HBT_140>` is the equinoctial line with respect to the Earth, but :g:`I A S <0062.g1:IAS_140>` with respect to the Sun. Likewise the straight line :g:`N B β <0062.g1:NBb_140>` is the solstitial line with respect to the Earth, and :g:`M A γ <0062.g1:MAg_140>` with respect to the Sun.
 
 .. list-table::
    :header-rows: 1
@@ -62,34 +62,34 @@ The straight line ``H B T`` is the equinoctial line with respect to the Earth, b
      - Aphelion (ἀφήλιον) — Ptolemy's time
      - Aphelion — Copernicus's time
    * - ♄
-     - ``B G Y`` 23 ♏
+     - :g:`B G Y <0062.g1:/ B Y /_140>` 23 ♏
      - 27 42 ♐
-     - ``A G Z`` 23 40 ♏
+     - :g:`A G Z <0062.g1:/ A Z /_140>` 23 40 ♏
      - 28 3 ♐
    * - ♃
-     - ``B F Q`` 11 ♍
+     - :g:`B F Q <0062.g1:/ B Q /_140>` 11 ♍
      - 6 21 ♎
-     - ``A F R`` 17 31 ♍
+     - :g:`A F R <0062.g1:/ A R /_140>` 17 31 ♍
      - 11 30 ♎
    * - ♂
-     - ``B E O`` 25 30 ♋
+     - :g:`B E O <0062.g1:/ B O /_140>` 25 30 ♋
      - 27 ♌
-     - ``A E P`` 4 27 ♌
+     - :g:`A E P <0062.g1:/ A P /_140>` 4 27 ♌
      - 4 21 ♍
    * - ♀
-     - ``B C K`` 25 ♉
+     - :g:`B C K <0062.g1:/ B K /_140>` 25 ♉
      - 15 44 ♊
-     - ``A C δ`` 4 39 ♑
+     - :g:`A C δ <0062.g1:/ A δ /_140>` 4 39 ♑
      - 19 48 ♒
    * - ☿
-     - ``B D V`` 10 ♎
+     - :g:`B D V <0062.g1:/ B V /_140>` 10 ♎
      - 28 30 ♏
-     - ``A D X`` 29 42 ♎
+     - :g:`A D X <0062.g1:/ A X /_140>` 29 42 ♎
      - 13 40 ♐
    * - ☉ / Earth
-     - ``B A L`` 6 8 ♋
+     - :g:`B A L <0062.g1:/ B L /_140>` 6 8 ♋
      - 6 40 ♋
-     - ``A B α`` 6 8 ♐
+     - :g:`A B α <0062.g1:/ A alpha /_140>` 6 8 ♐
      - 6 40 ♑
 
 With the Author's own permission I share this table with you, Reader, and commend it to you as one that will not only profit you in the present matter, but also untie a most intricate knot before your eyes, and lead you, as it were by the hand, into the inner sanctuaries of the Prutenic Tables and of Copernicus. For from it is delightful to learn how the different apsides of the planets fall into different places of the zodiac—which in Venus yields a difference of more than a whole third of the circle, since her apogee is in ♉ and ♊, while her aphelion is in ♑ and ♒.

@@ -318,3 +318,66 @@ def construct_hexagonal_rosette(model: Model | None = None) -> Model:
         label="Six congruent unit circles kiss central unit circle S_center simultaneously.",
     )
     return model
+
+
+@proposition(
+    "Strena.Sec02.MaraldiRhombus",
+    kind="theorem",
+    title="Honeycomb Rhombic Face: Half-Diagonals 1 : sqrt(2) Yield Obtuse Maraldi Spread 8/9",
+    hide_guides=True,
+)
+def construct_maraldi_rhombus_model(model: Model | None = None) -> Model:
+    """Construct *Strena* Sec. II (fol. ``0028``): single face of the Rhombic Dodecahedron.
+
+    Using ``Model(..., auto_intersect=False)`` over ``Q(sqrt(2))``, constructs diamond
+    ``M-P-O-N`` with semi-axes ``sqrt(2)`` and ``1``, proves all four edge quadrances
+    equal ``3``, and proves the vertex spread ``line_spread(side1, side2) == 8/9``
+    (corresponding to the Maraldi obtuse angle ``arccos(-1/3) ~ 109 deg 28' 16''``).
+    """
+    from geometor.model import line_spread
+
+    if model is None:
+        model = Model(
+            "strena_sec02_maraldi_rhombus",
+            auto_intersect=False,
+            enable_logging=False,
+        )
+
+    s2 = sp.sqrt(2)
+    pt_c = model.set_point(sp.Integer(0), sp.Integer(0), classes=["given"], ID="C")
+    pt_n = model.set_point(-s2, sp.Integer(0), classes=["given"], ID="N")
+    pt_p = model.set_point(s2, sp.Integer(0), ID="P", by="Post.2")
+    pt_m = model.set_point(sp.Integer(0), sp.Integer(1), classes=["given"], ID="M")
+    pt_o = model.set_point(sp.Integer(0), sp.Integer(-1), ID="O", by="Post.2")
+
+    s_nm = model.construct_segment(pt_n, pt_m, classes=["rhombus"], ID="/ N M /", by="Post.1")
+    s_mp = model.construct_segment(pt_m, pt_p, classes=["rhombus"], ID="/ M P /", by="Post.1")
+    s_po = model.construct_segment(pt_p, pt_o, classes=["rhombus"], ID="/ P O /", by="Post.1")
+    s_on = model.construct_segment(pt_o, pt_n, classes=["rhombus"], ID="/ O N /", by="Post.1")
+    model.construct_segment(pt_n, pt_p, classes=["diagonal"], ID="/ N P /", by="Post.1")
+    model.construct_segment(pt_m, pt_o, classes=["diagonal"], ID="/ M O /", by="Post.1")
+
+    model.assert_equal(
+        (pt_n, pt_m),
+        (pt_m, pt_p),
+        (pt_p, pt_o),
+        (pt_o, pt_n),
+        by="I.47",
+        label="All four rhombus edges share exact quadrance Q = 1^2 + (sqrt(2))^2 = 3",
+    )
+    if not zero_test(quadrance(pt_n, pt_m) - sp.Integer(3)):
+        raise ProofAssertionError("Rhombus edge quadrance != 3")
+    if not zero_test(quadrance(pt_c, pt_p) - sp.Integer(2) * quadrance(pt_c, pt_m)):
+        raise ProofAssertionError("Long semi-diagonal quadrance != 2 * short semi-diagonal quadrance")
+    if not zero_test(line_spread(s_nm, s_mp) - sp.Rational(8, 9)):
+        raise ProofAssertionError("Maraldi rhombus corner spread != 8/9")
+
+    model.conclude(
+        s_nm,
+        s_mp,
+        s_po,
+        s_on,
+        kind="qed",
+        label="Face diagonal ratio sqrt(2):1 gives exact Maraldi corner spread s = 8/9 (cos = -1/3).",
+    )
+    return model

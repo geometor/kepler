@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XXI
+:subtitle: Plane Figures of Four or More Species Do Not Meet
 :order: 10
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073

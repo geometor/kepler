@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Appendix
+:subtitle: Comparison with Ptolemy's Harmonics and Robert Fludd
 :order: 11
 :folio: harmonices_mundi:0341
 :folios: harmonices_mundi:0341, harmonices_mundi:0342, harmonices_mundi:0343, harmonices_mundi:0344, harmonices_mundi:0345, harmonices_mundi:0346, harmonices_mundi:0347

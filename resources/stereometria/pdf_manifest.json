@@ -1,0 +1,17 @@
+{
+  "edition": "stereometria",
+  "source_pdf": "resources/pdfs/stereometria_1615.pdf",
+  "total_pages": 124,
+  "dpi": 300,
+  "preserve_color": false,
+  "folio_png_count": 124,
+  "rendered_new_count": 124,
+  "extracted_text_pages": 0,
+  "extracted_graphics_count": 4,
+  "extracted_graphics": [
+    "0002-img1.png",
+    "0004-img1.png",
+    "0005-img1.png",
+    "0006-img1.png"
+  ]
+}

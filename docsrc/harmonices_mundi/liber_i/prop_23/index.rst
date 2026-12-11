@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. XXIII
+:subtitle: Exclusion of Unqualified Incommensurables
 :order: 24
 :folio: harmonices_mundi:0031
 :folios: harmonices_mundi:0031
-:excerpt: Kepler proves via Euclid X.71 and X.108–109 that pairs of two medials or a medial with a rational cannot qualify as sixth-degree incommensurable pairs.
+:excerpt: Pairs consisting of two medials or a medial and an expressible cannot yield a sixth-degree incommensurable pair.
 
 .. _hm-liber-i-prop_23-en:
 .. _hm-liber-i-prop_23:

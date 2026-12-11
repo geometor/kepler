@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XIII
+:subtitle: Second Degree (Expressible in Length)
 :order: 14
 :folio: harmonices_mundi:0027
 :folios: harmonices_mundi:0027
-:excerpt: Kepler defines the second degree of knowledge: magnitudes expressible in length as rational multiples of the diameter, uniquely exemplified among polygon sides by the regular hexagon.
+:excerpt: Second degree of knowledge: lines commensurable in length with the diameter, uniquely exemplified by the regular hexagon.
 
 .. _hm-liber-i-def_13-en:
 .. _hm-liber-i-def_13:

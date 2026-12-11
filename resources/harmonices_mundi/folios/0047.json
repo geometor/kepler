@@ -1,0 +1,22 @@
+{
+  "folio": "0047",
+  "section": "liber_i_prop_42",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_42 (fol. 0047)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0047.g1.png",
+      "svg_file": "0047.g1.svg",
+      "bbox": [
+        1084,
+        1712,
+        512,
+        528
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 29, fol. 0047): Pentagon BDFHK, star BFKDHB, and decagonal chords.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

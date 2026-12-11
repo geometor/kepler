@@ -519,3 +519,130 @@ def verify_kepler_third_law() -> dict[str, sp.Expr | bool]:
         "max_observational_rel_error": max_rel_discrepancy,
         "all_planets_within_one_percent": bool(max_rel_discrepancy < sp.Rational(1, 100)),
     }
+
+
+@proposition(
+    "Harmonices.I.44.Pentadecagon",
+    kind="theorem",
+    title="Regular Pentadecagon Side CF from Inscribed Triangle BCD and Pentagon BIFHK",
+    hide_guides=True,
+)
+def construct_pentadecagon_difference_model(model: Model | None = None) -> Model:
+    """Construct *Harmonices Mundi* I.44 (fol. ``0049``): exact 15-gon chord CF = arc(1/3) - arc(2/5).
+
+    Uses ``Model(..., auto_intersect=False)`` over exact SymPy radical expressions
+    with zero floating-point values, proving that subtracting one-third of the circle
+    (``120°``, triangle ``BCD``) from two-fifths (``144°``, pentagon ``BIFHK``) yields
+    the exact 15-gon arc ``CF = 24°`` (quadratic-golden compound radical).
+    """
+    if model is None:
+        model = Model(
+            "harmonices_i_44_pentadecagon",
+            auto_intersect=False,
+            enable_logging=False,
+        )
+
+    pt_a = model.set_point(sp.Integer(0), sp.Integer(0), classes=["given"], ID="A")
+    pt_b = model.set_point(sp.Integer(0), sp.Integer(1), classes=["given"], ID="B")
+    model.construct_circle(pt_a, pt_b, classes=["given"], ID="( A B )", by="Post.3")
+
+    # Equilateral triangle BCD: B=(0,1), C=(-sqrt(3)/2, -1/2), D=(sqrt(3)/2, -1/2)
+    hx = sp.sqrt(3) / sp.Integer(2)
+    pt_c = model.set_point(-hx, -sp.Rational(1, 2), ID="C", by="IV.2")
+    pt_d = model.set_point(hx, -sp.Rational(1, 2), ID="D", by="IV.2")
+    model.construct_segment(pt_b, pt_c, classes=["triangle"], ID="/ B C /", by="Post.1")
+    model.construct_segment(pt_c, pt_d, classes=["triangle"], ID="/ C D /", by="Post.1")
+    model.construct_segment(pt_d, pt_b, classes=["triangle"], ID="/ D B /", by="Post.1")
+
+    # Pentagon vertex F at 234 deg (3*360/5 = 216 from 90 -> 144 deg clockwise/CCW arc from B)
+    ang_f = sp.rad(sp.Integer(234))
+    pt_f = model.set_point(
+        sp.simplify(sp.cos(ang_f)),
+        sp.simplify(sp.sin(ang_f)),
+        ID="F",
+        by="IV.11",
+    )
+    model.construct_segment(pt_b, pt_f, classes=["pentagon"], ID="/ B F /", by="Post.1")
+    model.construct_segment(pt_c, pt_f, classes=["assert"], ID="/ C F /", by="IV.16")
+
+    # Demonstrate: Q(C, F) matches exact chord^2(24 deg) = 4*sin^2(12 deg)
+    expected_q_cf = sp.Integer(4) * sp.sin(sp.pi / sp.Integer(15)) ** 2
+    if not zero_test(quadrance(pt_c, pt_f) - expected_q_cf):
+        raise ProofAssertionError("Pentadecagon chord CF quadrance mismatch")
+
+    model.conclude(
+        pt_c,
+        pt_f,
+        kind="qed",
+        label="Pentadecagon chord CF = chord(144° - 120°) equals exact 24° side.",
+    )
+    return model
+
+
+@proposition(
+    "Harmonices.I.47.BrunoNonagon",
+    kind="theorem",
+    title="Refutation of Giordano Bruno's Nonagon via Quadratic Chord Quadrance AO^2 = (3/28) d^2",
+    hide_guides=True,
+)
+def construct_bruno_nonagon_model(model: Model | None = None) -> Model:
+    """Construct *Harmonices Mundi* I.47 (fol. ``0063``): Giordano Bruno's hexagon-rectangle.
+
+    Over ``Q(sqrt(3), sqrt(7))`` with ``auto_intersect=False``, verifies Kepler's exact
+    quadrance proof that ``Q(L, H) = (7/16) Q(A, D)`` and ``Q(A, O) = (3/28) Q(A, D)``,
+    proving Bruno's arc is ``arcsin(sqrt(3/7))`` (~40.89 deg), not the cubic 40 deg nonagon.
+    """
+    if model is None:
+        model = Model(
+            "harmonices_i_47_bruno_nonagon",
+            auto_intersect=False,
+            enable_logging=False,
+        )
+
+    hx = sp.sqrt(3) / sp.Integer(2)
+    pt_l = model.set_point(sp.Integer(0), sp.Integer(0), classes=["given"], ID="L")
+    pt_a = model.set_point(sp.Integer(0), sp.Integer(1), classes=["given"], ID="A")
+    pt_d = model.set_point(sp.Integer(0), sp.Integer(-1), ID="D", by="Post.2")
+    model.construct_circle(pt_l, pt_a, classes=["given"], ID="( A B C D E F )", by="Post.3")
+
+    # Hexagon vertices B, C, E, F and circumscribing rectangle GHKI
+    pt_b = model.set_point(hx, sp.Rational(1, 2), ID="B", by="IV.15")
+    pt_c = model.set_point(hx, -sp.Rational(1, 2), ID="C", by="IV.15")
+    pt_e = model.set_point(-hx, -sp.Rational(1, 2), ID="E", by="IV.15")
+    pt_f = model.set_point(-hx, sp.Rational(1, 2), ID="F", by="IV.15")
+
+    pt_g = model.set_point(-hx, sp.Integer(1), ID="G", by="I.31")
+    pt_h = model.set_point(hx, sp.Integer(1), ID="H", by="I.31")
+    pt_k = model.set_point(hx, sp.Integer(-1), ID="K", by="I.31")
+    pt_i = model.set_point(-hx, sp.Integer(-1), ID="I", by="I.31")
+
+    for p1, p2 in ((pt_g, pt_h), (pt_h, pt_k), (pt_k, pt_i), (pt_i, pt_g)):
+        model.construct_segment(p1, p2, classes=["rectangle"], by="Post.1")
+
+    diag_ih = model.construct_line(pt_i, pt_h, classes=["diagonal"], ID="/ I H /", by="Post.1")
+    s7 = sp.sqrt(7)
+    pt_n = model.set_point(sp.sqrt(3) / s7, sp.Integer(2) / s7, ID="N", by="I.12")
+    pt_m = model.set_point(-sp.sqrt(3) / s7, -sp.Integer(2) / s7, ID="M", by="I.12")
+    pt_o = model.set_point(sp.Rational(2, 7) * sp.sqrt(3), sp.Rational(4, 7), ID="O", by="I.12")
+    perp_ao = model.construct_segment(pt_a, pt_o, classes=["assert"], ID="/ A O /", by="I.12")
+
+    q_diam = quadrance(pt_a, pt_d)
+    if not zero_test(quadrance(pt_l, pt_h) - sp.Rational(7, 16) * q_diam):
+        raise ProofAssertionError("Bruno diagonal LH quadrance != 7/16 * d^2")
+    if not zero_test(quadrance(pt_a, pt_o) - sp.Rational(3, 28) * q_diam):
+        raise ProofAssertionError("Bruno perpendicular AO quadrance != 3/28 * d^2")
+    if not zero_test(line_spread(diag_ih, perp_ao) - sp.Integer(1)):
+        raise ProofAssertionError("AO is not perpendicular to diagonal IH")
+
+    model.conclude(
+        pt_o,
+        pt_n,
+        pt_m,
+        pt_b,
+        pt_c,
+        pt_e,
+        pt_f,
+        kind="qed",
+        label="AO^2 = (3/28) d^2 proves Bruno's nonagon chord belongs to quadratic species, refuting 40°.",
+    )
+    return model

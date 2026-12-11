@@ -1,0 +1,22 @@
+{
+  "folio": "0042",
+  "section": "liber_i_prop_37",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_37 (fol. 0042)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0042.g1.png",
+      "svg_file": "0042.g1.svg",
+      "bbox": [
+        304,
+        1192,
+        492,
+        476
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 24, fol. 0042): Octagon and bisection foundation for the regular 16-gon.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,4 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 440" width="480" height="440" class="euclid-graphic" data-graphic-id="0014.g1" data-folio="0014" data-graphic="g1" role="img" aria-label="Quadrant Planetary Distance Hypothesis A-B-C-D-E-F-G-H-I-K">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 440" width="480" height="440" class="geometor-svg euclid-graphic" data-graphic-id="0014.g1" data-folio="0014" data-graphic="g1" role="img" aria-label="Quadrant Planetary Distance Hypothesis A-B-C-D-E-F-G-H-I-K">
+  <style>
+    .geometor-svg {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-secondary: #64748b;
+      --geom-point-stroke: #ffffff;
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+    }
+    .geom-label {
+      fill: var(--geom-fg, #18181b);
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+    .geom-glyph {
+      font-family: "DejaVu Sans", "Noto Sans Symbols", "Fira Sans", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+    }
+    .geom-line, .geom-circle, .geom-arc { stroke: var(--geom-fg, #18181b); }
+    .geom-dashed { stroke: var(--geom-secondary, #64748b); stroke-dasharray: 5 4; }
+    .geom-point { fill: var(--geom-fg, #18181b); stroke: var(--geom-point-stroke, #ffffff); stroke-width: 1.5; }
+    .geom-polygon { fill: var(--geom-accent, #c88a1e); fill-opacity: 0.08; stroke: none; }
+  </style>
   <defs>
     <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
@@ -13,7 +39,11 @@
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
     </marker>
   </defs>
-  <g id="elements">
+  <g data-layer="graphics" id="graphics">
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
     <path class="geom-line" d="M 90.00 62.00 L 250.00 62.00 L 410.00 62.00" fill="none" data-ref="/ A D /" stroke-width="1.8"/>
     <path class="geom-line" d="M 410.00 62.00 L 410.00 222.00 L 410.00 382.00" fill="none" data-ref="/ D B /" stroke-width="1.8"/>
     <path class="geom-line" d="M 410.00 382.00 L 250.00 382.00 L 90.00 382.00" fill="none" data-ref="/ B C /" stroke-width="1.8"/>
@@ -26,11 +56,7 @@
     <path class="geom-line" d="M 90.00 215.60 L 113.33 215.60 L 136.67 215.60" fill="none" data-ref="/ F_axis F /" stroke-width="1.35"/>
     <path class="geom-line" d="M 90.00 270.00 L 100.12 270.00 L 110.24 270.00" fill="none" data-ref="/ E_axis E /" stroke-width="1.35"/>
   </g>
-  <g id="graphics">
-  </g>
-  <g id="highlights" style="pointer-events: none;">
-  </g>
-  <g id="points">
+  <g data-layer="points" id="points">
     <circle class="geom-point" cx="300.82" cy="81.20" r="3.00" data-ref="K"/>
     <circle class="geom-point" cx="258.01" cy="100.40" r="3.00" data-ref="I"/>
     <circle class="geom-point" cx="222.34" cy="122.80" r="3.00" data-ref="H"/>
@@ -42,24 +68,24 @@
     <circle class="geom-point" cx="410.00" cy="382.00" r="3.20" data-ref="B"/>
     <circle class="geom-point" cx="90.00" cy="382.00" r="3.20" data-ref="C"/>
   </g>
-  <g id="labels">
-    <text class="geom-label" x="314.82" y="89.20" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="K">K</text>
-    <text class="geom-label" x="72.00" y="81.20" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="K">☿</text>
-    <text class="geom-label" x="272.01" y="108.40" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="I">I</text>
-    <text class="geom-label" x="72.00" y="100.40" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="I">♀</text>
-    <text class="geom-label" x="236.34" y="130.80" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="H">H</text>
-    <text class="geom-label" x="72.00" y="122.80" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="H">⊕</text>
-    <text class="geom-label" x="201.93" y="159.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="G">G</text>
-    <text class="geom-label" x="72.00" y="151.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="G">♂</text>
-    <text class="geom-label" x="150.67" y="223.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="F">F</text>
-    <text class="geom-label" x="72.00" y="215.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="F">♃</text>
-    <text class="geom-label" x="124.24" y="278.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="E">E</text>
-    <text class="geom-label" x="72.00" y="270.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="E">♄</text>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="314.82" y="89.20" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="K">K</text>
+    <text class="geom-label geom-glyph" x="72.00" y="81.20" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="K">☿</text>
+    <text class="geom-label" x="272.01" y="108.40" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="I">I</text>
+    <text class="geom-label geom-glyph" x="72.00" y="100.40" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="I">♀</text>
+    <text class="geom-label" x="236.34" y="130.80" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="H">H</text>
+    <text class="geom-label geom-glyph" x="72.00" y="122.80" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="H">⊕</text>
+    <text class="geom-label" x="201.93" y="159.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="G">G</text>
+    <text class="geom-label geom-glyph" x="72.00" y="151.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="G">♂</text>
+    <text class="geom-label" x="150.67" y="223.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="F">F</text>
+    <text class="geom-label geom-glyph" x="72.00" y="215.60" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="F">♃</text>
+    <text class="geom-label" x="124.24" y="278.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="E">E</text>
+    <text class="geom-label geom-glyph" x="72.00" y="270.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px;" data-ref="E">♄</text>
     <text class="geom-label" x="240.00" y="24.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;">Praefatio (p. 7) — Trigonometric Quadrant Distance Hypothesis</text>
-    <text class="geom-label" x="74.00" y="50.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="A">A ☉</text>
-    <text class="geom-label" x="426.00" y="62.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="D">D</text>
-    <text class="geom-label" x="426.00" y="382.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="B">B</text>
-    <text class="geom-label" x="74.00" y="382.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px; font-style: italic;" data-ref="C">C</text>
-    <text class="geom-label" x="126.00" y="364.00" text-anchor="middle" dominant-baseline="central" style="font-size: 12.5px; font-style: italic;" data-ref="C">Fixae</text>
+    <text class="geom-label" x="74.00" y="50.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="A">A <tspan class="geom-glyph">☉</tspan></text>
+    <text class="geom-label" x="426.00" y="62.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="D">D</text>
+    <text class="geom-label" x="426.00" y="382.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="B">B</text>
+    <text class="geom-label" x="74.00" y="382.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;" data-ref="C">C</text>
+    <text class="geom-label" x="126.00" y="364.00" text-anchor="middle" dominant-baseline="central" style="font-size: 12.5px;" data-ref="C">Fixae</text>
   </g>
 </svg>

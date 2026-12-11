@@ -1,0 +1,22 @@
+{
+  "folio": "0049",
+  "section": "liber_i_prop_44",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_44 (fol. 0049)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0049.g1.png",
+      "svg_file": "0049.g1.svg",
+      "bbox": [
+        1044,
+        1812,
+        516,
+        508
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 31, fol. 0049): Euclid IV.16 15-gon from equilateral triangle BCD and pentagon BIFHK.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

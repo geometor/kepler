@@ -1,9 +1,10 @@
 :layout: book
+:canonical_id: Book IV
 :order: 4
 :title: Book IV: Metaphysical, Psychological & Astrological Harmonies
-:excerpt: Book IV of The Harmony of the World: Essence of sensible and intellectual harmony, faculties of the World Soul, and geometric derivation of efficacious celestial aspects from polygon congruences.
+:tracks: English: index | Latin (1619): la | Summary: summary
+:excerpt: The mental essence of sensible and intellectual harmony, the harmonic faculties of the Soul, and the geometric causes of efficacious celestial configurations.
 :card_image: harmonices_mundi/liber_iv/cap_05/0239.g1.svg
-:canonical_id: Book IV
 
 .. _harmonices-mundi-liber-iv:
 .. _hm-liber-iv:

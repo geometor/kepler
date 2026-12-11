@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XXVI
+:subtitle: Divine Proportion (Extreme and Mean Section)
 :order: 27
 :folio: harmonices_mundi:0033
 :folios: harmonices_mundi:0033, harmonices_mundi:0034
-:excerpt: Kepler introduces Euclid's extreme and mean ratio—the Divine Proportion—and ranks its unique self-reproducing cut alongside the noblest degrees of geometric knowledge.
+:excerpt: The Divine Proportion (extreme and mean section), where the whole is to the greater segment as the greater to the lesser.
 
 .. _hm-liber-i-def_26-en:
 .. _hm-liber-i-def_26:

@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XIV
+:subtitle: Third Degree (Expressible in Power Only)
 :order: 15
 :folio: harmonices_mundi:0028
 :folios: harmonices_mundi:0028
-:excerpt: Kepler defines the third degree of knowledge: lines expressible in power only, whose squares stand in rational ratio to the diameter's square, such as the square and triangle sides.
+:excerpt: Third degree of knowledge: lines commensurable in square only, such as the sides of the inscribed square and equilateral triangle.
 
 .. _hm-liber-i-def_14-en:
 .. _hm-liber-i-def_14:

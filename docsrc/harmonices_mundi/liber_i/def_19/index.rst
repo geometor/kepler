@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XIX
+:subtitle: Seventh Degree of Knowledge
 :order: 20
 :folio: harmonices_mundi:0030
 :folios: harmonices_mundi:0030
-:excerpt: Kepler defines the seventh degree of knowledge: coupled lines whose sum of squares and common rectangle are both medial, completing the four foundational quadratic pairings.
+:excerpt: Seventh degree of knowledge: coupled lines whose sum of squares and common rectangle are both medial.
 
 .. _hm-liber-i-def_19-en:
 .. _hm-liber-i-def_19:

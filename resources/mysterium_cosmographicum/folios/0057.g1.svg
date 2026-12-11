@@ -1,4 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" width="460" height="420" class="euclid-graphic" data-graphic-id="0057.g1" data-folio="0057" data-graphic="g1" role="img" aria-label="Chapter XIII Tetrahedron Altitude and Sphere Ratio Construction N-G-O-I-H-M">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" width="460" height="420" class="geometor-svg euclid-graphic" data-graphic-id="0057.g1" data-folio="0057" data-graphic="g1" role="img" aria-label="Chapter XIII Tetrahedron Altitude and Sphere Ratio Construction N-G-O-I-H-M">
+  <style>
+    .geometor-svg {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-secondary: #64748b;
+      --geom-point-stroke: #ffffff;
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+    }
+    .geom-label {
+      fill: var(--geom-fg, #18181b);
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+    .geom-glyph {
+      font-family: "DejaVu Sans", "Noto Sans Symbols", "Fira Sans", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+    }
+    .geom-line, .geom-circle, .geom-arc { stroke: var(--geom-fg, #18181b); }
+    .geom-dashed { stroke: var(--geom-secondary, #64748b); stroke-dasharray: 5 4; }
+    .geom-point { fill: var(--geom-fg, #18181b); stroke: var(--geom-point-stroke, #ffffff); stroke-width: 1.5; }
+    .geom-polygon { fill: var(--geom-accent, #c88a1e); fill-opacity: 0.08; stroke: none; }
+  </style>
   <defs>
     <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
@@ -13,7 +39,14 @@
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
     </marker>
   </defs>
-  <g id="elements">
+  <g data-layer="graphics" id="graphics">
+    <circle class="geom-dashed" cx="230.00" cy="195.00" r="135.00" fill="none" data-ref="( O N )" opacity="0.45"/>
+    <circle class="geom-dashed" cx="230.00" cy="195.00" r="45.00" fill="none" data-ref="( O I )" stroke="#10b981" opacity="0.65"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon class="geom-polygon" points="230.00,195.00 230.00,240.00 352.00,258.00" data-ref="&lt; O I H &gt;"/>
+  </g>
+  <g data-layer="elements" id="elements">
     <path class="geom-line" d="M 230.00 60.00 L 174.00 139.00 L 118.00 218.00" fill="none" data-ref="/ N G /" stroke-width="1.8"/>
     <path class="geom-line" d="M 230.00 60.00 L 291.00 159.00 L 352.00 258.00" fill="none" data-ref="/ N H /" stroke-width="2.0"/>
     <path class="geom-line" d="M 230.00 60.00 L 203.00 176.00 L 176.00 292.00" fill="none" data-ref="/ N K /" stroke-width="1.8"/>
@@ -26,14 +59,7 @@
     <path class="geom-line" d="M 230.00 240.00 L 291.00 249.00 L 352.00 258.00" fill="none" data-ref="/ H I /" stroke-width="1.6"/>
     <path class="geom-dashed" d="M 230.00 195.00 L 291.00 226.50 L 352.00 258.00" fill="none" data-ref="/ O H /" stroke="var(--geom-accent, #d97706)" stroke-width="1.4"/>
   </g>
-  <g id="graphics">
-    <circle class="geom-dashed" cx="230.00" cy="195.00" r="135.00" fill="none" data-ref="( O N )" opacity="0.45"/>
-    <circle class="geom-dashed" cx="230.00" cy="195.00" r="45.00" fill="none" data-ref="( O I )" stroke="#10b981" opacity="0.65"/>
-  </g>
-  <g id="highlights" style="pointer-events: none;">
-    <polygon class="geom-polygon" points="230.00,195.00 230.00,240.00 352.00,258.00" data-ref="&lt; O I H &gt;"/>
-  </g>
-  <g id="points">
+  <g data-layer="points" id="points">
     <circle class="geom-point" cx="230.00" cy="60.00" r="3.50" data-ref="N"/>
     <circle class="geom-point" cx="230.00" cy="195.00" r="3.50" data-ref="O"/>
     <circle class="geom-point" cx="230.00" cy="240.00" r="3.50" data-ref="I"/>
@@ -41,14 +67,14 @@
     <circle class="geom-point" cx="118.00" cy="218.00" r="3.50" data-ref="G"/>
     <circle class="geom-point" cx="352.00" cy="258.00" r="3.50" data-ref="H"/>
   </g>
-  <g id="labels">
-    <text class="geom-label" x="230.00" y="24.00" text-anchor="middle" dominant-baseline="central" style="font-size: 11.6px;">Chapter XIII (p. 47) — Tetrahedron: OI = ⅓ NO = ¼ NI = ⅙ NM</text>
-    <text class="geom-label" x="230.00" y="46.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px; font-style: italic;" data-ref="N">N</text>
-    <text class="geom-label" x="246.00" y="187.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px; font-style: italic;" data-ref="O">O</text>
-    <text class="geom-label" x="216.00" y="252.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px; font-style: italic;" data-ref="I">I</text>
-    <text class="geom-label" x="230.00" y="346.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px; font-style: italic;" data-ref="M">M</text>
-    <text class="geom-label" x="103.00" y="214.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px; font-style: italic;" data-ref="G">G</text>
-    <text class="geom-label" x="367.00" y="262.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px; font-style: italic;" data-ref="H">H</text>
-    <text class="geom-label" x="230.00" y="392.00" text-anchor="middle" dominant-baseline="central" style="font-size: 11.5px;">r / R = 1 : 3  (333 : 1000)   ·   a / R = 2√6 / 3 ≈ 1.633</text>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="230.00" y="24.00" text-anchor="middle" dominant-baseline="central" style="font-size: 11.6px;">Chapter XIII (p. 47) — Tetrahedron: OI = <tspan class="geom-glyph">⅓</tspan> NO = ¼ NI = <tspan class="geom-glyph">⅙</tspan> NM</text>
+    <text class="geom-label" x="230.00" y="46.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px;" data-ref="N">N</text>
+    <text class="geom-label" x="246.00" y="187.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px;" data-ref="O">O</text>
+    <text class="geom-label" x="216.00" y="252.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px;" data-ref="I">I</text>
+    <text class="geom-label" x="230.00" y="346.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px;" data-ref="M">M</text>
+    <text class="geom-label" x="103.00" y="214.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px;" data-ref="G">G</text>
+    <text class="geom-label" x="367.00" y="262.00" text-anchor="middle" dominant-baseline="central" style="font-size: 14.0px;" data-ref="H">H</text>
+    <text class="geom-label" x="230.00" y="392.00" text-anchor="middle" dominant-baseline="central" style="font-size: 11.5px;">r / R = 1 : 3  (333 : 1000)   ·   a / R = 2<tspan class="geom-glyph">√</tspan>6 / 3 ≈ 1.633</text>
   </g>
 </svg>

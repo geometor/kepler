@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Cons. XXX
+:subtitle: Distinction Between Knowability and Congruence
 :order: 19
 :folio: harmonices_mundi:0090
 :folios: harmonices_mundi:0090

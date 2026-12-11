@@ -11,18 +11,22 @@
 
 *alterius bigae, & Elasson, ablata a Mizone sua, relinquat Elassona alterius.*
 
-*Quod aream Octogoni attinet, illa constat ex octo talibus trigonis, qualis est LQT. Sed constat Rectangulum QTRS ex talibus quatuor; est ergo semissis Areae: & est Meson, ut paulo antea probatum; ergo etiam duplum ejus, scilicet Area Octogoni, Meson est, per* :ref:`porisma Prop. 24. decimi Euclidis <euclid:x.24>`. *Hinc Clavius Geom: Pract. libro VIII. Prop. 31. demonstrat, aream ejus esse medium proportionale inter aream Tetragoni inscripti & aream circumscripti Tetragoni, quae sunt ad invicem, ut 1. ad 2. quae determinatio quantitatis certae, infert eandem qualitatem Mesi.*
+*Quod aream Octogoni attinet, illa constat ex octo talibus trigonis, qualis est* :g:`LQT <0041.g1:/ L Q />`. *Sed constat Rectangulum* :g:`QTRS <0041.g1:/ Q S />` *ex talibus quatuor; est ergo semissis Areae: & est Meson, ut paulo antea probatum; ergo etiam duplum ejus, scilicet Area Octogoni, Meson est, per* :ref:`porisma Prop. 24. decimi Euclidis <euclid:x.24>`. *Hinc Clavius Geom: Pract. libro VIII. Prop. 31. demonstrat, aream ejus esse medium proportionale inter aream Tetragoni inscripti & aream circumscripti Tetragoni, quae sunt ad invicem, ut 1. ad 2. quae determinatio quantitatis certae, infert eandem qualitatem Mesi.*
 
 .. unit-break:: harmonices_mundi/liber_i/prop_37
 
 XXXVII. Propositio.
 -------------------
 
+.. picture:: 0042.g1.svg
+   :alt: Schema octogoni et bisectionis pro hekkaedecagono (f. 24).
+   :caption: **Schema (XXXVII. Prop., f. 24):** Fundatio hekkaedecagoni per bisectionem arcus octogonici.
+
 Hekkaedecagoni latus habet Geometricam descriptionem ex angulis, sed lateris scientia longius evagatur, in gradus ignobiliores omnibus praemissis: multoque magis ejus stellarum latera, seu subtensae tribus, quinque, septem, sedecimis.
 
 *Quia bis octo sunt sedecim, ideo per latus Octogoni, figura haec ex iisdem fundamentis describitur, quibus antea Octogonus per latus Tetragoni.*
 
-*Esto QO latus non jam Tetragoni, sed Octogoni & QT, TO latera jam sedecanguli, & QP latus stellae Octangulae esto: id fuit prius Mizon: ergo & LM ejus dimidia erat Mizon. Quare rectangulum sub ST Effabili & LM Mizone, est speciei plane novae, cujus inter gradus superius explicatos, ut nobiliores, nulla fit mentio. Tale vero novum, ablatum ab eo, quod sub LT, TS, Effabilibus longitudine continetur, relinquit iterum remotiorem aliquam speciem, rectangulum scilicet sub MT, TS aequale quadrato TQ, lateris Hekkaedecagoni. Multo magis id verum de pluriangulis hujus Classis: ut 32. 64. 128. angulorum etc:*
+*Esto* :g:`QO <0042.g1:/ O Q />` *latus non jam Tetragoni, sed Octogoni &* :g:`QT <0042.g1:/ Q T />`, *TO latera jam sedecanguli, &* :g:`QP <0042.g1:/ Q P />` *latus stellae Octangulae esto: id fuit prius Mizon: ergo & LM ejus dimidia erat Mizon. Quare rectangulum sub* :g:`ST <0042.g1:/ T S />` *Effabili & LM Mizone, est speciei plane novae, cujus inter gradus superius explicatos, ut nobiliores, nulla fit mentio. Tale vero novum, ablatum ab eo, quod sub LT*, :g:`TS <0042.g1:/ T S />`, *Effabilibus longitudine continetur, relinquit iterum remotiorem aliquam speciem, rectangulum scilicet sub MT*, :g:`TS <0042.g1:/ T S />` *aequale quadrato* :g:`TQ <0042.g1:/ Q T />`, *lateris Hekkaedecagoni. Multo magis id verum de pluriangulis hujus Classis: ut 32. 64. 128. angulorum etc*:
 
 Cum sic habeat cum latere uno, seu subtensa uni sedecimae, jam illius potentia ablata a potentia diametri, relinquit subtensam, septem sedecimis, est igitur illa gradus remotioris.
 

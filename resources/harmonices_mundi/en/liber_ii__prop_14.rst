@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XIV
+:subtitle: At Least Three Plane Angles Meet in Planar Congruence
 :order: 2
 :folio: harmonices_mundi:0068
 :folios: harmonices_mundi:0068

@@ -16,25 +16,29 @@
       :alt: Tabella IIII (Tubingae 1596, ad cap. 14, p. 49): Vera amplitudo orbium coelestium et interstitiorum
       :caption: Editio princeps (Tubingae 1596, ad cap. 14, p. 49): Tabella IIII — Vera amplitudo orbium coelestium et interstitiorum secundum numeros & sententiam Copernici.
 
+   .. picture:: 0059.g1.svg
+      :alt: Vectorisatio calibrata (.euclid-graphic): Tabella IIII (Tubingae 1596, p. 49)
+      :caption: Vectorisatio calibrata: Vera amplitudo orbium A–G et spacia intermedia R, S, T, V, X, Z.
+
 Extremus circulus Zodiacum refert in Orbe stellato, descriptus ex centro Mundi vel Orbis magni, vel etiam ex globo Terreno, quia totus Orbis Magnus ad eum insensibilis est.
 
-* **A**: Saturni systema, concentricum ex ``G`` centro orbis magni.
-* **B**: Systema Iovis. **C**: Martis.
-* **D**: Circulus sive via centri globi terreni concentrica ex centro ``G``, cum sphaerula Lunari duobus locis appicta. Duae caecae lineae circulares orbis terrae cum inserta Luna crassitiem denotant.
-* **E**: Duo circelli delineantes crassitiem systematis Venerii, intra quam omnis eius motuum varietas perficitur.
-* **F**: Spacium inter duos circellos, in quo omnis motuum stellae Mercurii varietas perficitur.
-* **G**: Centrum omnium, & prope ipsum corpus Solare.
+* :g:`A <0059.g1:A>`: Saturni systema, concentricum ex :g:`G <0059.g1:G>` centro orbis magni.
+* :g:`B <0059.g1:B>`: Systema Iovis. :g:`C <0059.g1:C>`: Martis.
+* :g:`D <0059.g1:D>`: Circulus sive via centri globi terreni concentrica ex centro :g:`G <0059.g1:G>`, cum sphaerula Lunari duobus locis appicta. Duae caecae lineae circulares orbis terrae cum inserta Luna crassitiem denotant.
+* :g:`E <0059.g1:E>`: Duo circelli delineantes crassitiem systematis Venerii, intra quam omnis eius motuum varietas perficitur.
+* :g:`F <0059.g1:F>`: Spacium inter duos circellos, in quo omnis motuum stellae Mercurii varietas perficitur.
+* :g:`G <0059.g1:G>`: Centrum omnium, & prope ipsum corpus Solare.
 
-Circulus per ``O`` & ``P`` transiens (cuius hic tantum duo arcus comparent) eccentrepicyclus Saturni est. Linea curva per ``Q``, atque per perigaeum epicycli in ``O`` apogaeo eccentrici positi, & per apogaeum eiusdem in ``P`` perigaeo eccentrici, est via planetae eccentrica. Circulus quidem non est, sed tamen a circulari linea sensibiliter non differt.
+Circulus per :g:`O <0059.g1:O>` & :g:`P <0059.g1:P>` transiens (cuius hic tantum duo arcus comparent) eccentrepicyclus Saturni est. Linea curva per :g:`Q <0059.g1:Q>`, atque per perigaeum epicycli in :g:`O <0059.g1:O>` apogaeo eccentrici positi, & per apogaeum eiusdem in :g:`P <0059.g1:P>` perigaeo eccentrici, est via planetae eccentrica. Circulus quidem non est, sed tamen a circulari linea sensibiliter non differt.
 
-``H I`` crassities duobus circulis concentricis inclusa, quam via Saturni eccentrica sibi vindicat.
+:g:`H I <0059.g1:H>` crassities duobus circulis concentricis inclusa, quam via Saturni eccentrica sibi vindicat.
 
-Linea curva, vel quasi circulus per ``M``, & per apogaeum epicycli in ``O``, atque per perigaeum eiusdem in ``P`` transiens, eccentricus est, quem :person:`Ptolemaeus <ptolemy>` Aequantem vocat.
+Linea curva, vel quasi circulus per :g:`M <0059.g1:M>`, & per apogaeum epicycli in :g:`O <0059.g1:O>`, atque per perigaeum eiusdem in :g:`P <0059.g1:P>` transiens, eccentricus est, quem :person:`Ptolemaeus <ptolemy>` Aequantem vocat.
 
-``K L`` crassities duobus caecis circulis concentricis intercepta, quam totus epicyclus, & aequans ille requirunt.
+:g:`K L <0059.g1:K>` crassities duobus caecis circulis concentricis intercepta, quam totus epicyclus, & aequans ille requirunt.
 
-Planeta vero ultra ``H`` nunquam ascendit, nec infra ``I`` descendit.
+Planeta vero ultra :g:`H <0059.g1:H>` nunquam ascendit, nec infra :g:`I <0059.g1:I>` descendit.
 
 Similibus particularibus orbibus caeterae Sphaerae etiam distinctae intelligantur, qui tamen, ne multitudo linearum negocium potius obscuraret, quam declararet, hic omittuntur. Ideo in Iove & Marte via eorum eccentrica, duoque eam continentes circuli concentrici, in caeteris soli concentrici descripti sufficiunt.
 
-Spacia intermedia: ``R`` locus Cubi. ``S`` Tetraedri. ``T`` Dodecaedri. ``V`` Icosaedri. ``X`` Octaedri. ``Z`` est spacium inter Saturnum & fixas, infinito simile.
+Spacia intermedia: :g:`R <0059.g1:R>` locus Cubi. :g:`S <0059.g1:S>` Tetraedri. :g:`T <0059.g1:T>` Dodecaedri. :g:`V <0059.g1:V>` Icosaedri. :g:`X <0059.g1:X>` Octaedri. :g:`Z <0059.g1:Z>` est spacium inter Saturnum & fixas, infinito simile.

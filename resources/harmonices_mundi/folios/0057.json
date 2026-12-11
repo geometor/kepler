@@ -1,0 +1,37 @@
+{
+  "folio": "0057",
+  "section": "liber_i_prop_45",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_45 (fol. 0057)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0057.g1.png",
+      "svg_file": "0057.g1.svg",
+      "bbox": [
+        1088,
+        916,
+        448,
+        452
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 39, fol. 0057): Albrecht D\u00fcrer's approximate heptagon chord AC = AB.",
+      "publish_png": false,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "file": "0057.g2.png",
+      "svg_file": "0057.g2.svg",
+      "bbox": [
+        1084,
+        2276,
+        472,
+        500
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 39, fol. 0057): Refuted mechanical hendecagon construction GH.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

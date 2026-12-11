@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XVII
+:subtitle: Fifth Degree of Knowledge
 :order: 18
 :folio: harmonices_mundi:0029
 :folios: harmonices_mundi:0029
-:excerpt: Kepler defines the fifth degree of knowledge: coupled lines whose sum of squares and common rectangle are both expressible, generating Binomials and Apotomes.
+:excerpt: Fifth degree of knowledge: coupled lines whose sum of squares and common rectangle are both expressible.
 
 .. _hm-liber-i-def_17-en:
 .. _hm-liber-i-def_17:

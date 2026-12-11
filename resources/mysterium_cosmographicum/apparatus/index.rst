@@ -6,7 +6,7 @@
 :breadcrumb_title: Cosmographic Mystery
 :title: The Cosmographic Mystery
 :book_title: The Cosmographic Mystery
-:book_subtitle: Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (1596 / 1621) — Johannes Kepler
+:book_subtitle: Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum
 :author: Johannes Kepler
 :year: 1596
 :edition_year: 1621

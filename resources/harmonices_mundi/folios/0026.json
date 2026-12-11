@@ -1,0 +1,22 @@
+{
+  "folio": "0026",
+  "section": "liber_i_def_06",
+  "title": "Harmonices Mundi \u2014 liber_i/def_06 (fol. 0026)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0026.g1.png",
+      "svg_file": "0026.g1.svg",
+      "bbox": [
+        348,
+        604,
+        380,
+        376
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 8, fol. 0026): Inscription of pentagon DE from semidiameter LD.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

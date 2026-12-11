@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. IV
+:subtitle: Circumscription of Every Regular Figure
 :order: 5
 :folio: harmonices_mundi:0025
 :folios: harmonices_mundi:0025
-:excerpt: Kepler proves via Euclid Book III that every regular convex or star polygon can be inscribed in a common circumcircle, fixing the diameter as a universal measure.
+:excerpt: Every regular figure, both primary and starry, has all its vertices upon a single circumscribing circle.
 
 .. _hm-liber-i-prop_04-en:
 .. _hm-liber-i-prop_04:

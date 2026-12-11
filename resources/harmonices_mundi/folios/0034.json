@@ -1,0 +1,22 @@
+{
+  "folio": "0034",
+  "section": "liber_i_prop_27",
+  "title": "Harmonices Mundi \u2014 liber_i/prop_27 (fol. 0034)",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0034.g1.png",
+      "svg_file": "0034.g1.svg",
+      "bbox": [
+        300,
+        2392,
+        588,
+        332
+      ],
+      "caption": "Archival scan (Linz 1619, Lib. I, p. 16, fol. 0034): Ptolemy's semicircle construction for golden section of GA.",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

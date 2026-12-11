@@ -1,0 +1,80 @@
+{
+  "edition": "dioptrice",
+  "title": "Dioptrice, seu Demonstratio eorum quae visui & visibilibus propter Conspicilla non ita pridem inventa accidunt",
+  "author": "Johannes Kepler (1571–1630)",
+  "year": 1611,
+  "city": "Augsburg (Augusta Vindelicorum)",
+  "printer": "David Franck (typis Davidis Franci)",
+  "privilege": "Cum privilegio Caesareo ad annos XV",
+  "bibliographic_id": "Caspar 40",
+  "citation": "Ioannis Kepleri S. C. Mtis. Mathematici Dioptrice, seu Demonstratio eorum quae visui & visibilibus propter Conspicilla non ita pridem inventa accidunt. Praemissa Epistola Galilaei... Item Examen praefationis Ioannis Penae Galli in Optica Euclidis... (Augustae Vindelicorum: typis Davidis Franci, M.DC.XI.)",
+  "critical_edition": "Christian Frisch, ed., Joannis Kepleri Astronomi Opera Omnia, Vol. II (Frankfurt & Erlangen: Heyder & Zimmer, 1859)",
+  "rights": "Public Domain worldwide (published 1611 / 1859)",
+  "source_pdf": "resources/pdfs/dioptrice_1611.pdf",
+  "exemplar_provenance": {
+    "archive": "Internet Archive / University of Toronto Thomas Fisher Rare Book Library (call no. RB45394, digitized 2024)",
+    "url": "https://archive.org/details/dioptricesevdemo00kepl",
+    "former_owner": "Stillman Drake (bookplate: Aquila non captat muscas)",
+    "handwritten_note_final_leaf": "Caspar 40 / Collated complete 8/31/65"
+  },
+  "scan_inventory": {
+    "total_folios": 126,
+    "dpi": 300,
+    "preserve_color": false,
+    "sections": [
+      {
+        "id": "front_endpapers",
+        "title": "Binding & Provenance Leaves",
+        "folios": ["0001", "0002", "0003", "0004"],
+        "kind": "frontmatter_noncontent",
+        "notes": "IA/Toronto digitization slate (0001), marbled cover (0002), Univ. of Toronto RB45394 & Stillman Drake bookplates (0003), flyleaf verso (0004)."
+      },
+      {
+        "id": "title",
+        "title": "Title Page (M.DC.XI.)",
+        "folios": ["0005", "0006"],
+        "kind": "frontmatter",
+        "notes": "0005 carries engraved ornamental headpiece & full imprint; 0006 is blank verso."
+      },
+      {
+        "id": "dedicatio",
+        "title": "Epistola Dedicatoria to Ernest of Bavaria, Elector-Archbishop of Cologne",
+        "folios": ["0007", "0008", "0009", "0010", "0011", "0012"],
+        "dated": "1611-01-01 (Cal. Ianuariis anni undecimi de seculo septimo decimo)",
+        "signatures": ")(2r–)(4v (0012 blank verso)",
+        "kind": "frontmatter"
+      },
+      {
+        "id": "praefatio",
+        "title": "Praefatio de Usu et Praestantia Perspicilli (Examen Ioannis Penae & Epistolae Galilaei)",
+        "folios_range": ["0013", "0040"],
+        "printed_pagination": "pp. 1–28 (offset +12)",
+        "kind": "frontmatter",
+        "notes": "Examines Ioannes Pena's preface to Euclid's Optica & Catoptrica and quotes Galileo's 1610–1611 letters on Saturn and Venus phases (verified on 0013 = p. 1, 0028 = p. 16, 0040 = p. 28 with catchword DIOPTRI-)."
+      },
+      {
+        "id": "body_propositions",
+        "title": "Dioptrice: Definitions, Axioms, Problems, and Propositions I–CXLI",
+        "folios_range": ["0041", "0120"],
+        "printed_pagination": "pp. 1–80 (offset +40)",
+        "proposition_count": 141,
+        "kind": "body",
+        "notes": "Opens 0041 (p. 1) with Definitio I, Axiomata Optica II–III, Problema IV; 0052 (p. 12) shows Prop. XXXV crystal lens ray diagram; closes 0120 (p. 80) with Problema CXLI, FINIS., and arabesque tailpiece."
+      },
+      {
+        "id": "errata_and_addendum",
+        "title": "Errata in Dioptrice & Addendum Ad Propositionem LXIV",
+        "folios": ["0121", "0122", "0123", "0124"],
+        "kind": "backmatter",
+        "notes": "0121–0122 print the Errata list ('in absentia authoris commissa'); 0123 blank; 0124 carries 'Ad propositionem LXIV. fol. 27' citing Felix Plater's anatomical Table 49."
+      },
+      {
+        "id": "back_endpapers",
+        "title": "Rear Endpapers & Collation Note",
+        "folios": ["0125", "0126"],
+        "kind": "backmatter_noncontent",
+        "notes": "0125 blank; 0126 carries Stillman Drake's 1965 pencil collation note 'Caspar 40 / Collated complete 8/31/65'."
+      }
+    ]
+  }
+}

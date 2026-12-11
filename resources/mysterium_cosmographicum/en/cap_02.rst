@@ -55,7 +55,36 @@ To this belongs the Third Plate.
    .. picture:: 0034.g1.png
       :class: archival-plate
       :alt: Archival 1597 folding copperplate Tabula III showing Kepler's five nested Platonic polyhedra between the six planetary orbs
-      :caption: Tabula III archival copperplate (Tübingen 1597, ad p. 25): Christoph Leibfried's original engraving.
+      :caption: Tabula III archival copperplate (Tübingen 1597, ad p. 24): Christoph Leibfried's original engraving.
+
+| **TABLE III. EXHIBITING THE DIMENSIONS AND DISTANCES OF THE PLANETARY ORBS THROUGH THE FIVE REGULAR GEOMETRIC BODIES.**
+| **CONSECRATED TO THE MOST ILLUSTRIOUS PRINCE AND LORD, LORD FREDERICK, DUKE OF WÜRTTEMBERG AND TECK, COUNT OF MONTBÉLIARD, ETC.**
+
+| *You marvel, Spectator, at Kepler's work—a figure*
+| *Of Olympus never beheld by you before:*
+| *For how great a distance stands between the planetary Orbs,*
+| *The five bodies of Euclid teach.*
+| *How well that teaching fits which Copernicus of old*
+| *Handed down, the Author's work now shows to you.*
+| *Thus the Author has shown himself grateful for so great a gift*
+| *To the Duke of Teck, not without praise.*
+| — *Christoph Leibfried, made it.*
+
+| α. Sphere of ♄ (Saturn).
+| β. Cube, the First regular Geometric body, exhibiting the distance from the orb of ♄ all the way to ♃.
+| γ. Sphere of ♃ (Jupiter).
+| δ. Tetrahedron or Pyramid, 2nd, touching the Sphere of ♃ on the outside and ♂ on the inside, causing the greatest distance among the Planets.
+| ε. Sphere of ♂ (Mars).
+| ζ. Dodecahedron, the 3rd body, representing the distance from the sphere of ♂ down to the Great Orb bearing the Earth with the Moon.
+| η. The Great Orb (*Orbis Magnus*).
+| θ. Icosahedron, indicating the true distance from the Great Orb to the Sphere of ♀.
+| ι. Sphere of ♀ (Venus).
+| κ. Octahedron, exhibiting the distance from the sphere of ♀ to the orb of ☿.
+| λ. Sphere of ☿ (Mercury).
+| μ. The Sun. Immobile Middle or Center of the Universe.
+
+| *This plate is to be placed at page 24.*
+| *Printed at Tübingen by Georg Gruppenbach in the year 1597.*
 
 *Annotation to the Second Chapter.*
 

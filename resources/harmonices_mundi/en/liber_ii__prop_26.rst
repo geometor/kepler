@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Prop. XXVI
+:subtitle: Two Regular Star Polyhedra and Two Semisolids
 :order: 15
 :folio: harmonices_mundi:0084
 :folios: harmonices_mundi:0084, harmonices_mundi:0081

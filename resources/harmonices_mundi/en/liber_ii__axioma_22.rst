@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Ax. XXII
+:subtitle: Two Plane Angles Not Greater Than a Third
 :order: 11
 :folio: harmonices_mundi:0073
 :folios: harmonices_mundi:0073

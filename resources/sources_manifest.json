@@ -7,7 +7,13 @@
       "Colin Hardie (The Six-Cornered Snowflake, Oxford: Clarendon Press, 1966) — NOT consulted or reproduced",
       "A. M. Duncan & E. J. Aiton (Mysterium Cosmographicum: The Secret of the Universe, Abaris Books, 1981) — NOT consulted or reproduced",
       "E. J. Aiton, A. M. Duncan, & J. V. Field (The Harmony of the World, American Philosophical Society, 1997) — NOT consulted or reproduced",
-      "Charles Glenn Wallis (Harmonies of the World Book V, St. John's / Great Books of the Western World, 1939/1952) — NOT consulted or reproduced"
+      "Charles Glenn Wallis (Harmonies of the World Book V & Epitome of Copernican Astronomy Books IV–V, St. John's / Great Books of the Western World, 1939/1952) — NOT consulted or reproduced",
+      "William H. Donahue (New Astronomy, Cambridge Univ. Press, 1992 / Green Lion Press, 2015) — NOT consulted or reproduced",
+      "William H. Donahue (Optics: Paralipomena to Witelo & Optical Part of Astronomy, Green Lion Press, 2000) — NOT consulted or reproduced",
+      "Max Caspar (Neue Astronomie, Munich: R. Oldenbourg, 1929; Johannes Kepler Gesammelte Werke Band III, 1937; Caspar d. 1956, EU copyright through Dec 31, 2026) — NOT consulted or reproduced",
+      "Jean Peyroux (Astronomie nouvelle, Paris: A. Blanchard, 1979) — NOT consulted or reproduced",
+      "Edward Rosen (Kepler's Somnium: The Dream, or Posthumous Work on Lunar Astronomy, Univ. of Wisconsin Press, 1967) — NOT consulted or reproduced",
+      "John Lear & Patricia Frueh Kirkwood (Kepler's Dream, Univ. of California Press, 1965) — NOT consulted or reproduced"
     ]
   },
   "primary_public_domain_sources": [
@@ -16,7 +22,7 @@
       "citation": "Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen: Georgius Gruppenbachius, 1596; 2nd ed. cum notis authoris, Frankfurt: Kempfer / Tampachius, 1621); crit. ed. Christian Frisch, Joannis Kepleri Astronomi Opera Omnia, Vol. I (Frankfurt & Erlangen: Heyder & Zimmer, 1858), pp. 95–214, 377",
       "language": "Neo-Latin",
       "rights": "Public Domain worldwide (published 1596 / 1621 / 1858; author died 1630, editor died 1881)",
-      "sections_included": "Praefatio ad Lectorem (July 19, 1595 Graz epiphany), Caput II (Curved & Straight, Cusanus & Five Regular Solids), Caput XII–XIII (Two Treasures of Geometry & Insphere/Circumsphere Ratios), Caput XIV (Earth as Circulus mensor omnium), Notae Authoris (1621)"
+      "sections_included": "Praefatio ad Lectorem (July 19, 1595 Graz epiphany), Caput II (Curved & Straight, Cusanus & Five Regular Solids), Caput XII–XIII (Two Treasures of Geometry & Insphere/Circumsphere Ratios), Caput XIV (Earth as Circulus mensor omnium), Notae Authoris (1621, BSB bsb00142911)"
     },
     {
       "id": "kepler_1597_maestlin_epistola",
@@ -26,6 +32,38 @@
       "sections_included": "Formulation of the right triangle on a line divided in extreme and mean ratio (sides 1, √φ, φ; quadrances 1, φ, φ²)"
     },
     {
+      "id": "kepler_1602_fundamentis",
+      "citation": "De Fundamentis Astrologiae Certioribus, nova dissertatiuncula ad Cosmotheoriam spectans (Prague: Schuman, 1602); crit. ed. Ch. Frisch, Opera Omnia, Vol. I (1858); IA Royal Library Copenhagen: https://archive.org/details/den-kbd-pil-20002065-001",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1602 / 1858)",
+      "status": "cataloged_tier3",
+      "sections_included": "75 theses introducing constructible geometric planetary aspects (72°, 144°, 135°)"
+    },
+    {
+      "id": "kepler_1604_paralipomena",
+      "citation": "Ad Vitellionem Paralipomena, quibus Astronomiae Pars Optica traditur (Frankfurt: Claudius Marnius & haeredes Ioannis Aubrii, 1604); crit. ed. Ch. Frisch, Opera Omnia, Vol. II (1859); BSB: https://www.digitale-sammlungen.de/en/view/bsb00007828; IA: https://archive.org/details/den-kbd-pil-210510004262-001",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1604 / 1859)",
+      "status": "cataloged_tier1",
+      "sections_included": "Target Phase C Priority: Cap. IV §4 De Coni Sectionibus (Principle of Continuity of Conics, focus, point at infinity caecus focus); Cap. I–V illumination, pinhole optics & retinal image"
+    },
+    {
+      "id": "kepler_1606_stella_nova",
+      "citation": "De Stella Nova in Pede Serpentarii, et qui sub ejus exortum de novo iniit, Trigono Igneo (Prague: Paulus Sessius, 1606); crit. ed. Ch. Frisch, Opera Omnia, Vol. II (1859); BSB: https://www.digitale-sammlungen.de/en/view/bsb10873675; IA: https://archive.org/details/JoannisKeppleriDeStellaNovaInPedeSerpentarii",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1606 / 1859)",
+      "status": "cataloged_tier3",
+      "sections_included": "Rotating Great-Conjunction Trigon geometry (~800-year Trigonus Igneus) & SN 1604 parallax proofs"
+    },
+    {
+      "id": "kepler_1609_astronomia_nova",
+      "citation": "Astronomia Nova ΑΙΤΙΟΛΟΓΗΤΟΣ, seu Physica Coelestis, tradita commentariis de motibus stellae Martis ([Heidelberg: Gotthard Vögelin], 1609); crit. ed. Ch. Frisch, Opera Omnia, Vol. III (1860); ETH e-rara PDM 1.0: https://www.e-rara.ch/zut/content/titleinfo/162514; BSB IIIF: https://www.digitale-sammlungen.de/en/view/bsb11196682; IA Dibner: https://archive.org/details/Astronomianovaa00Kepl",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1609 / 1860)",
+      "status": "acquired_phase_b",
+      "sections_included": "Full 5 Parts (Cap. 1–70), Introductio, Tabula Synoptica: Ptolemaic/Copernican/Tychonic equivalence, Vicarious Hypothesis & 8-arcminute crisis, Mars-beacon Earth triangulation, Ovoid & Libration lunula → Exact Ellipse, Area Law & Kepler's Equation, Constant Orbital Inclination"
+    },
+    {
       "id": "kepler_1611_strena",
       "citation": "Ioannis Kepleri S. Cæs. Maiest. Mathematici Strena seu de Nive Sexangula (Frankfurt am Main: Godefridus Tampachius, 1611, 24 pp.); crit. ed. Ch. Frisch, Opera Omnia, Vol. VII (1868), pp. 715–730",
       "language": "Neo-Latin",
@@ -33,11 +71,59 @@
       "sections_included": "Dedication to Wackher von Wackenfels, Crossing the Prague Bridge, Honeycomb Rhombic Trihedra, Rhombic Dodecahedron & Rhombic Triacontahedron, Pomegranate Sphere Close-Packing (Kepler Conjecture), Pentamerous Flowers & Fibonacci Convergence to φ"
     },
     {
+      "id": "kepler_1611_dioptrice",
+      "citation": "Ioannis Kepleri S. C. Mtis. Mathematici Dioptrice, seu Demonstratio eorum quae visui & visibus propter conspicilla non ita pridem inventa accidunt (Augsburg: David Franck, 1611); crit. ed. Ch. Frisch, Opera Omnia, Vol. II (1859); BSB: https://www.digitale-sammlungen.de/en/view/bsb10905092; IA: https://archive.org/details/dioptricesevdemo00kepl",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1611 / 1859)",
+      "status": "acquired_phase_a",
+      "sections_included": "Galileo letters & Preface + 141 numbered Euclidean Definitions, Axioms, Problems, and Propositions on glass refraction (~2/3), internal reflection, focal lengths, and the Keplerian astronomical telescope (Prop. 86)"
+    },
+    {
+      "id": "kepler_1615_stereometria",
+      "citation": "Nova Stereometria Doliorum Vinariorum, in primis Austriaci, figurae omnium aptissimae... Accessit Stereometriae Archimedeae Supplementum (Linz: Ioannes Plancus, 1615); crit. ed. Ch. Frisch, Opera Omnia, Vol. IV (1863), pp. 551–646; ETH e-rara: https://doi.org/10.3931/e-rara-11051; BSB: https://www.digitale-sammlungen.de/en/view/bsb10144354; IA Copenhagen: https://archive.org/details/den-kbd-pil-21009000066F-001",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1615 / 1863)",
+      "status": "acquired_phase_a",
+      "sections_included": "Part I Supplementum Stereometriae Archimedeae (92 solids of revolution: torus, citrium, malum, parabolic/hyperbolic spindles), Part II Austrian Barrel Extremum Theorem (h:d = 1:√2), Part III Usus virgae cubicae — Landmark first complete PD English translation"
+    },
+    {
+      "id": "kepler_1618_1621_epitome",
+      "citation": "Epitome Astronomiae Copernicanae, Libri I–VII (Linz: Ioannes Plancus / Frankfurt: Godefridus Tampachius, 1618–1621); crit. ed. Ch. Frisch, Opera Omnia, Vol. VI (1866); BSB: bsb00008958 (I–III), bsb10060988 (IV), bsb10914436 (V–VII)",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1618–1621 / 1866)",
+      "status": "cataloged_tier2",
+      "sections_included": "Books IV–V priority (unified celestial physics & generalization of all Three Planetary Laws to six planets and Galilean moons)"
+    },
+    {
       "id": "kepler_1619_harmonices_mundi",
       "citation": "Ioannis Keppleri Harmonices Mundi Libri V (Linz: Godofredus Tampachius / excudebat Ioannes Plancus, 1619); crit. ed. Ch. Frisch, Opera Omnia, Vol. V (1864), pp. 75–334",
       "language": "Neo-Latin (with polytonic Greek quotations from Euclid & Proclus)",
       "rights": "Public Domain worldwide (published 1619 / 1864)",
       "sections_included": "Liber I (Prooemium, Defs./Props. I–XXXIII on Degrees of Scibilitas & Sectio Divina, Prop. XLV on the Regular Heptagon & Bürgi), Liber II (Planar & Solid Congruence, 11 Archimedean Tilings, Star Pentagram Tiling Aa, 13 Archimedean Solids & Stellated Dodecahedra), Liber V (Cap. I, III Prop. VIII Lex Tertia T² ∝ a³, Cap. IV–IX Planetary Extremal Consonances)"
+    },
+    {
+      "id": "kepler_1624_chilias",
+      "citation": "Chilias Logarithmorum ad totidem numeros rotundos, praemissa demonstratione legitima ortus logarithmorum eorumque usus (Marburg: Caspar Chemlinus, 1624) & Supplementum Chiliadis (1625); crit. ed. Ch. Frisch, Opera Omnia, Vol. VII (1868); BSB: https://www.digitale-sammlungen.de/en/view/bsb10053567",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1624–1625 / 1868)",
+      "status": "cataloged_tier2",
+      "sections_included": "Euclidean Book V proportion-theory Praecepta re-founding logarithms via continuous geometric mean proportionals"
+    },
+    {
+      "id": "kepler_1627_tabulae_rudolphinae",
+      "citation": "Tabulae Rudolphinae, quibus astronomicae scientiae, temporum longinquitate collapsae restauratio continetur (Ulm: Jonas Saur, 1627); crit. ed. Ch. Frisch, Opera Omnia, Vol. VI (1866); BSB: https://www.digitale-sammlungen.de/en/view/bsb10857872; IA: https://archive.org/details/tabulaerudolphina00kepl",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1627 / 1866)",
+      "status": "cataloged_tier3",
+      "sections_included": "Temple of Urania frontispiece (Georg Cöler) + selected geometric Praecepta for Kepler's Equation & logarithmic planetary computation"
+    },
+    {
+      "id": "kepler_1634_somnium",
+      "citation": "Ioh. Keppleri Mathematici olim Imperatorii Somnium, seu Opus Posthumum de Astronomia Lunari, ed. Ludwig Kepler (Sagan / Frankfurt, 1634); crit. ed. Ch. Frisch, Opera Omnia, Vol. VIII.1 (1870); IA Copenhagen: https://archive.org/details/den-kbd-pil-130011021345-001",
+      "language": "Neo-Latin",
+      "rights": "Public Domain worldwide (published 1634 / 1870)",
+      "status": "cataloged_tier2",
+      "sections_included": "Narrative Somnium + 223 astronomical/geometric notes on selenocentric reference frames, Earth phases, eclipse umbra cones, and gravitational null-point balance"
     }
   ]
 }

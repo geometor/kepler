@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Figura Aa
+:subtitle: Pentagram and Decagon Star Congruence
 :order: 9
 :folio: harmonices_mundi:0070
 :folios: harmonices_mundi:0070, harmonices_mundi:0071, harmonices_mundi:0078

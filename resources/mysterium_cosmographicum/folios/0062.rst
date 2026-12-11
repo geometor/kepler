@@ -22,23 +22,23 @@
       :alt: Vectorisatio calibrata (.euclid-graphic): Tabella V centrorum eccentricorum
       :caption: Vectorisatio calibrata Tabella V — Centrum Solis A et centra planetarum B–G cum lineis apsidum (AD 140 et AD 1525).
 
-Ad ``A`` Sol, centrum Mundi est.
+Ad :g:`A <0062.g1:A_140>` Sol, centrum Mundi est.
 
-Circellus parvus ad ``B``, est circulus eccentricitatis Orbis Magni Telluris. In huius fastigio seu loco remotiore a Sole, eccentrici orbis magni centrum consistebat tempore :person:`Ptolemaei <ptolemy>`, sed tempore :person:`Copernici <copernicus>` in loco propiore. Hoc est, eccentricitas Orbis Magni erat illic prope maxima, hic fere minima. Horum illud priore, sive sinistro, hoc posteriore, sive dextro schemate videre licet.
+Circellus parvus ad :g:`B <0062.g1:B_140>`, est circulus eccentricitatis Orbis Magni Telluris. In huius fastigio seu loco remotiore a Sole, eccentrici orbis magni centrum consistebat tempore :person:`Ptolemaei <ptolemy>`, sed tempore :person:`Copernici <copernicus>` in loco propiore. Hoc est, eccentricitas Orbis Magni erat illic prope maxima, hic fere minima. Horum illud priore, sive sinistro, hoc posteriore, sive dextro schemate videre licet.
 
-``A B`` priore schemate est 4170. qualium semidiameter orbis magni est 100000. Hinc maxima Terrae a Sole remotio est 104170. & minima 95830. Sed in altero schemate illa eccentricitas prope minima, est 32195.
+:g:`A B <0062.g1:B_140>` priore schemate est 4170. qualium semidiameter orbis magni est 100000. Hinc maxima Terrae a Sole remotio est 104170. & minima 95830. Sed in altero schemate illa eccentricitas prope minima, est 32195.
 
-``A C`` est circulus parvus eccentricitatis ♀. Huius semidiameter (qualium orbis magni semidiameter est 100000) est 1040. & ``B C`` (dextra figura) eccentricitas centri parvi circuli a centro orbis Magni ``B``, est 3120. Sed ``A C``, eiusdem eccentricitas a Sole ``A``, est 1262. Hinc maxima Veneris a ☉ distantia 74232. & minima 69628.
+:g:`A C <0062.g1:C_1525>` est circulus parvus eccentricitatis ♀. Huius semidiameter (qualium orbis magni semidiameter est 100000) est 1040. & :g:`B C <0062.g1:C_1525>` (dextra figura) eccentricitas centri parvi circuli a centro orbis Magni :g:`B <0062.g1:B_1525>`, est 3120. Sed :g:`A C <0062.g1:C_1525>`, eiusdem eccentricitas a Sole :g:`A <0062.g1:A_1525>`, est 1262. Hinc maxima Veneris a ☉ distantia 74232. & minima 69628.
 
-``D`` centrum est circelli eccentricitatis ☿. Huius semidiameter est earundem, quae supra, partium :math:`2114\frac{1}{2}`, eiusque eccentricitas a centro orbis magni ``D B`` :math:`7345\frac{1}{2}`, sed ``D A``, eccentricitas eius a Sole 10270. Unde maxima Mercurii distantia a ☉ invenitur :math:`48114\frac{1}{2}`, & minima :math:`23345\frac{1}{2}`.
+:g:`D <0062.g1:D_1525>` centrum est circelli eccentricitatis ☿. Huius semidiameter est earundem, quae supra, partium :math:`2114\frac{1}{2}`, eiusque eccentricitas a centro orbis magni :g:`D B <0062.g1:D_1525>` :math:`7345\frac{1}{2}`, sed :g:`D A <0062.g1:D_1525>`, eccentricitas eius a Sole 10270. Unde maxima Mercurii distantia a ☉ invenitur :math:`48114\frac{1}{2}`, & minima :math:`23345\frac{1}{2}`.
 
-``E`` centrum est parvi circuli eccentricitatis ♂. Huius semidiameter est :math:`7602\frac{1}{2}`. & ``B E`` eccentricitas ab orbis magni centro :math:`22807\frac{1}{2}`. Sed ``A E`` eccentricitas a Sole 20342. Unde distantia ♂ a ☉ maxima 164780. minima 139300.
+:g:`E <0062.g1:E_1525>` centrum est parvi circuli eccentricitatis ♂. Huius semidiameter est :math:`7602\frac{1}{2}`. & :g:`B E <0062.g1:E_1525>` eccentricitas ab orbis magni centro :math:`22807\frac{1}{2}`. Sed :g:`A E <0062.g1:E_1525>` eccentricitas a Sole 20342. Unde distantia ♂ a ☉ maxima 164780. minima 139300.
 
-``F`` centrum est parvi circuli eccentricitatis ♃. Huius semid. est 12000. & ``B F`` eccentr. a ``B`` 36000. Sed ``A F`` a ☉ 36656. Iovis maxima distantia a ☉ 549256. minima 499944.
+:g:`F <0062.g1:F_1525>` centrum est parvi circuli eccentricitatis ♃. Huius semid. est 12000. & :g:`B F <0062.g1:F_1525>` eccentr. a :g:`B <0062.g1:B_1525>` 36000. Sed :g:`A F <0062.g1:F_1525>` a ☉ 36656. Iovis maxima distantia a ☉ 549256. minima 499944.
 
-``G`` centrum est parvi circuli eccentricitatis ♄. Huius semid. est 26075. ``B G`` est 78225. & ``A G`` eccentricitas a ☉ 82290. Saturni maxima remotio a Sole est 998740. & minima 834160.
+:g:`G <0062.g1:G_1525>` centrum est parvi circuli eccentricitatis ♄. Huius semid. est 26075. :g:`B G <0062.g1:G_1525>` est 78225. & :g:`A G <0062.g1:G_1525>` eccentricitas a ☉ 82290. Saturni maxima remotio a Sole est 998740. & minima 834160.
 
-Recta ``H B T`` est linea aequinoctialis respectu Terrae. Sed ``I A S``, respectu Solis. Sic recta ``N B β`` est linea solstitialis respectu Terrae, & ``M A γ`` respectu Solis.
+Recta :g:`H B T <0062.g1:HBT_140>` est linea aequinoctialis respectu Terrae. Sed :g:`I A S <0062.g1:IAS_140>`, respectu Solis. Sic recta :g:`N B β <0062.g1:NBb_140>` est linea solstitialis respectu Terrae, & :g:`M A γ <0062.g1:MAg_140>` respectu Solis.
 
 .. list-table::
    :header-rows: 1
@@ -51,44 +51,44 @@ Recta ``H B T`` est linea aequinoctialis respectu Terrae. Sed ``I A S``, respect
      - tempore Ptolemaei
      - Copernici
    * - ♄
-     - ``B G Y``
+     - :g:`B G Y <0062.g1:/ B Y /_140>`
      - 23 ♏
      - 27 42 ♐
-     - ``A G Z``
+     - :g:`A G Z <0062.g1:/ A Z /_140>`
      - 23 40 ♏
      - 28 3 ♐
    * - ♃
-     - ``B F Q``
+     - :g:`B F Q <0062.g1:/ B Q /_140>`
      - 11 ♍
      - 6 21 ♎
-     - ``A F R``
+     - :g:`A F R <0062.g1:/ A R /_140>`
      - 17 31 ♍
      - 11 30 ♎
    * - ♂
-     - ``B E O``
+     - :g:`B E O <0062.g1:/ B O /_140>`
      - 25 30 ♋
      - 27 ♌
-     - ``A E P``
+     - :g:`A E P <0062.g1:/ A P /_140>`
      - 4 27 ♌
      - 4 21 ♍
    * - ♀
-     - ``B C K``
+     - :g:`B C K <0062.g1:/ B K /_140>`
      - 25 ♉
      - 15 44 ♊
-     - ``A C δ``
+     - :g:`A C δ <0062.g1:/ A δ /_140>`
      - 4 39 ♑
      - 19 48 ♒
    * - ☿
-     - ``B D V``
+     - :g:`B D V <0062.g1:/ B V /_140>`
      - 10 ♎
      - 28 30 ♏
-     - ``A D X``
+     - :g:`A D X <0062.g1:/ A X /_140>`
      - 29 42 ♎
      - 13 40 ♐
    * - ☉ / Terra
-     - ``B A L``
+     - :g:`B A L <0062.g1:/ B L /_140>`
      - 6 8 ♋
      - 6 40 ♋
-     - ``A B α``
+     - :g:`A B α <0062.g1:/ A alpha /_140>`
      - 6 8 ♐
      - 6 40 ♑

@@ -9,7 +9,11 @@
 :kind: body
 :status: ok
 
-cilius, quam rectum angulum GAM facere, & in ejus cruribus signare ut lubet AM, ejusque duplam AG, & posito pede circini uno in M, altero in G extenso, scribere circulum GP, continuata MA in P, denique GP circino comprehendere, & in alium circulum, cujus GA semidiameter, inferre?
+.. picture:: 0055.g1.svg
+   :alt: Semicirculus geometricus PGX contra cossam Byrgianam.
+   :caption: **Schema geometricum (XLV. Prop., f. 37):** Constructio geometrica lateris pentagonici :g:`GP <0055.g1:/ G P />` in semicirculo :g:`PGX <0055.g1:( P G X )>`.
+
+cilius, quam rectum angulum GAM facere, & in ejus cruribus signare ut lubet AM, ejusque duplam :g:`AG <0055.g1:/ G A />`, & posito pede circini uno in :g:`M <0055.g1:M>`, altero in :g:`G <0055.g1:G>` extenso, scribere circulum :g:`GP <0055.g1:/ G P />`, continuata :g:`MA <0055.g1:/ A M />` in :g:`P <0055.g1:P>`, denique :g:`GP <0055.g1:/ G P />` circino comprehendere, & in alium circulum, cujus :g:`GA <0055.g1:/ G A />` semidiameter, inferre?
 
 At vide nunc, quid nobis de latere Pentagonico dicat Cossa Byrgiana. Illa methodo prius deducta, prodit numerum 5j − 5iij + 1v aequalem subtensae nullae; id est; si quinque fiant ordine continuo proportionales, quarum prima sit latus Pentagoni; proportio vero sit illa, quae est lateris Pentagonici ad semidiametrum; tunc quinque primas cum una quinta, fore aequales quinque tertiis.
 
