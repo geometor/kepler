@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. XXXIII
+:subtitle: Interior Angle of Any Regular Polygon
 :order: 34
 :folio: harmonices_mundi:0039
 :folios: harmonices_mundi:0039
-:excerpt: Triangulating any regular n-gon via Euclid I.32, Kepler derives its exact interior angle (2n − 4)/n right angles, grounding both Book I constructions and Book II tilings.
+:excerpt: Any regular polygon's interior angle equals twice as many right angles minus four divided by its number of sides.
 
 .. _hm-liber-i-prop_33-en:
 .. _hm-liber-i-prop_33:

@@ -6,12 +6,13 @@
 :breadcrumb_title: Harmony of the World
 :title: The Harmony of the World
 :book_title: The Harmony of the World
-:book_subtitle: Harmonices Mundi Libri V (1619) — Johannes Kepler
+:book_subtitle: Harmonices Mundi Libri V
 :author: Johannes Kepler
 :year: 1619
+:tracks: English: index | Latin (1619): title-la | Summary: summary
 :kicker: Linz · 1619 · Books I–V · 78 Atomic Leaves · 358 Folios · 4 Tracks
 :description: Kepler's five-book magnum opus spanning Euclidean polygon constructibility (Book I), planar tilings.
-:excerpt: Kepler's masterwork uniting the geometric knowability of constructible polygons (Book I), 11 uniform planar tilings and star polyhedra (Book II), 5-limit Just Intonation (Book III), celestial aspects (Book IV), and the harmonic third law of planetary motion (Book V).
+:excerpt: Five books ascending from regular plane figures and solid congruences through musical consonances and celestial aspects to the harmonic motions of the planets.
 :card_image: harmonices_mundi/liber_v/cap_06/0299.g1.png
 :media_style: dark-plate
 

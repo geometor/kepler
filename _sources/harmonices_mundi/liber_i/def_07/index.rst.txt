@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. VII
+:subtitle: To Know (Scire)
 :order: 8
 :folio: harmonices_mundi:0026
 :folios: harmonices_mundi:0026
-:excerpt: Kepler defines geometric knowing as measuring an unknown magnitude by an exact sequence of rational or Euclidean quadratic steps against the circle's diameter.
+:excerpt: What it means for a magnitude to be known—to measure it by finite rational or quadratic steps against the diameter.
 
 .. _hm-liber-i-def_07-en:
 .. _hm-liber-i-def_07:

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 452" width="448" height="452" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0057.g1" data-folio="0057" data-graphic="g1" role="img" aria-label="Harmonices Mundi I.45 (p. 39): Albrecht Dürer&#x27;s approximate heptagon chord AC = AB">
+  <style>
+    :root {
+      --geom-fg: #1c1917;
+      --geom-bg: transparent;
+      --geom-secondary: #57534e;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: rgba(180, 120, 40, 0.07);
+      --geom-accent: #9a6e1c;
+      --geom-assert: #15803d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #e6e2da;
+        --geom-bg: transparent;
+        --geom-secondary: #a8a29e;
+        --geom-point-stroke: #18181b;
+        --geom-poly-fill: rgba(232, 184, 90, 0.10);
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    .euclid-graphic {
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      background-color: var(--geom-bg);
+    }
+    .geom-line, .geom-circle, .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-dashed {
+      stroke: var(--geom-secondary);
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: none;
+      stroke: none;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.0;
+    }
+    .geom-label {
+      fill: var(--geom-fg);
+      stroke: none;
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon class="geom-polygon" points="224.00,31.00 55.13,323.50 392.87,323.50" fill="none" stroke="none" data-ref="&lt; A T1 T2 &gt;"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
+    <circle class="geom-circle" cx="224.00" cy="226.00" r="195.00" fill="none" data-ref="( E A )" stroke-width="2.20"/>
+    <path class="geom-line" d="M 224.00 31.00 L 139.56 177.25 L 55.13 323.50" fill="none" data-ref="/ A T1 /" stroke-width="1.80"/>
+    <path class="geom-line" d="M 55.13 323.50 L 224.00 323.50 L 392.87 323.50" fill="none" data-ref="/ T1 T2 /" stroke-width="1.80"/>
+    <path class="geom-line" d="M 392.87 323.50 L 308.44 177.25 L 224.00 31.00" fill="none" data-ref="/ T2 A /" stroke-width="1.80"/>
+    <path class="geom-line" d="M 224.00 31.00 L 147.89 67.56 L 71.78 104.12" fill="none" data-ref="/ A C /" stroke="var(--geom-accent, #d97706)" stroke-width="2.10"/>
+    <path class="geom-line" d="M 71.78 104.12 L 52.83 186.76 L 33.89 269.39" fill="none" data-ref="/ C H2 /" stroke-width="1.60"/>
+    <path class="geom-line" d="M 33.89 269.39 L 86.64 335.54 L 139.39 401.69" fill="none" data-ref="/ H2 H3 /" stroke-width="1.60"/>
+    <path class="geom-line" d="M 139.39 401.69 L 224.00 401.69 L 308.61 401.69" fill="none" data-ref="/ H3 H4 /" stroke-width="1.60"/>
+    <path class="geom-line" d="M 308.61 401.69 L 361.36 335.54 L 414.11 269.39" fill="none" data-ref="/ H4 H5 /" stroke-width="1.60"/>
+    <path class="geom-line" d="M 414.11 269.39 L 395.28 186.91 L 376.46 104.42" fill="none" data-ref="/ H5 H6 /" stroke-width="1.60"/>
+    <path class="geom-line" d="M 376.46 104.42 L 300.23 67.71 L 224.00 31.00" fill="none" data-ref="/ H6 A /" stroke-width="1.60"/>
+    <path class="geom-line" d="M 224.00 31.00 L 181.78 104.12 L 139.56 177.25" fill="none" data-ref="/ A B /" stroke="var(--geom-accent, #d97706)" stroke-width="1.90"/>
+    <path class="geom-dashed" d="M 55.54 19.22 A 168.87 168.87 0 0 0 100.49 146.17 A 168.87 168.87 0 0 0 224.00 199.87" fill="none" data-ref="( A B )" stroke="var(--geom-accent, #d97706)" stroke-width="2.00" stroke-dasharray="5 4"/>
+  </g>
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="224.00" cy="31.00" r="3.00" data-ref="A"/>
+    <circle class="geom-point" cx="71.78" cy="104.12" r="3.00" data-ref="C"/>
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="224.00" y="53.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="A">A</text>
+    <text class="geom-label" x="45.78" y="102.12" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="C">C</text>
+    <text class="geom-label" x="152.00" y="206.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.5px; font-style: normal; font-weight: 700;" data-ref="E">E</text>
+  </g>
+</svg>

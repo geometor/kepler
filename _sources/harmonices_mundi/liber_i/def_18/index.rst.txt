@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XVIII
+:subtitle: Sixth Degree of Knowledge
 :order: 19
 :folio: harmonices_mundi:0029
 :folios: harmonices_mundi:0029, harmonices_mundi:0030
-:excerpt: Kepler defines the sixth degree of knowledge: coupled lines pairing one expressible and one medial invariant, generating the Major (Mizon) and Minor (Elasson) classes of Euclid Book X.
+:excerpt: Sixth degree of knowledge: coupled lines pairing one expressible invariant and one medial invariant.
 
 .. _hm-liber-i-def_18-en:
 .. _hm-liber-i-def_18:

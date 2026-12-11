@@ -1,0 +1,111 @@
+geometor.kepler.harmonices_figures
+==================================
+
+.. py:module:: geometor.kepler.harmonices_figures
+
+.. autoapi-nested-parse::
+
+   Exact symbolic constructions and calibrated ``.euclid-graphic`` SVGs for *Harmonices Mundi* Book I.
+
+   Generates archival 1619 woodcut crops (``<NNNN>.g<k>.png``), canonical folio manifests
+   (``<NNNN>.json``, ``publish_png: false``), and calibrated 5-layer ``.euclid-graphic``
+   SVG diagrams (``<NNNN>.g<k>.svg``) built strictly from exact ``SymPy`` algebraic
+   coordinates in ``resources/harmonices_mundi/folios/`` following GEOMETOR ``STANDARDS.md``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.kepler.harmonices_figures.SQRT2
+   geometor.kepler.harmonices_figures.SQRT3
+   geometor.kepler.harmonices_figures.SQRT5
+   geometor.kepler.harmonices_figures.FOLIO_CROPS
+   geometor.kepler.harmonices_figures.EXTRA_SVG_BUILDERS
+   geometor.kepler.harmonices_figures.SVG_BUILDERS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.kepler.harmonices_figures.FolioCropSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.kepler.harmonices_figures.generate_book_i_assets
+   geometor.kepler.harmonices_figures.render_all_svgs
+   geometor.kepler.harmonices_figures.main
+
+
+Module Contents
+---------------
+
+.. py:data:: SQRT2
+   :type:  sympy.Expr
+
+.. py:data:: SQRT3
+   :type:  sympy.Expr
+
+.. py:data:: SQRT5
+   :type:  sympy.Expr
+
+.. py:class:: FolioCropSpec
+
+   Metadata and bounding box for a single 1619 archival diagram crop.
+
+
+   .. py:attribute:: folio_id
+      :type:  str
+
+
+   .. py:attribute:: graphic_id
+      :type:  str
+
+
+   .. py:attribute:: section
+      :type:  str
+
+
+   .. py:attribute:: unit
+      :type:  str
+
+
+   .. py:attribute:: bbox
+      :type:  tuple[int, int, int, int]
+
+
+   .. py:attribute:: caption
+      :type:  str
+
+
+   .. py:attribute:: svg_file
+      :type:  str
+
+
+.. py:data:: FOLIO_CROPS
+   :type:  tuple[FolioCropSpec, ...]
+
+.. py:data:: EXTRA_SVG_BUILDERS
+
+.. py:data:: SVG_BUILDERS
+
+.. py:function:: generate_book_i_assets(repo_root: pathlib.Path | None = None) -> dict[str, Any]
+
+   Generate all Book I crops, folio JSONs, and calibrated ``.euclid-graphic`` SVGs.
+
+
+.. py:function:: render_all_svgs(repo_root: pathlib.Path | None = None) -> list[str]
+
+   Regenerate all calibrated Book I–V SVGs in ``resources/harmonices_mundi/folios/`` without overwriting JSONs.
+
+
+.. py:function:: main() -> int
+

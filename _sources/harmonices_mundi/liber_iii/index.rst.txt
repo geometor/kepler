@@ -1,10 +1,11 @@
 :layout: book
+:canonical_id: Book III
 :order: 3
 :title: Book III: On Harmonic Proportions & Musical Theory
-:excerpt: Book III of The Harmony of the World: Geometric derivation of 5-limit Just Intonation from constructible polygons, Genus Durum & Molle scales, the 13-pitch octave (1080–2160), twelve modes, and polyphonic counterpoint.
+:tracks: English: index | Latin (1619): la | Summary: summary
+:excerpt: Harmonic proportions born of constructible figures, the two musical genera Durum and Molle, the octave's integer divisions, the twelve modes, and counterpoint.
 :card_image: harmonices_mundi/liber_iii/cap_06/0133.g1.png
 :media_style: dark-plate
-:canonical_id: Book III
 
 .. _harmonices-mundi-liber-iii:
 .. _hm-liber-iii:

@@ -45,6 +45,7 @@ Functions
    geometor.kepler.strena_packing.verify_kepler_sphere_packing
    geometor.kepler.strena_packing.compute_fibonacci_phyllotaxis
    geometor.kepler.strena_packing.construct_hexagonal_rosette
+   geometor.kepler.strena_packing.construct_maraldi_rhombus_model
 
 
 Module Contents
@@ -199,5 +200,15 @@ Module Contents
    Starting purely from ``O = (0, 0)`` and ``P_0 = (2, 0)`` (center spacing ``2R = 2``
    for unit circles ``R = 1``), constructs the 6 surrounding centers around a regular
    hexagon and all 7 mutually tangent unit circles with zero floating-point values.
+
+
+.. py:function:: construct_maraldi_rhombus_model(model: geometor.model.Model | None = None) -> geometor.model.Model
+
+   Construct *Strena* Sec. II (fol. ``0028``): single face of the Rhombic Dodecahedron.
+
+   Using ``Model(..., auto_intersect=False)`` over ``Q(sqrt(2))``, constructs diamond
+   ``M-P-O-N`` with semi-axes ``sqrt(2)`` and ``1``, proves all four edge quadrances
+   equal ``3``, and proves the vertex spread ``line_spread(side1, side2) == 8/9``
+   (corresponding to the Maraldi obtuse angle ``arccos(-1/3) ~ 109 deg 28' 16''``).
 
 

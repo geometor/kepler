@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Prop. XXXIV
+:subtitle: Binary Class: The Bisecting Diameter
 :order: 35
 :folio: harmonices_mundi:0040
 :folios: harmonices_mundi:0040
-:excerpt: Initiating the binary polygon family (2, 4, 8, 16), Kepler treats the circle's bisecting diameter as the canonical first-degree rational unit against which all chords are measured.
+:excerpt: Starting the binary family (2, 4, 8, 16) with the circle's bisecting diameter as the first-degree unit.
 
 .. _hm-liber-i-prop_34-en:
 .. _hm-liber-i-prop_34:

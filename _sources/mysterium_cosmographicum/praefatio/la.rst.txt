@@ -42,7 +42,7 @@ Et finis huius irriti conatus fuit idem, qui postremi & felicis initium. Nempe c
 
    .. picture:: 0016.g1.svg
       :alt: Vectorisatio calibrata (.euclid-graphic): Schema magnarum Coniunctionum Saturni & Iovis (p. 9)
-      :caption: Vectorisatio calibrata Quadraginta chordae coniunctionum magnarum et circulus interior enveloppatus (:g:`cCAUSTIC`).
+      :caption: Vectorisatio calibrata: Quadraginta chordae coniunctionum magnarum (:g:`conj1 <0016.g1:conj1>`) in circulo zodiaci (:g:`cZOD_mid <0016.g1:cZOD_mid>`) et circulus interior enveloppatus (:g:`cCAUSTIC <0016.g1:cCAUSTIC>`).
 
 demonstratur impossibile esse, ut plura sint aut excogitentur regularia corpora quam quinque. Res admiratione digna, cum nondum constaret mihi de singulorum corporum praerogativis in ordine, usum me minime arguta coniectura ex notis Planetarum distantiis deducta, adeo feliciter scopum tetigisse in ordine corporum, ut nihil in illis postea, cum exquisitis agerem rationibus, immutare potuerim. Ad rei memoriam ascribo tibi sententiam, ita uti incidit, & eo momento verbis conceptam. *Terra est Circulus mensor omnium: Illi circumscribe Dodecaedron: Circulus hoc comprehendens erit Mars. Marti circumscribe Tetraedron: Circulus hoc comprehendens erit Iupiter. Iovi circumscribe Cubum: Circulus hunc comprehendens erit Saturnus. Iam terrae inscribe Icosaedron: Illi inscriptus Circulus erit Venus. Veneri inscribe Octaedron: Illi inscriptus Circulus erit Mercurius.* Habes rationem numeri planetarum.
 

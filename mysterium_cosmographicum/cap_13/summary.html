@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/summary.html" />
-  <meta name="description" content="Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius R_{\text{out}} = 1000, using the Pythagorean right triangle HO^2 - HI^2 =…" />
+  <meta name="description" content="Kepler computes exact insphere-to-circumsphere radii normalized to R_{\text{out}} = 1000 from the right triangles of Elements XIII and Candalla’s Book XIV–XV, yielding 577 (1/\sqrt{3}) for Cube…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Cap. XIII: Chapter XIII: Summary — The Cosmographic Mystery • GEOMETOR" />
-  <meta property="og:description" content="Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius R_{\text{out}} = 1000, using the Pythagorean right triangle HO^2 - HI^2 =…" />
+  <meta property="og:description" content="Kepler computes exact insphere-to-circumsphere radii normalized to R_{\text{out}} = 1000 from the right triangles of Elements XIII and Candalla’s Book XIV–XV, yielding 577 (1/\sqrt{3}) for Cube…" />
   <meta property="og:url" content="https://geometor.github.io/kepler/mysterium_cosmographicum/cap_13/summary.html" />
   <meta property="og:image" content="https://geometor.github.io/kepler/_static/social/mysterium_cosmographicum.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Johannes Kepler — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cap. XIII: Chapter XIII: Summary — The Cosmographic Mystery • GEOMETOR" />
-  <meta name="twitter:description" content="Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius R_{\text{out}} = 1000, using the Pythagorean right triangle HO^2 - HI^2 =…" />
+  <meta name="twitter:description" content="Kepler computes exact insphere-to-circumsphere radii normalized to R_{\text{out}} = 1000 from the right triangles of Elements XIII and Candalla’s Book XIV–XV, yielding 577 (1/\sqrt{3}) for Cube…" />
   <meta name="twitter:image" content="https://geometor.github.io/kepler/_static/social/mysterium_cosmographicum.png" />
   <meta name="twitter:image:alt" content="Johannes Kepler — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../_static/kepler_codex.css?v=da14ece0" />
@@ -131,59 +131,8 @@
         <span id="mc-cap-13-summary"></span><h1>Chapter XIII: Summary<a class="headerlink" href="#chapter-xiii-summary" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="polar-duality-insphere-circumsphere-ratios">
         <h2>Polar-Duality Insphere &amp; Circumsphere Ratios<a class="headerlink" href="#polar-duality-insphere-circumsphere-ratios" title="Link to this heading">¶</a></h2>
-        <p>Kepler computes the exact insphere-to-circumsphere ratios for all five Platonic solids normalized to a circumradius <span class="math notranslate nohighlight">\(R_{\text{out}} = 1000\)</span>, using the Pythagorean right triangle <span class="math notranslate nohighlight">\(HO^2 - HI^2 = OI^2\)</span> (<span class="justification justification-inline" data-ref-target="euclid:i.47" title="euclid:i.47">I.47</span>) and Euclidean edge constructions from <span class="xref std std-ref">Book XIII</span> (and Candalla’s <span class="xref std std-ref">Book XIV</span>–<span class="xref std std-ref">XV</span> additions). Dual regular solids exchange vertices (<span class="math notranslate nohighlight">\(V\)</span>) and faces (<span class="math notranslate nohighlight">\(F\)</span>) while preserving edge count (<span class="math notranslate nohighlight">\(E\)</span>) and exact insphere-to-circumsphere quadrance ratios:</p>
-        <div class="table-wrap docutils container">
-        <table class="docutils align-default" id="id1">
-        <caption><span class="caption-text">Exact Platonic Sphere Ratios (<code class="docutils literal notranslate"><span class="pre">geometor.kepler.mysterium_spheres</span></code>)</span><a class="headerlink" href="#id1" title="Link to this table">¶</a></caption>
-        <colgroup>
-        <col style="width: 18.0%" />
-        <col style="width: 12.0%" />
-        <col style="width: 18.0%" />
-        <col style="width: 26.0%" />
-        <col style="width: 26.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>Solid</p></th>
-        <th class="head"><p>Schläfli</p></th>
-        <th class="head"><p>Planetary Pair</p></th>
-        <th class="head"><p>Exact Quadrance Ratio <span class="math notranslate nohighlight">\(Q_{\text{in}} / Q_{\text{out}}\)</span></p></th>
-        <th class="head"><p>Exact Radius Ratio <span class="math notranslate nohighlight">\(r_{\text{in}} / R_{\text{out}}\)</span> (Kepler 1596: <span class="math notranslate nohighlight">\(r_{\text{in}}\)</span> for <span class="math notranslate nohighlight">\(R=1000\)</span>)</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p><strong>Cube</strong></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\{4, 3\}\)</span></p></td>
-        <td><p>Saturn <span class="math notranslate nohighlight">\(\to\)</span> Jupiter</p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3} \approx 0.57735\)</span> (<code class="docutils literal notranslate"><span class="pre">577</span></code>)</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><strong>Tetrahedron</strong></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\{3, 3\}\)</span></p></td>
-        <td><p>Jupiter <span class="math notranslate nohighlight">\(\to\)</span> Mars</p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{1}{9}\)</span></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{1}{3} \approx 0.33333\)</span> (<code class="docutils literal notranslate"><span class="pre">333</span></code>)</p></td>
-        </tr>
-        <tr class="row-even"><td><p><strong>Dodecahedron</strong></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\{5, 3\}\)</span></p></td>
-        <td><p>Mars <span class="math notranslate nohighlight">\(\to\)</span> Earth</p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{5 + 2\sqrt{5}}{15} = \frac{4\phi + 3}{15}\)</span></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\sqrt{\frac{5 + 2\sqrt{5}}{15}} \approx 0.79465\)</span> (<code class="docutils literal notranslate"><span class="pre">795</span></code>)</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><strong>Icosahedron</strong></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\{3, 5\}\)</span></p></td>
-        <td><p>Earth <span class="math notranslate nohighlight">\(\to\)</span> Venus</p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{5 + 2\sqrt{5}}{15} = \frac{4\phi + 3}{15}\)</span></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\sqrt{\frac{5 + 2\sqrt{5}}{15}} \approx 0.79465\)</span> (<code class="docutils literal notranslate"><span class="pre">795</span></code>)</p></td>
-        </tr>
-        <tr class="row-even"><td><p><strong>Octahedron</strong></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\{3, 4\}\)</span></p></td>
-        <td><p>Venus <span class="math notranslate nohighlight">\(\to\)</span> Mercury</p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p></td>
-        <td><p><span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3} \approx 0.57735\)</span> (<code class="docutils literal notranslate"><span class="pre">577</span></code>; <code class="docutils literal notranslate"><span class="pre">707</span></code> for square-section circle)</p></td>
-        </tr>
-        </tbody>
-        </table>
-        </div>
+        <p>Kepler computes exact insphere-to-circumsphere radii normalized to <span class="math notranslate nohighlight">\(R_{\text{out}} = 1000\)</span> from the right triangles of <span class="xref std std-ref">Elements XIII</span> and Candalla’s <span class="xref std std-ref">Book XIV</span>–<span class="xref std std-ref">XV</span>, yielding <code class="docutils literal notranslate"><span class="pre">577</span></code> (<span class="math notranslate nohighlight">\(1/\sqrt{3}\)</span>) for Cube and Octahedron (noting <code class="docutils literal notranslate"><span class="pre">707</span></code> = <span class="math notranslate nohighlight">\(1/\sqrt{2}\)</span> for the Octahedron’s equatorial square circle), <code class="docutils literal notranslate"><span class="pre">333</span></code> (<span class="math notranslate nohighlight">\(1/3\)</span>) for the self-dual Tetrahedron, and <code class="docutils literal notranslate"><span class="pre">795</span></code> (<span class="math notranslate nohighlight">\(\sqrt{(5 + 2\sqrt{5})/15}\)</span>) identically for the dual Dodecahedron and Icosahedron.</p>
+        <p>By polar duality, swapping vertices and faces preserves edge count and the exact insphere-to-circumsphere quadrance ratios <span class="math notranslate nohighlight">\(Q_{\text{in}}/Q_{\text{out}}\)</span> (<span class="math notranslate nohighlight">\(\frac{1}{3}\)</span>, <span class="math notranslate nohighlight">\(\frac{1}{9}\)</span>, and <span class="math notranslate nohighlight">\(\frac{4\phi + 3}{15}\)</span>), anchoring the astronomical test of Chapters XIV–XV.</p>
         </section>
         </section>
 
@@ -339,7 +288,7 @@
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/kepler_3d_mysterium.js?v=1e79cc09"></script>

@@ -1,9 +1,10 @@
 :layout: book
+:canonical_id: Book I
 :order: 1
 :title: Book I: On the Origin of Regular Figures
-:excerpt: Book I of The Harmony of the World: On the Origin of Regular Harmonic Figures, recovering Euclid Book X, defining the eight degrees of geometric scibilitas, and demonstrating the non-constructibility of the regular heptagon.
+:tracks: English: index | Latin (1619): la | Summary: summary
+:excerpt: The eight degrees of geometric knowability from Euclid's Book X, the constructible regular polygons and stars, and the proof that the regular heptagon cannot be known.
 :card_image: _static/figures/fig06_scibilia_pentagon_vs_heptagon.svg
-:canonical_id: Book I
 
 .. _unit-3-harmonices-liber-i:
 .. _harmonices-mundi-liber-i:
@@ -12,7 +13,7 @@
 Book I: On the Origin of Regular Figures
 ========================================
 
-.. rubric:: *Harmonices Mundi Liber I: Geometricus, De ortu figurarum regularium, deque earumque cognatione ac proprietatibus* (Linz, 1619)
+.. rubric:: *Harmonices Mundi Liber I: Geometricus, De ortu figurarum regularium, deque earum cognatione ac proprietatibus* (Linz, 1619)
 
 Outline of Book I
 -----------------

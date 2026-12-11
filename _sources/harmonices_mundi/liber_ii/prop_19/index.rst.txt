@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XIX
+:subtitle: Six Ways of Filling a Plane with Two Species
 :order: 7
 :folio: harmonices_mundi:0069
 :folios: harmonices_mundi:0069, harmonices_mundi:0070, harmonices_mundi:0076

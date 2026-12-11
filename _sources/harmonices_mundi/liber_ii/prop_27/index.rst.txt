@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: Prop. XXVII
+:subtitle: Two Perfect Rhombic Solid Congruences
 :order: 16
 :folio: harmonices_mundi:0085
 :folios: harmonices_mundi:0085, harmonices_mundi:0081

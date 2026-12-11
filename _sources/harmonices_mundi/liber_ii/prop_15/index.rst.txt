@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XV
+:subtitle: At Least Three Plane Angles Form a Solid Angle
 :order: 3
 :folio: harmonices_mundi:0068
 :folios: harmonices_mundi:0068

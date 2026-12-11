@@ -1,10 +1,11 @@
 :layout: book
+:canonical_id: Book II
 :order: 2
 :title: Book II: On the Congruence of Figures
-:excerpt: Book II of The Harmony of the World: Architectonic Congruence of Regular Figures, complete classification of the 11 uniform Archimedean planar tilings, Figure Aa star congruence, and the 13 Archimedean solids.
+:tracks: English: index | Latin (1619): la | Summary: summary
+:excerpt: Architectonic congruence of regular plane and star figures, the uniform tilings of the plane, the stellar figure Aa, and the semiregular and regular solids.
 :card_image: harmonices_mundi/liber_ii/prop_25/0081.g1.png
 :media_style: dark-plate
-:canonical_id: Book II
 
 .. _unit-4-harmonices-liber-ii:
 .. _harmonices-mundi-liber-ii:

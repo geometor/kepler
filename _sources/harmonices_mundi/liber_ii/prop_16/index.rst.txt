@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: II.Prop. XVI
+:subtitle: Sum of Congruent Angles in the Plane and in a Solid
 :order: 4
 :folio: harmonices_mundi:0068
 :folios: harmonices_mundi:0068, harmonices_mundi:0069

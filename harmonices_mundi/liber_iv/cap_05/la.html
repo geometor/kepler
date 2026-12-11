@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../_static/kepler_codex.css?v=da14ece0" />
@@ -97,9 +97,9 @@
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
-            <a class="book-section-home-link" href="../../index.html">Harmony of the World</a>
+            <a class="book-section-home-link" href="../../title-la.html">Harmony of the World</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <a class="book-crumb-link" href="../index.html">Book IV</a>
+            <a class="book-crumb-link" href="../la.html">Liber IV</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
             <a class="book-crumb-link" href="index.html">IV.Cap. V</a>
           </nav>
@@ -163,7 +163,7 @@
               <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
             </marker>
           </defs>
-          <g id="elements">
+          <g data-layer="elements" id="elements">
             <circle class="geom-circle" cx="409.00" cy="371.00" r="346.00" fill="none" data-ref="( O1 A1 )" stroke="var(--geom-fg, #1e293b)" stroke-width="2.80"/>
             <path class="geom-line" d="M 125.45 87.45 L 409.00 371.00 L 692.55 654.55" fill="none" data-ref="/ S1 S2 /" stroke="var(--geom-accent, #d97706)" stroke-width="2.60"/>
             <circle class="geom-circle" cx="409.00" cy="1158.00" r="349.00" fill="none" data-ref="( O2 A2 )" stroke="var(--geom-fg, #1e293b)" stroke-width="2.80"/>
@@ -176,18 +176,18 @@
             <path class="geom-line" d="M 313.54 1062.54 L 265.81 1110.27 L 218.08 1158.00" fill="none" data-ref="ang_sq_1" stroke="#10b981" stroke-width="2.20"/>
             <path class="geom-line" d="M 313.54 1253.46 L 265.81 1205.73 L 218.08 1158.00" fill="none" data-ref="ang_sq_2" stroke="#10b981" stroke-width="2.20"/>
           </g>
-          <g id="graphics">
+          <g data-layer="graphics" id="graphics">
           </g>
-          <g id="highlights" style="pointer-events: none;">
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
             <polygon class="geom-polygon" points="162.22,911.22 655.78,911.22 655.78,1404.78 162.22,1404.78" data-ref="&lt; S3 Q2 Q3 S4 &gt;"/>
           </g>
-          <g id="points">
+          <g data-layer="points" id="points">
             <circle class="geom-point" cx="409.00" cy="371.00" r="6.00" data-ref="O1"/>
             <circle class="geom-point" cx="409.00" cy="1158.00" r="6.00" data-ref="O2"/>
           </g>
-          <g id="labels">
-            <text class="geom-label" x="409.00" y="25.00" text-anchor="middle" dominant-baseline="central" style="font-size: 18.0px;" data-ref="O1">Opposition (180° · 1:2)</text>
-            <text class="geom-label" x="409.00" y="760.00" text-anchor="middle" dominant-baseline="central" style="font-size: 18.0px;" data-ref="O2">Quartile (90° · 3:4)</text>
+          <g data-layer="labels" id="labels">
+            <text class="geom-label" x="409.00" y="25.00" text-anchor="middle" dominant-baseline="central" style="font-size: 18.0px; font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" data-ref="O1">Opposition (180° · 1:2)</text>
+            <text class="geom-label" x="409.00" y="760.00" text-anchor="middle" dominant-baseline="central" style="font-size: 18.0px; font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" data-ref="O2">Quartile (90° · 3:4)</text>
           </g>
         </svg>
         <figcaption>Vectorisatio calibrata Figura I (Oppositio 180°) &amp; Figura II (Quadratus 90°).</figcaption>
@@ -282,7 +282,10 @@
         <p><em>Cum igitur Propositiones nostrae praecipuum ad Efficaciam momentum collocent in congruentia figurae praecipuae, hoc est circumferentialis: manifestum est, Pentagonum &amp; stellam ejus, congruere cum suae quamque speciei figuris, ad solidum perfectum formandum, ut jam modo dictum; congruere etiam inter se pulchre ad planum sternendum. Decagonus vicissim &amp; Octogonus cum stellis suis, quaque cum suae speciei aliis, in solido congruere non possunt. Congruunt quidem, Decagonus &amp; Octogonus, sed cum aliis non omnibus sui generis; stellae vero inchoant aliquam congruentiam in solido, at non absolvunt: etiam in plano ignobilior est earum congruentia, quia nec mutuas tradunt operas, quaevis figura cum sua stella solitaria, ut Pentagonus cum sua: sed cum illis suis stellis, &amp; Octogonus cum Tetragono, in societatem veniunt, congruentiae alienae, illamque, quo minus continuari possit, ipse Decagonus impedit: Stella ejus esiam</em> <a class="footnote-reference brackets" href="#f-0239-esiam" id="id31" role="doc-noteref"><span class="fn-bracket">[</span>31<span class="fn-bracket">]</span></a> <em>hiulcam in mediis interceptis spaciis facit congruentiam. Octogonus vero &amp; stella ejus, alternis juvant continuationem congruentiae, admixtis Quadratis; Congruentia fit diversiformis. Ita pene pares sunt hae quatuor in congruentia plana; praesertim cum areas utraeque figurae habeant ineffabiles. At in scibilitate multum praecellit secta Pentagonica. Primum si centrales figuras consideremus, quae sunt hic jam Pentagonus &amp; Stella ejus, illarum quidem latera sub eandem speciem ineffabilium cadunt, cum lateribus Octogoni &amp; stellae; existentia Elasson &amp; Mizon: sin circumferentiales, quae hic sunt latera Decagoni &amp; stellae ejus: illa non tantum sunt ex specie nobiliori Binominum &amp; Apotomarum, cum Octogonicae lineae sint ex quarta specie, quae est Mizonum &amp; Elassonum: sed acquirunt etiam omnia latera Pentagonica</em> <a class="footnote-reference brackets" href="#f-0239-pentagonica" id="id32" role="doc-noteref"><span class="fn-bracket">[</span>32<span class="fn-bracket">]</span></a> <em>sectae, nobilissimam proprietatem sectionis secundum extrema &amp; medium; quae plane nihil attinet lineas Octogonicas.</em> <a class="footnote-reference brackets" href="#f-0239-m1" id="id33" role="doc-noteref"><span class="fn-bracket">[</span>33<span class="fn-bracket">]</span></a> <em>Quod si Octogonica secta nonnihil praepollere visa est in Congruentia; hic jam vicissim, multo fortius deprimitur a Pentagonica. Recte igitur utrasque, ut de praestantia contendentes, in unam classem redegi, praemissa tamen Pentagonica. Consulatur de his identidem liber I.</em></p>
         <div class="kepler-plate-pair docutils container">
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 970" width="520" height="970" data-graphic-id="0239.g1" data-folio="0239" data-graphic="g1" role="img" aria-label="Harmonices Mundi IV.5 Celestial Aspect Star Polygons (Decagram, Decagon, Octagram)">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 2464" width="770" height="2464" data-coord-space="pixel" data-graphic-id="0239.g1" data-folio="0239" data-graphic="g1" role="img" aria-label="Harmonices Mundi IV.5 (p. 149): Quintile/Biquintile, Decile, and Octile/Trioctile aspect circles" data-svg-scope="s-28fba42d">
+          <style>
+            svg[data-svg-scope="s-28fba42d"] .geom-glyph { font-family: "DejaVu Sans", "Noto Sans Symbols", sans-serif; font-weight: 400 }
+          </style>
           <defs>
             <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
               <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
@@ -297,71 +300,80 @@
               <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
             </marker>
           </defs>
-          <g id="elements">
-            <circle class="geom-circle" cx="260.00" cy="175.00" r="128.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.8" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 260.00 47.00 L 320.87 130.78 L 381.74 214.55" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 335.24 71.45 L 335.24 175.00 L 335.24 278.55" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 381.74 135.45 L 320.87 219.22 L 260.00 303.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 381.74 214.55 L 283.25 246.55 L 184.76 278.55" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 335.24 278.55 L 236.75 246.55 L 138.26 214.55" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 260.00 303.00 L 199.13 219.22 L 138.26 135.45" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 184.76 278.55 L 184.76 175.00 L 184.76 71.45" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 138.26 214.55 L 199.13 130.78 L 260.00 47.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 138.26 135.45 L 236.75 103.45 L 335.24 71.45" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 184.76 71.45 L 283.25 103.45 L 381.74 135.45" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.50" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 260.00 175.00 L 305.89 111.83 L 351.79 48.66" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.70" data-ref="cQUINT"/>
-            <path class="geom-line" d="M 260.00 175.00 L 214.11 111.83 L 168.21 48.66" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.70" data-ref="cQUINT"/>
-            <circle class="geom-circle" cx="260.00" cy="485.00" r="128.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.8" data-ref="cDEC"/>
-            <path class="geom-line" d="M 388.00 485.00 L 375.78 522.62 L 363.55 560.24" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 363.55 560.24 L 331.55 583.49 L 299.55 606.74" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 299.55 606.74 L 260.00 606.74 L 220.45 606.74" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 220.45 606.74 L 188.45 583.49 L 156.45 560.24" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 156.45 560.24 L 144.22 522.62 L 132.00 485.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 132.00 485.00 L 144.22 447.38 L 156.45 409.76" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 156.45 409.76 L 188.45 386.51 L 220.45 363.26" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 220.45 363.26 L 260.00 363.26 L 299.55 363.26" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 299.55 363.26 L 331.55 386.51 L 363.55 409.76" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 363.55 409.76 L 375.78 447.38 L 388.00 485.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cDEC"/>
-            <path class="geom-line" d="M 260.00 485.00 L 196.83 530.89 L 133.66 576.79" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.70" data-ref="cDEC"/>
-            <path class="geom-line" d="M 260.00 485.00 L 181.92 485.00 L 103.84 485.00" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.70" data-ref="cDEC"/>
-            <path class="geom-line" d="M 232.00 471.00 L 241.53 487.50 L 251.05 504.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cDEC"/>
-            <path class="geom-line" d="M 251.05 482.00 L 241.53 498.50 L 232.00 515.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cDEC"/>
-            <path class="geom-line" d="M 251.05 504.00 L 232.00 504.00 L 212.95 504.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cDEC"/>
-            <path class="geom-line" d="M 232.00 515.00 L 222.47 498.50 L 212.95 482.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cDEC"/>
-            <path class="geom-line" d="M 212.95 504.00 L 222.47 487.50 L 232.00 471.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cDEC"/>
-            <path class="geom-line" d="M 212.95 482.00 L 232.00 482.00 L 251.05 482.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cDEC"/>
-            <circle class="geom-circle" cx="260.00" cy="795.00" r="128.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.8" data-ref="cOCT"/>
-            <path class="geom-line" d="M 260.00 667.00 L 305.25 776.25 L 350.51 885.51" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 350.51 704.49 L 305.25 813.75 L 260.00 923.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 388.00 795.00 L 278.75 840.25 L 169.49 885.51" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 350.51 885.51 L 241.25 840.25 L 132.00 795.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 260.00 923.00 L 214.75 813.75 L 169.49 704.49" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 169.49 885.51 L 214.75 776.25 L 260.00 667.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 132.00 795.00 L 241.25 749.75 L 350.51 704.49" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 169.49 704.49 L 278.75 749.75 L 388.00 795.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.60" data-ref="cOCT"/>
-            <path class="geom-line" d="M 260.00 795.00 L 260.00 716.92 L 260.00 638.84" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.70" data-ref="cOCT"/>
-            <path class="geom-line" d="M 260.00 795.00 L 204.79 850.21 L 149.58 905.42" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.70" data-ref="cOCT"/>
-            <path class="geom-line" d="M 263.87 793.72 L 256.29 801.29 L 248.72 808.87" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 248.72 808.87 L 238.00 808.87 L 227.28 808.87" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 227.28 808.87 L 219.71 801.29 L 212.13 793.72" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 212.13 793.72 L 212.13 783.00 L 212.13 772.28" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 212.13 772.28 L 219.71 764.71 L 227.28 757.13" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 227.28 757.13 L 238.00 757.13 L 248.72 757.13" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 248.72 757.13 L 256.29 764.71 L 263.87 772.28" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
-            <path class="geom-line" d="M 263.87 772.28 L 263.87 783.00 L 263.87 793.72" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.20" data-ref="cOCT"/>
+          <g data-layer="graphics" id="graphics">
           </g>
-          <g id="graphics">
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
           </g>
-          <g id="highlights"/>
-          <g id="points">
-            <circle class="geom-point" cx="260.00" cy="175.00" r="4.5" fill="var(--geom-fg, #1e293b)" data-ref="cQUINT"/>
-            <circle class="geom-point" cx="260.00" cy="485.00" r="4.5" fill="var(--geom-fg, #1e293b)" data-ref="cDEC"/>
-            <circle class="geom-point" cx="260.00" cy="795.00" r="4.5" fill="var(--geom-fg, #1e293b)" data-ref="cOCT"/>
+          <g data-layer="elements" id="elements">
+            <circle class="geom-circle" cx="437.00" cy="438.00" r="330.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.6" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 538.98 124.15 L 322.99 281.08 L 107.00 438.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 335.02 124.15 L 252.52 378.06 L 170.02 631.97" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 170.02 244.03 L 252.52 497.94 L 335.02 751.85" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 107.00 438.00 L 322.99 594.92 L 538.98 751.85" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 170.02 631.97 L 437.00 631.97 L 703.98 631.97" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 335.02 751.85 L 551.01 594.92 L 767.00 438.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 538.98 751.85 L 621.48 497.94 L 703.98 244.03" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 703.98 631.97 L 621.48 378.06 L 538.98 124.15" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 767.00 438.00 L 551.01 281.08 L 335.02 124.15" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 703.98 244.03 L 437.00 244.03 L 170.02 244.03" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 437.00 338.00 L 398.01 366.33 L 359.01 394.66" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.80" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 359.01 394.66 L 373.91 440.50 L 388.80 486.34" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.80" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 388.80 486.34 L 437.00 486.34 L 485.20 486.34" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.80" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 485.20 486.34 L 500.09 440.50 L 514.99 394.66" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.80" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 514.99 394.66 L 475.99 366.33 L 437.00 338.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.80" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 437.00 438.00 L 593.95 323.97 L 750.90 209.94" fill="none" stroke="var(--geom-accent, #c88a1e)" stroke-width="2.40" data-ref="cQUINT"/>
+            <path class="geom-line" d="M 437.00 438.00 L 280.05 323.97 L 123.10 209.94" fill="none" stroke="var(--geom-accent, #c88a1e)" stroke-width="2.40" data-ref="cQUINT"/>
+            <circle class="geom-circle" cx="405.00" cy="1255.00" r="350.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.6" data-ref="cDEC"/>
+            <path class="geom-line" d="M 737.87 1146.84 L 674.30 1059.34 L 610.72 971.84" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 610.72 971.84 L 507.86 938.42 L 405.00 905.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 405.00 905.00 L 302.14 938.42 L 199.28 971.84" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 199.28 971.84 L 135.70 1059.34 L 72.13 1146.84" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 72.13 1146.84 L 72.13 1255.00 L 72.13 1363.16" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 72.13 1363.16 L 135.70 1450.66 L 199.28 1538.16" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 199.28 1538.16 L 302.14 1571.58 L 405.00 1605.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 405.00 1605.00 L 507.86 1571.58 L 610.72 1538.16" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 610.72 1538.16 L 674.30 1450.66 L 737.87 1363.16" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 737.87 1363.16 L 737.87 1255.00 L 737.87 1146.84" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cDEC"/>
+            <path class="geom-line" d="M 361.00 1193.00 L 328.09 1250.00 L 295.18 1307.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cDEC"/>
+            <path class="geom-line" d="M 295.18 1307.00 L 361.00 1307.00 L 426.82 1307.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cDEC"/>
+            <path class="geom-line" d="M 426.82 1307.00 L 393.91 1250.00 L 361.00 1193.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cDEC"/>
+            <path class="geom-line" d="M 361.00 1345.00 L 393.91 1288.00 L 426.82 1231.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cDEC"/>
+            <path class="geom-line" d="M 426.82 1231.00 L 361.00 1231.00 L 295.18 1231.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cDEC"/>
+            <path class="geom-line" d="M 295.18 1231.00 L 328.09 1288.00 L 361.00 1345.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cDEC"/>
+            <path class="geom-line" d="M 405.00 1255.00 L 201.00 1255.00 L -3.00 1255.00" fill="none" stroke="var(--geom-accent, #c88a1e)" stroke-width="2.40" data-ref="cDEC"/>
+            <path class="geom-line" d="M 405.00 1255.00 L 239.96 1374.91 L 74.92 1494.82" fill="none" stroke="var(--geom-accent, #c88a1e)" stroke-width="2.40" data-ref="cDEC"/>
+            <circle class="geom-circle" cx="425.00" cy="2060.00" r="342.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.6" data-ref="cOCT"/>
+            <path class="geom-line" d="M 425.00 1718.00 L 304.08 2009.92 L 183.17 2301.83" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 183.17 1818.17 L 304.08 2110.08 L 425.00 2402.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 83.00 2060.00 L 374.92 2180.92 L 666.83 2301.83" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 183.17 2301.83 L 475.08 2180.92 L 767.00 2060.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 425.00 2402.00 L 545.92 2110.08 L 666.83 1818.17" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 666.83 2301.83 L 545.92 2009.92 L 425.00 1718.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 767.00 2060.00 L 475.08 1939.08 L 183.17 1818.17" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 666.83 1818.17 L 374.92 1939.08 L 83.00 2060.00" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="2.20" data-ref="cOCT"/>
+            <path class="geom-line" d="M 456.91 2013.39 L 435.26 1991.74 L 413.61 1970.09" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 413.61 1970.09 L 383.00 1970.09 L 352.39 1970.09" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 352.39 1970.09 L 330.74 1991.74 L 309.09 2013.39" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 309.09 2013.39 L 309.09 2044.00 L 309.09 2074.61" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 309.09 2074.61 L 330.74 2096.26 L 352.39 2117.91" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 352.39 2117.91 L 383.00 2117.91 L 413.61 2117.91" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 413.61 2117.91 L 435.26 2096.26 L 456.91 2074.61" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 456.91 2074.61 L 456.91 2044.00 L 456.91 2013.39" fill="none" stroke="var(--geom-fg, #18181b)" stroke-width="1.70" data-ref="cOCT"/>
+            <path class="geom-line" d="M 425.00 2060.00 L 425.00 1860.00 L 425.00 1660.00" fill="none" stroke="var(--geom-accent, #c88a1e)" stroke-width="2.40" data-ref="cOCT"/>
+            <path class="geom-line" d="M 425.00 2060.00 L 283.58 2201.42 L 142.16 2342.84" fill="none" stroke="var(--geom-accent, #c88a1e)" stroke-width="2.40" data-ref="cOCT"/>
           </g>
-          <g id="labels">
-            <text x="260.00" y="331.00" text-anchor="middle" font-size="14" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="cQUINT">Quintile &amp; Biquintile ({10/3} &amp; Pentagon)</text>
-            <text x="260.00" y="641.00" text-anchor="middle" font-size="14" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="cDEC">Decile (Decagon &amp; Inner Hexagram)</text>
-            <text x="260.00" y="951.00" text-anchor="middle" font-size="14" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="cOCT">Octile &amp; Trioctile ({8/3} &amp; Octagon)</text>
+          <g data-layer="points" id="points">
+            <circle class="geom-point" cx="437.00" cy="438.00" r="8.0" fill="var(--geom-fg, #18181b)" data-ref="cQUINT"/>
+            <circle class="geom-point" cx="405.00" cy="1255.00" r="8.0" fill="var(--geom-fg, #18181b)" data-ref="cDEC"/>
+            <circle class="geom-point" cx="425.00" cy="2060.00" r="8.0" fill="var(--geom-fg, #18181b)" data-ref="cOCT"/>
+          </g>
+          <g data-layer="labels" id="labels">
+            <text class="geom-label geom-glyph" x="750.90" y="209.94" text-anchor="middle" dominant-baseline="central" style="font-size: 26.0px; font-style: normal; font-family: 'DejaVu Sans', 'Noto Sans Symbols', sans-serif; font-weight: 400;" data-ref="cQUINT">★</text>
+            <text class="geom-label geom-glyph" x="123.10" y="209.94" text-anchor="middle" dominant-baseline="central" style="font-size: 26.0px; font-style: normal; font-family: 'DejaVu Sans', 'Noto Sans Symbols', sans-serif; font-weight: 400;" data-ref="cQUINT">★</text>
+            <text class="geom-label geom-glyph" x="-3.00" y="1255.00" text-anchor="middle" dominant-baseline="central" style="font-size: 26.0px; font-style: normal; font-family: 'DejaVu Sans', 'Noto Sans Symbols', sans-serif; font-weight: 400;" data-ref="cDEC">★</text>
+            <text class="geom-label geom-glyph" x="74.92" y="1494.82" text-anchor="middle" dominant-baseline="central" style="font-size: 26.0px; font-style: normal; font-family: 'DejaVu Sans', 'Noto Sans Symbols', sans-serif; font-weight: 400;" data-ref="cDEC">★</text>
+            <text class="geom-label geom-glyph" x="425.00" y="1660.00" text-anchor="middle" dominant-baseline="central" style="font-size: 26.0px; font-style: normal; font-family: 'DejaVu Sans', 'Noto Sans Symbols', sans-serif; font-weight: 400;" data-ref="cOCT">★</text>
+            <text class="geom-label geom-glyph" x="142.16" y="2342.84" text-anchor="middle" dominant-baseline="central" style="font-size: 26.0px; font-style: normal; font-family: 'DejaVu Sans', 'Noto Sans Symbols', sans-serif; font-weight: 400;" data-ref="cOCT">★</text>
           </g>
         </svg>
         <figcaption>Vectorisatio calibrata Decagon/Pentagram and Octagon/Octagram aspect congruences.</figcaption>
@@ -692,7 +704,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../../_static/js/kepler_3d_mysterium.js?v=1e79cc09"></script>
   <script src="../../../_static/js/search_highlight.js"></script>
 

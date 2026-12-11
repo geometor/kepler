@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/kepler_codex.css?v=da14ece0" />
@@ -168,6 +168,9 @@
         </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.kepler.strena_packing.construct_hexagonal_rosette" title="geometor.kepler.strena_packing.construct_hexagonal_rosette"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_hexagonal_rosette</span></code></a>([model]) → geometor.model.Model</p></td>
         <td><p>Construct Kepler's planar 7-circle hexagonal close-packing / snowflake rosette.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.kepler.strena_packing.construct_maraldi_rhombus_model" title="geometor.kepler.strena_packing.construct_maraldi_rhombus_model"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_maraldi_rhombus_model</span></code></a>([model]) → geometor.model.Model</p></td>
+        <td><p>Construct <em>Strena</em> Sec. II (fol. <code class="docutils literal notranslate"><span class="pre">0028</span></code>): single face of the Rhombic Dodecahedron.</p></td>
         </tr>
         </tbody>
         </table>
@@ -360,6 +363,16 @@
         hexagon and all 7 mutually tangent unit circles with zero floating-point values.</p>
         </dd></dl>
 
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.kepler.strena_packing.construct_maraldi_rhombus_model">
+        <span class="sig-prename descclassname"><span class="pre">geometor.kepler.strena_packing.</span></span><span class="sig-name descname"><span class="pre">construct_maraldi_rhombus_model</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">geometor.model.Model</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">geometor.model.Model</span></span></span><a class="headerlink" href="#geometor.kepler.strena_packing.construct_maraldi_rhombus_model" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct <em>Strena</em> Sec. II (fol. <code class="docutils literal notranslate"><span class="pre">0028</span></code>): single face of the Rhombic Dodecahedron.</p>
+        <p>Using <code class="docutils literal notranslate"><span class="pre">Model(...,</span> <span class="pre">auto_intersect=False)</span></code> over <code class="docutils literal notranslate"><span class="pre">Q(sqrt(2))</span></code>, constructs diamond
+        <code class="docutils literal notranslate"><span class="pre">M-P-O-N</span></code> with semi-axes <code class="docutils literal notranslate"><span class="pre">sqrt(2)</span></code> and <code class="docutils literal notranslate"><span class="pre">1</span></code>, proves all four edge quadrances
+        equal <code class="docutils literal notranslate"><span class="pre">3</span></code>, and proves the vertex spread <code class="docutils literal notranslate"><span class="pre">line_spread(side1,</span> <span class="pre">side2)</span> <span class="pre">==</span> <span class="pre">8/9</span></code>
+        (corresponding to the Maraldi obtuse angle <code class="docutils literal notranslate"><span class="pre">arccos(-1/3)</span> <span class="pre">~</span> <span class="pre">109</span> <span class="pre">deg</span> <span class="pre">28'</span> <span class="pre">16''</span></code>).</p>
+        </dd></dl>
+
         </section>
         </section>
 
@@ -483,7 +496,7 @@
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../../../../_static/js/kepler_3d_mysterium.js?v=1e79cc09"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 

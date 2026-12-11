@@ -1,5 +1,6 @@
 :layout: book
 :canonical_id: V.Prooemium
+:subtitle: On the Most Perfect Harmony of Celestial Motions
 :order: 0
 :folio: harmonices_mundi:0268
 :folios: harmonices_mundi:0268, harmonices_mundi:0269, harmonices_mundi:0270

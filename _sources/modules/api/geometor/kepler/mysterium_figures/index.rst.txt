@@ -1,0 +1,166 @@
+geometor.kepler.mysterium_figures
+=================================
+
+.. py:module:: geometor.kepler.mysterium_figures
+
+.. autoapi-nested-parse::
+
+   Exact symbolic constructions and calibrated ``.euclid-graphic`` SVGs for *Mysterium Cosmographicum*.
+
+   Generates canonical 5-layer ``.euclid-graphic`` vectorizations in
+   ``resources/mysterium_cosmographicum/folios/`` constructed strictly from exact
+   ``SymPy`` algebraic coordinates and Kepler's / Copernicus's / Mästlin's expressed
+   astronomical proportions, calibrated cleanly to the 1596 Tübingen woodcuts.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.kepler.mysterium_figures.REPO_ROOT
+   geometor.kepler.mysterium_figures.MYSTERIUM_FOLIOS
+   geometor.kepler.mysterium_figures.SVG_BUILDERS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.kepler.mysterium_figures.PixelStageBuilder
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.kepler.mysterium_figures.build_0052_g1
+   geometor.kepler.mysterium_figures.build_0016_g1
+   geometor.kepler.mysterium_figures.build_0026_g1
+   geometor.kepler.mysterium_figures.build_0027_g1
+   geometor.kepler.mysterium_figures.build_0059_g1
+   geometor.kepler.mysterium_figures.build_0062_g1
+   geometor.kepler.mysterium_figures.generate_mysterium_batch1
+
+
+Module Contents
+---------------
+
+.. py:data:: REPO_ROOT
+
+.. py:data:: MYSTERIUM_FOLIOS
+
+.. py:class:: PixelStageBuilder(folio: str, graphic: str, aria_label: str, width: int, height: int)
+
+   5-layer ``.euclid-graphic`` SVG emitter in calibrated scan pixel coordinates.
+
+
+   .. py:attribute:: folio
+
+
+   .. py:attribute:: graphic
+
+
+   .. py:attribute:: aria_label
+
+
+   .. py:attribute:: width
+
+
+   .. py:attribute:: height
+
+
+   .. py:attribute:: graphics
+      :type:  list[str]
+      :value: []
+
+
+
+   .. py:attribute:: highlights
+      :type:  list[str]
+      :value: []
+
+
+
+   .. py:attribute:: elements
+      :type:  list[str]
+      :value: []
+
+
+
+   .. py:attribute:: points
+      :type:  list[str]
+      :value: []
+
+
+
+   .. py:attribute:: labels
+      :type:  list[str]
+      :value: []
+
+
+
+   .. py:method:: add_segment(p1: tuple[float, float], p2: tuple[float, float], *, data_ref: str = '', aliases: list[str] | None = None, cls: str = 'geom-line', stroke: str | None = None, stroke_width: float = 2.0, dashed: bool = False, opacity: float | None = None, layer: str = 'elements') -> None
+
+
+   .. py:method:: add_circle(cx: float, cy: float, r: float, *, data_ref: str = '', aliases: list[str] | None = None, cls: str = 'geom-circle', stroke: str | None = None, stroke_width: float = 2.0, dashed: bool = False, opacity: float | None = None) -> None
+
+
+   .. py:method:: add_arc_ccw(cx: float, cy: float, r: float, start_deg: float, end_deg: float, *, data_ref: str = '', aliases: list[str] | None = None, cls: str = 'geom-arc', stroke: str | None = None, stroke_width: float = 2.0, dashed: bool = False, highlight_overlay: bool = False) -> None
+
+      Emit a 2-segment open circular arc (math CCW degrees).
+
+
+
+   .. py:method:: add_wedge(pts: list[tuple[float, float]], *, data_ref: str, cls: str = 'wedge') -> None
+
+
+   .. py:method:: add_point(x: float, y: float, *, data_ref: str, r: float = 3.2, fill: str | None = None) -> None
+
+
+   .. py:method:: add_label(x: float, y: float, text: str, *, data_ref: str = '', font_size: float = 14.0, anchor: str = 'middle', fill: str | None = None, is_glyph: bool = False) -> None
+
+
+   .. py:method:: render() -> str
+
+
+.. py:function:: build_0052_g1() -> str
+
+   Cap. XII (p. 42) — Six vertical circle-inscribed polygons and star polygons (297x1175).
+
+
+.. py:function:: build_0016_g1() -> str
+
+   Praefatio (p. 9) — Schema magnarum Coniunctionum 40-chord rosette (1500x1500).
+
+
+.. py:function:: build_0026_g1() -> str
+
+   Tabella I (post Cap. I, p. 18) — Copernican heliocentric orbs & annual parallaxes.
+
+
+.. py:function:: build_0027_g1() -> str
+
+   Tabella II (post Cap. I, p. 18) — Ptolemaic epicycles & prosthaphaeresis arcs.
+
+
+.. py:function:: build_0059_g1() -> str
+
+   Tabella IIII (Cap. XIV, p. 49) — True widths of the 6 Copernican shells & Platonic gaps.
+
+
+.. py:function:: build_0062_g1() -> str
+
+   Tabella V (Cap. XV, p. 51) — Mästlin's twin eccentric centers (AD 140 vs. AD 1525).
+
+
+.. py:data:: SVG_BUILDERS
+
+.. py:function:: generate_mysterium_batch1() -> list[str]
+
+   Write calibrated Batch 1 ``.euclid-graphic`` SVGs into ``resources/mysterium_cosmographicum/folios/``.
+
+

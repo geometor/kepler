@@ -12,4 +12,8 @@ Definitio III
 
 .. rst-class:: latin-source
 
-Semiregulares sunt, quae angulos variantes, latera quatuor habent aequalia ; ut Rhombi *NMPO* ; *GEKD*.
+.. picture:: 0025.g2.svg
+   :alt: Rhombi semiregulares aequilateri NMPO et GEKD.
+   :caption: **Schema (III. Def., f. 7):** Rhombi aequilateri semiregulares :g:`NMPO <0025.g2:< N M P O >>` et :g:`GEKD <0025.g2:< G E K D >>`.
+
+Semiregulares sunt, quae angulos variantes, latera quatuor habent aequalia ; ut Rhombi :g:`NMPO <0025.g2:< N M P O >>` ; :g:`GEKD <0025.g2:< G E K D >>`.

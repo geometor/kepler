@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. IX
+:subtitle: Demonstration (Porima)
 :order: 10
 :folio: harmonices_mundi:0026
 :folios: harmonices_mundi:0026
-:excerpt: Kepler defines geometric demonstration (porima), separating finite plane determinations from mechanical curves or trial approximations that confer no scientific knowledge.
+:excerpt: Geometric demonstration (porima), separating finite plane determinations from mechanical curves or trial approximations.
 
 .. _hm-liber-i-def_09-en:
 .. _hm-liber-i-def_09:

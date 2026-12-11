@@ -13,7 +13,7 @@
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
     </marker>
   </defs>
-  <g id="elements">
+  <g data-layer="elements" id="elements">
     <circle class="geom-circle" cx="260.00" cy="220.00" r="175.00" fill="none" stroke="var(--geom-fg, #1e293b)" stroke-width="1.6" opacity="0.7" data-ref="solid_cube"/>
     <path class="geom-line poly-hidden" d="M 237.20 52.00 L 238.32 141.96 L 239.44 231.93" fill="none" stroke="var(--geom-muted, #64748b)" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.55" data-ref="solid_cube"/>
     <path class="geom-line poly-hidden" d="M 239.44 231.93 L 176.90 273.44 L 114.36 314.95" fill="none" stroke="var(--geom-muted, #64748b)" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.55" data-ref="solid_cube"/>
@@ -62,7 +62,7 @@
     <path class="geom-line poly-hidden" d="M 352.87 714.04 L 382.07 712.95 L 411.27 711.87" fill="none" stroke="var(--geom-muted, #64748b)" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.55" data-ref="solid_octahedron"/>
     <path class="geom-line poly-hidden" d="M 352.87 714.04 L 369.46 739.10 L 386.05 764.16" fill="none" stroke="var(--geom-muted, #64748b)" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.55" data-ref="solid_octahedron"/>
   </g>
-  <g id="graphics">
+  <g data-layer="graphics" id="graphics">
     <polygon class="poly-face" points="421.46,89.97 237.20,52.00 98.54,111.56 301.27,165.42" fill="#6c91ba" fill-opacity="0.88" stroke="var(--geom-fg, #1e293b)" stroke-width="1.5" stroke-linejoin="round" data-ref="solid_cube"/>
     <polygon class="poly-face" points="421.46,89.97 301.27,165.42 297.35,388.00 407.25,285.12" fill="#6385ab" fill-opacity="0.88" stroke="var(--geom-fg, #1e293b)" stroke-width="1.5" stroke-linejoin="round" data-ref="solid_cube"/>
     <polygon class="poly-face" points="301.27,165.42 98.54,111.56 114.36,314.95 297.35,388.00" fill="#6385ab" fill-opacity="0.88" stroke="var(--geom-fg, #1e293b)" stroke-width="1.5" stroke-linejoin="round" data-ref="solid_cube"/>
@@ -82,13 +82,13 @@
     <polygon class="poly-face" points="427.54,733.99 352.46,737.61 386.05,764.16" fill="#6385ab" fill-opacity="0.88" stroke="var(--geom-fg, #1e293b)" stroke-width="1.5" stroke-linejoin="round" data-ref="solid_octahedron"/>
     <polygon class="poly-face" points="427.54,733.99 386.05,675.84 352.46,737.61" fill="#6385ab" fill-opacity="0.88" stroke="var(--geom-fg, #1e293b)" stroke-width="1.5" stroke-linejoin="round" data-ref="solid_octahedron"/>
   </g>
-  <g id="highlights"/>
-  <g id="points"/>
-  <g id="labels">
-    <text x="260.00" y="413.00" text-anchor="middle" font-size="13" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="solid_cube">1. Cubus</text>
-    <text x="160.00" y="693.00" text-anchor="middle" font-size="13" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="solid_tetrahedron">2. Pyramis</text>
-    <text x="390.00" y="555.00" text-anchor="middle" font-size="13" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="solid_dodecahedron">3. Dodecaedron</text>
-    <text x="390.00" y="677.00" text-anchor="middle" font-size="13" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="solid_icosahedron">4. Icosaedron</text>
-    <text x="390.00" y="784.00" text-anchor="middle" font-size="13" font-style="italic" fill="var(--geom-fg, #1e293b)" data-ref="solid_octahedron">5. Octaedron</text>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;"/>
+  <g data-layer="points" id="points"/>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="260.00" y="413.00" text-anchor="middle" font-size="13" style="font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" fill="var(--geom-fg, #1e293b)" data-ref="solid_cube">1. Cubus</text>
+    <text class="geom-label" x="160.00" y="693.00" text-anchor="middle" font-size="13" style="font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" fill="var(--geom-fg, #1e293b)" data-ref="solid_tetrahedron">2. Pyramis</text>
+    <text class="geom-label" x="390.00" y="555.00" text-anchor="middle" font-size="13" style="font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" fill="var(--geom-fg, #1e293b)" data-ref="solid_dodecahedron">3. Dodecaedron</text>
+    <text class="geom-label" x="390.00" y="677.00" text-anchor="middle" font-size="13" style="font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" fill="var(--geom-fg, #1e293b)" data-ref="solid_icosahedron">4. Icosaedron</text>
+    <text class="geom-label" x="390.00" y="784.00" text-anchor="middle" font-size="13" style="font-style: normal; font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-weight: 700;" fill="var(--geom-fg, #1e293b)" data-ref="solid_octahedron">5. Octaedron</text>
   </g>
 </svg>

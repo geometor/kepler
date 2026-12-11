@@ -1,4 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 410" width="560" height="410" class="euclid-graphic" data-graphic-id="0048.g1" data-folio="0048" data-graphic="g1" role="img" aria-label="Four Unrolled Equatorial Zodiacal Belts of the Dodecahedron, Icosahedron, and Octahedron">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 410" width="560" height="410" class="geometor-svg euclid-graphic" data-graphic-id="0048.g1" data-folio="0048" data-graphic="g1" role="img" aria-label="Four Unrolled Equatorial Zodiacal Belts of the Dodecahedron, Icosahedron, and Octahedron">
+  <style>
+    .geometor-svg {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-secondary: #64748b;
+      --geom-point-stroke: #ffffff;
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+    }
+    .geom-label {
+      fill: var(--geom-fg, #18181b);
+      font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+    .geom-glyph {
+      font-family: "DejaVu Sans", "Noto Sans Symbols", "Fira Sans", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+    }
+    .geom-line, .geom-circle, .geom-arc { stroke: var(--geom-fg, #18181b); }
+    .geom-dashed { stroke: var(--geom-secondary, #64748b); stroke-dasharray: 5 4; }
+    .geom-point { fill: var(--geom-fg, #18181b); stroke: var(--geom-point-stroke, #ffffff); stroke-width: 1.5; }
+    .geom-polygon { fill: var(--geom-accent, #c88a1e); fill-opacity: 0.08; stroke: none; }
+  </style>
   <defs>
     <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.6" stroke-linecap="round"/>
@@ -13,7 +39,11 @@
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="var(--geom-assert, #16a34a)" stroke-width="1.4" stroke-linecap="round"/>
     </marker>
   </defs>
-  <g id="elements">
+  <g data-layer="graphics" id="graphics">
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
     <path class="geom-line" d="M 40.00 58.00 L 280.00 58.00 L 520.00 58.00" fill="none" stroke-width="1.4"/>
     <path class="geom-line" d="M 40.00 104.00 L 280.00 104.00 L 520.00 104.00" fill="none" stroke-width="1.4"/>
     <path class="geom-line" d="M 40.00 58.00 L 40.00 81.00 L 40.00 104.00" fill="none" stroke-width="1.4"/>
@@ -96,13 +126,9 @@
     <path class="geom-line" d="M 424.00 400.76 L 448.00 371.00 L 472.00 341.24" fill="none" data-ref="ico_belt" stroke-width="1.55"/>
     <path class="geom-line" d="M 472.00 341.24 L 496.00 371.00 L 520.00 400.76" fill="none" data-ref="ico_belt" stroke-width="1.55"/>
   </g>
-  <g id="graphics">
+  <g data-layer="points" id="points">
   </g>
-  <g id="highlights" style="pointer-events: none;">
-  </g>
-  <g id="points">
-  </g>
-  <g id="labels">
+  <g data-layer="labels" id="labels">
     <text class="geom-label" x="280.00" y="22.00" text-anchor="middle" dominant-baseline="central" style="font-size: 13.0px;">Chapter XI (p. 38) — Unrolled Equatorial Zodiacal Belts of the Solids</text>
     <text class="geom-label" x="40.00" y="46.00" text-anchor="start" dominant-baseline="central" style="font-size: 11.5px;">I. Dodecahedron 10-Edge Belt &amp; Octahedron Equatorial Plane</text>
     <text class="geom-label" x="40.00" y="130.00" text-anchor="start" dominant-baseline="central" style="font-size: 11.5px;">II. Icosahedron 10-Triangle Belt &amp; Octahedron Equatorial Plane</text>

@@ -1,9 +1,10 @@
 :layout: book
 :canonical_id: I.Def. XXII
+:subtitle: Binomial, Apotome, Bimedial, and Medial Apotome
 :order: 23
 :folio: harmonices_mundi:0031
 :folios: harmonices_mundi:0031
-:excerpt: Kepler names the compound species built from power-commensurable pairs—Binomial, Apotome, Bimedial, and Medial Apotome—exemplified geometrically by the regular decagon side.
+:excerpt: The compound species formed from power-commensurable pairs: Binomial, Apotome, Bimedial, and Medial Apotome.
 
 .. _hm-liber-i-def_22-en:
 .. _hm-liber-i-def_22:
